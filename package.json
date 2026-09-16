@@ -1,0 +1,32 @@
+{
+  "name": "learncoreskills-subject-math",
+  "private": true,
+  "type": "module",
+  "workspaces": [
+    "packages/*"
+  ],
+  "scripts": {
+    "test": "npm run test --workspaces --if-present && vitest run",
+    "coverage": "npm run coverage --workspaces --if-present && vitest run --coverage",
+    "lint": "eslint .",
+    "typecheck": "npm run typecheck --workspaces --if-present && tsc --noEmit",
+    "build": "tsc --noEmit && vite build && node --experimental-strip-types scripts/build-manifest.ts"
+  },
+  "dependencies": {
+    "@learncoreskills/competency-model": "file:../../app/packages/core/competency-model",
+    "@learncoreskills/mastery-engine": "file:../../app/packages/core/mastery-engine",
+    "@learncoreskills/plugin-engine": "file:../../app/packages/core/plugin-engine",
+    "@learncoreskills/subject-contract": "file:../../app/packages/core/subject-contract"
+  },
+  "devDependencies": {
+    "@eslint/js": "^10.0.1",
+    "@types/node": "^24.13.5",
+    "@vitest/coverage-v8": "^5.0.0",
+    "eslint": "^10.10.0",
+    "prettier": "^3.9.6",
+    "typescript": "^6.0.3",
+    "typescript-eslint": "^8.70.0",
+    "vite": "^8.3.0",
+    "vitest": "^5.0.0"
+  }
+}
