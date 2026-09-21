@@ -414,10 +414,10 @@ if (!curriculumValidation.valid) {
 export interface MathematicsArea {
   /** Stable key, also the second segment of a `math.<areaKey>.*` competency id (see below). */
   areaKey: string;
-  /** Translation key (Constitution Principle VII) — not yet resolved by an i18n layer (none
-   *  exists in apps/web today); `label` below is what components actually render meanwhile. */
+  /** Translation key (Constitution Principle VII), resolved by apps/web's
+   *  `resolveContent()`/`i18n/contentStrings.ts` (someimprovements.md #13). */
   nameKey: string;
-  /** Hardcoded English display text, same convention as the rest of the app pre-i18n. */
+  /** English fallback display text, used when `nameKey` has no translation entry yet. */
   label: string;
 }
 
