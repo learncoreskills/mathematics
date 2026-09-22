@@ -91,6 +91,7 @@ import type { MasterySignal, Question } from "@learncoreskills/plugin-engine";
 import { g1Exercises as g1ExerciseSources } from "@learncoreskills/syllabus-content-g1";
 import { g2Exercises as g2ExerciseSources } from "@learncoreskills/syllabus-content-g2";
 import { g3Exercises as g3ExerciseSources } from "@learncoreskills/syllabus-content-g3";
+import { g4Exercises as g4ExerciseSources } from "@learncoreskills/syllabus-content-g4";
 
 import {
   baselineCompareGroupsCompetency,
@@ -787,6 +788,35 @@ const g3Exercises: ExerciseDefinition[] = g3ExerciseSources.map((source) => ({
     ),
 }));
 
+/**
+ * 031-syllabus-activities-coverage, Sub-phase 3.G4: same wrapping as `g1Exercises` above, for
+ * `syllabus-content-g4`'s exercise sources.
+ */
+const g4Exercises: ExerciseDefinition[] = g4ExerciseSources.map((source) => ({
+  key: source.key,
+  label: source.label,
+  icon: source.icon,
+  pluginId: source.pluginId,
+  competency: source.competency,
+  competencies: source.competencies,
+  createSession: (grade, seed) =>
+    normalizeSession(
+      source.pluginId,
+      source.createSession(grade as unknown as number, seed) as unknown as {
+        grade: Grade;
+        questions: Question[];
+      },
+    ),
+  createMasterySignal: (raw, correct, timeMs, timestamp, endReason) =>
+    (source.createMasterySignal as (...args: unknown[]) => MasterySignal)(
+      raw,
+      correct,
+      timeMs,
+      timestamp,
+      endReason,
+    ),
+}));
+
 /** All exercises this subject offers, in the framework's expected display/allocation order — read
  *  by the framework's exerciseRegistry.ts once this subject's module is loaded. */
 export const mathExercises: ExerciseDefinition[] = [
@@ -818,4 +848,6 @@ export const mathExercises: ExerciseDefinition[] = [
   ...g2Exercises,
   // 031-syllabus-activities-coverage, Sub-phase 3.G3 (append only, same rule).
   ...g3Exercises,
+  // 031-syllabus-activities-coverage, Sub-phase 3.G4 (append only, same rule).
+  ...g4Exercises,
 ];

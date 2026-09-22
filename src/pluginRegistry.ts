@@ -24,6 +24,7 @@ import { createRegistry } from "@learncoreskills/plugin-engine";
 import { g1Competencies, g1Plugins } from "@learncoreskills/syllabus-content-g1";
 import { g2Competencies, g2Plugins } from "@learncoreskills/syllabus-content-g2";
 import { g3Competencies, g3Plugins } from "@learncoreskills/syllabus-content-g3";
+import { g4Competencies, g4Plugins } from "@learncoreskills/syllabus-content-g4";
 
 import {
   baselineCompareGroupsCompetency,
@@ -87,6 +88,8 @@ export const mathPluginRegistry = createRegistry(
     ...g2Plugins,
     // 031-syllabus-activities-coverage, Sub-phase 3.G3 (append only, same rule).
     ...g3Plugins,
+    // 031-syllabus-activities-coverage, Sub-phase 3.G4 (append only, same rule).
+    ...g4Plugins,
   ],
   [
     mentalAdditionCompetency,
@@ -121,5 +124,7 @@ export const mathPluginRegistry = createRegistry(
     ...g2Competencies,
     // 031-syllabus-activities-coverage, Sub-phase 3.G3 (append only, same rule).
     ...g3Competencies,
+    // 031-syllabus-activities-coverage, Sub-phase 3.G4 (append only, same rule).
+    ...g4Competencies,
   ],
 );
