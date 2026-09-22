@@ -1,0 +1,138 @@
+name: CI/CD
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+    branches: [main]
+
+permissions:
+  contents: read
+
+concurrency:
+  group: ${{ github.workflow }}-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  quality:
+    name: Lint, typecheck, test, coverage
+    runs-on: ubuntu-latest
+    defaults:
+      run:
+        working-directory: subjects/mathematics
+    steps:
+      # This repo's package.json depends on learncoreskills/app's shared core packages via
+      # file:../../app/packages/core/* (competency-model, mastery-engine, plugin-engine,
+      # subject-contract), so app must be checked out two levels up from this repo's own root —
+      # here, at subjects/mathematics — for npm install to resolve those. learncoreskills/app is
+      # private, so the default GITHUB_TOKEN (scoped to only this repo) can't see it; READ_TOKEN
+      # is a PAT scoped for read access to learncoreskills/app (mirrors app's own CI checking out
+      # learncoreskills/specs the same way).
+      - uses: actions/checkout@v4
+        with:
+          path: subjects/mathematics
+
+      - uses: actions/checkout@v4
+        with:
+          repository: learncoreskills/app
+          path: app
+          token: ${{ secrets.READ_TOKEN }}
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version-file: "subjects/mathematics/.nvmrc"
+          cache: "npm"
+          cache-dependency-path: "subjects/mathematics/package-lock.json"
+
+      - run: npm install
+
+      - run: npm run lint
+
+      - run: npm run typecheck
+
+      - run: npm run test
+
+      - name: Build (typecheck + subject-math.js + manifest.json)
+        run: npm run build
+
+  deploy:
+    # Publishes straight to distrib's subjects/math/ path (mirrors blog's and app's own
+    # independent-deploy jobs). keep_files: true — without it, peaceiris/actions-gh-pages clears
+    # the whole publish branch before writing this job's files, wiping out everything else under
+    # distrib/ (framework root, distrib/blog/, and any future distrib/subjects/<other>/) published
+    # independently by other repos' CI. This job only ever writes subjects/math/, so keeping other
+    # paths is safe. Never triggers, and is never triggered by, app's or blog's own workflow.
+    name: Publish subject-math build to learncoreskills/distrib (subjects/math/)
+    needs: quality
+    if: github.ref == 'refs/heads/main' && github.event_name == 'push'
+    runs-on: ubuntu-latest
+    defaults:
+      run:
+        working-directory: subjects/mathematics
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          path: subjects/mathematics
+
+      - uses: actions/checkout@v4
+        with:
+          repository: learncoreskills/app
+          path: app
+          token: ${{ secrets.READ_TOKEN }}
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version-file: "subjects/mathematics/.nvmrc"
+          cache: "npm"
+          cache-dependency-path: "subjects/mathematics/package-lock.json"
+
+      - run: npm install
+
+      - run: npm run build
+
+      - name: Push build output to learncoreskills/distrib (subjects/math/)
+        uses: peaceiris/actions-gh-pages@v4
+        with:
+          personal_token: ${{ secrets.SUBJECT_MATH_DISTRIB_DEPLOY_TOKEN }}
+          external_repository: learncoreskills/distrib
+          publish_branch: main
+          publish_dir: subjects/mathematics/dist
+          destination_dir: subjects/math
+          keep_files: true
+          user_name: "github-actions[bot]"
+          user_email: "github-actions[bot]@users.noreply.github.com"
+          commit_message: "Deploy ${{ github.repository }}@${{ github.sha }}"
+
+      # T037: distrib/subjects/index.json (SubjectsIndex) is shared across every independently
+      # deployed subject, so this only replaces this subject's own entry — never a blind
+      # overwrite — so a future second subject's entry survives a mathematics-only redeploy.
+      # Read-only checkout (no token needed: distrib is public) just to see the index as it
+      # stands right now, immediately after this job's own subjects/math/ push above.
+      - uses: actions/checkout@v4
+        with:
+          repository: learncoreskills/distrib
+          path: distrib-current
+          sparse-checkout: |
+            subjects/index.json
+          sparse-checkout-cone-mode: false
+
+      - name: Merge this subject's entry into distrib/subjects/index.json
+        run: |
+          mkdir -p merged-index
+          node --experimental-strip-types scripts/buildSubjectsIndex.ts \
+            ../../distrib-current/subjects/index.json \
+            dist/manifest.json \
+            merged-index/index.json
+
+      - name: Push merged subjects/index.json to learncoreskills/distrib (subjects/)
+        uses: peaceiris/actions-gh-pages@v4
+        with:
+          personal_token: ${{ secrets.SUBJECT_MATH_DISTRIB_DEPLOY_TOKEN }}
+          external_repository: learncoreskills/distrib
+          publish_branch: main
+          publish_dir: subjects/mathematics/merged-index
+          destination_dir: subjects
+          keep_files: true
+          user_name: "github-actions[bot]"
+          user_email: "github-actions[bot]@users.noreply.github.com"
+          commit_message: "Deploy ${{ github.repository }}@${{ github.sha }} (subjects/index.json)"
