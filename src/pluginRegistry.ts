@@ -23,6 +23,7 @@ import { placeValueUnderstandingPlugin } from "@learncoreskills/place-value-unde
 import { createRegistry } from "@learncoreskills/plugin-engine";
 import { g1Competencies, g1Plugins } from "@learncoreskills/syllabus-content-g1";
 import { g2Competencies, g2Plugins } from "@learncoreskills/syllabus-content-g2";
+import { g3Competencies, g3Plugins } from "@learncoreskills/syllabus-content-g3";
 
 import {
   baselineCompareGroupsCompetency,
@@ -84,6 +85,8 @@ export const mathPluginRegistry = createRegistry(
     ...g1Plugins,
     // 031-syllabus-activities-coverage, Sub-phase 3.G2 (append only, same rule).
     ...g2Plugins,
+    // 031-syllabus-activities-coverage, Sub-phase 3.G3 (append only, same rule).
+    ...g3Plugins,
   ],
   [
     mentalAdditionCompetency,
@@ -116,5 +119,7 @@ export const mathPluginRegistry = createRegistry(
     ...g1Competencies,
     // 031-syllabus-activities-coverage, Sub-phase 3.G2 (append only, same rule).
     ...g2Competencies,
+    // 031-syllabus-activities-coverage, Sub-phase 3.G3 (append only, same rule).
+    ...g3Competencies,
   ],
 );

@@ -2,6 +2,7 @@ import type { Competency } from "@learncoreskills/competency-model";
 import { validateCompetencyModel } from "@learncoreskills/competency-model";
 import { g1Competencies } from "@learncoreskills/syllabus-content-g1";
 import { g2Competencies } from "@learncoreskills/syllabus-content-g2";
+import { g3Competencies } from "@learncoreskills/syllabus-content-g3";
 
 /** 017-baseline-mastery-tracking: soft prerequisite on the baseline concrete-arithmetic skill. */
 export const mentalAdditionCompetency: Competency = {
@@ -397,6 +398,8 @@ export const allCompetencies: Competency[] = [
   ...g1Competencies,
   // 031-syllabus-activities-coverage, Sub-phase 3.G2 (append only, same rule).
   ...g2Competencies,
+  // 031-syllabus-activities-coverage, Sub-phase 3.G3 (append only, same rule).
+  ...g3Competencies,
 ];
 
 /**
