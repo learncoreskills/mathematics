@@ -4,7 +4,10 @@ import { fileURLToPath } from "node:url";
 
 import type { SubjectManifest } from "@learncoreskills/subject-contract";
 
-import { allCompetencies } from "../src/curriculum.js";
+// Node's --experimental-strip-types (unlike Vite/Vitest) does not rewrite a ".js" specifier to
+// its sibling ".ts" source, so this script (run directly via plain node) imports the real
+// extension; every other in-package import stays ".js" since those are resolved by Vite/Vitest.
+import { allCompetencies } from "../src/curriculum.ts";
 
 const __dirname = dirname(fileURLToPath(import.meta.url));
 const REPO_ROOT = join(__dirname, "..");

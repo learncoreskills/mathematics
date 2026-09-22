@@ -12,7 +12,7 @@
     "lint": "eslint ."
   },
   "dependencies": {
-    "@learncoreskills/plugin-engine": "file:../../../../app/packages/core/plugin-engine"
+    "@learncoreskills/plugin-engine": "file:../../vendor/learncoreskills-plugin-engine-0.1.0.tgz"
   },
   "devDependencies": {
     "@vitest/coverage-v8": "^5.0.0",
