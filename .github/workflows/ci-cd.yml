@@ -1,0 +1,124 @@
+name: CI/CD
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+    branches: [main]
+
+permissions:
+  contents: read
+
+concurrency:
+  group: ${{ github.workflow }}-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  quality:
+    name: Lint, typecheck, test, coverage, build
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version-file: ".nvmrc"
+          cache: "npm"
+          cache-dependency-path: "package-lock.json"
+
+      # No private npm registry exists for this project yet (029-independent-deployment,
+      # research.md Decision 3) — @learncoreskills/subject-contract, competency-model,
+      # plugin-engine, and mastery-engine are the framework's own versioned contract packages this
+      # subject builds against, vendored here as `npm pack`'d tarballs under vendor/*.tgz and
+      # committed to git (see README.md's "Dependency mechanism" section for the tradeoff and how
+      # to regenerate them). This is a stopgap: once a real registry exists, replace the
+      # `file:./vendor/...tgz` deps in package.json with normal semver ranges and delete vendor/.
+      - run: npm install --legacy-peer-deps
+
+      - run: npm run lint
+
+      - run: npm run typecheck
+
+      - name: Test with coverage (95%+ gate on every exercise package, ADR-0004 parity)
+        run: npm run coverage
+
+      - name: Build (vite library bundle + manifest.json)
+        run: npm run build
+
+      - uses: actions/upload-artifact@v4
+        with:
+          name: subject-math-dist
+          path: dist/
+
+  deploy:
+    name: Publish subject-math build to learncoreskills/distrib (subjects/math/)
+    needs: quality
+    if: github.ref == 'refs/heads/main' && github.event_name == 'push'
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version-file: ".nvmrc"
+          cache: "npm"
+          cache-dependency-path: "package-lock.json"
+
+      - run: npm install --legacy-peer-deps
+
+      - run: npm run build
+
+      # T037 (029-independent-deployment): distrib/subjects/index.json is a TOP-LEVEL path shared
+      # by every subject's own deploy job (FR-002's "any number of independently deployed
+      # subjects"), so it must be merged, not overwritten, on every publish — a mathematics-only
+      # redeploy must not clobber a future second subject's entry. Checking out distrib's own repo
+      # (rather than fetching the live Pages URL) reads the actual source of truth directly, with
+      # no dependency on Pages' own propagation/CDN caching delay.
+      - name: Checkout learncoreskills/distrib (to read its currently-published subjects/index.json, if any)
+        uses: actions/checkout@v4
+        with:
+          repository: learncoreskills/distrib
+          token: ${{ secrets.DISTRIB_DEPLOY_TOKEN }}
+          path: distrib-checkout
+
+      - name: Regenerate distrib/subjects/index.json (merge, not overwrite)
+        run: node --experimental-strip-types scripts/build-subjects-index.ts
+        env:
+          EXISTING_INDEX_PATH: distrib-checkout/subjects/index.json
+
+      # This subject's own independent publish step (SC-007/FR-015, 029-independent-deployment):
+      # publishes only to subjects/math/ within learncoreskills/distrib, never touching the paths
+      # app/blog/docs publish to — so a mathematics-only change here never requires, and never
+      # triggers, a framework rebuild or redeploy, and vice versa. Reuses the same
+      # DISTRIB_DEPLOY_TOKEN secret as app's own workflow (one PAT for all distrib publishers,
+      # rather than a dedicated token per subject) — destination_dir below is what actually keeps
+      # this job scoped to subjects/math/, not the token.
+      - name: Push build output to learncoreskills/distrib (subjects/math/)
+        uses: peaceiris/actions-gh-pages@v4
+        with:
+          personal_token: ${{ secrets.DISTRIB_DEPLOY_TOKEN }}
+          external_repository: learncoreskills/distrib
+          publish_branch: main
+          publish_dir: dist
+          destination_dir: subjects/math
+          keep_files: true
+          user_name: "github-actions[bot]"
+          user_email: "github-actions[bot]@users.noreply.github.com"
+          commit_message: "Deploy ${{ github.repository }}@${{ github.sha }}"
+
+      # Publishes the freshly regenerated top-level index as a SEPARATE step, straight to
+      # subjects/ (not nested under subjects/math/), so it never collides with this subject's own
+      # manifest.json/bundle published above — both steps use keep_files: true so neither one
+      # wipes out what the other (or a different subject's own deploy job) has published.
+      - name: Push distrib/subjects/index.json to learncoreskills/distrib (subjects/)
+        uses: peaceiris/actions-gh-pages@v4
+        with:
+          personal_token: ${{ secrets.DISTRIB_DEPLOY_TOKEN }}
+          external_repository: learncoreskills/distrib
+          publish_branch: main
+          publish_dir: dist-subjects-index
+          destination_dir: subjects
+          keep_files: true
+          user_name: "github-actions[bot]"
+          user_email: "github-actions[bot]@users.noreply.github.com"
+          commit_message: "Regenerate subjects/index.json for ${{ github.repository }}@${{ github.sha }}"

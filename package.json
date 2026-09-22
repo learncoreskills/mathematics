@@ -16,10 +16,10 @@
     "build": "tsc --noEmit && vite build && node --experimental-strip-types scripts/build-manifest.ts"
   },
   "dependencies": {
-    "@learncoreskills/competency-model": "file:../../app/packages/core/competency-model",
-    "@learncoreskills/mastery-engine": "file:../../app/packages/core/mastery-engine",
-    "@learncoreskills/plugin-engine": "file:../../app/packages/core/plugin-engine",
-    "@learncoreskills/subject-contract": "file:../../app/packages/core/subject-contract"
+    "@learncoreskills/subject-contract": "file:./vendor/learncoreskills-subject-contract-0.1.0.tgz",
+    "@learncoreskills/competency-model": "file:./vendor/learncoreskills-competency-model-0.1.0.tgz",
+    "@learncoreskills/plugin-engine": "file:./vendor/learncoreskills-plugin-engine-0.1.0.tgz",
+    "@learncoreskills/mastery-engine": "file:./vendor/learncoreskills-mastery-engine-0.1.0.tgz"
   },
   "devDependencies": {
     "@eslint/js": "^10.0.1",
