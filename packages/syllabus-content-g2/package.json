@@ -1,0 +1,27 @@
+{
+  "name": "@learncoreskills/syllabus-content-g2",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "main": "./src/index.ts",
+  "types": "./src/index.ts",
+  "scripts": {
+    "test": "vitest run",
+    "coverage": "vitest run --coverage",
+    "typecheck": "tsc --noEmit",
+    "lint": "eslint ."
+  },
+  "dependencies": {
+    "@learncoreskills/competency-model": "file:../../vendor/learncoreskills-competency-model-0.1.0.tgz",
+    "@learncoreskills/plugin-engine": "file:../../vendor/learncoreskills-plugin-engine-0.1.0.tgz",
+    "@learncoreskills/template-fill-in-the-blank": "*",
+    "@learncoreskills/template-multiple-choice": "*",
+    "@learncoreskills/template-numeric-answer": "*",
+    "@learncoreskills/template-true-false": "*"
+  },
+  "devDependencies": {
+    "@vitest/coverage-v8": "^5.0.0",
+    "typescript": "^7.0.2",
+    "vitest": "^5.0.0"
+  }
+}
