@@ -21,6 +21,7 @@ import { placeValuePowersOfTenPlugin } from "@learncoreskills/place-value-powers
 import { placeValueRoundingPlugin } from "@learncoreskills/place-value-rounding";
 import { placeValueUnderstandingPlugin } from "@learncoreskills/place-value-understanding";
 import { createRegistry } from "@learncoreskills/plugin-engine";
+import { g1Competencies, g1Plugins } from "@learncoreskills/syllabus-content-g1";
 
 import {
   baselineCompareGroupsCompetency,
@@ -78,6 +79,8 @@ export const mathPluginRegistry = createRegistry(
     placeValuePowersOfTenPlugin,
     placeValueRoundingPlugin,
     placeValueMultiplyDivideTenPlugin,
+    // 031-syllabus-activities-coverage, Sub-phase 3.G1 (append only, per FR-008).
+    ...g1Plugins,
   ],
   [
     mentalAdditionCompetency,
@@ -106,5 +109,7 @@ export const mathPluginRegistry = createRegistry(
     placeValuePowersOfTenCompetency,
     placeValueRoundingCompetency,
     placeValueMultiplyDivideTenCompetency,
+    // 031-syllabus-activities-coverage, Sub-phase 3.G1 (append only, per FR-008).
+    ...g1Competencies,
   ],
 );

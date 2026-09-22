@@ -1,5 +1,6 @@
 import type { Competency } from "@learncoreskills/competency-model";
 import { validateCompetencyModel } from "@learncoreskills/competency-model";
+import { g1Competencies } from "@learncoreskills/syllabus-content-g1";
 
 /** 017-baseline-mastery-tracking: soft prerequisite on the baseline concrete-arithmetic skill. */
 export const mentalAdditionCompetency: Competency = {
@@ -390,6 +391,9 @@ export const allCompetencies: Competency[] = [
   placeValuePowersOfTenCompetency,
   placeValueRoundingCompetency,
   placeValueMultiplyDivideTenCompetency,
+  // 031-syllabus-activities-coverage, Sub-phase 3.G1 (append only, per FR-008/contract's
+  // Integration rule — pre-existing entries above are unchanged).
+  ...g1Competencies,
 ];
 
 /**

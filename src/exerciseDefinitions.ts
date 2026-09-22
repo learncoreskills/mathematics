@@ -88,6 +88,7 @@ import {
   createSession as createPlaceValueUnderstandingSession,
 } from "@learncoreskills/place-value-understanding";
 import type { MasterySignal, Question } from "@learncoreskills/plugin-engine";
+import { g1Exercises as g1ExerciseSources } from "@learncoreskills/syllabus-content-g1";
 
 import {
   baselineCompareGroupsCompetency,
@@ -694,8 +695,40 @@ const placeValueMultiplyDivideTenExercise: ExerciseDefinition = {
     ),
 };
 
-/** All 22 exercises this subject offers, in the framework's expected display/allocation order —
- *  read by the framework's exerciseRegistry.ts once this subject's module is loaded. */
+/**
+ * 031-syllabus-activities-coverage, Sub-phase 3.G1: wraps each `syllabus-content-g1` exercise
+ * source's raw `createSession` through the existing `normalizeSession` helper — the same step
+ * every hand-built package's entry above already performs — and its `createMasterySignal` as-is
+ * (each factory's signal already matches `MasterySignal`, just not typed identically across
+ * per-template `TQuestion`s from this file's point of view).
+ */
+const g1Exercises: ExerciseDefinition[] = g1ExerciseSources.map((source) => ({
+  key: source.key,
+  label: source.label,
+  icon: source.icon,
+  pluginId: source.pluginId,
+  competency: source.competency,
+  competencies: source.competencies,
+  createSession: (grade, seed) =>
+    normalizeSession(
+      source.pluginId,
+      source.createSession(grade as unknown as number, seed) as unknown as {
+        grade: Grade;
+        questions: Question[];
+      },
+    ),
+  createMasterySignal: (raw, correct, timeMs, timestamp, endReason) =>
+    (source.createMasterySignal as (...args: unknown[]) => MasterySignal)(
+      raw,
+      correct,
+      timeMs,
+      timestamp,
+      endReason,
+    ),
+}));
+
+/** All exercises this subject offers, in the framework's expected display/allocation order — read
+ *  by the framework's exerciseRegistry.ts once this subject's module is loaded. */
 export const mathExercises: ExerciseDefinition[] = [
   additionExercise,
   subtractionExercise,
@@ -719,4 +752,6 @@ export const mathExercises: ExerciseDefinition[] = [
   placeValuePowersOfTenExercise,
   placeValueRoundingExercise,
   placeValueMultiplyDivideTenExercise,
+  // 031-syllabus-activities-coverage, Sub-phase 3.G1 (append only, per FR-008).
+  ...g1Exercises,
 ];
