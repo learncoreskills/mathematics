@@ -19,6 +19,10 @@ src/
   exercises.ts               Aggregates all 22 packages' plugins into one validated plugin
                              registry (via @learncoreskills/plugin-engine, reused unchanged) and
                              into the framework's ExerciseDefinition shape.
+  skillsReference.ts          Grade-tiered (P/G1-G5) English+French skills-reference text, ported
+                             verbatim from app's former skillsFrameworkSkills.ts/.fr.ts
+                             "mathematics" entries (030-math-skills-reference-migration) — app
+                             now reads this live from the loaded module instead of hardcoding it.
   index.ts                   The subject entry point — default-exported SubjectEntry per
                              @learncoreskills/subject-contract.
 scripts/
