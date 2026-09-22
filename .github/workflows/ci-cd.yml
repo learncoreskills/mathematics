@@ -27,7 +27,8 @@ jobs:
       # here, at subjects/mathematics — for npm install to resolve those. learncoreskills/app is
       # private, so the default GITHUB_TOKEN (scoped to only this repo) can't see it; READ_TOKEN
       # is a PAT scoped for read access to learncoreskills/app (mirrors app's own CI checking out
-      # learncoreskills/specs the same way).
+      # learncoreskills/specs the same way). Reuses the same READ_TOKEN/DISTRIB_DEPLOY_TOKEN
+      # secrets app itself uses, rather than a subject-math-specific token pair.
       - uses: actions/checkout@v4
         with:
           path: subjects/mathematics
@@ -93,7 +94,7 @@ jobs:
       - name: Push build output to learncoreskills/distrib (subjects/math/)
         uses: peaceiris/actions-gh-pages@v4
         with:
-          personal_token: ${{ secrets.SUBJECT_MATH_DISTRIB_DEPLOY_TOKEN }}
+          personal_token: ${{ secrets.DISTRIB_DEPLOY_TOKEN }}
           external_repository: learncoreskills/distrib
           publish_branch: main
           publish_dir: subjects/mathematics/dist
@@ -127,7 +128,7 @@ jobs:
       - name: Push merged subjects/index.json to learncoreskills/distrib (subjects/)
         uses: peaceiris/actions-gh-pages@v4
         with:
-          personal_token: ${{ secrets.SUBJECT_MATH_DISTRIB_DEPLOY_TOKEN }}
+          personal_token: ${{ secrets.DISTRIB_DEPLOY_TOKEN }}
           external_repository: learncoreskills/distrib
           publish_branch: main
           publish_dir: subjects/mathematics/merged-index
