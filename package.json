@@ -13,7 +13,7 @@
     "coverage": "npm run coverage --workspaces --if-present && vitest run --coverage",
     "lint": "eslint .",
     "typecheck": "npm run typecheck --workspaces --if-present && tsc --noEmit",
-    "build": "tsc --noEmit && vite build && node --experimental-strip-types scripts/build-manifest.ts"
+    "build": "tsc --noEmit && vite build && node --experimental-strip-types scripts/runBuildManifest.ts"
   },
   "dependencies": {
     "@learncoreskills/competency-model": "file:../../app/packages/core/competency-model",
