@@ -3,10 +3,12 @@ import type { SubjectEntry, SubjectModule } from "@learncoreskills/subject-contr
 import { allCompetencies, mathematicsAreas, getMathematicsAreaForCompetency } from "./curriculum.js";
 import { mathExercises } from "./exerciseDefinitions.js";
 import { mathPluginRegistry } from "./pluginRegistry.js";
+import { skillsReference } from "./skillsReference.js";
 
 export * from "./curriculum.js";
 export * from "./exerciseDefinitions.js";
 export { mathPluginRegistry } from "./pluginRegistry.js";
+export * from "./skillsReference.js";
 
 let registered = false;
 
@@ -21,6 +23,10 @@ export interface MathSubjectModule extends SubjectModule {
   exercises: typeof mathExercises;
   mathematicsAreas: typeof mathematicsAreas;
   getMathematicsAreaForCompetency: typeof getMathematicsAreaForCompetency;
+  /** Grade-tiered (P/G1-G5) English+French skills-reference text, ported verbatim from `app`'s
+   *  former `skillsFrameworkSkills.ts`/`.fr.ts` "mathematics" entries (030-math-skills-reference-
+   *  migration) — `app` reads this live instead of hardcoding the mathematics domain's text. */
+  skillsReference: typeof skillsReference;
 }
 
 /**
@@ -44,6 +50,7 @@ const mathSubjectEntry: SubjectEntry = (): MathSubjectModule => ({
   exercises: mathExercises,
   mathematicsAreas,
   getMathematicsAreaForCompetency,
+  skillsReference,
   register,
 });
 
