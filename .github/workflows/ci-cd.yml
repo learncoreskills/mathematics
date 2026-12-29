@@ -24,14 +24,6 @@ jobs:
       run:
         working-directory: subjects/mathematics
     steps:
-      # This repo's package.json depends on learncoreskills/app's shared core packages via
-      # file:../../app/packages/core/* (competency-model, mastery-engine, plugin-engine,
-      # subject-contract), so app must be checked out two levels up from this repo's own root —
-      # here, at subjects/mathematics — for npm install to resolve those. learncoreskills/app is
-      # private, so the default GITHUB_TOKEN (scoped to only this repo) can't see it; READ_TOKEN
-      # is a PAT scoped for read access to learncoreskills/app (mirrors app's own CI checking out
-      # learncoreskills/specs the same way). Reuses the same READ_TOKEN/DISTRIB_DEPLOY_TOKEN
-      # secrets app itself uses, rather than a subject-math-specific token pair.
       - uses: actions/checkout@v4
         with:
           path: subjects/mathematics
@@ -42,16 +34,11 @@ jobs:
           repository: learncoreskills/app
           path: app
           lfs: true
-          token: ${{ secrets.READ_TOKEN }}
 
-      # scripts/checkSyllabus.ts (run by tests/syllabus.test.ts) reads
-      # ../../specs/docs/product/MATH-COMPETENCY-REFERENCE.md, so specs must sit beside app.
-      # learncoreskills/specs is private too; same READ_TOKEN.
       - uses: actions/checkout@v4
         with:
           repository: learncoreskills/specs
           path: specs
-          token: ${{ secrets.READ_TOKEN }}
 
       - uses: actions/setup-node@v4
         with:
