@@ -1,18 +1,16 @@
-/* global process, console, fetch, AbortSignal, setTimeout, Buffer */
-// Sends finished activities live: full check, push the source, publish the build to the site repository, then
-// confirm the live site serves it. Publishing from here does not depend on GitHub Actions minutes.
+/* global process, console, Buffer */
+// Sends finished activities live: full check, then push the source. The push builds and deploys the whole site
+// (app's CI/CD, on Cloudflare).
 //   node scripts/finish/deploy.mjs            # deploy now
 import fs from "node:fs";
 import os from "node:os";
 import path from "node:path";
 import { pathToFileURL } from "node:url";
 
-import { activityDir, activityIds, git, readText, run, ROOT } from "./lib.mjs";
+import { activityDir, activityIds, git, readText, run } from "./lib.mjs";
 import { notify, secret } from "./notify.mjs";
 
 export const DEPLOY_EVERY = 5;
-const SITE = path.resolve(ROOT, "../../distrib");
-const LIVE = "https://learncoreskills.com";
 const STATE = path.join(process.env.LOCALAPPDATA ?? os.tmpdir(), "lcs-finish-shipped.json");
 
 export const npm = (script) =>
@@ -51,40 +49,6 @@ export function fullCheck() {
   return undefined;
 }
 
-/** Copies the build over the site repository's mathematics folder, touching nothing else there. */
-function publish(sha) {
-  const site = (...args) => run("git", args, { cwd: SITE, env: { ...process.env, GIT_TERMINAL_PROMPT: "0" } });
-  if (site("status", "--porcelain").stdout.trim()) return "the site folder (distrib) has uncommitted changes";
-  if (!site("pull", "-q", "--ff-only", "origin", "main").ok) return "could not update the site folder (distrib) from GitHub";
-  // Every build names its bundles anew. A page that still wants an old one reloads and gets the new list.
-  fs.rmSync(path.join(SITE, "subjects/mathematics/bundles"), { recursive: true, force: true });
-  fs.cpSync(path.join(ROOT, "dist"), path.join(SITE, "subjects/mathematics"), { recursive: true });
-  const index = path.join(SITE, "subjects/index.json");
-  const merged = run(process.execPath, ["scripts/buildSubjectsIndex.ts", index, "dist/manifest.json", index]);
-  if (!merged.ok) return "could not update the site's list of subjects";
-  site("add", "--", "subjects/mathematics", "subjects/index.json");
-  if (site("diff", "--cached", "--quiet").ok) return undefined; // the site already has this build
-  if (!site("commit", "-q", "-m", `Deploy learncoreskills/mathematics@${sha}`).ok) return "could not commit the site update";
-  return site("push", "-q", "origin", "HEAD:main").ok ? undefined : "GitHub refused the site update";
-}
-
-async function isLive() {
-  const normal = (text) => text.replace(/\r\n/g, "\n");
-  // The core names every other bundle, so when it is served the whole build is.
-  const { coreUrl } = JSON.parse(readText("dist/manifest.json"));
-  const wanted = normal(readText(`dist/bundles/${coreUrl.split("/").pop()}`));
-  for (let attempt = 0; attempt < 30; attempt++) {
-    try {
-      const res = await fetch(`${LIVE}${coreUrl}?check=${Date.now()}`, { signal: AbortSignal.timeout(30_000) });
-      if (res.ok && normal(await res.text()) === wanted) return true;
-    } catch {
-      // not reachable yet: try again
-    }
-    await new Promise((resolve) => setTimeout(resolve, 30_000));
-  }
-  return false;
-}
-
 /** Deploys what was just checked and built. Returns a plain-language reason when it could not. */
 export async function ship(labels) {
   const waiting = unshipped().map((u) => u.id);
@@ -93,18 +57,9 @@ export async function ship(labels) {
     return "could not merge the latest changes from GitHub";
   }
   if (!git(...auth(), "push", "-q", "origin", "HEAD:main").ok) return "GitHub refused the source push";
-  const problem = publish(git("rev-parse", "HEAD").stdout.trim());
-  if (problem) return problem;
-  // published: never republish (and re-check) the same batch just because the site is slow to update
   fs.writeFileSync(STATE, JSON.stringify([...shipped(), ...waiting]));
   const list = labels.map((l) => `• ${l}`).join("\n");
-  await notify(`📦 **Publishing ${labels.length} finished activities**\n${list}\nAll checks passed. I am now waiting for the website to show them.`);
-  const live = await isLive();
-  await notify(
-    live
-      ? `🚀 **Live on learncoreskills.com**: ${labels.length} activities are playable.\n${list}`
-      : "⚠️ **Published, but the website still shows the old version** after 15 minutes. It may only be slow; I will check again with the next deploy.",
-  );
+  await notify(`📦 **Publishing ${labels.length} finished activities**\n${list}\nAll checks passed and the source is pushed. The website updates when the build finishes.`);
   return undefined;
 }
 
