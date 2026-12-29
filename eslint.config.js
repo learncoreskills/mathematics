@@ -3,7 +3,7 @@ import tseslint from "typescript-eslint";
 
 // Activities are standalone plugins (spec 072, contracts/activity-contract.md): they may import only the
 // kit, the plugin engine and files in their own folder, and must be deterministic.
-const ACTIVITY_FILES = ["islands/**/*.ts"];
+const ACTIVITY_FILES = ["islands/**/*.{ts,tsx}"];
 const ACTIVITY_IMPORT_PATTERNS = [
   {
     regex: "^(?!(@learncoreskills/(activity-kit|plugin-engine)|vitest)$|[.]/|(?:[.][.]/)+shared/(fractopia|world)-games/).+",

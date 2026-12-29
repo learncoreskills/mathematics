@@ -1,0 +1,94 @@
+name: All tests
+
+# Daily, with coverage; and after a deploy that changed shared code. Never blocks a deploy.
+on:
+  schedule:
+    - cron: "17 3 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  tests:
+    name: Tests (shard ${{ matrix.shard }}/4)
+    runs-on: ubuntu-latest
+    strategy:
+      fail-fast: false
+      matrix:
+        shard: [1, 2, 3, 4]
+    defaults:
+      run:
+        working-directory: subjects/mathematics
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          path: subjects/mathematics
+          lfs: true
+          fetch-depth: 0
+      - uses: actions/checkout@v4
+        with:
+          repository: learncoreskills/app
+          path: app
+          lfs: true
+      - uses: actions/checkout@v4
+        with:
+          repository: learncoreskills/specs
+          path: specs
+      - uses: actions/setup-node@v4
+        with:
+          node-version-file: "subjects/mathematics/.nvmrc"
+          cache: "npm"
+          cache-dependency-path: |
+            subjects/mathematics/package-lock.json
+            app/package-lock.json
+      - name: Install app deps and refresh vendored core packages
+        run: |
+          npm install --prefix ../../app --no-audit --no-fund --prefer-offline
+          node scripts/refresh-vendor.mjs ../../app
+      - run: npm install --no-audit --no-fund --prefer-offline
+      - run: npx vitest run --mode full --shard=${{ matrix.shard }}/4 --reporter=default --reporter=json --outputFile=report.json
+      - if: failure()
+        env:
+          DISCORD_WEBHOOK_URL: ${{ secrets.DISCORD_WEBHOOK_URL }}
+        run: node scripts/notifyFailures.mjs report.json
+
+  coverage:
+    name: Coverage
+    if: github.event_name == 'schedule'
+    runs-on: ubuntu-latest
+    defaults:
+      run:
+        working-directory: subjects/mathematics
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          path: subjects/mathematics
+          lfs: true
+          fetch-depth: 0
+      - uses: actions/checkout@v4
+        with:
+          repository: learncoreskills/app
+          path: app
+          lfs: true
+      - uses: actions/checkout@v4
+        with:
+          repository: learncoreskills/specs
+          path: specs
+      - uses: actions/setup-node@v4
+        with:
+          node-version-file: "subjects/mathematics/.nvmrc"
+          cache: "npm"
+          cache-dependency-path: |
+            subjects/mathematics/package-lock.json
+            app/package-lock.json
+      - name: Install app deps and refresh vendored core packages
+        run: |
+          npm install --prefix ../../app --no-audit --no-fund --prefer-offline
+          node scripts/refresh-vendor.mjs ../../app
+      - run: npm install --no-audit --no-fund --prefer-offline
+      - run: npm run coverage
+      - if: failure()
+        env:
+          DISCORD_WEBHOOK_URL: ${{ secrets.DISCORD_WEBHOOK_URL }}
+        run: node scripts/notifyFailures.mjs

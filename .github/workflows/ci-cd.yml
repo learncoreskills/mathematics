@@ -5,12 +5,10 @@ on:
     branches: [main]
   pull_request:
     branches: [main]
-  # Nightly full run (no deploy: that job only runs on a push).
-  schedule:
-    - cron: "17 3 * * *"
 
 permissions:
   contents: read
+  actions: write
 
 concurrency:
   group: ${{ github.workflow }}-${{ github.ref }}-${{ github.event_name }}
@@ -18,51 +16,54 @@ concurrency:
 
 jobs:
   quality:
-    name: Lint, typecheck, test, coverage
+    name: Test what changed
     runs-on: ubuntu-latest
     defaults:
       run:
         working-directory: subjects/mathematics
+    outputs:
+      shared: ${{ steps.test.outputs.shared }}
     steps:
       - uses: actions/checkout@v4
         with:
           path: subjects/mathematics
           lfs: true
-
+          fetch-depth: 0
       - uses: actions/checkout@v4
         with:
           repository: learncoreskills/app
           path: app
           lfs: true
-
       - uses: actions/checkout@v4
         with:
           repository: learncoreskills/specs
           path: specs
-
       - uses: actions/setup-node@v4
         with:
           node-version-file: "subjects/mathematics/.nvmrc"
           cache: "npm"
-          cache-dependency-path: "subjects/mathematics/package-lock.json"
-
-      # vendor/*.tgz are packed copies of app's core packages; rebuild them from the app checkout
-      # above so they can't go stale (e.g. a new scene field in plugin-engine breaking typecheck).
+          cache-dependency-path: |
+            subjects/mathematics/package-lock.json
+            app/package-lock.json
       - name: Install app deps and refresh vendored core packages
         run: |
-          npm install --prefix ../../app --no-audit --no-fund
+          npm install --prefix ../../app --no-audit --no-fund --prefer-offline
           node scripts/refresh-vendor.mjs ../../app
-
-      - run: npm install
-
-      - run: npm run lint
-
-      - run: npm run typecheck
-
-      - run: npm run test:full
-
-      - name: Build (typecheck + bundles + manifest.json + check)
-        run: npm run build
+      - run: npm install --no-audit --no-fund --prefer-offline
+      - name: Find the last successful deploy
+        id: base
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          sha=$(gh run list --repo "$GITHUB_REPOSITORY" --workflow ci-cd.yml --branch main --event push --status success --limit 1 --json headSha --jq '.[0].headSha // empty')
+          git cat-file -e "$sha^{commit}" 2>/dev/null || sha=$(git rev-parse HEAD~1)
+          echo "sha=$sha" >> "$GITHUB_OUTPUT"
+      # lint and type check run in the pre-push hook; only outside pull requests need them here
+      - if: github.event_name == 'pull_request'
+        run: npm run lint && npm run typecheck
+      - name: Test core behaviour and changed activities
+        id: test
+        run: node --experimental-strip-types scripts/testDeploy.ts ${{ steps.base.outputs.sha }}
 
   deploy:
     # The site is built and deployed as a whole by app's workflow; this only starts it.
@@ -75,3 +76,8 @@ jobs:
         env:
           GH_TOKEN: ${{ secrets.SITE_DEPLOY_TOKEN }}
         run: gh workflow run ci-cd.yml --repo learncoreskills/app --ref main
+      - name: Run every test after the deploy when shared code changed
+        if: needs.quality.outputs.shared == 'true'
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: gh workflow run full.yml --repo "$GITHUB_REPOSITORY" --ref main

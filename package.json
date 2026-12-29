@@ -20,7 +20,7 @@
     "catalogue:check": "node --experimental-strip-types scripts/checkCatalogue.ts",
     "lint": "eslint . && node --experimental-strip-types scripts/checkActivityBoundaries.ts && node --experimental-strip-types scripts/checkIslands.ts && node --experimental-strip-types scripts/checkWorldCompetencies.ts",
     "typecheck": "node --max-old-space-size=4096 node_modules/typescript/bin/tsc --noEmit && node --max-old-space-size=4096 node_modules/typescript/bin/tsc --noEmit -p playground",
-    "build": "node --max-old-space-size=4096 node_modules/typescript/bin/tsc --noEmit && node --max-old-space-size=4096 --experimental-strip-types scripts/buildBundles.ts && node --experimental-strip-types scripts/runBuildManifest.ts && node --experimental-strip-types scripts/copyGames.ts && node --experimental-strip-types scripts/checkBundles.ts",
+    "build": "node --max-old-space-size=4096 --experimental-strip-types scripts/buildBundles.ts && node --experimental-strip-types scripts/runBuildManifest.ts && node --experimental-strip-types scripts/copyGames.ts && node --experimental-strip-types scripts/checkBundles.ts",
     "simulate": "node scripts/sim/simulate.mjs",
     "test:game": "vitest run --project root engine/gameConformance.test.ts -t",
     "game:assemble": "node --experimental-strip-types engine/assemble.cli.ts",
@@ -34,7 +34,8 @@
     "sea": "node --experimental-strip-types scripts/checkIslands.ts --write",
     "preview": "vite --config playground/vite.config.ts",
     "preview:build": "vite build --config playground/vite.config.ts",
-    "build:watch": "node --max-old-space-size=4096 --experimental-strip-types scripts/buildBundles.ts --watch"
+    "build:watch": "node --max-old-space-size=4096 --experimental-strip-types scripts/buildBundles.ts --watch",
+    "prepare": "git config core.hooksPath .githooks"
   },
   "dependencies": {
     "@learncoreskills/activity-kit": "file:./vendor/learncoreskills-activity-kit-0.1.0.tgz",
