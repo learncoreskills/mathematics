@@ -24,17 +24,17 @@ jobs:
     outputs:
       shared: ${{ steps.test.outputs.shared }}
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v7
         with:
           path: subjects/mathematics
           lfs: true
           fetch-depth: 0
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v7
         with:
           repository: learncoreskills/app
           path: app
           lfs: true
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v7
         with:
           repository: learncoreskills/specs
           path: specs
