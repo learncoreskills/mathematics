@@ -1,0 +1,20 @@
+{
+  "label": "Coin Value Shelves",
+  "description": "Add up each tray of money and put it on the shelf worth the same.",
+  "ui.title.mon.coinShelf": "Coin Value Shelves",
+  "q.coinShelf": "Add up each tray. Put it on the shelf worth the same.",
+  "vs.trays": "Trays to put away",
+  "vs.tray": "Tray",
+  "vs.shelf": "Shelf",
+  "vs.coinPiece": "coin",
+  "vs.notePiece": "note",
+  "vs.put": "On shelf",
+  "vs.back": "Taken back",
+  "hint.1": "Add the numbers on one tray.",
+  "hint.2": "Start with the biggest number. Then count on.",
+  "hint.3": "Two 5s make 10. Five 1s make 5.",
+  "reason.count": "Each coin has its own value. Add the numbers on the money.",
+  "reason.biggest": "The biggest one is just a start. Add all the others too.",
+  "reason.low": "One tray is worth more than its shelf. Add it again.",
+  "reason.high": "One tray is worth less than its shelf. Add it again."
+}

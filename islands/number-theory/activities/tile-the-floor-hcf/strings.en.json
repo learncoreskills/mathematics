@@ -1,0 +1,4 @@
+{
+  "label": "Tile the Floor",
+  "description": "Find the biggest square tile that fits a floor exactly, the highest common factor."
+}

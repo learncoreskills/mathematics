@@ -1,0 +1,15 @@
+{
+  "id": "value-or-not",
+  "version": "2.0.0",
+  "interfaceVersion": 1,
+  "format": "choice",
+  "grade": "G6",
+  "competencyIds": [
+    "math.mathematical-reasoning.uses-letter-for-unknown-substitutes"
+  ],
+  "tiers": [
+    1,
+    2
+  ],
+  "icon": "✅"
+}

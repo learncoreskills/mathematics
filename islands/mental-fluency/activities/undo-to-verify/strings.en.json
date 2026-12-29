@@ -1,0 +1,4 @@
+{
+  "label": "Undo to Verify",
+  "description": "Undo the operations, last step first, to get back to the starting number."
+}

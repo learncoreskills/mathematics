@@ -1,0 +1,1800 @@
+[
+  {
+    "key": "b0",
+    "tier": 1,
+    "ids": [
+      "a",
+      "b",
+      "c",
+      "d"
+    ],
+    "correctIndex": 0,
+    "scene": {
+      "type": "count-path",
+      "emoji": "⭐",
+      "paths": [
+        [
+          10
+        ]
+      ],
+      "tap": {
+        "tags": "numbers",
+        "direction": "down",
+        "highlightLast": true,
+        "target": 0
+      }
+    },
+    "feedback": {
+      "b": "count-back-rocket.startCounted",
+      "c": "count-back-rocket.tooFar",
+      "d": "count-back-rocket.goesUp"
+    }
+  },
+  {
+    "key": "b1",
+    "tier": 1,
+    "ids": [
+      "a",
+      "b",
+      "c",
+      "d"
+    ],
+    "correctIndex": 0,
+    "scene": {
+      "type": "count-path",
+      "emoji": "⭐",
+      "paths": [
+        [
+          10,
+          9
+        ]
+      ],
+      "tap": {
+        "tags": "numbers",
+        "direction": "down",
+        "highlightLast": true,
+        "target": 1
+      }
+    },
+    "feedback": {
+      "b": "count-back-rocket.startCounted",
+      "c": "count-back-rocket.tooFar",
+      "d": "count-back-rocket.goesUp"
+    }
+  },
+  {
+    "key": "b2",
+    "tier": 1,
+    "ids": [
+      "a",
+      "b",
+      "c",
+      "d"
+    ],
+    "correctIndex": 0,
+    "scene": {
+      "type": "count-path",
+      "emoji": "⭐",
+      "paths": [
+        [
+          10,
+          9,
+          8
+        ]
+      ],
+      "tap": {
+        "tags": "numbers",
+        "direction": "down",
+        "highlightLast": true,
+        "target": 2
+      }
+    },
+    "feedback": {
+      "b": "count-back-rocket.startCounted",
+      "c": "count-back-rocket.tooFar",
+      "d": "count-back-rocket.goesUp"
+    }
+  },
+  {
+    "key": "b3",
+    "tier": 1,
+    "ids": [
+      "a",
+      "b",
+      "c",
+      "d"
+    ],
+    "correctIndex": 0,
+    "scene": {
+      "type": "count-path",
+      "emoji": "⭐",
+      "paths": [
+        [
+          9
+        ]
+      ],
+      "tap": {
+        "tags": "numbers",
+        "direction": "down",
+        "highlightLast": true,
+        "target": 0
+      }
+    },
+    "feedback": {
+      "b": "count-back-rocket.startCounted",
+      "c": "count-back-rocket.tooFar",
+      "d": "count-back-rocket.goesUp"
+    }
+  },
+  {
+    "key": "b4",
+    "tier": 1,
+    "ids": [
+      "a",
+      "b",
+      "c",
+      "d"
+    ],
+    "correctIndex": 0,
+    "scene": {
+      "type": "count-path",
+      "emoji": "⭐",
+      "paths": [
+        [
+          9,
+          8
+        ]
+      ],
+      "tap": {
+        "tags": "numbers",
+        "direction": "down",
+        "highlightLast": true,
+        "target": 1
+      }
+    },
+    "feedback": {
+      "b": "count-back-rocket.startCounted",
+      "c": "count-back-rocket.tooFar",
+      "d": "count-back-rocket.goesUp"
+    }
+  },
+  {
+    "key": "b5",
+    "tier": 1,
+    "ids": [
+      "a",
+      "b",
+      "c",
+      "d"
+    ],
+    "correctIndex": 0,
+    "scene": {
+      "type": "count-path",
+      "emoji": "⭐",
+      "paths": [
+        [
+          9,
+          8,
+          7
+        ]
+      ],
+      "tap": {
+        "tags": "numbers",
+        "direction": "down",
+        "highlightLast": true,
+        "target": 2
+      }
+    },
+    "feedback": {
+      "b": "count-back-rocket.startCounted",
+      "c": "count-back-rocket.tooFar",
+      "d": "count-back-rocket.goesUp"
+    }
+  },
+  {
+    "key": "b6",
+    "tier": 1,
+    "ids": [
+      "a",
+      "b",
+      "c",
+      "d"
+    ],
+    "correctIndex": 0,
+    "scene": {
+      "type": "count-path",
+      "emoji": "⭐",
+      "paths": [
+        [
+          8
+        ]
+      ],
+      "tap": {
+        "tags": "numbers",
+        "direction": "down",
+        "highlightLast": true,
+        "target": 0
+      }
+    },
+    "feedback": {
+      "b": "count-back-rocket.startCounted",
+      "c": "count-back-rocket.tooFar",
+      "d": "count-back-rocket.goesUp"
+    }
+  },
+  {
+    "key": "b7",
+    "tier": 1,
+    "ids": [
+      "a",
+      "b",
+      "c",
+      "d"
+    ],
+    "correctIndex": 0,
+    "scene": {
+      "type": "count-path",
+      "emoji": "⭐",
+      "paths": [
+        [
+          8,
+          7
+        ]
+      ],
+      "tap": {
+        "tags": "numbers",
+        "direction": "down",
+        "highlightLast": true,
+        "target": 1
+      }
+    },
+    "feedback": {
+      "b": "count-back-rocket.startCounted",
+      "c": "count-back-rocket.tooFar",
+      "d": "count-back-rocket.goesUp"
+    }
+  },
+  {
+    "key": "b8",
+    "tier": 1,
+    "ids": [
+      "a",
+      "b",
+      "c",
+      "d"
+    ],
+    "correctIndex": 0,
+    "scene": {
+      "type": "count-path",
+      "emoji": "⭐",
+      "paths": [
+        [
+          8,
+          7,
+          6
+        ]
+      ],
+      "tap": {
+        "tags": "numbers",
+        "direction": "down",
+        "highlightLast": true,
+        "target": 2
+      }
+    },
+    "feedback": {
+      "b": "count-back-rocket.startCounted",
+      "c": "count-back-rocket.tooFar",
+      "d": "count-back-rocket.goesUp"
+    }
+  },
+  {
+    "key": "b9",
+    "tier": 1,
+    "ids": [
+      "a",
+      "b",
+      "c",
+      "d"
+    ],
+    "correctIndex": 0,
+    "scene": {
+      "type": "count-path",
+      "emoji": "⭐",
+      "paths": [
+        [
+          7
+        ]
+      ],
+      "tap": {
+        "tags": "numbers",
+        "direction": "down",
+        "highlightLast": true,
+        "target": 0
+      }
+    },
+    "feedback": {
+      "b": "count-back-rocket.startCounted",
+      "c": "count-back-rocket.tooFar",
+      "d": "count-back-rocket.goesUp"
+    }
+  },
+  {
+    "key": "b10",
+    "tier": 1,
+    "ids": [
+      "a",
+      "b",
+      "c",
+      "d"
+    ],
+    "correctIndex": 0,
+    "scene": {
+      "type": "count-path",
+      "emoji": "⭐",
+      "paths": [
+        [
+          7,
+          6
+        ]
+      ],
+      "tap": {
+        "tags": "numbers",
+        "direction": "down",
+        "highlightLast": true,
+        "target": 1
+      }
+    },
+    "feedback": {
+      "b": "count-back-rocket.startCounted",
+      "c": "count-back-rocket.tooFar",
+      "d": "count-back-rocket.goesUp"
+    }
+  },
+  {
+    "key": "b11",
+    "tier": 1,
+    "ids": [
+      "a",
+      "b",
+      "c",
+      "d"
+    ],
+    "correctIndex": 0,
+    "scene": {
+      "type": "count-path",
+      "emoji": "⭐",
+      "paths": [
+        [
+          7,
+          6,
+          5
+        ]
+      ],
+      "tap": {
+        "tags": "numbers",
+        "direction": "down",
+        "highlightLast": true,
+        "target": 2
+      }
+    },
+    "feedback": {
+      "b": "count-back-rocket.startCounted",
+      "c": "count-back-rocket.tooFar",
+      "d": "count-back-rocket.goesUp"
+    }
+  },
+  {
+    "key": "b12",
+    "tier": 1,
+    "ids": [
+      "a",
+      "b",
+      "c",
+      "d"
+    ],
+    "correctIndex": 0,
+    "scene": {
+      "type": "count-path",
+      "emoji": "⭐",
+      "paths": [
+        [
+          6
+        ]
+      ],
+      "tap": {
+        "tags": "numbers",
+        "direction": "down",
+        "highlightLast": true,
+        "target": 0
+      }
+    },
+    "feedback": {
+      "b": "count-back-rocket.startCounted",
+      "c": "count-back-rocket.tooFar",
+      "d": "count-back-rocket.goesUp"
+    }
+  },
+  {
+    "key": "b13",
+    "tier": 1,
+    "ids": [
+      "a",
+      "b",
+      "c",
+      "d"
+    ],
+    "correctIndex": 0,
+    "scene": {
+      "type": "count-path",
+      "emoji": "⭐",
+      "paths": [
+        [
+          6,
+          5
+        ]
+      ],
+      "tap": {
+        "tags": "numbers",
+        "direction": "down",
+        "highlightLast": true,
+        "target": 1
+      }
+    },
+    "feedback": {
+      "b": "count-back-rocket.startCounted",
+      "c": "count-back-rocket.tooFar",
+      "d": "count-back-rocket.goesUp"
+    }
+  },
+  {
+    "key": "b14",
+    "tier": 1,
+    "ids": [
+      "a",
+      "b",
+      "c",
+      "d"
+    ],
+    "correctIndex": 0,
+    "scene": {
+      "type": "count-path",
+      "emoji": "⭐",
+      "paths": [
+        [
+          6,
+          5,
+          4
+        ]
+      ],
+      "tap": {
+        "tags": "numbers",
+        "direction": "down",
+        "highlightLast": true,
+        "target": 2
+      }
+    },
+    "feedback": {
+      "b": "count-back-rocket.startCounted",
+      "c": "count-back-rocket.tooFar",
+      "d": "count-back-rocket.goesUp"
+    }
+  },
+  {
+    "key": "b15",
+    "tier": 2,
+    "ids": [
+      "a",
+      "b",
+      "c",
+      "d"
+    ],
+    "correctIndex": 0,
+    "scene": {
+      "type": "count-path",
+      "emoji": "⭐",
+      "paths": [
+        [
+          20,
+          19
+        ]
+      ],
+      "tap": {
+        "tags": "numbers",
+        "direction": "down",
+        "highlightLast": true,
+        "target": 1
+      }
+    },
+    "feedback": {
+      "b": "count-back-rocket.startCounted",
+      "c": "count-back-rocket.tooFar",
+      "d": "count-back-rocket.goesUp"
+    }
+  },
+  {
+    "key": "b16",
+    "tier": 2,
+    "ids": [
+      "a",
+      "b",
+      "c",
+      "d"
+    ],
+    "correctIndex": 0,
+    "scene": {
+      "type": "count-path",
+      "emoji": "⭐",
+      "paths": [
+        [
+          20,
+          19,
+          18
+        ]
+      ],
+      "tap": {
+        "tags": "numbers",
+        "direction": "down",
+        "highlightLast": true,
+        "target": 2
+      }
+    },
+    "feedback": {
+      "b": "count-back-rocket.startCounted",
+      "c": "count-back-rocket.tooFar",
+      "d": "count-back-rocket.goesUp"
+    }
+  },
+  {
+    "key": "b17",
+    "tier": 2,
+    "ids": [
+      "a",
+      "b",
+      "c",
+      "d"
+    ],
+    "correctIndex": 0,
+    "scene": {
+      "type": "count-path",
+      "emoji": "⭐",
+      "paths": [
+        [
+          20,
+          19,
+          18,
+          17
+        ]
+      ],
+      "tap": {
+        "tags": "numbers",
+        "direction": "down",
+        "highlightLast": true,
+        "target": 3
+      }
+    },
+    "feedback": {
+      "b": "count-back-rocket.startCounted",
+      "c": "count-back-rocket.tooFar",
+      "d": "count-back-rocket.goesUp"
+    }
+  },
+  {
+    "key": "b18",
+    "tier": 2,
+    "ids": [
+      "a",
+      "b",
+      "c",
+      "d"
+    ],
+    "correctIndex": 0,
+    "scene": {
+      "type": "count-path",
+      "emoji": "⭐",
+      "paths": [
+        [
+          20,
+          19,
+          18,
+          17,
+          16
+        ]
+      ],
+      "tap": {
+        "tags": "numbers",
+        "direction": "down",
+        "highlightLast": true,
+        "target": 4
+      }
+    },
+    "feedback": {
+      "b": "count-back-rocket.startCounted",
+      "c": "count-back-rocket.tooFar",
+      "d": "count-back-rocket.goesUp"
+    }
+  },
+  {
+    "key": "b19",
+    "tier": 2,
+    "ids": [
+      "a",
+      "b",
+      "c",
+      "d"
+    ],
+    "correctIndex": 0,
+    "scene": {
+      "type": "count-path",
+      "emoji": "⭐",
+      "paths": [
+        [
+          18,
+          17
+        ]
+      ],
+      "tap": {
+        "tags": "numbers",
+        "direction": "down",
+        "highlightLast": true,
+        "target": 1
+      }
+    },
+    "feedback": {
+      "b": "count-back-rocket.startCounted",
+      "c": "count-back-rocket.tooFar",
+      "d": "count-back-rocket.goesUp"
+    }
+  },
+  {
+    "key": "b20",
+    "tier": 2,
+    "ids": [
+      "a",
+      "b",
+      "c",
+      "d"
+    ],
+    "correctIndex": 0,
+    "scene": {
+      "type": "count-path",
+      "emoji": "⭐",
+      "paths": [
+        [
+          18,
+          17,
+          16
+        ]
+      ],
+      "tap": {
+        "tags": "numbers",
+        "direction": "down",
+        "highlightLast": true,
+        "target": 2
+      }
+    },
+    "feedback": {
+      "b": "count-back-rocket.startCounted",
+      "c": "count-back-rocket.tooFar",
+      "d": "count-back-rocket.goesUp"
+    }
+  },
+  {
+    "key": "b21",
+    "tier": 2,
+    "ids": [
+      "a",
+      "b",
+      "c",
+      "d"
+    ],
+    "correctIndex": 0,
+    "scene": {
+      "type": "count-path",
+      "emoji": "⭐",
+      "paths": [
+        [
+          18,
+          17,
+          16,
+          15
+        ]
+      ],
+      "tap": {
+        "tags": "numbers",
+        "direction": "down",
+        "highlightLast": true,
+        "target": 3
+      }
+    },
+    "feedback": {
+      "b": "count-back-rocket.startCounted",
+      "c": "count-back-rocket.tooFar",
+      "d": "count-back-rocket.goesUp"
+    }
+  },
+  {
+    "key": "b22",
+    "tier": 2,
+    "ids": [
+      "a",
+      "b",
+      "c",
+      "d"
+    ],
+    "correctIndex": 0,
+    "scene": {
+      "type": "count-path",
+      "emoji": "⭐",
+      "paths": [
+        [
+          18,
+          17,
+          16,
+          15,
+          14
+        ]
+      ],
+      "tap": {
+        "tags": "numbers",
+        "direction": "down",
+        "highlightLast": true,
+        "target": 4
+      }
+    },
+    "feedback": {
+      "b": "count-back-rocket.startCounted",
+      "c": "count-back-rocket.tooFar",
+      "d": "count-back-rocket.goesUp"
+    }
+  },
+  {
+    "key": "b23",
+    "tier": 2,
+    "ids": [
+      "a",
+      "b",
+      "c",
+      "d"
+    ],
+    "correctIndex": 0,
+    "scene": {
+      "type": "count-path",
+      "emoji": "⭐",
+      "paths": [
+        [
+          16,
+          15
+        ]
+      ],
+      "tap": {
+        "tags": "numbers",
+        "direction": "down",
+        "highlightLast": true,
+        "target": 1
+      }
+    },
+    "feedback": {
+      "b": "count-back-rocket.startCounted",
+      "c": "count-back-rocket.tooFar",
+      "d": "count-back-rocket.goesUp"
+    }
+  },
+  {
+    "key": "b24",
+    "tier": 2,
+    "ids": [
+      "a",
+      "b",
+      "c",
+      "d"
+    ],
+    "correctIndex": 0,
+    "scene": {
+      "type": "count-path",
+      "emoji": "⭐",
+      "paths": [
+        [
+          16,
+          15,
+          14
+        ]
+      ],
+      "tap": {
+        "tags": "numbers",
+        "direction": "down",
+        "highlightLast": true,
+        "target": 2
+      }
+    },
+    "feedback": {
+      "b": "count-back-rocket.startCounted",
+      "c": "count-back-rocket.tooFar",
+      "d": "count-back-rocket.goesUp"
+    }
+  },
+  {
+    "key": "b25",
+    "tier": 2,
+    "ids": [
+      "a",
+      "b",
+      "c",
+      "d"
+    ],
+    "correctIndex": 0,
+    "scene": {
+      "type": "count-path",
+      "emoji": "⭐",
+      "paths": [
+        [
+          16,
+          15,
+          14,
+          13
+        ]
+      ],
+      "tap": {
+        "tags": "numbers",
+        "direction": "down",
+        "highlightLast": true,
+        "target": 3
+      }
+    },
+    "feedback": {
+      "b": "count-back-rocket.startCounted",
+      "c": "count-back-rocket.tooFar",
+      "d": "count-back-rocket.goesUp"
+    }
+  },
+  {
+    "key": "b26",
+    "tier": 2,
+    "ids": [
+      "a",
+      "b",
+      "c",
+      "d"
+    ],
+    "correctIndex": 0,
+    "scene": {
+      "type": "count-path",
+      "emoji": "⭐",
+      "paths": [
+        [
+          16,
+          15,
+          14,
+          13,
+          12
+        ]
+      ],
+      "tap": {
+        "tags": "numbers",
+        "direction": "down",
+        "highlightLast": true,
+        "target": 4
+      }
+    },
+    "feedback": {
+      "b": "count-back-rocket.startCounted",
+      "c": "count-back-rocket.tooFar",
+      "d": "count-back-rocket.goesUp"
+    }
+  },
+  {
+    "key": "b27",
+    "tier": 2,
+    "ids": [
+      "a",
+      "b",
+      "c",
+      "d"
+    ],
+    "correctIndex": 0,
+    "scene": {
+      "type": "count-path",
+      "emoji": "⭐",
+      "paths": [
+        [
+          15,
+          14
+        ]
+      ],
+      "tap": {
+        "tags": "numbers",
+        "direction": "down",
+        "highlightLast": true,
+        "target": 1
+      }
+    },
+    "feedback": {
+      "b": "count-back-rocket.startCounted",
+      "c": "count-back-rocket.tooFar",
+      "d": "count-back-rocket.goesUp"
+    }
+  },
+  {
+    "key": "b28",
+    "tier": 2,
+    "ids": [
+      "a",
+      "b",
+      "c",
+      "d"
+    ],
+    "correctIndex": 0,
+    "scene": {
+      "type": "count-path",
+      "emoji": "⭐",
+      "paths": [
+        [
+          15,
+          14,
+          13
+        ]
+      ],
+      "tap": {
+        "tags": "numbers",
+        "direction": "down",
+        "highlightLast": true,
+        "target": 2
+      }
+    },
+    "feedback": {
+      "b": "count-back-rocket.startCounted",
+      "c": "count-back-rocket.tooFar",
+      "d": "count-back-rocket.goesUp"
+    }
+  },
+  {
+    "key": "b29",
+    "tier": 2,
+    "ids": [
+      "a",
+      "b",
+      "c",
+      "d"
+    ],
+    "correctIndex": 0,
+    "scene": {
+      "type": "count-path",
+      "emoji": "⭐",
+      "paths": [
+        [
+          15,
+          14,
+          13,
+          12
+        ]
+      ],
+      "tap": {
+        "tags": "numbers",
+        "direction": "down",
+        "highlightLast": true,
+        "target": 3
+      }
+    },
+    "feedback": {
+      "b": "count-back-rocket.startCounted",
+      "c": "count-back-rocket.tooFar",
+      "d": "count-back-rocket.goesUp"
+    }
+  },
+  {
+    "key": "b30",
+    "tier": 2,
+    "ids": [
+      "a",
+      "b",
+      "c",
+      "d"
+    ],
+    "correctIndex": 0,
+    "scene": {
+      "type": "count-path",
+      "emoji": "⭐",
+      "paths": [
+        [
+          15,
+          14,
+          13,
+          12,
+          11
+        ]
+      ],
+      "tap": {
+        "tags": "numbers",
+        "direction": "down",
+        "highlightLast": true,
+        "target": 4
+      }
+    },
+    "feedback": {
+      "b": "count-back-rocket.startCounted",
+      "c": "count-back-rocket.tooFar",
+      "d": "count-back-rocket.goesUp"
+    }
+  },
+  {
+    "key": "b31",
+    "tier": 2,
+    "ids": [
+      "a",
+      "b",
+      "c",
+      "d"
+    ],
+    "correctIndex": 0,
+    "scene": {
+      "type": "count-path",
+      "emoji": "⭐",
+      "paths": [
+        [
+          14,
+          13
+        ]
+      ],
+      "tap": {
+        "tags": "numbers",
+        "direction": "down",
+        "highlightLast": true,
+        "target": 1
+      }
+    },
+    "feedback": {
+      "b": "count-back-rocket.startCounted",
+      "c": "count-back-rocket.tooFar",
+      "d": "count-back-rocket.goesUp"
+    }
+  },
+  {
+    "key": "b32",
+    "tier": 2,
+    "ids": [
+      "a",
+      "b",
+      "c",
+      "d"
+    ],
+    "correctIndex": 0,
+    "scene": {
+      "type": "count-path",
+      "emoji": "⭐",
+      "paths": [
+        [
+          14,
+          13,
+          12
+        ]
+      ],
+      "tap": {
+        "tags": "numbers",
+        "direction": "down",
+        "highlightLast": true,
+        "target": 2
+      }
+    },
+    "feedback": {
+      "b": "count-back-rocket.startCounted",
+      "c": "count-back-rocket.tooFar",
+      "d": "count-back-rocket.goesUp"
+    }
+  },
+  {
+    "key": "b33",
+    "tier": 2,
+    "ids": [
+      "a",
+      "b",
+      "c",
+      "d"
+    ],
+    "correctIndex": 0,
+    "scene": {
+      "type": "count-path",
+      "emoji": "⭐",
+      "paths": [
+        [
+          14,
+          13,
+          12,
+          11
+        ]
+      ],
+      "tap": {
+        "tags": "numbers",
+        "direction": "down",
+        "highlightLast": true,
+        "target": 3
+      }
+    },
+    "feedback": {
+      "b": "count-back-rocket.startCounted",
+      "c": "count-back-rocket.tooFar",
+      "d": "count-back-rocket.goesUp"
+    }
+  },
+  {
+    "key": "b34",
+    "tier": 2,
+    "ids": [
+      "a",
+      "b",
+      "c",
+      "d"
+    ],
+    "correctIndex": 0,
+    "scene": {
+      "type": "count-path",
+      "emoji": "⭐",
+      "paths": [
+        [
+          14,
+          13,
+          12,
+          11,
+          10
+        ]
+      ],
+      "tap": {
+        "tags": "numbers",
+        "direction": "down",
+        "highlightLast": true,
+        "target": 4
+      }
+    },
+    "feedback": {
+      "b": "count-back-rocket.startCounted",
+      "c": "count-back-rocket.tooFar",
+      "d": "count-back-rocket.goesUp"
+    }
+  },
+  {
+    "key": "b35",
+    "tier": 2,
+    "ids": [
+      "a",
+      "b",
+      "c",
+      "d"
+    ],
+    "correctIndex": 0,
+    "scene": {
+      "type": "count-path",
+      "emoji": "⭐",
+      "paths": [
+        [
+          13,
+          12
+        ]
+      ],
+      "tap": {
+        "tags": "numbers",
+        "direction": "down",
+        "highlightLast": true,
+        "target": 1
+      }
+    },
+    "feedback": {
+      "b": "count-back-rocket.startCounted",
+      "c": "count-back-rocket.tooFar",
+      "d": "count-back-rocket.goesUp"
+    }
+  },
+  {
+    "key": "b36",
+    "tier": 2,
+    "ids": [
+      "a",
+      "b",
+      "c",
+      "d"
+    ],
+    "correctIndex": 0,
+    "scene": {
+      "type": "count-path",
+      "emoji": "⭐",
+      "paths": [
+        [
+          13,
+          12,
+          11
+        ]
+      ],
+      "tap": {
+        "tags": "numbers",
+        "direction": "down",
+        "highlightLast": true,
+        "target": 2
+      }
+    },
+    "feedback": {
+      "b": "count-back-rocket.startCounted",
+      "c": "count-back-rocket.tooFar",
+      "d": "count-back-rocket.goesUp"
+    }
+  },
+  {
+    "key": "b37",
+    "tier": 2,
+    "ids": [
+      "a",
+      "b",
+      "c",
+      "d"
+    ],
+    "correctIndex": 0,
+    "scene": {
+      "type": "count-path",
+      "emoji": "⭐",
+      "paths": [
+        [
+          13,
+          12,
+          11,
+          10
+        ]
+      ],
+      "tap": {
+        "tags": "numbers",
+        "direction": "down",
+        "highlightLast": true,
+        "target": 3
+      }
+    },
+    "feedback": {
+      "b": "count-back-rocket.startCounted",
+      "c": "count-back-rocket.tooFar",
+      "d": "count-back-rocket.goesUp"
+    }
+  },
+  {
+    "key": "b38",
+    "tier": 2,
+    "ids": [
+      "a",
+      "b",
+      "c",
+      "d"
+    ],
+    "correctIndex": 0,
+    "scene": {
+      "type": "count-path",
+      "emoji": "⭐",
+      "paths": [
+        [
+          13,
+          12,
+          11,
+          10,
+          9
+        ]
+      ],
+      "tap": {
+        "tags": "numbers",
+        "direction": "down",
+        "highlightLast": true,
+        "target": 4
+      }
+    },
+    "feedback": {
+      "b": "count-back-rocket.startCounted",
+      "c": "count-back-rocket.tooFar",
+      "d": "count-back-rocket.goesUp"
+    }
+  },
+  {
+    "key": "b39",
+    "tier": 2,
+    "ids": [
+      "a",
+      "b",
+      "c",
+      "d"
+    ],
+    "correctIndex": 0,
+    "scene": {
+      "type": "count-path",
+      "emoji": "⭐",
+      "paths": [
+        [
+          12,
+          11
+        ]
+      ],
+      "tap": {
+        "tags": "numbers",
+        "direction": "down",
+        "highlightLast": true,
+        "target": 1
+      }
+    },
+    "feedback": {
+      "b": "count-back-rocket.startCounted",
+      "c": "count-back-rocket.tooFar",
+      "d": "count-back-rocket.goesUp"
+    }
+  },
+  {
+    "key": "b40",
+    "tier": 2,
+    "ids": [
+      "a",
+      "b",
+      "c",
+      "d"
+    ],
+    "correctIndex": 0,
+    "scene": {
+      "type": "count-path",
+      "emoji": "⭐",
+      "paths": [
+        [
+          12,
+          11,
+          10
+        ]
+      ],
+      "tap": {
+        "tags": "numbers",
+        "direction": "down",
+        "highlightLast": true,
+        "target": 2
+      }
+    },
+    "feedback": {
+      "b": "count-back-rocket.startCounted",
+      "c": "count-back-rocket.tooFar",
+      "d": "count-back-rocket.goesUp"
+    }
+  },
+  {
+    "key": "b41",
+    "tier": 2,
+    "ids": [
+      "a",
+      "b",
+      "c",
+      "d"
+    ],
+    "correctIndex": 0,
+    "scene": {
+      "type": "count-path",
+      "emoji": "⭐",
+      "paths": [
+        [
+          12,
+          11,
+          10,
+          9
+        ]
+      ],
+      "tap": {
+        "tags": "numbers",
+        "direction": "down",
+        "highlightLast": true,
+        "target": 3
+      }
+    },
+    "feedback": {
+      "b": "count-back-rocket.startCounted",
+      "c": "count-back-rocket.tooFar",
+      "d": "count-back-rocket.goesUp"
+    }
+  },
+  {
+    "key": "b42",
+    "tier": 2,
+    "ids": [
+      "a",
+      "b",
+      "c",
+      "d"
+    ],
+    "correctIndex": 0,
+    "scene": {
+      "type": "count-path",
+      "emoji": "⭐",
+      "paths": [
+        [
+          12,
+          11,
+          10,
+          9,
+          8
+        ]
+      ],
+      "tap": {
+        "tags": "numbers",
+        "direction": "down",
+        "highlightLast": true,
+        "target": 4
+      }
+    },
+    "feedback": {
+      "b": "count-back-rocket.startCounted",
+      "c": "count-back-rocket.tooFar",
+      "d": "count-back-rocket.goesUp"
+    }
+  },
+  {
+    "key": "b43",
+    "tier": 2,
+    "ids": [
+      "a",
+      "b",
+      "c",
+      "d"
+    ],
+    "correctIndex": 0,
+    "scene": {
+      "type": "count-path",
+      "emoji": "⭐",
+      "paths": [
+        [
+          120,
+          119
+        ]
+      ],
+      "tap": {
+        "tags": "none",
+        "direction": "down",
+        "highlightLast": true,
+        "target": 1
+      }
+    },
+    "feedback": {
+      "b": "count-back-rocket.startCounted",
+      "c": "count-back-rocket.tooFar",
+      "d": "count-back-rocket.goesUp"
+    }
+  },
+  {
+    "key": "b44",
+    "tier": 2,
+    "ids": [
+      "a",
+      "b",
+      "c",
+      "d"
+    ],
+    "correctIndex": 0,
+    "scene": {
+      "type": "count-path",
+      "emoji": "⭐",
+      "paths": [
+        [
+          120,
+          119,
+          118,
+          117
+        ]
+      ],
+      "tap": {
+        "tags": "none",
+        "direction": "down",
+        "highlightLast": true,
+        "target": 3
+      }
+    },
+    "feedback": {
+      "b": "count-back-rocket.startCounted",
+      "c": "count-back-rocket.tooFar",
+      "d": "count-back-rocket.goesUp"
+    }
+  },
+  {
+    "key": "b45",
+    "tier": 2,
+    "ids": [
+      "a",
+      "b",
+      "c",
+      "d"
+    ],
+    "correctIndex": 0,
+    "scene": {
+      "type": "count-path",
+      "emoji": "⭐",
+      "paths": [
+        [
+          120,
+          119,
+          118,
+          117,
+          116,
+          115
+        ]
+      ],
+      "tap": {
+        "tags": "none",
+        "direction": "down",
+        "highlightLast": true,
+        "target": 5
+      }
+    },
+    "feedback": {
+      "b": "count-back-rocket.startCounted",
+      "c": "count-back-rocket.tooFar",
+      "d": "count-back-rocket.goesUp"
+    }
+  },
+  {
+    "key": "b46",
+    "tier": 2,
+    "ids": [
+      "a",
+      "b",
+      "c",
+      "d"
+    ],
+    "correctIndex": 0,
+    "scene": {
+      "type": "count-path",
+      "emoji": "⭐",
+      "paths": [
+        [
+          112,
+          111,
+          110,
+          109
+        ]
+      ],
+      "tap": {
+        "tags": "none",
+        "direction": "down",
+        "highlightLast": true,
+        "target": 3
+      }
+    },
+    "feedback": {
+      "b": "count-back-rocket.startCounted",
+      "c": "count-back-rocket.tooFar",
+      "d": "count-back-rocket.goesUp"
+    }
+  },
+  {
+    "key": "b47",
+    "tier": 2,
+    "ids": [
+      "a",
+      "b",
+      "c",
+      "d"
+    ],
+    "correctIndex": 0,
+    "scene": {
+      "type": "count-path",
+      "emoji": "⭐",
+      "paths": [
+        [
+          112,
+          111,
+          110,
+          109,
+          108,
+          107
+        ]
+      ],
+      "tap": {
+        "tags": "none",
+        "direction": "down",
+        "highlightLast": true,
+        "target": 5
+      }
+    },
+    "feedback": {
+      "b": "count-back-rocket.startCounted",
+      "c": "count-back-rocket.tooFar",
+      "d": "count-back-rocket.goesUp"
+    }
+  },
+  {
+    "key": "b48",
+    "tier": 2,
+    "ids": [
+      "a",
+      "b",
+      "c",
+      "d"
+    ],
+    "correctIndex": 0,
+    "scene": {
+      "type": "count-path",
+      "emoji": "⭐",
+      "paths": [
+        [
+          105,
+          104,
+          103,
+          102,
+          101,
+          100
+        ]
+      ],
+      "tap": {
+        "tags": "none",
+        "direction": "down",
+        "highlightLast": true,
+        "target": 5
+      }
+    },
+    "feedback": {
+      "b": "count-back-rocket.startCounted",
+      "c": "count-back-rocket.tooFar",
+      "d": "count-back-rocket.goesUp"
+    }
+  },
+  {
+    "key": "b49",
+    "tier": 2,
+    "ids": [
+      "a",
+      "b",
+      "c",
+      "d"
+    ],
+    "correctIndex": 0,
+    "scene": {
+      "type": "count-path",
+      "emoji": "⭐",
+      "paths": [
+        [
+          103,
+          102,
+          101,
+          100
+        ]
+      ],
+      "tap": {
+        "tags": "none",
+        "direction": "down",
+        "highlightLast": true,
+        "target": 3
+      }
+    },
+    "feedback": {
+      "b": "count-back-rocket.startCounted",
+      "c": "count-back-rocket.tooFar",
+      "d": "count-back-rocket.goesUp"
+    }
+  },
+  {
+    "key": "b50",
+    "tier": 2,
+    "ids": [
+      "a",
+      "b",
+      "c",
+      "d"
+    ],
+    "correctIndex": 0,
+    "scene": {
+      "type": "count-path",
+      "emoji": "⭐",
+      "paths": [
+        [
+          103,
+          102,
+          101,
+          100,
+          99,
+          98
+        ]
+      ],
+      "tap": {
+        "tags": "none",
+        "direction": "down",
+        "highlightLast": true,
+        "target": 5
+      }
+    },
+    "feedback": {
+      "b": "count-back-rocket.startCounted",
+      "c": "count-back-rocket.tooFar",
+      "d": "count-back-rocket.goesUp"
+    }
+  },
+  {
+    "key": "b51",
+    "tier": 2,
+    "ids": [
+      "a",
+      "b",
+      "c",
+      "d"
+    ],
+    "correctIndex": 0,
+    "scene": {
+      "type": "count-path",
+      "emoji": "⭐",
+      "paths": [
+        [
+          101,
+          100
+        ]
+      ],
+      "tap": {
+        "tags": "none",
+        "direction": "down",
+        "highlightLast": true,
+        "target": 1
+      }
+    },
+    "feedback": {
+      "b": "count-back-rocket.startCounted",
+      "c": "count-back-rocket.tooFar",
+      "d": "count-back-rocket.goesUp"
+    }
+  },
+  {
+    "key": "b52",
+    "tier": 2,
+    "ids": [
+      "a",
+      "b",
+      "c",
+      "d"
+    ],
+    "correctIndex": 0,
+    "scene": {
+      "type": "count-path",
+      "emoji": "⭐",
+      "paths": [
+        [
+          101,
+          100,
+          99,
+          98
+        ]
+      ],
+      "tap": {
+        "tags": "none",
+        "direction": "down",
+        "highlightLast": true,
+        "target": 3
+      }
+    },
+    "feedback": {
+      "b": "count-back-rocket.startCounted",
+      "c": "count-back-rocket.tooFar",
+      "d": "count-back-rocket.goesUp"
+    }
+  },
+  {
+    "key": "b53",
+    "tier": 2,
+    "ids": [
+      "a",
+      "b",
+      "c",
+      "d"
+    ],
+    "correctIndex": 0,
+    "scene": {
+      "type": "count-path",
+      "emoji": "⭐",
+      "paths": [
+        [
+          101,
+          100,
+          99,
+          98,
+          97,
+          96
+        ]
+      ],
+      "tap": {
+        "tags": "none",
+        "direction": "down",
+        "highlightLast": true,
+        "target": 5
+      }
+    },
+    "feedback": {
+      "b": "count-back-rocket.startCounted",
+      "c": "count-back-rocket.tooFar",
+      "d": "count-back-rocket.goesUp"
+    }
+  }
+]

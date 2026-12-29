@@ -1,0 +1,23 @@
+{
+  "label": "Plus, moins, autant de fruits",
+  "ui.title.psr.basketTags": "Les paniers à indices",
+  "q.basketTags": "Compte les pièces de casse-tête. Fais glisser un mot sur chaque panier, ou touche un mot, puis le panier.",
+  "tb.me": "Mon panier",
+  "tb.fox": "Le panier du renard",
+  "tb.w.more": "plus",
+  "tb.w.fewer": "moins",
+  "tb.w.same": "pareil",
+  "tb.w.equal": "égal",
+  "tb.cards": "Les mots",
+  "tb.empty": "mets un mot ici",
+  "tb.piece": "pièce de casse-tête",
+  "tb.lang": "fr-CA",
+  "hint.1": "Compte les pièces de chaque panier.",
+  "hint.2": "Associe une pièce de chaque panier, deux par deux. En reste-t-il ?",
+  "hint.3": "Des pièces en trop veulent dire « plus ». Si tout est associé, les deux paniers reçoivent le même mot.",
+  "reason.swapped": "Le panier avec des pièces en trop en a plus. L'autre panier en a moins.",
+  "reason.one-each": "Un panier en a plus, alors l'autre en a moins. Utilise les deux mots.",
+  "reason.not-equal": "Associe les pièces deux par deux. Un panier a des pièces en trop.",
+  "reason.missed-equal": "Associe les pièces deux par deux. Chaque pièce a une partenaire.",
+  "description": "Remplis le panier vide pour qu’il en ait plus, moins ou autant que le panier plein."
+}

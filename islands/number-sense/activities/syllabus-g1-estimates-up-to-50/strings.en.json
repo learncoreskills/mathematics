@@ -1,0 +1,11 @@
+{
+  "label": "Estimating up to 50",
+  "heading.jar": "Button Jar",
+  "heading.guess": "Best Guess",
+  "p.hopBlocks": "The buttons are grouped in tens. About how many are in the jar? Hop to the closest ten.",
+  "p.hopDots": "About how many buttons are in the jar? Hop to the closest ten.",
+  "p.better": "About how many buttons are in the jar? Which guess is better?",
+  "p.typed": "Type your best guess for the buttons in the jar. Anything close counts!",
+  "est.right": "Great guess! Close to {band}.",
+  "est.wrong": "Look again. Group the buttons in tens: about {band}."
+}

@@ -1,0 +1,13 @@
+{
+  "label": "Fraction of a Quantity Check",
+  "b0.prompt": "What is 3/5 of 40?",
+  "b0.o0": "24",
+  "b0.o1": "8",
+  "b0.o2": "15",
+  "b0.o3": "35",
+  "b1.prompt": "What is 2/7 of 49?",
+  "b1.o0": "14",
+  "b1.o1": "7",
+  "b1.o2": "21",
+  "b1.o3": "42"
+}

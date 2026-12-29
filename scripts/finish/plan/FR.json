@@ -1,0 +1,637 @@
+{
+ "fair-cut-or-not": {
+  "title": "Fair Cake Check",
+  "play": "Two pieces of a cut cake sit side by side; the child slides one on top of the other to see if they match, then taps Fair or Not Fair.",
+  "key": "overlay two parts to judge equal or unequal"
+ },
+ "fold-the-half": {
+  "title": "Fold It Flat",
+  "play": "The child drags the corner of a paper shape across to fold it so the two sides match exactly, then taps one side to call it \"a half\".",
+  "key": "fold shape so edges match into two parts"
+ },
+ "half-or-not": {
+  "title": "Half Baskets",
+  "play": "Shapes with one part shaded slide past on a belt, and the child tosses each into the \"a half\" basket or the \"not a half\" basket.",
+  "key": "sort shaded parts into half or not-half"
+ },
+ "fold-halves-quarters": {
+  "title": "Fold Twice, Find Four",
+  "play": "The child folds a paper square in half and then in half again, unfolds it to show the creases, and taps one of the four parts to name it \"a quarter\".",
+  "key": "fold twice, unfold, count four equal parts"
+ },
+ "pizza-quarters": {
+  "title": "Fill the Pizza Box",
+  "play": "An empty round pizza box has loose identical slices beside it, and the child drags slices in one at a time until the box is full, counting how many it took to learn that each is a quarter.",
+  "key": "fill a whole with equal pieces, count to four"
+ },
+ "half-of-my-toys": {
+  "title": "Toy Box Deal",
+  "play": "The child deals toys one at a time into two toy boxes and then says how many are in each box: \"half of 8 is 4\".",
+  "key": "deal a set one by one into two groups"
+ },
+ "half-the-set": {
+  "title": "The Missing Plate",
+  "play": "One plate already holds half of the snacks and the other is empty, so the child drags snacks onto the empty plate until both plates match.",
+  "key": "complete the second group to match the first half"
+ },
+ "shape-splitter": {
+  "title": "Line Cutter",
+  "play": "The child drags cut lines across a rectangle or other shape to split it into the number of equal shares asked for, and the shape shakes if any share is unequal.",
+  "key": "draw cut lines to make a given number of equal shares"
+ },
+ "syllabus-g2-splits-shapes-into-equal-shares": {
+  "title": "Fix the Wobbly Cut",
+  "play": "A shape has been cut into shares but one cut line is in the wrong place, so the child drags that line to a new spot until every share is equal.",
+  "key": "move a wrong cut to equalise shares"
+ },
+ "same-share-different-shape": {
+  "title": "Look-Alike Cuts",
+  "play": "Squares cut in many different ways drop in, and the child drags each into the Halves, Thirds or Quarters bin according to how many equal shares it has.",
+  "key": "sort differently cut shapes by number of equal shares"
+ },
+ "syllabus-g2-thirds-quarters-fifths": {
+  "title": "Pick the Cutter",
+  "play": "A baker's shelf has cutters that make 2, 3, 4 or 5 equal parts; the child picks the cutter that gives the named share (such as thirds) and stamps it on the loaf.",
+  "key": "choose the tool giving named equal shares"
+ },
+ "fraction-card-match": {
+  "title": "Flip and Pair",
+  "play": "Face-down cards hide fraction symbols and shaded pictures, and the child flips two at a time to find each symbol and its matching picture.",
+  "key": "flip cards to pair a fraction with a picture"
+ },
+ "syllabus-g2-reads-writes-fractions-and-matches-pictures": {
+  "title": "Write the Sign",
+  "play": "A picture with some parts shaded appears, and the child taps digit tiles into the top and bottom boxes of a fraction sign to write what it shows.",
+  "key": "write a fraction from a shaded picture"
+ },
+ "fraction-pizza-orders": {
+  "title": "Slice It Right",
+  "play": "A customer's ticket asks for three quarters, and the pizza on the plate has the wrong number of slices, so the child adds or removes slices until it matches the ticket.",
+  "key": "adjust shown pieces until they match ordered fraction"
+ },
+ "shade-three-quarters": {
+  "title": "Paint Three Quarters",
+  "play": "Rectangles cut into four equal parts in different layouts appear, and the child taps three parts to paint them and then names the fraction painted.",
+  "key": "colour three of four equal parts"
+ },
+ "fold-and-compare": {
+  "title": "Strip Stack",
+  "play": "The child slides a strip of two quarters over a half strip to see that they cover exactly the same length.",
+  "key": "overlay quarter strips on a half strip"
+ },
+ "two-quarters-make-a-half": {
+  "title": "Coin Swap",
+  "play": "At a swap machine the child drops two quarter coins in to get one half coin out, and sometimes breaks a half coin back into two quarters.",
+  "key": "trade two quarters for one half and back"
+ },
+ "syllabus-g1-half-and-quarter-of-a-set": {
+  "title": "Ring the Groups",
+  "play": "A field of eight animals appears, and the child draws rings around equal groups to find half, then redraws smaller rings to find a quarter of the same set.",
+  "key": "ring equal groups to find half then quarter"
+ },
+ "quarter-the-cubes": {
+  "title": "Build the Part",
+  "play": "A task such as \"1/4 of 12 cubes\" appears with a pile of loose cubes, and the child builds a tower holding exactly that share of the total.",
+  "key": "build a stack equal to a fraction of a total"
+ },
+ "syllabus-g2-finds-fraction-of-a-quantity": {
+  "title": "Find the Whole",
+  "play": "The child sees a small group of cubes labelled as 1/4 of a hidden pile and adds copies of that group until the whole pile is built.",
+  "key": "work back from a part to the whole amount"
+ },
+ "g2-count-halves-quarters": {
+  "title": "Name the Stone",
+  "play": "A hopper leaps along stepping stones in quarter steps, and at each landing the child picks the correct label from three choices.",
+  "key": "name each stop while stepping in quarters"
+ },
+ "syllabus-g2-counts-in-halves-and-quarters": {
+  "title": "Fill the Track Labels",
+  "play": "A track of stops has some labels missing, and the child drags the right label cards into the gaps in counting order.",
+  "key": "fill missing labels on a quarter-step track"
+ },
+ "pizza-slice-names": {
+  "title": "Count and Name",
+  "play": "A pizza cut into 6, 8 or 10 equal slices appears, and the child taps each slice to count the parts and then picks the card that names one slice.",
+  "key": "count equal slices to name one slice"
+ },
+ "syllabus-g3-understands-unit-and-non-unit-fractions": {
+  "title": "Stack the Pieces",
+  "play": "The child drags unit-fraction tiles, such as 1/4 pieces, onto a tray until they build a target like 3/4, and a counter shows how many pieces were used.",
+  "key": "stack unit-fraction tiles to build a target fraction"
+ },
+ "fraction-bar-match": {
+  "title": "Spot the True Bar",
+  "play": "A fraction card sits above four bars, some with unequal parts or the wrong number of parts, and the child taps the one bar that truly shows it.",
+  "key": "pick the bar that truly shows the fraction"
+ },
+ "fraction-ruler-slider": {
+  "title": "Slide to the Spot",
+  "play": "A fraction card appears, and the child slides a marker along a 0 to 1 ruler cut into equal parts and drops it on the matching tick.",
+  "key": "slide a marker to a fraction on 0–1 line"
+ },
+ "syllabus-g3-fraction-as-number-on-number-line": {
+  "title": "Tick Mark Cards",
+  "play": "A number line runs from 0 to 2 with empty tick marks, and the child drops fraction cards, including whole numbers written as fractions, onto the matching ticks.",
+  "key": "drop fraction cards onto matching number line ticks"
+ },
+ "which-fraction-is-this": {
+  "title": "Read the Flag",
+  "play": "A flag stands at a point on a 0 to 1 line cut into equal parts, and the child picks the fraction label that names its position.",
+  "key": "read the fraction at a marked point"
+ },
+ "fraction-train-past-one": {
+  "title": "Add a Wagon",
+  "play": "The child adds unit-fraction wagons to a train one at a time, watching the count climb past a whole, and stops when the train reaches the target such as 5/4.",
+  "key": "add unit pieces one by one past one whole"
+ },
+ "whole-as-fraction-sort": {
+  "title": "Less, One or More",
+  "play": "Fraction cards, including some like 4/4 and 3/1, drop in and the child sorts each into Less than 1, Exactly 1 or More than 1.",
+  "key": "sort fraction cards as less, equal or more than one"
+ },
+ "half-step-staircase": {
+  "title": "Program the Climber",
+  "play": "A robot stands on a staircase of half steps with a flag to reach, and the child sets the direction and the number of half steps so the robot lands on the flag.",
+  "key": "choose direction and number of half steps to target"
+ },
+ "quarter-step-line-hop": {
+  "title": "Catch the Wrong Hop",
+  "play": "A frog's landing spots along a line are listed in quarter steps with one wrong, and the child taps that spot and moves it to where it should be.",
+  "key": "find wrong stop in a quarter-step sequence"
+ },
+ "fold-and-match-halves": {
+  "title": "Fold for Twins",
+  "play": "A strip shaded one half is folded by the child into 4 or 6 equal parts, and the child reads the new name for the shaded amount, which stays the same size.",
+  "key": "fold strip into more parts, read same shading"
+ },
+ "fraction-wall-twins": {
+  "title": "Wall Twin Hunt",
+  "play": "On a wall of fraction bricks in stacked rows, the child taps a brick and then finds the brick in another row that is exactly the same length.",
+  "key": "find equal-length bricks across fraction wall rows"
+ },
+ "syllabus-g3-finds-equivalent-fractions-simplifies": {
+  "title": "Hundred Grid Columns",
+  "play": "The child shades whole columns on a 100-square to make tenths, then counts the small squares to see that the same amount is written as hundredths.",
+  "key": "shade columns on hundred grid, count hundredths"
+ },
+ "bigger-slice-battle": {
+  "title": "Plate Showdown",
+  "play": "Two plates hold slices of the same size, and the child counts the slices on each plate and taps the plate with more to win the round.",
+  "key": "compare same-denominator fractions by counting pieces"
+ },
+ "fraction-order-train": {
+  "title": "Line Up the Cars",
+  "play": "Train cars labelled with fractions that share a denominator sit out of order, and the child drags them into a line from smallest to biggest.",
+  "key": "order fractions with same denominator smallest to largest"
+ },
+ "syllabus-g3-compares-fractions-same-numerator-denominator": {
+  "title": "Fits in the Gap",
+  "play": "Two fractions have a gap between them, and the child picks the fraction card that fits in the gap from a choice of cards.",
+  "key": "choose a fraction that fits between two"
+ },
+ "justify-the-bigger": {
+  "title": "Because Card",
+  "play": "Two fractions with the same top number appear, and after choosing the bigger one the child picks the reason card that explains why.",
+  "key": "choose the rule explaining which fraction is bigger"
+ },
+ "which-pizza-more": {
+  "title": "Guess Then Stack",
+  "play": "Two same-size pizzas are cut into different numbers of slices, and the child first guesses which slice is bigger and then slides the slices on top of each other to check.",
+  "key": "predict the bigger piece, then overlay to check"
+ },
+ "syllabus-g3-counts-in-tenths": {
+  "title": "Pour the Tenths",
+  "play": "The child taps to pour one tenth at a time into a jar, reading the label 1/10, 2/10 and onward as the jar fills to a whole and a second jar begins.",
+  "key": "add tenths one by one, read running count"
+ },
+ "tenth-hop-line": {
+  "title": "Hops to the Mark",
+  "play": "A frog sits at 0 on a 0 to 1 line with a flag planted at a mark such as 7 tenths, and the child taps the frog's hop button the right number of times, one tenth per hop, to land exactly on the flag.",
+  "key": "count how many tenth hops reach a target mark"
+ },
+ "tenths-strip-count": {
+  "title": "Fill the Tenth Gaps",
+  "play": "A row of tenth tiles has some numbers missing, and the child types or drags in the missing fractions, including ones past 10/10.",
+  "key": "fill missing terms in a tenths counting sequence"
+ },
+ "fraction-strip-join": {
+  "title": "Snap the Strips",
+  "play": "The child drags a strip showing 2 sevenths to snap against one showing 3 sevenths and reads the joined strip's total, noticing the part size never changes.",
+  "key": "join two same-part strips, read the total"
+ },
+ "syllabus-g3-add-subtract-fractions-same-denominator": {
+  "title": "Mystery Top Number",
+  "play": "A bar picture shows a sum or difference of same-denominator fractions with one top number hidden, and the child works out and enters the missing number.",
+  "key": "find missing numerator in add or subtract sentence"
+ },
+ "take-away-slices": {
+  "title": "Slice Removal",
+  "play": "A strip of 5 sevenths is shown and the child drags away 2 sevenths, then reads what fraction of the strip is left.",
+  "key": "remove pieces from a strip, read what remains"
+ },
+ "fraction-of-a-set-shop": {
+  "title": "Crate Shop",
+  "play": "A shopper asks for a fraction of a stock of goods, so the child sets how many equal crates to split the stock into and then how many crates to hand over.",
+  "key": "split amount into equal groups, take some groups"
+ },
+ "share-in-four-groups": {
+  "title": "Guess the Share",
+  "play": "A pile of 20 acorns waits; the child types how many each of 4 squirrels will get, then the acorns deal out onto 4 plates to check, and the same is tried with 6 acorns in 3 plates and 12 in 4.",
+  "key": "guess one quarter share, deal to check"
+ },
+ "syllabus-g3-finds-quarter-and-three-quarters-of-20": {
+  "title": "Bakery Leftovers",
+  "play": "20 buns sit on a shelf in 4 equal trays and a story card says three quarters were sold; the child clears the sold trays and types how many buns are left.",
+  "key": "find what remains after removing three quarters"
+ },
+ "hundredths-grid-count": {
+  "title": "Stamp the Hundredths",
+  "play": "The child taps a hundred-square grid to stamp one small square at a time while a counter reads 1/100, 2/100 and so on, stopping exactly on the target fraction shown.",
+  "key": "stamp squares counting hundredths to a target"
+ },
+ "ten-hundredths-make-a-tenth": {
+  "title": "Rows of Ten",
+  "play": "Loose hundredth squares scatter over a board; the child drags them into complete rows of ten, each row locking into a tenth, then says how many tenths and leftover hundredths there are.",
+  "key": "group hundredths into tens to make tenths"
+ },
+ "fraction-hop-past-one": {
+  "title": "Zoom Lens Rocket",
+  "play": "A rocket flies along a 0 to 2 line that only shows whole-number ticks; the child drags a zoom lens to choose how many equal parts each whole splits into, then parks the rocket on a written fraction like 5/4.",
+  "key": "reveal equal-part ticks, place a fraction beyond one"
+ },
+ "fraction-line-lander": {
+  "title": "Find the Start",
+  "play": "A line shows only two pins, at 3/4 and 5/4, with the flags for 0, 1 and 2 missing; the child works out the spacing and drags each flag to its right place.",
+  "key": "work out the line's start from two marked fractions"
+ },
+ "fraction-wall-match": {
+  "title": "Cover the Brick",
+  "play": "A single half brick sits on a fraction wall; the child picks one smaller brick size, such as fourths or eighths, and lays copies end to end until the half is exactly covered, then counts how many it took.",
+  "key": "cover one brick with equal smaller bricks, count them"
+ },
+ "syllabus-g4-generates-equivalent-fractions-and-simplifies": {
+  "title": "Multiplier Gate",
+  "play": "A fraction like 3/4 walks through a gate where the child picks a multiplier and both the top and bottom grow by it; the child must pick the gate that turns the fraction into one with a target bottom number like 12.",
+  "key": "choose multiplier to reach a target denominator"
+ },
+ "fraction-order-line": {
+  "title": "Odd One Out of Line",
+  "play": "A row of fraction cards is hung in order on a washing line but one card has slipped into the wrong place; the child spots it, drags it to the right spot and checks with bars underneath.",
+  "key": "find and move the misplaced fraction in a row"
+ },
+ "pizza-pieces-add": {
+  "title": "Two Plates Full",
+  "play": "An empty pizza box needs to be exactly full, 8 eighths; the child looks at several plates of slices and chooses two plates whose slices together fill the box with no gaps or extras.",
+  "key": "pick two same-denominator parts totalling a target"
+ },
+ "syllabus-g4-adds-subtracts-related-denominator-fractions": {
+  "title": "Balance the Sixths",
+  "play": "A balance scale holds 2/3 plus an empty slot on one side and 5/6 on the other; the child picks and drops in the missing fraction piece until the scale levels.",
+  "key": "find missing fraction in unlike-denominator sum"
+ },
+ "fraction-take-away": {
+  "title": "Gap Finder",
+  "play": "Two bars of tenths or eighths sit one above the other with different amounts shaded; the child slides a gap marker between their ends and reads how much longer the larger one is.",
+  "key": "find gap between two same-denominator fractions"
+ },
+ "share-the-stickers-fractions": {
+  "title": "Sticker Order Maker",
+  "play": "A friend needs exactly 15 of the 20 stickers; the child chooses which fraction card to give, watches the stickers move to check, and tries again until the amount matches the order.",
+  "key": "choose a fraction of 20 to hit a target"
+ },
+ "build-the-fraction": {
+  "title": "Piece Machine",
+  "play": "A machine has two dials, one for the size of each piece and one for how many pieces; the child sets both to make a bar showing a target fraction such as 5/6.",
+  "key": "set piece size and count to make a fraction"
+ },
+ "parts-of-one-over-b": {
+  "title": "Chain Links",
+  "play": "Chains of unit-fraction links like 1/6 + 1/6 + 1/6 hang loose; the child clips each chain onto the fraction card it makes, such as 3/6.",
+  "key": "link repeated unit-fraction sum to its fraction"
+ },
+ "whole-wall-slices": {
+  "title": "Slice the Whole",
+  "play": "A single whole brick sits on the wall; the child chooses how many equal slices to cut it into, then sees that all the slices together still equal one whole and types the fraction, such as 4/4.",
+  "key": "cut one whole into parts, all parts make one"
+ },
+ "factor-peel-simplifier": {
+  "title": "Peel It Down",
+  "play": "A fraction like 12/18 sits in a bubble with factor buttons; the child picks a common factor to divide both numbers by, peeling the fraction smaller, and repeats until no button works.",
+  "key": "divide both numbers by a common factor, repeat"
+ },
+ "syllabus-g5-simplifies-fractions-lowest-terms": {
+  "title": "Bundle Up",
+  "play": "A bar of 18 small parts has 12 shaded; the child draws boxes around equal bundles of parts so the bar becomes fewer, bigger parts, and reads the new fraction.",
+  "key": "bundle parts into equal groups to simplify"
+ },
+ "fraction-duel-cards": {
+  "title": "Just Over Half",
+  "play": "A card shows a bottom number such as 7 with a blank top; the child picks the smallest top number that makes a fraction just over one half, and a half-marker bar shows if it passes.",
+  "key": "choose numerator to land just over one half"
+ },
+ "common-denominator-lineup": {
+  "title": "Rename in Twelfths",
+  "play": "Three fractions step into a converter that renames each in twelfths; the child then queues them in order from smallest to largest.",
+  "key": "rewrite fractions as twelfths, then order them"
+ },
+ "syllabus-g4-compares-orders-fractions-different-denominators": {
+  "title": "Slot It In",
+  "play": "A ladder already holds fractions in order with different bottom numbers; the child drags a new fraction card to the rung where it belongs, using a rename tool if needed.",
+  "key": "insert a fraction into an ordered row, unlike denominators"
+ },
+ "mixed-number-stack": {
+  "title": "Tower Builder",
+  "play": "Loose quarter blocks, say 11 of them, pile up; the child stacks them into full towers of four and writes the towers and leftover blocks as a mixed number.",
+  "key": "stack loose parts into wholes, write mixed number"
+ },
+ "syllabus-g4-converts-improper-fractions-mixed-numbers": {
+  "title": "Unpack the Crates",
+  "play": "A crate labelled 3½ holds whole bars and a half bar; the child taps each whole to break it into halves, counts all the halves, and writes the improper fraction.",
+  "key": "break wholes into parts to write improper fraction"
+ },
+ "fraction-strip-add": {
+  "title": "Regroup and Read",
+  "play": "The child adds two strips of eighths together and each time eight eighths gather they snap into a whole token; the child then types the answer as whole plus part.",
+  "key": "add fractions, regroup full sets into whole plus part"
+ },
+ "wholes-and-parts-puzzle": {
+  "title": "Complete the Whole",
+  "play": "A whole bar has 3/8 already filled; the child picks the part tile that fills the rest exactly, so the gap and the tile show 1 minus 3/8.",
+  "key": "find the part that completes one whole"
+ },
+ "denominator-match-builder": {
+  "title": "Cut and Add",
+  "play": "A bar of thirds and a bar of sixths sit side by side; the child uses a cutter to slice each third in half so both bars have sixths, then joins them and reads the total.",
+  "key": "cut parts smaller to rename, then add"
+ },
+ "mixed-number-borrow": {
+  "title": "Unlock a Whole",
+  "play": "A mixed number 3½ shows as bars with a subtraction of 1¾ pending; when there are not enough parts, the child unlocks a whole bar into quarters and then removes the amount to find what is left.",
+  "key": "break a whole into parts to subtract mixed numbers"
+ },
+ "recipe-mixed-totals": {
+  "title": "Measuring Jug",
+  "play": "Two recipe cards list mixed amounts of milk; the child pours cups and part-cups into a marked jug and reads the level to give the total.",
+  "key": "add mixed amounts in a jug, read total"
+ },
+ "fraction-split-puzzle": {
+  "title": "Tile the Bar",
+  "play": "A bar showing 3/8 needs covering exactly with tiles of mixed sizes like 1/4 and 1/8; the child fits them with no gap or overlap and finds a different way to cover it each round.",
+  "key": "cover a fraction bar exactly with mixed-size tiles"
+ },
+ "syllabus-g4-decomposes-fraction-into-sum": {
+  "title": "Split Line",
+  "play": "A bar showing 3/8 has a cutting line the child slides along it to split it into two shaded parts, then writes the sum sentence that the split shows.",
+  "key": "split a fraction bar in two, write the sum"
+ },
+ "fraction-groups-builder": {
+  "title": "Basket Tank",
+  "play": "Baskets each hold 2/5 of a jar; the child pours three of them one after another into a tank marked in fifths and reads the total, even when it overflows past one whole.",
+  "key": "pour equal fraction amounts repeatedly, read total"
+ },
+ "syllabus-g4-multiplies-fraction-by-whole-number": {
+  "title": "How Many Times?",
+  "play": "A machine multiplies any fraction fed in by a hidden whole number; given the input 2/5 and the output 6/5, the child sets the dial to how many times it must have run.",
+  "key": "work back to the whole-number multiplier from product"
+ },
+ "syllabus-g4-finds-fraction-of-quantity": {
+  "title": "Bar Model Shop",
+  "play": "A shop story says 3/5 of 40 apples are red; the child cuts a bar for 40 into five equal parts, labels each part with its amount, shades three, and reads the total.",
+  "key": "split a total bar into parts, shade the fraction"
+ },
+ "common-denominator-matcher": {
+  "title": "Beat Together",
+  "play": "Two metronomes tick every 3 beats and every 4 beats; the child taps when they land together to find the shared beat, then renames 2/3 and 3/4 using that number.",
+  "key": "find first number both denominators count to together"
+ },
+ "fraction-wall-find-the-match": {
+  "title": "Grid Cutter",
+  "play": "Two bars showing 2/3 and 3/4 lie on the table; the child tries cutting grids of different sizes over both bars until one grid fits both, then reads each fraction in the new parts.",
+  "key": "overlay one cutting grid on two bars to rename both"
+ },
+ "fraction-sum-race": {
+  "title": "Step Order Race",
+  "play": "A race track has stages for rename, add and tidy up; the child drags the stage tokens into the right order to carry a sum like 2/3 + 3/4 across the finish line.",
+  "key": "order the steps for adding unlike fractions"
+ },
+ "syllabus-g5-adds-subtracts-fractions-different-denominators": {
+  "title": "Guess the Sum",
+  "play": "Before working out 5/6 − 1/4, the child drops an estimate pin on a number line, then builds the answer on shared-cut bars and sees how close the pin was.",
+  "key": "estimate sum on a line, then compute and compare"
+ },
+ "mixed-number-error-hunt": {
+  "title": "Regroup Rescue",
+  "play": "A mixed-number subtraction is worked out in several lines and one of them forgets to regroup; the child taps the faulty line and fixes it so the answer comes out right.",
+  "key": "find the faulty regrouping line in mixed subtraction"
+ },
+ "fraction-number-line-sorter": {
+  "title": "Between Which Wholes",
+  "play": "Fractions like 7/4, 1½ and 2⅙ drop from the sky and the child fires each into the lane marked with the two whole numbers it lies between.",
+  "key": "bin fractions by the two wholes they lie between"
+ },
+ "syllabus-g5-compares-orders-fractions-mixed-numbers": {
+  "title": "Biggest Bracket",
+  "play": "Eight fractions and mixed numbers sit in a knockout bracket; in each match the child picks the larger of the pair and the winners move up until the biggest is crowned.",
+  "key": "pick larger of each pair to crown biggest"
+ },
+ "share-pizzas-fairly": {
+  "title": "Pizza Party Share",
+  "play": "Several whole pizzas and a table of guests appear; the child cuts the pizzas and drags slices onto plates until everyone has the same, then names the share as a fraction or mixed number.",
+  "key": "share wholes equally among people, name each share"
+ },
+ "syllabus-g5-interprets-fraction-as-division": {
+  "title": "Story Setter",
+  "play": "A target share like 7/3 is shown; the child sets how many pizzas and how many friends so each friend's equal share matches that fraction, and the sharing plays out to check.",
+  "key": "set items and sharers so each share equals fraction"
+ },
+ "fraction-of-a-crowd": {
+  "title": "Quickest Route",
+  "play": "A problem like 3/5 of 20 offers two routes, divide first or multiply first; the child chooses a route, watches the numbers it makes, and tries to pick the easiest one each round.",
+  "key": "choose easiest order to multiply fraction by whole"
+ },
+ "times-whole-bar": {
+  "title": "Guess the Bars",
+  "play": "For 4 × 2/3, the child first drops a pin between two whole numbers on a line for the answer, then stacks four bars of 2/3 to check where the total really lands.",
+  "key": "estimate product between two wholes, then check with bars"
+ },
+ "area-model-fraction-grid": {
+  "title": "Overlap Grid",
+  "play": "On a square grid the child shades 3/4 in downward bands, then shades 2/3 across those bands in a second colour, and reads the overlap as a fraction of the whole square.",
+  "key": "shade one fraction across, another down, read overlap"
+ },
+ "smaller-or-bigger-product-sorter": {
+  "title": "Shrink or Grow Bins",
+  "play": "Drag each multiplication card, like ⅔ × ¾ or 5 × ⅔, into a 'smaller than both numbers' bin or a 'bigger than one number' bin, then shade a grid on one card to check the sort.",
+  "key": "sort products by size versus factors"
+ },
+ "syllabus-g5-multiplies-fraction-by-whole-or-fraction": {
+  "title": "Mystery Side",
+  "play": "A grid shows ¾ down the side and a shaded overlap worth ½ of the sheet; the child slides the across edge until the overlap fits and writes the hidden fraction.",
+  "key": "find missing fraction factor from overlap"
+ },
+ "share-a-slice-fairly": {
+  "title": "Slice the Slice",
+  "play": "The child cuts one ⅓ pizza slice into equal shares for friends, then lays a piece back on the whole pizza to see what fraction of the pizza each friend gets.",
+  "key": "split a unit fraction into equal shares"
+ },
+ "syllabus-g5-divides-unit-fractions-and-wholes": {
+  "title": "Slicer Machine",
+  "play": "The child sets how many cuts the machine makes per whole, feeds in 4 pizzas, and counts the pieces that come out the other end.",
+  "key": "cut several wholes into unit pieces, count"
+ },
+ "fraction-strip-division": {
+  "title": "Strip Fit",
+  "play": "The child taps to lay copies of a small strip like ¼ or ⅔ under a longer strip and counts how many copies fit, with a leftover gap if any.",
+  "key": "lay divisor strips along dividend, count fits"
+ },
+ "how-many-fit-tracks": {
+  "title": "Right-Size Carriages",
+  "play": "A track of length ¾ must be filled by exactly 3 carriages, and the child picks the carriage length from a tray that fits with no gap or overlap.",
+  "key": "find divisor fraction from length and count"
+ },
+ "find-the-whole-bar-puzzle": {
+  "title": "Stretch the Bar",
+  "play": "A bar shows 3 filled parts out of 5 worth 30 coins, so the child shares 30 across the 3 parts to find one part, then adds the missing parts to complete the bar and reads the whole.",
+  "key": "find one part's value, extend to whole"
+ },
+ "part-to-whole-restorer": {
+  "title": "Tune the Total",
+  "play": "The child slides a total up and down while a live meter shows ⅗ of it, and stops when the meter reads the given 30.",
+  "key": "tune a guessed whole until part matches"
+ },
+ "lowest-terms-fraction-wall": {
+  "title": "Fewest Bricks",
+  "play": "A wall has rows cut into more and more bricks, and the child slides a marker to the row with the fewest bricks whose edge still lines up exactly with the shown fraction like 12/18.",
+  "key": "find coarsest wall row matching fraction"
+ },
+ "fraction-balance-signs": {
+  "title": "Level the Scale",
+  "play": "A scale tips under weights (positive fractions) and helium balloons (negative fractions) already on it, and the child picks a signed fraction card to add so the pointer sits level at zero.",
+  "key": "pick signed fraction that cancels a sum"
+ },
+ "signed-fraction-walk": {
+  "title": "Zero Crosser Walk",
+  "play": "A hiker starts at a signed fraction on the number line, the child plays a few cards like +¼ or −1½ to walk them step by step, and marks where they finally land.",
+  "key": "apply signed fraction moves, mark landing"
+ },
+ "how-many-quarters": {
+  "title": "Sign and Size Dials",
+  "play": "A division like −½ ÷ ¼ appears with a picture of owed coins, and the child turns a sign dial and a size dial to set the quotient, then checks it by sharing the coins out.",
+  "key": "set sign and size of signed quotient"
+ },
+ "sign-fraction-slip-hunt": {
+  "title": "Stamp the Slips",
+  "play": "A shelf of solved signed products and quotients is shown, and the child stamps the ones with a wrong sign or size and drags in the corrected answer.",
+  "key": "stamp wrong signed products, correct them"
+ },
+ "signed-decimal-mixer": {
+  "title": "Decimal Mixer",
+  "play": "The child turns a shift knob that multiplies both decimals by 10 until they become whole numbers, solves the simple version, then sets the sign of the answer.",
+  "key": "scale decimals to wholes, then set sign"
+ },
+ "fraction-of-fraction-folds": {
+  "title": "Fold the Shaded Part",
+  "play": "A paper strip shows ⅖ shaded, and the child folds just the shaded part into equal pieces, keeps some, unfolds the whole strip and names the kept part as a fraction of the whole.",
+  "key": "fold shaded part, keep some, name fraction of whole"
+ },
+ "complex-match": {
+  "title": "Stack Link-Up",
+  "play": "The child draws links joining each stacked fraction card to its division sentence and to its simplified value, such as (½)/(¾), ½ ÷ ¾ and ⅔.",
+  "key": "link stacked fraction to division and value"
+ },
+ "stacked-fraction-solver": {
+  "title": "Clear the Stack",
+  "play": "A fraction sits over a fraction, and the child picks a multiplier from a tray to apply to the top and bottom until the inner fractions vanish, then reads the simple fraction.",
+  "key": "choose multiplier that clears inner fractions"
+ },
+ "rate-per-one-cards": {
+  "title": "Scale to One",
+  "play": "A card shows ½ mile in ¼ hour, and the child scales both amounts together with a multiplier button until the time reaches exactly one hour, then reads the distance.",
+  "key": "scale two quantities until per one unit"
+ },
+ "slow-snail-rates": {
+  "title": "Snail Derby",
+  "play": "Two snails each crawl a fractional distance in a fractional time, and the child works out each rate and drags the snails into finishing order from fastest to slowest.",
+  "key": "rank two rates to find faster"
+ },
+ "cross-multiply-duel": {
+  "title": "Cross Duel",
+  "play": "Two fractions face off like 5/7 and 8/11, the child multiplies along the two diagonals, places the products on a scale and crowns the fraction whose product is larger.",
+  "key": "cross-multiply two fractions, pick larger"
+ },
+ "cross-why-explorer": {
+  "title": "Why Cross Works",
+  "play": "The child rewrites both fractions over the shared denominator 7 × 11 with a slider, then sees that the new numerators are exactly the two cross products.",
+  "key": "rewrite both over product denominator, compare numerators"
+ },
+ "recurring-detective": {
+  "title": "Remainder Detective",
+  "play": "The child steps through the long division 1 ÷ 7 one digit at a time, writing each remainder in a log, and shouts 'caught it' when a remainder repeats to mark the cycle.",
+  "key": "divide stepwise, spot repeating remainder"
+ },
+ "terminate-or-repeat-sort": {
+  "title": "Stop or Loop Sort",
+  "play": "The child breaks each fraction's denominator into prime tiles and sorts the fraction into a 'stops' bin or a 'loops forever' bin depending on which primes appear.",
+  "key": "sort fractions by denominator prime factors"
+ },
+ "five-faces-of-a-fraction": {
+  "title": "Five Faces",
+  "play": "A five-sided cube shows ⅔ on one face, and the child builds each other face from a tray: shaded whole, number-line point, 2 ÷ 3 sentence, 2 : 3 ratio and 'two thirds of 12'.",
+  "key": "build one fraction in five forms"
+ },
+ "is-point-nine-nine-one": {
+  "title": "Three Thirds Prove It",
+  "play": "The child stacks three strips of 0.333… and adds them digit by digit to get 0.999…, then compares with ⅓ + ⅓ + ⅓ to decide whether any gap to 1 remains.",
+  "key": "add three recurring thirds digit by digit"
+ },
+ "fair-halves-sort": {
+  "title": "Fair or Left Over?",
+  "play": "Baskets of toys roll in, and the child pairs the toys off into two lines, then drags each basket to the 'Fair halves' bin or the 'One left over' bin.",
+  "key": "sort small sets by whether two equal groups work"
+ },
+ "equal-or-not-split": {
+  "title": "Odd Slice Out",
+  "play": "Four identical cakes are cut in different-looking ways, each with one slice lit up under the same name like 1/6, and the child taps the cake whose lit slice does not really match that name.",
+  "key": "spot the shaded piece not matching the named unit fraction"
+ },
+ "colour-the-fraction": {
+  "title": "Fix the Fraction Ticket",
+  "play": "Each bakery ticket shows a fraction like 3/4 beside a picture that does not match it, and the child tweaks the top number, the bottom number or the shaded pieces until ticket and picture agree.",
+  "key": "repair mismatch between fraction label and shaded picture"
+ },
+ "tenths-to-hundredths-zoom": {
+  "title": "Tenths Shadow Lines",
+  "play": "Two number lines are stacked, one cut in tenths and one in hundredths, and the child slides a marker to a tenth and reads the hundredths tick that its shadow lands on.",
+  "key": "slide marker on linked tenths and hundredths lines"
+ },
+ "bigger-slice-duel": {
+  "title": "Keep It Bigger",
+  "play": "A balance holds a fixed fraction on one side and a fraction with one missing number on the other, and the child slides the missing number to mark every value that keeps the heavier side heavier.",
+  "key": "find all missing numbers keeping the comparison true"
+ },
+ "over-the-whole-wall": {
+  "title": "Lap Runners",
+  "play": "A round track is split into equal sections, and the child moves a runner along the first fraction run and then the second, watches the lap flag pop up when the start line is passed, and reads where the runner ends.",
+  "key": "chain two fraction moves round a loop, read total"
+ },
+ "whole-as-fraction-match": {
+  "title": "Catch the Whole",
+  "play": "Fraction cards fall from the sky and the child slides a basket under a chosen whole number, catching only the cards that name the same point and letting the others drop.",
+  "key": "catch fraction cards that equal a target whole"
+ },
+ "half-or-more-sort": {
+  "title": "Half Machine",
+  "play": "The child feeds a fraction card into a machine that doubles the top number and lines it up against the bottom number, then flags the card as under, exactly or over a half.",
+  "key": "double numerator, compare to denominator to judge half"
+ },
+ "simplify-with-common-factors": {
+  "title": "Shrink Machine",
+  "play": "A fraction like 12/18 sits in a shrinking machine with a set of factor keys, and the child presses a key that divides both top and bottom, watches the pieces merge, and keeps pressing until the fraction cannot shrink any more.",
+  "key": "divide top and bottom by a shared factor until the fraction is simplest"
+ },
+ "overlap-grid-fractions": {
+  "title": "Zoom Slice Line",
+  "play": "The child zooms in on the stretch of a 0 to 1 line that is the first fraction, cuts that stretch into equal hops, steps along the chosen number of hops, and zooms back out to read where they landed.",
+  "key": "zoom into segment, split equally, read position on whole line"
+ }
+}

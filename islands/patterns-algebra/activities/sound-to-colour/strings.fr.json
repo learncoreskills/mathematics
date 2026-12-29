@@ -1,0 +1,21 @@
+{
+  "label": "Du son à la couleur",
+  "ui.title.alg.lantern": "Le concert de lanternes",
+  "q.lantern": "Regarde la clé. Joue le bon son pour chaque lanterne.",
+  "q.lanternBack": "Regarde la clé. Choisis la bonne couleur de lanterne pour chaque son.",
+  "lantern.lane.colour": "Les lanternes",
+  "lantern.lane.sound": "Les sons",
+  "lantern.key": "La clé",
+  "lantern.means": "va avec",
+  "lantern.pads": "Tes pads",
+  "lantern.spot": "vide",
+  "lantern.listen": "Jouer la rangée",
+  "reason.swapped": "Chacun a le mauvais partenaire. Cherche-le dans la clé et prends celui à côté.",
+  "reason.one-sound": "Toutes les places ont le même partenaire. Des éléments différents ont des partenaires différents dans la clé.",
+  "reason.key-order": "Tu as suivi la clé. Suis plutôt la rangée et cherche chaque élément dans la clé.",
+  "reason.one-slip": "Presque ! Un seul est faux. Vérifie chacun avec la clé.",
+  "hint.1": "Commence par le premier. Cherche-le dans la clé. Quel est son partenaire ?",
+  "hint.2": "Un à la fois. Cherche-le dans la clé, puis touche son partenaire.",
+  "hint.3": "Le même élément a toujours le même partenaire. Un autre élément a un autre partenaire.",
+  "description": "Regarde les sons et place une tuile rouge ou bleue sous chacun."
+}

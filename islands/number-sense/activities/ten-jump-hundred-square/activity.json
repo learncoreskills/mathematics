@@ -1,0 +1,15 @@
+{
+  "id": "ten-jump-hundred-square",
+  "version": "1.0.0",
+  "interfaceVersion": 1,
+  "format": "choice",
+  "grade": "G1",
+  "competencyIds": [
+    "math.number-sense.counts-in-steps-of-2-3-5-10"
+  ],
+  "tiers": [
+    1,
+    2
+  ],
+  "icon": "🔟"
+}

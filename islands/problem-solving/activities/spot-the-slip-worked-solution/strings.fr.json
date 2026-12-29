@@ -1,0 +1,4 @@
+{
+  "label": "Repère l'erreur",
+  "description": "Vérifie une solution rédigée ligne par ligne et trouve l'étape où elle se trompe."
+}

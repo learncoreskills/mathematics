@@ -1,0 +1,17 @@
+{
+  "label": "Compte à rebours",
+  "ui.title.ns.frogback": "La grenouille compte à rebours",
+  "q.frogback.zero": "La grenouille est sur le {n}. Compte à rebours jusqu'à 0. Touche les nénuphars.",
+  "q.frogback.flag": "La grenouille est sur le {n}. Touche les nénuphars en comptant à rebours. Arrête-toi à {m}.",
+  "frog.pond": "Mare aux nénuphars",
+  "frog.pad": "Nénuphar",
+  "frog.hop": "La grenouille est sur le",
+  "hint.1": "À rebours, chaque nombre vaut 1 de moins. Quel nombre vient juste avant celui de la grenouille ?",
+  "hint.2": "Compte tout bas jusqu'au nombre de la grenouille. Quel nombre as-tu dit juste avant ?",
+  "hint.3": "Pars du nombre de la grenouille. Enlève 1 à chaque bond. Finis sur le nombre du drapeau.",
+  "reason.forward": "Ce nénuphar porte un nombre plus grand. À rebours, les nombres deviennent plus petits.",
+  "reason.skip": "Saute au nombre juste avant, seulement 1 de moins. Un nombre a été oublié.",
+  "reason.short": "Continue de sauter. Il reste des nombres à dire avant le nombre du drapeau.",
+  "reason.past": "Le nombre du drapeau est le dernier bond. La grenouille se repose là.",
+  "description": "Compte à l'envers comme un décollage de fusée et choisis le nombre suivant."
+}

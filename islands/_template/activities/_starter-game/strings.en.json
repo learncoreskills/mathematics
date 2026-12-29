@@ -1,0 +1,14 @@
+{
+  "label": "New game",
+  "intro": "Tap the right answer.",
+  "start": "Start",
+  "question": "Question {n} of {total}",
+  "yes": "Yes, {answer}!",
+  "again": "Try again.",
+  "reveal": "It is {answer}.",
+  "next": "Next",
+  "done": "Well done!",
+  "score": "{correct} out of {total} on the first try",
+  "replay": "Play again",
+  "paused": "Paused"
+}

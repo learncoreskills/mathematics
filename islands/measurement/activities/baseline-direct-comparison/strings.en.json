@@ -1,0 +1,18 @@
+{
+  "label": "Direct Comparison",
+  "prompt.length": "Which one is longer?",
+  "prompt.weight": "Which one is heavier?",
+  "prompt.capacity": "Which one holds more?",
+  "length.0": "🐛 the worm",
+  "length.1": "🐍 the snake",
+  "length.2": "✏️ the pencil",
+  "length.3": "🪱 the rope",
+  "weight.0": "🪶 the feather",
+  "weight.1": "📚 the book",
+  "weight.2": "🐘 the elephant",
+  "weight.3": "🪨 the rock",
+  "capacity.0": "☕ the cup",
+  "capacity.1": "🪣 the bucket",
+  "capacity.2": "🧴 the bottle",
+  "capacity.3": "🛁 the bathtub"
+}

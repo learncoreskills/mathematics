@@ -1,0 +1,29 @@
+{
+  "id": "chronia-station-clock-g2",
+  "version": "0.1.0",
+  "interfaceVersion": 1,
+  "format": "game",
+  "grade": "G2",
+  "competencyIds": [
+    "math.time.five-minutes-quarter-hour"
+  ],
+  "tiers": [
+    1,
+    2,
+    3
+  ],
+  "icon": "🚂",
+  "defaults": {
+    "questionCount": 20
+  },
+  "estimatedMinutes": 6,
+  "game": {
+    "protocol": 1,
+    "world": "chronia",
+    "variant": "noon",
+    "languages": [
+      "en",
+      "fr"
+    ]
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "label": "Nouveau jeu",
+  "intro": "Touche la bonne réponse.",
+  "start": "Commencer",
+  "question": "Question {n} sur {total}",
+  "yes": "Oui, {answer} !",
+  "again": "Essaie encore.",
+  "reveal": "C'est {answer}.",
+  "next": "Suite",
+  "done": "Bravo !",
+  "score": "{correct} sur {total} du premier coup",
+  "replay": "Rejouer",
+  "paused": "En pause"
+}

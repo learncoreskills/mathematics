@@ -1,0 +1,4 @@
+{
+  "label": "Outlier Trap",
+  "description": "Add one extreme value to a data set and see how far the mean moves."
+}

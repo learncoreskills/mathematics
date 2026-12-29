@@ -1,0 +1,23 @@
+{
+  "label": "Ten jump hundred square",
+  "b0.prompt": "Compte de 2 en 2 : 14, 16, 18, ? Qu'est-ce qui vient ensuite ?",
+  "b0.o0": "20",
+  "b0.o1": "19",
+  "b0.o2": "21",
+  "b0.o3": "24",
+  "b1.prompt": "Compte de 10 en 10 : 30, 40, 50, ? Qu'est-ce qui vient ensuite ?",
+  "b1.o0": "60",
+  "b1.o1": "51",
+  "b1.o2": "55",
+  "b1.o3": "70",
+  "b2.prompt": "Compte de 2 en 2 à rebours : 20, 18, 16, ? Qu'est-ce qui vient ensuite ?",
+  "b2.o0": "14",
+  "b2.o1": "15",
+  "b2.o2": "13",
+  "b2.o3": "12",
+  "b3.prompt": "En partant de 43, compte de 10 en 10 : 43, 53, 63, ? Qu'est-ce qui vient ensuite ?",
+  "b3.o0": "73",
+  "b3.o1": "64",
+  "b3.o2": "72",
+  "b3.o3": "83"
+}

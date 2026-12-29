@@ -1,0 +1,23 @@
+{
+  "label": "Le train des motifs",
+  "ui.title.alg.depot": "Le train du dépôt",
+  "q.depotTrain": "Trouve la partie qui se répète. Touche le wagon où elle se termine la première fois. Puis remplis les places vides. Les wagons attachés restent ensemble.",
+  "dp.track": "Le train",
+  "dp.engine": "Locomotive",
+  "dp.car": "Wagon du train",
+  "dp.spot": "Place vide",
+  "dp.depot": "Dépôt",
+  "dp.left": "Il en reste :",
+  "hint.1": "Dis les wagons à voix haute en partant de la locomotive. Écoute où ça recommence.",
+  "hint.2": "Touche le wagon où la partie qui se répète se termine la première fois. Redis cette partie tout le long de la voie.",
+  "hint.3": "Montre une place vide à la fois et dis quel wagon va là. Cherche ensuite les wagons du dépôt qui conviennent.",
+  "reason.restart": "Regarde où le train s'arrête. Continue après ce dernier wagon, même au milieu d'une partie.",
+  "reason.backwards": "Lis de la locomotive jusqu'au bout. Garde les wagons dans cet ordre.",
+  "reason.doubles": "Certaines couleurs viennent plusieurs fois de suite. Compte chaque wagon.",
+  "reason.last-car": "Le motif reprend tous ses wagons. Dis la partie en entier à voix haute.",
+  "reason.one-car": "Un wagon a pris la place d'un autre. Dis les wagons depuis la locomotive en les montrant un par un.",
+  "reason.part-short": "La partie contient tous les wagons avant que tout recommence. Cherche où elle reprend.",
+  "reason.part-double": "Tu as pris la partie qui se répète plus d'une fois. Touche où elle se termine la première fois.",
+  "reason.part-long": "Cherche où les premiers wagons reviennent. La partie se termine juste avant eux.",
+  "description": "Ajoute des wagons pour continuer un motif qui se répète."
+}

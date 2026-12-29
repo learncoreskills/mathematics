@@ -1,0 +1,16 @@
+{
+  "id": "hide-the-counters",
+  "version": "3.0.0",
+  "interfaceVersion": 1,
+  "format": "choice",
+  "grade": "K",
+  "competencyIds": [
+    "math.number-sense.preschool-ten-frame"
+  ],
+  "tiers": [
+    1,
+    2,
+    3
+  ],
+  "icon": "🧱"
+}

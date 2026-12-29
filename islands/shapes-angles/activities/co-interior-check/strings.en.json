@@ -1,0 +1,4 @@
+{
+  "label": "Co-interior Check",
+  "description": "Predict the co-interior partner of each angle, then match it to its measure."
+}

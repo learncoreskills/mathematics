@@ -1,0 +1,16 @@
+{
+  "id": "pattern-train-builder",
+  "version": "3.0.0",
+  "interfaceVersion": 1,
+  "format": "choice",
+  "grade": "G1",
+  "competencyIds": [
+    "math.mathematical-reasoning.continues-repeating-pattern"
+  ],
+  "tiers": [
+    1,
+    2,
+    3
+  ],
+  "icon": "🚂"
+}

@@ -1,0 +1,217 @@
+{
+ "sure-maybe-never-sort": {
+  "title": "Three Chests",
+  "play": "Picture cards of everyday events (the sun rises, a pig flies, it rains tomorrow) slide in and the child drags each into the 'will happen', 'might happen' or 'can't happen' chest.",
+  "key": "sort events into sure, maybe, never"
+ },
+ "syllabus-g1-certain-possible-impossible": {
+  "title": "Spot the Wrong Sign",
+  "play": "A sleepy signpost painter has labelled a row of event pictures 'will', 'might' or 'can't', and the child taps the sign he got wrong and swaps in the right one.",
+  "key": "find mislabelled event among certain-possible-impossible labels"
+ },
+ "syllabus-g2-describes-events-certain-likely-unlikely-impossible": {
+  "title": "Fill the Wizard's Bag",
+  "play": "A wizard's card says things like 'pulling a star is certain' or 'pulling a moon is unlikely', and the child drops counters into an empty bag until the card is true.",
+  "key": "fill a bag to make event certain or likely"
+ },
+ "bag-of-colours-guess": {
+  "title": "Peek and Pull",
+  "play": "The child peeks at a few counters spilling from a bag, picks 'sure', 'maybe' or 'never' for pulling red, then pulls one counter out to see if the guess was right.",
+  "key": "predict one draw's chance word then test"
+ },
+ "bag-of-same-colour": {
+  "title": "Which Bag Grants the Wish",
+  "play": "A page wishes to pull a certain colour, and the child looks inside several open bags and picks the one where the wish is certain (or the one where it is impossible).",
+  "key": "choose bag where a draw is certain"
+ },
+ "certain-or-impossible-sort": {
+  "title": "Certain Odd One",
+  "play": "Three event cards appear and two are certain, so the child taps the one that is impossible (or the other way round) before the castle gate closes.",
+  "key": "spot the odd one among certain events"
+ },
+ "chance-word-line": {
+  "title": "Chance Word Bridge",
+  "play": "Four planks labelled impossible, unlikely, likely and certain span a bridge, and the child drags event cards onto the plank that fits each one.",
+  "key": "place events along a chance-word line"
+ },
+ "likely-bag-guess": {
+  "title": "Whose Bag Was It?",
+  "play": "A string of ten pulled counters is shown, mostly red, and the child picks which of two bags they came from and says whether red was likely or unlikely.",
+  "key": "infer bag contents from drawn results"
+ },
+ "all-the-outcomes-list": {
+  "title": "Fill the Faces",
+  "play": "A coin or die sits next to an empty list with slots, and the child drags every face it can show into the slots.",
+  "key": "build a list of every die face"
+ },
+ "coin-and-dice-outcomes": {
+  "title": "Impossible Intruder",
+  "play": "A scribe robot has listed the outcomes of a coin or die with one that could never happen mixed in, and the child taps the intruder and removes it.",
+  "key": "spot impossible outcome in a listed set"
+ },
+ "spinner-outcomes-match": {
+  "title": "Spinner Pairs",
+  "play": "Several spinners and several outcome lists sit face down in a memory board, and the child flips cards to pair each spinner with its list of possible results.",
+  "key": "match each spinner to its outcome list"
+ },
+ "outcome-lister": {
+  "title": "Coin Pair Parade",
+  "play": "Two coins are tossed together, and the child drags coin pairs into a parade line to build every outcome (HH, HT, TH, TT) without repeats.",
+  "key": "build every outcome of two coins without repeats"
+ },
+ "syllabus-g4-lists-outcomes-and-judges-equally-likely": {
+  "title": "Prize Machine",
+  "play": "A prize machine has chutes of different widths, and the child taps every prize it could drop to make a list, then flips a switch for 'equal chance' or 'not equal'.",
+  "key": "list a machine's outcomes then judge equal chance"
+ },
+ "spinner-lab": {
+  "title": "Snail Race Bets",
+  "play": "Each colour on a spinner is a racing snail, and the child bets on the colour they think is more likely to win, then spins to move the snails.",
+  "key": "choose the more likely colour then test by spinning"
+ },
+ "syllabus-g3-compares-likelihood-of-outcomes": {
+  "title": "Two Wheels One Prize",
+  "play": "Two spinners with different red and blue parts are shown, and the child taps the wheel where winning red is more likely.",
+  "key": "compare two spinners for more likely colour"
+ },
+ "fair-or-rigged-dice": {
+  "title": "Normal Luck or Cheat",
+  "play": "A pile of tally charts from 30 rolls each arrives, and the child sorts them into 'just luck' and 'suspicious' piles.",
+  "key": "sort uneven tallies into luck or suspicious"
+ },
+ "tally-then-compare": {
+  "title": "Forecast Then Roll",
+  "play": "The child first sets bar heights for how many of each face they expect in 30 rolls, then rolls the die 30 times and sees the real bars next to their forecast.",
+  "key": "predict tally of 30 rolls then compare"
+ },
+ "fair-or-not-sort": {
+  "title": "Slice Stacker",
+  "play": "The child lifts slices off a spinner and lays them on top of each other to see whether they match in size, then marks the spinner equal chance or not.",
+  "key": "overlay slices to test equal chance"
+ },
+ "spinner-fairness-lab": {
+  "title": "Why Unfair?",
+  "play": "An unfair spinner is shown with its results, and the child picks the reason card that explains why one colour wins more often.",
+  "key": "choose the reason a spinner is unfair"
+ },
+ "build-an-unfair-game": {
+  "title": "Twice as Lucky",
+  "play": "The child drags the dividers of a round spinner to resize the slices until the red player wins about twice as often as the blue player.",
+  "key": "resize slices so one colour wins twice as often"
+ },
+ "fair-share-spinner-builder": {
+  "title": "Recolour for Fair",
+  "play": "A spinner with eight sections is coloured unevenly for three players, and the child repaints sections until every player has the same number.",
+  "key": "recolour sections so each player gets equal share"
+ },
+ "syllabus-g5-uses-language-of-chance": {
+  "title": "Whose Spot Is This?",
+  "play": "A pointer is fixed at a spot such as 0.2 on the chance ruler, and the child picks which of three events belongs there and which chance word fits.",
+  "key": "choose event matching a marked point on chance scale"
+ },
+ "bag-of-marbles-fraction": {
+  "title": "Marble Fractions",
+  "play": "The child taps the red marbles in a bag to drop them on top of a fraction bar, then all the marbles below it, to write the chance of drawing red.",
+  "key": "count favourable and total into a fraction"
+ },
+ "spinner-fraction-maker": {
+  "title": "Colour the Wheel",
+  "play": "A target like 'red has a 3/8 chance' is given, and the child paints parts of a spinner cut in equal sections until it matches.",
+  "key": "colour sections to build a given probability fraction"
+ },
+ "fair-or-unfair-sorter": {
+  "title": "Pick the Fair Booth",
+  "play": "Three fair booths each have a two-player spinner game, and the child studies the sectors and chooses the one booth where both players have the same chance.",
+  "key": "pick the fair game among three"
+ },
+ "syllabus-g5-compares-observed-frequencies-with-prediction": {
+  "title": "Closest Guess Ladder",
+  "play": "Several experiment cards show a prediction and a result, and the child arranges them on a ladder from closest to furthest from what was predicted.",
+  "key": "order experiments by gap from prediction"
+ },
+ "fair-or-rigged-detective": {
+  "title": "Case Files",
+  "play": "The child opens case files that accuse dice of cheating, each based on a different number of rolls, and picks which file is strong enough to prove it.",
+  "key": "judge which sample size proves a die rigged"
+ },
+ "trials-slider-lab": {
+  "title": "Trial Slider",
+  "play": "The child slides a dial for the number of rolls and watches the bars settle towards a dotted line, trying to find the fewest rolls that keep every bar within the band.",
+  "key": "set trial count until results match prediction"
+ },
+ "missing-outcome-hunt": {
+  "title": "Missing Outcome Hunt",
+  "play": "A coin-and-spinner outcome table has some rows missing, and the child works out which pairs are absent and fills them in.",
+  "key": "find missing outcomes in a partly listed set"
+ },
+ "sum-frequency-chart": {
+  "title": "Sum Columns",
+  "play": "The child drags every pair of two dice into a column labelled with its total, building a bar chart that shows which total has the most ways.",
+  "key": "group two-dice pairs by sum into columns"
+ },
+ "two-dice-grid": {
+  "title": "Grid Highlighter",
+  "play": "A 6 by 6 grid of two-dice pairs is shown, and the child lights up the cells that match an event (sum 7, doubles) and counts them to write the fraction.",
+  "key": "highlight grid cells matching event, count favourable"
+ },
+ "grow-the-tree": {
+  "title": "Grow the Tree",
+  "play": "Starting from a trunk, the child draws branches for the first event and then more branches from each tip for the second, counting the end twigs.",
+  "key": "draw branches for two events and count outcomes"
+ },
+ "tree-diagram-maze": {
+  "title": "Maze of Branches",
+  "play": "A tree-shaped maze has a chance written on every branch, and the child walks a path whose branch chances multiply to the target fraction.",
+  "key": "multiply branch chances along a path to target"
+ },
+ "all-outcomes-add-up": {
+  "title": "Make It Add to One",
+  "play": "A bag's outcomes are shown with all but one fraction filled in, and the child works out and writes the missing simplified fraction so they total 1.",
+  "key": "find missing probability so all sum to one"
+ },
+ "probability-card-match": {
+  "title": "Fraction Card Match",
+  "play": "Bag and spinner pictures sit on one side and fraction cards (some not simplified) on the other, and the child pairs each picture with its simplest-form chance.",
+  "key": "match picture to simplified probability fraction"
+ },
+ "lucky-streak-detective": {
+  "title": "Streak Spotter",
+  "play": "A long ribbon of coin results is shown, and the child circles the lucky streak and then checks it against the overall share of heads and the expected half.",
+  "key": "find streak in a long run, compare overall"
+ },
+ "roll-it-many-times": {
+  "title": "How Many Rolls?",
+  "play": "Several bar charts of dice results are shown beside the theory chart, and the child works out how many rolls each came from by how close the bars are to theory.",
+  "key": "estimate trial count from closeness to theory"
+ },
+ "fair-game-designer": {
+  "title": "Share the Sums",
+  "play": "In a two-dice game the child hands each possible total to Player A or Player B on a 6 by 6 grid until both players have an equal number of winning cells.",
+  "key": "assign outcomes to two players for equal chance"
+ },
+ "rigged-or-fair": {
+  "title": "Fair or Rigged Rules",
+  "play": "Rule cards for two-player dice and coin games slide in, and the child checks the possible outcomes and sorts each game into the 'fair' or 'rigged' pile.",
+  "key": "sort game rules into fair or rigged"
+ },
+ "spinner-guess": {
+  "title": "Break the Sign",
+  "play": "Each spinner in the hall wears a sign saying 'always' or 'never' lands on the star; the child spins it a few times to hunt for a spin that proves the sign wrong, then stamps each sign TRUE or FALSE and sees whether the sections agree.",
+  "key": "test always/never claims by trying to find counterexample"
+ },
+ "probability-line-sorter": {
+  "title": "Chance Gates",
+  "play": "Number cards (like 0, 0.2, 1/2, 90% and 1) are dragged into five gates along a 0-to-1 road named impossible, unlikely, even chance, likely and certain, and a gate glows when its card fits.",
+  "key": "sort fractions, decimals and percents into chance-word zones"
+ },
+ "fair-spinner-designer": {
+  "title": "Wheel Cutter",
+  "play": "A wheel needs a fair sector for each player in the party, so the child picks a cutter (2, 3, 4, 5, 6 or 8 equal cuts) and slices the blank wheel, then spins it to see whether every player's share comes up fairly; a lopsided cut shows which player is squeezed.",
+  "key": "choose equal-part cutter matching number of players"
+ },
+ "predict-then-roll-lab": {
+  "title": "Real or Made-Up?",
+  "play": "The child sets a marker for how many heads to expect in 50 tosses, runs one real batch of 50 tosses, then looks at three more tally logs and taps the one a tricksy clerk invented because it is too perfect or too wild.",
+  "key": "judge which experiment results are made up, from expected value"
+ }
+}

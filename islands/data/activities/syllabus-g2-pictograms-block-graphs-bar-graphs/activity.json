@@ -1,0 +1,15 @@
+{
+  "id": "syllabus-g2-pictograms-block-graphs-bar-graphs",
+  "version": "2.0.0",
+  "interfaceVersion": 1,
+  "format": "choice",
+  "grade": "G2",
+  "competencyIds": [
+    "math.data-graphs.pictograms-block-graphs-bar-graphs"
+  ],
+  "tiers": [
+    1,
+    2
+  ],
+  "icon": "🖼️"
+}

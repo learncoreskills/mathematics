@@ -1,0 +1,4 @@
+{
+  "label": "Longest Side Limit",
+  "description": "Find the smallest and the largest whole third side that still closes a triangle."
+}

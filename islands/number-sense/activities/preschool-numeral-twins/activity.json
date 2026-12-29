@@ -1,0 +1,16 @@
+{
+  "id": "preschool-numeral-twins",
+  "version": "3.0.0",
+  "interfaceVersion": 1,
+  "format": "choice",
+  "grade": "K",
+  "competencyIds": [
+    "math.number-sense.preschool-numerals"
+  ],
+  "tiers": [
+    1,
+    2,
+    3
+  ],
+  "icon": "👯"
+}

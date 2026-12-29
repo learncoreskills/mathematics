@@ -1,0 +1,17 @@
+{
+  "id": "many-ways-to-build",
+  "version": "2.0.0",
+  "interfaceVersion": 1,
+  "format": "choice",
+  "grade": "G2",
+  "competencyIds": [
+    "math.place-value.partitions-in-non-standard-ways"
+  ],
+  "tiers": [
+    1,
+    2,
+    3,
+    4
+  ],
+  "icon": "🧩"
+}

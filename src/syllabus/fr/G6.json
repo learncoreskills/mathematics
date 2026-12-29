@@ -1,0 +1,806 @@
+{
+  "G6-NS-1": {
+    "title": "Multiplier des entiers : les règles des signes",
+    "description": "Multiplie deux entiers relatifs avec les règles des signes (−4 × −3 = 12, −4 × 3 = −12).",
+    "ideas": {
+      "sign-rules-tug-of-war": "Jeu à deux équipes où le signe du produit décide du sens de la traction.",
+      "sign-pattern-detective": "Énigme de suite : prolonge 3 × −2, 2 × −2, 1 × −2 … pour découvrir pourquoi − × − = +."
+    }
+  },
+  "G6-NS-2": {
+    "title": "Diviser des entiers et le lien avec la multiplication",
+    "description": "Divise des entiers relatifs avec les règles des signes et vérifie en multipliant (−12 ÷ 3 = −4 car −4 × 3 = −12).",
+    "ideas": {
+      "divide-and-check-machine": "Machine à fonctions : divise, puis multiplie pour vérifier.",
+      "sign-slip-hunt": "Chasse à l'erreur : trouve le mauvais signe dans des quotients déjà résolus."
+    }
+  },
+  "G6-NS-3": {
+    "title": "Aisance avec les signes et calculs mixtes",
+    "description": "Retrouve de tête produits et quotients signés et choisit le bon signe dans des enchaînements (−2 × 5 + 3 = −7).",
+    "ideas": {
+      "sign-sprint": "Course de rappel chronométrée avec séries de bonnes réponses.",
+      "sign-chain-relay": "Relais enchaînant trois opérations signées pour atteindre un objectif."
+    }
+  },
+  "G6-NS-4": {
+    "title": "Fractions et décimaux négatifs sur la droite",
+    "description": "Place et range −¾, −0,5 et 0,2 sur une même droite graduée (−¾ < −0,5).",
+    "ideas": {
+      "rational-line-lander": "Place par glisser-déposer fractions, décimaux et négatifs sur une droite zoomable.",
+      "order-the-rationals": "Puzzle de tri : range des cartes variées et justifie avec la droite."
+    }
+  },
+  "G6-NS-5": {
+    "title": "Additionner et soustraire des nombres rationnels",
+    "description": "Additionne et soustrait des fractions et des décimaux signés (−¾ + 0,25 = −½).",
+    "ideas": {
+      "rational-arithmetic-relay": "Relais d'histoires de températures et d'altitudes, en nombres purs, qui s'enchaînent.",
+      "rational-jump-walk": "Marche sur la droite par sauts signés et lis où tu atterris."
+    }
+  },
+  "G6-NS-6": {
+    "title": "Les familles de nombres",
+    "description": "Range les nombres en naturels, entiers relatifs, rationnels et « pas une fraction » (π, √2 : simple idée).",
+    "ideas": {
+      "number-family-sort": "Tri en cercles imbriqués : place −¾, 0,5, √2, 7 dans leurs familles.",
+      "which-family-wall": "Mur vrai/faux : « tout entier relatif est-il rationnel ? »"
+    }
+  },
+  "G6-NS-7": {
+    "title": "Densité : il y a toujours un nombre entre deux",
+    "description": "Trouve un nombre entre deux fractions ou décimaux donnés et explique pourquoi cela ne s'arrête jamais (entre 0,3 et 0,31 il y a 0,305).",
+    "ideas": {
+      "between-any-two": "Défi de zoom jusqu'à ce qu'il n'y ait plus de pixels.",
+      "midpoint-hunt": "Trouve la moyenne de deux nombres pour tomber strictement entre eux."
+    }
+  },
+  "G6-NS-8": {
+    "title": "Distance entre deux nombres",
+    "description": "Trouve la distance avec |a − b|, même en traversant zéro (de −7 à 4, c'est 11).",
+    "ideas": {
+      "distance-across-zero": "Estime puis vérifie : parcours la droite, puis lis |a − b|.",
+      "elevator-gap": "Problèmes d'histoires : étages au-dessus et au-dessous du sol, en nombres purs."
+    }
+  },
+  "G6-PV-1": {
+    "title": "Repérer les chiffres significatifs d'un nombre",
+    "description": "Repère les chiffres significatifs en ignorant les zéros du début (0,004 73 en a 3 ; 48 000 peut en avoir 2).",
+    "ideas": {
+      "which-digits-count": "Puzzle de tri : marque les chiffres significatifs parmi zéros de début et de fin.",
+      "digit-highlighter": "Jeu où l'on touche les chiffres, avec réponse immédiate."
+    }
+  },
+  "G6-PV-2": {
+    "title": "Arrondir à 1, 2 ou 3 chiffres significatifs",
+    "description": "Arrondit à 1, 2 ou 3 chiffres significatifs (48 215 → 48 000 ; 0,004 73 → 0,0047).",
+    "ideas": {
+      "sf-snap": "Un curseur zoome jusqu'à ce que le nombre s'ajuste au bon nombre de chiffres significatifs.",
+      "round-or-wrong": "Chasse à l'erreur : trouve les arrondis mal faits."
+    }
+  },
+  "G6-PV-3": {
+    "title": "Précision adaptée et estimation à 1 chiffre significatif",
+    "description": "Choisit une précision raisonnable selon le contexte (une longueur mesurée, une population) et estime 4,8 × 21 par 5 × 20.",
+    "ideas": {
+      "measure-to-sf": "Activité pratique : donne une longueur mesurée avec une précision raisonnable et explique pourquoi.",
+      "how-precise-headline": "Tri d'histoires : quels chiffres de gros titres sont trop précis ?"
+    }
+  },
+  "G6-PV-4": {
+    "title": "Écrire les grands nombres en notation scientifique",
+    "description": "Écrit les grands nombres sous la forme A × 10ⁿ avec 1 ≤ A < 10 et revient en arrière (4 500 000 = 4,5 × 10⁶).",
+    "ideas": {
+      "planet-scale-cards": "Associe distances et masses de planètes aux cartes en notation scientifique.",
+      "standard-or-not": "Chasse à l'erreur : repère les valeurs de A hors de 1–10 et corrige-les."
+    }
+  },
+  "G6-PV-5": {
+    "title": "Comparer des nombres en notation scientifique",
+    "description": "Range de grands nombres d'abord par l'exposant, puis par A (3 × 10⁸ > 9 × 10⁷).",
+    "ideas": {
+      "biggest-by-exponent": "Course de rangement : d'abord par l'exposant.",
+      "giant-showdown": "Cartes en duel : lequel est le plus grand, et pourquoi ?"
+    }
+  },
+  "G6-PV-6": {
+    "title": "Puissances de dix nulles et négatives en décimaux",
+    "description": "Lit 10⁰ = 1, 10⁻¹ = 0,1, 10⁻² = 0,01 comme des colonnes de valeur de position et passe des puissances de dix aux décimaux.",
+    "ideas": {
+      "place-value-ladder": "Prolonge l'échelle des colonnes à droite de la virgule pour trouver 10⁻ⁿ.",
+      "exponent-match-up": "Jeu de mémoire : associe 10⁻³, 0,001 et 1/1000.",
+      "powers-of-ten-zoom": "Zoom à explorer de la galaxie à l'atome, en lisant l'exposant."
+    }
+  },
+  "G6-OP-1": {
+    "title": "Priorités opératoires avec des négatifs",
+    "description": "Calcule avec des négatifs et des parenthèses (−3 × (4 + 5) = −27 ; 2 − 3 × −4 = 14).",
+    "ideas": {
+      "bracket-bandit": "Chasse à l'erreur : repère l'étape fausse dans des calculs déjà faits.",
+      "order-chain-builder": "Construis un ordre de calcul valide pour atteindre un objectif."
+    }
+  },
+  "G6-OP-2": {
+    "title": "Puissances et racines dans les expressions",
+    "description": "Calcule avec carrés, cubes et racines dans le bon ordre (2 + 3² = 11 ; √16 − 2³ = −4).",
+    "ideas": {
+      "power-order-puzzle": "Place des parenthèses pour obtenir une valeur donnée.",
+      "which-first-sort": "Tri de cartes : quelle opération passe en premier ?"
+    }
+  },
+  "G6-OP-3": {
+    "title": "Modèle d'aire de la multiplication posée",
+    "description": "Explique 23 × 14 avec quatre morceaux d'un modèle d'aire et le relie à la méthode écrite.",
+    "ideas": {
+      "area-model-builder": "Rectangles à glisser et découper pour 23 × 14.",
+      "column-why": "Associe chaque produit partiel de la multiplication posée à son morceau."
+    }
+  },
+  "G6-OP-4": {
+    "title": "La distributivité",
+    "description": "Utilise a(b + c) = ab + ac pour calculer (7 × 98 = 7 × 100 − 7 × 2) et expliquer des astuces de calcul mental.",
+    "ideas": {
+      "split-and-multiply": "Jeu de calcul mental : choisis la décomposition la plus pratique.",
+      "distribute-detective": "Chasse à l'erreur : repère l'astuce de calcul mental ratée (ex. 7 × 98 mal décomposé)."
+    }
+  },
+  "G6-OP-5": {
+    "title": "Modèle d'aire du produit de deux binômes",
+    "description": "Montre (x + 3)(x + 2) comme quatre morceaux d'aire (simple découverte).",
+    "ideas": {
+      "binomial-area-lab": "Construis le rectangle avec des tuiles x et 1 et lis les quatre parties.",
+      "match-area-to-product": "Associe des cartes : schémas et développements."
+    }
+  },
+  "G6-OP-6": {
+    "title": "Multiplier des puissances de même base",
+    "description": "Applique aᵐ × aⁿ = aᵐ⁺ⁿ avec de petites puissances entières (2³ × 2⁴ = 2⁷ ; simple découverte).",
+    "ideas": {
+      "index-law-machine": "Écris en facteurs, puis devine la règle.",
+      "index-law-slip-hunt": "Chasse à l'erreur : 2³ × 2⁴ ≠ 4⁷."
+    }
+  },
+  "G6-FL-1": {
+    "title": "Connaître par cœur carrés et cubes",
+    "description": "Connaît les carrés jusqu'à 15² et les cubes jusqu'à 5³.",
+    "ideas": {
+      "square-sprint": "Course de rappel chronométrée sur carrés et cubes.",
+      "square-memory-pairs": "Jeu de mémoire : 13² ↔ 169."
+    }
+  },
+  "G6-FL-2": {
+    "title": "Puissances de 2 et suites de doublements",
+    "description": "Connaît les puissances de 2 jusqu'à 2¹⁰ (2⁸ = 256) et s'en sert comme repères de doublement.",
+    "ideas": {
+      "doubling-ladder": "Grimpe l'échelle des puissances de 2 contre la montre.",
+      "chessboard-grains": "Histoire : à quelle vitesse le doublement grandit, estimé avant de calculer."
+    }
+  },
+  "G6-FL-3": {
+    "title": "Estimations de Fermi à 1 chiffre significatif",
+    "description": "Découpe une grande question en petites parties approchées à 1 chiffre significatif et multiplie (cheveux sur une tête ≈ 100 000).",
+    "ideas": {
+      "fermi-quest": "Estime puis vérifie, avec un score selon l'ordre de grandeur.",
+      "fermi-chain-builder": "Construis la chaîne d'estimations pour une question cible."
+    }
+  },
+  "G6-FL-4": {
+    "title": "Vérifier par une estimation",
+    "description": "Juge si une réponse est raisonnable en arrondissant d'abord (48 × 21 fait environ 1 000).",
+    "ideas": {
+      "ballpark-bouncer": "Accepte ou refuse des réponses grâce à une estimation rapide.",
+      "estimate-before-you-press": "Prévois, puis découvre la valeur exacte."
+    }
+  },
+  "G6-FL-5": {
+    "title": "Vérifier par l'opération inverse ou par une autre méthode",
+    "description": "Vérifie un résultat en le défaisant ou en le résolvant autrement, et repère lequel de trois élèves se trompe.",
+    "ideas": {
+      "three-way-check": "Jeu d'enquête : trois élèves ne sont pas d'accord, teste chacun.",
+      "undo-to-verify": "Puzzles où l'on défait l'opération."
+    }
+  },
+  "G6-NT-1": {
+    "title": "Racines carrées des carrés parfaits",
+    "description": "Trouve la racine carrée des carrés parfaits (√144 = 12) et sait qu'elle défait le carré.",
+    "ideas": {
+      "square-garden": "Arrange des carreaux carrés pour voir la racine carrée comme la longueur du côté.",
+      "root-or-not-wall": "Tri : carré parfait, cube parfait ou aucun des deux."
+    }
+  },
+  "G6-NT-2": {
+    "title": "Racines cubiques des cubes parfaits",
+    "description": "Trouve la racine cubique des cubes parfaits (∛64 = 4) et sait qu'elle défait le cube.",
+    "ideas": {
+      "cube-stack-builder": "Construis des cubes avec des petits blocs pour voir la racine cubique comme la longueur de l'arête.",
+      "root-match-up": "Associe chaque puissance à sa racine."
+    }
+  },
+  "G6-NT-3": {
+    "title": "Estimer des racines qui ne tombent pas juste",
+    "description": "Place √20 entre 4 et 5, puis l'affine à 4,4 par essais.",
+    "ideas": {
+      "root-squeeze": "Jeu sur la droite : coince √n entre deux entiers, puis affine.",
+      "guess-and-square": "Jeu de score : essaie et améliore."
+    }
+  },
+  "G6-NT-4": {
+    "title": "Décomposition en facteurs premiers avec les puissances",
+    "description": "Écrit 360 = 2³ × 3² × 5 avec un arbre de facteurs.",
+    "ideas": {
+      "factor-tree-forest": "Activité pratique : fais pousser des arbres de facteurs.",
+      "prime-or-break": "Décide s'il faut encore découper une branche."
+    }
+  },
+  "G6-NT-5": {
+    "title": "PGCD à partir des facteurs premiers",
+    "description": "Lit le PGCD sur les premiers communs (le PGCD de 36 et 60 est 2² × 3 = 12).",
+    "ideas": {
+      "overlap-circles-hcf": "Puzzle de Venn : place les facteurs premiers, lis le PGCD.",
+      "biggest-tile": "Histoire : le plus grand carreau carré qui recouvre exactement un sol."
+    }
+  },
+  "G6-NT-6": {
+    "title": "PPCM à partir des facteurs premiers",
+    "description": "Lit le PPCM sur tous les premiers avec leur plus grande puissance (le PPCM de 12 et 18 est 36).",
+    "ideas": {
+      "gear-meet": "Deux engrenages aux nombres de dents différents se retrouvent après un PPCM de tours.",
+      "overlap-circles-lcm": "Puzzle de Venn : construis le PPCM à partir des deux nombres."
+    }
+  },
+  "G6-NT-7": {
+    "title": "Racines de carrés et cubes parfaits par factorisation",
+    "description": "Trouve la racine carrée ou cubique de grandes puissances parfaites en divisant les exposants par 2 ou par 3 (√(2⁴ × 3²) = 12).",
+    "ideas": {
+      "root-by-factors": "Regroupe par deux (ou par trois) les facteurs premiers sur des cartes.",
+      "perfect-power-test": "Est-ce un carré parfait ? Regarde les exposants."
+    }
+  },
+  "G6-NT-8": {
+    "title": "Compter les diviseurs et algorithme d'Euclide",
+    "description": "Compte les diviseurs grâce aux exposants (2³ × 3² en a 4 × 3 = 12) et trouve un PGCD par restes successifs.",
+    "ideas": {
+      "euclid-rectangles": "Pave un rectangle avec les plus grands carrés pour trouver le PGCD.",
+      "factor-count-predictor": "Prévois le nombre de diviseurs, puis liste-les pour vérifier."
+    }
+  },
+  "G6-NT-9": {
+    "title": "Restes, horloges et régularités numériques",
+    "description": "Utilise les restes (jour de la semaine dans 100 jours, dernier chiffre de 7ⁿ), trouve des régularités dans les nombres triangulaires, carrés, de Fibonacci et parfaits, et utilise la racine numérique (preuve par neuf) pour contrôler sommes et produits.",
+    "ideas": {
+      "clock-remainders": "Jour de la semaine après n jours, dernier chiffre de 7ⁿ, sur un cadran d'horloge.",
+      "sieve-and-pattern-hunt": "Crible d'Ératosthène, puis chasse aux régularités des nombres carrés, triangulaires, de Fibonacci et parfaits.",
+      "nines-check-clock": "Réduis les chiffres à une racine numérique sur une horloge à 9 positions pour accepter ou refuser une somme ou un produit."
+    }
+  },
+  "G6-FR-1": {
+    "title": "Additionner et soustraire des fractions signées",
+    "description": "Additionne et soustrait des fractions négatives (−½ + ¼ = −¼ ; ¾ − 1½ = −¾).",
+    "ideas": {
+      "fraction-balance-signs": "Puzzle de balance où les poids négatifs flottent vers le haut.",
+      "signed-fraction-walk": "Marche sur la droite par sauts de fractions."
+    }
+  },
+  "G6-FR-2": {
+    "title": "Multiplier et diviser des fractions signées",
+    "description": "Multiplie et divise des fractions négatives (−½ ÷ ¼ = −2), ainsi que des décimaux signés ou des paires décimal-fraction (−0,5 × 0,2 = −0,1 ; −1,2 ÷ 0,4 = −3).",
+    "ideas": {
+      "how-many-quarters": "Diviser, c'est compter des morceaux, avec changements de signe.",
+      "sign-fraction-slip-hunt": "Chasse à l'erreur sur des produits et des quotients.",
+      "signed-decimal-mixer": "Cartes « estime puis calcule » qui associent décimaux signés et fractions, le signe d'abord."
+    }
+  },
+  "G6-FR-3": {
+    "title": "Fraction d'une fraction",
+    "description": "Trouve ¾ de ⅖ = 3/10 par pliage ou modèle d'aire.",
+    "ideas": {
+      "fraction-of-fraction-folds": "Modèle de pliage de papier à l'écran.",
+      "overlap-grid-fractions": "Colorie les lignes puis les colonnes, lis la partie commune."
+    }
+  },
+  "G6-FR-4": {
+    "title": "Fractions complexes",
+    "description": "Simplifie une fraction sur une fraction (½ ÷ ¾ s'écrit (1/2)/(3/4) = 2/3).",
+    "ideas": {
+      "stacked-fraction-solver": "Réécris des fractions empilées en division, étape par étape.",
+      "complex-match": "Associe les formes empilées à leurs réponses simples."
+    }
+  },
+  "G6-FR-5": {
+    "title": "Taux unitaires avec des fractions",
+    "description": "Trouve un taux à partir de quantités fractionnaires (½ mile en ¼ d'heure fait 2 miles par heure).",
+    "ideas": {
+      "slow-snail-rates": "Problèmes d'histoires : vitesse à partir d'une distance et d'une durée fractionnaires.",
+      "rate-per-one-cards": "Cartes : ramène les deux quantités à « pour 1 »."
+    }
+  },
+  "G6-FR-6": {
+    "title": "Comparer des fractions par produits en croix",
+    "description": "Compare 5/7 et 8/11 par produits en croix (55 contre 56).",
+    "ideas": {
+      "cross-multiply-duel": "Choisis la plus grande fraction face à un adversaire.",
+      "cross-why-explorer": "Montre que les produits en croix reviennent à un dénominateur commun."
+    }
+  },
+  "G6-FR-7": {
+    "title": "Fractions en décimaux : finis ou périodiques",
+    "description": "Convertit par division (⅐ = 0,142857…) et teste quand un décimal s'arrête.",
+    "ideas": {
+      "recurring-detective": "La division posée s'anime, le bloc qui se répète s'allume.",
+      "terminate-or-repeat-sort": "Prévois d'après les facteurs premiers du dénominateur."
+    }
+  },
+  "G6-FR-8": {
+    "title": "0,999… = 1 et les cinq visages d'une fraction",
+    "description": "Prouve que 0,999… = 1 avec ⅓ + ⅓ + ⅓ et passe d'une vue à l'autre de ⅔ : partie-tout, nombre, quotient, rapport, opérateur.",
+    "ideas": {
+      "is-point-nine-nine-one": "Puzzle d'argumentation avec ⅓ + ⅓ + ⅓.",
+      "five-faces-of-a-fraction": "Associe des cartes : cinq façons de voir ⅔."
+    }
+  },
+  "G6-RP-1": {
+    "title": "Le pourcentage comme multiplicateur",
+    "description": "Utilise ×1,2 pour +20 % et ×0,85 pour −15 %, y compris au-dessus de 100 % (130 % de 40 = 52).",
+    "ideas": {
+      "multiplier-machine": "Cartes multiplicateurs à glisser et enchaîner.",
+      "percent-to-multiplier-match": "Associe chaque variation à son multiplicateur."
+    }
+  },
+  "G6-RP-2": {
+    "title": "Variations en pourcentage successives",
+    "description": "Enchaîne des multiplicateurs (deux hausses de 10 % font ×1,21 ; +10 % puis −10 % ne ramène pas au départ).",
+    "ideas": {
+      "why-not-back-to-start": "À explorer : barres après +10 % puis −10 %.",
+      "chain-the-change": "Relais d'histoires de variations successives."
+    }
+  },
+  "G6-RP-3": {
+    "title": "Pourcentages inversés",
+    "description": "Retrouve la valeur de départ en divisant par le multiplicateur (après 20 % de réduction on a 48, donc 60).",
+    "ideas": {
+      "undo-the-percent": "Modèles en barres parcourus à l'envers.",
+      "sale-detective": "Retrouve le nombre de départ avant une baisse en pourcentage."
+    }
+  },
+  "G6-RP-4": {
+    "title": "Erreur en pourcentage",
+    "description": "Exprime une erreur en pourcentage de la vraie valeur (estimé 45, réel 50, erreur de 10 %). Arithmétique pure seulement.",
+    "ideas": {
+      "percent-error-dartboard": "De combien ton estimation se trompe-t-elle, en pourcentage ?",
+      "estimate-then-error": "Devine une mesure, découvre-la, marque des points."
+    }
+  },
+  "G6-RP-5": {
+    "title": "Rapports 1 : n et rapports équivalents",
+    "description": "Réécrit 4 : 10 en 1 : 2,5 et compare des rapports.",
+    "ideas": {
+      "ratio-simplifier": "Curseurs qui multiplient les deux côtés.",
+      "which-mix-is-stronger": "Compare des mélanges avec 1 : n."
+    }
+  },
+  "G6-RP-6": {
+    "title": "Partager selon un rapport à trois parts",
+    "description": "Partage une quantité selon un rapport à 3 parts (60 en nombre pur selon 2 : 3 : 5 donne 12, 18, 30), avec des unités mélangées.",
+    "ideas": {
+      "three-part-share": "Partage en barres à 3 parts, avec des unités mélangées.",
+      "ratio-recipe-split": "Quantités d'une recette réparties selon un rapport."
+    }
+  },
+  "G6-RP-7": {
+    "title": "Proportionnalité directe et coefficient k",
+    "description": "Utilise y = kx et trouve k à partir d'un couple (3 livres coûtent 12, donc k = 4).",
+    "ideas": {
+      "find-the-k": "Jeu de machine mystère : trouve k, prévois les résultats.",
+      "proportion-table-fill": "Complète des tableaux et des graphiques passant par l'origine."
+    }
+  },
+  "G6-RP-8": {
+    "title": "Proportionnalité inverse",
+    "description": "Reconnaît que plus d'ouvriers, c'est moins de jours (xy constant : 6 ouvriers mettent 4 jours, donc 3 en mettent 8).",
+    "ideas": {
+      "direct-or-inverse": "Puzzle de tri avec graphiques : droite ou courbe descendante.",
+      "workers-and-days": "Problèmes d'histoires avec un produit constant."
+    }
+  },
+  "G6-RP-9": {
+    "title": "Raisonnement additif ou multiplicatif",
+    "description": "Distingue « ajouter la même quantité » de « multiplier par le même facteur » (passer d'une recette pour 2 à une pour 5 en ajoutant 3 est faux).",
+    "ideas": {
+      "recipe-scaler-trap": "Chasse à l'erreur sur une recette agrandie en ajoutant.",
+      "add-or-multiply-sort": "Trie des situations selon le bon raisonnement."
+    }
+  },
+  "G6-ALG-1": {
+    "title": "Écrire des expressions à partir de mots",
+    "description": "Traduit des mots en expressions (3 de plus que le double de n s'écrit 2n + 3).",
+    "ideas": {
+      "word-to-expression-match": "Associe des cartes : mots et expressions.",
+      "function-machine-build": "Construis une machine pour une règle décrite."
+    }
+  },
+  "G6-ALG-2": {
+    "title": "Termes, coefficients et termes semblables",
+    "description": "Nomme termes et coefficients et repère les termes semblables (3a et 5a sont semblables ; 3a et 3b ne le sont pas).",
+    "ideas": {
+      "like-terms-sorter": "Range les termes en groupes.",
+      "algebra-tiles-lab": "Tuiles virtuelles pour x et 1."
+    }
+  },
+  "G6-ALG-3": {
+    "title": "Réduire une expression",
+    "description": "Simplifie 3a + 2a − a = 4a et 3a + 2b − a + b = 2a + 3b.",
+    "ideas": {
+      "tile-collector": "Glisse ensemble les tuiles semblables, les paires opposées s'annulent.",
+      "simplify-slip-hunt": "Chasse à l'erreur : 3a + 2b ≠ 5ab."
+    }
+  },
+  "G6-ALG-4": {
+    "title": "Remplacer par des valeurs positives",
+    "description": "Calcule des formules en remplaçant les lettres (périmètre P = 2l + 2w avec l = 5, w = 3).",
+    "ideas": {
+      "substitution-scavenger": "Remplace par de vraies mesures dans les formules de périmètre et de vitesse.",
+      "value-or-not": "Associe des valeurs à des expressions."
+    }
+  },
+  "G6-ALG-5": {
+    "title": "Remplacer par des valeurs négatives",
+    "description": "Remplace par des négatifs (a = −2 dans 3a + 5 donne −1 ; a² donne 4).",
+    "ideas": {
+      "negative-sub-sprint": "Entraînement rapide avec réponse immédiate sur les signes.",
+      "bracket-your-negative": "Chasse à l'erreur : parenthèse oubliée."
+    }
+  },
+  "G6-ALG-6": {
+    "title": "Développer avec une seule parenthèse",
+    "description": "Développe 2(x + 3) = 2x + 6 et 3(2x − 1) = 6x − 3.",
+    "ideas": {
+      "bracket-boxes": "Tuiles de modèle d'aire avec plusieurs groupes.",
+      "expand-slip-hunt": "Chasse à l'erreur : le terme oublié par la parenthèse."
+    }
+  },
+  "G6-ALG-7": {
+    "title": "Machines à fonctions et calcul à rebours",
+    "description": "Lit une machine à une ou deux étapes et l'inverse (×3 + 2 donne 17, donc l'entrée est 5).",
+    "ideas": {
+      "function-machine-reverse": "Entre une valeur, lis le résultat, remonte en arrière.",
+      "mystery-machine-guess": "Devine la règle à partir de couples entrée/sortie."
+    }
+  },
+  "G6-ALG-8": {
+    "title": "Résoudre des équations à une ou deux étapes",
+    "description": "Résout 3x + 5 = 20 en équilibrant et vérifie la réponse (x = 5).",
+    "ideas": {
+      "balance-scales-two-step": "Glisse des opérations sur les deux plateaux.",
+      "check-your-x": "Remplace pour vérifier ou rejeter."
+    }
+  },
+  "G6-ALG-9": {
+    "title": "Mettre un problème en équation",
+    "description": "Choisit l'équation, puis résout (« 3 stylos et une règle à 2 € coûtent 11 € » donne 3p + 2 = 11, en nombres purs).",
+    "ideas": {
+      "equation-from-story": "Choisis d'abord l'équation, résous ensuite.",
+      "think-of-a-number": "Devinettes lues comme des équations."
+    }
+  },
+  "G6-ALG-10": {
+    "title": "Le terme général d'une suite arithmétique",
+    "description": "Trouve le terme général à partir de la différence constante (5, 8, 11 … donne 3n + 2) et le 50e terme. Vu seulement ici.",
+    "ideas": {
+      "nth-term-matchsticks": "Construis des motifs en allumettes, entre la règle qui prédit le 50e.",
+      "difference-detective": "Trouve d'abord la différence d, puis le terme zéro, puis la règle."
+    }
+  },
+  "G6-MEA-1": {
+    "title": "Les parties d'un cercle et l'origine de π",
+    "description": "Nomme rayon, diamètre et circonférence, et trouve le rapport C ÷ d ≈ 3,14 en faisant rouler.",
+    "ideas": {
+      "wheel-roll-pi": "Fais rouler un cercle d'un tour, compare avec son diamètre.",
+      "string-around-it": "Mesure et note C et d pour de nombreux objets."
+    }
+  },
+  "G6-MEA-2": {
+    "title": "La circonférence",
+    "description": "Utilise C = πd et C = 2πr (d = 10 cm donne environ 31,4 cm).",
+    "ideas": {
+      "fence-the-circle": "Histoire : quelle longueur de bordure pour un bassin rond ?",
+      "circumference-estimate-check": "Estime avec 3, puis calcule."
+    }
+  },
+  "G6-MEA-3": {
+    "title": "L'aire d'un disque",
+    "description": "Utilise A = πr² et distingue r² de 2r (r = 3 donne environ 28,3).",
+    "ideas": {
+      "circle-cut-and-unroll": "Découpe des parts pour former un quasi-rectangle.",
+      "radius-or-diameter-hunt": "Chasse à l'erreur sur les confusions entre r et d."
+    }
+  },
+  "G6-MEA-4": {
+    "title": "Comparer des cercles",
+    "description": "Compare la taille de cercles en contexte (une pizza de 16 cm est-elle plus grande que deux de 10 cm ?).",
+    "ideas": {
+      "pizza-or-two": "Estime puis vérifie.",
+      "which-circle-bigger": "Double le rayon, prévois le changement d'aire."
+    }
+  },
+  "G6-MEA-5": {
+    "title": "Volume d'un pavé droit par couches",
+    "description": "Calcule le volume comme aire de la base × hauteur par couches (3 × 4 × 5 = 60), et reconnaît un prisme comme un solide à section constante, en nommant cette section.",
+    "ideas": {
+      "prism-stack": "Empile des couches et lis le volume dans le décompte.",
+      "layer-counter": "Compte les couches pour prévoir le total.",
+      "prism-or-not-sort": "Trie des solides : prisme ou non, en nommant la section de chaque prisme."
+    }
+  },
+  "G6-MEA-6": {
+    "title": "Volume d'un prisme à base triangulaire",
+    "description": "Calcule le volume d'un prisme triangulaire comme aire du triangle × longueur.",
+    "ideas": {
+      "slice-the-prism": "Fais glisser une section le long de la longueur.",
+      "tent-volume": "Histoire : le volume d'une tente."
+    }
+  },
+  "G6-MEA-7": {
+    "title": "Volume d'un prisme circulaire (le cylindre)",
+    "description": "Calcule V = πr²h comme aire de la base × hauteur.",
+    "ideas": {
+      "can-or-box": "Qui contient le plus ? Estime puis calcule.",
+      "stack-of-coins": "Un cylindre vu comme une pile de disques."
+    }
+  },
+  "G6-MEA-8": {
+    "title": "Vitesse, distance et durée",
+    "description": "Calcule vitesse = distance ÷ durée et réarrange (120 km en 2 h font 60 km/h ; 60 km/h pendant 3 h font 180 km).",
+    "ideas": {
+      "sprinter-vs-cyclist": "Qui gagne une course aux unités mélangées ?",
+      "dst-triangle-sort": "Choisis la formule qui convient à chaque histoire."
+    }
+  },
+  "G6-MEA-9": {
+    "title": "Convertir des unités composées et des taux de densité",
+    "description": "Convertit km/h ↔ m/s (72 km/h = 20 m/s), utilise des g par cm³ et garde les unités.",
+    "ideas": {
+      "speed-converter-race": "Associe des cartes km/h, m/s et mph.",
+      "unit-chain-puzzle": "Construis une chaîne de fractions d'unités qui se simplifie jusqu'à la cible."
+    }
+  },
+  "G6-GEO-1": {
+    "title": "Angles sur une droite et autour d'un point",
+    "description": "Utilise 180° et 360° pour trouver des angles manquants avec une raison (« les angles sur une droite font 180° »).",
+    "ideas": {
+      "angle-chase": "Trouve l'angle marqué en donnant chaque raison.",
+      "line-and-point-fill": "Puzzles à compléter avec des cartes de raisons."
+    }
+  },
+  "G6-GEO-2": {
+    "title": "Angles opposés par le sommet",
+    "description": "Sait que les angles opposés sont égaux et donne la raison.",
+    "ideas": {
+      "cross-lines-explorer": "Fais glisser une droite et observe les paires.",
+      "opposite-or-not": "Trie des paires d'angles."
+    }
+  },
+  "G6-GEO-3": {
+    "title": "Angles correspondants et alternes-internes",
+    "description": "Repère et utilise les angles correspondants et alternes-internes entre parallèles (les formes en F et en Z).",
+    "ideas": {
+      "parallel-lines-explorer": "Fais glisser une sécante, vois quels angles restent égaux.",
+      "f-or-z-hunt": "Repère les paires en F et en Z."
+    }
+  },
+  "G6-GEO-4": {
+    "title": "Angles co-internes et enchaînements d'angles",
+    "description": "Utilise les angles co-internes (somme 180°) et enchaîne deux règles ou plus.",
+    "ideas": {
+      "angle-chain-puzzle": "Enchaînement en plusieurs étapes, avec une raison à chaque étape.",
+      "co-interior-check": "Prévois, puis mesure."
+    }
+  },
+  "G6-GEO-5": {
+    "title": "Rédiger les raisons en angles",
+    "description": "Écrit une courte raison valable à chaque étape et repère celles qui ne le sont pas.",
+    "ideas": {
+      "reason-or-wrong": "Chasse à l'erreur : repère la raison invalide.",
+      "reason-card-match": "Associe des phrases de raison à des schémas."
+    }
+  },
+  "G6-GEO-6": {
+    "title": "Médiatrices et bissectrices",
+    "description": "Construit une médiatrice et une bissectrice au compas et à la règle.",
+    "ideas": {
+      "compass-studio": "Compas et règle virtuels avec vérification à chaque étape.",
+      "treasure-by-bisector": "Trouve le point à égale distance de deux arbres."
+    }
+  },
+  "G6-GEO-7": {
+    "title": "Construire un triangle à partir de ses trois côtés",
+    "description": "Construit un triangle à partir de trois côtés (CCC) avec des arcs de compas.",
+    "ideas": {
+      "arc-triangle-builder": "Construis avec des arcs et vérifie les longueurs des côtés.",
+      "stick-triangle-lab": "De vrais bâtonnets reproduits à l'écran."
+    }
+  },
+  "G6-GEO-8": {
+    "title": "Inégalité triangulaire",
+    "description": "Sait que deux côtés doivent avoir une somme supérieure au troisième (3, 4, 8 ne se ferme pas).",
+    "ideas": {
+      "will-it-close": "Prévois puis teste en faisant glisser les longueurs.",
+      "longest-side-limit": "Trouve le plus grand troisième côté qui permet encore de fermer le triangle."
+    }
+  },
+  "G6-GEO-9": {
+    "title": "Trois côtés égaux et triangles superposables (idée)",
+    "description": "Sait que trois côtés égaux imposent le même triangle (simple découverte).",
+    "ideas": {
+      "same-triangle-sorter": "Trie des paires : superposables ou non.",
+      "flexible-frame": "Compare un triangle rigide avec un quadrilatère qui se déforme."
+    }
+  },
+  "G6-POS-1": {
+    "title": "Agrandir avec un facteur d'échelle entier",
+    "description": "Agrandit une figure sur une grille depuis un centre avec un facteur d'échelle de 2 ou 3.",
+    "ideas": {
+      "enlarge-from-centre": "Fais glisser des rayons depuis un centre pour construire la copie.",
+      "ray-and-measure": "Vérifie les distances à partir du centre."
+    }
+  },
+  "G6-POS-2": {
+    "title": "Facteurs d'échelle fractionnaires et recherche du facteur",
+    "description": "Agrandit par ½ et trouve le facteur d'échelle entre figures semblables (de 6 cm à 15 cm, c'est ×2,5).",
+    "ideas": {
+      "shrink-ray": "Agrandis par ½ ou ⅓.",
+      "similar-or-not": "Trie des paires : agrandissement ou non."
+    }
+  },
+  "G6-POS-3": {
+    "title": "Les longueurs changent par k, les aires par k²",
+    "description": "Sait que doubler les longueurs multiplie l'aire par 4 (k = 3 donne 9 fois).",
+    "ideas": {
+      "photocopier-puzzle": "Quel facteur transforme un A5 en A4, et que devient l'aire ?",
+      "square-count-grow": "Compte les carrés unités quand k grandit."
+    }
+  },
+  "G6-DAT-1": {
+    "title": "Tracer un nuage de points",
+    "description": "Place des données par paires (taille et envergure des bras) avec des axes bien choisis.",
+    "ideas": {
+      "height-vs-armspan": "Mesure la classe et trace le nuage.",
+      "scatter-builder": "Trace à partir d'un tableau, avec choix des axes."
+    }
+  },
+  "G6-DAT-2": {
+    "title": "Décrire une corrélation",
+    "description": "Décrit une corrélation positive, négative ou nulle et repère les valeurs aberrantes.",
+    "ideas": {
+      "correlation-sort": "Trie des nuages de points selon leur type.",
+      "story-to-scatter": "Associe une situation à l'allure probable du nuage."
+    }
+  },
+  "G6-DAT-3": {
+    "title": "Droite d'ajustement à l'œil",
+    "description": "Trace une droite d'ajustement à l'œil et s'en sert pour estimer une valeur.",
+    "ideas": {
+      "best-fit-slider": "Fais glisser une droite et vois les écarts rétrécir.",
+      "estimate-from-the-line": "Lis sur la droite une valeur manquante."
+    }
+  },
+  "G6-DAT-4": {
+    "title": "Corrélation n'est pas causalité",
+    "description": "Distingue corrélation et causalité dans des affirmations simples.",
+    "ideas": {
+      "correlation-or-cause": "Chasse à l'erreur dans des gros titres.",
+      "hidden-third-thing": "Trouve la variable cachée dans une histoire."
+    }
+  },
+  "G6-DAT-5": {
+    "title": "Comparer deux séries : moyenne et étendue",
+    "description": "Défend une affirmation avec la moyenne et l'étendue (l'équipe qui a la meilleure moyenne mais une plus grande étendue est moins régulière).",
+    "ideas": {
+      "which-team-is-better": "Jeu d'argumentation : choisis la moyenne ou l'étendue.",
+      "same-mean-different-spread": "Construis deux séries de même moyenne et d'étendues différentes."
+    }
+  },
+  "G6-DAT-6": {
+    "title": "Moyenne pondérée (petite introduction)",
+    "description": "Trouve une moyenne quand certaines valeurs comptent plus (2 quiz à 70 et 1 examen à 85, coefficients 1 : 1 : 2).",
+    "ideas": {
+      "weighted-grade-lab": "Modifie les coefficients et regarde la moyenne bouger.",
+      "fair-average-or-not": "Décide quand une moyenne simple trompe."
+    }
+  },
+  "G6-PRB-1": {
+    "title": "Lister les issues de façon systématique",
+    "description": "Liste toutes les issues de deux événements dans une liste ordonnée ou un tableau (pièce et roue).",
+    "ideas": {
+      "outcome-lister": "Construis la liste complète sans oubli ni doublon.",
+      "missing-outcome-hunt": "Trouve ce qui manque."
+    }
+  },
+  "G6-PRB-2": {
+    "title": "Tableaux de l'univers des possibles",
+    "description": "Construit un tableau 6 × 6 pour deux dés et compte les cases favorables (P(somme 7) = 6/36).",
+    "ideas": {
+      "two-dice-grid": "Construis le tableau, prévois, puis lance 100 fois.",
+      "sum-frequency-chart": "Trace la fréquence de chaque somme."
+    }
+  },
+  "G6-PRB-3": {
+    "title": "Arbres de probabilités",
+    "description": "Dessine un arbre pour deux événements et compte ou multiplie le long des branches.",
+    "ideas": {
+      "tree-diagram-maze": "Parcours les branches et multiplie.",
+      "grow-the-tree": "Complète des arbres commencés."
+    }
+  },
+  "G6-PRB-4": {
+    "title": "La probabilité comme fraction",
+    "description": "Donne des probabilités en fractions simplifiées et vérifie que leur somme vaut 1.",
+    "ideas": {
+      "probability-card-match": "Associe des événements et des fractions.",
+      "all-outcomes-add-up": "Complète les probabilités manquantes pour arriver à 1."
+    }
+  },
+  "G6-PRB-5": {
+    "title": "Expérience et théorie",
+    "description": "Compare les fréquences observées à la théorie et sait que plus d'essais rapprochent des deux.",
+    "ideas": {
+      "roll-it-many-times": "Fais 10, 100, 1 000 essais et compare.",
+      "lucky-streak-detective": "Décide si un résultat est dû au simple hasard."
+    }
+  },
+  "G6-PRB-6": {
+    "title": "Jeux équitables",
+    "description": "Décide si un jeu est équitable à partir des issues possibles et le corrige.",
+    "ideas": {
+      "fair-game-designer": "Rends équitable un jeu de roue, teste-le, ajuste.",
+      "rigged-or-fair": "Juge des jeux annoncés dans des publicités."
+    }
+  },
+  "G6-PSR-1": {
+    "title": "Prouver avec des schémas",
+    "description": "Montre qu'une affirmation sur les nombres est vraie avec un schéma (impair + impair = pair avec des paires de points).",
+    "ideas": {
+      "prove-it-with-dots": "Construis des motifs de points.",
+      "picture-proof-match": "Associe des affirmations à leurs preuves en images."
+    }
+  },
+  "G6-PSR-2": {
+    "title": "Prouver avec des lettres",
+    "description": "Prouve avec des lettres (n + (n+1) + (n+2) = 3(n+1) ; 2k est pair).",
+    "ideas": {
+      "letters-prove-it": "Complète les étapes d'une preuve.",
+      "consecutive-sum-lab": "Explore, fais une conjecture, prouve."
+    }
+  },
+  "G6-PSR-3": {
+    "title": "Contre-exemples",
+    "description": "Réfute une affirmation fausse avec un seul contre-exemple (« un carré est plus grand que le nombre » : 0,5² = 0,25).",
+    "ideas": {
+      "counterexample-court": "Jeu de tribunal : accuse ou défends avec un seul contre-exemple.",
+      "true-or-find-a-counter": "Vrai, ou trouve le contre-exemple."
+    }
+  },
+  "G6-PSR-4": {
+    "title": "Conjecturer, tester, décider",
+    "description": "Teste une affirmation sur une régularité avec plusieurs cas et décide : vraie, fausse ou pas encore prouvée.",
+    "ideas": {
+      "pattern-claim-lab": "Essaie des cas, puis conclus.",
+      "enough-evidence-sort": "Quand les exemples ne suffisent-ils pas ?"
+    }
+  },
+  "G6-PSR-5": {
+    "title": "Trouver et classer les erreurs",
+    "description": "Trouve une erreur et la range : signe, valeur de position, retenue ou unité.",
+    "ideas": {
+      "mistake-museum": "Galerie de solutions fausses à classer par type d'erreur.",
+      "error-type-sort": "Range les erreurs par type."
+    }
+  },
+  "G6-PSR-6": {
+    "title": "Expliquer et corriger une méthode",
+    "description": "Écrit ce qui a mal tourné et le corrige (un élève ajoute l'unité mais oublie de convertir).",
+    "ideas": {
+      "fix-the-student": "Corrige une solution rédigée et explique pourquoi.",
+      "teach-it-back": "Explique une méthode à un camarade virtuel."
+    }
+  }
+}

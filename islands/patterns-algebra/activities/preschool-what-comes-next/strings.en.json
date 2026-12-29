@@ -1,0 +1,19 @@
+{
+  "label": "What Comes Next?",
+  "ui.title.alg.lights": "Stage Lights",
+  "q.lights": "The band plays on! Tap every spot where {target} will play.",
+  "lt.lane": "What the band played",
+  "lt.stage": "The dark spots",
+  "lt.target": "Light up",
+  "lt.spot": "Spot",
+  "lt.lit": "lit",
+  "lt.dark": "dark",
+  "reason.wrong-start": "You lit the spots of the other sound. Look at the last beat to see whose turn it is.",
+  "reason.missed-some": "Some spots are still dark. This sound comes back again and again.",
+  "reason.extra-some": "You lit too many spots. The two sounds take turns, so this one plays every other spot.",
+  "reason.off-turns": "The two sounds take turns. This one plays, then waits, then plays again.",
+  "hint.1": "Say the beats out loud. One sound, then the other sound.",
+  "hint.2": "Point to the last beat. The first dark spot is the other sound's turn.",
+  "hint.3": "Go spot by spot. Each spot is the sound that was not just before it.",
+  "description": "Look at a pattern and pick what comes next."
+}

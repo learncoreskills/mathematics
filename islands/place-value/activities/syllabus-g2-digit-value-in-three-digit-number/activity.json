@@ -1,0 +1,17 @@
+{
+  "id": "syllabus-g2-digit-value-in-three-digit-number",
+  "version": "2.0.0",
+  "interfaceVersion": 1,
+  "format": "choice",
+  "grade": "G2",
+  "competencyIds": [
+    "math.place-value.digit-value-in-three-digit-number"
+  ],
+  "tiers": [
+    1,
+    2,
+    3,
+    4
+  ],
+  "icon": "🔠"
+}

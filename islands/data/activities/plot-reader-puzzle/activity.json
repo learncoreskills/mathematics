@@ -1,0 +1,15 @@
+{
+  "id": "plot-reader-puzzle",
+  "version": "2.0.0",
+  "interfaceVersion": 1,
+  "format": "choice",
+  "grade": "G3",
+  "competencyIds": [
+    "math.data-graphs.reads-line-plots-in-halves-and-quarters"
+  ],
+  "tiers": [
+    1,
+    2
+  ],
+  "icon": "✕"
+}

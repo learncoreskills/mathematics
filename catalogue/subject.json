@@ -1,0 +1,286 @@
+{
+  "subjectId": "mathematics",
+  "catalogueVersion": 1,
+  "levels": [
+    {
+      "id": "K",
+      "ageBand": "4–6",
+      "gating": true,
+      "order": 1,
+      "intro": {
+        "en": "Ages 4–6: playing with numbers up to 10, shapes, sizes and patterns through hands-on games.",
+        "fr": "Ages 4–6 : jouer avec les nombres jusqu'à 10, les formes, les tailles et les suites à travers des jeux concrets."
+      }
+    },
+    {
+      "id": "G1",
+      "ageBand": "6–7",
+      "gating": true,
+      "order": 2,
+      "intro": {
+        "en": "Ages 6–7: counting and adding within 20, reading the clock and recognising everyday shapes.",
+        "fr": "Ages 6–7 : compter et additionner jusqu'à 20, lire l'heure et reconnaître les formes du quotidien."
+      }
+    },
+    {
+      "id": "G2",
+      "ageBand": "7–8",
+      "gating": true,
+      "order": 3,
+      "intro": {
+        "en": "Ages 7–8: working with numbers to 100 and 1,000, subtraction, coins and simple measuring.",
+        "fr": "Ages 7–8 : travailler avec les nombres jusqu'à 100 et 1 000, la soustraction, les pièces de monnaie et des mesures simples."
+      }
+    },
+    {
+      "id": "G3",
+      "ageBand": "8–9",
+      "gating": true,
+      "order": 4,
+      "intro": {
+        "en": "Ages 8–9: multiplication and division, first fractions, and measuring length, mass and time.",
+        "fr": "Ages 8–9 : multiplication et division, premières fractions, et mesures de longueur, de masse et de temps."
+      }
+    },
+    {
+      "id": "G4",
+      "ageBand": "9–10",
+      "gating": true,
+      "order": 5,
+      "intro": {
+        "en": "Ages 9–10: larger numbers, fractions and decimals, area and perimeter, and angles.",
+        "fr": "Ages 9–10 : grands nombres, fractions et nombres décimaux, aire et périmètre, et angles."
+      }
+    },
+    {
+      "id": "G5",
+      "ageBand": "10–11",
+      "gating": true,
+      "order": 6,
+      "intro": {
+        "en": "Ages 10–11: fractions, decimals and percentages, ratios, and multi-step problems.",
+        "fr": "Ages 10–11 : fractions, nombres décimaux et pourcentages, rapports et problèmes à plusieurs étapes."
+      }
+    },
+    {
+      "id": "G6",
+      "ageBand": "11–12",
+      "gating": false,
+      "order": 7,
+      "intro": {
+        "en": "Ages 11–12: an optional bridge level toward middle school, which does not gate progress.",
+        "fr": "Ages 11–12 : un niveau passerelle facultatif vers le collège, qui ne bloque pas la progression."
+      }
+    }
+  ],
+  "topics": [
+    {
+      "code": "NS",
+      "order": 1,
+      "group": "Numbers",
+      "title": {
+        "en": "Number sense",
+        "fr": "Sens du nombre"
+      },
+      "intro": {
+        "en": "Understanding what numbers mean, how to compare them and where they sit on the number line.",
+        "fr": "Comprendre ce que les nombres signifient, les comparer et les placer sur la droite numérique."
+      }
+    },
+    {
+      "code": "PV",
+      "order": 2,
+      "group": "Numbers",
+      "title": {
+        "en": "Place value",
+        "fr": "Valeur de position"
+      },
+      "intro": {
+        "en": "Knowing how the position of a digit gives it its value, from ones up to large numbers.",
+        "fr": "Savoir que la position d'un chiffre détermine sa valeur, des unités jusqu'aux grands nombres."
+      }
+    },
+    {
+      "code": "OP",
+      "order": 3,
+      "group": "Numbers",
+      "title": {
+        "en": "Operations",
+        "fr": "Opérations"
+      },
+      "intro": {
+        "en": "Adding, subtracting, multiplying and dividing, and knowing which to use.",
+        "fr": "Additionner, soustraire, multiplier et diviser, et savoir laquelle utiliser."
+      }
+    },
+    {
+      "code": "FL",
+      "order": 4,
+      "group": "Numbers",
+      "title": {
+        "en": "Mental fluency",
+        "fr": "Calcul mental"
+      },
+      "intro": {
+        "en": "Recalling number facts and calculating quickly in your head.",
+        "fr": "Se rappeler les faits numériques et calculer rapidement de tête."
+      }
+    },
+    {
+      "code": "NT",
+      "order": 5,
+      "group": "Numbers",
+      "title": {
+        "en": "Number theory",
+        "fr": "Théorie des nombres"
+      },
+      "intro": {
+        "en": "Exploring properties of whole numbers such as multiples, factors, primes and divisibility.",
+        "fr": "Explorer les propriétés des nombres entiers : multiples, facteurs, nombres premiers et divisibilité."
+      }
+    },
+    {
+      "code": "FR",
+      "order": 6,
+      "group": "Numbers",
+      "title": {
+        "en": "Fractions",
+        "fr": "Fractions"
+      },
+      "intro": {
+        "en": "Understanding parts of a whole, comparing fractions and calculating with them.",
+        "fr": "Comprendre les parties d'un tout, comparer des fractions et calculer avec elles."
+      }
+    },
+    {
+      "code": "RP",
+      "order": 7,
+      "group": "Numbers",
+      "title": {
+        "en": "Decimals, percent and ratio",
+        "fr": "Nombres décimaux, pourcentages et rapports"
+      },
+      "intro": {
+        "en": "Linking decimals, percentages and ratios as different ways to describe parts and comparisons.",
+        "fr": "Relier nombres décimaux, pourcentages et rapports comme manières de décrire des parties et des comparaisons."
+      }
+    },
+    {
+      "code": "ALG",
+      "order": 8,
+      "group": "Other",
+      "title": {
+        "en": "Patterns and algebra",
+        "fr": "Suites et algèbre"
+      },
+      "intro": {
+        "en": "Spotting and extending patterns, then using symbols and equations for unknown values.",
+        "fr": "Repérer et prolonger des suites, puis utiliser des symboles et des équations pour des valeurs inconnues."
+      }
+    },
+    {
+      "code": "MEA",
+      "order": 9,
+      "group": "Other",
+      "title": {
+        "en": "Measurement",
+        "fr": "Mesure"
+      },
+      "intro": {
+        "en": "Measuring length, mass, capacity and area with the right units and tools.",
+        "fr": "Mesurer la longueur, la masse, la capacité et l'aire avec les bons outils et les bonnes unités."
+      }
+    },
+    {
+      "code": "TIM",
+      "order": 10,
+      "group": "Other",
+      "title": {
+        "en": "Time",
+        "fr": "Temps"
+      },
+      "intro": {
+        "en": "Reading clocks and calendars and working out durations.",
+        "fr": "Lire l'horloge et le calendrier et calculer des durées."
+      }
+    },
+    {
+      "code": "MON",
+      "order": 11,
+      "group": "Other",
+      "title": {
+        "en": "Money",
+        "fr": "Argent"
+      },
+      "intro": {
+        "en": "Recognising coins and notes, counting money and making change.",
+        "fr": "Reconnaître les pièces et les billets, compter de l'argent et rendre la monnaie."
+      }
+    },
+    {
+      "code": "GEO",
+      "order": 12,
+      "group": "Other",
+      "title": {
+        "en": "Shapes and angles",
+        "fr": "Formes et angles"
+      },
+      "intro": {
+        "en": "Naming, describing and comparing 2D and 3D shapes, their sides and their angles.",
+        "fr": "Nommer, décrire et comparer des formes en 2D et en 3D, leurs côtés et leurs angles."
+      }
+    },
+    {
+      "code": "POS",
+      "order": 13,
+      "group": "Other",
+      "title": {
+        "en": "Position and movement",
+        "fr": "Position et déplacement"
+      },
+      "intro": {
+        "en": "Describing where things are and how they move, including symmetry and coordinates.",
+        "fr": "Décrire où se trouvent les objets et comment ils se déplacent, y compris la symétrie et les coordonnées."
+      }
+    },
+    {
+      "code": "DAT",
+      "order": 14,
+      "group": "Other",
+      "title": {
+        "en": "Data",
+        "fr": "Données"
+      },
+      "intro": {
+        "en": "Collecting, organising and reading data in tables and graphs.",
+        "fr": "Recueillir, organiser et lire des données dans des tableaux et des graphiques."
+      }
+    },
+    {
+      "code": "PRB",
+      "order": 15,
+      "group": "Other",
+      "title": {
+        "en": "Chance",
+        "fr": "Probabilités"
+      },
+      "intro": {
+        "en": "Talking about how likely events are and testing it with experiments.",
+        "fr": "Parler de la probabilité d'événements et la vérifier par des expériences."
+      }
+    },
+    {
+      "code": "PSR",
+      "order": 16,
+      "group": "Other",
+      "title": {
+        "en": "Problem solving",
+        "fr": "Résolution de problèmes"
+      },
+      "intro": {
+        "en": "Reading a problem, choosing a strategy and checking that the answer makes sense.",
+        "fr": "Lire un problème, choisir une stratégie et vérifier que la réponse est logique."
+      }
+    }
+  ]
+}

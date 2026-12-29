@@ -1,0 +1,15 @@
+{
+  "id": "how-many-left",
+  "version": "1.0.0",
+  "interfaceVersion": 1,
+  "format": "choice",
+  "competencyIds": [
+    "math.subtraction.preschool-take-away"
+  ],
+  "tiers": [
+    1,
+    2,
+    3
+  ],
+  "icon": "👆"
+}

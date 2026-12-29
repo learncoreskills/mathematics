@@ -1,0 +1,17 @@
+{
+  "id": "number-sense-primes-factors",
+  "version": "1.0.0",
+  "interfaceVersion": 1,
+  "format": "choice",
+  "competencyIds": [
+    "math.number-sense.primes-factors"
+  ],
+  "tiers": [
+    1,
+    2,
+    3,
+    4,
+    5
+  ],
+  "icon": "🧮"
+}

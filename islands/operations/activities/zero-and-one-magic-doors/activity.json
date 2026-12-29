@@ -1,0 +1,15 @@
+{
+  "id": "zero-and-one-magic-doors",
+  "version": "2.0.0",
+  "interfaceVersion": 1,
+  "format": "choice",
+  "grade": "G2",
+  "competencyIds": [
+    "math.mathematical-reasoning.multiplication-commutative-division-not"
+  ],
+  "tiers": [
+    1,
+    2
+  ],
+  "icon": "🚪"
+}

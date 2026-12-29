@@ -1,0 +1,16 @@
+{
+  "id": "more-or-fewer-detective",
+  "version": "3.0.0",
+  "interfaceVersion": 1,
+  "format": "choice",
+  "grade": "G1",
+  "competencyIds": [
+    "math.data-graphs.reads-simple-pictogram"
+  ],
+  "tiers": [
+    1,
+    2,
+    3
+  ],
+  "icon": "🔎"
+}

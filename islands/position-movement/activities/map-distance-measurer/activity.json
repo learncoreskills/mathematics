@@ -1,0 +1,15 @@
+{
+  "id": "map-distance-measurer",
+  "version": "2.0.0",
+  "interfaceVersion": 1,
+  "format": "choice",
+  "grade": "G5",
+  "competencyIds": [
+    "math.measurement.uses-scale-on-plan-or-map"
+  ],
+  "tiers": [
+    1,
+    2
+  ],
+  "icon": "🗺️"
+}

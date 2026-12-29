@@ -1,0 +1,4 @@
+{
+  "label": "Partage du prix",
+  "description": "Partage un prix selon un rapport, puis vérifie que les parts redonnent le total."
+}

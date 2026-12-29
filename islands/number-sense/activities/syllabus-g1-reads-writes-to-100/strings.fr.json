@@ -1,0 +1,13 @@
+{
+  "label": "Lire et écrire les nombres jusqu'à 100",
+  "heading.rocket": "Nombres fusée",
+  "p.line": "La fusée est sur la droite numérique. Écris son nombre avec le clavier.",
+  "p.words": "Écris le nombre que le mot désigne. Utilise le clavier.",
+  "p.blocks": "Combien y en a-t-il en tout ? Écris le nombre.",
+  "rw.right": "Oui ! C'est {n}.",
+  "rw.line.wrong": "Regarde encore. La droite commence à {b}. Compte les sauts jusqu'à la fusée.",
+  "rw.digits.wrong": "Regarde encore. Écris d'abord le chiffre des dizaines, puis celui des unités.",
+  "rw.blocks.wrong": "Regarde encore. Compte les barres de dizaines, puis les petits cubes. Les dizaines passent en premier.",
+  "rw.zero.wrong": "Regarde encore. {t} dizaines et 0 unité. On écrit quand même le 0 !",
+  "rw.hundred.wrong": "Regarde encore. 10 dizaines font 100. On l'écrit avec trois chiffres."
+}

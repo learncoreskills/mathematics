@@ -1,0 +1,16 @@
+{
+  "id": "whole-as-fraction-sort",
+  "version": "2.0.0",
+  "interfaceVersion": 1,
+  "format": "choice",
+  "grade": "G2",
+  "competencyIds": [
+    "math.fractions.fraction-as-number-on-number-line"
+  ],
+  "tiers": [
+    1,
+    2,
+    3
+  ],
+  "icon": "🍰"
+}

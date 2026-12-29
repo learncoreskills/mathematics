@@ -1,0 +1,15 @@
+{
+  "label": "Pense addition",
+  "ui.title.fl.factgarage": "Le garage des familles de nombres",
+  "q.factgarage": "Un nombre est caché. Ouvre chaque porte avec un calcul juste qui utilise les 3 nombres du triangle.",
+  "garage.triangle": "Triangle des nombres : haut, gauche, droite",
+  "garage.doors": "Portes du garage",
+  "hint.1": "Pense à l'addition : {k} plus combien font {total} ?",
+  "hint.2": "Pars de {k}. Compte jusqu'à {total}. Tu trouves le nombre caché.",
+  "hint.3": "Vérifie chaque porte. Ajoute les deux plus petits nombres. Est-ce que ça fait le plus grand ?",
+  "reason.added-shown": "{total} est en haut : c'est le plus grand. Les deux nombres du bas s'ajoutent pour faire {total}.",
+  "reason.false-fact": "Vérifie avec l'addition : {k} plus le nombre caché doit faire {total}.",
+  "reason.other-family": "Un calcul juste peut être d'une autre famille. Cherche les 3 nombres du triangle.",
+  "reason.left-shut": "Tes portes ouvertes sont justes. Une autre porte est aussi de la famille.",
+  "description": "Soustrais en cherchant ce qu'il faut ajouter au petit nombre pour atteindre le grand."
+}

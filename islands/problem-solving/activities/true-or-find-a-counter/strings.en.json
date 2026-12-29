@@ -1,0 +1,4 @@
+{
+  "label": "True or Find a Counter",
+  "description": "Decide if each claim is always true, and if not, drop a number that breaks it."
+}

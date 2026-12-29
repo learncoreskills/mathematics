@@ -1,0 +1,15 @@
+{
+  "id": "fold-and-find-mirrors",
+  "version": "2.0.0",
+  "interfaceVersion": 1,
+  "format": "choice",
+  "grade": "G4",
+  "competencyIds": [
+    "math.geometry.finds-lines-of-symmetry"
+  ],
+  "tiers": [
+    1,
+    2
+  ],
+  "icon": "🪞"
+}

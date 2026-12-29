@@ -1,0 +1,15 @@
+{
+  "id": "sequence-train",
+  "version": "2.0.0",
+  "interfaceVersion": 1,
+  "format": "choice",
+  "grade": "G2",
+  "competencyIds": [
+    "math.mathematical-reasoning.continues-sequences-and-states-rule"
+  ],
+  "tiers": [
+    1,
+    2
+  ],
+  "icon": "🚂"
+}

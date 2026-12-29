@@ -1,0 +1,18 @@
+{
+  "id": "round-or-wrong",
+  "version": "2.0.0",
+  "interfaceVersion": 1,
+  "format": "choice",
+  "grade": "G6",
+  "competencyIds": [
+    "math.place-value.sig-figs.round"
+  ],
+  "tiers": [
+    1,
+    2,
+    3,
+    4,
+    5
+  ],
+  "icon": "🕵️"
+}

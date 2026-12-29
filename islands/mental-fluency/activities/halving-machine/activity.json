@@ -1,0 +1,15 @@
+{
+  "id": "halving-machine",
+  "version": "2.0.0",
+  "interfaceVersion": 1,
+  "format": "choice",
+  "grade": "G2",
+  "competencyIds": [
+    "math.mental-mathematics.doubles-halves-to-50"
+  ],
+  "tiers": [
+    1,
+    2
+  ],
+  "icon": "✂️"
+}

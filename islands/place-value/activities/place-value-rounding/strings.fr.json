@@ -1,0 +1,8 @@
+{
+  "label": "Arrondir",
+  "promptTier1": "Arrondis {n} à la dizaine la plus proche.",
+  "promptTier2": "Arrondis {n} à la centaine la plus proche.",
+  "promptTier3": "Arrondis {n} au millier le plus proche.",
+  "promptTier4": "Arrondis {n} à 1 décimale.",
+  "promptTier5": "Arrondis {n} à 2 décimales."
+}

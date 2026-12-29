@@ -1,0 +1,15 @@
+{
+  "id": "roman-face-clock",
+  "version": "2.0.0",
+  "interfaceVersion": 1,
+  "format": "choice",
+  "grade": "G3",
+  "competencyIds": [
+    "math.number-sense.reads-roman-numerals-to-100"
+  ],
+  "tiers": [
+    1,
+    2
+  ],
+  "icon": "🏛️"
+}

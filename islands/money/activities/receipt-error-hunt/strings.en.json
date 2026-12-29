@@ -1,0 +1,4 @@
+{
+  "label": "Receipt Error Hunt",
+  "description": "Find the wrong lines on a till receipt: bad total, bad discount or bad addition."
+}

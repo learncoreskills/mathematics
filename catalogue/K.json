@@ -1,0 +1,3186 @@
+{
+  "level": "K",
+  "skills": [
+    {
+      "id": "K-NS-1",
+      "topic": "NS",
+      "order": 1,
+      "referenceRows": [
+        "PK.NUM.1",
+        "K.NUM.1"
+      ],
+      "title": {
+        "en": "Count to 30",
+        "fr": "Compter jusqu'à 30"
+      },
+      "description": {
+        "en": "Says the number words in order from 1 up to 30 without skipping (\"1, 2, 3 … 20 … 30\").",
+        "fr": "Dit les nombres dans l'ordre de 1 à 30, sans en oublier (« 1, 2, 3 … 20 … 30 »)."
+      },
+      "prerequisites": [],
+      "enrichment": {
+        "en": {
+          "meaning": "Saying the number words in order to thirty is the first step towards counting, and it is a memory skill before it is a maths skill. A child learns a fixed sequence of words, rather like the verses of a song, and has to say them one after the other without leaving any out. Thirty is a useful target for kindergarten because the sequence changes character along the way: one to nine are all new words, ten to nineteen follow their own irregular pattern, and from twenty onwards the pattern becomes regular, with a tens word followed by a ones word. Once a child can say the sequence smoothly, every later counting skill has something to stand on. This skill does not yet ask the child to count objects; it only asks for the words, in the right order, without skipping.",
+          "examples": [
+            "Count the stairs together as you climb them and let your child say the numbers aloud with you, then without you, stopping at thirty even if there are fewer stairs and you simply keep going on the landing.",
+            "Sing or chant a counting rhyme at bath time, pausing before a number so that your child can supply it: \"... eighteen, nineteen, ...\" and let them fill in twenty.",
+            "Play \"stop and go\": count together and stop at a random number, then ask your child what number comes next and carry on from there."
+          ],
+          "commonMistakes": [
+            "Skipping a number in the teens, for example going from thirteen straight to fifteen. Teens are irregular, so they need more repetition than other numbers and are often the first to slip.",
+            "Jumping from twenty-nine to forty, or repeating the same tens word twice. The change from one tens word to the next is the hardest moment; practise it on its own, saying twenty-eight, twenty-nine, thirty.",
+            "Reciting at high speed with no breaks. Speed can hide gaps, so encourage a steady pace where every word can be heard."
+          ]
+        },
+        "fr": {
+          "meaning": "Dire les mots-nombres dans l'ordre jusqu'à trente est le premier pas vers le dénombrement, et c'est d'abord une habileté de mémoire avant d'être une habileté mathématique. L'enfant apprend une suite fixe de mots, un peu comme les couplets d'une chanson, et doit les dire l'un après l'autre sans en oublier. Trente est un objectif utile en maternelle parce que la suite change de visage en chemin : de un à neuf, ce sont des mots tous nouveaux; de dix à dix-neuf, ils suivent leur propre schéma irrégulier; à partir de vingt, le schéma devient régulier, avec un mot de dizaine suivi d'un mot d'unité. Quand l'enfant peut dire la suite avec aisance, toutes les habiletés de comptage qui suivent ont un appui. Cette compétence ne demande pas encore de compter des objets : elle demande seulement les mots, dans le bon ordre, sans en sauter.",
+          "examples": [
+            "Comptez les marches en les montant et laissez votre enfant dire les nombres à voix haute avec vous, puis sans vous, jusqu'à trente, même s'il y a moins de marches : continuez simplement sur le palier.",
+            "Chantez ou scandez une comptine numérique au moment du bain en vous arrêtant avant un nombre pour que votre enfant le donne : « ... dix-huit, dix-neuf, ... » et laissez-le compléter par vingt.",
+            "Jouez à « arrête et repars » : comptez ensemble, arrêtez-vous à un nombre au hasard, puis demandez quel nombre vient ensuite et poursuivez à partir de là."
+          ],
+          "commonMistakes": [
+            "Sauter un nombre entre onze et dix-neuf, par exemple passer de treize à quinze. Ces nombres sont irréguliers : ils demandent plus de répétitions que les autres et sont souvent les premiers à glisser.",
+            "Passer de vingt-neuf à quarante ou répéter deux fois le même mot de dizaine. Le passage d'une dizaine à la suivante est le moment le plus délicat; exercez-le seul : vingt-huit, vingt-neuf, trente.",
+            "Réciter à toute vitesse sans pause. La vitesse peut cacher des trous; encouragez un rythme posé où chaque mot s'entend."
+          ]
+        }
+      },
+      "activities": [
+        {
+          "activity": "preschool-count-in-order",
+          "role": "primary",
+          "order": 1,
+          "status": "built",
+          "decision": "KEEP"
+        },
+        {
+          "activity": "count-the-teens",
+          "role": "primary",
+          "order": 2,
+          "status": "built"
+        },
+        {
+          "activity": "preschool-count-to-thirty",
+          "role": "primary",
+          "order": 3,
+          "status": "built",
+          "decision": "REDESIGN"
+        }
+      ]
+    },
+    {
+      "id": "K-NS-2",
+      "topic": "NS",
+      "order": 2,
+      "referenceRows": [
+        "PK.NUM.2",
+        "PK.NUM.3"
+      ],
+      "title": {
+        "en": "One word per object",
+        "fr": "Un objet, un mot"
+      },
+      "description": {
+        "en": "Points at each object once, and answers \"how many?\" with the last number said (\"1, 2, 3, so 3\").",
+        "fr": "Pointe chaque objet une seule fois et répond à « combien ? » avec le dernier mot dit (« 1, 2, 3, donc 3 »)."
+      },
+      "prerequisites": [
+        "K-NS-1"
+      ],
+      "enrichment": {
+        "en": {
+          "meaning": "Touching each object once and knowing that the last number said tells how many is the heart of real counting. It combines two ideas. The first is one-to-one matching: each object receives exactly one number word, so none is skipped and none is counted twice. The second is the cardinal idea: the final number spoken does not just name the last object, it names the whole group. When a child says one, two, three and then answers three to the question how many, they have understood that counting is a way of finding out an amount. Many children can recite number words long before they grasp this, which is why it is worth watching closely how your child counts, not only how far.",
+          "examples": [
+            "Line up five toy cars and let your child count them by touching each car once and moving it aside as it is counted, then ask how many cars there are without recounting.",
+            "Put some grapes on a plate and count them together, pointing slowly at each. When you have counted the last grape, say the total and ask your child to tell you again how many there were.",
+            "Scatter a handful of buttons on a table, a harder arrangement than a row, and see whether your child can find a way to keep track, such as moving each button into a bowl as they count."
+          ],
+          "commonMistakes": [
+            "Counting faster than pointing, so the words and the objects do not match. Slow down the pace and let the child move each object, which makes it clear which have been counted.",
+            "Answering how many by naming the last object instead of the total, or by starting to count again. Ask the question every time after counting, and say the answer back together: one, two, three, so there are three.",
+            "Counting an object twice in a scattered group. Moving objects into a separate pile as they are counted removes this problem and builds a good habit."
+          ]
+        },
+        "fr": {
+          "meaning": "Toucher chaque objet une seule fois et savoir que le dernier nombre dit indique combien il y en a, c'est le cœur du vrai dénombrement. Cela réunit deux idées. La première est la correspondance terme à terme : chaque objet reçoit exactement un mot-nombre, si bien qu'aucun n'est oublié et qu'aucun n'est compté deux fois. La seconde est l'idée cardinale : le dernier nombre prononcé ne nomme pas seulement le dernier objet, il nomme tout le groupe. Quand l'enfant dit un, deux, trois, puis répond trois à la question combien, il a compris que compter sert à connaître une quantité. Beaucoup d'enfants savent réciter les mots-nombres bien avant de saisir cela, d'où l'intérêt d'observer de près comment votre enfant compte, et pas seulement jusqu'où.",
+          "examples": [
+            "Alignez cinq petites voitures et laissez votre enfant les compter en touchant chacune une fois et en la déplaçant de côté une fois comptée, puis demandez combien il y a de voitures sans qu'il recompte.",
+            "Mettez des raisins dans une assiette et comptez-les ensemble en les pointant lentement. Quand le dernier est compté, dites le total et demandez à votre enfant de répéter combien il y en avait.",
+            "Éparpillez une poignée de boutons sur la table, une disposition plus difficile qu'une rangée, et voyez si votre enfant trouve un moyen de suivre, par exemple déplacer chaque bouton dans un bol en le comptant."
+          ],
+          "commonMistakes": [
+            "Compter plus vite que l'on pointe, si bien que les mots et les objets ne correspondent plus. Ralentissez et laissez l'enfant déplacer chaque objet, ce qui montre clairement lesquels sont comptés.",
+            "Répondre à « combien? » en nommant le dernier objet au lieu du total, ou en recommençant à compter. Posez la question à chaque fois après le comptage et dites la réponse ensemble : un, deux, trois, donc il y en a trois.",
+            "Compter deux fois un même objet dans un groupe éparpillé. Les placer dans une pile à part à mesure qu'on les compte règle le problème et crée une bonne habitude."
+          ]
+        }
+      },
+      "activities": [
+        {
+          "activity": "preschool-one-to-one",
+          "role": "primary",
+          "order": 1,
+          "status": "built",
+          "decision": "REDESIGN"
+        },
+        {
+          "activity": "preschool-how-many-last-tag",
+          "role": "primary",
+          "order": 2,
+          "status": "built",
+          "decision": "REDESIGN"
+        },
+        {
+          "activity": "preschool-how-many-all-together",
+          "role": "primary",
+          "order": 3,
+          "status": "built",
+          "decision": "REDESIGN"
+        }
+      ]
+    },
+    {
+      "id": "K-NS-3",
+      "topic": "NS",
+      "order": 3,
+      "referenceRows": [
+        "PK.NUM.5",
+        "K.NUM.6"
+      ],
+      "title": {
+        "en": "See it at a glance",
+        "fr": "Voir d'un coup d'œil"
+      },
+      "description": {
+        "en": "Says how many are there without counting: dots, dice and fingers to 5, then 6–10 as \"5 and some\".",
+        "fr": "Dit combien il y en a sans compter : points, dés et doigts jusqu'à 5, puis 6 à 10 comme « 5 et encore quelques-uns »."
+      },
+      "prerequisites": [
+        "K-NS-2"
+      ],
+      "activities": [
+        {
+          "activity": "preschool-flash-dots",
+          "role": "primary",
+          "order": 1,
+          "status": "built",
+          "decision": "REDESIGN"
+        },
+        {
+          "activity": "dot-pattern-snap",
+          "role": "primary",
+          "order": 2,
+          "status": "built"
+        },
+        {
+          "activity": "ten-frame-flash",
+          "role": "primary",
+          "order": 3,
+          "status": "built"
+        }
+      ]
+    },
+    {
+      "id": "K-NS-4",
+      "topic": "NS",
+      "order": 4,
+      "referenceRows": [
+        "K.NUM.4"
+      ],
+      "title": {
+        "en": "Same count, moved around",
+        "fr": "Le nombre ne change pas"
+      },
+      "description": {
+        "en": "Knows 8 objects are still 8 when spread out, packed or in a circle, up to 20.",
+        "fr": "8 objets, c'est toujours 8, même étalés, serrés ou en cercle, jusqu'à 20."
+      },
+      "prerequisites": [
+        "K-NS-3"
+      ],
+      "enrichment": {
+        "en": {
+          "meaning": "Knowing that the count stays the same when objects move is called conservation of number, and it is one of the most important ideas of early mathematics. A group of eight objects is eight whether they sit in a tidy row, a loose cluster or a circle. Younger children are often fooled by appearance: a long, spread-out row seems to have more than a small, tight bunch, even if they were counted equal a moment ago. Understanding that number does not change when the arrangement changes shows that a child sees quantity as a property of the group itself and not of how it looks. It is a milestone that develops through experience, and it makes every later comparison and calculation reliable.",
+          "examples": [
+            "Count eight counters in a close row with your child, then spread them out along the table and ask whether there are still eight, or more, or fewer. Count them again to check.",
+            "Arrange the same eight objects in a circle, then in a cluster, then in two lines, and ask your child to tell you the number each time before and after counting.",
+            "Play a game in which you move objects secretly while your child closes their eyes, then ask if you added or took anything away or only moved things, and how they know."
+          ],
+          "commonMistakes": [
+            "Believing that a longer row has more objects. Do not simply correct this; let the child count both rows and discover the result, then repeat with different amounts.",
+            "Recounting every time something moves. That is not wrong, and it is a good way to check, but the goal is for the child to trust that nothing has changed when nothing was added or removed.",
+            "Being unsure when objects are very spread out. Use small groups first and gradually increase the number and the space between objects."
+          ]
+        },
+        "fr": {
+          "meaning": "Savoir que le nombre reste le même quand les objets bougent s'appelle la conservation du nombre, et c'est l'une des idées les plus importantes des premières mathématiques. Un groupe de huit objets est un groupe de huit, qu'il soit en rangée bien serrée, en tas lâche ou en cercle. Les plus jeunes se laissent souvent tromper par l'apparence : une longue rangée étalée semble avoir plus d'objets qu'un petit paquet serré, même si on les a comptés égaux un instant plus tôt. Comprendre que le nombre ne change pas quand la disposition change montre que l'enfant voit la quantité comme une propriété du groupe lui-même et non de son aspect. C'est une étape qui se construit avec l'expérience, et elle rend fiables toutes les comparaisons et tous les calculs qui suivront.",
+          "examples": [
+            "Comptez huit jetons en rangée serrée avec votre enfant, puis étalez-les sur la table et demandez s'il y en a encore huit, ou plus, ou moins. Recomptez pour vérifier.",
+            "Disposez les mêmes huit objets en cercle, puis en tas, puis sur deux lignes, et demandez à votre enfant de dire le nombre chaque fois, avant et après avoir compté.",
+            "Jouez à déplacer des objets en cachette pendant que votre enfant ferme les yeux, puis demandez si vous avez ajouté ou retiré quelque chose ou seulement déplacé, et comment il le sait."
+          ],
+          "commonMistakes": [
+            "Croire qu'une rangée plus longue contient plus d'objets. Ne corrigez pas simplement : laissez l'enfant compter les deux rangées et découvrir le résultat, puis recommencez avec d'autres quantités.",
+            "Recompter chaque fois que quelque chose bouge. Ce n'est pas une erreur, c'est même une bonne vérification, mais le but est que l'enfant fasse confiance au fait que rien n'a changé quand rien n'a été ajouté ni retiré.",
+            "Hésiter quand les objets sont très espacés. Commencez avec de petits groupes, puis augmentez peu à peu le nombre et l'espace entre les objets."
+          ]
+        }
+      },
+      "activities": [
+        {
+          "activity": "preschool-still-the-same",
+          "role": "primary",
+          "order": 1,
+          "status": "built",
+          "decision": "REDESIGN"
+        },
+        {
+          "activity": "preschool-which-row-has-more",
+          "role": "primary",
+          "order": 2,
+          "status": "built",
+          "decision": "REDESIGN"
+        },
+        {
+          "activity": "same-in-a-circle",
+          "role": "primary",
+          "order": 3,
+          "status": "built"
+        }
+      ]
+    },
+    {
+      "id": "K-NS-5",
+      "topic": "NS",
+      "order": 5,
+      "referenceRows": [
+        "K.NUM.13"
+      ],
+      "title": {
+        "en": "Zero means none",
+        "fr": "Zéro, c'est rien"
+      },
+      "description": {
+        "en": "Says 0 when there is nothing, and knows 0 is a number (\"the basket is empty, so 0\").",
+        "fr": "Dit 0 quand il n'y a rien, et sait que 0 est un nombre (« le panier est vide, donc 0 »)."
+      },
+      "prerequisites": [
+        "K-NS-4"
+      ],
+      "activities": [
+        {
+          "activity": "preschool-empty-basket",
+          "role": "primary",
+          "order": 1,
+          "status": "built",
+          "decision": "REDESIGN"
+        },
+        {
+          "activity": "preschool-is-zero-a-number",
+          "role": "primary",
+          "order": 2,
+          "status": "built",
+          "decision": "REDESIGN"
+        }
+      ]
+    },
+    {
+      "id": "K-NS-6",
+      "topic": "NS",
+      "order": 6,
+      "referenceRows": [
+        "PK.NUM.7",
+        "K.NUM.10"
+      ],
+      "title": {
+        "en": "More, fewer, same",
+        "fr": "Plus, moins, pareil"
+      },
+      "description": {
+        "en": "Tells which of two groups has more, fewer or the same, by pairing items or counting.",
+        "fr": "Dit quel groupe en a plus, moins, ou autant, en appariant ou en comptant."
+      },
+      "prerequisites": [
+        "K-NS-5"
+      ],
+      "activities": [
+        {
+          "activity": "preschool-which-has-more",
+          "role": "primary",
+          "order": 1,
+          "status": "built",
+          "decision": "KEEP"
+        },
+        {
+          "activity": "preschool-same-or-not",
+          "role": "primary",
+          "order": 2,
+          "status": "built",
+          "decision": "REDESIGN"
+        },
+        {
+          "activity": "preschool-compare-groups",
+          "role": "primary",
+          "order": 3,
+          "status": "built",
+          "decision": "REDESIGN"
+        }
+      ]
+    },
+    {
+      "id": "K-NS-7",
+      "topic": "NS",
+      "order": 7,
+      "referenceRows": [
+        "PK.NUM.4",
+        "K.NUM.5"
+      ],
+      "title": {
+        "en": "Give exactly n",
+        "fr": "Donne-m'en n"
+      },
+      "description": {
+        "en": "Counts out exactly the number asked and stops there (\"give the dog 6 bones\").",
+        "fr": "Prend exactement le nombre demandé, et s'arrête (« donne 6 os au chien »)."
+      },
+      "prerequisites": [
+        "K-NS-6"
+      ],
+      "enrichment": {
+        "en": {
+          "meaning": "Giving or taking out exactly a certain number of objects is counting turned into action. Instead of counting a group that is already there, the child has to make a group of the right size from a larger pile. They must keep the target number in mind while counting, notice when they have reached it, and stop. It is a harder skill than counting a set, because stopping at the right time takes attention and memory. It is also the skill that lets a child do useful, everyday things: put four spoons on the table, hand over three crackers, share out the right number of stickers. It later connects directly to addition and subtraction, since adding is giving more and subtracting is taking some away.",
+          "examples": [
+            "Ask your child to give the dog six bones from a bowl of toy bones or dry pasta, then to take two away and say how many are left.",
+            "At the table, ask for exactly four forks or three napkins to be fetched, so that counting out has a real purpose and a visible result.",
+            "Play a shop game: you ask for five apples from a basket of fruit and your child counts them out, then swaps with you so that you can see whether they check your work."
+          ],
+          "commonMistakes": [
+            "Grabbing a handful and handing it over without counting. This is guessing, so gently ask the child to count while moving the objects one by one.",
+            "Counting to the right number but not stopping, then carrying on to take the whole pile. Practise saying the target number aloud before starting, and again when you reach it.",
+            "Forgetting the target number halfway through. Keep numbers small at first, say them clearly, and let the child repeat the request before beginning."
+          ]
+        },
+        "fr": {
+          "meaning": "Donner ou retirer exactement un certain nombre d'objets, c'est le dénombrement mis en action. Au lieu de compter un groupe déjà là, l'enfant doit former un groupe de la bonne taille à partir d'un tas plus grand. Il doit garder en tête le nombre visé pendant qu'il compte, remarquer quand il l'a atteint et s'arrêter. C'est une habileté plus difficile que de compter une collection, car s'arrêter au bon moment exige de l'attention et de la mémoire. C'est aussi ce qui permet à l'enfant de faire des gestes utiles du quotidien : mettre quatre cuillères sur la table, tendre trois biscuits, distribuer le bon nombre d'autocollants. Elle se relie plus tard directement à l'addition et à la soustraction, puisqu'additionner, c'est donner de plus, et soustraire, c'est en retirer.",
+          "examples": [
+            "Demandez à votre enfant de donner six os au chien à partir d'un bol d'os en jouet ou de pâtes sèches, puis d'en retirer deux et de dire combien il en reste.",
+            "À table, demandez d'aller chercher exactement quatre fourchettes ou trois serviettes, pour que le dénombrement ait un but réel et un résultat visible.",
+            "Jouez au magasin : vous demandez cinq pommes dans un panier de fruits et votre enfant les compte, puis échangez les rôles pour voir s'il vérifie votre travail."
+          ],
+          "commonMistakes": [
+            "Prendre une poignée au hasard et la tendre sans compter. C'est deviner; invitez doucement l'enfant à compter en déplaçant les objets un par un.",
+            "Compter jusqu'au bon nombre sans s'arrêter et prendre tout le tas. Dites le nombre visé à voix haute avant de commencer, puis encore une fois en l'atteignant.",
+            "Oublier le nombre visé en cours de route. Gardez d'abord des nombres petits, dites-les clairement et faites répéter la demande à l'enfant avant de commencer."
+          ]
+        }
+      },
+      "activities": [
+        {
+          "activity": "preschool-give-n",
+          "role": "primary",
+          "order": 1,
+          "status": "built",
+          "decision": "REDESIGN"
+        },
+        {
+          "activity": "preschool-take-n",
+          "role": "primary",
+          "order": 2,
+          "status": "built",
+          "decision": "REDESIGN"
+        },
+        {
+          "activity": "grab-a-handful",
+          "role": "primary",
+          "order": 3,
+          "status": "built"
+        }
+      ]
+    },
+    {
+      "id": "K-NS-8",
+      "topic": "NS",
+      "order": 8,
+      "referenceRows": [
+        "PK.NUM.6",
+        "K.NUM.7"
+      ],
+      "title": {
+        "en": "Numerals 0–20",
+        "fr": "Reconnaître les chiffres"
+      },
+      "description": {
+        "en": "Matches a numeral to its quantity and finds it among others (\"the card 12 goes with 12 dots\").",
+        "fr": "Associe un chiffre à sa quantité et le retrouve parmi d'autres (« la carte 12 va avec 12 points »)."
+      },
+      "prerequisites": [
+        "K-NS-7"
+      ],
+      "activities": [
+        {
+          "activity": "preschool-numeral-twins",
+          "role": "primary",
+          "order": 1,
+          "status": "built",
+          "decision": "TWEAK"
+        },
+        {
+          "activity": "preschool-show-the-number",
+          "role": "primary",
+          "order": 2,
+          "status": "built",
+          "decision": "TWEAK"
+        },
+        {
+          "activity": "preschool-number-hunt",
+          "role": "primary",
+          "order": 3,
+          "status": "built",
+          "decision": "TWEAK"
+        }
+      ]
+    },
+    {
+      "id": "K-NS-9",
+      "topic": "NS",
+      "order": 9,
+      "referenceRows": [
+        "PK.NUM.8",
+        "K.NUM.9"
+      ],
+      "title": {
+        "en": "One more, one less",
+        "fr": "Un de plus, un de moins"
+      },
+      "description": {
+        "en": "Says the next number, one more, or one less than any number to 20 without counting from 1 (\"one more than 9 is 10\").",
+        "fr": "Donne le nombre suivant, un de plus ou un de moins que n'importe quel nombre jusqu'à 20, sans compter depuis 1 (« un de plus que 9, c'est 10 »)."
+      },
+      "prerequisites": [
+        "K-NS-8"
+      ],
+      "activities": [
+        {
+          "activity": "preschool-neighbour-houses",
+          "role": "primary",
+          "order": 1,
+          "status": "built",
+          "decision": "REDESIGN"
+        },
+        {
+          "activity": "preschool-one-more-less",
+          "role": "primary",
+          "order": 2,
+          "status": "built",
+          "decision": "REDESIGN"
+        },
+        {
+          "activity": "pop-up-one-more",
+          "role": "primary",
+          "order": 3,
+          "status": "built"
+        }
+      ]
+    },
+    {
+      "id": "K-NS-10",
+      "topic": "NS",
+      "order": 10,
+      "referenceRows": [
+        "K.NUM.2",
+        "K.NUM.3"
+      ],
+      "title": {
+        "en": "Count on and back",
+        "fr": "Compter en avant et à rebours"
+      },
+      "description": {
+        "en": "Starts from any number and counts up, or counts down to 0 (\"start at 7: 7, 8, 9…\"; \"5, 4, 3, 2, 1, 0\").",
+        "fr": "Part de n'importe quel nombre et compte en avant, ou à rebours jusqu'à 0 (« je pars de 7 : 7, 8, 9… » ; « 5, 4, 3, 2, 1, 0 »)."
+      },
+      "prerequisites": [
+        "K-NS-9"
+      ],
+      "enrichment": {
+        "en": {
+          "meaning": "Counting on from any number and counting back from twenty is the moment a child discovers that counting does not always have to begin at one. Counting on means starting at a number such as seven and carrying on, eight, nine, ten, without going back to the start. Counting back means saying the numbers in the reverse order, from twenty down to zero, the way a rocket countdown goes. Both skills show that the number sequence is a line that can be entered at any point and travelled in either direction. Counting on is what later turns into adding, because a child who can start at seven and count three more is already adding without knowing it. Counting back is the early form of taking away.",
+          "examples": [
+            "Hide a few toys in a bag, tell your child there are five, and drop in two more while they listen. Ask them to say how many there are now by starting at five and counting on, six, seven.",
+            "Do a family countdown before something exciting, such as a game or a trip, starting at ten and going down to zero, then let your child choose the starting number the next time.",
+            "Put numbered cards or sticky notes in a row on the floor and hop from one to the next, starting at whichever card you point to, forward or backward."
+          ],
+          "commonMistakes": [
+            "Starting again from one every time. A child who recounts from the beginning has not yet realised that the first number already contains all the earlier ones. Keep the starting number spoken aloud and loud.",
+            "Counting the starting number twice, saying seven, seven, eight. Practise with a finger or a counter placed on the starting number so that it is clearly the start and not the first step.",
+            "Losing the order when counting backward, especially around the teens. Backward counting is harder than forward counting and needs more time; short and frequent practice works far better than a long drill."
+          ]
+        },
+        "fr": {
+          "meaning": "Compter à partir d'un nombre quelconque et à rebours depuis vingt, c'est le moment où l'enfant découvre qu'on n'a pas toujours besoin de commencer à un. Compter en avant, c'est partir d'un nombre comme sept et continuer, huit, neuf, dix, sans revenir au début. Compter à rebours, c'est dire les nombres dans l'ordre inverse, de vingt jusqu'à zéro, comme le décompte d'une fusée. Ces deux habiletés montrent que la suite des nombres est une droite où l'on peut entrer à n'importe quel endroit et circuler dans les deux sens. Compter en avant est ce qui deviendra plus tard l'addition : l'enfant qui sait partir de sept et compter trois de plus additionne déjà sans le savoir. Compter à rebours est la forme première de la soustraction.",
+          "examples": [
+            "Cachez quelques jouets dans un sac, dites à votre enfant qu'il y en a cinq et laissez-le en voir tomber deux autres. Demandez-lui combien il y en a maintenant en partant de cinq : six, sept.",
+            "Faites un décompte en famille avant un moment excitant, un jeu ou un départ, en partant de dix jusqu'à zéro, puis laissez votre enfant choisir le nombre de départ la fois suivante.",
+            "Posez des cartes numérotées ou des papillons adhésifs en rangée sur le plancher et sautez de l'une à l'autre en partant de la carte que vous montrez, vers l'avant ou vers l'arrière."
+          ],
+          "commonMistakes": [
+            "Repartir de un à chaque fois. L'enfant qui recompte depuis le début n'a pas encore compris que le premier nombre contient déjà tous les précédents. Dites le nombre de départ à voix haute et bien fort.",
+            "Compter le nombre de départ deux fois : sept, sept, huit. Posez un doigt ou un jeton sur le nombre de départ pour qu'il soit clairement le point de départ et non le premier pas.",
+            "Perdre l'ordre à rebours, surtout autour des nombres de dix à dix-neuf. Compter à rebours est plus difficile que compter en avant et demande plus de temps; de courts moments fréquents valent bien mieux qu'un long exercice."
+          ]
+        }
+      },
+      "activities": [
+        {
+          "activity": "preschool-count-on-from",
+          "role": "primary",
+          "order": 1,
+          "status": "built"
+        },
+        {
+          "activity": "preschool-count-backward",
+          "role": "primary",
+          "order": 2,
+          "status": "built",
+          "decision": "REDESIGN"
+        },
+        {
+          "activity": "rocket-countdown",
+          "role": "primary",
+          "order": 3,
+          "status": "built"
+        },
+        {
+          "activity": "preschool-hidden-bag",
+          "role": "primary",
+          "order": 4,
+          "status": "built",
+          "decision": "REDESIGN"
+        }
+      ]
+    },
+    {
+      "id": "K-NS-11",
+      "topic": "NS",
+      "order": 11,
+      "referenceRows": [
+        "K.NUM.12"
+      ],
+      "title": {
+        "en": "Order 0–10, find the gap",
+        "fr": "Ranger les nombres"
+      },
+      "description": {
+        "en": "Puts numeral cards 0–10 in order and names the card missing on a number track (\"0, 1, 2, _, 4\").",
+        "fr": "Range les cartes de 0 à 10 dans l'ordre et nomme celle qui manque sur la piste (« 0, 1, 2, _, 4 »)."
+      },
+      "prerequisites": [
+        "K-NS-10"
+      ],
+      "activities": [
+        {
+          "activity": "preschool-number-track",
+          "role": "primary",
+          "order": 1,
+          "status": "built",
+          "decision": "REDESIGN"
+        },
+        {
+          "activity": "line-up-the-cards",
+          "role": "primary",
+          "order": 2,
+          "status": "built"
+        },
+        {
+          "activity": "missing-card-hard",
+          "role": "primary",
+          "order": 3,
+          "status": "built"
+        }
+      ]
+    },
+    {
+      "id": "K-NS-12",
+      "topic": "NS",
+      "order": 12,
+      "referenceRows": [
+        "K.NUM.11"
+      ],
+      "title": {
+        "en": "Which number is bigger?",
+        "fr": "Quel nombre est le plus grand ?"
+      },
+      "description": {
+        "en": "Compares two numerals to 10 without counting objects (\"8 is bigger than 5\").",
+        "fr": "Compare deux chiffres jusqu'à 10 sans compter d'objets (« 8 est plus grand que 5 »)."
+      },
+      "prerequisites": [
+        "K-NS-11"
+      ],
+      "activities": [
+        {
+          "activity": "preschool-bigger-number",
+          "role": "primary",
+          "order": 1,
+          "status": "built",
+          "decision": "REDESIGN"
+        },
+        {
+          "activity": "preschool-bigger-smaller-same",
+          "role": "primary",
+          "order": 2,
+          "status": "built",
+          "decision": "REDESIGN"
+        },
+        {
+          "activity": "number-showdown",
+          "role": "primary",
+          "order": 3,
+          "status": "built"
+        }
+      ]
+    },
+    {
+      "id": "K-NS-13",
+      "topic": "NS",
+      "order": 13,
+      "referenceRows": [
+        "K.AS.3"
+      ],
+      "title": {
+        "en": "Parts of a number",
+        "fr": "Les parties d'un nombre"
+      },
+      "description": {
+        "en": "Splits a number into two parts: 5 is 2 and 3 (\"5 = 4 + 1 = 3 + 2\").",
+        "fr": "Partage un nombre en deux parties : 5, c'est 2 et 3 (« 5 = 4 + 1 = 3 + 2 »)."
+      },
+      "prerequisites": [
+        "K-NS-12"
+      ],
+      "activities": [
+        {
+          "activity": "preschool-two-hands",
+          "role": "primary",
+          "order": 1,
+          "status": "built",
+          "decision": "REDESIGN"
+        },
+        {
+          "activity": "preschool-another-way",
+          "role": "primary",
+          "order": 2,
+          "status": "built",
+          "decision": "REDESIGN"
+        },
+        {
+          "activity": "decompose-to-ten",
+          "role": "primary",
+          "order": 3,
+          "status": "built"
+        }
+      ]
+    },
+    {
+      "id": "K-NS-14",
+      "topic": "NS",
+      "order": 14,
+      "referenceRows": [
+        "K.NUM.14"
+      ],
+      "title": {
+        "en": "1st to 5th",
+        "fr": "Premier à cinquième"
+      },
+      "description": {
+        "en": "Uses first to fifth and last for positions in a line, and tells \"third\" (place) from \"3\" (amount).",
+        "fr": "Utilise premier à cinquième et dernier pour les places dans une file, et distingue « troisième » (rang) de « 3 » (quantité)."
+      },
+      "prerequisites": [
+        "K-NS-13"
+      ],
+      "activities": [
+        {
+          "activity": "preschool-who-is-nth",
+          "role": "primary",
+          "order": 1,
+          "status": "built",
+          "decision": "TWEAK"
+        },
+        {
+          "activity": "preschool-ordinal-or-count",
+          "role": "primary",
+          "order": 2,
+          "status": "built",
+          "decision": "REDESIGN"
+        },
+        {
+          "activity": "preschool-colour-the-nth",
+          "role": "primary",
+          "order": 3,
+          "status": "built",
+          "decision": "REDESIGN"
+        }
+      ]
+    },
+    {
+      "id": "K-NS-15",
+      "topic": "NS",
+      "order": 15,
+      "referenceRows": [
+        "K.NUM.8"
+      ],
+      "title": {
+        "en": "Write numerals",
+        "fr": "Écrire les chiffres"
+      },
+      "description": {
+        "en": "Writes numerals the right way round with the right strokes, and picks the correctly formed one.",
+        "fr": "Écrit les chiffres dans le bon sens, avec le bon tracé, et reconnaît celui qui est bien formé."
+      },
+      "prerequisites": [
+        "K-NS-14"
+      ],
+      "activities": [
+        {
+          "activity": "preschool-pick-the-right-way",
+          "role": "primary",
+          "order": 1,
+          "status": "built",
+          "decision": "TWEAK"
+        },
+        {
+          "activity": "trace-the-numeral",
+          "role": "primary",
+          "order": 2,
+          "status": "built"
+        },
+        {
+          "activity": "trace-the-teens",
+          "role": "primary",
+          "order": 3,
+          "status": "built"
+        }
+      ]
+    },
+    {
+      "id": "K-NS-16",
+      "topic": "NS",
+      "order": 16,
+      "referenceRows": [
+        "K.NUM.1"
+      ],
+      "label": "introduce-only",
+      "title": {
+        "en": "Count by 10s, 2s, 5s",
+        "fr": "Compter de 10 en 10"
+      },
+      "description": {
+        "en": "Chants by tens to 100, and starts 2s and 5s along a track, just for fun with no pass mark.",
+        "fr": "Récite de 10 en 10 jusqu'à 100, et découvre de 2 en 2 et de 5 en 5 sur une piste, pour s'amuser et sans note à atteindre."
+      },
+      "prerequisites": [
+        "K-NS-15"
+      ],
+      "enrichment": {
+        "en": {
+          "meaning": "Chanting by tens, twos and fives is the first taste of skip counting. The child says ten, twenty, thirty and on to one hundred, and joins in with twos and fives along a track, without being asked to be perfectly accurate. At this age the chanting is a rhythm and a pattern, not yet a calculation. It matters because it shows the child that numbers come in regular families: the tens end in zero, the fives end in five or zero, and the twos are every other number. Those patterns are the foundation for the multiplication tables, for counting coins and for understanding place value. The twos and fives chanting is only an introduction at this level, so the goal is enjoyment and familiarity, not a test.",
+          "examples": [
+            "Clap or stamp on each ten as you count to one hundred together, whispering the other numbers or leaving them silent, so that the tens stand out like beats in a song.",
+            "Count shoes by twos while putting them away: two, four, six, eight, one pair at a time, and see how quickly it goes compared with counting each shoe.",
+            "Count the fingers on both hands by fives, then the fingers and toes of the family by fives and tens, laughing at how the numbers grow."
+          ],
+          "commonMistakes": [
+            "Expecting accuracy too early. Counting by twos and fives is introduced here, not mastered, and a child who sometimes loses the pattern is simply still building it.",
+            "Mixing up the tens words, for example saying twenty, thirty, fifty. The words ending in ty can sound alike, so say them slowly together and emphasise the first sound.",
+            "Chanting without any connection to quantity. Pair the chant with real objects, such as groups of two socks or five counters, so that the numbers mean something."
+          ]
+        },
+        "fr": {
+          "meaning": "Compter de dix en dix, de deux en deux et de cinq en cinq est une première approche du comptage par bonds. L'enfant dit dix, vingt, trente et ainsi de suite jusqu'à cent, et se joint au comptage par deux et par cinq le long d'une piste, sans qu'on exige de lui une exactitude parfaite. À cet âge, la récitation est un rythme et une régularité, pas encore un calcul. Elle compte parce qu'elle montre que les nombres forment des familles régulières : les dizaines se terminent par zéro, les multiples de cinq par cinq ou zéro, et les nombres pairs sont un sur deux. Ces régularités sont la base des tables de multiplication, du dénombrement de pièces de monnaie et de la valeur de position. Le comptage par deux et par cinq n'est qu'une introduction à ce niveau : le but est le plaisir et la familiarité, pas un contrôle.",
+          "examples": [
+            "Frappez des mains ou des pieds sur chaque dizaine en comptant ensemble jusqu'à cent, en chuchotant les autres nombres ou en les laissant silencieux, pour que les dizaines ressortent comme les temps forts d'une chanson.",
+            "Comptez les souliers de deux en deux en les rangeant : deux, quatre, six, huit, une paire à la fois, et voyez comme c'est plus rapide que de compter chaque soulier.",
+            "Comptez les doigts des deux mains de cinq en cinq, puis les doigts et les orteils de la famille de cinq en cinq et de dix en dix, en riant de voir les nombres grossir."
+          ],
+          "commonMistakes": [
+            "Attendre trop tôt de l'exactitude. Compter par deux et par cinq est présenté ici, non maîtrisé; l'enfant qui perd parfois le fil est simplement encore en train de bâtir la régularité.",
+            "Confondre les mots de dizaine, par exemple dire vingt, trente, cinquante. Les mots de dizaine se ressemblent; dites-les lentement ensemble en insistant sur le premier son.",
+            "Réciter sans aucun lien avec la quantité. Associez la récitation à de vrais objets, comme des groupes de deux chaussettes ou de cinq jetons, pour que les nombres aient un sens."
+          ]
+        }
+      },
+      "activities": [
+        {
+          "activity": "tens-staircase",
+          "role": "primary",
+          "order": 1,
+          "status": "built"
+        },
+        {
+          "activity": "skip-count-hops",
+          "role": "primary",
+          "order": 2,
+          "status": "built"
+        }
+      ]
+    },
+    {
+      "id": "K-FL-1",
+      "topic": "FL",
+      "order": 1,
+      "referenceRows": [
+        "K.PSR.3"
+      ],
+      "title": {
+        "en": "Estimate \"about how many\"",
+        "fr": "Estimer « environ combien »"
+      },
+      "description": {
+        "en": "Guesses \"about 10\" before counting a set and checks by counting.",
+        "fr": "Devine « environ 10 » avant de compter un ensemble, puis vérifie en comptant."
+      },
+      "prerequisites": [],
+      "activities": [
+        {
+          "activity": "preschool-estimate",
+          "role": "primary",
+          "order": 1,
+          "status": "built",
+          "decision": "REDESIGN"
+        },
+        {
+          "activity": "jar-guess",
+          "role": "primary",
+          "order": 2,
+          "status": "built"
+        }
+      ]
+    },
+    {
+      "id": "K-FL-2",
+      "topic": "FL",
+      "order": 2,
+      "referenceRows": [
+        "K.AS.6",
+        "G1.MD.3"
+      ],
+      "label": "introduce-only",
+      "title": {
+        "en": "Doubles to 5 + 5",
+        "fr": "Les doubles jusqu'à 5 + 5"
+      },
+      "description": {
+        "en": "Recalls doubles up to 5 + 5 (\"double 4 is 8\").",
+        "fr": "Se rappelle les doubles jusqu'à 5 + 5 (« le double de 4, c'est 8 »)."
+      },
+      "prerequisites": [
+        "K-FL-1"
+      ],
+      "activities": [
+        {
+          "activity": "preschool-doubles",
+          "role": "primary",
+          "order": 1,
+          "status": "built",
+          "decision": "REDESIGN"
+        },
+        {
+          "activity": "mirror-doubles",
+          "role": "primary",
+          "order": 2,
+          "status": "built"
+        }
+      ]
+    },
+    {
+      "id": "K-FL-3",
+      "topic": "FL",
+      "order": 3,
+      "referenceRows": [
+        "G1.MD.3"
+      ],
+      "label": "introduce-only",
+      "title": {
+        "en": "Halves of even numbers to 20",
+        "fr": "Moitiés des nombres pairs jusqu'à 20"
+      },
+      "description": {
+        "en": "Shares an even number into two equal sets and says the half (\"half of 8 is 4\").",
+        "fr": "Partage un nombre pair en deux ensembles égaux et dit la moitié (« la moitié de 8, c'est 4 »)."
+      },
+      "prerequisites": [
+        "K-FL-2"
+      ],
+      "activities": [
+        {
+          "activity": "mirror-halves",
+          "role": "primary",
+          "order": 1,
+          "status": "built"
+        },
+        {
+          "activity": "two-plates-halves",
+          "role": "primary",
+          "order": 2,
+          "status": "built"
+        }
+      ]
+    },
+    {
+      "id": "K-FL-4",
+      "topic": "FL",
+      "order": 4,
+      "referenceRows": [
+        "K.AS.2",
+        "G1.MM.1"
+      ],
+      "title": {
+        "en": "Quick facts within 10",
+        "fr": "Calculs rapides dans la limite de 10"
+      },
+      "description": {
+        "en": "Answers simple ± within 10 quickly with no penalty for slow answers (\"4 and 3 — 7\").",
+        "fr": "Répond vite à de simples additions et soustractions dans la limite de 10, sans pénalité pour les réponses lentes (« 4 et 3 — 7 »)."
+      },
+      "prerequisites": [
+        "K-FL-3"
+      ],
+      "activities": [
+        {
+          "activity": "quick-twenty",
+          "role": "primary",
+          "order": 1,
+          "status": "built"
+        },
+        {
+          "activity": "fact-flash-cards",
+          "role": "primary",
+          "order": 2,
+          "status": "built"
+        }
+      ]
+    },
+    {
+      "id": "K-PV-1",
+      "topic": "PV",
+      "order": 1,
+      "referenceRows": [
+        "K.PV.1"
+      ],
+      "title": {
+        "en": "See how numbers to 10 are built",
+        "fr": "Voir comment les nombres jusqu'à 10 sont construits"
+      },
+      "description": {
+        "en": "Sees each number to 10 as a full part and an empty part, such as on a ten-frame (\"6 is 5 and 1 more, with 4 spaces left\").",
+        "fr": "Voit chaque nombre jusqu'à 10 comme une partie pleine et une partie vide, par exemple sur un cadre à dix cases (« 6, c'est 5 et 1 de plus, il reste 4 places »)."
+      },
+      "prerequisites": [],
+      "activities": [
+        {
+          "activity": "preschool-ten-frame",
+          "role": "primary",
+          "order": 1,
+          "status": "built",
+          "decision": "REDESIGN"
+        },
+        {
+          "activity": "fill-the-frame",
+          "role": "primary",
+          "order": 2,
+          "status": "built"
+        },
+        {
+          "activity": "which-frame-is-right",
+          "role": "primary",
+          "order": 3,
+          "status": "built"
+        },
+        {
+          "activity": "hide-the-counters",
+          "role": "primary",
+          "order": 4,
+          "status": "built"
+        }
+      ]
+    },
+    {
+      "id": "K-OP-1",
+      "topic": "OP",
+      "order": 1,
+      "referenceRows": [
+        "PK.AS.2",
+        "K.AS.1"
+      ],
+      "title": {
+        "en": "Join stories: act out and put together",
+        "fr": "Histoires de réunion : jouer et mettre ensemble"
+      },
+      "description": {
+        "en": "Acts out \"add to\" and \"put together\" stories within 10 with objects (\"3 ducks and 2 more come — 5 altogether\").",
+        "fr": "Joue des histoires d'ajout et de réunion jusqu'à 10 avec des objets (« 3 canards, 2 de plus arrivent — 5 en tout »)."
+      },
+      "prerequisites": [],
+      "activities": [
+        {
+          "activity": "preschool-act-out-add-take",
+          "role": "primary",
+          "order": 1,
+          "status": "built",
+          "decision": "REDESIGN"
+        },
+        {
+          "activity": "preschool-how-many-altogether",
+          "role": "primary",
+          "order": 2,
+          "status": "built",
+          "decision": "REDESIGN"
+        },
+        {
+          "activity": "preschool-all-together",
+          "role": "primary",
+          "order": 3,
+          "status": "built",
+          "decision": "REDESIGN"
+        }
+      ]
+    },
+    {
+      "id": "K-OP-2",
+      "topic": "OP",
+      "order": 2,
+      "referenceRows": [
+        "PK.AS.1",
+        "K.AS.1"
+      ],
+      "title": {
+        "en": "Separate stories: take away and how many left",
+        "fr": "Histoires de retrait : enlever et dire combien il reste"
+      },
+      "description": {
+        "en": "Acts out \"take from\" stories within 10 and says what is left (\"5 cookies, eat 2, 3 left\").",
+        "fr": "Joue des histoires de retrait jusqu'à 10 et dit ce qui reste (« 5 biscuits, on en mange 2, il en reste 3 »)."
+      },
+      "prerequisites": [
+        "K-OP-1"
+      ],
+      "activities": [
+        {
+          "activity": "preschool-how-many-left",
+          "role": "primary",
+          "order": 1,
+          "status": "built",
+          "decision": "REDESIGN"
+        },
+        {
+          "activity": "snack-nibbles",
+          "role": "primary",
+          "order": 2,
+          "status": "built"
+        },
+        {
+          "activity": "one-more-one-less",
+          "role": "primary",
+          "order": 3,
+          "status": "built"
+        }
+      ]
+    },
+    {
+      "id": "K-OP-3",
+      "topic": "OP",
+      "order": 3,
+      "referenceRows": [
+        "K.AS.1",
+        "K.AS.2"
+      ],
+      "title": {
+        "en": "Choose plus or minus for a story",
+        "fr": "Choisir plus ou moins pour une histoire"
+      },
+      "description": {
+        "en": "Says whether a story or picture needs joining or taking away (\"they fly away, so minus\").",
+        "fr": "Dit si une histoire ou une image demande de réunir ou d'enlever (« ils s'envolent, donc moins »)."
+      },
+      "prerequisites": [
+        "K-OP-2"
+      ],
+      "activities": [
+        {
+          "activity": "preschool-which-picture",
+          "role": "primary",
+          "order": 1,
+          "status": "built",
+          "decision": "TWEAK"
+        },
+        {
+          "activity": "preschool-story-plus-or-minus",
+          "role": "primary",
+          "order": 2,
+          "status": "built",
+          "decision": "REDESIGN"
+        }
+      ]
+    },
+    {
+      "id": "K-OP-4",
+      "topic": "OP",
+      "order": 4,
+      "referenceRows": [
+        "K.AS.2",
+        "K.AS.7"
+      ],
+      "title": {
+        "en": "Solve a story within 10",
+        "fr": "Résoudre une histoire dans la limite de 10"
+      },
+      "description": {
+        "en": "Solves a join or separate story with objects, fingers or a drawing (\"draw 4 flowers, 3 more, count: 7\").",
+        "fr": "Résout une histoire de réunion ou de retrait avec des objets, des doigts ou un dessin (« je dessine 4 fleurs, 3 de plus, je compte : 7 »)."
+      },
+      "prerequisites": [
+        "K-OP-3"
+      ],
+      "activities": [
+        {
+          "activity": "preschool-solve-it",
+          "role": "primary",
+          "order": 1,
+          "status": "built",
+          "decision": "REDESIGN"
+        },
+        {
+          "activity": "draw-the-story",
+          "role": "primary",
+          "order": 2,
+          "status": "built"
+        }
+      ]
+    },
+    {
+      "id": "K-OP-5",
+      "topic": "OP",
+      "order": 5,
+      "referenceRows": [
+        "K.AS.7"
+      ],
+      "title": {
+        "en": "Write a number sentence",
+        "fr": "Écrire une phrase mathématique"
+      },
+      "description": {
+        "en": "Writes or picks the number sentence that goes with a story (\"3 + 2 = 5\").",
+        "fr": "Écrit ou choisit la phrase mathématique qui correspond à une histoire (« 3 + 2 = 5 »)."
+      },
+      "prerequisites": [
+        "K-OP-4"
+      ],
+      "activities": [
+        {
+          "activity": "preschool-number-sentences",
+          "role": "primary",
+          "order": 1,
+          "status": "built",
+          "decision": "REDESIGN"
+        },
+        {
+          "activity": "sentence-builder",
+          "role": "primary",
+          "order": 2,
+          "status": "built"
+        }
+      ]
+    },
+    {
+      "id": "K-OP-6",
+      "topic": "OP",
+      "order": 6,
+      "referenceRows": [
+        "K.AS.4"
+      ],
+      "title": {
+        "en": "Find the partner that makes 10",
+        "fr": "Trouver le complément à 10"
+      },
+      "description": {
+        "en": "Names the number that goes with another to make 10 (\"7 and 3 make 10\").",
+        "fr": "Nomme le nombre qui va avec un autre pour faire 10 (« 7 et 3 font 10 »)."
+      },
+      "prerequisites": [
+        "K-OP-5"
+      ],
+      "activities": [
+        {
+          "activity": "preschool-make-ten",
+          "role": "primary",
+          "order": 1,
+          "status": "built",
+          "decision": "REDESIGN"
+        },
+        {
+          "activity": "make-ten-friends",
+          "role": "primary",
+          "order": 2,
+          "status": "built"
+        },
+        {
+          "activity": "ten-pairs-match",
+          "role": "primary",
+          "order": 3,
+          "status": "built"
+        }
+      ]
+    },
+    {
+      "id": "K-OP-7",
+      "topic": "OP",
+      "order": 7,
+      "referenceRows": [
+        "K.AS.5"
+      ],
+      "title": {
+        "en": "Facts within 5",
+        "fr": "Calculs dans la limite de 5"
+      },
+      "description": {
+        "en": "Recalls ± facts with totals up to 5 (\"2 + 3 = 5\", \"4 − 1 = 3\").",
+        "fr": "Se rappelle les additions et soustractions dont le total va jusqu'à 5 (« 2 + 3 = 5 », « 4 − 1 = 3 »)."
+      },
+      "prerequisites": [
+        "K-OP-6"
+      ],
+      "activities": [
+        {
+          "activity": "preschool-facts-within-five",
+          "role": "primary",
+          "order": 1,
+          "status": "built",
+          "decision": "REDESIGN"
+        },
+        {
+          "activity": "five-fact-fishing",
+          "role": "primary",
+          "order": 2,
+          "status": "built"
+        }
+      ]
+    },
+    {
+      "id": "K-OP-8",
+      "topic": "OP",
+      "order": 8,
+      "referenceRows": [
+        "G1.AS.2"
+      ],
+      "label": "introduce-only",
+      "title": {
+        "en": "First look at bridging into 11–20",
+        "fr": "Premier regard sur le passage de la dizaine (11 à 20)"
+      },
+      "description": {
+        "en": "Fills a ten-frame then adds the rest over 10 (\"8 + 5: 8 and 2 make 10, 3 more is 13\").",
+        "fr": "Remplit un cadre à dix cases puis ajoute le reste au-delà de 10 (« 8 + 5 : 8 et 2 font 10, 3 de plus, 13 »)."
+      },
+      "prerequisites": [
+        "K-OP-7"
+      ],
+      "activities": [
+        {
+          "activity": "bridge-to-twenty",
+          "role": "primary",
+          "order": 1,
+          "status": "built"
+        },
+        {
+          "activity": "teen-train",
+          "role": "primary",
+          "order": 2,
+          "status": "built"
+        }
+      ]
+    },
+    {
+      "id": "K-OP-9",
+      "topic": "OP",
+      "order": 9,
+      "referenceRows": [
+        "K.MD.1",
+        "G1.MD.2"
+      ],
+      "label": "introduce-only",
+      "title": {
+        "en": "Share fairly between 2 or 3",
+        "fr": "Partager équitablement entre 2 ou 3"
+      },
+      "description": {
+        "en": "Shares a set fairly and notices unequal shares (\"6 cookies for 2 friends: 3 each\"). No ÷ symbol.",
+        "fr": "Partage un ensemble équitablement et remarque les parts inégales (« 6 biscuits pour 2 amis : 3 chacun »). Pas de symbole ÷."
+      },
+      "prerequisites": [
+        "K-OP-8"
+      ],
+      "activities": [
+        {
+          "activity": "preschool-fair-shares",
+          "role": "primary",
+          "order": 1,
+          "status": "built",
+          "decision": "REDESIGN"
+        },
+        {
+          "activity": "fair-or-not-plates",
+          "role": "primary",
+          "order": 2,
+          "status": "built"
+        }
+      ]
+    },
+    {
+      "id": "K-OP-10",
+      "topic": "OP",
+      "order": 10,
+      "referenceRows": [
+        "G1.MD.1"
+      ],
+      "label": "introduce-only",
+      "title": {
+        "en": "Make equal groups",
+        "fr": "Former des groupes égaux"
+      },
+      "description": {
+        "en": "Makes groups with the same number in each (\"3 bags of 2\"). No × symbol.",
+        "fr": "Forme des groupes ayant le même nombre d'objets chacun (« 3 sacs de 2 »). Pas de symbole ×."
+      },
+      "prerequisites": [
+        "K-OP-9"
+      ],
+      "activities": [
+        {
+          "activity": "equal-groups-bags",
+          "role": "primary",
+          "order": 1,
+          "status": "built"
+        },
+        {
+          "activity": "groups-of-snap",
+          "role": "primary",
+          "order": 2,
+          "status": "built"
+        }
+      ]
+    },
+    {
+      "id": "K-FR-1",
+      "topic": "FR",
+      "order": 1,
+      "referenceRows": [
+        "G1.FR.1"
+      ],
+      "title": {
+        "en": "Equal and unequal parts",
+        "fr": "Parts égales et parts inégales"
+      },
+      "description": {
+        "en": "Tells a fair split from an uneven one (\"these two parts are not the same size\").",
+        "fr": "Distingue un partage équitable d'un partage inégal (« ces deux parts n'ont pas la même taille »)."
+      },
+      "prerequisites": [],
+      "activities": [
+        {
+          "activity": "preschool-fair-shares",
+          "role": "reuse",
+          "order": 1,
+          "status": "built"
+        },
+        {
+          "activity": "fair-cut-or-not",
+          "role": "primary",
+          "order": 2,
+          "status": "built"
+        }
+      ]
+    },
+    {
+      "id": "K-FR-2",
+      "topic": "FR",
+      "order": 2,
+      "referenceRows": [
+        "G1.FR.1"
+      ],
+      "title": {
+        "en": "Halves of shapes",
+        "fr": "Moitiés de formes"
+      },
+      "description": {
+        "en": "Folds or cuts a shape into 2 equal parts and names each one \"a half\".",
+        "fr": "Plie ou coupe une forme en 2 parts égales et nomme chacune « une moitié »."
+      },
+      "prerequisites": [
+        "K-FR-1"
+      ],
+      "activities": [
+        {
+          "activity": "fold-the-half",
+          "role": "primary",
+          "order": 1,
+          "status": "built"
+        },
+        {
+          "activity": "half-or-not",
+          "role": "primary",
+          "order": 2,
+          "status": "built"
+        }
+      ]
+    },
+    {
+      "id": "K-FR-3",
+      "topic": "FR",
+      "order": 3,
+      "referenceRows": [
+        "G1.FR.1",
+        "G1.FR.2"
+      ],
+      "label": "introduce-only",
+      "title": {
+        "en": "Quarters of shapes",
+        "fr": "Quarts de formes"
+      },
+      "description": {
+        "en": "Folds or cuts a shape into 4 equal parts and names a \"quarter\".",
+        "fr": "Plie ou coupe une forme en 4 parts égales et nomme « un quart »."
+      },
+      "prerequisites": [
+        "K-FR-2"
+      ],
+      "activities": [
+        {
+          "activity": "fold-halves-quarters",
+          "role": "primary",
+          "order": 1,
+          "status": "built"
+        },
+        {
+          "activity": "pizza-quarters",
+          "role": "primary",
+          "order": 2,
+          "status": "built"
+        }
+      ]
+    },
+    {
+      "id": "K-FR-4",
+      "topic": "FR",
+      "order": 4,
+      "referenceRows": [
+        "G1.FR.2"
+      ],
+      "title": {
+        "en": "Half of a set",
+        "fr": "Moitié d'un ensemble"
+      },
+      "description": {
+        "en": "Splits a small set in two equal parts and says \"half of 8 is 4\".",
+        "fr": "Partage un petit ensemble en deux parties égales et dit « la moitié de 8, c'est 4 »."
+      },
+      "prerequisites": [
+        "K-FR-3"
+      ],
+      "activities": [
+        {
+          "activity": "half-the-set",
+          "role": "primary",
+          "order": 1,
+          "status": "built"
+        },
+        {
+          "activity": "half-of-my-toys",
+          "role": "primary",
+          "order": 2,
+          "status": "built"
+        }
+      ]
+    },
+    {
+      "id": "K-NT-1",
+      "topic": "NT",
+      "order": 1,
+      "referenceRows": [
+        "K.ALG.3"
+      ],
+      "title": {
+        "en": "Make pairs with none left over",
+        "fr": "Former des paires sans reste"
+      },
+      "description": {
+        "en": "Pairs objects to 10 and says whether any are left over (\"6 makes 3 pairs, 7 leaves one over\").",
+        "fr": "Apparie des objets jusqu'à 10 et dit s'il en reste un (« 6 font 3 paires, 7 en laissent un de côté »)."
+      },
+      "prerequisites": [],
+      "activities": [
+        {
+          "activity": "preschool-pairs",
+          "role": "primary",
+          "order": 1,
+          "status": "built",
+          "decision": "REDESIGN"
+        },
+        {
+          "activity": "pair-up-partners",
+          "role": "primary",
+          "order": 2,
+          "status": "built"
+        }
+      ]
+    },
+    {
+      "id": "K-NT-2",
+      "topic": "NT",
+      "order": 2,
+      "referenceRows": [
+        "K.ALG.3"
+      ],
+      "label": "introduce-only",
+      "title": {
+        "en": "Even and odd by feel",
+        "fr": "Pair et impair à l'intuition"
+      },
+      "description": {
+        "en": "Sorts numbers to 10 into \"pairs up\" and \"one left over\" (\"8 pairs up, 9 does not\").",
+        "fr": "Trie les nombres jusqu'à 10 en « font des paires » et « il en reste un » (« 8 fait des paires, 9 non »)."
+      },
+      "prerequisites": [
+        "K-NT-1"
+      ],
+      "activities": [
+        {
+          "activity": "left-over-sock",
+          "role": "primary",
+          "order": 1,
+          "status": "built"
+        },
+        {
+          "activity": "even-odd-sort",
+          "role": "primary",
+          "order": 2,
+          "status": "built"
+        }
+      ]
+    },
+    {
+      "id": "K-ALG-1",
+      "topic": "ALG",
+      "order": 1,
+      "referenceRows": [
+        "PK.ALG.1"
+      ],
+      "title": {
+        "en": "Continue an AB pattern",
+        "fr": "Continuer une suite AB"
+      },
+      "description": {
+        "en": "Continues an AB pattern (\"red-blue, red-blue, … then red\").",
+        "fr": "Continue une suite AB (« rouge-bleu, rouge-bleu, … puis rouge »)."
+      },
+      "prerequisites": [],
+      "activities": [
+        {
+          "activity": "preschool-what-comes-next",
+          "role": "primary",
+          "order": 1,
+          "status": "built",
+          "decision": "TWEAK"
+        },
+        {
+          "activity": "ab-bead-string",
+          "role": "primary",
+          "order": 2,
+          "status": "built"
+        },
+        {
+          "activity": "clap-stomp-copy",
+          "role": "primary",
+          "order": 3,
+          "status": "built"
+        },
+        {
+          "activity": "pattern-train",
+          "role": "primary",
+          "order": 4,
+          "status": "built"
+        }
+      ]
+    },
+    {
+      "id": "K-ALG-2",
+      "topic": "ALG",
+      "order": 2,
+      "referenceRows": [
+        "K.ALG.1"
+      ],
+      "title": {
+        "en": "Name the unit and fix a mistake",
+        "fr": "Nommer le motif et corriger une erreur"
+      },
+      "description": {
+        "en": "Names the repeating unit and finds or fills what is wrong or missing (\"the unit is clap-stomp, this one broke it\").",
+        "fr": "Nomme le motif qui se répète et trouve ou comble ce qui est faux ou manquant (« le motif est tape-frappe, celui-ci l'a brisé »)."
+      },
+      "prerequisites": [
+        "K-ALG-1"
+      ],
+      "activities": [
+        {
+          "activity": "preschool-fill-the-gap",
+          "role": "primary",
+          "order": 1,
+          "status": "built",
+          "decision": "TWEAK"
+        },
+        {
+          "activity": "fix-the-pattern",
+          "role": "primary",
+          "order": 2,
+          "status": "built"
+        }
+      ]
+    },
+    {
+      "id": "K-ALG-3",
+      "topic": "ALG",
+      "order": 3,
+      "referenceRows": [
+        "K.ALG.1"
+      ],
+      "title": {
+        "en": "ABB and ABC patterns",
+        "fr": "Suites ABB et ABC"
+      },
+      "description": {
+        "en": "Continues ABB and ABC patterns (\"clap-stomp-stomp, clap-stomp-stomp\").",
+        "fr": "Continue des suites ABB et ABC (« tape-frappe-frappe, tape-frappe-frappe »)."
+      },
+      "prerequisites": [
+        "K-ALG-2"
+      ],
+      "activities": [
+        {
+          "activity": "abc-parade",
+          "role": "primary",
+          "order": 1,
+          "status": "built"
+        },
+        {
+          "activity": "abb-clap-stomp",
+          "role": "primary",
+          "order": 2,
+          "status": "built"
+        }
+      ]
+    },
+    {
+      "id": "K-ALG-4",
+      "topic": "ALG",
+      "order": 4,
+      "referenceRows": [
+        "K.ALG.1",
+        "K.ALG.2"
+      ],
+      "title": {
+        "en": "Create your own pattern",
+        "fr": "Créer sa propre suite"
+      },
+      "description": {
+        "en": "Builds a pattern with a chosen unit and explains it (\"my pattern goes star-heart-heart\").",
+        "fr": "Construit une suite avec un motif de son choix et l'explique (« ma suite fait étoile-cœur-cœur »)."
+      },
+      "prerequisites": [
+        "K-ALG-3"
+      ],
+      "activities": [
+        {
+          "activity": "pattern-maker",
+          "role": "primary",
+          "order": 1,
+          "status": "built"
+        },
+        {
+          "activity": "pattern-gallery",
+          "role": "primary",
+          "order": 2,
+          "status": "built"
+        }
+      ]
+    },
+    {
+      "id": "K-ALG-5",
+      "topic": "ALG",
+      "order": 5,
+      "referenceRows": [
+        "K.ALG.2"
+      ],
+      "title": {
+        "en": "Translate a pattern into another form",
+        "fr": "Traduire une suite sous une autre forme"
+      },
+      "description": {
+        "en": "Changes a pattern into another medium (\"clap-stomp = red-blue\").",
+        "fr": "Transforme une suite en une autre forme (« tape-frappe = rouge-bleu »)."
+      },
+      "prerequisites": [
+        "K-ALG-4"
+      ],
+      "activities": [
+        {
+          "activity": "preschool-pattern-translate",
+          "role": "primary",
+          "order": 1,
+          "status": "built",
+          "decision": "REDESIGN"
+        },
+        {
+          "activity": "sound-to-colour",
+          "role": "primary",
+          "order": 2,
+          "status": "built"
+        }
+      ]
+    },
+    {
+      "id": "K-MEA-1",
+      "topic": "MEA",
+      "order": 1,
+      "referenceRows": [
+        "PK.MEA.1",
+        "K.MEA.1"
+      ],
+      "title": {
+        "en": "Size words and which attribute to measure",
+        "fr": "Mots de grandeur et choix de ce qu'on mesure"
+      },
+      "description": {
+        "en": "Uses big/small, long/short, heavy/light, full/empty and picks the right attribute (\"measure length for a rope\").",
+        "fr": "Utilise grand/petit, long/court, lourd/léger, plein/vide et choisit la bonne grandeur à mesurer (« je mesure la longueur d'une corde »)."
+      },
+      "prerequisites": [],
+      "activities": [
+        {
+          "activity": "preschool-what-to-measure",
+          "role": "primary",
+          "order": 1,
+          "status": "built",
+          "decision": "REDESIGN"
+        },
+        {
+          "activity": "size-word-sort",
+          "role": "primary",
+          "order": 2,
+          "status": "built"
+        },
+        {
+          "activity": "size-word-match",
+          "role": "primary",
+          "order": 3,
+          "status": "built"
+        }
+      ]
+    },
+    {
+      "id": "K-MEA-2",
+      "topic": "MEA",
+      "order": 2,
+      "referenceRows": [
+        "PK.MEA.2",
+        "K.MEA.2"
+      ],
+      "title": {
+        "en": "Compare two lengths",
+        "fr": "Comparer deux longueurs"
+      },
+      "description": {
+        "en": "Lines up the ends and says which is longer or shorter (\"this pencil is longer\").",
+        "fr": "Aligne les bouts et dit lequel est plus long ou plus court (« ce crayon est plus long »)."
+      },
+      "prerequisites": [
+        "K-MEA-1"
+      ],
+      "activities": [
+        {
+          "activity": "preschool-longer-or-shorter",
+          "role": "primary",
+          "order": 1,
+          "status": "built",
+          "decision": "REDESIGN"
+        },
+        {
+          "activity": "line-up-the-ends",
+          "role": "primary",
+          "order": 2,
+          "status": "built"
+        },
+        {
+          "activity": "build-a-longer",
+          "role": "primary",
+          "order": 3,
+          "status": "built"
+        }
+      ]
+    },
+    {
+      "id": "K-MEA-3",
+      "topic": "MEA",
+      "order": 3,
+      "referenceRows": [
+        "PK.MEA.2",
+        "K.MEA.2"
+      ],
+      "title": {
+        "en": "Compare two weights",
+        "fr": "Comparer deux masses"
+      },
+      "description": {
+        "en": "Uses a balance or hands to say which is heavier or lighter (\"the apple is heavier\").",
+        "fr": "Utilise une balance ou les mains pour dire lequel est plus lourd ou plus léger (« la pomme est plus lourde »)."
+      },
+      "prerequisites": [
+        "K-MEA-2"
+      ],
+      "activities": [
+        {
+          "activity": "preschool-heavy-or-light",
+          "role": "primary",
+          "order": 1,
+          "status": "built",
+          "decision": "TWEAK"
+        },
+        {
+          "activity": "balance-play",
+          "role": "primary",
+          "order": 2,
+          "status": "built"
+        },
+        {
+          "activity": "heavy-light-bins",
+          "role": "primary",
+          "order": 3,
+          "status": "built"
+        }
+      ]
+    },
+    {
+      "id": "K-MEA-4",
+      "topic": "MEA",
+      "order": 4,
+      "referenceRows": [
+        "K.MEA.2"
+      ],
+      "title": {
+        "en": "Compare two capacities",
+        "fr": "Comparer deux capacités"
+      },
+      "description": {
+        "en": "Pours and says which holds more or less, full or empty (\"the jug holds more than the cup\").",
+        "fr": "Verse et dit lequel contient plus ou moins, plein ou vide (« la cruche contient plus que la tasse »)."
+      },
+      "prerequisites": [
+        "K-MEA-3"
+      ],
+      "activities": [
+        {
+          "activity": "preschool-holds-more",
+          "role": "primary",
+          "order": 1,
+          "status": "built",
+          "decision": "REDESIGN"
+        },
+        {
+          "activity": "pour-and-see",
+          "role": "primary",
+          "order": 2,
+          "status": "built"
+        }
+      ]
+    },
+    {
+      "id": "K-MEA-5",
+      "topic": "MEA",
+      "order": 5,
+      "referenceRows": [
+        "K.MEA.1"
+      ],
+      "title": {
+        "en": "Choose a tool",
+        "fr": "Choisir un outil"
+      },
+      "description": {
+        "en": "Picks the tool that measures the attribute (\"a ruler for length, a scale for weight\").",
+        "fr": "Choisit l'outil qui mesure la grandeur voulue (« une règle pour la longueur, une balance pour la masse »)."
+      },
+      "prerequisites": [
+        "K-MEA-4"
+      ],
+      "activities": [
+        {
+          "activity": "preschool-measuring-tools",
+          "role": "primary",
+          "order": 1,
+          "status": "built",
+          "decision": "REDESIGN"
+        },
+        {
+          "activity": "tool-match",
+          "role": "primary",
+          "order": 2,
+          "status": "built"
+        }
+      ]
+    },
+    {
+      "id": "K-MEA-6",
+      "topic": "MEA",
+      "order": 6,
+      "referenceRows": [
+        "PK.MEA.3",
+        "K.MEA.2",
+        "K.MEA.3"
+      ],
+      "title": {
+        "en": "Order 3–5 objects",
+        "fr": "Ranger 3 à 5 objets"
+      },
+      "description": {
+        "en": "Puts 3–5 objects in order by length, weight or capacity and finds the one in the middle.",
+        "fr": "Range 3 à 5 objets par longueur, masse ou capacité et trouve celui du milieu."
+      },
+      "prerequisites": [
+        "K-MEA-5"
+      ],
+      "activities": [
+        {
+          "activity": "preschool-order-objects",
+          "role": "primary",
+          "order": 1,
+          "status": "built",
+          "decision": "REDESIGN"
+        },
+        {
+          "activity": "preschool-goes-in-the-middle",
+          "role": "primary",
+          "order": 2,
+          "status": "built",
+          "decision": "REDESIGN"
+        },
+        {
+          "activity": "size-train",
+          "role": "primary",
+          "order": 3,
+          "status": "built"
+        }
+      ]
+    },
+    {
+      "id": "K-TIM-1",
+      "topic": "TIM",
+      "order": 1,
+      "referenceRows": [
+        "PK.TIM.1",
+        "K.TIM.1"
+      ],
+      "title": {
+        "en": "Order events with first, next, last",
+        "fr": "Ordonner des événements : d'abord, ensuite, enfin"
+      },
+      "description": {
+        "en": "Orders 3–5 pictures of a routine (\"brush teeth, then wash, then bed\").",
+        "fr": "Ordonne 3 à 5 images d'une routine (« se brosser les dents, puis se laver, puis dodo »)."
+      },
+      "prerequisites": [],
+      "activities": [
+        {
+          "activity": "preschool-routine-order",
+          "role": "primary",
+          "order": 1,
+          "status": "built",
+          "decision": "REDESIGN"
+        },
+        {
+          "activity": "story-strip-order",
+          "role": "primary",
+          "order": 2,
+          "status": "built"
+        },
+        {
+          "activity": "what-comes-next",
+          "role": "primary",
+          "order": 3,
+          "status": "built"
+        }
+      ]
+    },
+    {
+      "id": "K-TIM-2",
+      "topic": "TIM",
+      "order": 2,
+      "referenceRows": [
+        "PK.TIM.2",
+        "K.TIM.1"
+      ],
+      "title": {
+        "en": "Before, after, now, later",
+        "fr": "Avant, après, maintenant, plus tard"
+      },
+      "description": {
+        "en": "Uses before, after, now and later for events (\"lunch is before nap\").",
+        "fr": "Utilise avant, après, maintenant et plus tard pour des événements (« le dîner est avant la sieste »)."
+      },
+      "prerequisites": [
+        "K-TIM-1"
+      ],
+      "activities": [
+        {
+          "activity": "before-now-later",
+          "role": "primary",
+          "order": 1,
+          "status": "built"
+        },
+        {
+          "activity": "before-after-pairs",
+          "role": "primary",
+          "order": 2,
+          "status": "built"
+        },
+        {
+          "activity": "time-word-sort",
+          "role": "primary",
+          "order": 3,
+          "status": "built"
+        }
+      ]
+    },
+    {
+      "id": "K-TIM-3",
+      "topic": "TIM",
+      "order": 3,
+      "referenceRows": [
+        "PK.TIM.2"
+      ],
+      "title": {
+        "en": "Day, night, morning and evening",
+        "fr": "Jour, nuit, matin et soir"
+      },
+      "description": {
+        "en": "Says what happens in the day or at night, and in the morning or evening (\"stars come out at night\", \"we eat breakfast in the morning\").",
+        "fr": "Dit ce qui se passe le jour ou la nuit, et le matin ou le soir (« les étoiles sortent la nuit », « on déjeune le matin »)."
+      },
+      "prerequisites": [
+        "K-TIM-2"
+      ],
+      "activities": [
+        {
+          "activity": "preschool-when-does-it-happen",
+          "role": "primary",
+          "order": 1,
+          "status": "built",
+          "decision": "REDESIGN"
+        },
+        {
+          "activity": "sun-moon-sort",
+          "role": "primary",
+          "order": 2,
+          "status": "built"
+        },
+        {
+          "activity": "sky-clock-order",
+          "role": "primary",
+          "order": 3,
+          "status": "built"
+        }
+      ]
+    },
+    {
+      "id": "K-TIM-4",
+      "topic": "TIM",
+      "order": 4,
+      "referenceRows": [
+        "K.TIM.1"
+      ],
+      "title": {
+        "en": "Yesterday, today, tomorrow",
+        "fr": "Hier, aujourd'hui, demain"
+      },
+      "description": {
+        "en": "Names events as yesterday, today or tomorrow (\"we went to the park yesterday\").",
+        "fr": "Nomme des événements comme hier, aujourd'hui ou demain (« nous sommes allés au parc hier »)."
+      },
+      "prerequisites": [
+        "K-TIM-3"
+      ],
+      "activities": [
+        {
+          "activity": "preschool-yesterday-today-tomorrow",
+          "role": "primary",
+          "order": 1,
+          "status": "built",
+          "decision": "REDESIGN"
+        },
+        {
+          "activity": "calendar-corner",
+          "role": "primary",
+          "order": 2,
+          "status": "built"
+        }
+      ]
+    },
+    {
+      "id": "K-TIM-5",
+      "topic": "TIM",
+      "order": 5,
+      "referenceRows": [
+        "K.TIM.3"
+      ],
+      "title": {
+        "en": "Which takes longer",
+        "fr": "Ce qui dure le plus longtemps"
+      },
+      "description": {
+        "en": "Compares two activities (\"brushing teeth is shorter than a bath\").",
+        "fr": "Compare deux activités (« se brosser les dents est plus court qu'un bain »)."
+      },
+      "prerequisites": [
+        "K-TIM-4"
+      ],
+      "activities": [
+        {
+          "activity": "preschool-how-long",
+          "role": "primary",
+          "order": 1,
+          "status": "built",
+          "decision": "REDESIGN"
+        },
+        {
+          "activity": "race-the-timer",
+          "role": "primary",
+          "order": 2,
+          "status": "built"
+        }
+      ]
+    },
+    {
+      "id": "K-TIM-6",
+      "topic": "TIM",
+      "order": 6,
+      "referenceRows": [
+        "K.TIM.2"
+      ],
+      "title": {
+        "en": "Days of the week in order",
+        "fr": "Les jours de la semaine dans l'ordre"
+      },
+      "description": {
+        "en": "Says the seven days in order (\"Monday, Tuesday, Wednesday…\").",
+        "fr": "Dit les sept jours dans l'ordre (« lundi, mardi, mercredi… »)."
+      },
+      "prerequisites": [
+        "K-TIM-5"
+      ],
+      "activities": [
+        {
+          "activity": "preschool-days-in-order",
+          "role": "primary",
+          "order": 1,
+          "status": "built",
+          "decision": "REDESIGN"
+        },
+        {
+          "activity": "week-song",
+          "role": "primary",
+          "order": 2,
+          "status": "built"
+        }
+      ]
+    },
+    {
+      "id": "K-TIM-7",
+      "topic": "TIM",
+      "order": 7,
+      "referenceRows": [
+        "K.TIM.2"
+      ],
+      "title": {
+        "en": "The day before and after",
+        "fr": "Le jour d'avant et le jour d'après"
+      },
+      "description": {
+        "en": "Names the day after or before a given day (\"after Tuesday is Wednesday\").",
+        "fr": "Nomme le jour d'après ou d'avant un jour donné (« après mardi, c'est mercredi »)."
+      },
+      "prerequisites": [
+        "K-TIM-6"
+      ],
+      "activities": [
+        {
+          "activity": "preschool-day-after",
+          "role": "primary",
+          "order": 1,
+          "status": "built",
+          "decision": "REDESIGN"
+        },
+        {
+          "activity": "preschool-what-day-was-it",
+          "role": "primary",
+          "order": 2,
+          "status": "built",
+          "decision": "REDESIGN"
+        }
+      ]
+    },
+    {
+      "id": "K-MON-1",
+      "topic": "MON",
+      "order": 1,
+      "referenceRows": [
+        "K.MON.1"
+      ],
+      "title": {
+        "en": "Money buys things",
+        "fr": "L'argent sert à acheter"
+      },
+      "description": {
+        "en": "Knows that coins and notes buy things (\"I give money and get the toy\"). Local, non-gating.",
+        "fr": "Sait que les pièces et les billets servent à acheter (« je donne de l'argent et j'ai le jouet »). Selon la monnaie locale, sans exigence."
+      },
+      "prerequisites": [],
+      "activities": [
+        {
+          "activity": "preschool-money-play",
+          "role": "primary",
+          "order": 1,
+          "status": "built",
+          "decision": "REDESIGN"
+        },
+        {
+          "activity": "what-can-i-buy",
+          "role": "primary",
+          "order": 2,
+          "status": "built"
+        }
+      ]
+    },
+    {
+      "id": "K-MON-2",
+      "topic": "MON",
+      "order": 2,
+      "referenceRows": [
+        "K.MON.1"
+      ],
+      "title": {
+        "en": "Recognise local coins and pay with one",
+        "fr": "Reconnaître les pièces locales et payer avec l'une d'elles"
+      },
+      "description": {
+        "en": "Matches each coin to its picture and hands over the right coin for a toy; matches local notes to their pictures too. Local, non-gating.",
+        "fr": "Associe chaque pièce à son image et remet la bonne pièce pour un jouet ; associe aussi les billets locaux à leur image. Selon la monnaie locale, sans exigence."
+      },
+      "prerequisites": [
+        "K-MON-1"
+      ],
+      "activities": [
+        {
+          "activity": "coin-match-shop",
+          "role": "primary",
+          "order": 1,
+          "status": "built"
+        },
+        {
+          "activity": "coin-memory",
+          "role": "primary",
+          "order": 2,
+          "status": "built"
+        }
+      ]
+    },
+    {
+      "id": "K-GEO-1",
+      "topic": "GEO",
+      "order": 1,
+      "referenceRows": [
+        "PK.GEO.1",
+        "K.GEO.1"
+      ],
+      "title": {
+        "en": "Name circle, triangle, square",
+        "fr": "Nommer cercle, triangle, carré"
+      },
+      "description": {
+        "en": "Names the three basic flat shapes in any size or orientation (\"this is a triangle\").",
+        "fr": "Nomme les trois figures planes de base, de toute taille et dans toute orientation (« ceci est un triangle »)."
+      },
+      "prerequisites": [],
+      "activities": [
+        {
+          "activity": "preschool-name-shapes",
+          "role": "primary",
+          "order": 1,
+          "status": "built",
+          "decision": "TWEAK"
+        },
+        {
+          "activity": "shape-bingo",
+          "role": "primary",
+          "order": 2,
+          "status": "built"
+        },
+        {
+          "activity": "shape-sorter-box",
+          "role": "primary",
+          "order": 3,
+          "status": "built"
+        }
+      ]
+    },
+    {
+      "id": "K-GEO-2",
+      "topic": "GEO",
+      "order": 2,
+      "referenceRows": [
+        "K.GEO.1"
+      ],
+      "title": {
+        "en": "Rectangle and hexagon in any orientation",
+        "fr": "Rectangle et hexagone dans toute orientation"
+      },
+      "description": {
+        "en": "Recognises rectangles and hexagons, tilted or long and thin (\"a tilted rectangle is still a rectangle\").",
+        "fr": "Reconnaît les rectangles et les hexagones, penchés ou longs et minces (« un rectangle penché reste un rectangle »)."
+      },
+      "prerequisites": [
+        "K-GEO-1"
+      ],
+      "activities": [
+        {
+          "activity": "preschool-is-it-a-rectangle",
+          "role": "primary",
+          "order": 1,
+          "status": "built",
+          "decision": "REDESIGN"
+        },
+        {
+          "activity": "tilted-shapes",
+          "role": "primary",
+          "order": 2,
+          "status": "built"
+        }
+      ]
+    },
+    {
+      "id": "K-GEO-3",
+      "topic": "GEO",
+      "order": 3,
+      "referenceRows": [
+        "PK.GEO.2"
+      ],
+      "title": {
+        "en": "Match identical shapes",
+        "fr": "Associer des figures identiques"
+      },
+      "description": {
+        "en": "Matches same shapes of different sizes and colours (\"both are triangles\").",
+        "fr": "Associe des figures semblables de tailles et de couleurs différentes (« ce sont deux triangles »)."
+      },
+      "prerequisites": [
+        "K-GEO-2"
+      ],
+      "activities": [
+        {
+          "activity": "preschool-match-shapes",
+          "role": "primary",
+          "order": 1,
+          "status": "built",
+          "decision": "REDESIGN"
+        },
+        {
+          "activity": "shape-pairs-trail",
+          "role": "primary",
+          "order": 2,
+          "status": "built"
+        },
+        {
+          "activity": "shape-shadow-match",
+          "role": "primary",
+          "order": 3,
+          "status": "built"
+        }
+      ]
+    },
+    {
+      "id": "K-GEO-4",
+      "topic": "GEO",
+      "order": 4,
+      "referenceRows": [
+        "K.GEO.3"
+      ],
+      "title": {
+        "en": "Count sides",
+        "fr": "Compter les côtés"
+      },
+      "description": {
+        "en": "Counts the sides of a flat shape (\"a triangle has 3 sides\").",
+        "fr": "Compte les côtés d'une figure plane (« un triangle a 3 côtés »)."
+      },
+      "prerequisites": [
+        "K-GEO-3"
+      ],
+      "activities": [
+        {
+          "activity": "preschool-count-the-sides",
+          "role": "primary",
+          "order": 1,
+          "status": "built",
+          "decision": "REDESIGN"
+        },
+        {
+          "activity": "side-tapper",
+          "role": "primary",
+          "order": 2,
+          "status": "built"
+        }
+      ]
+    },
+    {
+      "id": "K-GEO-5",
+      "topic": "GEO",
+      "order": 5,
+      "referenceRows": [
+        "K.GEO.3"
+      ],
+      "title": {
+        "en": "Corners and curved edges",
+        "fr": "Coins et bords courbes"
+      },
+      "description": {
+        "en": "Tells corners from sides and straight edges from curved ones (\"a circle has no corners\").",
+        "fr": "Distingue les coins des côtés et les bords droits des bords courbes (« un cercle n'a pas de coins »)."
+      },
+      "prerequisites": [
+        "K-GEO-4"
+      ],
+      "activities": [
+        {
+          "activity": "preschool-sides-or-corners",
+          "role": "primary",
+          "order": 1,
+          "status": "built",
+          "decision": "REDESIGN"
+        },
+        {
+          "activity": "corners-and-curves",
+          "role": "primary",
+          "order": 2,
+          "status": "built"
+        },
+        {
+          "activity": "corner-pop",
+          "role": "primary",
+          "order": 3,
+          "status": "built"
+        }
+      ]
+    },
+    {
+      "id": "K-GEO-6",
+      "topic": "GEO",
+      "order": 6,
+      "referenceRows": [
+        "K.GEO.2"
+      ],
+      "title": {
+        "en": "Name solid shapes",
+        "fr": "Nommer les solides"
+      },
+      "description": {
+        "en": "Names cube, sphere, cylinder and cone (\"a ball is a sphere\").",
+        "fr": "Nomme le cube, la sphère, le cylindre et le cône (« un ballon est une sphère »)."
+      },
+      "prerequisites": [
+        "K-GEO-5"
+      ],
+      "activities": [
+        {
+          "activity": "preschool-name-the-thing",
+          "role": "primary",
+          "order": 1,
+          "status": "built",
+          "decision": "REDESIGN"
+        },
+        {
+          "activity": "preschool-solid-match",
+          "role": "primary",
+          "order": 2,
+          "status": "built",
+          "decision": "REDESIGN"
+        },
+        {
+          "activity": "solid-bingo",
+          "role": "primary",
+          "order": 3,
+          "status": "built"
+        }
+      ]
+    },
+    {
+      "id": "K-GEO-7",
+      "topic": "GEO",
+      "order": 7,
+      "referenceRows": [
+        "K.GEO.2"
+      ],
+      "title": {
+        "en": "Flat or solid",
+        "fr": "Figure plane ou solide"
+      },
+      "description": {
+        "en": "Says whether a shape is flat or solid (\"a coin is flat, a ball is solid\").",
+        "fr": "Dit si une forme est plane ou solide (« une pièce est plate, un ballon est un solide »)."
+      },
+      "prerequisites": [
+        "K-GEO-6"
+      ],
+      "activities": [
+        {
+          "activity": "preschool-solid-or-flat",
+          "role": "primary",
+          "order": 1,
+          "status": "built",
+          "decision": "REDESIGN"
+        },
+        {
+          "activity": "shadow-guess",
+          "role": "primary",
+          "order": 2,
+          "status": "built"
+        }
+      ]
+    },
+    {
+      "id": "K-GEO-8",
+      "topic": "GEO",
+      "order": 8,
+      "referenceRows": [
+        "PK.GEO.3"
+      ],
+      "title": {
+        "en": "Roll or stack",
+        "fr": "Rouler ou empiler"
+      },
+      "description": {
+        "en": "Finds which solids roll and which stack (\"a cylinder can roll and stack\").",
+        "fr": "Trouve quels solides roulent et lesquels s'empilent (« un cylindre peut rouler et s'empiler »)."
+      },
+      "prerequisites": [
+        "K-GEO-7"
+      ],
+      "activities": [
+        {
+          "activity": "preschool-roll-or-stack",
+          "role": "primary",
+          "order": 1,
+          "status": "built",
+          "decision": "REDESIGN"
+        },
+        {
+          "activity": "solids-roll-bins",
+          "role": "primary",
+          "order": 2,
+          "status": "built"
+        },
+        {
+          "activity": "stack-the-tower",
+          "role": "primary",
+          "order": 3,
+          "status": "built"
+        }
+      ]
+    },
+    {
+      "id": "K-GEO-9",
+      "topic": "GEO",
+      "order": 9,
+      "referenceRows": [
+        "PK.GEO.2",
+        "K.GEO.4"
+      ],
+      "title": {
+        "en": "Build bigger shapes from smaller ones",
+        "fr": "Construire de grandes figures avec de plus petites"
+      },
+      "description": {
+        "en": "Puts shapes together to make a new one (\"two triangles make a square\"); fits 3–5 pieces into an inset puzzle.",
+        "fr": "Assemble des figures pour en former une nouvelle (« deux triangles font un carré ») ; place 3 à 5 pièces dans un casse-tête à encastrer."
+      },
+      "prerequisites": [
+        "K-GEO-8"
+      ],
+      "activities": [
+        {
+          "activity": "preschool-bigger-shape",
+          "role": "primary",
+          "order": 1,
+          "status": "built",
+          "decision": "REDESIGN"
+        },
+        {
+          "activity": "tangram-two",
+          "role": "primary",
+          "order": 2,
+          "status": "built"
+        },
+        {
+          "activity": "two-make-one",
+          "role": "primary",
+          "order": 3,
+          "status": "built"
+        }
+      ]
+    },
+    {
+      "id": "K-GEO-10",
+      "topic": "GEO",
+      "order": 10,
+      "referenceRows": [
+        "K.GEO.5"
+      ],
+      "title": {
+        "en": "Spot shapes around us",
+        "fr": "Repérer les formes autour de nous"
+      },
+      "description": {
+        "en": "Finds shapes in the world (\"a wheel is a circle, a box is a cuboid\").",
+        "fr": "Trouve des formes dans le monde (« une roue est un cercle, une boîte est un prisme rectangulaire »)."
+      },
+      "prerequisites": [
+        "K-GEO-9"
+      ],
+      "activities": [
+        {
+          "activity": "preschool-shapes-around",
+          "role": "primary",
+          "order": 1,
+          "status": "built",
+          "decision": "REDESIGN"
+        },
+        {
+          "activity": "preschool-shape-hunt",
+          "role": "primary",
+          "order": 2,
+          "status": "built",
+          "decision": "TWEAK"
+        }
+      ]
+    },
+    {
+      "id": "K-POS-1",
+      "topic": "POS",
+      "order": 1,
+      "referenceRows": [
+        "PK.POS.1"
+      ],
+      "title": {
+        "en": "In, on, under, next to",
+        "fr": "Dans, sur, sous, à côté de"
+      },
+      "description": {
+        "en": "Places and finds things told with in, on, under, next to (\"the ball is under the table\").",
+        "fr": "Place et trouve des objets décrits avec dans, sur, sous, à côté de (« la balle est sous la table »)."
+      },
+      "prerequisites": [],
+      "activities": [
+        {
+          "activity": "preschool-where-is-the-ball",
+          "role": "primary",
+          "order": 1,
+          "status": "built",
+          "decision": "REDESIGN"
+        },
+        {
+          "activity": "teddy-room-tidy",
+          "role": "primary",
+          "order": 2,
+          "status": "built"
+        },
+        {
+          "activity": "find-the-toy",
+          "role": "primary",
+          "order": 3,
+          "status": "built"
+        }
+      ]
+    },
+    {
+      "id": "K-POS-2",
+      "topic": "POS",
+      "order": 2,
+      "referenceRows": [
+        "K.POS.1"
+      ],
+      "title": {
+        "en": "Above, below, beside, between, behind, in front of",
+        "fr": "Au-dessus, en dessous, près de, entre, derrière, devant"
+      },
+      "description": {
+        "en": "Finds things from clues like \"between the chair and the box\" or \"beside the lamp\".",
+        "fr": "Trouve des objets à partir d'indices comme « entre la chaise et la boîte » ou « près de la lampe »."
+      },
+      "prerequisites": [
+        "K-POS-1"
+      ],
+      "activities": [
+        {
+          "activity": "hide-the-teddy",
+          "role": "primary",
+          "order": 1,
+          "status": "built"
+        },
+        {
+          "activity": "behind-or-in-front",
+          "role": "primary",
+          "order": 2,
+          "status": "built"
+        }
+      ]
+    },
+    {
+      "id": "K-POS-3",
+      "topic": "POS",
+      "order": 3,
+      "referenceRows": [
+        "K.POS.3"
+      ],
+      "title": {
+        "en": "Copy an arrangement",
+        "fr": "Copier une disposition"
+      },
+      "description": {
+        "en": "Rebuilds a block or tile layout from a model (\"copy my tower\").",
+        "fr": "Reconstruit une disposition de blocs ou de tuiles à partir d'un modèle (« copie ma tour »)."
+      },
+      "prerequisites": [
+        "K-POS-2"
+      ],
+      "activities": [
+        {
+          "activity": "preschool-copy-build",
+          "role": "primary",
+          "order": 1,
+          "status": "built",
+          "decision": "REDESIGN"
+        },
+        {
+          "activity": "copy-my-layout",
+          "role": "primary",
+          "order": 2,
+          "status": "built"
+        }
+      ]
+    },
+    {
+      "id": "K-POS-4",
+      "topic": "POS",
+      "order": 4,
+      "referenceRows": [
+        "PK.POS.2"
+      ],
+      "title": {
+        "en": "Movement words",
+        "fr": "Mots de déplacement"
+      },
+      "description": {
+        "en": "Moves as told: up/down, forwards/backwards, towards/away (\"walk forwards, then away\").",
+        "fr": "Se déplace selon la consigne : haut/bas, en avant/en arrière, vers/loin de (« marche en avant, puis éloigne-toi »)."
+      },
+      "prerequisites": [
+        "K-POS-3"
+      ],
+      "activities": [
+        {
+          "activity": "preschool-robot-says",
+          "role": "primary",
+          "order": 1,
+          "status": "built",
+          "decision": "REDESIGN"
+        },
+        {
+          "activity": "move-like-me",
+          "role": "primary",
+          "order": 2,
+          "status": "built"
+        },
+        {
+          "activity": "robot-dance-moves",
+          "role": "primary",
+          "order": 3,
+          "status": "built"
+        }
+      ]
+    },
+    {
+      "id": "K-POS-5",
+      "topic": "POS",
+      "order": 5,
+      "referenceRows": [
+        "K.POS.2"
+      ],
+      "title": {
+        "en": "Follow a short route",
+        "fr": "Suivre un court trajet"
+      },
+      "description": {
+        "en": "Follows a route with a few steps (\"forward 3, turn\").",
+        "fr": "Suit un trajet de quelques étapes (« avancer de 3, tourner »)."
+      },
+      "prerequisites": [
+        "K-POS-4"
+      ],
+      "activities": [
+        {
+          "activity": "preschool-routes",
+          "role": "primary",
+          "order": 1,
+          "status": "built",
+          "decision": "REDESIGN"
+        },
+        {
+          "activity": "robot-grid-moves",
+          "role": "primary",
+          "order": 2,
+          "status": "built"
+        }
+      ]
+    },
+    {
+      "id": "K-POS-6",
+      "topic": "POS",
+      "order": 6,
+      "referenceRows": [
+        "K.POS.2"
+      ],
+      "title": {
+        "en": "Give a short route",
+        "fr": "Donner un court trajet"
+      },
+      "description": {
+        "en": "Tells a friend the steps to reach a goal (\"go forward 2, turn, forward 1\").",
+        "fr": "Dit à un ami les étapes pour atteindre un but (« avance de 2, tourne, avance de 1 »)."
+      },
+      "prerequisites": [
+        "K-POS-5"
+      ],
+      "activities": [
+        {
+          "activity": "tell-the-robot",
+          "role": "primary",
+          "order": 1,
+          "status": "built"
+        },
+        {
+          "activity": "treasure-map-route",
+          "role": "primary",
+          "order": 2,
+          "status": "built"
+        }
+      ]
+    },
+    {
+      "id": "K-DAT-1",
+      "topic": "DAT",
+      "order": 1,
+      "referenceRows": [
+        "PK.DAT.1"
+      ],
+      "title": {
+        "en": "Sort by one attribute",
+        "fr": "Trier selon un critère"
+      },
+      "description": {
+        "en": "Sorts objects by one attribute (\"all the red ones\").",
+        "fr": "Trie des objets selon un critère (« tous les rouges »)."
+      },
+      "prerequisites": [],
+      "activities": [
+        {
+          "activity": "preschool-odd-one-out",
+          "role": "primary",
+          "order": 1,
+          "status": "built",
+          "decision": "REDESIGN"
+        },
+        {
+          "activity": "preschool-sort-into-bins",
+          "role": "primary",
+          "order": 2,
+          "status": "built"
+        },
+        {
+          "activity": "sort-the-laundry",
+          "role": "primary",
+          "order": 3,
+          "status": "built"
+        }
+      ]
+    },
+    {
+      "id": "K-DAT-2",
+      "topic": "DAT",
+      "order": 2,
+      "referenceRows": [
+        "K.DAT.1"
+      ],
+      "title": {
+        "en": "Name the sorting rule",
+        "fr": "Nommer la règle de tri"
+      },
+      "description": {
+        "en": "Says the rule for a group (\"these are all round\").",
+        "fr": "Dit la règle d'un groupe (« ils sont tous ronds »)."
+      },
+      "prerequisites": [
+        "K-DAT-1"
+      ],
+      "activities": [
+        {
+          "activity": "preschool-name-the-group",
+          "role": "primary",
+          "order": 1,
+          "status": "built",
+          "decision": "REDESIGN"
+        },
+        {
+          "activity": "guess-my-rule",
+          "role": "primary",
+          "order": 2,
+          "status": "built"
+        }
+      ]
+    },
+    {
+      "id": "K-DAT-3",
+      "topic": "DAT",
+      "order": 3,
+      "referenceRows": [
+        "PK.DAT.2",
+        "K.DAT.1"
+      ],
+      "title": {
+        "en": "Count and order the groups",
+        "fr": "Compter et ordonner les groupes"
+      },
+      "description": {
+        "en": "Counts each sorted group and puts them in order (\"5 red, 3 blue\"), and pairs matching items or things that go together (\"cup and saucer\").",
+        "fr": "Compte chaque groupe trié et les range en ordre (« 5 rouges, 3 bleus »), et apparie des objets semblables ou qui vont ensemble (« tasse et soucoupe »)."
+      },
+      "prerequisites": [
+        "K-DAT-2"
+      ],
+      "activities": [
+        {
+          "activity": "preschool-sort-and-count",
+          "role": "primary",
+          "order": 1,
+          "status": "built",
+          "decision": "REDESIGN"
+        },
+        {
+          "activity": "shoe-shop-pairs",
+          "role": "primary",
+          "order": 2,
+          "status": "built"
+        },
+        {
+          "activity": "count-the-groups",
+          "role": "primary",
+          "order": 3,
+          "status": "built"
+        }
+      ]
+    },
+    {
+      "id": "K-DAT-4",
+      "topic": "DAT",
+      "order": 4,
+      "referenceRows": [
+        "K.DAT.2"
+      ],
+      "title": {
+        "en": "Build and read a picture graph",
+        "fr": "Construire et lire un graphique en images"
+      },
+      "description": {
+        "en": "Builds a real-object or picture graph and says which has more (\"more children like apples\").",
+        "fr": "Construit un graphique avec de vrais objets ou des images et dit lequel est plus nombreux (« plus d'enfants aiment les pommes »)."
+      },
+      "prerequisites": [
+        "K-DAT-3"
+      ],
+      "activities": [
+        {
+          "activity": "preschool-picture-graph",
+          "role": "primary",
+          "order": 1,
+          "status": "built",
+          "decision": "REDESIGN"
+        },
+        {
+          "activity": "real-object-graph",
+          "role": "primary",
+          "order": 2,
+          "status": "built"
+        }
+      ]
+    },
+    {
+      "id": "K-PSR-1",
+      "topic": "PSR",
+      "order": 1,
+      "referenceRows": [
+        "PK.PSR.1"
+      ],
+      "title": {
+        "en": "Math words in play",
+        "fr": "Les mots de maths pendant le jeu"
+      },
+      "description": {
+        "en": "Uses words such as more, fewer, same and equal in play (\"I have more\").",
+        "fr": "Utilise des mots comme plus, moins, autant et égal pendant le jeu (« j'en ai plus »)."
+      },
+      "prerequisites": [],
+      "activities": [
+        {
+          "activity": "preschool-quantity-words",
+          "role": "primary",
+          "order": 1,
+          "status": "built",
+          "decision": "REDESIGN"
+        },
+        {
+          "activity": "bigger-smaller-basket",
+          "role": "primary",
+          "order": 2,
+          "status": "built"
+        },
+        {
+          "activity": "make-it-fair",
+          "role": "primary",
+          "order": 3,
+          "status": "built"
+        }
+      ]
+    },
+    {
+      "id": "K-PSR-2",
+      "topic": "PSR",
+      "order": 2,
+      "referenceRows": [
+        "K.PSR.1"
+      ],
+      "title": {
+        "en": "Say how you know",
+        "fr": "Dire comment on le sait"
+      },
+      "description": {
+        "en": "Explains an answer (\"I counted\").",
+        "fr": "Explique une réponse (« j'ai compté »)."
+      },
+      "prerequisites": [
+        "K-PSR-1"
+      ],
+      "activities": [
+        {
+          "activity": "preschool-explain-answer",
+          "role": "primary",
+          "order": 1,
+          "status": "built",
+          "decision": "REDESIGN"
+        },
+        {
+          "activity": "show-me-how",
+          "role": "primary",
+          "order": 2,
+          "status": "built"
+        }
+      ]
+    },
+    {
+      "id": "K-PSR-3",
+      "topic": "PSR",
+      "order": 3,
+      "referenceRows": [
+        "K.PSR.2"
+      ],
+      "title": {
+        "en": "Enough for everyone?",
+        "fr": "Y en a-t-il assez pour tous ?"
+      },
+      "description": {
+        "en": "Matches items to children and says if there is enough (\"5 cups, 6 children — one short\").",
+        "fr": "Apparie des objets à des enfants et dit s'il y en a assez (« 5 tasses, 6 enfants — il en manque une »)."
+      },
+      "prerequisites": [
+        "K-PSR-2"
+      ],
+      "activities": [
+        {
+          "activity": "preschool-enough-for-all",
+          "role": "primary",
+          "order": 1,
+          "status": "built",
+          "decision": "REDESIGN"
+        },
+        {
+          "activity": "party-table",
+          "role": "primary",
+          "order": 2,
+          "status": "built"
+        }
+      ]
+    },
+    {
+      "id": "K-PSR-4",
+      "topic": "PSR",
+      "order": 4,
+      "referenceRows": [
+        "PK.PSR.2"
+      ],
+      "title": {
+        "en": "Keep trying another way",
+        "fr": "Essayer autrement"
+      },
+      "description": {
+        "en": "Tries again with a different way when a build or puzzle fails (\"that fell, try a wider base\").",
+        "fr": "Essaie une autre façon quand une construction ou un casse-tête échoue (« c'est tombé, essayons une base plus large »)."
+      },
+      "prerequisites": [
+        "K-PSR-3"
+      ],
+      "activities": [
+        {
+          "activity": "bridge-builder",
+          "role": "primary",
+          "order": 1,
+          "status": "built"
+        },
+        {
+          "activity": "build-it-again",
+          "role": "primary",
+          "order": 2,
+          "status": "built"
+        },
+        {
+          "activity": "puzzle-try-again",
+          "role": "primary",
+          "order": 3,
+          "status": "built"
+        }
+      ]
+    }
+  ]
+}

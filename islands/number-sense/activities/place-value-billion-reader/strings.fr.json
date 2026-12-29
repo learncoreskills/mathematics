@@ -1,0 +1,4 @@
+{
+  "label": "Lecteur de milliards",
+  "description": "Lis un nombre jusqu'aux milliards en mots et glisse les chiffres dans des cases groupées en milliards, millions, milliers et unités."
+}

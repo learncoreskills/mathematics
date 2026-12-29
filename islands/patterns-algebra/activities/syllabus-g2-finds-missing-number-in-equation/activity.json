@@ -1,0 +1,16 @@
+{
+  "id": "syllabus-g2-finds-missing-number-in-equation",
+  "version": "3.0.0",
+  "interfaceVersion": 1,
+  "format": "choice",
+  "grade": "G2",
+  "competencyIds": [
+    "math.mathematical-reasoning.finds-missing-number-in-equation"
+  ],
+  "tiers": [
+    1,
+    2,
+    3
+  ],
+  "icon": "🗝️"
+}

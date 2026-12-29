@@ -1,0 +1,15 @@
+{
+  "id": "last-digit-odd-even-sort",
+  "version": "2.0.0",
+  "interfaceVersion": 1,
+  "format": "choice",
+  "grade": "G2",
+  "competencyIds": [
+    "math.number-sense.counts-reads-writes-to-1000"
+  ],
+  "tiers": [
+    1,
+    2
+  ],
+  "icon": "🔢"
+}

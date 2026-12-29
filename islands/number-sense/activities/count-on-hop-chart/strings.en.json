@@ -1,0 +1,10 @@
+{
+  "label": "Frog Hop Count-On",
+  "prompt.one": "The frog starts on {start}. It hops {hop} time. Where does it land?",
+  "prompt.many": "The frog starts on {start}. It hops {hop} times. Where does it land?",
+  "count-on-hop-chart.startCounted": "Start on the number, then count the next ones.",
+  "count-on-hop-chart.tooFar": "One hop too many. Stop after the last hop.",
+  "count-on-hop-chart.hopsOnly": "That is how many hops. Say the number where the frog lands.",
+  "count-on-hop-chart.stayed": "The frog moved. Count on from the start.",
+  "description": "Tap the lily pads the frog hops over, then say which number it lands on."
+}

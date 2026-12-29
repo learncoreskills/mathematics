@@ -1,0 +1,14 @@
+{
+  "id": "syllabus-g1-half-and-quarter",
+  "version": "1.0.0",
+  "interfaceVersion": 1,
+  "format": "choice",
+  "competencyIds": [
+    "math.fractions.half-and-quarter"
+  ],
+  "tiers": [
+    1,
+    2
+  ],
+  "icon": "🍕"
+}

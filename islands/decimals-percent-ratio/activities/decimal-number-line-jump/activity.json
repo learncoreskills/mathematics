@@ -1,0 +1,15 @@
+{
+  "id": "decimal-number-line-jump",
+  "version": "2.0.0",
+  "interfaceVersion": 1,
+  "format": "choice",
+  "grade": "G3",
+  "competencyIds": [
+    "math.decimals.compares-orders-decimals-to-two-places"
+  ],
+  "tiers": [
+    1,
+    2
+  ],
+  "icon": "📏"
+}

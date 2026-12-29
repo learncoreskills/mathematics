@@ -1,0 +1,16 @@
+{
+  "id": "fraction-strip-add",
+  "version": "3.0.0",
+  "interfaceVersion": 1,
+  "format": "choice",
+  "grade": "G4",
+  "competencyIds": [
+    "math.fractions.generates-equivalent-fractions-and-simplifies"
+  ],
+  "tiers": [
+    1,
+    2,
+    3
+  ],
+  "icon": "🟦"
+}

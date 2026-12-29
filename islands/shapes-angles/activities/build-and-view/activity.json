@@ -1,0 +1,15 @@
+{
+  "id": "build-and-view",
+  "version": "2.0.0",
+  "interfaceVersion": 1,
+  "format": "choice",
+  "grade": "G3",
+  "competencyIds": [
+    "math.geometry.recognizes-3d-shapes-from-views"
+  ],
+  "tiers": [
+    1,
+    2
+  ],
+  "icon": "👀"
+}

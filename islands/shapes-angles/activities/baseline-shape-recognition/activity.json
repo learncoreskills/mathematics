@@ -1,0 +1,14 @@
+{
+  "id": "baseline-shape-recognition",
+  "version": "1.0.0",
+  "interfaceVersion": 1,
+  "format": "choice",
+  "competencyIds": [
+    "math.geometry.baseline-shapes"
+  ],
+  "tiers": [
+    "P",
+    1
+  ],
+  "icon": "🔺"
+}

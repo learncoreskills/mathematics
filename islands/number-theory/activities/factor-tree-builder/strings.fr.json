@@ -1,0 +1,4 @@
+{
+  "label": "L'arbre des facteurs",
+  "description": "Coupe un nombre le long de l'arbre et écris ses facteurs premiers du plus petit au plus grand."
+}

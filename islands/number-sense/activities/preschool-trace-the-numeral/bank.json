@@ -1,0 +1,897 @@
+[
+  {
+    "key": "b0",
+    "tier": 1,
+    "ids": [
+      "a",
+      "b",
+      "c",
+      "d"
+    ],
+    "correctIndex": 0,
+    "feedback": {
+      "b": "traceNumeral.feedback.firstStroke",
+      "c": "traceNumeral.feedback.firstStroke",
+      "d": "traceNumeral.feedback.firstStroke"
+    }
+  },
+  {
+    "key": "b1",
+    "tier": 1,
+    "ids": [
+      "a",
+      "b",
+      "c",
+      "d"
+    ],
+    "correctIndex": 1,
+    "feedback": {
+      "a": "traceNumeral.feedback.firstStroke",
+      "c": "traceNumeral.feedback.firstStroke",
+      "d": "traceNumeral.feedback.firstStroke"
+    }
+  },
+  {
+    "key": "b2",
+    "tier": 1,
+    "ids": [
+      "a",
+      "b",
+      "c",
+      "d"
+    ],
+    "correctIndex": 2,
+    "feedback": {
+      "a": "traceNumeral.feedback.firstStroke",
+      "b": "traceNumeral.feedback.firstStroke",
+      "d": "traceNumeral.feedback.firstStroke"
+    }
+  },
+  {
+    "key": "b3",
+    "tier": 1,
+    "ids": [
+      "a",
+      "b",
+      "c",
+      "d"
+    ],
+    "correctIndex": 3,
+    "feedback": {
+      "a": "traceNumeral.feedback.firstStroke",
+      "b": "traceNumeral.feedback.firstStroke",
+      "c": "traceNumeral.feedback.firstStroke"
+    }
+  },
+  {
+    "key": "b4",
+    "tier": 1,
+    "ids": [
+      "a",
+      "b",
+      "c",
+      "d"
+    ],
+    "correctIndex": 0,
+    "feedback": {
+      "b": "traceNumeral.feedback.firstStroke",
+      "c": "traceNumeral.feedback.firstStroke",
+      "d": "traceNumeral.feedback.firstStroke"
+    }
+  },
+  {
+    "key": "b5",
+    "tier": 1,
+    "ids": [
+      "a",
+      "b",
+      "c",
+      "d"
+    ],
+    "correctIndex": 1,
+    "feedback": {
+      "a": "traceNumeral.feedback.firstStroke",
+      "c": "traceNumeral.feedback.firstStroke",
+      "d": "traceNumeral.feedback.firstStroke"
+    }
+  },
+  {
+    "key": "b6",
+    "tier": 1,
+    "ids": [
+      "a",
+      "b",
+      "c",
+      "d"
+    ],
+    "correctIndex": 2,
+    "feedback": {
+      "a": "traceNumeral.feedback.firstStroke",
+      "b": "traceNumeral.feedback.firstStroke",
+      "d": "traceNumeral.feedback.firstStroke"
+    }
+  },
+  {
+    "key": "b7",
+    "tier": 1,
+    "ids": [
+      "a",
+      "b",
+      "c",
+      "d"
+    ],
+    "correctIndex": 3,
+    "feedback": {
+      "a": "traceNumeral.feedback.firstStroke",
+      "b": "traceNumeral.feedback.firstStroke",
+      "c": "traceNumeral.feedback.firstStroke"
+    }
+  },
+  {
+    "key": "b8",
+    "tier": 1,
+    "ids": [
+      "a",
+      "b",
+      "c",
+      "d"
+    ],
+    "correctIndex": 0,
+    "feedback": {
+      "b": "traceNumeral.feedback.firstStroke",
+      "c": "traceNumeral.feedback.firstStroke",
+      "d": "traceNumeral.feedback.firstStroke"
+    }
+  },
+  {
+    "key": "b9",
+    "tier": 2,
+    "ids": [
+      "a",
+      "b",
+      "c"
+    ],
+    "correctIndex": 1,
+    "feedback": {
+      "a": "traceNumeral.feedback.strokeCount",
+      "c": "traceNumeral.feedback.strokeCount"
+    }
+  },
+  {
+    "key": "b10",
+    "tier": 2,
+    "ids": [
+      "a",
+      "b",
+      "c"
+    ],
+    "correctIndex": 2,
+    "feedback": {
+      "a": "traceNumeral.feedback.strokeCount",
+      "b": "traceNumeral.feedback.strokeCount"
+    }
+  },
+  {
+    "key": "b11",
+    "tier": 2,
+    "ids": [
+      "a",
+      "b",
+      "c"
+    ],
+    "correctIndex": 0,
+    "feedback": {
+      "b": "traceNumeral.feedback.strokeCount",
+      "c": "traceNumeral.feedback.strokeCount"
+    }
+  },
+  {
+    "key": "b12",
+    "tier": 2,
+    "ids": [
+      "a",
+      "b",
+      "c"
+    ],
+    "correctIndex": 1,
+    "feedback": {
+      "a": "traceNumeral.feedback.strokeCount",
+      "c": "traceNumeral.feedback.strokeCount"
+    }
+  },
+  {
+    "key": "b13",
+    "tier": 2,
+    "ids": [
+      "a",
+      "b",
+      "c"
+    ],
+    "correctIndex": 2,
+    "feedback": {
+      "a": "traceNumeral.feedback.strokeCount",
+      "b": "traceNumeral.feedback.strokeCount"
+    }
+  },
+  {
+    "key": "b14",
+    "tier": 2,
+    "ids": [
+      "a",
+      "b",
+      "c"
+    ],
+    "correctIndex": 0,
+    "feedback": {
+      "b": "traceNumeral.feedback.strokeCount",
+      "c": "traceNumeral.feedback.strokeCount"
+    }
+  },
+  {
+    "key": "b15",
+    "tier": 2,
+    "ids": [
+      "a",
+      "b",
+      "c"
+    ],
+    "correctIndex": 1,
+    "feedback": {
+      "a": "traceNumeral.feedback.strokeCount",
+      "c": "traceNumeral.feedback.strokeCount"
+    }
+  },
+  {
+    "key": "b16",
+    "tier": 2,
+    "ids": [
+      "a",
+      "b",
+      "c"
+    ],
+    "correctIndex": 2,
+    "feedback": {
+      "a": "traceNumeral.feedback.strokeCount",
+      "b": "traceNumeral.feedback.strokeCount"
+    }
+  },
+  {
+    "key": "b17",
+    "tier": 2,
+    "ids": [
+      "a",
+      "b",
+      "c"
+    ],
+    "correctIndex": 0,
+    "feedback": {
+      "b": "traceNumeral.feedback.strokeCount",
+      "c": "traceNumeral.feedback.strokeCount"
+    }
+  },
+  {
+    "key": "b18",
+    "tier": 2,
+    "ids": [
+      "a",
+      "b",
+      "c"
+    ],
+    "correctIndex": 1,
+    "feedback": {
+      "a": "traceNumeral.feedback.strokeCount",
+      "c": "traceNumeral.feedback.strokeCount"
+    }
+  },
+  {
+    "key": "b19",
+    "tier": 3,
+    "ids": [
+      "d1,d0",
+      "d0,d1",
+      "d1,d3",
+      "d3,d0"
+    ],
+    "correctIndex": 0,
+    "scene": {
+      "type": "slot-order",
+      "variant": "strip",
+      "slots": [
+        {
+          "id": "s0",
+          "label": "slotOrder.slot.tens"
+        },
+        {
+          "id": "s1",
+          "label": "slotOrder.slot.units"
+        }
+      ],
+      "cards": [
+        {
+          "id": "d1",
+          "glyph": "1"
+        },
+        {
+          "id": "d0",
+          "glyph": "0"
+        },
+        {
+          "id": "d3",
+          "glyph": "3"
+        }
+      ],
+      "solution": [
+        "d1",
+        "d0"
+      ],
+      "hints": {
+        "wrong": "slotOrder.numeral.tensFirst"
+      },
+      "misses": {
+        "d0,d1": "slotOrder.numeral.tensFirst",
+        "d1,d3": "slotOrder.numeral.lookAlike",
+        "d3,d0": "slotOrder.numeral.tensFirst"
+      },
+      "layoutSeed": 16664
+    },
+    "feedback": {
+      "d0,d1": "slotOrder.numeral.tensFirst",
+      "d1,d3": "slotOrder.numeral.lookAlike",
+      "d3,d0": "slotOrder.numeral.tensFirst"
+    }
+  },
+  {
+    "key": "b20",
+    "tier": 3,
+    "ids": [
+      "d1,d1",
+      "d1,d5",
+      "d5,d1"
+    ],
+    "correctIndex": 0,
+    "scene": {
+      "type": "slot-order",
+      "variant": "strip",
+      "slots": [
+        {
+          "id": "s0",
+          "label": "slotOrder.slot.tens"
+        },
+        {
+          "id": "s1",
+          "label": "slotOrder.slot.units"
+        }
+      ],
+      "cards": [
+        {
+          "id": "d1",
+          "glyph": "1",
+          "copies": 2
+        },
+        {
+          "id": "d5",
+          "glyph": "5"
+        }
+      ],
+      "solution": [
+        "d1",
+        "d1"
+      ],
+      "hints": {
+        "wrong": "slotOrder.numeral.tensFirst"
+      },
+      "misses": {
+        "d1,d5": "slotOrder.numeral.lookAlike",
+        "d5,d1": "slotOrder.numeral.tensFirst"
+      },
+      "layoutSeed": 16665
+    },
+    "feedback": {
+      "d1,d5": "slotOrder.numeral.lookAlike",
+      "d5,d1": "slotOrder.numeral.tensFirst"
+    }
+  },
+  {
+    "key": "b21",
+    "tier": 3,
+    "ids": [
+      "d1,d2",
+      "d2,d1",
+      "d1,d7",
+      "d7,d2"
+    ],
+    "correctIndex": 0,
+    "scene": {
+      "type": "slot-order",
+      "variant": "strip",
+      "slots": [
+        {
+          "id": "s0",
+          "label": "slotOrder.slot.tens"
+        },
+        {
+          "id": "s1",
+          "label": "slotOrder.slot.units"
+        }
+      ],
+      "cards": [
+        {
+          "id": "d1",
+          "glyph": "1"
+        },
+        {
+          "id": "d2",
+          "glyph": "2"
+        },
+        {
+          "id": "d7",
+          "glyph": "7"
+        }
+      ],
+      "solution": [
+        "d1",
+        "d2"
+      ],
+      "hints": {
+        "wrong": "slotOrder.numeral.tensFirst"
+      },
+      "misses": {
+        "d2,d1": "slotOrder.numeral.tensFirst",
+        "d1,d7": "slotOrder.numeral.lookAlike",
+        "d7,d2": "slotOrder.numeral.tensFirst"
+      },
+      "layoutSeed": 16666
+    },
+    "feedback": {
+      "d2,d1": "slotOrder.numeral.tensFirst",
+      "d1,d7": "slotOrder.numeral.lookAlike",
+      "d7,d2": "slotOrder.numeral.tensFirst"
+    }
+  },
+  {
+    "key": "b22",
+    "tier": 3,
+    "ids": [
+      "d1,d3",
+      "d3,d1",
+      "d1,d6",
+      "d6,d3"
+    ],
+    "correctIndex": 0,
+    "scene": {
+      "type": "slot-order",
+      "variant": "strip",
+      "slots": [
+        {
+          "id": "s0",
+          "label": "slotOrder.slot.tens"
+        },
+        {
+          "id": "s1",
+          "label": "slotOrder.slot.units"
+        }
+      ],
+      "cards": [
+        {
+          "id": "d1",
+          "glyph": "1"
+        },
+        {
+          "id": "d3",
+          "glyph": "3"
+        },
+        {
+          "id": "d6",
+          "glyph": "6"
+        }
+      ],
+      "solution": [
+        "d1",
+        "d3"
+      ],
+      "hints": {
+        "wrong": "slotOrder.numeral.tensFirst"
+      },
+      "misses": {
+        "d3,d1": "slotOrder.numeral.tensFirst",
+        "d1,d6": "slotOrder.numeral.lookAlike",
+        "d6,d3": "slotOrder.numeral.tensFirst"
+      },
+      "layoutSeed": 16667
+    },
+    "feedback": {
+      "d3,d1": "slotOrder.numeral.tensFirst",
+      "d1,d6": "slotOrder.numeral.lookAlike",
+      "d6,d3": "slotOrder.numeral.tensFirst"
+    }
+  },
+  {
+    "key": "b23",
+    "tier": 3,
+    "ids": [
+      "d1,d4",
+      "d4,d1",
+      "d1,d8",
+      "d8,d4"
+    ],
+    "correctIndex": 0,
+    "scene": {
+      "type": "slot-order",
+      "variant": "strip",
+      "slots": [
+        {
+          "id": "s0",
+          "label": "slotOrder.slot.tens"
+        },
+        {
+          "id": "s1",
+          "label": "slotOrder.slot.units"
+        }
+      ],
+      "cards": [
+        {
+          "id": "d1",
+          "glyph": "1"
+        },
+        {
+          "id": "d4",
+          "glyph": "4"
+        },
+        {
+          "id": "d8",
+          "glyph": "8"
+        }
+      ],
+      "solution": [
+        "d1",
+        "d4"
+      ],
+      "hints": {
+        "wrong": "slotOrder.numeral.tensFirst"
+      },
+      "misses": {
+        "d4,d1": "slotOrder.numeral.tensFirst",
+        "d1,d8": "slotOrder.numeral.lookAlike",
+        "d8,d4": "slotOrder.numeral.tensFirst"
+      },
+      "layoutSeed": 16668
+    },
+    "feedback": {
+      "d4,d1": "slotOrder.numeral.tensFirst",
+      "d1,d8": "slotOrder.numeral.lookAlike",
+      "d8,d4": "slotOrder.numeral.tensFirst"
+    }
+  },
+  {
+    "key": "b24",
+    "tier": 3,
+    "ids": [
+      "d1,d5",
+      "d5,d1",
+      "d1,d0",
+      "d0,d5"
+    ],
+    "correctIndex": 0,
+    "scene": {
+      "type": "slot-order",
+      "variant": "strip",
+      "slots": [
+        {
+          "id": "s0",
+          "label": "slotOrder.slot.tens"
+        },
+        {
+          "id": "s1",
+          "label": "slotOrder.slot.units"
+        }
+      ],
+      "cards": [
+        {
+          "id": "d1",
+          "glyph": "1"
+        },
+        {
+          "id": "d5",
+          "glyph": "5"
+        },
+        {
+          "id": "d0",
+          "glyph": "0"
+        }
+      ],
+      "solution": [
+        "d1",
+        "d5"
+      ],
+      "hints": {
+        "wrong": "slotOrder.numeral.tensFirst"
+      },
+      "misses": {
+        "d5,d1": "slotOrder.numeral.tensFirst",
+        "d1,d0": "slotOrder.numeral.lookAlike",
+        "d0,d5": "slotOrder.numeral.tensFirst"
+      },
+      "layoutSeed": 16669
+    },
+    "feedback": {
+      "d5,d1": "slotOrder.numeral.tensFirst",
+      "d1,d0": "slotOrder.numeral.lookAlike",
+      "d0,d5": "slotOrder.numeral.tensFirst"
+    }
+  },
+  {
+    "key": "b25",
+    "tier": 4,
+    "ids": [
+      "d1,d6",
+      "d6,d1",
+      "d1,d9",
+      "d9,d6"
+    ],
+    "correctIndex": 0,
+    "scene": {
+      "type": "slot-order",
+      "variant": "strip",
+      "slots": [
+        {
+          "id": "s0"
+        },
+        {
+          "id": "s1"
+        }
+      ],
+      "cards": [
+        {
+          "id": "d1",
+          "glyph": "1"
+        },
+        {
+          "id": "d6",
+          "glyph": "6"
+        },
+        {
+          "id": "d9",
+          "glyph": "9"
+        }
+      ],
+      "solution": [
+        "d1",
+        "d6"
+      ],
+      "hints": {
+        "wrong": "slotOrder.numeral.tensFirst"
+      },
+      "misses": {
+        "d6,d1": "slotOrder.numeral.tensFirst",
+        "d1,d9": "slotOrder.numeral.lookAlike",
+        "d9,d6": "slotOrder.numeral.tensFirst"
+      },
+      "layoutSeed": 16701
+    },
+    "feedback": {
+      "d6,d1": "slotOrder.numeral.tensFirst",
+      "d1,d9": "slotOrder.numeral.lookAlike",
+      "d9,d6": "slotOrder.numeral.tensFirst"
+    }
+  },
+  {
+    "key": "b26",
+    "tier": 4,
+    "ids": [
+      "d1,d7",
+      "d7,d1",
+      "d1,d2",
+      "d2,d7"
+    ],
+    "correctIndex": 0,
+    "scene": {
+      "type": "slot-order",
+      "variant": "strip",
+      "slots": [
+        {
+          "id": "s0"
+        },
+        {
+          "id": "s1"
+        }
+      ],
+      "cards": [
+        {
+          "id": "d1",
+          "glyph": "1"
+        },
+        {
+          "id": "d7",
+          "glyph": "7"
+        },
+        {
+          "id": "d2",
+          "glyph": "2"
+        }
+      ],
+      "solution": [
+        "d1",
+        "d7"
+      ],
+      "hints": {
+        "wrong": "slotOrder.numeral.tensFirst"
+      },
+      "misses": {
+        "d7,d1": "slotOrder.numeral.tensFirst",
+        "d1,d2": "slotOrder.numeral.lookAlike",
+        "d2,d7": "slotOrder.numeral.tensFirst"
+      },
+      "layoutSeed": 16702
+    },
+    "feedback": {
+      "d7,d1": "slotOrder.numeral.tensFirst",
+      "d1,d2": "slotOrder.numeral.lookAlike",
+      "d2,d7": "slotOrder.numeral.tensFirst"
+    }
+  },
+  {
+    "key": "b27",
+    "tier": 4,
+    "ids": [
+      "d1,d8",
+      "d8,d1",
+      "d1,d3",
+      "d3,d8"
+    ],
+    "correctIndex": 0,
+    "scene": {
+      "type": "slot-order",
+      "variant": "strip",
+      "slots": [
+        {
+          "id": "s0"
+        },
+        {
+          "id": "s1"
+        }
+      ],
+      "cards": [
+        {
+          "id": "d1",
+          "glyph": "1"
+        },
+        {
+          "id": "d8",
+          "glyph": "8"
+        },
+        {
+          "id": "d3",
+          "glyph": "3"
+        }
+      ],
+      "solution": [
+        "d1",
+        "d8"
+      ],
+      "hints": {
+        "wrong": "slotOrder.numeral.tensFirst"
+      },
+      "misses": {
+        "d8,d1": "slotOrder.numeral.tensFirst",
+        "d1,d3": "slotOrder.numeral.lookAlike",
+        "d3,d8": "slotOrder.numeral.tensFirst"
+      },
+      "layoutSeed": 16703
+    },
+    "feedback": {
+      "d8,d1": "slotOrder.numeral.tensFirst",
+      "d1,d3": "slotOrder.numeral.lookAlike",
+      "d3,d8": "slotOrder.numeral.tensFirst"
+    }
+  },
+  {
+    "key": "b28",
+    "tier": 4,
+    "ids": [
+      "d1,d9",
+      "d9,d1",
+      "d1,d6",
+      "d6,d9"
+    ],
+    "correctIndex": 0,
+    "scene": {
+      "type": "slot-order",
+      "variant": "strip",
+      "slots": [
+        {
+          "id": "s0"
+        },
+        {
+          "id": "s1"
+        }
+      ],
+      "cards": [
+        {
+          "id": "d1",
+          "glyph": "1"
+        },
+        {
+          "id": "d9",
+          "glyph": "9"
+        },
+        {
+          "id": "d6",
+          "glyph": "6"
+        }
+      ],
+      "solution": [
+        "d1",
+        "d9"
+      ],
+      "hints": {
+        "wrong": "slotOrder.numeral.tensFirst"
+      },
+      "misses": {
+        "d9,d1": "slotOrder.numeral.tensFirst",
+        "d1,d6": "slotOrder.numeral.lookAlike",
+        "d6,d9": "slotOrder.numeral.tensFirst"
+      },
+      "layoutSeed": 16704
+    },
+    "feedback": {
+      "d9,d1": "slotOrder.numeral.tensFirst",
+      "d1,d6": "slotOrder.numeral.lookAlike",
+      "d6,d9": "slotOrder.numeral.tensFirst"
+    }
+  },
+  {
+    "key": "b29",
+    "tier": 4,
+    "ids": [
+      "d2,d0",
+      "d0,d2",
+      "d2,d8",
+      "d8,d0"
+    ],
+    "correctIndex": 0,
+    "scene": {
+      "type": "slot-order",
+      "variant": "strip",
+      "slots": [
+        {
+          "id": "s0"
+        },
+        {
+          "id": "s1"
+        }
+      ],
+      "cards": [
+        {
+          "id": "d2",
+          "glyph": "2"
+        },
+        {
+          "id": "d0",
+          "glyph": "0"
+        },
+        {
+          "id": "d8",
+          "glyph": "8"
+        }
+      ],
+      "solution": [
+        "d2",
+        "d0"
+      ],
+      "hints": {
+        "wrong": "slotOrder.numeral.tensFirst"
+      },
+      "misses": {
+        "d0,d2": "slotOrder.numeral.tensFirst",
+        "d2,d8": "slotOrder.numeral.lookAlike",
+        "d8,d0": "slotOrder.numeral.tensFirst"
+      },
+      "layoutSeed": 16705
+    },
+    "feedback": {
+      "d0,d2": "slotOrder.numeral.tensFirst",
+      "d2,d8": "slotOrder.numeral.lookAlike",
+      "d8,d0": "slotOrder.numeral.tensFirst"
+    }
+  }
+]

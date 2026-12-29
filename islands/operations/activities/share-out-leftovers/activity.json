@@ -1,0 +1,15 @@
+{
+  "id": "share-out-leftovers",
+  "version": "2.0.0",
+  "interfaceVersion": 1,
+  "format": "choice",
+  "grade": "G3",
+  "competencyIds": [
+    "math.division.divides-with-remainder"
+  ],
+  "tiers": [
+    1,
+    2
+  ],
+  "icon": "🍪"
+}

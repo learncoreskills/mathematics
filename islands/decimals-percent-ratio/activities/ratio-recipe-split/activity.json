@@ -1,0 +1,15 @@
+{
+  "id": "ratio-recipe-split",
+  "version": "2.0.0",
+  "interfaceVersion": 1,
+  "format": "choice",
+  "grade": "G6",
+  "competencyIds": [
+    "math.number-sense.understands-ratio-shares-quantity"
+  ],
+  "tiers": [
+    1,
+    2
+  ],
+  "icon": "🍰"
+}

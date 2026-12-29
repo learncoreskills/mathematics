@@ -1,0 +1,15 @@
+{
+  "id": "syllabus-g4-reads-two-way-tables-and-timetables",
+  "version": "2.0.0",
+  "interfaceVersion": 1,
+  "format": "choice",
+  "grade": "G4",
+  "competencyIds": [
+    "math.data.reads-two-way-tables-and-timetables"
+  ],
+  "tiers": [
+    1,
+    2
+  ],
+  "icon": "🗂️"
+}

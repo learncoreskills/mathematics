@@ -1,0 +1,16 @@
+{
+  "label": "Clap Stomp Copy",
+  "ui.title.alg.echo": "Echo the Beat",
+  "q.echo": "Copy the beat! Play the next {n} beats.",
+  "echo.lane": "The beat",
+  "echo.pads": "The pads",
+  "echo.spot": "empty beat",
+  "echo.listen": "Listen",
+  "reason.other-pad": "The beat uses only two sounds. Find the two in the beat.",
+  "reason.wrong-start": "Look at the last beat. The other sound comes next.",
+  "reason.same-twice": "The two sounds take turns. Never the same one twice in a row.",
+  "hint.1": "Press Listen. Say each beat out loud.",
+  "hint.2": "Two sounds take turns, again and again. Which two?",
+  "hint.3": "Point to the last beat. Play the other sound. Keep taking turns.",
+  "description": "Copy the clap and stomp beat by tapping the two big buttons in order."
+}

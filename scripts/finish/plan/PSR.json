@@ -1,0 +1,522 @@
+{
+ "bigger-smaller-basket": {
+  "title": "Bigger Smaller Basket",
+  "play": "Two baskets of puzzle pieces sit side by side, and the child drags a 'more' or 'fewer' word card onto each basket to say which is which.",
+  "key": "label larger and smaller group with words"
+ },
+ "make-it-fair": {
+  "title": "Even Up the Pieces",
+  "play": "Two friends have uneven piles of puzzle pieces, and the child taps to move or remove pieces until both piles are the same.",
+  "key": "even out two groups to equal"
+ },
+ "preschool-quantity-words": {
+  "title": "Say It with Words",
+  "play": "A puppet says 'I have more than you', 'fewer' or 'the same', and the child fills a tray with the right number of pieces to match.",
+  "key": "build a group matching a spoken comparison word"
+ },
+ "preschool-explain-answer": {
+  "title": "How Do You Know?",
+  "play": "After a character finds an answer, the child taps the picture card (counted, matched, looked) that shows how they did it.",
+  "key": "pick which action found the answer"
+ },
+ "show-me-how": {
+  "title": "Show Me How",
+  "play": "The child touches each puzzle piece once as a friendly owl counts along, showing the owl how they got the number.",
+  "key": "demonstrate a count by touching each once"
+ },
+ "party-table": {
+  "title": "Party Table",
+  "play": "Children sit at a party table and the child drags one cup to each seat, then sees whether any child or cup is left over.",
+  "key": "match cups to children one-to-one"
+ },
+ "preschool-enough-for-all": {
+  "title": "Enough for Everyone?",
+  "play": "A sign shows how many hats and how many children there are, and the child taps 'enough', 'one short' or 'extra'.",
+  "key": "judge enough from two given counts"
+ },
+ "bridge-builder": {
+  "title": "Bridge Builder",
+  "play": "The child lays planks across a gap and tests the bridge, and when it wobbles and falls they rebuild it with a wider base.",
+  "key": "adjust a build after it collapses"
+ },
+ "puzzle-try-again": {
+  "title": "Puzzle Try Again",
+  "play": "A jigsaw piece won't fit, so the child turns it, flips it or tries another gap until it clicks in.",
+  "key": "try other turns and spots until it fits"
+ },
+ "plus-or-minus-story-sort": {
+  "title": "Plus or Minus Sort",
+  "play": "Short story cards drop down and the child sorts each into a plus bin or a minus bin.",
+  "key": "sort stories by add or subtract"
+ },
+ "syllabus-g1-choose-addition-or-subtraction": {
+  "title": "Addition or Subtraction?",
+  "play": "The child flips a + or − switch on a lock for a story and watches whether the answer grows or shrinks from the start amount, then keeps the sign that makes sense.",
+  "key": "test a sign by whether the total grows or shrinks"
+ },
+ "act-it-out-stories": {
+  "title": "Act It Out Stories",
+  "play": "The child slides tokens around a little stage to act out each story as it is read, then watches the result.",
+  "key": "act out a story with movable tokens"
+ },
+ "story-type-detective": {
+  "title": "Story Detective",
+  "play": "The child taps the clue words in a story, such as 'how many more' or 'altogether', and then stamps the story type badge.",
+  "key": "highlight clue words, name the story type"
+ },
+ "syllabus-g2-solves-one-step-word-problem": {
+  "title": "Missing Question",
+  "play": "A story arrives without its question, and the child picks the question its numbers can answer and then solves it.",
+  "key": "choose the question the numbers can answer"
+ },
+ "hidden-number-stories": {
+  "title": "Hidden Number Stories",
+  "play": "A cup hides part of a story, and the child puts tokens in it and presses play until the before and after scenes match.",
+  "key": "adjust a hidden amount until scenes match"
+ },
+ "syllabus-g1-unknown-start-change-or-result": {
+  "title": "Find the Missing Part of a Story",
+  "play": "A start, change and result strip has one box covered, and the child types the missing number and checks it by replaying the story.",
+  "key": "type the missing part in a start-change-result strip"
+ },
+ "cube-bar-story": {
+  "title": "Cube Bar Story",
+  "play": "The child snaps cubes into a bar for a story and crosses out the ones that leave to show what happened.",
+  "key": "draw a story as crossed-out cubes"
+ },
+ "story-to-sentence-match": {
+  "title": "Which Story Fits?",
+  "play": "A number sentence such as 5 − 2 = 3 is shown on a card, and the child watches three short picture stories and taps the one that matches the sentence.",
+  "key": "choose the picture story that matches a number sentence"
+ },
+ "syllabus-g1-represents-problem-as-number-sentence": {
+  "title": "Match the Story to a Number Sentence",
+  "play": "The child drags each part of a number sentence onto the matching part of the animated story scene so every number lights up its objects.",
+  "key": "link each sentence part to a story part"
+ },
+ "explain-it-to-the-puppet": {
+  "title": "Explain It to the Puppet",
+  "play": "The child picks word chips to build a sentence telling the puppet how an answer was found.",
+  "key": "build a sentence telling the method"
+ },
+ "tell-how-you-know": {
+  "title": "Tell How You Know",
+  "play": "A spoken explanation plays and the child taps the one of three short replays that shows that working.",
+  "key": "match a spoken explanation to its working"
+ },
+ "spot-the-wrong-answer": {
+  "title": "Spot the Wrong Answer",
+  "play": "A row of finished sums sits on a shelf and the child taps the one that is wrong, using an add-back or rough-estimate check.",
+  "key": "find the wrong calculation among several"
+ },
+ "syllabus-g1-checks-an-answer-another-way": {
+  "title": "Checking My Answer",
+  "play": "The child feeds a subtraction answer into an add-back machine and sees whether it returns to the starting number.",
+  "key": "undo an answer with the inverse operation"
+ },
+ "choose-the-operation": {
+  "title": "Choose the Operation",
+  "play": "The child hops a frog forward or back along a number line to match a story and lands on the answer.",
+  "key": "hop forward or back on a line to solve"
+ },
+ "story-to-number-sentence": {
+  "title": "Story Ticket",
+  "play": "The child drags the needed numbers out of a story text, leaving the extra number behind, into a sentence frame and picks the sign.",
+  "key": "pick needed numbers from text, ignore extra"
+ },
+ "equal-groups-stories": {
+  "title": "Equal Groups Stories",
+  "play": "The child fills the stated number of bags with the stated number of items each, then counts the total.",
+  "key": "fill equal bags to find the total"
+ },
+ "times-or-divide-pick": {
+  "title": "Times or Divide Pick",
+  "play": "A picture of items in equal groups appears and the child picks which of two stories (times or divide) it could tell.",
+  "key": "match a grouped picture to a times or divide story"
+ },
+ "step-by-step-split": {
+  "title": "Step by Step Split",
+  "play": "The child drops the two parts of a story onto two stepping stones and works out the middle number on the first stone before crossing.",
+  "key": "split a problem into two steps with a middle answer"
+ },
+ "syllabus-g2-solves-two-step-addition-subtraction-problems": {
+  "title": "Two-Step Problems",
+  "play": "Before solving, the child guesses whether the final amount ends up above or below the start, then works through both steps to check.",
+  "key": "predict higher or lower than start, then solve"
+ },
+ "two-step-shop-story": {
+  "title": "Two-Step Shop",
+  "play": "The child drags coins to track a purse total as the shopkeeper's story adds money in and takes money out.",
+  "key": "track a running total through two changes"
+ },
+ "bar-model-builder": {
+  "title": "Bar Model Builder",
+  "play": "The child snaps equal-size units into a bar, labels the known units, and finds the unknown or whole from what one unit is worth.",
+  "key": "build a bar from equal units, find the value"
+ },
+ "syllabus-g2-uses-part-whole-and-comparison-bar-models": {
+  "title": "Bar Models",
+  "play": "The child drags bar ends to draw a part-whole bar or two comparison bars to scale and reads off the unknown.",
+  "key": "draw bars to scale and read the unknown"
+ },
+ "which-bar-fits": {
+  "title": "Which Bar Fits",
+  "play": "A story is shown with three labelled bar pictures and the child taps the bar that fits.",
+  "key": "match a story to its labelled bar"
+ },
+ "compare-bars-story": {
+  "title": "Compare Bars",
+  "play": "One bar is given and the child stretches a second bar to be a stated amount longer, then reads its value.",
+  "key": "extend a second bar by a given difference"
+ },
+ "difference-bracket": {
+  "title": "Difference Bracket",
+  "play": "Two bars of different lengths sit stacked and the child places a bracket on the gap and picks the number it measures.",
+  "key": "mark the gap between two bars"
+ },
+ "ice-cream-scoop-combos": {
+  "title": "Ice Cream Scoop Combos",
+  "play": "The child stacks two flavours on cones and keeps going until the display shelf holds every different pairing.",
+  "key": "make every pairing from two sets"
+ },
+ "outfit-maker": {
+  "title": "Outfit Maker",
+  "play": "The child first guesses how many outfits are possible, then dresses a puppet in different tops and bottoms to check.",
+  "key": "predict the number of combos then check by making"
+ },
+ "syllabus-g2-finds-all-combinations-in-small-problems": {
+  "title": "How Many Combinations?",
+  "play": "The child draws a branch from each top to every bottom and counts the branches to find the total.",
+  "key": "draw branches joining each choice to every other"
+ },
+ "list-it-in-order": {
+  "title": "List It in Order",
+  "play": "The child drags combinations into numbered list slots in a systematic order: the first top with every bottom, then the next top.",
+  "key": "order combos systematically in a list"
+ },
+ "missing-combo-finder": {
+  "title": "Missing Combo Finder",
+  "play": "A list of combinations has gaps and the child finds and fills in the ones that are missing.",
+  "key": "spot which combos are missing from a list"
+ },
+ "syllabus-g3-uses-organised-lists-to-find-all-solutions": {
+  "title": "Organised Lists",
+  "play": "The child completes a grid of rows and columns to find every pair of numbers that make ten, going in order.",
+  "key": "complete a table of all pairs with a given total"
+ },
+ "always-sometimes-never-sort": {
+  "title": "Always, Sometimes, Never",
+  "play": "Rule cards fall down and the child sorts each into an always, sometimes or never box.",
+  "key": "sort statements into always, sometimes, never"
+ },
+ "find-a-counter-example": {
+  "title": "Find a Counter Example",
+  "play": "A rule is claimed and the child feeds numbers into a test machine, hunting for one that breaks it.",
+  "key": "find an example that breaks a rule"
+ },
+ "answer-checker-two-ways": {
+  "title": "Answer Checker Two Ways",
+  "play": "The child rounds the numbers on sliders for a quick estimate, then adds back to verify, and stamps the answer right or wrong.",
+  "key": "check by rounding and by inverse, then stamp"
+ },
+ "syllabus-g3-solves-two-step-word-problem": {
+  "title": "Two-Step Word Problems",
+  "play": "Two calculation cards are shuffled and the child drags them into the right order and works out the story's answer.",
+  "key": "order two calculation steps then solve"
+ },
+ "two-step-story-equation": {
+  "title": "Two-Step Story Equation",
+  "play": "The child builds an equation from number and sign tiles for a story, such as 28 − 3 × 6 = ☐, and then solves it.",
+  "key": "assemble an equation from story tiles"
+ },
+ "syllabus-g4-solves-multi-step-mixed-operations-units": {
+  "title": "Multi-Step Problems with Units",
+  "play": "The child turns a converter dial to put grams and kilograms into the same unit first, then combines the amounts to finish the story.",
+  "key": "convert units first, then combine in steps"
+ },
+ "which-operation-sorter": {
+  "title": "Which Operation Sorter",
+  "play": "The child places two operation chips in order on a pipeline for a story and picks the reason card that explains why.",
+  "key": "pick two operations in order and give reason"
+ },
+ "bar-model-match": {
+  "title": "Pick the Bar Plan",
+  "play": "A story appears beside three blank bar templates (two stacked bars, one split bar, one bar with a bracket); the child picks the right template and drags the story's numbers onto its labels.",
+  "key": "choose bar template, label with story numbers"
+ },
+ "syllabus-g3-draws-bar-model-to-represent-problem": {
+  "title": "Bar Fixer",
+  "play": "A story comes with a bar picture where one bar is drawn too long or too short; the child drags the bar's end until both lengths match the story numbers and the gap shows the difference.",
+  "key": "repair a mis-scaled bar in comparison story"
+ },
+ "g3-bar-model-comparison-times-as-many": {
+  "title": "Stretch-o-Matic",
+  "play": "A short bar sits beside a long bar; the child turns a multiplier dial so the short bar stretches until it exactly matches the long one, then reads off 'times as many'.",
+  "key": "set multiplier so short bar matches long"
+ },
+ "syllabus-g4-uses-bar-models-for-multiplicative-comparison-and-fractions": {
+  "title": "Share the Pieces",
+  "play": "A total bar of 24 puzzle pieces is shared by two kids where one gets 3 times as many; the child drags a divider to cut equal blocks until the shares fit, then reads both amounts.",
+  "key": "split total bar into times-as-many shares"
+ },
+ "sensible-or-silly": {
+  "title": "Bracket the Sum",
+  "play": "A sum like 38 + 47 is shown with its answer hidden, and the child rounds each number down and up and drags two flags onto the tens the real answer must sit between, then the answer appears to show it fits.",
+  "key": "bracket a sum between two rounded values"
+ },
+ "syllabus-g3-judges-whether-an-answer-makes-sense": {
+  "title": "Catch the Landing Zone",
+  "play": "The child drags two flags on a number line to mark where a sum's answer must land, then three answers drop and only the one inside the zone can be caught.",
+  "key": "estimate a target zone, catch answer inside"
+ },
+ "missing-piece-problems": {
+  "title": "The Missing Fact Piece",
+  "play": "A story has an empty slot among its facts; the child tries fact pieces from a tray until the one that lets the question be answered clicks in.",
+  "key": "choose the missing fact the question needs"
+ },
+ "syllabus-g3-spots-missing-or-unneeded-information": {
+  "title": "Enough, Missing or Too Much",
+  "play": "Story cards slide down the screen and the child sends each into one of three chutes: Just Right, Something Missing, or Too Much.",
+  "key": "sort stories as enough, missing, surplus info"
+ },
+ "extra-facts-eraser": {
+  "title": "Rub Out the Extras",
+  "play": "A story's facts are strips the child rubs out one at a time, while a light stays green only if the question can still be answered, until only the needed facts remain.",
+  "key": "erase facts not needed for the question"
+ },
+ "syllabus-g3-explains-a-method-and-compares-methods": {
+  "title": "Method Mix-Up",
+  "play": "The steps of how someone worked out 24 × 3 are jumbled on cards, and the child slides them into the order that reaches the answer.",
+  "key": "order shuffled steps of a method"
+ },
+ "syllabus-g4-explains-method-aloud": {
+  "title": "Robot Follows Me",
+  "play": "The child lines up instruction tiles for working out 36 × 5 and a little robot walks them along a number path, either reaching the answer or getting stuck.",
+  "key": "write steps a robot can follow"
+ },
+ "two-ways-compare": {
+  "title": "Method Race",
+  "play": "Two runners use different methods for 99 + 36, each shown as a trail of hops; the child counts the hops, taps the quicker runner, then picks why it was quicker.",
+  "key": "compare step counts of two methods"
+ },
+ "syllabus-g4-works-systematically-all-solutions": {
+  "title": "Twin Pairs",
+  "play": "The child builds coin pairs from a purse one by one and merges any pair that is just a swap of one already on the board, until every different pair and its total is listed.",
+  "key": "list pairs, merge swapped duplicates"
+ },
+ "all-the-outfits-table": {
+  "title": "Dress-Up Grid",
+  "play": "Outfit cards are dealt out and the child places each one in the grid cell where its top's row meets its skirt's column.",
+  "key": "place pair cards at row-column cells"
+ },
+ "convert-then-solve": {
+  "title": "Balance the Packs",
+  "play": "A scale reads in kg; the child adds packs of 250 g beside a 1.5 kg weight and chooses how many packs bring the needle to the target mark.",
+  "key": "find how many packs reach target in other unit"
+ },
+ "two-step-story-chain": {
+  "title": "Name the Middle",
+  "play": "A story is a chain of stepping stones, and after each calculation the child labels the result bubble with what it stands for and its unit before stepping on.",
+  "key": "label each middle answer's meaning and unit"
+ },
+ "fraction-bar-story": {
+  "title": "Build the Bar",
+  "play": "A bar of five parts has three lit up showing 24; the child works out one part's value, then fills the whole bar to read the full amount.",
+  "key": "find whole from known fraction value"
+ },
+ "missing-solution-hunt": {
+  "title": "Partner Tally",
+  "play": "Each coin shows how many partners it has found so far; the child taps a coin with too few, works out who is missing, and adds that pair.",
+  "key": "tally partners per item to find gaps"
+ },
+ "explain-it-to-a-friend": {
+  "title": "Label the Method Picture",
+  "play": "The child drags labels and arrows onto an array picture of 36 × 5 to show how the method splits it, so a friend character can follow.",
+  "key": "label a diagram to explain a method"
+ },
+ "spot-the-flawed-method": {
+  "title": "Test the Trick",
+  "play": "A friend's shortcut method is run on a small easy number; the child watches it give a wrong result and taps the step that broke it.",
+  "key": "test method on easy case, find flaw"
+ },
+ "always-sometimes-never-cards": {
+  "title": "Mend the Claim",
+  "play": "A false claim sits on a sign and the child adds condition tiles (like 'even' or 'bigger than 1') until no test number thrown at it can break it.",
+  "key": "add a condition so false claim always holds"
+ },
+ "counterexample-challenge": {
+  "title": "Counterexample Stairs",
+  "play": "A staircase of numbers tests a claim step by step with a light, and the child climbs until a step glows red, naming the first number that breaks the claim.",
+  "key": "search in order for first counterexample"
+ },
+ "syllabus-g4-makes-conjectures-and-finds-counterexamples": {
+  "title": "Guess the Rule",
+  "play": "A number machine shows a table of in and out examples; the child picks a rule sentence, then throws in test numbers until the rule breaks or survives.",
+  "key": "form a rule from examples, test to break"
+ },
+ "syllabus-g5-tackles-unfamiliar-problem": {
+  "title": "Pick Your Puzzle Tool",
+  "play": "An unfamiliar puzzle arrives and the child picks a tool from a toolbox (work backwards, guess and improve, draw it, smaller case) and then makes the first move with it.",
+  "key": "choose a strategy for unfamiliar problem"
+ },
+ "work-backwards-puzzles": {
+  "title": "Rewind the Machine",
+  "play": "A number machine's result and its steps are shown, and the child drags the tape backwards, undoing each step in turn to find the starting number.",
+  "key": "undo a chain of steps from result"
+ },
+ "look-for-a-pattern-puzzles": {
+  "title": "Grow the Pattern",
+  "play": "Tile patterns for the first few stages are built; the child fills a table, spots the rule, and predicts the tile count for stage 20 before checking.",
+  "key": "tabulate small cases, predict a big one"
+ },
+ "try-a-simpler-case": {
+  "title": "Shrink the Puzzle",
+  "play": "A big problem appears with three smaller versions, and the child picks the one that works the same way as the big one and solves it first.",
+  "key": "pick smaller version keeping same structure"
+ },
+ "syllabus-g5-solves-problem-missing-surplus-info": {
+  "title": "Fact Flowchart",
+  "play": "The child drops fact cards into a flowchart of calculation boxes leading to the question, where a leftover card is extra and an empty box means a fact is missing.",
+  "key": "fit facts into calculation chain, spot gaps"
+ },
+ "what-do-we-need-to-know": {
+  "title": "Wiggle the Facts",
+  "play": "Each fact in a story has a dial; the child turns each one and watches the answer meter, marking which facts move it and which don't, and asks for the covered one if it matters.",
+  "key": "vary each fact to see which matters"
+ },
+ "spot-the-slip-worked-solution": {
+  "title": "First Wrong Line",
+  "play": "A worked solution is shown line by line; the child taps the first line where it goes wrong and types the corrected value.",
+  "key": "locate first wrong line in worked solution"
+ },
+ "syllabus-g5-finds-own-mistake-in-wrong-answer": {
+  "title": "Name the Mistake",
+  "play": "A wrong answer appears with a clue, and the child picks which kind of error it was (misread, wrong operation, place value, or slip) and then fixes it.",
+  "key": "name the type of error in wrong answer"
+ },
+ "syllabus-g5-refutes-statements-with-counterexamples": {
+  "title": "Where to Look",
+  "play": "A claim like 'multiplying makes bigger' comes with three number boxes (whole numbers, fractions, zero and negatives); the child picks which box to draw from, then draws a card to break it.",
+  "key": "pick which number kind could break claim"
+ },
+ "shop-trip-puzzles": {
+  "title": "Shop Trip Receipt",
+  "play": "The child works through a three-step shop trip and, before each step is stamped on the receipt, picks the reason card that says why that step is done.",
+  "key": "choose the reason for each step"
+ },
+ "syllabus-g5-solves-multi-step-fraction-decimal-percent-problems": {
+  "title": "Which Order?",
+  "play": "Two shoppers apply the same fraction and percent changes in different orders; the child works out each final price and decides whether the order matters.",
+  "key": "compare same steps in two orders"
+ },
+ "draw-the-bar-first": {
+  "title": "Draw First",
+  "play": "From a fraction story the child builds the bar by choosing the number of equal parts, shading them and labelling the known part, and only then does the question unlock.",
+  "key": "partition and shade bar from fraction story"
+ },
+ "syllabus-g5-uses-bar-models-for-fractions-ratios-percentages": {
+  "title": "Three Ways to Read",
+  "play": "One shaded bar appears with three empty tags (fraction, ratio, percent), and the child fills in each by reading the bar.",
+  "key": "read one bar as fraction, ratio, percent"
+ },
+ "sense-check-stamp": {
+  "title": "Stamp or Scrap",
+  "play": "Several possible answers to a story sit on stamps; the child crosses out the unreasonable ones and picks a reason badge for each (too big, too small, impossible in the story).",
+  "key": "reject unreasonable answers and name why"
+ },
+ "syllabus-g5-judges-whether-answer-reasonable": {
+  "title": "Slide the Point",
+  "play": "A calculator shows the digits 2976 for 4.8 × 6.2 with no decimal point, and the child slides the point along the digits until the answer fits a rough estimate.",
+  "key": "place decimal point using an estimate"
+ },
+ "calculator-keystroke-detective": {
+  "title": "Keystroke Detective",
+  "play": "A calculator log shows the keys someone pressed and a surprising result; the child taps the wrong key and presses the right one instead.",
+  "key": "find wrong keypress in calculator log"
+ },
+ "syllabus-g5-uses-calculator-correctly-checks-estimate": {
+  "title": "Guess Then Press",
+  "play": "The calculator unlocks only after the child sets an estimate band on a gauge; they then key in the calculation and see whether the result lands in their band.",
+  "key": "estimate first, key in, compare"
+ },
+ "when-not-to-use-calculator": {
+  "title": "Pick a Tool",
+  "play": "Job cards arrive at a workshop wall with hooks for head, paper and calculator, and the child hangs each job on the tool that suits it best.",
+  "key": "choose calculator or mental method per job"
+ },
+ "picture-proof-match": {
+  "title": "Which Picture Proves It",
+  "play": "A claim card (odd + odd = even) is shown with three diagrams, and the child picks the one that shows it works for any numbers, not just one example.",
+  "key": "pick diagram that proves general claim"
+ },
+ "prove-it-with-dots": {
+  "title": "Dot Proof Builder",
+  "play": "The child drags dots into pairs for two odd numbers, each with one leftover dot, then slides the leftovers together to show the total is all pairs.",
+  "key": "arrange dots to build a general proof"
+ },
+ "consecutive-sum-lab": {
+  "title": "Balance the Stacks",
+  "play": "Three stacks of n, n+1 and n+2 cubes stand side by side; the child moves cubes between them until all are equal and reads the sum as three equal stacks.",
+  "key": "rebalance letter stacks to show equal groups"
+ },
+ "letters-prove-it": {
+  "title": "Pull Out the Two",
+  "play": "The sum of two odd numbers is written in letters as 2a+1 and 2b+1; the child drags a factor lens to pull a 2 out of the brackets and reads off that the total is even.",
+  "key": "factor out to reveal a number's form"
+ },
+ "true-or-find-a-counter": {
+  "title": "Twin Claims",
+  "play": "Two similar-looking claims are shown, one always true and one false; the child spots the false one and places a counterexample against it.",
+  "key": "compare two similar claims, refute false one"
+ },
+ "enough-evidence-sort": {
+  "title": "Proof Sorting",
+  "play": "Each claim file holds a list of tested cases, and the child sorts the files into Disproved, Not Enough Yet, or Proved by Reason.",
+  "key": "sort evidence sets into false, unproven, proved"
+ },
+ "pattern-claim-lab": {
+  "title": "Test Budget Lab",
+  "play": "The child has five test tokens to spend on a pattern claim, picks which numbers to try (small, large, odd, zero), watches the results, then gives a verdict of true, false or unproven.",
+  "key": "choose few varied tests, then give verdict"
+ },
+ "error-type-sort": {
+  "title": "Error Type Sort",
+  "play": "Wrong answers roll down a conveyor with their working shown; the child taps the single wrong step in each one and drags it into the bin labelled sign, place value, carry or unit.",
+  "key": "locate faulty step, sort into error-type bins"
+ },
+ "teach-it-back": {
+  "title": "Teach It Back",
+  "play": "A confused puppet student asks how to solve a problem in mixed units; the child coaches by building a hint from sentence pieces and clicking steps, and the puppet then reworks the problem with those hints so the child sees if the advice worked.",
+  "key": "coach a learner with advice, judge its result"
+ },
+ "build-it-again": {
+  "title": "Not That Way Again",
+  "play": "A little tower of blocks topples in the Puzzleton square, then three new plans appear (one is the same as the failed try), and the child taps a plan that changes something, such as a wider base, and watches it test, trying again until it stands.",
+  "key": "pick a try that differs from failed one"
+ },
+ "syllabus-g2-notices-and-tests-general-statements": {
+  "title": "Odd Pairs Test Lab",
+  "play": "The child snaps together five pairs of odd cube-towers of their own choosing, slides them side by side to see if every cube finds a partner, and then stamps the claim 'odd + odd is even' as holding for all five or not.",
+  "key": "build examples and check each against a claim"
+ },
+ "all-the-outfits-lister": {
+  "title": "Coin Locks",
+  "play": "A row of locks shows prize totals (2, 3, 4, 6, 7, 10, 11, 12, 15, 20, plus two decoys), and the child drops two coins from 1, 2, 5 and 10 into each lock to open it, then marks the locks no pair can open.",
+  "key": "find coin pairs for each target, reject impossible"
+ },
+ "counterexample-court": {
+  "title": "Witness Lineup",
+  "play": "A claim is read out in the Puzzleton courtroom and five witnesses each offer an example number; the child checks each against the claim's condition and result and lets only the ones that truly break the claim take the stand.",
+  "key": "judge which offered examples truly refute a claim"
+ },
+ "mistake-museum": {
+  "title": "Bug Machine Museum",
+  "play": "Each museum exhibit shows a problem with its correct answer and a wrong answer, and the child runs four bug machines (sign, place value, carry, unit) on the problem to see which reproduces the wrong answer, then hangs that label on the exhibit.",
+  "key": "reproduce a wrong answer to name its error"
+ },
+ "fix-the-student": {
+  "title": "Patch the Working",
+  "play": "A student's worked solution sits in a row of step cards with a gap where a step was left out, and the child picks the missing step from a tray, slots it in, watches the answer update, and then chooses the note that says what was forgotten.",
+  "key": "insert the missing step into student's working"
+ }
+}

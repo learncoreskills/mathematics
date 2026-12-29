@@ -1,0 +1,15 @@
+{
+  "id": "syllabus-g2-arrays-show-multiplication-commutative",
+  "version": "2.0.0",
+  "interfaceVersion": 1,
+  "format": "choice",
+  "grade": "G1",
+  "competencyIds": [
+    "math.multiplication.arrays-show-multiplication-commutative"
+  ],
+  "tiers": [
+    1,
+    2
+  ],
+  "icon": "🔁"
+}

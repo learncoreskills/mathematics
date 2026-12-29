@@ -1,0 +1,15 @@
+{
+  "id": "syllabus-g2-uses-part-whole-and-comparison-bar-models",
+  "version": "2.0.0",
+  "interfaceVersion": 1,
+  "format": "choice",
+  "grade": "G2",
+  "competencyIds": [
+    "math.problem-solving.uses-part-whole-and-comparison-bar-models"
+  ],
+  "tiers": [
+    1,
+    2
+  ],
+  "icon": "🧱"
+}

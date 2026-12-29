@@ -1,0 +1,492 @@
+{
+ "preschool-odd-one-out": {
+  "title": "Odd Critter Out",
+  "play": "Four creatures stand in a row and the child taps the one that does not share the colour the others have.",
+  "key": "spot item that breaks shared attribute"
+ },
+ "preschool-sort-into-bins": {
+  "title": "Colour Bins",
+  "play": "The child drags each toy from a heap into the bin whose colour swatch matches it.",
+  "key": "drag items into labelled attribute bins"
+ },
+ "sort-the-laundry": {
+  "title": "Laundry Line Switch",
+  "play": "Socks and shirts ride a belt toward a fork, and the child taps a switch to send each one to the matching basket.",
+  "key": "steer moving items to matching side"
+ },
+ "guess-my-rule": {
+  "title": "Guess the Gate",
+  "play": "A magic gate lets some things through and bounces others back, so the child drags test items at it and then picks the rule card that fits.",
+  "key": "test items to discover hidden group rule"
+ },
+ "preschool-name-the-group": {
+  "title": "Sign Painter",
+  "play": "A pen holds animals that share something, and the child hangs up the picture sign that says what they have in common.",
+  "key": "choose label naming shared attribute"
+ },
+ "count-the-groups": {
+  "title": "Pen Counters",
+  "play": "Each sorted animal pen needs a number tile for how many live there, then the child slides the pens into a line from smallest to biggest.",
+  "key": "count sorted groups, order by size"
+ },
+ "preschool-sort-and-count": {
+  "title": "Sort then Count",
+  "play": "The child sorts a mixed cart of toys into two crates, then taps a number tile on each crate to say how many it holds.",
+  "key": "sort mixed pile, then count each group"
+ },
+ "shoe-shop-pairs": {
+  "title": "Shoe Shop Pairs",
+  "play": "Single shoes, boots and slippers sit on the shelves and the child drags each one next to its partner to make a pair.",
+  "key": "match each item to its partner"
+ },
+ "preschool-picture-graph": {
+  "title": "Picture Graph Garden",
+  "play": "The child drags fruit picture cards from a scattered heap into labelled rows of a graph grid, one per square, then taps the row with more.",
+  "key": "place pictures in graph rows, pick more"
+ },
+ "real-object-graph": {
+  "title": "Cube Towers",
+  "play": "Characters call out their favourites and the child taps to drop a cube on that tower, then draws lines pairing cubes across two towers to see which has leftovers.",
+  "key": "pair cubes across towers to find more"
+ },
+ "mystery-rule-sort": {
+  "title": "Mystery Hoops",
+  "play": "Two hoops hold examples that follow a hidden rule, and the child drops each newly arriving item into the hoop where it belongs.",
+  "key": "infer hidden rule from examples, place items"
+ },
+ "syllabus-g1-sorts-objects-by-criterion": {
+  "title": "Make Your Own Rule",
+  "play": "The child looks over a shelf of mixed things, chooses a property to split them by, sorts them into two groups and labels each with a rule card.",
+  "key": "invent a sorting rule, label groups"
+ },
+ "carroll-table-fill": {
+  "title": "Carroll Cabin",
+  "play": "A two-by-two table has pictures on its rows and columns, and the child drags each item into the cell that fits both headings.",
+  "key": "place items in cell matching two properties"
+ },
+ "venn-hoops-sort": {
+  "title": "Hoop Lasso",
+  "play": "Two overlapping hoops with property tags are dragged over still items, and the child lines them up to catch exactly the items that have both properties.",
+  "key": "move overlapping hoops to catch both-property items"
+ },
+ "block-graph-stack": {
+  "title": "Parade Blocks",
+  "play": "Creatures parade past in three colours and the child taps a matching coloured block for each one, building the columns as they go.",
+  "key": "stack one block per passing item"
+ },
+ "more-or-fewer-detective": {
+  "title": "Fib Detective",
+  "play": "Two stacks of items sit under three claims from suspects, and the child catches the suspect whose claim about more or fewer is false.",
+  "key": "judge which claim about two groups is false"
+ },
+ "syllabus-g1-reads-simple-pictogram": {
+  "title": "Rows Even Up",
+  "play": "Two pictogram rows have different lengths, and the child lifts symbols off the longer row until both match, then counts how many came off.",
+  "key": "remove extras until rows equal, count them"
+ },
+ "syllabus-g2-tally-chart-bar-chart": {
+  "title": "Tally to Bar",
+  "play": "A finished tally chart sits beside empty bars, and the child drags each bar top up to the total its tally marks show on the scale.",
+  "key": "convert tally marks into bar height"
+ },
+ "tally-gate-count": {
+  "title": "Tally Gate Count",
+  "play": "Creatures stream through the gate and the child taps the right board each time one passes, drawing tally marks with a strike across every fifth.",
+  "key": "tally passing arrivals, bundling in fives"
+ },
+ "tally-the-playground": {
+  "title": "Playground Tally Boards",
+  "play": "The child counts the kids on each piece of playground equipment in a still scene and draws matching tally marks on that equipment's board.",
+  "key": "count scene groups, draw matching tally marks"
+ },
+ "half-symbol-read": {
+  "title": "Half Symbol Stamp",
+  "play": "With one symbol worth 2, the child stamps whole and half symbols to show odd amounts like 7 in each row.",
+  "key": "show odd amount using half symbols"
+ },
+ "pictogram-key-builder": {
+  "title": "Key Dial",
+  "play": "The child turns a dial to set what one symbol is worth (1, 2, 5 or 10) and picks the setting that makes every row fit on the board.",
+  "key": "choose symbol value so rows fit board"
+ },
+ "syllabus-g2-pictograms-block-graphs-bar-graphs": {
+  "title": "Chart Workshop",
+  "play": "Data cards arrive and the child picks the pictogram machine or the bar machine that suits the numbers, then builds the chart from them.",
+  "key": "choose chart type, then build it"
+ },
+ "block-to-bar-switch": {
+  "title": "Squash to Bars",
+  "play": "Four towers of blocks stand on a labelled scale, and the child drags a bar top up to each tower's height so the blocks melt into smooth bars.",
+  "key": "convert block towers into bars on scale"
+ },
+ "label-the-bars": {
+  "title": "Name the Bars",
+  "play": "A bar graph has no words or numbers on it, and the child drags the category names, scale numbers and title into their places.",
+  "key": "place missing labels and scale numbers on graph"
+ },
+ "fill-the-survey-table": {
+  "title": "Total Cart",
+  "play": "A table of votes is shown with a question, and the child taps the cells that answer it so their numbers roll into a cart that adds up the total.",
+  "key": "select needed table cells, add for total"
+ },
+ "table-to-graph-match": {
+  "title": "Graph Twins",
+  "play": "A vote table sits beside three similar graphs, and the child taps the one graph whose bars all match the table.",
+  "key": "match table to the correct graph"
+ },
+ "graph-question-quest": {
+  "title": "Gap Hunt",
+  "play": "A target number appears on a signpost, and the child taps the two bars on the graph whose heights differ by exactly that much.",
+  "key": "find two bars differing by target amount"
+ },
+ "how-many-more-bars": {
+  "title": "Bar Gap Guess",
+  "play": "The child drags a marker to guess how many more one bar has than another, then a ruler slides across to show the real gap.",
+  "key": "estimate gap between bars, then check"
+ },
+ "syllabus-g2-answers-total-and-comparison-questions-from-graph": {
+  "title": "Pick the Tool",
+  "play": "Each graph question needs either the joining crane for totals or the balance scales for differences, so the child picks the right tool and runs it on the bars.",
+  "key": "choose add or compare for graph question"
+ },
+ "pencil-length-plot": {
+  "title": "Pencil Dots",
+  "play": "The child lays a ruler along each of eight pencils, reads the length, and stacks a dot above that number on the line.",
+  "key": "measure objects, stack dots on line plot"
+ },
+ "read-the-dot-plot": {
+  "title": "Dot Plot Pencil Case",
+  "play": "A finished dot plot is shown with empty pencil case slots, and the child drags pencils of the matching length into the slot below each dot.",
+  "key": "match plot dots to objects of that length"
+ },
+ "syllabus-g2-records-measurements-on-line-plot": {
+  "title": "Dot Detective Fix",
+  "play": "Pencils with rulers beside them are plotted on a line, but one dot sits on the wrong number, and the child finds it and drags it to the right place.",
+  "key": "repair misplaced dot on line plot"
+ },
+ "build-graph-from-data": {
+  "title": "Slip Sorter Graph",
+  "play": "The child sorts a pile of classmates' survey slips into piles by answer, then raises a bar for each pile to build the graph.",
+  "key": "sort survey slips, then graph the piles"
+ },
+ "survey-question-picker": {
+  "title": "Ask the Right Question",
+  "play": "The child has a goal such as finding the class's favourite snack and picks the survey question that gives a few clear answers that can be tallied.",
+  "key": "choose a graphable survey question for goal"
+ },
+ "syllabus-g3-reads-bar-chart-pictogram-scale": {
+  "title": "Symbol Skip Count",
+  "play": "The child taps each symbol in a scaled pictogram row to hear it count on by 5s, with a half symbol adding half a step, then types the total.",
+  "key": "skip count scaled symbols, including half"
+ },
+ "symbol-worth-reader": {
+  "title": "What's One Worth",
+  "play": "A row shows some symbols and a printed total, and the child works out what one symbol must be worth by setting a value dial until the row adds up.",
+  "key": "work out symbol value from total"
+ },
+ "draw-the-pictogram": {
+  "title": "Pack and Picture",
+  "play": "A pile of items must be packed into crates that each hold 5, and the child fills the crates and drops one symbol per crate into the pictogram row.",
+  "key": "bundle items into key-sized groups, count symbols"
+ },
+ "syllabus-g4-reads-bar-charts-and-double-bar-charts": {
+  "title": "Boys or Girls Pens",
+  "play": "Each activity has a pair of bars for boys and girls, and the child drags it into the pen for whichever side has the taller bar.",
+  "key": "sort categories by which paired bar taller"
+ },
+ "syllabus-g3-answers-comparison-questions-from-table": {
+  "title": "Rank the Table",
+  "play": "The child reads a table of counts and drags the group cards into a podium order from most to fewest.",
+  "key": "order groups most to fewest from table"
+ },
+ "syllabus-g4-reads-two-way-tables-and-timetables": {
+  "title": "Totals Puzzle",
+  "play": "A two-way table has some empty cells and its row and column totals showing, and the child works out and fills each missing cell.",
+  "key": "find missing two-way table cells from totals"
+ },
+ "gap-finder": {
+  "title": "Count-Up Hops",
+  "play": "Two bar totals sit on a number line, and the child hops a frog up from the smaller to the larger in friendly jumps such as 28 to 30 to 35, adding the jumps for the gap.",
+  "key": "count up from smaller to larger, add jumps"
+ },
+ "syllabus-g3-answers-how-many-more-fewer-and-total-questions": {
+  "title": "Pick the Sentence",
+  "play": "A chart question is shown, and the child builds the matching number sentence from sign and number tiles, choosing add or take away, before it runs on the chart.",
+  "key": "choose number sentence matching chart question"
+ },
+ "two-step-chart-quest": {
+  "title": "Merge and Compare",
+  "play": "The child drags two bars together into one tall bar, then holds it up beside a third bar and reads how many more or fewer it is.",
+  "key": "merge two bars, compare with third"
+ },
+ "plot-reader-puzzle": {
+  "title": "Fraction Flags",
+  "play": "Crosses sit between the whole numbers of a line plot, and the child drags fraction flags such as 2½ and 2¾ onto the crosses they match.",
+  "key": "label crosses with fraction measurements"
+ },
+ "syllabus-g3-reads-line-plots-in-halves-and-quarters": {
+  "title": "Cutoff Flag",
+  "play": "The child slides a flag along a line plot and the crosses beyond it light up, then counts them to answer how many are longer than that length.",
+  "key": "slide cutoff, count crosses beyond it"
+ },
+ "measure-and-plot-leaves": {
+  "title": "Fold-a-Strip Leaves",
+  "play": "The child lays a paper strip along a leaf and folds the leftover bit into halves or quarters to read its length, then marks a cross on the line plot.",
+  "key": "fold strip to measure fraction, plot"
+ },
+ "syllabus-g4-draws-line-plots-with-fractions-of-a-unit": {
+  "title": "Quarter Span",
+  "play": "The child plots a list of pencil lengths in quarter centimetres onto a line plot, then marks the longest and shortest and counts the quarter steps between them.",
+  "key": "plot listed quarter lengths, find range"
+ },
+ "survey-sticker-wall": {
+  "title": "Sticker Wall Columns",
+  "play": "Visitors walk past each holding a sticker of their favourite fruit, and you drag column labels onto the wall so every sticker has a home with no fruit left out or doubled up.",
+  "key": "choose categories covering every possible answer"
+ },
+ "syllabus-g3-plans-a-simple-investigation": {
+  "title": "Plan the Expedition",
+  "play": "Drag cards for the question, who to ask, how many to ask and how to record answers into an expedition plan sheet, then press go to see whether your plan collects usable data.",
+  "key": "assemble investigation plan from cards in slots"
+ },
+ "investigation-report": {
+  "title": "Prove It with Bars",
+  "play": "A finished chart sits beside a conclusion card, and you tap the bars that give evidence for the conclusion until the proof meter fills.",
+  "key": "select bars that prove a given conclusion"
+ },
+ "bar-chart-scale-builder": {
+  "title": "Between the Lines",
+  "play": "Bars on a chart where each square is worth 2 stop part-way between labelled lines, and you slide a flag up to the bar top and pick the number it shows.",
+  "key": "read bar ending between scale labels"
+ },
+ "compare-two-groups-double-bars": {
+  "title": "Widest Gap Hunt",
+  "play": "Pairs of blue and orange bars stand side by side for each activity, and you scan them, tap the pair with the biggest gap, then set the difference on a counter.",
+  "key": "find category with biggest paired-bar gap"
+ },
+ "double-bar-question-cards": {
+  "title": "Question Maker",
+  "play": "An answer card like 5 appears on a double bar chart, and you snap word tiles together to build a question that the chart answers with exactly that number.",
+  "key": "build question whose answer is given"
+ },
+ "syllabus-g4-draws-reads-line-graph-trend": {
+  "title": "Steepest Slope Trek",
+  "play": "A hiker walks along a temperature line graph, and you tap the stretch of hours where the climb or drop is steepest and then say how many degrees it changed.",
+  "key": "find period of fastest change, state amount"
+ },
+ "temperature-line-drawer": {
+  "title": "Dot to Dot Weather",
+  "play": "Drag each hourly temperature from a table onto the grid, join the dots into a line, then drop a flag halfway between two hours to read the temperature there.",
+  "key": "plot hourly values, read between marks"
+ },
+ "line-graph-story-writer": {
+  "title": "Tell the Line's Tale",
+  "play": "A line graph is shown and you arrange phrase tiles like 'rose until', 'then fell' and 'fastest between' into a sentence that describes it.",
+  "key": "assemble trend description from phrase tiles"
+ },
+ "trend-story-match": {
+  "title": "Shape the Story",
+  "play": "Read a short weather story, then drag the points of a blank line graph up and down so the line rises, falls or stays flat just as the story says.",
+  "key": "shape line graph to fit trend story"
+ },
+ "fill-the-two-way-table": {
+  "title": "Clue Grid Fill",
+  "play": "Read written clues about classes and favourite sports, type numbers into the empty cells of a two-way table, then tap the cell that answers the question asked.",
+  "key": "complete two-way table from written clues"
+ },
+ "line-plot-difference-puzzles": {
+  "title": "Stretch the Range",
+  "play": "A line plot of pencil lengths has one dot you can drag, and you place the longest pencil so the gap from shortest to longest matches a target difference.",
+  "key": "place extreme value to make target range"
+ },
+ "question-sharpener": {
+  "title": "Sharpen the Question",
+  "play": "Swap word tiles in a yes-or-no question, then send a crowd of characters through to see whether your reworded question spreads answers across many categories.",
+  "key": "reword question so answers spread across categories"
+ },
+ "graph-type-matchmaker": {
+  "title": "Graph Matchmaker",
+  "play": "Data story cards slide in, and you drag each one to a bar chart or a line graph partner, depending on whether it shows separate groups or change over time.",
+  "key": "match data situation to line or bar"
+ },
+ "survey-to-graph-studio": {
+  "title": "Fix the Graph Studio",
+  "play": "A data set has been drawn in the wrong kind of graph, and you switch it to the better type and watch the picture make sense.",
+  "key": "repair data shown in wrong graph type"
+ },
+ "data-set-mode-range-cards": {
+  "title": "Stack the Number Cards",
+  "play": "Number cards drop into piles of matching values, then you tap the tallest pile for the most common value and stretch a bracket from the smallest to the largest card for the spread.",
+  "key": "group equal values, find most common and spread"
+ },
+ "syllabus-g4-finds-mode-range-data-set": {
+  "title": "Build My Data Set",
+  "play": "Choose number cards to fill a data set so that it has the mode and the range that a target card asks for.",
+  "key": "build data set with target mode and range"
+ },
+ "level-the-towers-mean": {
+  "title": "Level the Towers",
+  "play": "Move blocks from tall towers to short ones until every tower is the same height, then read how tall they are.",
+  "key": "redistribute to equal groups, find the mean"
+ },
+ "syllabus-g5-calculates-mean": {
+  "title": "Mystery Tower Mean",
+  "play": "One tower is hidden under a cloth and a target mean is shown, and you set the hidden tower's height so that levelling all the towers gives that mean.",
+  "key": "find missing value for target mean"
+ },
+ "outlier-mean-trap": {
+  "title": "Who Dragged the Average?",
+  "play": "A seesaw balances a row of values at their mean, and you tap the one value whose removal moves the balance point the most.",
+  "key": "find value that drags the mean"
+ },
+ "which-average-best": {
+  "title": "Pick the Typical",
+  "play": "Each situation card shows a data set, and you choose whether mean, median or mode is the fairest 'typical' number for it and see why.",
+  "key": "choose mean, median or mode for situation"
+ },
+ "median-line-up-queue": {
+  "title": "Middle of the Queue",
+  "play": "Number characters jump into a queue, and you drag them into order from smallest to largest and plant a flag on the one in the middle.",
+  "key": "order values, mark the middle one"
+ },
+ "syllabus-g5-finds-median-mode-range": {
+  "title": "Name the Number",
+  "play": "A data set is shown with three answer numbers, and you drag the labels median, mode and range onto the number that each one describes.",
+  "key": "label computed values as median, mode, range"
+ },
+ "pie-slice-percent-match": {
+  "title": "Slice Matcher",
+  "play": "Pie slices of different sizes appear, and you drag a fraction tag and a percent tag onto each slice that fits it.",
+  "key": "match pie sector to fraction and percent"
+ },
+ "syllabus-g5-reads-pie-chart-fractions-percentages": {
+  "title": "Guess the Slice",
+  "play": "Slide a marker to guess what percent of the pie a coloured slice covers, then switch on a guide grid to check how close you were.",
+  "key": "estimate sector percent with slider, then check"
+ },
+ "build-a-pie-from-percentages": {
+  "title": "Pie Divider Setter",
+  "play": "A circle with a ring of 100 ticks is waiting, and you drag its dividers to sectors of 50%, 30% and 20% so each slice is the right size.",
+  "key": "set pie dividers for given percentages"
+ },
+ "pie-from-fractions-strip": {
+  "title": "Curl the Count Strip",
+  "play": "Cut a strip of 20 squares into pieces by the survey counts, then curl the strip into a circle and watch the pieces become pie slices.",
+  "key": "convert counts to fractions of a strip"
+ },
+ "estimate-between-points": {
+  "title": "Guess the Hidden Day",
+  "play": "A day is missing from two lines on one graph, and you drop a guess dot on each line for that day, then reveal the real values to see how close you were.",
+  "key": "estimate in-between values on two lines, then check"
+ },
+ "syllabus-g5-reads-line-graphs-with-two-series": {
+  "title": "Which Line Is Which",
+  "play": "Use clues to drag the legend labels onto the right two lines, then read the gap between the lines at a chosen time.",
+  "key": "label two lines from clues, read gap"
+ },
+ "same-data-three-graphs": {
+  "title": "Will It Fit the Pie?",
+  "play": "A graph type is fixed and several data sets wait in a tray, and you pick the ones that can truthfully be drawn in that graph.",
+  "key": "decide which data sets suit given graph type"
+ },
+ "biased-sample-survey-spotter": {
+  "title": "Where Should We Ask?",
+  "play": "A map shows places in Chartlands to run a survey, and you send the surveyor to the spot whose crowd gives a fair sample for the question.",
+  "key": "choose fair sample group for survey"
+ },
+ "syllabus-g5-spots-misleading-graph": {
+  "title": "Graph Doctor",
+  "play": "Examine a suspicious graph and tap each part that could mislead, such as the axis start, the missing scale or the odd labels, until it is diagnosed.",
+  "key": "tap misleading features on a graph"
+ },
+ "truncated-axis-lens": {
+  "title": "Pull Down to Zero",
+  "play": "Drag the bottom of a graph's axis down to zero and watch the bars change height, until you can say how much bigger one bar really is.",
+  "key": "restore axis from zero, compare true bar sizes"
+ },
+ "height-vs-armspan": {
+  "title": "Tape Pair Plotter",
+  "play": "Each character has a height tape and an arm span tape, and you drag a dot to where the two measurements cross on the grid.",
+  "key": "plot paired measurements as one point"
+ },
+ "scatter-builder": {
+  "title": "Set the Axes",
+  "play": "Paired data cards are shown and you set each axis's start, end and step so every point fits, then place the points.",
+  "key": "choose axis ranges to fit paired data"
+ },
+ "correlation-sort": {
+  "title": "Cloud Sorting Hut",
+  "play": "Scatter graph cards fall from the sky and you drop each into a rising, falling or no-pattern bin.",
+  "key": "sort scatter graphs by correlation type"
+ },
+ "story-to-scatter": {
+  "title": "Draw the Dot Cloud",
+  "play": "Read a story about two things that change together, then drag loose dots into a cloud that shows what it says, including any odd one out.",
+  "key": "arrange points to fit described relationship"
+ },
+ "best-fit-slider": {
+  "title": "Line Up the Cloud",
+  "play": "Drag the two ends of a ruler line across a scatter cloud until it runs through the middle of the dots, and a score shows how well it fits.",
+  "key": "position line through scatter cloud by eye"
+ },
+ "estimate-from-the-line": {
+  "title": "Read It Off the Line",
+  "play": "A best fit line is already drawn, and you slide a guide up from one axis to the line and across to the other to read an estimate.",
+  "key": "read prediction from best fit line"
+ },
+ "correlation-or-cause": {
+  "title": "Cause Detector",
+  "play": "Claim cards slide in and you sort each into 'just goes together' or 'really causes it' depending on what the data could show.",
+  "key": "sort claims by correlation or causation"
+ },
+ "hidden-third-thing": {
+  "title": "Find the Secret Driver",
+  "play": "Two linked graphs rise together, and you choose from a tray the hidden third thing that makes both of them change.",
+  "key": "choose hidden factor driving both variables"
+ },
+ "same-mean-different-spread": {
+  "title": "Twin Averages",
+  "play": "Slide the scores of Team B up and down, keeping the same mean as Team A, until its range is much wider.",
+  "key": "build data set with same mean, wider range"
+ },
+ "which-team-is-better": {
+  "title": "Back Up Your Pick",
+  "play": "Read a claim like 'the most consistent team' and pick the mean, range or both from an evidence shelf to defend it with the two teams' scores.",
+  "key": "pick evidence statistic to support a claim"
+ },
+ "fair-average-or-not": {
+  "title": "Fair or Unfair Stamp",
+  "play": "Scores come with weights and a stated average, and you work out the weighted average and stamp the claim FAIR or UNFAIR.",
+  "key": "judge whether stated average respects weights"
+ },
+ "weighted-grade-lab": {
+  "title": "Weight Slider Lab",
+  "play": "Slide the weights for quizzes and a test until the final grade meter reaches the target grade.",
+  "key": "choose weights to reach target average"
+ },
+ "pictogram-build": {
+  "title": "Fill the Order Chart",
+  "play": "A market order card shows up to three numbers, like 5 red and 3 blue, and the child drags icons from a crate into each colour's row until every row holds exactly that many.",
+  "key": "build icon rows to match given counts"
+ },
+ "scale-bar-builder": {
+  "title": "Bar Height Setter",
+  "play": "The child sees a chart with a scale counting in 2s, 5s or 10s and a target like 35, then drags the top of a bar up to the right height, sometimes halfway between two scale lines.",
+  "key": "drag bar top to value between ticks"
+ },
+ "ruler-measure-line-plot": {
+  "title": "Sharpen Every Pencil",
+  "play": "A line plot shows pencil lengths in quarter centimetres, the sharpener trims a quarter off every pencil, and the child slides all the dots to their new places and says what the longest-to-shortest gap is now.",
+  "key": "shift every plotted fraction value, find new range"
+ },
+ "syllabus-g4-poses-questions-collects-data-picks-graph": {
+  "title": "Ask, Tally, Show",
+  "play": "Villagers walk past and answer in speech bubbles, the child sorts each answer into a growing tally column it names, then picks which of three graph styles shows the finished tally best.",
+  "key": "group spoken answers into tallies, pick graph"
+ },
+ "best-graph-chooser": {
+  "title": "Graph for Every Reader",
+  "play": "One data table is shared by three readers who each ask a different question, and the child gives each reader a bar, line or pie chart stamp and watches a reader robot try to answer from it.",
+  "key": "assign graph type to each reader's question"
+ }
+}

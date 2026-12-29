@@ -1,0 +1,23 @@
+{
+  "label": "Bridge Hops",
+  "ui.title.op.bridgehop": "Bridge Hops",
+  "q.bridgehop.t1": "The crab is on {a}. It moves {b} stones in all. Hop to the gold stone first, then hop the rest.",
+  "q.bridgehop.t2": "The crab is on {a}. It moves {b} stones in all. Hop to ten first, then hop the rest.",
+  "q.bridgehop.t3": "The crab is on {a}. It moves {b} stones in all. Make ten first, then hop the rest.",
+  "bh.pier": "Pier",
+  "bh.stone": "Stone",
+  "bh.here": "crab",
+  "bh.hop": "Hop",
+  "hint.1": "Count the stones from the crab up to ten. That is the first hop.",
+  "hint.2": "The first hop uses some of the stones. Count how many stones are still left to hop.",
+  "hint.3": "Stand on ten. Count the rest one stone at a time: eleven, twelve, thirteen…",
+  "reason.stopTen": "Ten is only the first hop. The crab still has stones left to hop.",
+  "reason.straight": "One big hop skips over the ten. Land on ten first, then hop the rest.",
+  "reason.short": "The crab is still before ten. The first hop must end on ten.",
+  "reason.past": "The first hop went past ten. It must stop right on ten.",
+  "reason.whole": "Those are all {b} stones counted from ten. Some of the {b} were already used to reach ten.",
+  "reason.offOne": "So close! Count the stones after ten again, one at a time.",
+  "reason.few": "The crab stopped too soon. Some stones are still left to hop.",
+  "reason.many": "The crab went too far. Count only the stones that are left after ten.",
+  "description": "Fill the ten-frame first, then hop the leftover counters past ten."
+}

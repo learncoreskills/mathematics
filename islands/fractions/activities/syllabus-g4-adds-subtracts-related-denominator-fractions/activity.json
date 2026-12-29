@@ -1,0 +1,16 @@
+{
+  "id": "syllabus-g4-adds-subtracts-related-denominator-fractions",
+  "version": "2.0.0",
+  "interfaceVersion": 1,
+  "format": "choice",
+  "grade": "G4",
+  "competencyIds": [
+    "math.fractions.adds-subtracts-related-denominator-fractions"
+  ],
+  "tiers": [
+    1,
+    2,
+    3
+  ],
+  "icon": "➕"
+}

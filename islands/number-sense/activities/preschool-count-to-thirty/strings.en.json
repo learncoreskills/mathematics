@@ -1,0 +1,21 @@
+{
+  "label": "Robot Skips a Number",
+  "ui.title.ns.robotcount": "Robot Skips a Number",
+  "q.robotcount": "The robot counts from {start}. Tap Oops when it gets one wrong!",
+  "robot.lang": "en-CA",
+  "robot.next": "Next ▶",
+  "robot.oops": "✋ Oops!",
+  "robot.hear": "🔊 Hear it",
+  "robot.again": "↺ Start again",
+  "robot.back": "Keep listening",
+  "robot.ask": "What should the robot say?",
+  "robot.stones": "The robot hops on the creek stones",
+  "reason.early": "Those numbers were in order. Count along and stop the robot later.",
+  "reason.late": "The robot slipped before that. Listen again from the start.",
+  "reason.robot-word": "The robot said that one by mistake. Count on from the number before.",
+  "reason.not-next": "You stopped at the right place. Say the one number that comes after the one before.",
+  "hint.1": "Count out loud with the robot.",
+  "hint.2": "Say your next number before you tap Next.",
+  "hint.3": "Start again. Count slowly and check each number the robot says.",
+  "description": "Count further, up to 30, and pick the number that comes next."
+}

@@ -1,0 +1,4 @@
+{
+  "label": "Triangles superposables",
+  "description": "Trie des triangles selon leurs trois côtés : même triangle, autre triangle ou impossible."
+}

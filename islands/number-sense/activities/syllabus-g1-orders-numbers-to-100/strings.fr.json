@@ -1,0 +1,11 @@
+{
+  "label": "Ranger les nombres jusqu'à 100",
+  "heading.train": "Train des nombres",
+  "p.asc": "Range les cartes-nombres dans le train, dans l'ordre. Le plus petit d'abord !",
+  "p.desc": "Range les cartes-nombres dans le train, dans l'ordre. Le plus grand d'abord !",
+  "p.gap": "Quel nombre va dans le wagon vide ?",
+  "or.right": "Tout le monde à bord ! Les nombres sont dans l'ordre.",
+  "or.small.wrong": "Regarde encore. Lequel est le plus petit, {x} ou {y} ?",
+  "or.gap.right": "Oui ! {n} va dans le wagon vide.",
+  "or.gap.wrong": "Regarde encore. Le nombre qui manque est plus grand que {lo} et plus petit que {hi}."
+}

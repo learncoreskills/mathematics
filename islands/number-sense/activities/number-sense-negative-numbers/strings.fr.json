@@ -1,0 +1,7 @@
+{
+  "label": "Nombres négatifs",
+  "temperature": "Quelle température est la plus froide, {a}° ou {b}° ?",
+  "debt": "Qui doit le plus d'argent : quelqu'un qui doit {a} $ ou quelqu'un qui doit {b} $ ?",
+  "label.temperature": "{n}°",
+  "label.debt": "doit {n} $"
+}

@@ -1,0 +1,15 @@
+{
+  "id": "clock-twins-match",
+  "version": "2.0.0",
+  "interfaceVersion": 1,
+  "format": "choice",
+  "grade": "G4",
+  "competencyIds": [
+    "math.time.converts-12-hour-and-24-hour-times"
+  ],
+  "tiers": [
+    1,
+    2
+  ],
+  "icon": "🕐"
+}

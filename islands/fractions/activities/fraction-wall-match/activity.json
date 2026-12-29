@@ -1,0 +1,16 @@
+{
+  "id": "fraction-wall-match",
+  "version": "3.0.0",
+  "interfaceVersion": 1,
+  "format": "choice",
+  "grade": "G3",
+  "competencyIds": [
+    "math.fractions.generates-equivalent-fractions-and-simplifies"
+  ],
+  "tiers": [
+    1,
+    2,
+    3
+  ],
+  "icon": "🧱"
+}

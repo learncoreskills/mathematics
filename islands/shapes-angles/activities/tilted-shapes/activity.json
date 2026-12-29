@@ -1,0 +1,16 @@
+{
+  "id": "tilted-shapes",
+  "version": "3.0.0",
+  "interfaceVersion": 1,
+  "format": "choice",
+  "grade": "K",
+  "competencyIds": [
+    "math.geometry.preschool-shapes-2d"
+  ],
+  "tiers": [
+    1,
+    2,
+    3
+  ],
+  "icon": "🔄"
+}

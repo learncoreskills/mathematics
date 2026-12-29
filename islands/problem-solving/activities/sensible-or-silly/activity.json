@@ -1,0 +1,15 @@
+{
+  "id": "sensible-or-silly",
+  "version": "2.0.0",
+  "interfaceVersion": 1,
+  "format": "choice",
+  "grade": "G3",
+  "competencyIds": [
+    "math.problem-solving.judges-whether-an-answer-makes-sense"
+  ],
+  "tiers": [
+    1,
+    2
+  ],
+  "icon": "🤔"
+}

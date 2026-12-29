@@ -1,0 +1,15 @@
+{
+  "id": "height-vs-armspan",
+  "version": "2.0.0",
+  "interfaceVersion": 1,
+  "format": "choice",
+  "grade": "G6",
+  "competencyIds": [
+    "math.data.reads-line-graphs-with-two-series"
+  ],
+  "tiers": [
+    1,
+    2
+  ],
+  "icon": "📏"
+}

@@ -1,0 +1,17 @@
+{
+  "id": "number-sense-skip-counting",
+  "version": "1.0.0",
+  "interfaceVersion": 1,
+  "format": "numeric",
+  "competencyIds": [
+    "math.number-sense.skip-counting"
+  ],
+  "tiers": [
+    1,
+    2,
+    3,
+    4,
+    5
+  ],
+  "icon": "➡️"
+}

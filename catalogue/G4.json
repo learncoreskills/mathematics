@@ -1,0 +1,4466 @@
+{
+  "level": "G4",
+  "skills": [
+    {
+      "id": "G4-NS-1",
+      "topic": "NS",
+      "order": 1,
+      "competencyId": "math.number-sense.reads-writes-orders-to-million",
+      "referenceRows": [
+        "G4.NUM.1"
+      ],
+      "title": {
+        "en": "Read and write numbers to the millions",
+        "fr": "Lire et écrire les nombres jusqu'aux millions"
+      },
+      "description": {
+        "en": "Reads and writes 3,070,400 as \"three million, seventy thousand, four hundred\" and back.",
+        "fr": "Lit et écrit 3 070 400 comme « trois millions soixante-dix mille quatre cents » et inversement."
+      },
+      "prerequisites": [
+        "G3-NS-9"
+      ],
+      "activities": [
+        {
+          "activity": "syllabus-g4-reads-writes-orders-to-million",
+          "role": "primary",
+          "order": 1,
+          "status": "built",
+          "decision": "REDESIGN"
+        },
+        {
+          "activity": "number-word-match",
+          "role": "primary",
+          "order": 2,
+          "status": "built"
+        }
+      ]
+    },
+    {
+      "id": "G4-NS-2",
+      "topic": "NS",
+      "order": 2,
+      "competencyId": "math.number-sense.reads-writes-orders-to-million",
+      "referenceRows": [
+        "G4.NUM.1"
+      ],
+      "title": {
+        "en": "Compare and order numbers to the millions",
+        "fr": "Comparer et ranger les nombres jusqu'aux millions"
+      },
+      "description": {
+        "en": "Decides that 4,206,090 is more than 4,196,999 by comparing from the highest place and orders a set of 4–5 such numbers.",
+        "fr": "Décide que 4 206 090 est plus grand que 4 196 999 en comparant à partir du rang le plus élevé et range 4 ou 5 nombres de ce type."
+      },
+      "prerequisites": [
+        "G4-NS-1"
+      ],
+      "activities": [
+        {
+          "activity": "bigger-number-duel",
+          "role": "primary",
+          "order": 1,
+          "status": "built"
+        },
+        {
+          "activity": "population-lineup",
+          "role": "primary",
+          "order": 2,
+          "status": "built"
+        }
+      ]
+    },
+    {
+      "id": "G4-NS-3",
+      "topic": "NS",
+      "order": 3,
+      "competencyId": "math.number-sense.reads-writes-orders-to-million",
+      "referenceRows": [
+        "NEW"
+      ],
+      "title": {
+        "en": "Read billions by 3-digit groups (enrichment, non-gating)",
+        "fr": "Lire les milliards par tranches de 3 chiffres (bonus)"
+      },
+      "description": {
+        "en": "Reads 2,340,000,000 as \"two billion, three hundred forty million\" by reading each group of three.",
+        "fr": "Lit 2 340 000 000 comme « deux milliards trois cent quarante millions » en lisant chaque tranche de trois chiffres."
+      },
+      "prerequisites": [
+        "G4-NS-2"
+      ],
+      "activities": [
+        {
+          "activity": "group-by-three-reader",
+          "role": "primary",
+          "order": 1,
+          "status": "built"
+        },
+        {
+          "activity": "how-big-is-a-billion",
+          "role": "primary",
+          "order": 2,
+          "status": "built"
+        }
+      ]
+    },
+    {
+      "id": "G4-NS-4",
+      "topic": "NS",
+      "order": 4,
+      "competencyId": "math.number-sense.reads-writes-orders-to-million",
+      "referenceRows": [
+        "G4.NUM.1"
+      ],
+      "title": {
+        "en": "Place big numbers on a number line",
+        "fr": "Placer de grands nombres sur une droite graduée"
+      },
+      "description": {
+        "en": "Places 640,000 on a 0–1,000,000 line and finds the midpoint of 2,000,000 and 3,000,000 (the billions part is enrichment, non-gating; G4.NUM.1 covers only the to-1,000,000 part).",
+        "fr": "Place 640 000 sur une droite de 0 à 1 000 000 et trouve le milieu de 2 000 000 et 3 000 000 (la partie milliards est un approfondissement)."
+      },
+      "prerequisites": [
+        "G4-NS-3"
+      ],
+      "activities": [
+        {
+          "activity": "big-number-zoom-line",
+          "role": "primary",
+          "order": 1,
+          "status": "built"
+        },
+        {
+          "activity": "halfway-hunt",
+          "role": "primary",
+          "order": 2,
+          "status": "built"
+        }
+      ]
+    },
+    {
+      "id": "G4-NS-5",
+      "topic": "NS",
+      "order": 5,
+      "competencyId": "math.number-sense.reads-roman-numerals-to-1000",
+      "referenceRows": [
+        "G4.NUM.5"
+      ],
+      "title": {
+        "en": "Roman numerals to M (local, non-gating)",
+        "fr": "Chiffres romains jusqu'à M (local)"
+      },
+      "description": {
+        "en": "Reads XIV, XLIX and MCMXC and the year on a monument.",
+        "fr": "Lit XIV, XLIX et MCMXC ainsi que la date gravée sur un monument."
+      },
+      "prerequisites": [
+        "G4-NS-4"
+      ],
+      "activities": [
+        {
+          "activity": "syllabus-g4-reads-roman-numerals-to-1000",
+          "role": "primary",
+          "order": 1,
+          "status": "built",
+          "decision": "TWEAK"
+        },
+        {
+          "activity": "roman-clock-tower",
+          "role": "primary",
+          "order": 2,
+          "status": "built"
+        }
+      ]
+    },
+    {
+      "id": "G4-NS-6",
+      "topic": "NS",
+      "order": 6,
+      "competencyId": "math.number-sense.reads-writes-orders-to-million",
+      "referenceRows": [
+        "NEW"
+      ],
+      "title": {
+        "en": "Lakh/crore commas (local, non-gating)",
+        "fr": "Virgules lakh/crore (local)"
+      },
+      "description": {
+        "en": "Reads 12,50,000 as \"twelve lakh fifty thousand\" and knows it equals 1,250,000.",
+        "fr": "Lit 12,50,000 comme « douze lakhs cinquante mille » et sait que cela vaut 1 250 000."
+      },
+      "prerequisites": [
+        "G4-NS-5"
+      ],
+      "activities": [
+        {
+          "activity": "lakh-crore-reader",
+          "role": "primary",
+          "order": 1,
+          "status": "built"
+        },
+        {
+          "activity": "comma-style-compare",
+          "role": "primary",
+          "order": 2,
+          "status": "built"
+        }
+      ]
+    },
+    {
+      "id": "G4-NS-7",
+      "topic": "NS",
+      "order": 7,
+      "referenceRows": [
+        "G4.NUM.2"
+      ],
+      "title": {
+        "en": "Count back through zero",
+        "fr": "Compter à rebours en passant par zéro"
+      },
+      "description": {
+        "en": "Counts 3, 1, −1, −3 on a number line and says what comes after −2 going up.",
+        "fr": "Compte 3, 1, −1, −3 sur une droite graduée et dit ce qui vient après −2 en remontant."
+      },
+      "prerequisites": [
+        "G4-NS-6"
+      ],
+      "activities": [
+        {
+          "activity": "below-zero-lift",
+          "role": "reuse",
+          "order": 1,
+          "status": "built"
+        },
+        {
+          "activity": "zero-crossing-count",
+          "role": "reuse",
+          "order": 2,
+          "status": "built"
+        }
+      ]
+    },
+    {
+      "id": "G4-NS-8",
+      "topic": "NS",
+      "order": 8,
+      "competencyId": "math.number-sense.reads-writes-orders-to-million",
+      "referenceRows": [
+        "G4.NUM.2"
+      ],
+      "title": {
+        "en": "Gap between a negative and a positive number",
+        "fr": "Écart entre un nombre négatif et un nombre positif"
+      },
+      "description": {
+        "en": "Finds the gap between −4 °C and 7 °C (11 degrees) or between floor −2 and floor 3 (5 floors).",
+        "fr": "Trouve l'écart entre −4 °C et 7 °C (11 degrés) ou entre l'étage −2 et l'étage 3 (5 étages)."
+      },
+      "prerequisites": [
+        "G4-NS-7"
+      ],
+      "activities": [
+        {
+          "activity": "thermometer-walk",
+          "role": "primary",
+          "order": 1,
+          "status": "built"
+        },
+        {
+          "activity": "temperature-swing-cards",
+          "role": "primary",
+          "order": 2,
+          "status": "built"
+        }
+      ]
+    },
+    {
+      "id": "G4-PV-1",
+      "topic": "PV",
+      "order": 1,
+      "referenceRows": [
+        "G4.PV.1"
+      ],
+      "title": {
+        "en": "Digit value in numbers to millions",
+        "fr": "Valeur des chiffres jusqu'aux millions"
+      },
+      "description": {
+        "en": "Says that the 4 in 3,482,150 is worth 400,000 and the 3 is worth 3,000,000.",
+        "fr": "Dit que le 4 de 3 482 150 vaut 400 000 et que le 3 vaut 3 000 000."
+      },
+      "prerequisites": [
+        "G3-PV-7"
+      ],
+      "activities": [
+        {
+          "activity": "syllabus-g4-extends-place-value-to-millions",
+          "role": "primary",
+          "order": 1,
+          "status": "built",
+          "decision": "REDESIGN"
+        },
+        {
+          "activity": "digit-value-sort",
+          "role": "primary",
+          "order": 2,
+          "status": "built"
+        }
+      ]
+    },
+    {
+      "id": "G4-PV-2",
+      "topic": "PV",
+      "order": 2,
+      "referenceRows": [
+        "G4.PV.1"
+      ],
+      "title": {
+        "en": "Expanded form and the ten-times rule",
+        "fr": "Forme développée et règle du dix fois plus"
+      },
+      "description": {
+        "en": "Writes 3,482,150 as 3,000,000 + 400,000 + … and says why the 8 is ten times the 8 one place to its right.",
+        "fr": "Écrit 3 482 150 comme 3 000 000 + 400 000 + … et explique pourquoi le 8 vaut dix fois le 8 situé un rang à sa droite."
+      },
+      "prerequisites": [
+        "G4-PV-1"
+      ],
+      "activities": [
+        {
+          "activity": "expanded-form-builder",
+          "role": "primary",
+          "order": 1,
+          "status": "built"
+        },
+        {
+          "activity": "ten-times-ladder",
+          "role": "primary",
+          "order": 2,
+          "status": "built"
+        }
+      ]
+    },
+    {
+      "id": "G4-PV-3",
+      "topic": "PV",
+      "order": 3,
+      "competencyId": "math.place-value.extends-place-value-right-of-decimal",
+      "referenceRows": [
+        "G4.DEC.1"
+      ],
+      "title": {
+        "en": "Decimal place value to hundredths",
+        "fr": "Valeur des chiffres décimaux jusqu'aux centièmes"
+      },
+      "description": {
+        "en": "Says that each digit in 2.71 is worth 2, 7/10 and 1/100, and writes 3.47 = 3 + 4/10 + 7/100 in expanded form. Thousandths are G5-PV-6.",
+        "fr": "Dit que chaque chiffre de 2,71 vaut 2, 7/10 et 1/100, et écrit 3,47 = 3 + 4/10 + 7/100 en forme développée. Les millièmes sont en G5-PV-6."
+      },
+      "prerequisites": [
+        "G4-PV-2"
+      ],
+      "activities": [
+        {
+          "activity": "syllabus-g5-extends-place-value-right-of-decimal",
+          "role": "primary",
+          "order": 1,
+          "status": "built",
+          "decision": "REDESIGN",
+          "regrade": "g5"
+        },
+        {
+          "activity": "decimal-place-value-hundredths",
+          "role": "primary",
+          "order": 2,
+          "status": "built"
+        },
+        {
+          "activity": "hundredths-magnifier",
+          "role": "primary",
+          "order": 3,
+          "status": "built"
+        }
+      ]
+    },
+    {
+      "id": "G4-PV-4",
+      "topic": "PV",
+      "order": 4,
+      "competencyId": "math.place-value.extends-place-value-to-millions",
+      "referenceRows": [
+        "G4.PV.2"
+      ],
+      "title": {
+        "en": "Round whole numbers to any place",
+        "fr": "Arrondir un entier à une position donnée"
+      },
+      "description": {
+        "en": "Rounds 458,372 to 458,000 (nearest thousand) and 460,000 (nearest 10,000) and says why.",
+        "fr": "Arrondit 458 372 à 458 000 (millier le plus proche) et à 460 000 (dizaine de mille la plus proche) et explique pourquoi."
+      },
+      "prerequisites": [
+        "G4-PV-3"
+      ],
+      "activities": [
+        {
+          "activity": "round-to-the-landmark",
+          "role": "primary",
+          "order": 1,
+          "status": "built"
+        },
+        {
+          "activity": "rounding-place-chooser",
+          "role": "primary",
+          "order": 2,
+          "status": "built"
+        }
+      ]
+    },
+    {
+      "id": "G4-PV-5",
+      "topic": "PV",
+      "order": 5,
+      "competencyId": "math.place-value.multiplies-divides-by-10-100-1000",
+      "referenceRows": [
+        "G4.PV.3"
+      ],
+      "title": {
+        "en": "Multiply and divide whole numbers by 10, 100, 1000",
+        "fr": "Multiplier, diviser un entier par 10, 100, 1000"
+      },
+      "description": {
+        "en": "Shifts digits to get 45 × 100 = 4500 and 4500 ÷ 1000 = 4.5.",
+        "fr": "Décale les chiffres pour obtenir 45 × 100 = 4 500 et 4 500 ÷ 1 000 = 4,5."
+      },
+      "prerequisites": [
+        "G4-PV-4"
+      ],
+      "activities": [
+        {
+          "activity": "syllabus-g4-multiplies-divides-by-10-100-1000",
+          "role": "primary",
+          "order": 1,
+          "status": "built",
+          "decision": "TWEAK"
+        },
+        {
+          "activity": "digit-slider-machine",
+          "role": "primary",
+          "order": 2,
+          "status": "built"
+        }
+      ]
+    },
+    {
+      "id": "G4-PV-6",
+      "topic": "PV",
+      "order": 6,
+      "competencyId": "math.place-value.multiplies-divides-by-10-100-1000",
+      "referenceRows": [
+        "G3.PV.4"
+      ],
+      "title": {
+        "en": "Divide multiples of 10 and 100 by 10 and 100",
+        "fr": "Diviser des multiples de 10 et 100 par 10 et 100"
+      },
+      "description": {
+        "en": "Says 4,500 ÷ 100 = 45, the digits shifting right, as the undo of ×100. Decimal scaling is G5-PV-1.",
+        "fr": "Dit que 4 500 ÷ 100 = 45, les chiffres se décalant vers la droite, comme l'opération inverse de × 100."
+      },
+      "prerequisites": [
+        "G4-PV-5"
+      ],
+      "activities": [
+        {
+          "activity": "syllabus-g4-multiplies-divides-by-10-100-1000",
+          "role": "reuse",
+          "order": 1,
+          "status": "built"
+        },
+        {
+          "activity": "undo-the-shift",
+          "role": "primary",
+          "order": 2,
+          "status": "built"
+        },
+        {
+          "activity": "shift-or-zero-trap",
+          "role": "primary",
+          "order": 3,
+          "status": "built"
+        }
+      ]
+    },
+    {
+      "id": "G4-OP-1",
+      "topic": "OP",
+      "order": 1,
+      "competencyId": "math.subtraction.add-subtract-four-digit-across-zeros",
+      "referenceRows": [
+        "G4.AS.1"
+      ],
+      "title": {
+        "en": "Column addition and subtraction of multi-digit numbers",
+        "fr": "Addition et soustraction posées de grands nombres"
+      },
+      "description": {
+        "en": "Adds 4,687 + 2,759 and subtracts 5,003 − 2,768 in columns, regrouping and trading across zeros.",
+        "fr": "Pose 4 687 + 2 759 et 5 003 − 2 768 en colonnes, avec retenues et échanges à travers les zéros."
+      },
+      "prerequisites": [
+        "G3-OP-15"
+      ],
+      "activities": [
+        {
+          "activity": "syllabus-g4-add-subtract-four-digit-across-zeros",
+          "role": "primary",
+          "order": 1,
+          "status": "built",
+          "decision": "TWEAK"
+        },
+        {
+          "activity": "column-regroup-blocks",
+          "role": "primary",
+          "order": 2,
+          "status": "built"
+        },
+        {
+          "activity": "subtraction-error-hunt",
+          "role": "primary",
+          "order": 3,
+          "status": "built"
+        }
+      ]
+    },
+    {
+      "id": "G4-OP-2",
+      "topic": "OP",
+      "order": 2,
+      "competencyId": "math.addition.checks-results-rounding-inverse",
+      "referenceRows": [
+        "G4.AS.2"
+      ],
+      "title": {
+        "en": "Check ± by estimate and inverse",
+        "fr": "Vérifier un calcul par estimation et par l’inverse"
+      },
+      "description": {
+        "en": "Checks 5,003 − 2,768 = 2,235 by rounding to 5,000 − 2,800 and by adding 2,235 + 2,768.",
+        "fr": "Vérifie 5 003 − 2 768 = 2 235 en arrondissant à 5 000 − 2 800 et en additionnant 2 235 + 2 768."
+      },
+      "prerequisites": [
+        "G4-OP-1"
+      ],
+      "activities": [
+        {
+          "activity": "syllabus-g4-checks-results-rounding-inverse",
+          "role": "primary",
+          "order": 1,
+          "status": "built",
+          "decision": "TWEAK"
+        },
+        {
+          "activity": "inverse-check-detective",
+          "role": "primary",
+          "order": 2,
+          "status": "built"
+        }
+      ]
+    },
+    {
+      "id": "G4-OP-3",
+      "topic": "OP",
+      "order": 3,
+      "competencyId": "math.addition.adds-subtracts-whole-decimals-columns",
+      "referenceRows": [
+        "G5.AS.1"
+      ],
+      "title": {
+        "en": "Add and subtract decimals in columns",
+        "fr": "Additionner et soustraire des décimaux en colonnes"
+      },
+      "description": {
+        "en": "Lines up the decimal point to compute 12.4 + 3.85 and 7 − 2.35, and a 3-place case, 2.375 + 1.4.",
+        "fr": "Aligne les virgules pour calculer 12,4 + 3,85 et 7 − 2,35, ainsi qu'un cas avec 3 décimales, 2,375 + 1,4."
+      },
+      "prerequisites": [
+        "G4-OP-2"
+      ],
+      "activities": [
+        {
+          "activity": "syllabus-g5-adds-subtracts-whole-decimals-columns",
+          "role": "primary",
+          "order": 1,
+          "status": "built",
+          "decision": "REDESIGN",
+          "regrade": "g5"
+        },
+        {
+          "activity": "line-up-the-point",
+          "role": "primary",
+          "order": 2,
+          "status": "built"
+        }
+      ]
+    },
+    {
+      "id": "G4-OP-4",
+      "topic": "OP",
+      "order": 4,
+      "referenceRows": [
+        "G4.MD.2"
+      ],
+      "title": {
+        "en": "Multiply 3- and 4-digit numbers by 1 digit",
+        "fr": "Multiplier un nombre de 3 ou 4 chiffres par un chiffre"
+      },
+      "description": {
+        "en": "Computes 4,237 × 6 with an area model and then in a column.",
+        "fr": "Calcule 4 237 × 6 avec un modèle d'aire, puis en colonne."
+      },
+      "prerequisites": [
+        "G4-OP-3"
+      ],
+      "activities": [
+        {
+          "activity": "syllabus-g4-multiplies-three-digit-by-one-digit",
+          "role": "primary",
+          "order": 1,
+          "status": "built",
+          "decision": "TWEAK"
+        },
+        {
+          "activity": "area-model-builder",
+          "role": "primary",
+          "order": 2,
+          "status": "built"
+        },
+        {
+          "activity": "carry-the-crate",
+          "role": "reuse",
+          "order": 3,
+          "status": "built"
+        }
+      ]
+    },
+    {
+      "id": "G4-OP-5",
+      "topic": "OP",
+      "order": 5,
+      "competencyId": "math.multiplication.multiplies-four-digit-by-two-digit",
+      "referenceRows": [
+        "G5.MD.1"
+      ],
+      "title": {
+        "en": "Introduce 4-digit × 2-digit",
+        "fr": "Découvrir 4 chiffres × 2 chiffres"
+      },
+      "description": {
+        "en": "Computes 1,246 × 23 as two partial-product rows and adds them (introduce only).",
+        "fr": "Calcule 1 246 × 23 avec deux lignes de produits partiels qu'on additionne (découverte seulement)."
+      },
+      "prerequisites": [
+        "G4-OP-4"
+      ],
+      "activities": [
+        {
+          "activity": "syllabus-g5-multiplies-four-digit-by-two-digit",
+          "role": "primary",
+          "order": 1,
+          "status": "built",
+          "decision": "REDESIGN",
+          "regrade": "g5"
+        },
+        {
+          "activity": "area-model-builder",
+          "role": "reuse",
+          "order": 2,
+          "status": "built"
+        },
+        {
+          "activity": "partial-product-lanes",
+          "role": "primary",
+          "order": 3,
+          "status": "built"
+        }
+      ]
+    },
+    {
+      "id": "G4-OP-6",
+      "topic": "OP",
+      "order": 6,
+      "competencyId": "math.decimals.multiplies-divides-decimals-by-whole-numbers",
+      "referenceRows": [
+        "G5.MD.4"
+      ],
+      "title": {
+        "en": "Multiply and divide a decimal by a whole number",
+        "fr": "Multiplier et diviser un décimal par un nombre entier"
+      },
+      "description": {
+        "en": "Gets 2.5 × 4 = 10, 3.2 × 3 = 9.6 and a hundredths case, 1.25 × 4 = 5, and shares 4.8 ÷ 4 = 1.2 (introduce only).",
+        "fr": "Obtient 2,5 × 4 = 10, 3,2 × 3 = 9,6 et un cas avec centièmes, 1,25 × 4 = 5, et partage 4,8 ÷ 4 = 1,2 (découverte seulement)."
+      },
+      "prerequisites": [
+        "G4-OP-5"
+      ],
+      "activities": [
+        {
+          "activity": "syllabus-g5-multiplies-divides-decimals-by-whole-numbers",
+          "role": "reuse",
+          "order": 1,
+          "status": "built"
+        },
+        {
+          "activity": "decimal-times-whole-grid",
+          "role": "primary",
+          "order": 2,
+          "status": "built"
+        }
+      ]
+    },
+    {
+      "id": "G4-OP-7",
+      "topic": "OP",
+      "order": 7,
+      "competencyId": "math.division.divides-three-digit-by-one-digit-with-remainder",
+      "referenceRows": [
+        "G4.MD.3"
+      ],
+      "title": {
+        "en": "Divide up to 4 digits by 1 digit",
+        "fr": "Diviser un nombre de 4 chiffres par un chiffre"
+      },
+      "description": {
+        "en": "Computes 735 ÷ 5 and 4,284 ÷ 6 by sharing place by place (short division).",
+        "fr": "Calcule 735 ÷ 5 et 4 284 ÷ 6 en partageant rang par rang (division posée courte)."
+      },
+      "prerequisites": [
+        "G4-OP-6"
+      ],
+      "activities": [
+        {
+          "activity": "syllabus-g4-divides-three-digit-by-one-digit-with-remainder",
+          "role": "primary",
+          "order": 1,
+          "status": "built"
+        },
+        {
+          "activity": "share-out-long-division",
+          "role": "primary",
+          "order": 2,
+          "status": "built"
+        },
+        {
+          "activity": "short-division-stairs",
+          "role": "primary",
+          "order": 3,
+          "status": "built"
+        }
+      ]
+    },
+    {
+      "id": "G4-OP-8",
+      "topic": "OP",
+      "order": 8,
+      "competencyId": "math.division.decides-what-to-do-with-remainder",
+      "referenceRows": [
+        "G4.MD.4"
+      ],
+      "title": {
+        "en": "Decide what to do with a remainder",
+        "fr": "Décider quoi faire du reste"
+      },
+      "description": {
+        "en": "Answers \"58 children, 8 per bus\" with 8 buses (round up) and \"58 sweets, 8 per box\" with 7 boxes (drop).",
+        "fr": "Répond à « 58 enfants, 8 par bus » par 8 bus (on arrondit au-dessus) et à « 58 bonbons, 8 par boîte » par 7 boîtes (on ignore le reste)."
+      },
+      "prerequisites": [
+        "G4-OP-7"
+      ],
+      "activities": [
+        {
+          "activity": "syllabus-g4-decides-what-to-do-with-remainder",
+          "role": "primary",
+          "order": 1,
+          "status": "built",
+          "decision": "REDESIGN"
+        },
+        {
+          "activity": "remainder-sort-stories",
+          "role": "primary",
+          "order": 2,
+          "status": "built"
+        }
+      ]
+    },
+    {
+      "id": "G4-OP-9",
+      "topic": "OP",
+      "order": 9,
+      "competencyId": "math.division.divides-by-two-digit-expresses-remainder",
+      "referenceRows": [
+        "G5.MD.2"
+      ],
+      "label": "introduce-only",
+      "title": {
+        "en": "Introduce division by a 2-digit number",
+        "fr": "Découvrir la division par un nombre de 2 chiffres"
+      },
+      "description": {
+        "en": "Works 156 ÷ 12 by chunking with multiples of 12 (introduce, whole-number remainder only).",
+        "fr": "Calcule 156 ÷ 12 en retirant des multiples de 12 (découverte, reste entier seulement)."
+      },
+      "prerequisites": [
+        "G4-OP-8"
+      ],
+      "activities": [
+        {
+          "activity": "syllabus-g5-divides-by-two-digit-expresses-remainder",
+          "role": "reuse",
+          "order": 1,
+          "status": "built"
+        },
+        {
+          "activity": "chunking-by-tens",
+          "role": "primary",
+          "order": 2,
+          "status": "built"
+        }
+      ]
+    },
+    {
+      "id": "G4-OP-10",
+      "topic": "OP",
+      "order": 10,
+      "competencyId": "math.multiplication.tells-times-as-many-from-more-than",
+      "referenceRows": [
+        "G4.MD.5"
+      ],
+      "title": {
+        "en": "\"Times as many\" versus \"more than\"",
+        "fr": "« Fois plus » ou « de plus que »"
+      },
+      "description": {
+        "en": "Says that 12 is \"3 times as many as 4\" but \"8 more than 4\".",
+        "fr": "Dit que 12 est « 3 fois plus que 4 » mais « 8 de plus que 4 »."
+      },
+      "prerequisites": [
+        "G4-OP-9"
+      ],
+      "activities": [
+        {
+          "activity": "syllabus-g4-tells-times-as-many-from-more-than",
+          "role": "primary",
+          "order": 1,
+          "status": "built",
+          "decision": "REDESIGN"
+        },
+        {
+          "activity": "times-or-more-sort",
+          "role": "primary",
+          "order": 2,
+          "status": "built"
+        }
+      ]
+    },
+    {
+      "id": "G4-OP-11",
+      "topic": "OP",
+      "order": 11,
+      "competencyId": "math.multiplication.uses-distributive-associative-properties",
+      "referenceRows": [
+        "G4.MD.6"
+      ],
+      "title": {
+        "en": "Distributive and associative properties",
+        "fr": "Distributivité et associativité"
+      },
+      "description": {
+        "en": "Calculates 25 × 4 × 7 as 100 × 7 and 6 × 98 as 6 × 100 − 6 × 2.",
+        "fr": "Calcule 25 × 4 × 7 comme 100 × 7 et 6 × 98 comme 6 × 100 − 6 × 2."
+      },
+      "prerequisites": [
+        "G4-OP-10"
+      ],
+      "activities": [
+        {
+          "activity": "syllabus-g4-uses-distributive-associative-properties",
+          "role": "primary",
+          "order": 1,
+          "status": "built",
+          "decision": "TWEAK"
+        },
+        {
+          "activity": "regroup-factors-race",
+          "role": "primary",
+          "order": 2,
+          "status": "built"
+        },
+        {
+          "activity": "split-and-multiply-builder",
+          "role": "primary",
+          "order": 3,
+          "status": "built"
+        }
+      ]
+    },
+    {
+      "id": "G4-OP-12",
+      "topic": "OP",
+      "order": 12,
+      "competencyId": "math.subtraction.add-subtract-four-digit-across-zeros",
+      "referenceRows": [
+        "G5.MD.3"
+      ],
+      "title": {
+        "en": "Order of operations without brackets",
+        "fr": "Priorité des opérations sans parenthèses"
+      },
+      "description": {
+        "en": "Evaluates 3 + 4 × 2 = 11 and 20 − 12 ÷ 4 = 17, doing × ÷ before + −.",
+        "fr": "Calcule 3 + 4 × 2 = 11 et 20 − 12 ÷ 4 = 17 en faisant × et ÷ avant + et −."
+      },
+      "prerequisites": [
+        "G4-OP-11"
+      ],
+      "activities": [
+        {
+          "activity": "order-of-operations-error-hunt",
+          "role": "primary",
+          "order": 1,
+          "status": "built"
+        },
+        {
+          "activity": "operation-order-race",
+          "role": "primary",
+          "order": 2,
+          "status": "built"
+        }
+      ]
+    },
+    {
+      "id": "G4-OP-13",
+      "topic": "OP",
+      "order": 13,
+      "competencyId": "math.subtraction.add-subtract-four-digit-across-zeros",
+      "referenceRows": [
+        "G5.MD.3"
+      ],
+      "title": {
+        "en": "Brackets in expressions",
+        "fr": "Parenthèses dans les expressions"
+      },
+      "description": {
+        "en": "Shows that (3 + 4) × 2 = 14 and places brackets in 2 + 3 × 4 to make 20.",
+        "fr": "Montre que (3 + 4) × 2 = 14 et place des parenthèses dans 2 + 3 × 4 pour obtenir 20."
+      },
+      "prerequisites": [
+        "G4-OP-12"
+      ],
+      "activities": [
+        {
+          "activity": "bracket-bonanza",
+          "role": "primary",
+          "order": 1,
+          "status": "built"
+        },
+        {
+          "activity": "bracket-or-not-match",
+          "role": "primary",
+          "order": 2,
+          "status": "built"
+        }
+      ]
+    },
+    {
+      "id": "G4-OP-14",
+      "topic": "OP",
+      "order": 14,
+      "competencyId": "math.subtraction.add-subtract-four-digit-across-zeros",
+      "referenceRows": [
+        "G4.MD.2"
+      ],
+      "title": {
+        "en": "Multiply 2-digit by 2-digit",
+        "fr": "Multiplier 2 chiffres par 2 chiffres"
+      },
+      "description": {
+        "en": "Computes 34 × 27 with an area model (30 × 27 + 4 × 27), then in a column with two partial-product rows.",
+        "fr": "Calcule 34 × 27 avec un modèle d'aire (30 × 27 + 4 × 27), puis en colonne avec deux lignes de produits partiels."
+      },
+      "prerequisites": [
+        "G4-OP-13"
+      ],
+      "activities": [
+        {
+          "activity": "area-model-builder",
+          "role": "reuse",
+          "order": 1,
+          "status": "built"
+        },
+        {
+          "activity": "two-by-two-box-method",
+          "role": "primary",
+          "order": 2,
+          "status": "built"
+        }
+      ]
+    },
+    {
+      "id": "G4-FL-1",
+      "topic": "FL",
+      "order": 1,
+      "competencyId": "math.mental-math.calculates-tens-and-thousands-mentally",
+      "referenceRows": [
+        "G4.MM.2"
+      ],
+      "title": {
+        "en": "Multiply and divide multiples of 10 and 100 mentally",
+        "fr": "Calculer mentalement avec des multiples de 10 et 100"
+      },
+      "description": {
+        "en": "Computes 30 × 40 = 1,200 and 2,400 ÷ 6 = 400 from the basic fact.",
+        "fr": "Calcule 30 × 40 = 1 200 et 2 400 ÷ 6 = 400 à partir de la table de base."
+      },
+      "prerequisites": [
+        "G3-FL-8"
+      ],
+      "activities": [
+        {
+          "activity": "syllabus-g4-calculates-tens-and-thousands-mentally",
+          "role": "primary",
+          "order": 1,
+          "status": "built",
+          "decision": "TWEAK"
+        },
+        {
+          "activity": "zero-count-sprint",
+          "role": "primary",
+          "order": 2,
+          "status": "built"
+        }
+      ]
+    },
+    {
+      "id": "G4-FL-2",
+      "topic": "FL",
+      "order": 2,
+      "competencyId": "math.mental-mathematics.rounding-compensation-mentally",
+      "referenceRows": [
+        "G4.MM.1"
+      ],
+      "title": {
+        "en": "Add and subtract by rounding and compensating",
+        "fr": "Additionner et soustraire en arrondissant puis en compensant"
+      },
+      "description": {
+        "en": "Computes 346 + 99 as 346 + 100 − 1 and 502 − 298 as 502 − 300 + 2.",
+        "fr": "Calcule 346 + 99 comme 346 + 100 − 1 et 502 − 298 comme 502 − 300 + 2."
+      },
+      "prerequisites": [
+        "G4-FL-1"
+      ],
+      "activities": [
+        {
+          "activity": "syllabus-g4-rounding-compensation-mentally",
+          "role": "primary",
+          "order": 1,
+          "status": "built",
+          "decision": "TWEAK"
+        },
+        {
+          "activity": "near-ten-jump",
+          "role": "primary",
+          "order": 2,
+          "status": "built"
+        }
+      ]
+    },
+    {
+      "id": "G4-FL-3",
+      "topic": "FL",
+      "order": 3,
+      "competencyId": "math.mental-math.uses-doubling-and-halving-to-simplify",
+      "referenceRows": [
+        "G4.MM.3"
+      ],
+      "title": {
+        "en": "Double and halve to simplify",
+        "fr": "Doubler et diviser par deux pour simplifier"
+      },
+      "description": {
+        "en": "Turns 16 × 25 into 8 × 50 into 4 × 100 = 400.",
+        "fr": "Transforme 16 × 25 en 8 × 50 puis en 4 × 100 = 400."
+      },
+      "prerequisites": [
+        "G4-FL-2"
+      ],
+      "activities": [
+        {
+          "activity": "syllabus-g4-uses-doubling-and-halving-to-simplify",
+          "role": "primary",
+          "order": 1,
+          "status": "built",
+          "decision": "TWEAK"
+        },
+        {
+          "activity": "double-half-machine",
+          "role": "primary",
+          "order": 2,
+          "status": "built"
+        }
+      ]
+    },
+    {
+      "id": "G4-FL-4",
+      "topic": "FL",
+      "order": 4,
+      "competencyId": "math.mental-math.estimates-products-and-quotients",
+      "referenceRows": [
+        "G4.MM.4"
+      ],
+      "title": {
+        "en": "Estimate products",
+        "fr": "Estimer des produits"
+      },
+      "description": {
+        "en": "Estimates 48 × 6 as 50 × 6 = 300 and decides whether 288 is reasonable.",
+        "fr": "Estime 48 × 6 comme 50 × 6 = 300 et décide si 288 est vraisemblable."
+      },
+      "prerequisites": [
+        "G4-FL-3"
+      ],
+      "activities": [
+        {
+          "activity": "syllabus-g4-estimates-products-and-quotients",
+          "role": "primary",
+          "order": 1,
+          "status": "built",
+          "decision": "TWEAK"
+        },
+        {
+          "activity": "round-then-multiply-bet",
+          "role": "primary",
+          "order": 2,
+          "status": "built"
+        }
+      ]
+    },
+    {
+      "id": "G4-FL-5",
+      "topic": "FL",
+      "order": 5,
+      "competencyId": "math.mental-math.estimates-products-and-quotients",
+      "referenceRows": [
+        "G4.MM.4"
+      ],
+      "title": {
+        "en": "Estimate quotients with friendly numbers",
+        "fr": "Estimer des quotients avec des nombres amis"
+      },
+      "description": {
+        "en": "Estimates 412 ÷ 8 as 400 ÷ 8 = 50 using compatible numbers.",
+        "fr": "Estime 412 ÷ 8 comme 400 ÷ 8 = 50 avec des nombres compatibles."
+      },
+      "prerequisites": [
+        "G4-FL-4"
+      ],
+      "activities": [
+        {
+          "activity": "syllabus-g4-estimates-products-and-quotients",
+          "role": "reuse",
+          "order": 1,
+          "status": "built"
+        },
+        {
+          "activity": "compatible-numbers-match",
+          "role": "primary",
+          "order": 2,
+          "status": "built"
+        }
+      ]
+    },
+    {
+      "id": "G4-FL-6",
+      "topic": "FL",
+      "order": 6,
+      "competencyId": "math.mental-math.calculates-tens-and-thousands-mentally",
+      "referenceRows": [
+        "G4.MM.1",
+        "G4.MM.2",
+        "G4.MM.3"
+      ],
+      "title": {
+        "en": "Choose the best mental strategy",
+        "fr": "Choisir la meilleure stratégie de calcul mental"
+      },
+      "description": {
+        "en": "Picks compensation for 346 + 99, double-and-halve for 16 × 25 and tens-facts for 30 × 40.",
+        "fr": "Choisit la compensation pour 346 + 99, le double et la moitié pour 16 × 25 et les tables avec des dizaines pour 30 × 40."
+      },
+      "prerequisites": [
+        "G4-FL-5"
+      ],
+      "activities": [
+        {
+          "activity": "strategy-picker",
+          "role": "primary",
+          "order": 1,
+          "status": "built"
+        },
+        {
+          "activity": "mental-or-paper-sort",
+          "role": "primary",
+          "order": 2,
+          "status": "built"
+        }
+      ]
+    },
+    {
+      "id": "G4-FL-7",
+      "topic": "FL",
+      "order": 7,
+      "competencyId": "math.mental-math.calculates-tens-and-thousands-mentally",
+      "referenceRows": [
+        "G4.MD.1"
+      ],
+      "title": {
+        "en": "Recall facts to 12×12 and matching divisions",
+        "fr": "Tables jusqu’à 12 × 12 et divisions associées"
+      },
+      "description": {
+        "en": "Recalls 7 × 8 = 56, 12 × 11 = 132 and 132 ÷ 12 = 11 instantly.",
+        "fr": "Retrouve tout de suite 7 × 8 = 56, 12 × 11 = 132 et 132 ÷ 12 = 11."
+      },
+      "prerequisites": [
+        "G4-FL-6"
+      ],
+      "activities": [
+        {
+          "activity": "times-table-fact-sprint",
+          "role": "primary",
+          "order": 1,
+          "status": "built"
+        },
+        {
+          "activity": "fact-family-match",
+          "role": "primary",
+          "order": 2,
+          "status": "built"
+        }
+      ]
+    },
+    {
+      "id": "G4-NT-1",
+      "topic": "NT",
+      "order": 1,
+      "competencyId": "math.number-sense.finds-factor-pairs-recognizes-multiples",
+      "referenceRows": [
+        "G4.NUM.3"
+      ],
+      "title": {
+        "en": "Find factor pairs to 100",
+        "fr": "Trouver les paires de facteurs jusqu'à 100"
+      },
+      "description": {
+        "en": "Lists all factor pairs of 36: 1×36, 2×18, 3×12, 4×9, 6×6.",
+        "fr": "Liste toutes les paires de facteurs de 36 : 1×36, 2×18, 3×12, 4×9, 6×6."
+      },
+      "prerequisites": [
+        "G3-NT-4"
+      ],
+      "activities": [
+        {
+          "activity": "syllabus-g4-finds-factor-pairs-recognizes-multiples",
+          "role": "primary",
+          "order": 1,
+          "status": "built",
+          "decision": "REDESIGN"
+        },
+        {
+          "activity": "factor-rainbow",
+          "role": "primary",
+          "order": 2,
+          "status": "built"
+        }
+      ]
+    },
+    {
+      "id": "G4-NT-2",
+      "topic": "NT",
+      "order": 2,
+      "competencyId": "math.number-sense.finds-factor-pairs-recognizes-multiples",
+      "referenceRows": [
+        "G4.NUM.3"
+      ],
+      "title": {
+        "en": "Recognise multiples",
+        "fr": "Reconnaître les multiples"
+      },
+      "description": {
+        "en": "Says that 56 is a multiple of 7 and lists the multiples of 9 up to 100.",
+        "fr": "Dit que 56 est un multiple de 7 et liste les multiples de 9 jusqu'à 100."
+      },
+      "prerequisites": [
+        "G4-NT-1"
+      ],
+      "activities": [
+        {
+          "activity": "syllabus-g4-finds-factor-pairs-recognizes-multiples",
+          "role": "reuse",
+          "order": 1,
+          "status": "built"
+        },
+        {
+          "activity": "multiple-hopper",
+          "role": "primary",
+          "order": 2,
+          "status": "built"
+        }
+      ]
+    },
+    {
+      "id": "G4-NT-3",
+      "topic": "NT",
+      "order": 3,
+      "competencyId": "math.number-sense.finds-factor-pairs-recognizes-multiples",
+      "referenceRows": [
+        "G5.NUM.3"
+      ],
+      "title": {
+        "en": "Common factors of two numbers",
+        "fr": "Diviseurs communs de deux nombres"
+      },
+      "description": {
+        "en": "Finds that 12 and 18 share 1, 2, 3 and 6.",
+        "fr": "Trouve que 12 et 18 ont en commun 1, 2, 3 et 6."
+      },
+      "prerequisites": [
+        "G4-NT-2"
+      ],
+      "activities": [
+        {
+          "activity": "common-factor-venn-sort",
+          "role": "primary",
+          "order": 1,
+          "status": "built"
+        },
+        {
+          "activity": "shared-factor-match",
+          "role": "primary",
+          "order": 2,
+          "status": "built"
+        }
+      ]
+    },
+    {
+      "id": "G4-NT-4",
+      "topic": "NT",
+      "order": 4,
+      "competencyId": "math.number-sense.decides-prime-or-composite-to-100",
+      "referenceRows": [
+        "G4.NUM.4"
+      ],
+      "title": {
+        "en": "Prime or composite to 100",
+        "fr": "Nombre premier ou composé jusqu'à 100"
+      },
+      "description": {
+        "en": "Decides that 47 is prime and 51 (3 × 17) is composite.",
+        "fr": "Décide que 47 est premier et que 51 (3 × 17) est composé."
+      },
+      "prerequisites": [
+        "G4-NT-3"
+      ],
+      "activities": [
+        {
+          "activity": "syllabus-g4-decides-prime-or-composite-to-100",
+          "role": "primary",
+          "order": 1,
+          "status": "built",
+          "decision": "REDESIGN"
+        },
+        {
+          "activity": "sieve-sweep",
+          "role": "primary",
+          "order": 2,
+          "status": "built"
+        }
+      ]
+    },
+    {
+      "id": "G4-NT-5",
+      "topic": "NT",
+      "order": 5,
+      "competencyId": "math.multiplication.uses-divisibility-rules-2-5-10",
+      "referenceRows": [
+        "G4.MD.7"
+      ],
+      "title": {
+        "en": "Divisibility rules for 2, 5, 10",
+        "fr": "Critères de divisibilité par 2, 5 et 10"
+      },
+      "description": {
+        "en": "Knows that 3,460 is divisible by 2, 5 and 10 and 1,375 only by 5.",
+        "fr": "Sait que 3 460 est divisible par 2, 5 et 10 et que 1 375 l'est seulement par 5."
+      },
+      "prerequisites": [
+        "G4-NT-4"
+      ],
+      "activities": [
+        {
+          "activity": "syllabus-g4-uses-divisibility-rules-2-5-10",
+          "role": "primary",
+          "order": 1,
+          "status": "built",
+          "decision": "TWEAK"
+        },
+        {
+          "activity": "divisible-sort-chutes",
+          "role": "primary",
+          "order": 2,
+          "status": "built"
+        }
+      ]
+    },
+    {
+      "id": "G4-NT-6",
+      "topic": "NT",
+      "order": 6,
+      "competencyId": "math.number-sense.finds-factor-pairs-recognizes-multiples",
+      "referenceRows": [
+        "G5.NUM.4"
+      ],
+      "title": {
+        "en": "Square numbers and ²",
+        "fr": "Nombres carrés et ²"
+      },
+      "description": {
+        "en": "Builds 7² = 49 from tiles and recognises 36 and 81 as squares; knows the squares up to 12².",
+        "fr": "Construit 7² = 49 avec des carreaux et reconnaît 36 et 81 comme des carrés ; connaît les carrés jusqu'à 12²."
+      },
+      "prerequisites": [
+        "G4-NT-5"
+      ],
+      "activities": [
+        {
+          "activity": "square-and-cube-builder",
+          "role": "primary",
+          "order": 1,
+          "status": "built"
+        },
+        {
+          "activity": "square-number-spotter",
+          "role": "primary",
+          "order": 2,
+          "status": "built"
+        }
+      ]
+    },
+    {
+      "id": "G4-NT-7",
+      "topic": "NT",
+      "order": 7,
+      "competencyId": "math.number-sense.finds-factor-pairs-recognizes-multiples",
+      "referenceRows": [
+        "G5.NUM.4"
+      ],
+      "title": {
+        "en": "Cube numbers and ³",
+        "fr": "Nombres cubes et ³"
+      },
+      "description": {
+        "en": "Builds 3³ = 27 from blocks and reads 2³ as 2 × 2 × 2 = 8; knows the cubes up to 5³ (125).",
+        "fr": "Construit 3³ = 27 avec des blocs et lit 2³ comme 2 × 2 × 2 = 8 ; connaît les cubes jusqu'à 5³ (125)."
+      },
+      "prerequisites": [
+        "G4-NT-6"
+      ],
+      "activities": [
+        {
+          "activity": "square-and-cube-builder",
+          "role": "reuse",
+          "order": 1,
+          "status": "built"
+        },
+        {
+          "activity": "cube-stack-counter",
+          "role": "primary",
+          "order": 2,
+          "status": "built"
+        },
+        {
+          "activity": "power-notation-match",
+          "role": "primary",
+          "order": 3,
+          "status": "built"
+        }
+      ]
+    },
+    {
+      "id": "G4-NT-8",
+      "topic": "NT",
+      "order": 8,
+      "competencyId": "math.number-sense.finds-factor-pairs-recognizes-multiples",
+      "referenceRows": [
+        "G5.NUM.3"
+      ],
+      "title": {
+        "en": "Common multiples of two numbers (non-gating, G5 lead-in)",
+        "fr": "Multiples communs de deux nombres (préparation 5e)"
+      },
+      "description": {
+        "en": "Lists multiples of 4 and 6 and finds the shared ones: 12, 24.",
+        "fr": "Liste les multiples de 4 et de 6 et trouve ceux qu'ils ont en commun : 12, 24."
+      },
+      "prerequisites": [
+        "G4-NT-7"
+      ],
+      "activities": [
+        {
+          "activity": "common-multiple-hopper",
+          "role": "primary",
+          "order": 1,
+          "status": "built"
+        },
+        {
+          "activity": "shared-multiple-grid",
+          "role": "primary",
+          "order": 2,
+          "status": "built"
+        }
+      ]
+    },
+    {
+      "id": "G4-FR-1",
+      "topic": "FR",
+      "order": 1,
+      "competencyId": "math.fractions.generates-equivalent-fractions-and-simplifies",
+      "referenceRows": [
+        "G4.FR.1"
+      ],
+      "title": {
+        "en": "Generate equivalent fractions",
+        "fr": "Trouver des fractions équivalentes"
+      },
+      "description": {
+        "en": "Shows that 3/4 = 6/8 = 9/12 by multiplying numerator and denominator by the same number.",
+        "fr": "Montre que 3/4 = 6/8 = 9/12 en multipliant le numérateur et le dénominateur par le même nombre."
+      },
+      "prerequisites": [
+        "G3-FR-12"
+      ],
+      "activities": [
+        {
+          "activity": "syllabus-g4-generates-equivalent-fractions-and-simplifies",
+          "role": "primary",
+          "order": 1,
+          "status": "built",
+          "decision": "REDESIGN"
+        },
+        {
+          "activity": "fraction-wall-match",
+          "role": "reuse",
+          "order": 2,
+          "status": "built"
+        }
+      ]
+    },
+    {
+      "id": "G4-FR-2",
+      "topic": "FR",
+      "order": 2,
+      "competencyId": "math.fractions.simplifies-fractions-lowest-terms",
+      "referenceRows": [
+        "G4.FR.1",
+        "G5.FR.5"
+      ],
+      "title": {
+        "en": "Simplify to lowest terms",
+        "fr": "Simplifier une fraction"
+      },
+      "description": {
+        "en": "Reduces 12/18 to 2/3 by dividing top and bottom by the common factor 6.",
+        "fr": "Réduit 12/18 à 2/3 en divisant le haut et le bas par le diviseur commun 6."
+      },
+      "prerequisites": [
+        "G4-FR-1"
+      ],
+      "activities": [
+        {
+          "activity": "syllabus-g5-simplifies-fractions-lowest-terms",
+          "role": "primary",
+          "order": 1,
+          "status": "built",
+          "decision": "REDESIGN",
+          "regrade": "g5"
+        },
+        {
+          "activity": "factor-peel-simplifier",
+          "role": "primary",
+          "order": 2,
+          "status": "built"
+        }
+      ]
+    },
+    {
+      "id": "G4-FR-3",
+      "topic": "FR",
+      "order": 3,
+      "competencyId": "math.fractions.generates-equivalent-fractions-and-simplifies",
+      "referenceRows": [
+        "G4.FR.2"
+      ],
+      "title": {
+        "en": "Compare fractions with a benchmark",
+        "fr": "Comparer des fractions avec un repère"
+      },
+      "description": {
+        "en": "Decides that 5/8 > 1/2 and 3/7 < 1/2 without a common denominator.",
+        "fr": "Décide que 5/8 > 1/2 et que 3/7 < 1/2 sans dénominateur commun."
+      },
+      "prerequisites": [
+        "G4-FR-2"
+      ],
+      "activities": [
+        {
+          "activity": "half-or-more-sort",
+          "role": "primary",
+          "order": 1,
+          "status": "built"
+        },
+        {
+          "activity": "fraction-duel-cards",
+          "role": "primary",
+          "order": 2,
+          "status": "built"
+        }
+      ]
+    },
+    {
+      "id": "G4-FR-4",
+      "topic": "FR",
+      "order": 4,
+      "competencyId": "math.fractions.compares-orders-fractions-different-denominators",
+      "referenceRows": [
+        "G4.FR.2"
+      ],
+      "title": {
+        "en": "Compare and order with a common denominator",
+        "fr": "Comparer et ranger des fractions avec un dénominateur commun"
+      },
+      "description": {
+        "en": "Orders 3/4, 2/3 and 5/6 by rewriting them as twelfths.",
+        "fr": "Range 3/4, 2/3 et 5/6 en les écrivant en douzièmes."
+      },
+      "prerequisites": [
+        "G4-FR-3"
+      ],
+      "activities": [
+        {
+          "activity": "syllabus-g4-compares-orders-fractions-different-denominators",
+          "role": "primary",
+          "order": 1,
+          "status": "built",
+          "decision": "REDESIGN"
+        },
+        {
+          "activity": "common-denominator-lineup",
+          "role": "primary",
+          "order": 2,
+          "status": "built"
+        }
+      ]
+    },
+    {
+      "id": "G4-FR-5",
+      "topic": "FR",
+      "order": 5,
+      "competencyId": "math.fractions.converts-improper-fractions-mixed-numbers",
+      "referenceRows": [
+        "G4.FR.3"
+      ],
+      "title": {
+        "en": "Convert improper fractions and mixed numbers",
+        "fr": "Passer d'une fraction supérieure à 1 à un nombre mixte"
+      },
+      "description": {
+        "en": "Writes 11/4 as 2¾ and 3½ as 7/2.",
+        "fr": "Écrit 11/4 sous la forme 2¾ et 3½ sous la forme 7/2."
+      },
+      "prerequisites": [
+        "G4-FR-4"
+      ],
+      "activities": [
+        {
+          "activity": "syllabus-g4-converts-improper-fractions-mixed-numbers",
+          "role": "primary",
+          "order": 1,
+          "status": "built",
+          "decision": "REDESIGN"
+        },
+        {
+          "activity": "mixed-number-stack",
+          "role": "primary",
+          "order": 2,
+          "status": "built"
+        }
+      ]
+    },
+    {
+      "id": "G4-FR-6",
+      "topic": "FR",
+      "order": 6,
+      "competencyId": "math.fractions.generates-equivalent-fractions-and-simplifies",
+      "referenceRows": [
+        "G4.FR.4"
+      ],
+      "title": {
+        "en": "Add and subtract fractions with the same denominator",
+        "fr": "Additionner et soustraire des fractions de même dénominateur"
+      },
+      "description": {
+        "en": "Computes 5/8 + 7/8 = 12/8 = 1½ and 1 − 3/8 = 5/8.",
+        "fr": "Calcule 5/8 + 7/8 = 12/8 = 1½ et 1 − 3/8 = 5/8."
+      },
+      "prerequisites": [
+        "G4-FR-5"
+      ],
+      "activities": [
+        {
+          "activity": "fraction-strip-add",
+          "role": "primary",
+          "order": 1,
+          "status": "built"
+        },
+        {
+          "activity": "wholes-and-parts-puzzle",
+          "role": "primary",
+          "order": 2,
+          "status": "built"
+        }
+      ]
+    },
+    {
+      "id": "G4-FR-7",
+      "topic": "FR",
+      "order": 7,
+      "competencyId": "math.fractions.adds-subtracts-related-denominator-fractions",
+      "referenceRows": [
+        "G4.FR.4"
+      ],
+      "title": {
+        "en": "Add and subtract related denominators",
+        "fr": "Additionner et soustraire des dénominateurs liés"
+      },
+      "description": {
+        "en": "Computes 2/3 + 1/6 = 4/6 + 1/6 = 5/6.",
+        "fr": "Calcule 2/3 + 1/6 = 4/6 + 1/6 = 5/6."
+      },
+      "prerequisites": [
+        "G4-FR-6"
+      ],
+      "activities": [
+        {
+          "activity": "syllabus-g4-adds-subtracts-related-denominator-fractions",
+          "role": "primary",
+          "order": 1,
+          "status": "built",
+          "decision": "REDESIGN"
+        },
+        {
+          "activity": "denominator-match-builder",
+          "role": "primary",
+          "order": 2,
+          "status": "built"
+        }
+      ]
+    },
+    {
+      "id": "G4-FR-8",
+      "topic": "FR",
+      "order": 8,
+      "competencyId": "math.fractions.adds-subtracts-related-denominator-fractions",
+      "referenceRows": [
+        "G4.FR.4"
+      ],
+      "title": {
+        "en": "Add and subtract mixed numbers",
+        "fr": "Additionner et soustraire des nombres mixtes"
+      },
+      "description": {
+        "en": "Computes 2¼ + 1¾ = 4 and 3½ − 1¾ = 1¾.",
+        "fr": "Calcule 2¼ + 1¾ = 4 et 3½ − 1¾ = 1¾."
+      },
+      "prerequisites": [
+        "G4-FR-7"
+      ],
+      "activities": [
+        {
+          "activity": "syllabus-g4-adds-subtracts-related-denominator-fractions",
+          "role": "reuse",
+          "order": 1,
+          "status": "built"
+        },
+        {
+          "activity": "recipe-mixed-totals",
+          "role": "primary",
+          "order": 2,
+          "status": "built"
+        },
+        {
+          "activity": "mixed-number-borrow",
+          "role": "primary",
+          "order": 3,
+          "status": "built"
+        }
+      ]
+    },
+    {
+      "id": "G4-FR-9",
+      "topic": "FR",
+      "order": 9,
+      "competencyId": "math.fractions.decomposes-fraction-into-sum",
+      "referenceRows": [
+        "G4.FR.5"
+      ],
+      "title": {
+        "en": "Decompose a fraction into a sum",
+        "fr": "Décomposer une fraction en somme"
+      },
+      "description": {
+        "en": "Writes 3/8 = 1/8 + 2/8 and 3/8 = 1/4 + 1/8.",
+        "fr": "Écrit 3/8 = 1/8 + 2/8 et 3/8 = 1/4 + 1/8."
+      },
+      "prerequisites": [
+        "G4-FR-8"
+      ],
+      "activities": [
+        {
+          "activity": "syllabus-g4-decomposes-fraction-into-sum",
+          "role": "primary",
+          "order": 1,
+          "status": "built",
+          "decision": "REDESIGN"
+        },
+        {
+          "activity": "fraction-split-puzzle",
+          "role": "primary",
+          "order": 2,
+          "status": "built"
+        }
+      ]
+    },
+    {
+      "id": "G4-FR-10",
+      "topic": "FR",
+      "order": 10,
+      "competencyId": "math.fractions.multiplies-fraction-by-whole-number",
+      "referenceRows": [
+        "G4.FR.6"
+      ],
+      "title": {
+        "en": "Multiply a fraction by a whole number",
+        "fr": "Multiplier une fraction par un nombre entier"
+      },
+      "description": {
+        "en": "Computes 3 × 2/5 = 6/5 = 1 1/5 as repeated addition.",
+        "fr": "Calcule 3 × 2/5 = 6/5 = 1 1/5 comme une addition répétée."
+      },
+      "prerequisites": [
+        "G4-FR-9"
+      ],
+      "activities": [
+        {
+          "activity": "syllabus-g4-multiplies-fraction-by-whole-number",
+          "role": "primary",
+          "order": 1,
+          "status": "built",
+          "decision": "REDESIGN"
+        },
+        {
+          "activity": "fraction-groups-builder",
+          "role": "primary",
+          "order": 2,
+          "status": "built"
+        }
+      ]
+    },
+    {
+      "id": "G4-FR-11",
+      "topic": "FR",
+      "order": 11,
+      "competencyId": "math.fractions.finds-fraction-of-quantity",
+      "referenceRows": [
+        "G4.FR.7"
+      ],
+      "title": {
+        "en": "Find a fraction of a quantity",
+        "fr": "Trouver une fraction d'une quantité"
+      },
+      "description": {
+        "en": "Finds 3/5 of 40 as 3 × (40 ÷ 5) = 24 in a word problem.",
+        "fr": "Trouve 3/5 de 40 comme 3 × (40 ÷ 5) = 24 dans un problème."
+      },
+      "prerequisites": [
+        "G4-FR-10"
+      ],
+      "activities": [
+        {
+          "activity": "syllabus-g4-finds-fraction-of-quantity",
+          "role": "primary",
+          "order": 1,
+          "status": "built",
+          "decision": "REDESIGN"
+        },
+        {
+          "activity": "fraction-of-a-set-shop",
+          "role": "reuse",
+          "order": 2,
+          "status": "built"
+        }
+      ]
+    },
+    {
+      "id": "G4-RP-1",
+      "topic": "RP",
+      "order": 1,
+      "competencyId": "math.decimals.compares-orders-decimals-three-places",
+      "referenceRows": [
+        "G4.DEC.2",
+        "G5.DEC.1"
+      ],
+      "title": {
+        "en": "Compare decimals to 3 places",
+        "fr": "Comparer des nombres décimaux jusqu'aux millièmes"
+      },
+      "description": {
+        "en": "Decides 0.45 > 0.405 by comparing place by place.",
+        "fr": "Décide que 0,45 > 0,405 en comparant rang par rang."
+      },
+      "prerequisites": [
+        "G3-RP-8"
+      ],
+      "activities": [
+        {
+          "activity": "syllabus-g5-compares-orders-decimals-three-places",
+          "role": "primary",
+          "order": 1,
+          "status": "built",
+          "decision": "REDESIGN",
+          "regrade": "g5"
+        },
+        {
+          "activity": "decimal-duel-cards",
+          "role": "primary",
+          "order": 2,
+          "status": "built"
+        }
+      ]
+    },
+    {
+      "id": "G4-RP-2",
+      "topic": "RP",
+      "order": 2,
+      "competencyId": "math.decimals.compares-orders-decimals-three-places",
+      "referenceRows": [
+        "G4.DEC.2",
+        "G5.DEC.1"
+      ],
+      "title": {
+        "en": "Order and place decimals on a number line",
+        "fr": "Ranger et placer des décimaux sur une droite graduée"
+      },
+      "description": {
+        "en": "Places 0.405, 0.45 and 0.5 on a line that zooms from tenths to thousandths.",
+        "fr": "Place 0,405, 0,45 et 0,5 sur une droite qui zoome des dixièmes aux millièmes."
+      },
+      "prerequisites": [
+        "G4-RP-1"
+      ],
+      "activities": [
+        {
+          "activity": "decimal-number-line-pins",
+          "role": "primary",
+          "order": 1,
+          "status": "built"
+        },
+        {
+          "activity": "decimal-between-hunt",
+          "role": "primary",
+          "order": 2,
+          "status": "built"
+        }
+      ]
+    },
+    {
+      "id": "G4-RP-3",
+      "topic": "RP",
+      "order": 3,
+      "competencyId": "math.decimals.rounds-decimals-to-nearest-whole-number",
+      "referenceRows": [
+        "G4.DEC.3"
+      ],
+      "title": {
+        "en": "Round decimals to the nearest whole",
+        "fr": "Arrondir des décimaux à l'unité"
+      },
+      "description": {
+        "en": "Rounds 6.48 to 6 and 6.5 to 7.",
+        "fr": "Arrondit 6,48 à 6 et 6,5 à 7."
+      },
+      "prerequisites": [
+        "G4-RP-2"
+      ],
+      "activities": [
+        {
+          "activity": "syllabus-g4-rounds-decimals-to-nearest-whole-number",
+          "role": "primary",
+          "order": 1,
+          "status": "built",
+          "decision": "TWEAK"
+        },
+        {
+          "activity": "round-the-price-tag",
+          "role": "primary",
+          "order": 2,
+          "status": "built"
+        }
+      ]
+    },
+    {
+      "id": "G4-RP-4",
+      "topic": "RP",
+      "order": 4,
+      "competencyId": "math.decimals.add-subtract-decimals-two-places",
+      "referenceRows": [
+        "G4.DEC.4"
+      ],
+      "title": {
+        "en": "Add and subtract decimals in money and measures",
+        "fr": "Additionner et soustraire des décimaux (argent, mesures)"
+      },
+      "description": {
+        "en": "Computes €4.75 + €2.60 and 3.4 m − 1.85 m in context.",
+        "fr": "Calcule 4,75 € + 2,60 € et 3,4 m − 1,85 m en contexte."
+      },
+      "prerequisites": [
+        "G4-RP-3"
+      ],
+      "activities": [
+        {
+          "activity": "syllabus-g4-add-subtract-decimals-two-places",
+          "role": "primary",
+          "order": 1,
+          "status": "built",
+          "decision": "TWEAK"
+        },
+        {
+          "activity": "measure-sum-lab",
+          "role": "primary",
+          "order": 2,
+          "status": "built"
+        }
+      ]
+    },
+    {
+      "id": "G4-RP-5",
+      "topic": "RP",
+      "order": 5,
+      "competencyId": "math.percentages.understands-percentage-as-out-of-100",
+      "referenceRows": [
+        "G5.DEC.3"
+      ],
+      "title": {
+        "en": "Percent means \"out of 100\"",
+        "fr": "Pourcentage : « sur 100 »"
+      },
+      "description": {
+        "en": "Shades 25 squares of a 100-grid and says \"25%, 25 out of 100\".",
+        "fr": "Colorie 25 carrés d'une grille de 100 et dit « 25 %, 25 sur 100 »."
+      },
+      "prerequisites": [
+        "G4-RP-4"
+      ],
+      "activities": [
+        {
+          "activity": "syllabus-g4-understands-percentage-as-out-of-100",
+          "role": "primary",
+          "order": 1,
+          "status": "built",
+          "decision": "REDESIGN"
+        },
+        {
+          "activity": "syllabus-g5-understands-percent-out-of-100",
+          "role": "primary",
+          "order": 2,
+          "status": "built",
+          "decision": "REDESIGN",
+          "regrade": "g5"
+        },
+        {
+          "activity": "hundred-grid-painter",
+          "role": "primary",
+          "order": 3,
+          "status": "built"
+        }
+      ]
+    },
+    {
+      "id": "G4-RP-6",
+      "topic": "RP",
+      "order": 6,
+      "competencyId": "math.decimals.compares-orders-decimals-three-places",
+      "referenceRows": [
+        "G4.FR.8",
+        "G5.DEC.3"
+      ],
+      "title": {
+        "en": "Link percent, fraction and decimal",
+        "fr": "Relier pourcentage, fraction et décimal"
+      },
+      "description": {
+        "en": "Matches 25% = 25/100 = 0.25 = ¼ for ½, ¼, ¾, ⅕, tenths (7/10 = 0.7) and hundredths.",
+        "fr": "Associe 25 % = 25/100 = 0,25 = ¼, pour ½, ¼, ¾, ⅕, les dixièmes (7/10 = 0,7) et les centièmes."
+      },
+      "prerequisites": [
+        "G4-RP-5"
+      ],
+      "activities": [
+        {
+          "activity": "hundred-grid-painter",
+          "role": "reuse",
+          "order": 1,
+          "status": "built"
+        },
+        {
+          "activity": "percent-fraction-decimal-match",
+          "role": "primary",
+          "order": 2,
+          "status": "built"
+        },
+        {
+          "activity": "benchmark-percent-line",
+          "role": "primary",
+          "order": 3,
+          "status": "built"
+        }
+      ]
+    },
+    {
+      "id": "G4-ALG-1",
+      "topic": "ALG",
+      "order": 1,
+      "competencyId": "math.algebra.generates-pattern-from-rule",
+      "referenceRows": [
+        "G4.ALG.1"
+      ],
+      "title": {
+        "en": "Continue a number pattern from its rule",
+        "fr": "Continuer une suite de nombres à partir de sa règle"
+      },
+      "description": {
+        "en": "Continues 4, 7, 10, … from \"add 3\".",
+        "fr": "Continue 4, 7, 10, … à partir de « ajouter 3 »."
+      },
+      "prerequisites": [
+        "G3-ALG-7"
+      ],
+      "activities": [
+        {
+          "activity": "syllabus-g4-generates-pattern-from-rule",
+          "role": "primary",
+          "order": 1,
+          "status": "built",
+          "decision": "TWEAK"
+        },
+        {
+          "activity": "pattern-machine-builder",
+          "role": "primary",
+          "order": 2,
+          "status": "built"
+        }
+      ]
+    },
+    {
+      "id": "G4-ALG-2",
+      "topic": "ALG",
+      "order": 2,
+      "competencyId": "math.algebra.generates-pattern-from-rule",
+      "referenceRows": [
+        "G4.ALG.1"
+      ],
+      "title": {
+        "en": "Notice what a rule does not say",
+        "fr": "Remarquer ce que la règle ne dit pas"
+      },
+      "description": {
+        "en": "Spots that 4, 7, 10, 13 alternates even and odd although the rule only says \"add 3\".",
+        "fr": "Repère que 4, 7, 10, 13 alterne pair et impair alors que la règle dit seulement « ajouter 3 »."
+      },
+      "prerequisites": [
+        "G4-ALG-1"
+      ],
+      "activities": [
+        {
+          "activity": "pattern-feature-hunt",
+          "role": "primary",
+          "order": 1,
+          "status": "built"
+        },
+        {
+          "activity": "rule-or-not-sort",
+          "role": "primary",
+          "order": 2,
+          "status": "built"
+        }
+      ]
+    },
+    {
+      "id": "G4-ALG-3",
+      "topic": "ALG",
+      "order": 3,
+      "competencyId": "math.algebra.generates-pattern-from-rule",
+      "referenceRows": [
+        "G4.ALG.1"
+      ],
+      "title": {
+        "en": "Growing shape patterns",
+        "fr": "Suites de figures qui grandissent"
+      },
+      "description": {
+        "en": "Predicts how many matchsticks the 6th shape needs from the first four.",
+        "fr": "Prévoit combien d'allumettes il faut pour la 6e figure à partir des quatre premières."
+      },
+      "prerequisites": [
+        "G4-ALG-2"
+      ],
+      "activities": [
+        {
+          "activity": "growing-matchstick-patterns",
+          "role": "primary",
+          "order": 1,
+          "status": "built"
+        },
+        {
+          "activity": "shape-pattern-predictor",
+          "role": "primary",
+          "order": 2,
+          "status": "built"
+        }
+      ]
+    },
+    {
+      "id": "G4-ALG-4",
+      "topic": "ALG",
+      "order": 4,
+      "competencyId": "math.mathematical-reasoning.uses-symbol-box-for-unknown",
+      "referenceRows": [
+        "G4.ALG.2"
+      ],
+      "title": {
+        "en": "Use a symbol for one unknown",
+        "fr": "Utiliser un symbole pour une inconnue"
+      },
+      "description": {
+        "en": "Solves □ + 17 = 40 and 6 × □ = 54.",
+        "fr": "Résout □ + 17 = 40 et 6 × □ = 54."
+      },
+      "prerequisites": [
+        "G4-ALG-3"
+      ],
+      "activities": [
+        {
+          "activity": "syllabus-g4-uses-symbol-box-for-unknown",
+          "role": "primary",
+          "order": 1,
+          "status": "built",
+          "decision": "TWEAK"
+        },
+        {
+          "activity": "balance-the-mystery-box",
+          "role": "primary",
+          "order": 2,
+          "status": "built"
+        }
+      ]
+    },
+    {
+      "id": "G4-ALG-5",
+      "topic": "ALG",
+      "order": 5,
+      "competencyId": "math.mathematical-reasoning.uses-symbol-box-for-unknown",
+      "referenceRows": [
+        "G4.ALG.2"
+      ],
+      "title": {
+        "en": "Unknown in a multi-step sentence",
+        "fr": "Inconnue dans une phrase à plusieurs étapes"
+      },
+      "description": {
+        "en": "Solves 3 × □ + 4 = 19 by undoing + 4 then × 3.",
+        "fr": "Résout 3 × □ + 4 = 19 en défaisant d'abord + 4 puis × 3."
+      },
+      "prerequisites": [
+        "G4-ALG-4"
+      ],
+      "activities": [
+        {
+          "activity": "balance-the-mystery-box",
+          "role": "reuse",
+          "order": 1,
+          "status": "built"
+        },
+        {
+          "activity": "undo-the-steps-solver",
+          "role": "primary",
+          "order": 2,
+          "status": "built"
+        }
+      ]
+    },
+    {
+      "id": "G4-ALG-6",
+      "topic": "ALG",
+      "order": 6,
+      "competencyId": "math.mathematical-reasoning.describes-relationship-between-columns",
+      "referenceRows": [
+        "G4.ALG.3"
+      ],
+      "title": {
+        "en": "State the rule between two columns",
+        "fr": "Énoncer la règle entre deux colonnes"
+      },
+      "description": {
+        "en": "Reads the table 1→5, 2→10, 3→15 and says \"multiply by 5\".",
+        "fr": "Lit le tableau 1→5, 2→10, 3→15 et dit « multiplier par 5 »."
+      },
+      "prerequisites": [
+        "G4-ALG-5"
+      ],
+      "activities": [
+        {
+          "activity": "syllabus-g4-describes-relationship-between-columns",
+          "role": "primary",
+          "order": 1,
+          "status": "built",
+          "decision": "REDESIGN"
+        },
+        {
+          "activity": "function-machine-tables",
+          "role": "primary",
+          "order": 2,
+          "status": "built"
+        }
+      ]
+    },
+    {
+      "id": "G4-ALG-7",
+      "topic": "ALG",
+      "order": 7,
+      "competencyId": "math.mathematical-reasoning.describes-relationship-between-columns",
+      "referenceRows": [
+        "G4.ALG.3"
+      ],
+      "title": {
+        "en": "Two-step column rules",
+        "fr": "Règles de colonnes en deux étapes"
+      },
+      "description": {
+        "en": "Finds that 1→5, 2→8, 3→11 follows \"× 3, then + 2\".",
+        "fr": "Trouve que 1→5, 2→8, 3→11 suit « × 3, puis + 2 »."
+      },
+      "prerequisites": [
+        "G4-ALG-6"
+      ],
+      "activities": [
+        {
+          "activity": "syllabus-g4-describes-relationship-between-columns",
+          "role": "reuse",
+          "order": 1,
+          "status": "built"
+        },
+        {
+          "activity": "two-step-machine",
+          "role": "primary",
+          "order": 2,
+          "status": "built"
+        },
+        {
+          "activity": "guess-my-rule-table",
+          "role": "primary",
+          "order": 3,
+          "status": "built"
+        }
+      ]
+    },
+    {
+      "id": "G4-MEA-1",
+      "topic": "MEA",
+      "order": 1,
+      "competencyId": "math.measurement.knows-metric-unit-relationships",
+      "referenceRows": [
+        "G4.MEA.1"
+      ],
+      "title": {
+        "en": "Metric length relationships",
+        "fr": "Relations entre les unités de longueur"
+      },
+      "description": {
+        "en": "Converts 3.5 km to 3,500 m and 450 cm to 4.5 m.",
+        "fr": "Convertit 3,5 km en 3 500 m et 450 cm en 4,5 m."
+      },
+      "prerequisites": [
+        "G3-MEA-12"
+      ],
+      "activities": [
+        {
+          "activity": "syllabus-g4-knows-metric-unit-relationships",
+          "role": "primary",
+          "order": 1,
+          "status": "built",
+          "decision": "TWEAK"
+        },
+        {
+          "activity": "length-ladder-converter",
+          "role": "primary",
+          "order": 2,
+          "status": "built"
+        }
+      ]
+    },
+    {
+      "id": "G4-MEA-2",
+      "topic": "MEA",
+      "order": 2,
+      "competencyId": "math.measurement.knows-metric-unit-relationships",
+      "referenceRows": [
+        "G4.MEA.1"
+      ],
+      "title": {
+        "en": "Metric mass and capacity relationships",
+        "fr": "Relations entre les unités de masse et de contenance"
+      },
+      "description": {
+        "en": "Converts 2.4 kg to 2,400 g and 750 ml to 0.75 l.",
+        "fr": "Convertit 2,4 kg en 2 400 g et 750 ml en 0,75 l."
+      },
+      "prerequisites": [
+        "G4-MEA-1"
+      ],
+      "activities": [
+        {
+          "activity": "syllabus-g4-knows-metric-unit-relationships",
+          "role": "reuse",
+          "order": 1,
+          "status": "built"
+        },
+        {
+          "activity": "kg-g-l-ml-matchup",
+          "role": "primary",
+          "order": 2,
+          "status": "built"
+        },
+        {
+          "activity": "conversion-table-builder",
+          "role": "primary",
+          "order": 3,
+          "status": "built"
+        }
+      ]
+    },
+    {
+      "id": "G4-MEA-3",
+      "topic": "MEA",
+      "order": 3,
+      "competencyId": "math.measurement.estimates-length-mass-volume",
+      "referenceRows": [
+        "G4.MEA.5"
+      ],
+      "title": {
+        "en": "Estimate length, mass and capacity",
+        "fr": "Estimer longueurs, masses et contenances"
+      },
+      "description": {
+        "en": "Estimates the length of a desk as about 120 cm and a bottle as about 500 ml, then checks.",
+        "fr": "Estime la longueur d'un bureau à environ 120 cm et une bouteille à environ 500 ml, puis vérifie."
+      },
+      "prerequisites": [
+        "G4-MEA-2"
+      ],
+      "activities": [
+        {
+          "activity": "syllabus-g4-estimates-length-mass-volume",
+          "role": "primary",
+          "order": 1,
+          "status": "built",
+          "decision": "REDESIGN"
+        },
+        {
+          "activity": "estimate-then-measure-lab",
+          "role": "primary",
+          "order": 2,
+          "status": "built"
+        }
+      ]
+    },
+    {
+      "id": "G4-MEA-4",
+      "topic": "MEA",
+      "order": 4,
+      "competencyId": "math.measurement.reads-scale-with-unlabelled-divisions",
+      "referenceRows": [
+        "G4.MEA.6"
+      ],
+      "title": {
+        "en": "Read scales with unlabelled divisions",
+        "fr": "Lire des échelles aux graduations sans nombre"
+      },
+      "description": {
+        "en": "Reads a kitchen scale that goes up in 20 g steps with only 100 g labelled.",
+        "fr": "Lit une balance de cuisine qui avance par pas de 20 g et où seul 100 g est indiqué."
+      },
+      "prerequisites": [
+        "G4-MEA-3"
+      ],
+      "activities": [
+        {
+          "activity": "syllabus-g4-reads-scale-with-unlabelled-divisions",
+          "role": "primary",
+          "order": 1,
+          "status": "built",
+          "decision": "REDESIGN"
+        },
+        {
+          "activity": "scale-reader-dials",
+          "role": "primary",
+          "order": 2,
+          "status": "built"
+        }
+      ]
+    },
+    {
+      "id": "G4-MEA-5",
+      "topic": "MEA",
+      "order": 5,
+      "competencyId": "math.measurement.solves-measurement-problems-four-operations",
+      "referenceRows": [
+        "G4.MEA.4"
+      ],
+      "title": {
+        "en": "Solve measurement problems with the four operations",
+        "fr": "Résoudre des problèmes de mesures avec les quatre opérations"
+      },
+      "description": {
+        "en": "Works out how many 35 cm ribbons come from 2.4 m, with 10 cm left over.",
+        "fr": "Calcule combien de rubans de 35 cm on découpe dans 2,4 m, avec 10 cm de reste."
+      },
+      "prerequisites": [
+        "G4-MEA-4"
+      ],
+      "activities": [
+        {
+          "activity": "syllabus-g4-solves-measurement-problems-four-operations",
+          "role": "primary",
+          "order": 1,
+          "status": "built",
+          "decision": "TWEAK"
+        },
+        {
+          "activity": "recipe-and-ribbon-problems",
+          "role": "primary",
+          "order": 2,
+          "status": "built"
+        }
+      ]
+    },
+    {
+      "id": "G4-MEA-6",
+      "topic": "MEA",
+      "order": 6,
+      "competencyId": "math.measurement.knows-metric-unit-relationships",
+      "referenceRows": [
+        "G4.MEA.2"
+      ],
+      "title": {
+        "en": "Area of a rectangle with a formula",
+        "fr": "Aire d'un rectangle avec une formule"
+      },
+      "description": {
+        "en": "Computes 8 cm × 5 cm = 40 cm² and says why it is \"squares in each row × rows\".",
+        "fr": "Calcule 8 cm × 5 cm = 40 cm² et explique pourquoi c'est « carrés par rangée × rangées »."
+      },
+      "prerequisites": [
+        "G4-MEA-5"
+      ],
+      "activities": [
+        {
+          "activity": "area-formula-tiles",
+          "role": "primary",
+          "order": 1,
+          "status": "built"
+        },
+        {
+          "activity": "square-metres-floor-plan",
+          "role": "primary",
+          "order": 2,
+          "status": "built"
+        }
+      ]
+    },
+    {
+      "id": "G4-MEA-7",
+      "topic": "MEA",
+      "order": 7,
+      "competencyId": "math.measurement.calculates-area-rectangle-compound",
+      "referenceRows": [
+        "G4.MEA.2"
+      ],
+      "title": {
+        "en": "Area of shapes made of rectangles",
+        "fr": "Aire de figures composées de rectangles"
+      },
+      "description": {
+        "en": "Splits an L-shape into two rectangles and gets 12 + 8 = 20 cm².",
+        "fr": "Découpe une figure en L en deux rectangles et obtient 12 + 8 = 20 cm²."
+      },
+      "prerequisites": [
+        "G4-MEA-6"
+      ],
+      "activities": [
+        {
+          "activity": "syllabus-g4-calculates-area-rectangle-compound",
+          "role": "primary",
+          "order": 1,
+          "status": "built",
+          "decision": "REDESIGN"
+        },
+        {
+          "activity": "split-the-l-shape",
+          "role": "primary",
+          "order": 2,
+          "status": "built"
+        }
+      ]
+    },
+    {
+      "id": "G4-MEA-8",
+      "topic": "MEA",
+      "order": 8,
+      "competencyId": "math.measurement.knows-metric-unit-relationships",
+      "referenceRows": [
+        "G4.MEA.3"
+      ],
+      "title": {
+        "en": "Perimeter of rectangles and rectilinear shapes",
+        "fr": "Périmètre de rectangles et de figures à angles droits"
+      },
+      "description": {
+        "en": "Gets 2 × (9 + 4) = 26 cm and walks round an L-shape to total its sides.",
+        "fr": "Obtient 2 × (9 + 4) = 26 cm et fait le tour d'une figure en L pour additionner ses côtés."
+      },
+      "prerequisites": [
+        "G4-MEA-7"
+      ],
+      "activities": [
+        {
+          "activity": "fence-the-garden",
+          "role": "reuse",
+          "order": 1,
+          "status": "built"
+        },
+        {
+          "activity": "rectilinear-perimeter-trace",
+          "role": "primary",
+          "order": 2,
+          "status": "built"
+        }
+      ]
+    },
+    {
+      "id": "G4-MEA-9",
+      "topic": "MEA",
+      "order": 9,
+      "competencyId": "math.measurement.uses-perimeter-and-missing-sides",
+      "referenceRows": [
+        "G4.MEA.3"
+      ],
+      "title": {
+        "en": "Find a missing side from perimeter or area",
+        "fr": "Trouver un côté manquant à partir du périmètre ou de l'aire"
+      },
+      "description": {
+        "en": "Finds that a 40 cm² rectangle that is 8 cm long is 5 cm wide, and a missing side from a perimeter of 26 cm.",
+        "fr": "Trouve qu'un rectangle d'aire 40 cm² et de longueur 8 cm a une largeur de 5 cm, et un côté manquant à partir d'un périmètre de 26 cm."
+      },
+      "prerequisites": [
+        "G4-MEA-8"
+      ],
+      "activities": [
+        {
+          "activity": "syllabus-g4-uses-perimeter-and-missing-sides",
+          "role": "primary",
+          "order": 1,
+          "status": "built",
+          "decision": "REDESIGN"
+        },
+        {
+          "activity": "missing-side-detective",
+          "role": "primary",
+          "order": 2,
+          "status": "built"
+        }
+      ]
+    },
+    {
+      "id": "G4-MEA-10",
+      "topic": "MEA",
+      "order": 10,
+      "competencyId": "math.measurement.knows-metric-unit-relationships",
+      "referenceRows": [
+        "G4.MEA.3"
+      ],
+      "title": {
+        "en": "Same area, different perimeter",
+        "fr": "Même aire, périmètre différent"
+      },
+      "description": {
+        "en": "Shows that 6 × 4 and 12 × 2 both have area 24 cm² but perimeters 20 and 28.",
+        "fr": "Montre que 6 × 4 et 12 × 2 ont tous deux une aire de 24 cm² mais des périmètres de 20 et 28."
+      },
+      "prerequisites": [
+        "G4-MEA-9"
+      ],
+      "activities": [
+        {
+          "activity": "same-area-different-fence",
+          "role": "primary",
+          "order": 1,
+          "status": "built"
+        },
+        {
+          "activity": "fence-budget-puzzle",
+          "role": "primary",
+          "order": 2,
+          "status": "built"
+        }
+      ]
+    },
+    {
+      "id": "G4-TIM-1",
+      "topic": "TIM",
+      "order": 1,
+      "competencyId": "math.time.converts-12-hour-and-24-hour-times",
+      "referenceRows": [
+        "G4.TIM.1"
+      ],
+      "title": {
+        "en": "Convert 12-hour and 24-hour times",
+        "fr": "Passer de l'heure sur 12 heures à l'heure sur 24 heures"
+      },
+      "description": {
+        "en": "Converts 3:45 pm to 15:45 and 00:20 to 12:20 am.",
+        "fr": "Convertit 3 h 45 de l'après-midi en 15:45 et 00:20 en 12 h 20 du matin."
+      },
+      "prerequisites": [
+        "G3-TIM-8"
+      ],
+      "activities": [
+        {
+          "activity": "syllabus-g4-converts-12-hour-and-24-hour-times",
+          "role": "primary",
+          "order": 1,
+          "status": "built",
+          "decision": "REDESIGN"
+        },
+        {
+          "activity": "clock-twins-match",
+          "role": "primary",
+          "order": 2,
+          "status": "built"
+        }
+      ]
+    },
+    {
+      "id": "G4-TIM-2",
+      "topic": "TIM",
+      "order": 2,
+      "competencyId": "math.time.reads-timetables-and-plans-journeys",
+      "referenceRows": [
+        "G4.TIM.2"
+      ],
+      "title": {
+        "en": "Read a timetable",
+        "fr": "Lire un horaire"
+      },
+      "description": {
+        "en": "Finds the 14:25 bus from a station and its arrival time in a table.",
+        "fr": "Trouve dans un tableau le bus de 14:25 au départ d'une gare et son heure d'arrivée."
+      },
+      "prerequisites": [
+        "G4-TIM-1"
+      ],
+      "activities": [
+        {
+          "activity": "syllabus-g4-reads-timetables-and-plans-journeys",
+          "role": "primary",
+          "order": 1,
+          "status": "built",
+          "decision": "REDESIGN"
+        },
+        {
+          "activity": "timetable-lookup-cards",
+          "role": "primary",
+          "order": 2,
+          "status": "built"
+        }
+      ]
+    },
+    {
+      "id": "G4-TIM-3",
+      "topic": "TIM",
+      "order": 3,
+      "competencyId": "math.time.reads-timetables-and-plans-journeys",
+      "referenceRows": [
+        "G4.TIM.2"
+      ],
+      "title": {
+        "en": "Plan a journey with a timetable",
+        "fr": "Planifier un trajet avec un horaire"
+      },
+      "description": {
+        "en": "Chooses the train that gets you to school by 08:30 with a 10-minute walk.",
+        "fr": "Choisit le train qui permet d'arriver à l'école avant 8 h 30 avec 10 minutes de marche."
+      },
+      "prerequisites": [
+        "G4-TIM-2"
+      ],
+      "activities": [
+        {
+          "activity": "syllabus-g4-reads-timetables-and-plans-journeys",
+          "role": "reuse",
+          "order": 1,
+          "status": "built"
+        },
+        {
+          "activity": "plan-my-trip",
+          "role": "primary",
+          "order": 2,
+          "status": "built"
+        },
+        {
+          "activity": "connection-catcher",
+          "role": "primary",
+          "order": 3,
+          "status": "built"
+        }
+      ]
+    },
+    {
+      "id": "G4-TIM-4",
+      "topic": "TIM",
+      "order": 4,
+      "competencyId": "math.time.converts-12-hour-and-24-hour-times",
+      "referenceRows": [
+        "G4.TIM.3"
+      ],
+      "title": {
+        "en": "Durations across the hour",
+        "fr": "Durées à cheval sur l'heure"
+      },
+      "description": {
+        "en": "Works out 07:48 to 09:15 as 1 h 27 min using a time line.",
+        "fr": "Calcule de 07:48 à 09:15 comme 1 h 27 min avec une frise du temps."
+      },
+      "prerequisites": [
+        "G4-TIM-3"
+      ],
+      "activities": [
+        {
+          "activity": "elapsed-time-number-line",
+          "role": "primary",
+          "order": 1,
+          "status": "built"
+        },
+        {
+          "activity": "finish-time-finder",
+          "role": "primary",
+          "order": 2,
+          "status": "built"
+        }
+      ]
+    },
+    {
+      "id": "G4-TIM-5",
+      "topic": "TIM",
+      "order": 5,
+      "competencyId": "math.time.calculates-durations-crossing-hours-midnight",
+      "referenceRows": [
+        "G4.TIM.3"
+      ],
+      "title": {
+        "en": "Durations across midnight",
+        "fr": "Durées à cheval sur minuit"
+      },
+      "description": {
+        "en": "Works out 22:40 to 01:15 as 2 h 35 min.",
+        "fr": "Calcule de 22:40 à 01:15 comme 2 h 35 min."
+      },
+      "prerequisites": [
+        "G4-TIM-4"
+      ],
+      "activities": [
+        {
+          "activity": "syllabus-g4-calculates-durations-crossing-hours-midnight",
+          "role": "primary",
+          "order": 1,
+          "status": "built",
+          "decision": "REDESIGN"
+        },
+        {
+          "activity": "night-train-duration",
+          "role": "primary",
+          "order": 2,
+          "status": "built"
+        }
+      ]
+    },
+    {
+      "id": "G4-TIM-6",
+      "topic": "TIM",
+      "order": 6,
+      "competencyId": "math.time.uses-calendar-date-weeks-ahead",
+      "referenceRows": [
+        "G4.TIM.4"
+      ],
+      "title": {
+        "en": "Find a date weeks ahead or behind",
+        "fr": "Trouver une date quelques semaines plus tôt ou plus tard"
+      },
+      "description": {
+        "en": "Finds the date 3 weeks after 14 March and the weekday it falls on.",
+        "fr": "Trouve la date 3 semaines après le 14 mars et le jour de la semaine correspondant."
+      },
+      "prerequisites": [
+        "G4-TIM-5"
+      ],
+      "activities": [
+        {
+          "activity": "syllabus-g4-uses-calendar-date-weeks-ahead",
+          "role": "primary",
+          "order": 1,
+          "status": "built",
+          "decision": "REDESIGN"
+        },
+        {
+          "activity": "calendar-jump",
+          "role": "primary",
+          "order": 2,
+          "status": "built"
+        }
+      ]
+    },
+    {
+      "id": "G4-MON-1",
+      "topic": "MON",
+      "order": 1,
+      "competencyId": "math.money.solves-multi-step-shopping-problems-decimals",
+      "referenceRows": [
+        "G4.MON.1"
+      ],
+      "title": {
+        "en": "Total and change with decimal amounts",
+        "fr": "Total et monnaie avec des montants décimaux"
+      },
+      "description": {
+        "en": "Adds €3.45 + €2.80 and finds the change from €10.",
+        "fr": "Additionne 3,45 € + 2,80 € et trouve la monnaie rendue sur 10 €."
+      },
+      "prerequisites": [
+        "G3-MON-6"
+      ],
+      "activities": [
+        {
+          "activity": "cashier-counter",
+          "role": "primary",
+          "order": 1,
+          "status": "built"
+        },
+        {
+          "activity": "change-count-back",
+          "role": "primary",
+          "order": 2,
+          "status": "built"
+        }
+      ]
+    },
+    {
+      "id": "G4-MON-2",
+      "topic": "MON",
+      "order": 2,
+      "competencyId": "math.money.solves-multi-step-shopping-problems-decimals",
+      "referenceRows": [
+        "G4.MON.1"
+      ],
+      "title": {
+        "en": "Multiply and divide with money",
+        "fr": "Multiplier et diviser avec l'argent"
+      },
+      "description": {
+        "en": "Computes 4 × €2.45 = €9.80 and €7.80 ÷ 4 = €1.95 each.",
+        "fr": "Calcule 4 × 2,45 € = 9,80 € et 7,80 € ÷ 4 = 1,95 € chacun."
+      },
+      "prerequisites": [
+        "G4-MON-1"
+      ],
+      "activities": [
+        {
+          "activity": "price-times-quantity-shop",
+          "role": "primary",
+          "order": 1,
+          "status": "built"
+        },
+        {
+          "activity": "split-the-bill",
+          "role": "primary",
+          "order": 2,
+          "status": "built"
+        }
+      ]
+    },
+    {
+      "id": "G4-MON-3",
+      "topic": "MON",
+      "order": 3,
+      "competencyId": "math.money.solves-multi-step-shopping-problems-decimals",
+      "referenceRows": [
+        "G4.MON.1"
+      ],
+      "title": {
+        "en": "Multi-step shopping problems",
+        "fr": "Problèmes d'achats à plusieurs étapes"
+      },
+      "description": {
+        "en": "Plans a party list: 3 pizzas, 2 drinks each for 6 guests, then the change from €50.",
+        "fr": "Prépare une liste pour une fête : 3 pizzas, 2 boissons chacun pour 6 invités, puis la monnaie rendue sur 50 €."
+      },
+      "prerequisites": [
+        "G4-MON-2"
+      ],
+      "activities": [
+        {
+          "activity": "syllabus-g4-solves-multi-step-shopping-problems-decimals",
+          "role": "primary",
+          "order": 1,
+          "status": "built",
+          "decision": "TWEAK"
+        },
+        {
+          "activity": "party-shopping-list",
+          "role": "primary",
+          "order": 2,
+          "status": "built"
+        }
+      ]
+    },
+    {
+      "id": "G4-MON-4",
+      "topic": "MON",
+      "order": 4,
+      "competencyId": "math.money.estimates-total-cost-and-checks-change",
+      "referenceRows": [
+        "G4.MON.2"
+      ],
+      "title": {
+        "en": "Estimate a bill and check the change",
+        "fr": "Estimer une addition et vérifier la monnaie"
+      },
+      "description": {
+        "en": "Rounds €3.45 + €6.80 + €1.95 to about €12 and spots that change of €5 from €20 is wrong.",
+        "fr": "Arrondit 3,45 € + 6,80 € + 1,95 € à environ 12 € et repère que 5 € de monnaie rendue sur 20 € est faux."
+      },
+      "prerequisites": [
+        "G4-MON-3"
+      ],
+      "activities": [
+        {
+          "activity": "syllabus-g4-estimates-total-cost-and-checks-change",
+          "role": "primary",
+          "order": 1,
+          "status": "built",
+          "decision": "TWEAK"
+        },
+        {
+          "activity": "change-detective",
+          "role": "primary",
+          "order": 2,
+          "status": "built"
+        },
+        {
+          "activity": "can-i-afford-it",
+          "role": "primary",
+          "order": 3,
+          "status": "built"
+        }
+      ]
+    },
+    {
+      "id": "G4-GEO-1",
+      "topic": "GEO",
+      "order": 1,
+      "competencyId": "math.geometry.identifies-points-lines-segments-rays-parallel-perpendicular",
+      "referenceRows": [
+        "G4.GEO.1"
+      ],
+      "title": {
+        "en": "Points, lines, segments and rays",
+        "fr": "Points, droites, segments et demi-droites"
+      },
+      "description": {
+        "en": "Tells a line segment from a ray and a line and names them (AB, ray CD).",
+        "fr": "Distingue un segment d'une demi-droite et d'une droite et les nomme (AB, demi-droite CD)."
+      },
+      "prerequisites": [
+        "G3-GEO-11"
+      ],
+      "activities": [
+        {
+          "activity": "syllabus-g4-identifies-points-lines-segments-rays-parallel-perpendicular",
+          "role": "primary",
+          "order": 1,
+          "status": "built",
+          "decision": "REDESIGN"
+        },
+        {
+          "activity": "line-family-sort",
+          "role": "primary",
+          "order": 2,
+          "status": "built"
+        }
+      ]
+    },
+    {
+      "id": "G4-GEO-2",
+      "topic": "GEO",
+      "order": 2,
+      "competencyId": "math.geometry.identifies-points-lines-segments-rays-parallel-perpendicular",
+      "referenceRows": [
+        "G4.GEO.1"
+      ],
+      "title": {
+        "en": "Parallel and perpendicular lines",
+        "fr": "Droites parallèles et perpendiculaires"
+      },
+      "description": {
+        "en": "Finds the parallel and perpendicular pairs on a map or a letter shape and draws them.",
+        "fr": "Trouve les paires de droites parallèles et perpendiculaires sur un plan ou sur une lettre et les trace."
+      },
+      "prerequisites": [
+        "G4-GEO-1"
+      ],
+      "activities": [
+        {
+          "activity": "syllabus-g4-identifies-points-lines-segments-rays-parallel-perpendicular",
+          "role": "reuse",
+          "order": 1,
+          "status": "built"
+        },
+        {
+          "activity": "parallel-perpendicular-hunt",
+          "role": "primary",
+          "order": 2,
+          "status": "built"
+        },
+        {
+          "activity": "draw-parallel-perpendicular-tool",
+          "role": "primary",
+          "order": 3,
+          "status": "built"
+        }
+      ]
+    },
+    {
+      "id": "G4-GEO-3",
+      "topic": "GEO",
+      "order": 3,
+      "competencyId": "math.geometry.names-acute-right-obtuse-straight-reflex-angles",
+      "referenceRows": [
+        "G4.GEO.2"
+      ],
+      "title": {
+        "en": "Name angle types",
+        "fr": "Nommer les types d'angles"
+      },
+      "description": {
+        "en": "Calls 45° acute, 90° right, 120° obtuse, 180° straight and 250° reflex.",
+        "fr": "Appelle 45° aigu, 90° droit, 120° obtus, 180° plat et 250° rentrant."
+      },
+      "prerequisites": [
+        "G4-GEO-2"
+      ],
+      "activities": [
+        {
+          "activity": "syllabus-g4-names-acute-right-obtuse-straight-reflex-angles",
+          "role": "primary",
+          "order": 1,
+          "status": "built",
+          "decision": "REDESIGN"
+        },
+        {
+          "activity": "angle-type-sort",
+          "role": "primary",
+          "order": 2,
+          "status": "built"
+        }
+      ]
+    },
+    {
+      "id": "G4-GEO-4",
+      "topic": "GEO",
+      "order": 4,
+      "competencyId": "math.geometry.measures-draws-angle-with-protractor",
+      "referenceRows": [
+        "G4.GEO.3"
+      ],
+      "title": {
+        "en": "Measure and draw angles with a protractor",
+        "fr": "Mesurer et tracer des angles avec un rapporteur"
+      },
+      "description": {
+        "en": "Reads 65° from the correct scale and draws a 110° angle.",
+        "fr": "Lit 65° sur la bonne graduation et trace un angle de 110°."
+      },
+      "prerequisites": [
+        "G4-GEO-3"
+      ],
+      "activities": [
+        {
+          "activity": "syllabus-g4-measures-draws-angle-with-protractor",
+          "role": "primary",
+          "order": 1,
+          "status": "built",
+          "decision": "REDESIGN"
+        },
+        {
+          "activity": "protractor-reader",
+          "role": "primary",
+          "order": 2,
+          "status": "built"
+        },
+        {
+          "activity": "angle-builder",
+          "role": "primary",
+          "order": 3,
+          "status": "built"
+        }
+      ]
+    },
+    {
+      "id": "G4-GEO-5",
+      "topic": "GEO",
+      "order": 5,
+      "competencyId": "math.geometry.angles-on-line-and-around-point",
+      "referenceRows": [
+        "G4.GEO.4"
+      ],
+      "title": {
+        "en": "Angles on a straight line and around a point",
+        "fr": "Angles sur une droite et autour d'un point"
+      },
+      "description": {
+        "en": "Finds the missing angle as 180° − 125° = 55° on a line and 360° − 270° = 90° around a point.",
+        "fr": "Trouve l'angle manquant : 180° − 125° = 55° sur une droite et 360° − 270° = 90° autour d'un point."
+      },
+      "prerequisites": [
+        "G4-GEO-4"
+      ],
+      "activities": [
+        {
+          "activity": "syllabus-g4-angles-on-line-and-around-point",
+          "role": "primary",
+          "order": 1,
+          "status": "built",
+          "decision": "REDESIGN"
+        },
+        {
+          "activity": "straight-line-missing-angle",
+          "role": "primary",
+          "order": 2,
+          "status": "built"
+        },
+        {
+          "activity": "pizza-slice-angles",
+          "role": "primary",
+          "order": 3,
+          "status": "built"
+        }
+      ]
+    },
+    {
+      "id": "G4-GEO-6",
+      "topic": "GEO",
+      "order": 6,
+      "competencyId": "math.geometry.classifies-triangles-by-sides-and-angles",
+      "referenceRows": [
+        "G4.GEO.5"
+      ],
+      "title": {
+        "en": "Classify triangles by sides",
+        "fr": "Classer les triangles selon leurs côtés"
+      },
+      "description": {
+        "en": "Names a triangle with sides 5, 5 and 8 as isosceles.",
+        "fr": "Nomme isocèle un triangle de côtés 5, 5 et 8."
+      },
+      "prerequisites": [
+        "G4-GEO-5"
+      ],
+      "activities": [
+        {
+          "activity": "syllabus-g4-classifies-triangles-by-sides-and-angles",
+          "role": "primary",
+          "order": 1,
+          "status": "built",
+          "decision": "REDESIGN"
+        },
+        {
+          "activity": "triangle-sides-sort",
+          "role": "primary",
+          "order": 2,
+          "status": "built"
+        }
+      ]
+    },
+    {
+      "id": "G4-GEO-7",
+      "topic": "GEO",
+      "order": 7,
+      "competencyId": "math.geometry.classifies-triangles",
+      "referenceRows": [
+        "G4.GEO.5"
+      ],
+      "title": {
+        "en": "Classify triangles by angles",
+        "fr": "Classer les triangles selon leurs angles"
+      },
+      "description": {
+        "en": "Names a triangle with a 100° angle obtuse and one with a 90° angle right.",
+        "fr": "Nomme obtusangle un triangle ayant un angle de 100° et rectangle un triangle ayant un angle de 90°."
+      },
+      "prerequisites": [
+        "G4-GEO-6"
+      ],
+      "activities": [
+        {
+          "activity": "syllabus-g3-classifies-triangles",
+          "role": "primary",
+          "order": 1,
+          "status": "built",
+          "decision": "REDESIGN",
+          "regrade": "g3"
+        },
+        {
+          "activity": "triangle-angle-sort",
+          "role": "primary",
+          "order": 2,
+          "status": "built"
+        }
+      ]
+    },
+    {
+      "id": "G4-GEO-8",
+      "topic": "GEO",
+      "order": 8,
+      "competencyId": "math.geometry.distinguishes-regular-from-irregular-polygons",
+      "referenceRows": [
+        "G4.GEO.6"
+      ],
+      "title": {
+        "en": "Regular and irregular polygons",
+        "fr": "Polygones réguliers et irréguliers"
+      },
+      "description": {
+        "en": "Explains that a rhombus is irregular as its angles are not equal, while a square is regular.",
+        "fr": "Explique qu'un losange est irrégulier car ses angles ne sont pas égaux, alors qu'un carré est régulier."
+      },
+      "prerequisites": [
+        "G4-GEO-7"
+      ],
+      "activities": [
+        {
+          "activity": "syllabus-g4-distinguishes-regular-from-irregular-polygons",
+          "role": "primary",
+          "order": 1,
+          "status": "built",
+          "decision": "REDESIGN"
+        },
+        {
+          "activity": "regular-or-not-checker",
+          "role": "primary",
+          "order": 2,
+          "status": "built"
+        }
+      ]
+    },
+    {
+      "id": "G4-GEO-9",
+      "topic": "GEO",
+      "order": 9,
+      "competencyId": "math.geometry.finds-lines-of-symmetry",
+      "referenceRows": [
+        "G4.GEO.7"
+      ],
+      "title": {
+        "en": "Find lines of symmetry",
+        "fr": "Trouver les axes de symétrie"
+      },
+      "description": {
+        "en": "Finds all 4 lines of symmetry of a square and the single line of an isosceles triangle.",
+        "fr": "Trouve les 4 axes de symétrie d'un carré et l'unique axe d'un triangle isocèle."
+      },
+      "prerequisites": [
+        "G4-GEO-8"
+      ],
+      "activities": [
+        {
+          "activity": "syllabus-g4-finds-lines-of-symmetry",
+          "role": "primary",
+          "order": 1,
+          "status": "built",
+          "decision": "REDESIGN"
+        },
+        {
+          "activity": "fold-and-find-mirrors",
+          "role": "primary",
+          "order": 2,
+          "status": "built"
+        }
+      ]
+    },
+    {
+      "id": "G4-GEO-10",
+      "topic": "GEO",
+      "order": 10,
+      "competencyId": "math.geometry.identifies-points-lines-segments-rays-parallel-perpendicular",
+      "referenceRows": [
+        "G4.GEO.7"
+      ],
+      "title": {
+        "en": "Complete a symmetric figure",
+        "fr": "Compléter une figure symétrique"
+      },
+      "description": {
+        "en": "Draws the mirror half of a figure across a vertical, horizontal or diagonal line.",
+        "fr": "Dessine l'autre moitié d'une figure par rapport à un axe vertical, horizontal ou oblique."
+      },
+      "prerequisites": [
+        "G4-GEO-9"
+      ],
+      "activities": [
+        {
+          "activity": "symmetric-completion",
+          "role": "primary",
+          "order": 1,
+          "status": "built"
+        },
+        {
+          "activity": "diagonal-mirror-puzzle",
+          "role": "primary",
+          "order": 2,
+          "status": "built"
+        }
+      ]
+    },
+    {
+      "id": "G4-GEO-11",
+      "topic": "GEO",
+      "order": 11,
+      "competencyId": "math.geometry.names-parts-of-a-circle",
+      "referenceRows": [
+        "G4.GEO.8"
+      ],
+      "title": {
+        "en": "Parts of a circle and drawing with compasses",
+        "fr": "Parties d'un cercle et tracé au compas"
+      },
+      "description": {
+        "en": "Names centre, radius and diameter (diameter = 2 × radius) and draws a circle of radius 3 cm.",
+        "fr": "Nomme le centre, le rayon et le diamètre (diamètre = 2 × rayon) et trace un cercle de rayon 3 cm."
+      },
+      "prerequisites": [
+        "G4-GEO-10"
+      ],
+      "activities": [
+        {
+          "activity": "syllabus-g4-names-parts-of-a-circle",
+          "role": "primary",
+          "order": 1,
+          "status": "built",
+          "decision": "REDESIGN"
+        },
+        {
+          "activity": "compass-circle",
+          "role": "primary",
+          "order": 2,
+          "status": "built"
+        },
+        {
+          "activity": "circle-parts-label-match",
+          "role": "primary",
+          "order": 3,
+          "status": "built"
+        }
+      ]
+    },
+    {
+      "id": "G4-GEO-12",
+      "topic": "GEO",
+      "order": 12,
+      "competencyId": "math.geometry.describes-prisms-and-pyramids-by-faces-edges-vertices",
+      "referenceRows": [
+        "G4.GEO.9"
+      ],
+      "title": {
+        "en": "Faces, edges and vertices of prisms and pyramids",
+        "fr": "Faces, arêtes et sommets des prismes et des pyramides"
+      },
+      "description": {
+        "en": "Says a triangular prism has 5 faces, 9 edges and 6 vertices and a square pyramid has 5, 8 and 5.",
+        "fr": "Dit qu'un prisme à base triangulaire a 5 faces, 9 arêtes et 6 sommets et qu'une pyramide à base carrée en a 5, 8 et 5."
+      },
+      "prerequisites": [
+        "G4-GEO-11"
+      ],
+      "activities": [
+        {
+          "activity": "syllabus-g4-describes-prisms-and-pyramids-by-faces-edges-vertices",
+          "role": "primary",
+          "order": 1,
+          "status": "built",
+          "decision": "REDESIGN"
+        },
+        {
+          "activity": "solid-sorter",
+          "role": "primary",
+          "order": 2,
+          "status": "built"
+        }
+      ]
+    },
+    {
+      "id": "G4-POS-1",
+      "topic": "POS",
+      "order": 1,
+      "competencyId": "math.geometry.plots-reads-coordinates-first-quadrant",
+      "referenceRows": [
+        "G4.POS.1"
+      ],
+      "title": {
+        "en": "Plot and read coordinates in the first quadrant",
+        "fr": "Placer et lire des coordonnées dans le premier quadrant"
+      },
+      "description": {
+        "en": "Plots (3, 5) and says that the point is 3 across and 5 up.",
+        "fr": "Place (3, 5) et dit que le point est à 3 vers la droite et 5 vers le haut."
+      },
+      "prerequisites": [
+        "G3-POS-6"
+      ],
+      "activities": [
+        {
+          "activity": "syllabus-g4-plots-reads-coordinates-first-quadrant",
+          "role": "primary",
+          "order": 1,
+          "status": "built",
+          "decision": "REDESIGN"
+        },
+        {
+          "activity": "treasure-map-coordinates",
+          "role": "primary",
+          "order": 2,
+          "status": "built"
+        }
+      ]
+    },
+    {
+      "id": "G4-POS-2",
+      "topic": "POS",
+      "order": 2,
+      "competencyId": "math.geometry.plots-reads-coordinates-first-quadrant",
+      "referenceRows": [
+        "G4.POS.1"
+      ],
+      "title": {
+        "en": "Draw a polygon from its vertices",
+        "fr": "Tracer un polygone à partir de ses sommets"
+      },
+      "description": {
+        "en": "Plots (1, 1), (4, 1), (4, 3), (1, 3) and joins them to see a rectangle.",
+        "fr": "Place (1, 1), (4, 1), (4, 3), (1, 3) et les relie pour voir un rectangle."
+      },
+      "prerequisites": [
+        "G4-POS-1"
+      ],
+      "activities": [
+        {
+          "activity": "syllabus-g4-plots-reads-coordinates-first-quadrant",
+          "role": "reuse",
+          "order": 1,
+          "status": "built"
+        },
+        {
+          "activity": "connect-the-vertices",
+          "role": "primary",
+          "order": 2,
+          "status": "built"
+        },
+        {
+          "activity": "mystery-polygon-points",
+          "role": "primary",
+          "order": 3,
+          "status": "built"
+        }
+      ]
+    },
+    {
+      "id": "G4-POS-3",
+      "topic": "POS",
+      "order": 3,
+      "competencyId": "math.position.uses-compass-points-and-turns",
+      "referenceRows": [
+        "G4.POS.4"
+      ],
+      "title": {
+        "en": "Eight compass points",
+        "fr": "Les huit points cardinaux"
+      },
+      "description": {
+        "en": "Names the direction between north and east as north-east and plans a route using them.",
+        "fr": "Nomme nord-est la direction entre le nord et l'est et prévoit un trajet avec ces directions."
+      },
+      "prerequisites": [
+        "G4-POS-2"
+      ],
+      "activities": [
+        {
+          "activity": "syllabus-g4-uses-compass-points-and-turns",
+          "role": "primary",
+          "order": 1,
+          "status": "built",
+          "decision": "REDESIGN"
+        },
+        {
+          "activity": "compass-rose-navigator",
+          "role": "primary",
+          "order": 2,
+          "status": "built"
+        }
+      ]
+    },
+    {
+      "id": "G4-POS-4",
+      "topic": "POS",
+      "order": 4,
+      "competencyId": "math.position.uses-compass-points-and-turns",
+      "referenceRows": [
+        "G4.POS.4"
+      ],
+      "title": {
+        "en": "Turns of 90°, 180°, 270°",
+        "fr": "Quarts de tour, demi-tours, trois quarts de tour"
+      },
+      "description": {
+        "en": "Faces north, turns 270° clockwise and says which way you face (west).",
+        "fr": "Regarde vers le nord, tourne de 270° dans le sens des aiguilles d'une montre et dit vers où il regarde (l'ouest)."
+      },
+      "prerequisites": [
+        "G4-POS-3"
+      ],
+      "activities": [
+        {
+          "activity": "syllabus-g4-uses-compass-points-and-turns",
+          "role": "reuse",
+          "order": 1,
+          "status": "built"
+        },
+        {
+          "activity": "robot-turn-routes",
+          "role": "primary",
+          "order": 2,
+          "status": "built"
+        },
+        {
+          "activity": "clock-turn-match",
+          "role": "primary",
+          "order": 3,
+          "status": "built"
+        }
+      ]
+    },
+    {
+      "id": "G4-POS-5",
+      "topic": "POS",
+      "order": 5,
+      "competencyId": "math.geometry.translates-reflects-shape-on-grid",
+      "referenceRows": [
+        "G4.POS.2"
+      ],
+      "title": {
+        "en": "Translate a shape and describe the move",
+        "fr": "Translater une figure et décrire le déplacement"
+      },
+      "description": {
+        "en": "Slides a triangle \"left 2, up 3\" and describes the move from start and end.",
+        "fr": "Fait glisser un triangle de « 2 vers la gauche, 3 vers le haut » et décrit le déplacement à partir du départ et de l'arrivée."
+      },
+      "prerequisites": [
+        "G4-POS-4"
+      ],
+      "activities": [
+        {
+          "activity": "syllabus-g4-translates-reflects-shape-on-grid",
+          "role": "primary",
+          "order": 1,
+          "status": "built",
+          "decision": "REDESIGN"
+        },
+        {
+          "activity": "slide-the-shape",
+          "role": "primary",
+          "order": 2,
+          "status": "built"
+        }
+      ]
+    },
+    {
+      "id": "G4-POS-6",
+      "topic": "POS",
+      "order": 6,
+      "competencyId": "math.position.reflects-point-in-mirror-line-on-grid",
+      "referenceRows": [
+        "G4.POS.3"
+      ],
+      "title": {
+        "en": "Reflect a point in a mirror line",
+        "fr": "Trouver le symétrique d'un point par rapport à un axe"
+      },
+      "description": {
+        "en": "Reflects (2, 5) in a vertical mirror line at x = 4 to get (6, 5).",
+        "fr": "Trouve le symétrique de (2, 5) par rapport à l'axe vertical x = 4 : (6, 5)."
+      },
+      "prerequisites": [
+        "G4-POS-5"
+      ],
+      "activities": [
+        {
+          "activity": "syllabus-g4-reflects-point-in-mirror-line-on-grid",
+          "role": "primary",
+          "order": 1,
+          "status": "built",
+          "decision": "REDESIGN"
+        },
+        {
+          "activity": "mirror-point-hop",
+          "role": "primary",
+          "order": 2,
+          "status": "built"
+        }
+      ]
+    },
+    {
+      "id": "G4-POS-7",
+      "topic": "POS",
+      "order": 7,
+      "competencyId": "math.geometry.translates-reflects-shape-on-grid",
+      "referenceRows": [
+        "G4.POS.3"
+      ],
+      "title": {
+        "en": "Reflect a shape in a horizontal or vertical mirror",
+        "fr": "Symétrique d’une figure (axe horizontal ou vertical)"
+      },
+      "description": {
+        "en": "Reflects a whole polygon by reflecting each vertex.",
+        "fr": "Trouve le symétrique d'un polygone entier en prenant le symétrique de chaque sommet."
+      },
+      "prerequisites": [
+        "G4-POS-6"
+      ],
+      "activities": [
+        {
+          "activity": "syllabus-g4-translates-reflects-shape-on-grid",
+          "role": "reuse",
+          "order": 1,
+          "status": "built"
+        },
+        {
+          "activity": "mirror-grid-shapes",
+          "role": "primary",
+          "order": 2,
+          "status": "built"
+        },
+        {
+          "activity": "mirror-line-mystery",
+          "role": "primary",
+          "order": 3,
+          "status": "built"
+        }
+      ]
+    },
+    {
+      "id": "G4-DAT-1",
+      "topic": "DAT",
+      "order": 1,
+      "competencyId": "math.data.reads-bar-charts-and-double-bar-charts",
+      "referenceRows": [
+        "G4.DAT.1"
+      ],
+      "title": {
+        "en": "Draw and read bar charts with a scale",
+        "fr": "Tracer et lire des diagrammes en barres avec une échelle"
+      },
+      "description": {
+        "en": "Draws a bar chart with a scale of 2 per square and reads a bar that ends between labels.",
+        "fr": "Trace un diagramme en barres avec une échelle de 2 par carreau et lit une barre qui s'arrête entre deux graduations."
+      },
+      "prerequisites": [
+        "G3-DAT-10"
+      ],
+      "activities": [
+        {
+          "activity": "syllabus-g4-reads-bar-charts-and-double-bar-charts",
+          "role": "primary",
+          "order": 1,
+          "status": "built",
+          "decision": "REDESIGN"
+        },
+        {
+          "activity": "bar-chart-scale-builder",
+          "role": "primary",
+          "order": 2,
+          "status": "built"
+        }
+      ]
+    },
+    {
+      "id": "G4-DAT-2",
+      "topic": "DAT",
+      "order": 2,
+      "competencyId": "math.data.reads-bar-charts-and-double-bar-charts",
+      "referenceRows": [
+        "G4.DAT.1"
+      ],
+      "title": {
+        "en": "Double bar charts",
+        "fr": "Diagrammes en barres doubles"
+      },
+      "description": {
+        "en": "Compares boys and girls on a double bar chart (\"5 more preferred swimming\").",
+        "fr": "Compare les garçons et les filles sur un diagramme en barres doubles (« 5 de plus préfèrent la natation »)."
+      },
+      "prerequisites": [
+        "G4-DAT-1"
+      ],
+      "activities": [
+        {
+          "activity": "syllabus-g4-reads-bar-charts-and-double-bar-charts",
+          "role": "reuse",
+          "order": 1,
+          "status": "built"
+        },
+        {
+          "activity": "compare-two-groups-double-bars",
+          "role": "primary",
+          "order": 2,
+          "status": "built"
+        },
+        {
+          "activity": "double-bar-question-cards",
+          "role": "primary",
+          "order": 3,
+          "status": "built"
+        }
+      ]
+    },
+    {
+      "id": "G4-DAT-3",
+      "topic": "DAT",
+      "order": 3,
+      "competencyId": "math.data-graphs.draws-reads-line-graph-trend",
+      "referenceRows": [
+        "G4.DAT.2"
+      ],
+      "title": {
+        "en": "Draw and read line graphs",
+        "fr": "Tracer et lire des graphiques en ligne"
+      },
+      "description": {
+        "en": "Plots temperature at each hour and reads the value between two marks.",
+        "fr": "Place la température à chaque heure et lit la valeur entre deux repères."
+      },
+      "prerequisites": [
+        "G4-DAT-2"
+      ],
+      "activities": [
+        {
+          "activity": "syllabus-g4-draws-reads-line-graph-trend",
+          "role": "primary",
+          "order": 1,
+          "status": "built",
+          "decision": "REDESIGN"
+        },
+        {
+          "activity": "temperature-line-drawer",
+          "role": "primary",
+          "order": 2,
+          "status": "built"
+        }
+      ]
+    },
+    {
+      "id": "G4-DAT-4",
+      "topic": "DAT",
+      "order": 4,
+      "competencyId": "math.data-graphs.draws-reads-line-graph-trend",
+      "referenceRows": [
+        "G4.DAT.2"
+      ],
+      "title": {
+        "en": "Describe the trend of a line graph",
+        "fr": "Décrire l'évolution d'un graphique en ligne"
+      },
+      "description": {
+        "en": "Says \"it rose until noon, then fell\" and which period changed fastest.",
+        "fr": "Dit « ça a monté jusqu'à midi, puis ça a baissé » et à quel moment le changement a été le plus rapide."
+      },
+      "prerequisites": [
+        "G4-DAT-3"
+      ],
+      "activities": [
+        {
+          "activity": "syllabus-g4-draws-reads-line-graph-trend",
+          "role": "reuse",
+          "order": 1,
+          "status": "built"
+        },
+        {
+          "activity": "trend-story-match",
+          "role": "primary",
+          "order": 2,
+          "status": "built"
+        },
+        {
+          "activity": "line-graph-story-writer",
+          "role": "primary",
+          "order": 3,
+          "status": "built"
+        }
+      ]
+    },
+    {
+      "id": "G4-DAT-5",
+      "topic": "DAT",
+      "order": 5,
+      "competencyId": "math.data.reads-two-way-tables-and-timetables",
+      "referenceRows": [
+        "G4.DAT.3"
+      ],
+      "title": {
+        "en": "Read and complete two-way tables",
+        "fr": "Lire et compléter des tableaux à double entrée"
+      },
+      "description": {
+        "en": "Fills in a two-way table (class × favourite sport) and answers \"how many girls chose football?\".",
+        "fr": "Complète un tableau à double entrée (classe × sport préféré) et répond à « combien de filles ont choisi le football ? »."
+      },
+      "prerequisites": [
+        "G4-DAT-4"
+      ],
+      "activities": [
+        {
+          "activity": "syllabus-g4-reads-two-way-tables-and-timetables",
+          "role": "primary",
+          "order": 1,
+          "status": "built",
+          "decision": "REDESIGN"
+        },
+        {
+          "activity": "fill-the-two-way-table",
+          "role": "primary",
+          "order": 2,
+          "status": "built"
+        }
+      ]
+    },
+    {
+      "id": "G4-DAT-6",
+      "topic": "DAT",
+      "order": 6,
+      "competencyId": "math.data.draws-line-plots-with-fractions-of-a-unit",
+      "referenceRows": [
+        "G4.DAT.4"
+      ],
+      "title": {
+        "en": "Line plots with fractions of a unit",
+        "fr": "Diagrammes en points avec des fractions d'unité"
+      },
+      "description": {
+        "en": "Plots pencil lengths in ¼ cm on a line plot and finds the difference between the longest and shortest.",
+        "fr": "Place des longueurs de crayons au quart de cm sur un diagramme en points et trouve la différence entre le plus long et le plus court."
+      },
+      "prerequisites": [
+        "G4-DAT-5"
+      ],
+      "activities": [
+        {
+          "activity": "syllabus-g4-draws-line-plots-with-fractions-of-a-unit",
+          "role": "primary",
+          "order": 1,
+          "status": "built",
+          "decision": "REDESIGN"
+        },
+        {
+          "activity": "ruler-measure-line-plot",
+          "role": "primary",
+          "order": 2,
+          "status": "built"
+        },
+        {
+          "activity": "line-plot-difference-puzzles",
+          "role": "primary",
+          "order": 3,
+          "status": "built"
+        }
+      ]
+    },
+    {
+      "id": "G4-DAT-7",
+      "topic": "DAT",
+      "order": 7,
+      "competencyId": "math.data.poses-questions-collects-data-picks-graph",
+      "referenceRows": [
+        "G4.DAT.5"
+      ],
+      "title": {
+        "en": "Pose a question and collect data",
+        "fr": "Poser une question et recueillir des données"
+      },
+      "description": {
+        "en": "Rewrites \"Do you like sport?\" as \"Which sport do you like best?\" and tallies answers.",
+        "fr": "Reformule « Aimes-tu le sport ? » en « Quel sport préfères-tu ? » et compte les réponses."
+      },
+      "prerequisites": [
+        "G4-DAT-6"
+      ],
+      "activities": [
+        {
+          "activity": "syllabus-g4-poses-questions-collects-data-picks-graph",
+          "role": "primary",
+          "order": 1,
+          "status": "built",
+          "decision": "REDESIGN"
+        },
+        {
+          "activity": "question-sharpener",
+          "role": "primary",
+          "order": 2,
+          "status": "built"
+        }
+      ]
+    },
+    {
+      "id": "G4-DAT-8",
+      "topic": "DAT",
+      "order": 8,
+      "competencyId": "math.data.poses-questions-collects-data-picks-graph",
+      "referenceRows": [
+        "G4.DAT.5"
+      ],
+      "title": {
+        "en": "Pick the graph that fits the data",
+        "fr": "Choisir le graphique qui convient aux données"
+      },
+      "description": {
+        "en": "Chooses a line graph for temperature over a week and a bar chart for favourite fruits.",
+        "fr": "Choisit un graphique en ligne pour la température sur une semaine et un diagramme en barres pour les fruits préférés."
+      },
+      "prerequisites": [
+        "G4-DAT-7"
+      ],
+      "activities": [
+        {
+          "activity": "syllabus-g4-poses-questions-collects-data-picks-graph",
+          "role": "reuse",
+          "order": 1,
+          "status": "built"
+        },
+        {
+          "activity": "survey-to-graph-studio",
+          "role": "primary",
+          "order": 2,
+          "status": "built"
+        },
+        {
+          "activity": "graph-type-matchmaker",
+          "role": "primary",
+          "order": 3,
+          "status": "built"
+        }
+      ]
+    },
+    {
+      "id": "G4-PRB-1",
+      "topic": "PRB",
+      "order": 1,
+      "referenceRows": [
+        "G4.PRB.1"
+      ],
+      "title": {
+        "en": "List all outcomes of an experiment",
+        "fr": "Lister tous les résultats d'une expérience"
+      },
+      "description": {
+        "en": "Lists the 6 outcomes of a die and the 4 of two coins (HH, HT, TH, TT).",
+        "fr": "Liste les 6 résultats d'un dé et les 4 de deux pièces (PP, PF, FP, FF)."
+      },
+      "prerequisites": [
+        "G3-PRB-3"
+      ],
+      "activities": [
+        {
+          "activity": "syllabus-g4-lists-outcomes-and-judges-equally-likely",
+          "role": "primary",
+          "order": 1,
+          "status": "built",
+          "decision": "REDESIGN"
+        },
+        {
+          "activity": "outcome-lister",
+          "role": "reuse",
+          "order": 2,
+          "status": "built"
+        }
+      ]
+    },
+    {
+      "id": "G4-PRB-2",
+      "topic": "PRB",
+      "order": 2,
+      "competencyId": "math.probability.lists-outcomes-and-judges-equally-likely",
+      "referenceRows": [
+        "G4.PRB.1"
+      ],
+      "title": {
+        "en": "Equally likely or not",
+        "fr": "Résultats équiprobables ou non"
+      },
+      "description": {
+        "en": "Says a 3-colour spinner with unequal slices is not fair and why.",
+        "fr": "Dit qu'une roue à 3 couleurs avec des secteurs inégaux n'est pas équitable et explique pourquoi."
+      },
+      "prerequisites": [
+        "G4-PRB-1"
+      ],
+      "activities": [
+        {
+          "activity": "syllabus-g4-lists-outcomes-and-judges-equally-likely",
+          "role": "reuse",
+          "order": 1,
+          "status": "built"
+        },
+        {
+          "activity": "spinner-fairness-lab",
+          "role": "primary",
+          "order": 2,
+          "status": "built"
+        },
+        {
+          "activity": "fair-or-not-sort",
+          "role": "primary",
+          "order": 3,
+          "status": "built"
+        }
+      ]
+    },
+    {
+      "id": "G4-PRB-3",
+      "topic": "PRB",
+      "order": 3,
+      "competencyId": "math.probability.lists-outcomes-and-judges-equally-likely",
+      "referenceRows": [
+        "G4.PRB.1"
+      ],
+      "title": {
+        "en": "Design a fair or unfair game",
+        "fr": "Concevoir un jeu équitable ou non"
+      },
+      "description": {
+        "en": "Re-slices a spinner so one player wins about twice as often, or makes it fair.",
+        "fr": "Redécoupe une roue pour qu'un joueur gagne environ deux fois plus souvent, ou pour la rendre équitable."
+      },
+      "prerequisites": [
+        "G4-PRB-2"
+      ],
+      "activities": [
+        {
+          "activity": "build-an-unfair-game",
+          "role": "primary",
+          "order": 1,
+          "status": "built"
+        },
+        {
+          "activity": "fair-share-spinner-builder",
+          "role": "primary",
+          "order": 2,
+          "status": "built"
+        }
+      ]
+    },
+    {
+      "id": "G4-PSR-1",
+      "topic": "PSR",
+      "order": 1,
+      "competencyId": "math.problem-solving.solves-multi-step-mixed-operations-units",
+      "referenceRows": [
+        "G4.PSR.1"
+      ],
+      "title": {
+        "en": "Multi-step problems with mixed operations and units",
+        "fr": "Problèmes à étapes avec opérations et unités variées"
+      },
+      "description": {
+        "en": "Solves \"3 packs of 250 g plus 1.5 kg, how many kg?\" by converting first.",
+        "fr": "Résout « 3 paquets de 250 g plus 1,5 kg, combien de kg ? » en convertissant d'abord."
+      },
+      "prerequisites": [
+        "G3-PSR-11"
+      ],
+      "activities": [
+        {
+          "activity": "syllabus-g4-solves-multi-step-mixed-operations-units",
+          "role": "primary",
+          "order": 1,
+          "status": "built",
+          "decision": "TWEAK"
+        },
+        {
+          "activity": "two-step-story-chain",
+          "role": "primary",
+          "order": 2,
+          "status": "built"
+        },
+        {
+          "activity": "convert-then-solve",
+          "role": "primary",
+          "order": 3,
+          "status": "built"
+        }
+      ]
+    },
+    {
+      "id": "G4-PSR-2",
+      "topic": "PSR",
+      "order": 2,
+      "referenceRows": [
+        "G4.PSR.2"
+      ],
+      "title": {
+        "en": "Bar models for \"times as many\"",
+        "fr": "Schémas en barres pour « fois plus »"
+      },
+      "description": {
+        "en": "Draws a bar for \"Tom has 3 times as many as Mia\" and finds both amounts.",
+        "fr": "Dessine une barre pour « Tom a 3 fois plus que Mia » et trouve les deux quantités."
+      },
+      "prerequisites": [
+        "G4-PSR-1"
+      ],
+      "activities": [
+        {
+          "activity": "syllabus-g4-uses-bar-models-for-multiplicative-comparison-and-fractions",
+          "role": "primary",
+          "order": 1,
+          "status": "built",
+          "decision": "REDESIGN"
+        },
+        {
+          "activity": "syllabus-g4-tells-times-as-many-from-more-than",
+          "role": "reuse",
+          "order": 2,
+          "status": "built"
+        },
+        {
+          "activity": "bar-model-builder",
+          "role": "reuse",
+          "order": 3,
+          "status": "built"
+        }
+      ]
+    },
+    {
+      "id": "G4-PSR-3",
+      "topic": "PSR",
+      "order": 3,
+      "competencyId": "math.problem-solving.solves-multi-step-mixed-operations-units",
+      "referenceRows": [
+        "G4.PSR.2"
+      ],
+      "title": {
+        "en": "Bar models for fraction problems",
+        "fr": "Schémas en barres pour les problèmes de fractions"
+      },
+      "description": {
+        "en": "Draws 5 equal parts to show that 3/5 of a bar is 24 and finds the whole (40).",
+        "fr": "Dessine 5 parts égales pour montrer que 3/5 d'une barre valent 24 et trouve le tout (40)."
+      },
+      "prerequisites": [
+        "G4-PSR-2"
+      ],
+      "activities": [
+        {
+          "activity": "bar-model-builder",
+          "role": "reuse",
+          "order": 1,
+          "status": "built"
+        },
+        {
+          "activity": "fraction-bar-story",
+          "role": "primary",
+          "order": 2,
+          "status": "built"
+        },
+        {
+          "activity": "bar-model-match",
+          "role": "reuse",
+          "order": 3,
+          "status": "built"
+        }
+      ]
+    },
+    {
+      "id": "G4-PSR-4",
+      "topic": "PSR",
+      "order": 4,
+      "competencyId": "math.problem-solving.works-systematically-all-solutions",
+      "referenceRows": [
+        "G4.PSR.3"
+      ],
+      "title": {
+        "en": "Work systematically to find all solutions",
+        "fr": "Chercher méthodiquement toutes les solutions"
+      },
+      "description": {
+        "en": "Lists every 2-coin total from {1, 2, 5, 10} in an organised table or tree and knows none is missing.",
+        "fr": "Liste tous les totaux possibles avec 2 pièces parmi {1, 2, 5, 10} dans un tableau ou un arbre organisé et sait qu'il n'en manque aucun."
+      },
+      "prerequisites": [
+        "G4-PSR-3"
+      ],
+      "activities": [
+        {
+          "activity": "syllabus-g4-works-systematically-all-solutions",
+          "role": "primary",
+          "order": 1,
+          "status": "built",
+          "decision": "REDESIGN"
+        },
+        {
+          "activity": "all-the-outfits-lister",
+          "role": "primary",
+          "order": 2,
+          "status": "built"
+        },
+        {
+          "activity": "missing-solution-hunt",
+          "role": "primary",
+          "order": 3,
+          "status": "built"
+        }
+      ]
+    },
+    {
+      "id": "G4-PSR-5",
+      "topic": "PSR",
+      "order": 5,
+      "competencyId": "math.problem-solving.explains-method-aloud",
+      "referenceRows": [
+        "G4.PSR.4"
+      ],
+      "title": {
+        "en": "Explain and critique a method",
+        "fr": "Expliquer et critiquer une méthode"
+      },
+      "description": {
+        "en": "Explains 36 × 5 as \"half of 36 × 10\" so a friend can follow it and says what is wrong in someone else's steps.",
+        "fr": "Explique 36 × 5 comme « la moitié de 36 × 10 » pour qu'un ami puisse suivre et dit ce qui ne va pas dans les étapes de quelqu'un d'autre."
+      },
+      "prerequisites": [
+        "G4-PSR-4"
+      ],
+      "activities": [
+        {
+          "activity": "syllabus-g4-explains-method-aloud",
+          "role": "primary",
+          "order": 1,
+          "status": "built",
+          "decision": "REDESIGN"
+        },
+        {
+          "activity": "explain-it-to-a-friend",
+          "role": "primary",
+          "order": 2,
+          "status": "built"
+        },
+        {
+          "activity": "spot-the-flawed-method",
+          "role": "primary",
+          "order": 3,
+          "status": "built"
+        }
+      ]
+    },
+    {
+      "id": "G4-PSR-6",
+      "topic": "PSR",
+      "order": 6,
+      "competencyId": "math.problem-solving.makes-conjectures-and-finds-counterexamples",
+      "referenceRows": [
+        "G4.PSR.5"
+      ],
+      "title": {
+        "en": "Conjectures and counterexamples",
+        "fr": "Conjectures et contre-exemples"
+      },
+      "description": {
+        "en": "Tests \"all numbers ending in 5 are divisible by 10\" and finds 15 as a counterexample.",
+        "fr": "Teste « tous les nombres qui se terminent par 5 sont divisibles par 10 » et trouve 15 comme contre-exemple."
+      },
+      "prerequisites": [
+        "G4-PSR-5"
+      ],
+      "activities": [
+        {
+          "activity": "syllabus-g4-makes-conjectures-and-finds-counterexamples",
+          "role": "primary",
+          "order": 1,
+          "status": "built",
+          "decision": "TWEAK"
+        },
+        {
+          "activity": "always-sometimes-never-cards",
+          "role": "primary",
+          "order": 2,
+          "status": "built"
+        },
+        {
+          "activity": "counterexample-challenge",
+          "role": "primary",
+          "order": 3,
+          "status": "built"
+        }
+      ]
+    }
+  ]
+}

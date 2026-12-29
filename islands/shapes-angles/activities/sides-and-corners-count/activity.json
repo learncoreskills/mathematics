@@ -1,0 +1,15 @@
+{
+  "id": "sides-and-corners-count",
+  "version": "2.0.0",
+  "interfaceVersion": 1,
+  "format": "choice",
+  "grade": "G1",
+  "competencyIds": [
+    "math.geometry.names-2d-3d-shapes"
+  ],
+  "tiers": [
+    1,
+    2
+  ],
+  "icon": "🔢"
+}

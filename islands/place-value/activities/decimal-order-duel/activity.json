@@ -1,0 +1,15 @@
+{
+  "id": "decimal-order-duel",
+  "version": "2.0.0",
+  "interfaceVersion": 1,
+  "format": "choice",
+  "grade": "G5",
+  "competencyIds": [
+    "math.place-value.extends-place-value-right-of-decimal"
+  ],
+  "tiers": [
+    1,
+    2
+  ],
+  "icon": "🃏"
+}

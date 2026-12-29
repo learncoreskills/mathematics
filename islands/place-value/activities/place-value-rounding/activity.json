@@ -1,0 +1,17 @@
+{
+  "id": "place-value-rounding",
+  "version": "1.0.0",
+  "interfaceVersion": 1,
+  "format": "choice",
+  "competencyIds": [
+    "math.place-value.rounding"
+  ],
+  "tiers": [
+    1,
+    2,
+    3,
+    4,
+    5
+  ],
+  "icon": "🔵"
+}

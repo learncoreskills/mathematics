@@ -1,0 +1,14 @@
+{
+  "id": "baseline-direct-comparison",
+  "version": "1.0.0",
+  "interfaceVersion": 1,
+  "format": "choice",
+  "competencyIds": [
+    "math.measurement.baseline-comparison"
+  ],
+  "tiers": [
+    "P",
+    1
+  ],
+  "icon": "⚖️"
+}

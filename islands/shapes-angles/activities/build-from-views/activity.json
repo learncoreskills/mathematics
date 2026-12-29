@@ -1,0 +1,15 @@
+{
+  "id": "build-from-views",
+  "version": "2.0.0",
+  "interfaceVersion": 1,
+  "format": "choice",
+  "grade": "G5",
+  "competencyIds": [
+    "math.geometry.classifies-2d-shapes-in-hierarchy"
+  ],
+  "tiers": [
+    1,
+    2
+  ],
+  "icon": "🏗️"
+}

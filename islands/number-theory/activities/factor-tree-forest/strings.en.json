@@ -1,0 +1,4 @@
+{
+  "label": "Factor Tree Forest",
+  "description": "Grow a factor tree and write the number with prime factors and indices, like 2³ × 3² × 5."
+}

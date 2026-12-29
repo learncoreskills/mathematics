@@ -1,0 +1,15 @@
+{
+  "id": "count-fives-clock",
+  "version": "2.0.0",
+  "interfaceVersion": 1,
+  "format": "choice",
+  "grade": "G2",
+  "competencyIds": [
+    "math.time.five-minutes-quarter-hour"
+  ],
+  "tiers": [
+    1,
+    2
+  ],
+  "icon": "🕔"
+}

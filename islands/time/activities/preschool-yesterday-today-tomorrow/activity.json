@@ -1,0 +1,16 @@
+{
+  "id": "preschool-yesterday-today-tomorrow",
+  "version": "3.0.0",
+  "interfaceVersion": 1,
+  "format": "choice",
+  "grade": "K",
+  "competencyIds": [
+    "math.time.preschool-yesterday-today-tomorrow"
+  ],
+  "tiers": [
+    1,
+    2,
+    3
+  ],
+  "icon": "📆"
+}

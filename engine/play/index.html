@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Game playground</title>
+<style>
+body{margin:0;font-family:system-ui,sans-serif;display:flex;flex-direction:column;height:100vh}
+header{display:flex;gap:12px;flex-wrap:wrap;align-items:center;padding:8px 12px;background:#1d2b3a;color:#fff}
+header label{display:flex;gap:4px;align-items:center}
+main{flex:1;display:flex;min-height:0}
+iframe{flex:1;border:0;background:#fff}
+aside{width:380px;overflow:auto;background:#f4f4f4;font:12px ui-monospace,Consolas,monospace;padding:8px;border-left:1px solid #999}
+aside div{border-bottom:1px solid #ddd;padding:3px 0;white-space:pre-wrap;word-break:break-word}
+.in{color:#06c}.out{color:#080}.bad{color:#c00;font-weight:700}.sig{color:#850}
+@media(max-width:800px){main{flex-direction:column}aside{width:auto;height:35%}}
+</style>
+</head>
+<body>
+<header>
+  <strong>Game playground</strong>
+  <label>Game <select id="game"></select></label>
+  <label>Language <select id="lang"><option>en</option><option>fr</option></select></label>
+  <label>Tier <select id="tier"><option>1</option><option>2</option><option>3</option></select></label>
+  <label>Seed <input id="seed" type="number" value="7" style="width:6em"></label>
+  <label><input id="rm" type="checkbox"> reduced motion</label>
+  <button id="reload">Restart</button>
+  <button id="pause">Pause</button>
+  <button id="result">Get score &amp; time</button>
+</header>
+<main><iframe id="frame" title="game"></iframe><aside id="log"></aside></main>
+<script>
+(function () {
+  "use strict";
+  // Same policy the app injects (subject-contract GAME_CSP): no network, no external loads.
+  var CSP = "default-src 'none'; script-src 'unsafe-inline'; style-src 'unsafe-inline'; img-src data:; font-src data:; media-src data:; connect-src 'none'; form-action 'none'";
+  var $ = function (id) { return document.getElementById(id); };
+  var frame = $("frame"), log = $("log"), paused = false, gameId = "";
+  function add(cls, text) { var d = document.createElement("div"); d.className = cls; d.textContent = text; log.appendChild(d); log.scrollTop = log.scrollHeight; }
+  function post(m) { add("in", "app → game  " + JSON.stringify(m)); frame.contentWindow.postMessage(m, "*"); }
+  function signal(m) {
+    var clean = m.correct && m.attempts === 1 && m.hintsUsed === 0;
+    return { competencyId: m.competencyId, correct: clean, endReason: clean ? "correct" : "wrong-answer", timeMs: m.timeMs, activityKey: gameId };
+  }
+  window.addEventListener("message", function (e) {
+    if (e.source !== frame.contentWindow) return;
+    var m = e.data;
+    if (!m || m.v !== 1) { add("bad", "REJECTED " + JSON.stringify(m)); return; }
+    add("out", "game → app  " + JSON.stringify(m));
+    if (m.type === "hello") post({ v: 1, type: "init", lang: $("lang").value, seed: Number($("seed").value) | 0, tier: Number($("tier").value), reducedMotion: $("rm").checked, sound: false });
+    if (m.type === "item") add("sig", "mastery signal " + JSON.stringify(signal(m)));
+    if (m.type === "result") add("sig", "SITE GETS  score " + m.score + "  correct " + m.correct + "/" + m.items + " of " + m.total + "  time " + (m.durationMs / 1000).toFixed(1) + " s  " + (m.final ? "(final)" : "(so far)"));
+    if (m.type === "error") add("bad", "GAME ERROR " + m.message);
+  });
+  function load() {
+    gameId = $("game").value; log.textContent = ""; paused = false; $("pause").textContent = "Pause";
+    fetch("/game/" + gameId + ".html").then(function (r) { return r.text(); }).then(function (html) {
+      var meta = '<meta http-equiv="Content-Security-Policy" content="' + CSP + '">';
+      frame.setAttribute("sandbox", "allow-scripts");
+      frame.srcdoc = /<head[^>]*>/i.test(html) ? html.replace(/<head[^>]*>/i, function (h) { return h + meta; }) : meta + html;
+    });
+  }
+  $("reload").onclick = load; $("game").onchange = load;
+  $("result").onclick = function () { post({ v: 1, type: "getResult" }); };
+  $("pause").onclick = function () { paused = !paused; $("pause").textContent = paused ? "Resume" : "Pause"; post({ v: 1, type: paused ? "pause" : "resume" }); };
+  fetch("/games.json").then(function (r) { return r.json(); }).then(function (ids) {
+    ids.forEach(function (id) { var o = document.createElement("option"); o.textContent = id; $("game").appendChild(o); });
+    var q = new URLSearchParams(location.search).get("game"); if (q && ids.indexOf(q) >= 0) $("game").value = q;
+    load();
+  });
+})();
+</script>
+</body>
+</html>

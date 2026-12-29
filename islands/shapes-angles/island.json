@@ -1,0 +1,10 @@
+{
+  "id": "geo",
+  "order": 12,
+  "name": {
+    "en": "Geomeria",
+    "fr": "Geomeria"
+  },
+  "emblem": "🔷",
+  "colour": "#ef7a3c"
+}

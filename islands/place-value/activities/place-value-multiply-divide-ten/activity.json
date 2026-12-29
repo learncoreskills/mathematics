@@ -1,0 +1,17 @@
+{
+  "id": "place-value-multiply-divide-ten",
+  "version": "1.0.0",
+  "interfaceVersion": 1,
+  "format": "numeric",
+  "competencyIds": [
+    "math.place-value.multiply-divide-ten"
+  ],
+  "tiers": [
+    1,
+    2,
+    3,
+    4,
+    5
+  ],
+  "icon": "✖️"
+}

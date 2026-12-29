@@ -1,0 +1,18 @@
+{
+  "label": "Meet Ten Thousand",
+  "legend": "🟥 = 1 thousand   🟩 = 1 hundred   🟦 = 1 ten   🟨 = 1 one",
+  "place.prompt": "What is the value of the digit {d} in {n}?",
+  "regroup.count.prompt": "How many hundreds make 1 thousand?",
+  "regroup.name.prompt": "10 hundreds make 1 ___. Which word fits the blank?",
+  "regroup.add.prompt": "{t} thousands and 10 hundreds together make which number?",
+  "zero.prompt": "Thousands: {th}, hundreds: {h}, tens: {te}, ones: {o}. Which number is it?",
+  "lang": "en",
+  "order.greatest.prompt": "Which is the greatest number?",
+  "order.smallest.prompt": "Which is the smallest number?",
+  "words.toNumber.prompt": "Which number is \"{w}\"?",
+  "words.toWords.prompt": "Which words say {n}?",
+  "unit.thousand": "thousand",
+  "unit.hundred": "hundred",
+  "unit.ten": "ten",
+  "unit.ten-thousand": "ten thousand"
+}

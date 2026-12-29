@@ -1,0 +1,4 @@
+{
+  "label": "Integer Lift",
+  "description": "Read a signed card and ride the lift up or down, through floor zero, to the right floor."
+}

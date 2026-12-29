@@ -1,0 +1,15 @@
+{
+  "id": "three-factor-shortcut",
+  "version": "2.0.0",
+  "interfaceVersion": 1,
+  "format": "choice",
+  "grade": "G3",
+  "competencyIds": [
+    "math.multiplication.uses-distributive-associative-properties"
+  ],
+  "tiers": [
+    1,
+    2
+  ],
+  "icon": "🔀"
+}

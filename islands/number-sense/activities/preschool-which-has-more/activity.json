@@ -1,0 +1,16 @@
+{
+  "id": "preschool-which-has-more",
+  "version": "3.0.0",
+  "interfaceVersion": 1,
+  "format": "choice",
+  "grade": "K",
+  "competencyIds": [
+    "math.comparing-ordering.preschool-more-fewer-same"
+  ],
+  "tiers": [
+    1,
+    2,
+    3
+  ],
+  "icon": "⚖️"
+}

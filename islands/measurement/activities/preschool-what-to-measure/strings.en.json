@@ -1,0 +1,20 @@
+{
+  "label": "Which Tool for the Job?",
+  "ui.title.mea.jobdocks": "Harbour Helpers",
+  "q.jobdocks": "Help at the harbour! Tap the tool each job needs.",
+  "jd.tool.length": "Ruler",
+  "jd.tool.weight": "Scales",
+  "jd.tool.capacity": "Cup",
+  "jd.tools": "Measuring tools",
+  "jd.done": "Your jobs",
+  "jd.job": "Job",
+  "jd.read": "Read to me",
+  "jd.lang": "en-GB",
+  "reason.need-length": "Check the jobs again. A job about how long, tall or wide needs the ruler.",
+  "reason.need-weight": "Check the jobs again. A job about heavy things or lifting needs the scales.",
+  "reason.need-capacity": "Check the jobs again. A job about how much something holds needs the cup.",
+  "hint.1": "Read each job again. What do you want to find out?",
+  "hint.2": "Ruler: how long. Scales: how heavy. Cup: how much it holds.",
+  "hint.3": "Act it out. Do you stretch along it, lift it, or pour into it?",
+  "description": "Pick what you measure for a task: length, weight, or how much it holds."
+}

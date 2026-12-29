@@ -1,0 +1,15 @@
+{
+  "id": "spot-the-flawed-method",
+  "version": "2.0.0",
+  "interfaceVersion": 1,
+  "format": "choice",
+  "grade": "G4",
+  "competencyIds": [
+    "math.problem-solving.explains-method-aloud"
+  ],
+  "tiers": [
+    1,
+    2
+  ],
+  "icon": "🐞"
+}

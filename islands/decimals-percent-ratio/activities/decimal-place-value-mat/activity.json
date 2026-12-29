@@ -1,0 +1,15 @@
+{
+  "id": "decimal-place-value-mat",
+  "version": "2.0.0",
+  "interfaceVersion": 1,
+  "format": "choice",
+  "grade": "G3",
+  "competencyIds": [
+    "math.decimals.says-value-of-decimal-digits-to-hundredths"
+  ],
+  "tiers": [
+    1,
+    2
+  ],
+  "icon": "🧮"
+}

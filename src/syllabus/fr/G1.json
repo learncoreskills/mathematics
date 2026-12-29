@@ -1,0 +1,798 @@
+{
+  "G1-NS-1": {
+    "title": "Compter en avançant jusqu'à 120 depuis n'importe quel nombre",
+    "description": "Compte en avançant jusqu'à 120 en partant de n'importe quel nombre, pas seulement de 0 ou de 1. Exemple : part de 67 et dit « 67, 68, 69, 70… ».",
+    "ideas": {
+      "count-on-hop-chart": "jeu : faire sauter un personnage sur un tableau de 120 depuis un nombre de départ au choix",
+      "missing-number-chart-patch": "puzzle : remplir les cases cachées d'un tableau de 120"
+    }
+  },
+  "G1-NS-2": {
+    "title": "Compter à rebours jusqu'à 120",
+    "description": "Compte à rebours dans les nombres jusqu'à 120 depuis n'importe quel nombre, y compris en passant une dizaine. Exemple : depuis 83, dit « 82, 81, 80, 79… ».",
+    "ideas": {
+      "count-back-rocket": "jeu : un compte à rebours avant le décollage, depuis n'importe quel nombre",
+      "backwards-stairs": "construction : numéroter les marches d'un escalier en descendant"
+    }
+  },
+  "G1-NS-3": {
+    "title": "Compter de 2 en 2 et de 10 en 10",
+    "description": "Compte de 2 en 2 et de 10 en 10 depuis 0 ou depuis un nombre quelconque, en avant et en arrière. Exemple : 30, 40, 50 et 14, 16, 18.",
+    "ideas": {
+      "skip-count-frog-hops": "jeu : une grenouille saute de 2 en 2 ou de 10 en 10 et l'enfant dit où elle atterrit",
+      "ten-jump-hundred-square": "puzzle : colorier chaque saut sur un tableau de 100 et voir apparaître la colonne"
+    }
+  },
+  "G1-NS-4": {
+    "title": "Compter de 5 en 5 (et de 3 en 3, en découverte)",
+    "description": "Compte de 5 en 5 jusqu'à 100 et repère la régularité du chiffre des unités ; explore le comptage de 3 en 3. Exemple : « cinq, dix, quinze… » sur le tableau de 100.",
+    "ideas": {
+      "five-hand-count": "manipulation : compter une rangée de mains de cinq en cinq",
+      "three-step-tracks": "jeu : (exploration) sauter de 3 en 3 sur une piste et repérer où l'on tombe"
+    }
+  },
+  "G1-NS-5": {
+    "title": "Lire et écrire les nombres jusqu'à 100 en chiffres",
+    "description": "Lit et écrit tout nombre jusqu'à 100 en chiffres, avec les chiffres dans le bon sens. Exemple : écrit « 36 » et non « 63 ».",
+    "ideas": {
+      "numeral-match-dash": "jeu : associer un nombre entendu à son écriture en chiffres"
+    }
+  },
+  "G1-NS-6": {
+    "title": "Les nombres en lettres de zéro à vingt",
+    "description": "Lit et écrit les nombres en lettres de zéro à vingt. Exemple : associe « quatorze » à 14.",
+    "ideas": {
+      "word-number-snap": "jeu : associer une carte-mot à son nombre en chiffres"
+    }
+  },
+  "G1-NS-7": {
+    "title": "Les nombres ordinaux, premier à dixième",
+    "description": "Utilise premier à dixième, puis jusqu'à vingtième, pour dire une position dans une file ou une rangée. Exemple : « le chat est quatrième dans la file », « le douzième coureur ».",
+    "ideas": {
+      "count-and-ordinal-race": "jeu : nommer du premier au vingtième à mesure que les coureurs arrivent",
+      "ordinal-queue-puzzle": "puzzle : placer des personnages grâce à des indices comme « après le troisième »"
+    }
+  },
+  "G1-NS-8": {
+    "title": "Un de plus, un de moins, dix de plus, dix de moins",
+    "description": "Trouve un ou dix de plus ou de moins qu'un nombre jusqu'à 100. Exemple : dix de plus que 47, c'est 57.",
+    "ideas": {
+      "ten-more-chart-slide": "jeu : faire glisser un jeton vers le haut et vers le bas du tableau de 100"
+    }
+  },
+  "G1-NS-9": {
+    "title": "Comparer deux nombres avec <, > et =",
+    "description": "Compare deux nombres à 2 chiffres et note le résultat avec un symbole. Exemple : 47 > 39.",
+    "ideas": {
+      "crocodile-mouth-compare": "jeu : le crocodile mange le plus grand nombre"
+    }
+  },
+  "G1-NS-10": {
+    "title": "Ranger et placer des nombres sur une droite ou un tableau",
+    "description": "Range des nombres jusqu'à 100 et place un nombre entre ses voisins sur une droite numérique. Exemple : place 47 entre 40 et 50.",
+    "ideas": {
+      "number-line-lander": "jeu : poser une fusée au bon endroit d'une droite vide"
+    }
+  },
+  "G1-NS-11": {
+    "title": "Estimer une collection jusqu'à 50 et vérifier",
+    "description": "Estime une collection jusqu'à 50 et vérifie en groupant par dizaines. Exemple : devine 30 haricots, en trouve 37.",
+    "ideas": {
+      "guess-jar-check": "estimation et vérification : deviner le contenu d'un bocal, puis faire des paquets de dix"
+    }
+  },
+  "G1-PV-1": {
+    "title": "Dix unités font une dizaine",
+    "description": "Regroupe dix unités en une dizaine et sait que c'est la même quantité. Exemple : 10 bâtonnets seuls deviennent 1 fagot.",
+    "ideas": {
+      "bundle-the-sticks": "construction en manipulant : glisser des bâtonnets pour faire des fagots de dix",
+      "ten-frame-trade-up": "jeu : remplir un cadre à dix cases et l'échanger contre une barre de dix"
+    }
+  },
+  "G1-PV-2": {
+    "title": "Les dizaines entières, de 10 à 90",
+    "description": "Sait que 10, 20 … 90 sont 1 à 9 dizaines avec 0 unité. Exemple : 60, c'est 6 dizaines.",
+    "ideas": {
+      "bundle-the-sticks": "construction en manipulant : glisser des bâtonnets pour faire des fagots de dix",
+      "tens-hundred-square-jump": "puzzle : trouver toutes les dizaines entières sur un tableau de 100",
+      "ten-rod-shop": "jeu : acheter des barres de dix et dire combien de cubes cela fait"
+    }
+  },
+  "G1-PV-3": {
+    "title": "Construire un nombre à 2 chiffres avec dizaines et unités",
+    "description": "Construit n'importe quel nombre à 2 chiffres avec des blocs ou des fagots. Exemple : construit 43 avec 4 dizaines et 3 unités.",
+    "ideas": {
+      "bundle-the-sticks": "construction en manipulant : glisser des bâtonnets pour faire des fagots de dix",
+      "teen-towers": "Jeu de construction : empiler une barre de dix, ajouter des cubes seuls ; la tour annonce son nombre.",
+      "build-it-with-blocks": "construction en manipulant : fabriquer le nombre annoncé avec des barres et des cubes"
+    }
+  },
+  "G1-PV-4": {
+    "title": "Nommer un nombre à partir de ses blocs",
+    "description": "Lit les dizaines et les unités sur une image et dit le nombre. Exemple : 3 barres et 8 cubes, c'est 38.",
+    "ideas": {
+      "read-the-blocks": "jeu : dire le nombre que montrent les blocs",
+      "place-value-mat-flip": "puzzle : retourner des cartes de dizaines et d'unités pour révéler le nombre"
+    }
+  },
+  "G1-PV-6": {
+    "title": "La valeur de chaque chiffre",
+    "description": "Dit ce que vaut chaque chiffre et que l'ordre des chiffres compte. Exemple : dans 47, le 4 vaut 40 ; 47 et 74 sont différents.",
+    "ideas": {
+      "digit-value-detective": "chasse à l'erreur : une marionnette dit ce que vaut un chiffre, l'enfant vérifie",
+      "swap-the-digits": "jeu : échanger les chiffres et dire quel nombre est le plus grand"
+    }
+  },
+  "G1-OP-1": {
+    "title": "Les compléments à 10 par cœur",
+    "description": "Connaît tout de suite chaque paire qui fait 10. Exemple : 3 et ? font 10.",
+    "ideas": {
+      "bond-pairs-memory": "jeu : un memory de paires qui font dix"
+    }
+  },
+  "G1-OP-2": {
+    "title": "Échanger les termes d'une addition",
+    "description": "Sait que 3 + 8 = 8 + 3 et s'en sert pour partir du plus grand nombre. Exemple : 2 + 9 devient 9 + 2.",
+    "ideas": {
+      "swap-and-check-towers": "construction : montrer que deux tours échangées ont la même hauteur"
+    }
+  },
+  "G1-OP-3": {
+    "title": "Additionner trois nombres avec des paires amies",
+    "description": "Additionne trois nombres à 1 chiffre en repérant une paire qui fait 10. Exemple : 4 + 8 + 6 = 18 en associant 4 et 6.",
+    "ideas": {
+      "friendly-pairs-trio": "puzzle : entourer la paire qui fait dix dans un trio",
+      "three-dice-ten-hunt": "jeu : lancer trois dés et les additionner avec la paire amie"
+    }
+  },
+  "G1-OP-4": {
+    "title": "Les trois sens de la soustraction",
+    "description": "Distingue enlever, écart et partie manquante. Exemple : « combien de rouges en plus que de bleus » est un écart.",
+    "ideas": {
+      "three-kinds-of-minus": "trier des cartes-histoires selon les trois sens, puis les mimer",
+      "difference-towers": "construction : aligner deux tours et lire l'écart",
+      "missing-part-bag": "manipulation : un sac cache des jetons, trouver combien"
+    }
+  },
+  "G1-OP-5": {
+    "title": "Additions et soustractions liées",
+    "description": "Écrit la famille de calculs d'un trio de nombres. Exemple : 3 + 4 = 7 donne 7 − 4 = 3.",
+    "ideas": {
+      "fact-family-houses": "puzzle : compléter les quatre calculs d'une maison des nombres"
+    }
+  },
+  "G1-OP-6": {
+    "title": "Ajouter des unités ou des dizaines à un nombre à 2 chiffres",
+    "description": "Ajoute des unités ou des dizaines entières avec la valeur de position. Exemple : 34 + 5 = 39 et 34 + 20 = 54.",
+    "ideas": {
+      "tens-ones-blocks-add": "construction en manipulant : ajouter des barres ou des cubes à un nombre en blocs"
+    }
+  },
+  "G1-OP-7": {
+    "title": "Soustraire des dizaines entières",
+    "description": "Soustrait une dizaine entière d'une dizaine entière. Exemple : 70 − 30 = 40."
+  },
+  "G1-OP-8": {
+    "title": "Additionner et soustraire jusqu'à 100 : dizaines puis unités",
+    "description": "Sépare le deuxième nombre en dizaines et unités et saute sur une droite. Exemple : 34 + 25 comme 34 + 20 + 5.",
+    "ideas": {
+      "tens-then-ones-jump-line": "jeu : sauter les dizaines puis les unités sur une droite numérique vide"
+    }
+  },
+  "G1-OP-9": {
+    "title": "Calculs à 2 chiffres avec échange",
+    "description": "Découvre l'échange avec des blocs de dizaines et d'unités, sans opération posée. Exemple : 34 + 28 comme 5 dizaines et 12 unités.",
+    "ideas": {
+      "trade-ten-for-ones": "construction en manipulant : échanger une dizaine contre dix unités pour soustraire",
+      "regroup-the-blocks": "jeu : additionner des nombres en blocs et échanger dix unités contre une dizaine"
+    }
+  },
+  "G1-OP-10": {
+    "title": "Groupes égaux : addition répétée et ×",
+    "description": "Écrit des groupes égaux comme une addition répétée et une multiplication. Exemple : 4 groupes de 5, c'est 5 + 5 + 5 + 5 = 4 × 5.",
+    "ideas": {
+      "sticker-sheet-groups": "construction : mettre le même nombre d'autocollants sur chaque feuille et écrire le calcul"
+    }
+  },
+  "G1-OP-11": {
+    "title": "Tableaux de points et 3 × 5 = 5 × 3",
+    "description": "Montre avec un tableau de points que l'ordre d'un produit peut changer. Exemple : 3 rangées de 5, c'est aussi 5 colonnes de 3.",
+    "ideas": {
+      "array-turner": "construction : faire pivoter un tableau de points et lire les deux calculs"
+    }
+  },
+  "G1-OP-12": {
+    "title": "Partager ou regrouper, et ÷",
+    "description": "Distingue partager et regrouper, l'écrit avec ÷ et relie ÷ à ×. Exemple : 12 partagés en 3, c'est 12 ÷ 3 ; 12 ÷ 3 = 4 car 3 × 4 = 12.",
+    "ideas": {
+      "share-or-group-sort": "tri d'histoires : partager ou regrouper, puis écrire avec ÷",
+      "fair-share-picnic": "manipulation : distribuer la nourriture dans les assiettes à parts égales"
+    }
+  },
+  "G1-OP-13": {
+    "title": "Table de 2, 5 et 10 en comptant par sauts",
+    "description": "Trouve les résultats des tables en comptant par sauts sur des tableaux de points, sans jamais en faire un obstacle. Exemple : 4 × 5 en comptant 5, 10, 15, 20.",
+    "ideas": {
+      "table-track-runner": "jeu : courir sur une piste par bonds réguliers et lire le calcul",
+      "array-rows-skip-count": "puzzle : compter les rangées d'un tableau de 2 en 2, de 5 en 5 ou de 10 en 10"
+    }
+  },
+  "G1-OP-14": {
+    "title": "Additionner et soustraire dans 10 avec aisance",
+    "description": "Connaît tout de suite les sommes et les différences dans 10. Exemple : 7 − 4 = 3 et 6 + 3 = 9 sans compter.",
+    "ideas": {
+      "within-ten-flash-race": "jeu : répondre à des cartes d'additions et de soustractions contre la montre",
+      "ten-frame-facts-puzzle": "puzzle : lire un calcul sur une image de cadre à dix cases"
+    }
+  },
+  "G1-FL-1": {
+    "title": "Compter en avançant jusqu'à 20 sans les doigts",
+    "description": "Additionne et soustrait jusqu'à 20 en comptant en avant ou en arrière dans sa tête. Exemple : 9 + 3 en comptant 10, 11, 12.",
+    "ideas": {
+      "count-on-dice-jump": "jeu : lancer le dé et compter en avançant sans toucher le plateau"
+    }
+  },
+  "G1-FL-2": {
+    "title": "Faire dix pour additionner",
+    "description": "Complète une dizaine, puis ajoute le reste. Exemple : 8 + 5 comme 8 + 2 + 3.",
+    "ideas": {
+      "make-ten-frames": "manipulation : déplacer des jetons pour remplir un cadre à dix cases",
+      "make-ten-card-race": "jeu : course pour faire dix et ajouter le reste"
+    }
+  },
+  "G1-FL-3": {
+    "title": "Doubles et moitiés",
+    "description": "Connaît les doubles jusqu'à 10 + 10 et les moitiés des nombres pairs jusqu'à 20. Exemple : le double de 7 est 14, la moitié de 14 est 7.",
+    "ideas": {
+      "double-mirror-dominoes": "jeu : associer chaque domino à son double"
+    }
+  },
+  "G1-FL-4": {
+    "title": "Presque-doubles",
+    "description": "Utilise un double plus ou moins un. Exemple : 6 + 7 comme le double de 6 plus 1.",
+    "ideas": {
+      "near-double-detective": "puzzle : repérer le double caché dans une addition de presque-double"
+    }
+  },
+  "G1-FL-5": {
+    "title": "Soustraire jusqu'à 20 en pensant à l'addition",
+    "description": "Soustrait en cherchant ce qu'il faut ajouter. Exemple : 15 − 9, penser 9 + 6 = 15.",
+    "ideas": {
+      "think-add-to-subtract": "puzzle : sauter du petit nombre jusqu'au grand",
+      "subtract-through-ten": "jeu : soustraire en deux sauts, retour à la dizaine puis la suite"
+    }
+  },
+  "G1-FL-6": {
+    "title": "Ajouter ou enlever 10 de tête",
+    "description": "Ajoute ou enlève 10 à n'importe quel nombre à 2 chiffres. Exemple : 10 de moins que 63, c'est 53.",
+    "ideas": {
+      "ten-lift-tower": "jeu : monter ou descendre de dix à la fois dans une tour"
+    }
+  },
+  "G1-FL-7": {
+    "title": "Passer la dizaine en additionnant (47 + 8)",
+    "description": "Ajoute un nombre à 1 chiffre à un nombre à 2 chiffres en passant une dizaine. Exemple : 47 + 8 = 47 + 3 + 5 = 55.",
+    "ideas": {
+      "bridge-the-ten-hopscotch": "jeu : sauter jusqu'à la dizaine suivante, puis continuer"
+    }
+  },
+  "G1-FL-8": {
+    "title": "Passer la dizaine en soustrayant (52 − 7)",
+    "description": "Soustrait un nombre à 1 chiffre en passant une dizaine. Exemple : 52 − 7 = 52 − 2 − 5 = 45.",
+    "ideas": {
+      "back-over-ten-hop": "jeu : reculer jusqu'à la dizaine, puis faire le reste",
+      "bridge-down-number-line": "puzzle : placer les deux sauts sur une droite"
+    }
+  },
+  "G1-FL-9": {
+    "title": "Déduire les calculs de dizaines d'un calcul simple",
+    "description": "Utilise un calcul dans 10 pour connaître celui des dizaines. Exemple : 3 + 7 = 10 donc 30 + 70 = 100.",
+    "ideas": {
+      "tens-twin-facts": "jeu : associer chaque calcul à son jumeau en dizaines"
+    }
+  },
+  "G1-FL-10": {
+    "title": "Calculer de tête à 2 chiffres",
+    "description": "Découvre la décomposition ou la compensation de tête, sans jamais en faire un obstacle. Exemple : 34 + 20 + 5, ou 38 + 20 − 1.",
+    "ideas": {
+      "partition-and-jump": "jeu : décomposer le deuxième nombre et sauter"
+    }
+  },
+  "G1-NT-1": {
+    "title": "Pair et impair en faisant des paires",
+    "description": "Fait des paires d'objets et regarde s'il en reste un. Exemple : 14 forme des paires sans reste, il est pair.",
+    "ideas": {
+      "odd-even-pairing-trains": "construction en manipulant : mettre les passagers par deux sur les sièges d'un train",
+      "pair-up-party": "jeu : mettre des enfants en paires dans une file et trier pair et impair"
+    }
+  },
+  "G1-NT-2": {
+    "title": "Pair ou impair : tableau de 100 et dernier chiffre",
+    "description": "Voit les bandes de pairs et d'impairs et décide d'après le dernier chiffre. Exemple : 38 finit par 8, il est pair.",
+    "ideas": {
+      "hundred-square-patterns": "puzzle : colorier les pairs et les impairs et repérer les bandes",
+      "last-digit-sorter": "jeu : trier les nombres selon leur dernier chiffre"
+    }
+  },
+  "G1-NT-3": {
+    "title": "Un nombre pair est un double",
+    "description": "Écrit un nombre pair comme un double. Exemple : 14 = 7 + 7.",
+    "ideas": {
+      "double-it-split": "puzzle : couper un nombre pair en deux moitiés égales"
+    }
+  },
+  "G1-FR-1": {
+    "title": "Parts égales et parts inégales",
+    "description": "Partage une forme en parts égales et refuse les partages inégaux. Exemple : plie un rectangle en deux parties identiques.",
+    "ideas": {
+      "shape-splitter": "construction : plier ou couper une forme et refuser les partages inégaux"
+    }
+  },
+  "G1-FR-2": {
+    "title": "Moitiés, tiers et quarts par leur nom",
+    "description": "Nomme les parts quand on partage en 2, 3 ou 4, en sachant que des parts égales n'ont pas toujours le même aspect. Exemple : deux découpes différentes d'un carré peuvent toutes deux donner des quarts.",
+    "ideas": {
+      "same-share-different-shape": "puzzle : prouver que deux morceaux d'aspect différent sont égaux"
+    }
+  },
+  "G1-FR-3": {
+    "title": "Lire et écrire 1/2, 1/3, 1/4",
+    "description": "Lit et écrit les fractions unitaires et les associe à des images. Exemple : écrit 1/4 pour une part sur quatre.",
+    "ideas": {
+      "fraction-card-match": "jeu : associer symbole, mot et image"
+    }
+  },
+  "G1-FR-4": {
+    "title": "Trois quarts",
+    "description": "Colorie et nomme 3/4 comme trois parts égales sur quatre. Exemple : colorie 3/4 d'un rectangle coupé en quatre.",
+    "ideas": {
+      "shade-three-quarters": "construction : colorier le nombre de quarts demandé",
+      "fraction-pizza-orders": "jeu : servir la commande de pizza, par exemple trois quarts"
+    }
+  },
+  "G1-FR-5": {
+    "title": "Deux quarts font une moitié",
+    "description": "Voit que 2/4 et 1/2 représentent la même quantité. Exemple : plie une moitié en deux quarts.",
+    "ideas": {
+      "two-quarters-make-a-half": "manipulation : recouvrir une moitié avec deux quarts",
+      "fold-and-compare": "puzzle : plier des bandes et associer les morceaux égaux"
+    }
+  },
+  "G1-FR-6": {
+    "title": "La moitié d'un ensemble",
+    "description": "Partage un petit ensemble en deux groupes égaux. Exemple : la moitié de 8, c'est 4.",
+    "ideas": {
+      "fair-halves-sort": "jeu : distribuer des jetons en deux équipes égales"
+    }
+  },
+  "G1-FR-7": {
+    "title": "Un tiers ou un quart d'un ensemble",
+    "description": "Trouve un tiers ou un quart d'un petit ensemble, puis une part de plusieurs unités. Exemple : 1/4 de 12, c'est 3, et 3/4 de 12, c'est 9.",
+    "ideas": {
+      "quarter-the-cubes": "manipulation : distribuer des cubes en quatre groupes, lire un quart, puis en prendre trois"
+    }
+  },
+  "G1-FR-8": {
+    "title": "Compter en demis et en quarts",
+    "description": "Compte le long d'une piste en demis et en quarts. Exemple : 1/4, 1/2, 3/4, 1, 1 1/4.",
+    "ideas": {
+      "g2-count-halves-quarters": "compter en quarts le long d'une piste graduée comme une règle"
+    }
+  },
+  "G1-ALG-1": {
+    "title": "Le signe égal veut dire « pareil que »",
+    "description": "Lit = comme un équilibre. Exemple : 3 + 4 = 5 + 2.",
+    "ideas": {
+      "balance-the-scale": "puzzle : équilibrer une balance à deux plateaux et lire le calcul"
+    }
+  },
+  "G1-ALG-2": {
+    "title": "Égalités vraies ou fausses",
+    "description": "Juge si une égalité est vraie ou fausse. Exemple : 7 = 8 − 1 est vrai.",
+    "ideas": {
+      "true-or-false-sentences": "jeu : lever le drapeau vrai ou faux pour chaque phrase",
+      "equation-sorter": "tri d'histoires : ranger les égalités dans les bacs vrai et faux"
+    }
+  },
+  "G1-ALG-3": {
+    "title": "Terme manquant ou résultat manquant",
+    "description": "Trouve le nombre manquant dans une addition ou à la fin. Exemple : 8 + ? = 11.",
+    "ideas": {
+      "mystery-box-sums": "puzzle : une boîte cache un nombre dans un calcul"
+    }
+  },
+  "G1-ALG-4": {
+    "title": "Départ manquant ou nombre soustrait manquant",
+    "description": "Trouve le nombre manquant au début ou dans une soustraction. Exemple : ? − 3 = 5.",
+    "ideas": {
+      "hidden-start-puzzles": "puzzle : défaire les étapes à partir du résultat"
+    }
+  },
+  "G1-ALG-5": {
+    "title": "Prolonger une suite qui se répète",
+    "description": "Continue et décrit une suite qui se répète. Exemple : rouge, bleu, bleu, rouge, bleu, bleu…",
+    "ideas": {
+      "pattern-train-builder": "construction : continuer un train de wagons colorés"
+    }
+  },
+  "G1-ALG-6": {
+    "title": "Suites de nombres et leur règle",
+    "description": "Prolonge une suite de nombres et énonce la règle. Exemple : 2, 4, 6, 8 suit la règle « ajouter 2 ».",
+    "ideas": {
+      "pattern-detective": "chasse à l'erreur : trouver le nombre qui casse la règle",
+      "rule-machine-peek": "puzzle : deviner la règle à partir des entrées et des sorties"
+    }
+  },
+  "G1-ALG-7": {
+    "title": "Suites de formes qui grandissent",
+    "description": "Prolonge une suite de formes qui grandit et dit comment elle grandit. Exemple : un escalier gagne une tuile à chaque marche.",
+    "ideas": {
+      "growing-tile-staircase": "construction : ajouter des tuiles à la marche suivante",
+      "next-shape-builder": "puzzle : construire la forme suivante et dire la règle"
+    }
+  },
+  "G1-MEA-1": {
+    "title": "Ranger des longueurs en les comparant directement",
+    "description": "Range trois objets selon leur longueur. Exemple : crayon, feutre, gomme, du plus long au plus court.",
+    "ideas": {
+      "g1-compare-order-length": "construction : aligner des objets et les ranger"
+    }
+  },
+  "G1-MEA-2": {
+    "title": "Comparer des longueurs avec un troisième objet",
+    "description": "Compare deux objets qu'on ne peut pas mettre côte à côte avec une ficelle ou un bâton. Exemple : la table passe-t-elle par la porte ?",
+    "ideas": {
+      "string-stick-compare": "manipulation : transporter une ficelle pour comparer",
+      "fit-through-the-door": "puzzle : utiliser un bâton pour décider ce qui passe"
+    }
+  },
+  "G1-MEA-3": {
+    "title": "Mesurer avec des unités bout à bout",
+    "description": "Pose des unités identiques sans trou ni chevauchement. Exemple : le crayon mesure 6 cubes.",
+    "ideas": {
+      "g1-nonstandard-units": "manipulation : poser des trombones ou des cubes le long d'objets",
+      "lay-it-end-to-end": "jeu : aligner des unités jusqu'à un repère sans trou"
+    }
+  },
+  "G1-MEA-4": {
+    "title": "Estimer puis mesurer en unités (vers le cm)",
+    "description": "Devine une longueur en unités et vérifie. Exemple : devine 5 trombones et en trouve 6.",
+    "ideas": {
+      "guess-the-clips": "estimation et vérification : deviner, puis poser les trombones",
+      "gaps-and-overlaps-error-hunt": "chasse à l'erreur : repérer où une mesure laisse des trous"
+    }
+  },
+  "G1-MEA-5": {
+    "title": "Comparer des masses avec une balance",
+    "description": "Dit plus lourd, plus léger ou en équilibre. Exemple : la pomme est plus lourde que la poire.",
+    "ideas": {
+      "g1-mass-balance": "jeu : équilibrer des objets sur une balance à deux plateaux"
+    }
+  },
+  "G1-MEA-6": {
+    "title": "Mesurer une masse avec des unités identiques",
+    "description": "Équilibre un objet avec des unités identiques. Exemple : trois cubes équilibrent la pomme.",
+    "ideas": {
+      "cubes-to-balance": "manipulation : ajouter des cubes jusqu'à ce que la balance soit droite",
+      "how-many-cubes-weigh": "jeu : deviner puis équilibrer"
+    }
+  },
+  "G1-MEA-7": {
+    "title": "Comparer des capacités en versant",
+    "description": "Verse d'un récipient à l'autre pour voir lequel contient le plus. Exemple : la carafe contient plus que la tasse.",
+    "ideas": {
+      "g1-capacity-pouring": "manipulation : verser d'un récipient à l'autre pour comparer"
+    }
+  },
+  "G1-MEA-8": {
+    "title": "Plein, à moitié plein, vide et mots de mesure",
+    "description": "Utilise plein, à moitié plein, vide et le vocabulaire de comparaison. Exemple : « la bouteille est à moitié pleine ».",
+    "ideas": {
+      "full-half-empty-fill": "jeu : remplir un verre jusqu'au niveau demandé"
+    }
+  },
+  "G1-TIM-1": {
+    "title": "Lire l'heure juste",
+    "description": "Lit et règle les heures pile sur des horloges à aiguilles et numériques. Exemple : 7 heures.",
+    "ideas": {
+      "set-the-clock-hour": "jeu : placer les aiguilles sur l'heure demandée"
+    }
+  },
+  "G1-TIM-2": {
+    "title": "Lire la demi-heure",
+    "description": "Lit et règle l'heure et demie. Exemple : 3 heures et demie.",
+    "ideas": {
+      "half-past-clock-set": "jeu : placer les aiguilles sur l'heure et demie",
+      "hour-or-half-sort": "jeu de tri : ranger les horloges en heures pile et heures et demie"
+    }
+  },
+  "G1-TIM-3": {
+    "title": "Associer heure à aiguilles et heure numérique",
+    "description": "Associe un cadran à son affichage numérique et l'écrit. Exemple : 3:30, c'est 3 heures et demie.",
+    "ideas": {
+      "clock-match-snap": "jeu : associer une horloge à aiguilles à son jumeau numérique",
+      "digital-twin-writer": "construction : écrire l'heure numérique d'un cadran"
+    }
+  },
+  "G1-TIM-4": {
+    "title": "Comparer et ranger des durées",
+    "description": "Dit ce qui dure le plus longtemps et range des événements selon leur durée. Exemple : déjeuner dure plus longtemps que se laver les mains.",
+    "ideas": {
+      "race-the-sand-timer": "manipulation : chronométrer deux tâches avec un sablier"
+    }
+  },
+  "G1-TIM-5": {
+    "title": "Unités de temps approximatives",
+    "description": "Choisit secondes, minutes, heures, jours ou semaines pour un événement. Exemple : se brosser les dents prend des minutes, une journée d'école des heures, des vacances des semaines.",
+    "ideas": {
+      "seconds-minutes-hours-sort": "tri d'histoires : placer les événements sous la bonne unité",
+      "how-long-does-it-take": "estimation et vérification : deviner puis chronométrer une tâche"
+    }
+  },
+  "G1-TIM-6": {
+    "title": "Les jours de la semaine dans l'ordre",
+    "description": "Nomme les jours dans l'ordre, avec avant et après. Exemple : le jour après mardi est mercredi.",
+    "ideas": {
+      "days-of-week-order": "mise en ordre : glisser les jours dans l'ordre",
+      "yesterday-today-tomorrow": "puzzle : compléter le jour d'avant et le jour d'après"
+    }
+  },
+  "G1-TIM-7": {
+    "title": "Les mois et les saisons dans l'ordre",
+    "description": "Nomme les mois et les saisons dans l'ordre. Exemple : après le printemps vient l'été.",
+    "ideas": {
+      "year-wheel-builder": "construction : placer les mois et les saisons sur une roue"
+    }
+  },
+  "G1-TIM-8": {
+    "title": "Trouver une date et un jour sur un calendrier",
+    "description": "Lit un calendrier mensuel. Exemple : trouve le troisième vendredi.",
+    "ideas": {
+      "calendar-treasure-dates": "puzzle : suivre des indices de dates sur un mois"
+    }
+  },
+  "G1-MON-1": {
+    "title": "Nommer les pièces et les billets",
+    "description": "Nomme les pièces et les billets de la monnaie locale. Exemple : montre la pièce de 5.",
+    "ideas": {
+      "coin-snap": "jeu : associer une pièce à son nom"
+    }
+  },
+  "G1-MON-2": {
+    "title": "Connaître la valeur de chaque pièce",
+    "description": "Sait ce que vaut chaque pièce et chaque billet et échange des valeurs égales. Exemple : cinq pièces de 1 valent une pièce de 5.",
+    "ideas": {
+      "coin-value-sort": "jeu de tri : regrouper les pièces selon leur valeur",
+      "coin-swap-shop": "jeu : échanger pièces et billets contre une valeur égale"
+    }
+  },
+  "G1-MON-3": {
+    "title": "Compter des pièces de même valeur",
+    "description": "Compte une rangée de pièces identiques en comptant par sauts. Exemple : quatre pièces de 5 font 20.",
+    "ideas": {
+      "count-the-fives-purse": "jeu : compter une rangée de pièces par sauts",
+      "coin-row-race": "jeu : compter une rangée de pièces contre la montre"
+    }
+  },
+  "G1-MON-4": {
+    "title": "Compter des pièces différentes jusqu'à 20",
+    "description": "Compte un ensemble de pièces différentes jusqu'à 20. Exemple : 5 + 5 + 5 + 2 = 17.",
+    "ideas": {
+      "purse-total-puzzle": "puzzle : associer un porte-monnaie à son total"
+    }
+  },
+  "G1-MON-5": {
+    "title": "Payer un objet à moins de 20",
+    "description": "Choisit les pièces pour payer un objet. Exemple : trois pièces de 5 et une pièce de 2 paient un jouet à 17.",
+    "ideas": {
+      "corner-shop-pay": "manipulation : payer au comptoir d'une boutique"
+    }
+  },
+  "G1-MON-6": {
+    "title": "A-t-on assez d'argent ?",
+    "description": "Dit si un porte-monnaie couvre un prix. Exemple : 12 ne suffit pas pour 15.",
+    "ideas": {
+      "purse-or-price": "estimation et vérification : dire assez ou pas assez avant de compter",
+      "enough-or-short": "chasse à l'erreur : une marionnette dit que c'est assez, l'enfant vérifie"
+    }
+  },
+  "G1-GEO-1": {
+    "title": "Nommer les figures planes",
+    "description": "Nomme cercle, triangle, carré, rectangle, pentagone et hexagone. Exemple : « ça, c'est un hexagone ».",
+    "ideas": {
+      "shape-name-hunt": "jeu : toucher la forme nommée"
+    }
+  },
+  "G1-GEO-2": {
+    "title": "Des formes de toute taille et dans toutes les positions",
+    "description": "Sait qu'une forme reste la même quand on la tourne ou qu'on change sa taille. Exemple : un triangle penché reste un triangle.",
+    "ideas": {
+      "tilted-shape-sort": "jeu de tri : regrouper par nom des formes penchées, grandes ou petites"
+    }
+  },
+  "G1-GEO-3": {
+    "title": "Ce qui fait un triangle",
+    "description": "Dit qu'il est fermé avec 3 côtés droits, et que la couleur et la taille n'y changent rien. Exemple : refuse une forme avec un côté courbe.",
+    "ideas": {
+      "what-makes-a-triangle": "chasse à l'erreur : une marionnette nomme des triangles, l'enfant décide",
+      "sides-and-corners-count": "jeu : compter côtés et sommets pour nommer la forme"
+    }
+  },
+  "G1-GEO-4": {
+    "title": "Nommer les solides 3D",
+    "description": "Nomme cube, pavé droit, sphère, cylindre, cône et pyramide. Exemple : choisit le cône dans un sac.",
+    "ideas": {
+      "mystery-solid-bag": "jeu : toucher un solide dans un sac et le nommer"
+    }
+  },
+  "G1-GEO-5": {
+    "title": "Relier les solides aux objets du quotidien",
+    "description": "Associe des solides à des objets autour de nous. Exemple : une boîte de conserve est un cylindre.",
+    "ideas": {
+      "shape-scavenger-hunt": "manipulation : trouver un solide à la maison ou en classe"
+    }
+  },
+  "G1-GEO-6": {
+    "title": "Construire des formes composées",
+    "description": "Construit une forme plus grande avec d'autres, en 2D et avec des blocs 3D. Exemple : une maison avec un carré et un triangle, ou une tour avec des cubes et des pavés.",
+    "ideas": {
+      "tangram-house": "construction : remplir un contour avec des formes",
+      "block-tower-model": "construction : copier un modèle avec des blocs 3D"
+    }
+  },
+  "G1-GEO-7": {
+    "title": "Copier une figure sur un quadrillage",
+    "description": "Copie une figure sur du papier quadrillé ou pointé. Exemple : copie un petit bateau.",
+    "ideas": {
+      "dot-paper-twin": "dessin : copier une figure à côté de l'original"
+    }
+  },
+  "G1-GEO-8": {
+    "title": "Lignes droites et lignes courbes",
+    "description": "Distingue une ligne droite d'une ligne courbe. Exemple : le virage d'une route est courbe.",
+    "ideas": {
+      "curved-or-straight-sort": "jeu de tri : ranger les lignes en courbes et en droites"
+    }
+  },
+  "G1-GEO-9": {
+    "title": "Tracer une ligne droite à la règle",
+    "description": "Relie deux points par une ligne droite. Exemple : trace entre deux points.",
+    "ideas": {
+      "ruler-line-draw": "dessin : relier des points avec une ligne à la règle",
+      "connect-the-dots-ruler": "dessin : repasser une image avec des lignes droites"
+    }
+  },
+  "G1-POS-1": {
+    "title": "Gauche et droite",
+    "description": "Utilise gauche et droite à partir de sa propre position. Exemple : « lève ta main gauche ».",
+    "ideas": {
+      "left-right-simon": "jeu : Jacques a dit avec gauche et droite"
+    }
+  },
+  "G1-POS-2": {
+    "title": "Pas en avant et pas en arrière",
+    "description": "Décrit un trajet en pas. Exemple : « trois pas en avant ».",
+    "ideas": {
+      "follow-my-steps": "jeu : guider un partenaire avec des pas"
+    }
+  },
+  "G1-POS-3": {
+    "title": "Tour entier, demi-tour et quart de tour",
+    "description": "Nomme le tour entier, le demi-tour et le quart de tour. Exemple : un quart de tour vers la droite.",
+    "ideas": {
+      "turn-the-puppet": "jeu : tourner la marionnette pour qu'elle regarde le but"
+    }
+  },
+  "G1-POS-4": {
+    "title": "Programmer le trajet d'un robot",
+    "description": "Combine des pas et des tours pour faire un trajet. Exemple : « deux pas en avant, un quart de tour à droite ».",
+    "ideas": {
+      "g1-route-robot-grid": "puzzle : programmer un robot jusqu'à une cible",
+      "floor-robot-obstacle-course": "puzzle : trouver un trajet qui contourne les obstacles"
+    }
+  },
+  "G1-POS-5": {
+    "title": "Trouver des objets sur le plan d'une pièce",
+    "description": "Repère des objets sur un plan simple. Exemple : « la poubelle est près de la porte » sur le plan.",
+    "ideas": {
+      "classroom-plan-hunt": "jeu : trouver l'objet caché grâce à des indices"
+    }
+  },
+  "G1-DAT-1": {
+    "title": "Trier selon un critère et expliquer la règle",
+    "description": "Trie selon une propriété et nomme la règle. Exemple : rouge et pas rouge.",
+    "ideas": {
+      "mystery-rule-sort": "puzzle : deviner la règle de tri"
+    }
+  },
+  "G1-DAT-2": {
+    "title": "Trier selon deux critères : Venn ou tableau de Carroll",
+    "description": "Trie selon deux propriétés. Exemple : rouge et rond dans deux cerceaux qui se chevauchent.",
+    "ideas": {
+      "venn-hoops-sort": "manipulation : déposer des objets dans des cerceaux qui se chevauchent",
+      "carroll-table-fill": "puzzle : remplir un tableau 2×2 avec ses deux règles"
+    }
+  },
+  "G1-DAT-3": {
+    "title": "Construire un pictogramme ou un graphique en blocs 1 pour 1",
+    "description": "Construit un graphique avec jusqu'à 3 catégories. Exemple : empile 5 icônes rouges et 3 bleues.",
+    "ideas": {
+      "pictogram-build": "construction : toucher pour empiler des icônes pour un sondage de classe",
+      "block-graph-stack": "construction : empiler des blocs pour chaque catégorie"
+    }
+  },
+  "G1-DAT-4": {
+    "title": "Lire un graphique : combien de plus ou de moins",
+    "description": "Répond à des questions à partir d'un graphique. Exemple : 5 rouges, 3 bleus, donc 2 rouges de plus.",
+    "ideas": {
+      "more-or-fewer-detective": "jeu : répondre à des questions « de plus » ou « de moins »"
+    }
+  },
+  "G1-PRB-1": {
+    "title": "Classer des événements : certain, possible, impossible",
+    "description": "Classe des événements du quotidien en « va arriver », « peut arriver » et « ne peut pas arriver » (sans obstacle). Exemple : « le soleil va se lever » est certain.",
+    "ideas": {
+      "sure-maybe-never-sort": "tri d'histoires : placer des cartes d'événements sous sûr, peut-être ou jamais"
+    }
+  },
+  "G1-PRB-2": {
+    "title": "Prédire, puis vérifier (sans obstacle)",
+    "description": "Prédit « sûr, peut-être ou jamais » et vérifie en essayant. Exemple : un sac avec seulement des jetons bleus ne peut jamais donner du rouge.",
+    "ideas": {
+      "spinner-guess": "jeu : prédire avant de faire tourner la roue, puis vérifier",
+      "bag-of-colours-guess": "manipulation : deviner ce qu'un sac peut donner"
+    }
+  },
+  "G1-PSR-1": {
+    "title": "Choisir + ou −",
+    "description": "Décide s'il faut additionner ou soustraire pour une histoire. Exemple : « 3 se sont envolés » veut dire soustraire.",
+    "ideas": {
+      "plus-or-minus-story-sort": "tri d'histoires : marquer chaque histoire + ou −"
+    }
+  },
+  "G1-PSR-2": {
+    "title": "Les quatre types d'histoires",
+    "description": "Reconnaît les histoires où l'on ajoute, où l'on enlève, où l'on réunit et où l'on compare. Exemple : « combien de plus » est une comparaison.",
+    "ideas": {
+      "story-type-detective": "jeu : nommer le type de chaque histoire",
+      "act-it-out-stories": "manipulation : jouer une histoire avec des objets"
+    }
+  },
+  "G1-PSR-3": {
+    "title": "Départ, changement ou résultat inconnu",
+    "description": "Résout un problème quand une partie manque. Exemple : « Il y en avait __, 3 se sont envolés, il en reste 5. »",
+    "ideas": {
+      "hidden-number-stories": "puzzle : un nuage cache un nombre dans l'histoire"
+    }
+  },
+  "G1-PSR-4": {
+    "title": "Représenter une histoire avec des objets et un dessin",
+    "description": "Montre une histoire avec des objets ou un dessin rapide. Exemple : dessine 5 oiseaux et en barre 3.",
+    "ideas": {
+      "draw-the-story": "construction : dessiner l'histoire avec des icônes",
+      "cube-bar-story": "construction : montrer les parties et le tout avec des cubes"
+    }
+  },
+  "G1-PSR-5": {
+    "title": "Écrire le calcul",
+    "description": "Écrit un calcul pour une histoire. Exemple : 8 − 3 = 5.",
+    "ideas": {
+      "story-to-sentence-match": "jeu : associer chaque histoire à son calcul"
+    }
+  },
+  "G1-PSR-6": {
+    "title": "Expliquer comment on a trouvé la réponse",
+    "description": "Dit comment il a trouvé la réponse. Exemple : « J'ai reculé de trois depuis huit ».",
+    "ideas": {
+      "tell-how-you-know": "manipulation : enregistrer une explication à voix haute",
+      "explain-it-to-the-puppet": "jeu : apprendre sa méthode à une marionnette"
+    }
+  },
+  "G1-PSR-7": {
+    "title": "Vérifier une réponse autrement",
+    "description": "Vérifie avec une deuxième méthode. Exemple : additionne pour vérifier une soustraction.",
+    "ideas": {
+      "spot-the-wrong-answer": "chasse à l'erreur : une marionnette résout une histoire, l'enfant décide et corrige"
+    }
+  }
+}

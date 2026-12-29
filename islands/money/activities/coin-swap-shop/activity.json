@@ -1,0 +1,16 @@
+{
+  "id": "coin-swap-shop",
+  "version": "3.0.0",
+  "interfaceVersion": 1,
+  "format": "choice",
+  "grade": "G1",
+  "competencyIds": [
+    "math.money.recognises-coins-and-values"
+  ],
+  "tiers": [
+    1,
+    2,
+    3
+  ],
+  "icon": "🔁"
+}

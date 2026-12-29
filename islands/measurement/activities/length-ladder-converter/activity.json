@@ -1,0 +1,15 @@
+{
+  "id": "length-ladder-converter",
+  "version": "2.0.0",
+  "interfaceVersion": 1,
+  "format": "choice",
+  "grade": "G4",
+  "competencyIds": [
+    "math.measurement.knows-metric-unit-relationships"
+  ],
+  "tiers": [
+    1,
+    2
+  ],
+  "icon": "🪜"
+}

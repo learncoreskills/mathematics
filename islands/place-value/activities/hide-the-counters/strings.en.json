@@ -1,0 +1,22 @@
+{
+  "label": "Hide the Counters",
+  "ui.title.pv.shutter": "Block Shutter",
+  "q.blockShutter": "There are {whole} blocks in the frame. You see {seen}. How many are hiding?",
+  "q.blockShutterEmpty": "There are {whole} blocks, and ✕ means empty. You see {seen}. How many are hiding?",
+  "shutter.empty": "Empty spaces:",
+  "shutter.total": "Blocks in all:",
+  "shutter.frame": "Frame with 10 spaces. Blocks you can see:",
+  "shutter.how": "Add a block for each hiding one. Tap one of your blocks to take it back. Then open the shutter.",
+  "shutter.take": "Take back a block",
+  "shutter.pile": "Your blocks:",
+  "shutter.add": "Add a block",
+  "shutter.open": "Open the shutter",
+  "reason.seen": "That is how many you can see. Build the ones behind the shutter.",
+  "reason.covered": "The ✕ spaces are empty, so nothing hides there. There are {whole} blocks in all. Count from {seen} up to {whole}.",
+  "reason.few": "The hidden part is bigger. {seen} and your blocks must make {whole}.",
+  "reason.many": "The hidden part is smaller. {seen} and your blocks must make {whole}.",
+  "hint.1": "The frame has 2 rows of 5 spaces. Look where the blocks stop.",
+  "hint.2": "Say {seen}. Count on to {whole}. Add one block for each new number.",
+  "hint.3": "{seen} and some more make {whole}. Use your fingers to find how many more.",
+  "description": "Some counters hide under a leaf. You know how many there are in all: say how many are hiding."
+}

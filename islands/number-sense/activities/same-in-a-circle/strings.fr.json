@@ -1,0 +1,22 @@
+{
+  "label": "Pareil en cercle",
+  "ui.title.ns.cottagesort": "Les chaumières des lutins",
+  "q.cottagesort": "Compte chaque groupe de lutins. Envoie-le à la chaumière qui a ce nombre. Puis touche Fini.",
+  "q.cottagesort.yard": "Compte les lutins de chaque jardin. Envoie chaque groupe à la chaumière qui en a autant. Puis touche Fini.",
+  "cottagesort.group": "Groupe",
+  "cottagesort.groups": "Les groupes de lutins",
+  "cottagesort.cottage": "Chaumière",
+  "cottagesort.gnome": "Lutin",
+  "cottagesort.yard": "Jardin",
+  "cottagesort.mat": "Tapis pour compter",
+  "cottagesort.send": "Touche un lutin pour le marquer. Touche une porte pour envoyer le groupe.",
+  "cottagesort.done": "Fini",
+  "reason.line": "Recompte les lutins en ligne. Touche chacun pour le marquer.",
+  "reason.ring": "Recompte la ronde. Marque ton premier lutin, puis fais un seul tour.",
+  "reason.clump": "Des lutins serrés peuvent sembler moins nombreux. Compte chacun dans ce tas.",
+  "reason.wide": "Des lutins éparpillés peuvent sembler plus nombreux. Compte chacun dans ce groupe.",
+  "hint.1": "Touche chaque lutin quand tu le comptes. La marque jaune montre qu'il est compté.",
+  "hint.2": "Serrés ou éloignés, le nombre de lutins reste le même.",
+  "hint.3": "Recompte chaque groupe, un lutin à la fois. Les groupes du même nombre vont dans la même chaumière.",
+  "description": "Les mêmes objets se mettent en cercle, en tas ou s'espacent. Combien y en a-t-il maintenant ?"
+}

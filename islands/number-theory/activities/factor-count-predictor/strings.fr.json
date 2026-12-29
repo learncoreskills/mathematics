@@ -1,0 +1,4 @@
+{
+  "label": "Prédire le nombre de diviseurs",
+  "description": "Ajoute 1 à chaque exposant et multiplie pour prédire combien de diviseurs a un nombre."
+}

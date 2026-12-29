@@ -1,0 +1,16 @@
+{
+  "id": "syllabus-g5-multiplies-fraction-by-whole-or-fraction",
+  "version": "2.0.0",
+  "interfaceVersion": 1,
+  "format": "choice",
+  "grade": "G5",
+  "competencyIds": [
+    "math.fractions.multiplies-fraction-by-whole-or-fraction"
+  ],
+  "tiers": [
+    1,
+    2,
+    3
+  ],
+  "icon": "🍕"
+}

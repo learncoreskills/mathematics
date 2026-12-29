@@ -1,0 +1,21 @@
+{
+  "label": "Corner Pop",
+  "ui.title.geo.balloons": "Corner Pop",
+  "q.balloons": "Pop only the balloons tied to corners. A corner is a sharp point. No corners? Pop none. Then tap Done.",
+  "bal.board": "A shape in the sand with balloons tied round its edge",
+  "bal.balloon": "Balloon",
+  "bal.popped": "Pop!",
+  "bal.back": "The balloon is back.",
+  "bal.count": "Balloons popped:",
+  "bal.done": "Done",
+  "bal.v.corners": "Every corner",
+  "bal.v.side": "A straight side",
+  "bal.v.curve": "A round edge",
+  "bal.v.missed": "A corner left",
+  "reason.side": "One balloon was on a straight side. A corner is where the edge turns all at once.",
+  "reason.curve": "One balloon was on a round edge. A round bend is not a corner: it has no sharp point.",
+  "reason.missed": "A corner still has its balloon. Run your finger all round the edge.",
+  "hint.1": "Trace the edge with your finger. Stop where it turns sharply.",
+  "hint.2": "Corners can point out or point in.",
+  "hint.3": "A round bend is smooth. Leave that balloon. Tap a popped balloon to bring it back."
+}

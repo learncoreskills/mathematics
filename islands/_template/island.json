@@ -1,0 +1,10 @@
+{
+  "id": "new",
+  "order": 99,
+  "name": {
+    "en": "New island",
+    "fr": "Nouvelle île"
+  },
+  "emblem": "🏝️",
+  "colour": "#4c8df0"
+}

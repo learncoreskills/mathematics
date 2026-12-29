@@ -1,0 +1,422 @@
+{
+ "preschool-routine-order": {
+  "title": "First, Next, Last",
+  "play": "Three routine pictures are jumbled, and the child drags each one into the First, Next or Last slot of a path.",
+  "key": "drag routine pictures into first-next-last slots"
+ },
+ "story-strip-order": {
+  "title": "Spot the Mix-Up",
+  "play": "A film strip of five routine pictures has one frame in the wrong place, and the child taps it and slides it to where it belongs.",
+  "key": "find the out-of-order picture in routine strip"
+ },
+ "what-comes-next": {
+  "title": "Next Stop Picture",
+  "play": "A little traveller walks through the first pictures of a routine, and the child picks which of three pictures comes next at the empty stop.",
+  "key": "choose the picture that comes next in routine"
+ },
+ "before-after-pairs": {
+  "title": "Who Comes After?",
+  "play": "One event card is shown with the word 'after' or 'before', and the child taps the one picture out of three that fits.",
+  "key": "pick the event before or after a given one"
+ },
+ "before-now-later": {
+  "title": "Now Spotlight",
+  "play": "A spotlight shows what is happening now, and the child drags other event cards to the Before side or the Later side.",
+  "key": "place events as before, now or later"
+ },
+ "time-word-sort": {
+  "title": "Fill the Time Word",
+  "play": "Two event pictures sit beside a spoken sentence with a gap, and the child drops the right time word bubble (before, after, now, later) into it.",
+  "key": "pick the time word that makes a sentence true"
+ },
+ "preschool-when-does-it-happen": {
+  "title": "Turn the Sky Dial",
+  "play": "An activity card appears and the child turns a sky dial until the sun or moon scene matches when it happens: morning, day, evening or night.",
+  "key": "turn dial to when an activity happens"
+ },
+ "sky-clock-order": {
+  "title": "Sky Clock Order",
+  "play": "Four sky pictures (morning, day, evening, night) are jumbled, and the child drags them round a circle in the order a day goes.",
+  "key": "order four sky scenes through one day"
+ },
+ "sun-moon-sort": {
+  "title": "Sun Moon Sort",
+  "play": "Activity cards drop down one at a time, and the child flicks each into the sun basket for day or the moon basket for night.",
+  "key": "sort activities into day or night"
+ },
+ "calendar-corner": {
+  "title": "Calendar Corner",
+  "play": "A wall calendar shows today with a ring, and a sticker sits on another square, so the child taps yesterday, today or tomorrow for that sticker.",
+  "key": "name a marked calendar day relative to today"
+ },
+ "preschool-yesterday-today-tomorrow": {
+  "title": "Three Day Doors",
+  "play": "The child hears a short sentence like 'we went to the park', then drags the matching picture through the Yesterday, Today or Tomorrow door.",
+  "key": "hear a sentence, sort events into past, now, future"
+ },
+ "preschool-how-long": {
+  "title": "Which Takes Longer?",
+  "play": "Two activities play out side by side as growing bars, and the child taps the one that took longer.",
+  "key": "tap the activity that takes longer"
+ },
+ "race-the-timer": {
+  "title": "Race the Timer",
+  "play": "A short timer starts running and the child picks which of two activities can finish before it runs out, then watches to see.",
+  "key": "choose activity that fits inside a short timer"
+ },
+ "preschool-days-in-order": {
+  "title": "Day Stepping Stones",
+  "play": "Seven day-name tiles are scattered, and the child drags them onto stepping stones so the path runs through the week in order.",
+  "key": "place seven day names in order"
+ },
+ "week-song": {
+  "title": "Catch the Week Song",
+  "play": "Day-name notes drift down and the child taps each one only when it is the next day in the song, so the tune plays on.",
+  "key": "catch falling days in week order"
+ },
+ "preschool-day-after": {
+  "title": "Lily Pad Days",
+  "play": "A frog sits on one day's lily pad and the child hops it to the day after (or before) it, as the prompt says.",
+  "key": "hop one step after or before a given day"
+ },
+ "preschool-what-day-was-it": {
+  "title": "Torn Calendar Page",
+  "play": "A week strip has one day page torn off, and the child reads the days either side and picks the name that fills the hole.",
+  "key": "name the missing day between two neighbours"
+ },
+ "set-the-clock-hour": {
+  "title": "Set the Clock",
+  "play": "The child drags the short hour hand round a big clock, with the minute hand fixed at 12, until it shows the o'clock time asked for.",
+  "key": "turn hour hand to show o'clock time"
+ },
+ "syllabus-g1-time-hour-half-hour": {
+  "title": "Clock Shop Fixer",
+  "play": "A shelf of analogue and digital clocks should all show the same o'clock time, and the child taps the one that is wrong and corrects it.",
+  "key": "find the clock not showing the given o'clock"
+ },
+ "half-past-clock-set": {
+  "title": "Stop at Half Past",
+  "play": "The minute hand sweeps round by itself and the child taps Stop at the moment it points to the 6 to make the stated half past time.",
+  "key": "stop sweeping minute hand at half past"
+ },
+ "hour-or-half-sort": {
+  "title": "O'clock or Half Past?",
+  "play": "Clock faces slide along a belt and the child flips each into the O'clock bin or the Half Past bin.",
+  "key": "sort clock faces into o'clock or half past"
+ },
+ "clock-match-snap": {
+  "title": "Clock Snap",
+  "play": "A clock face and a digital display flip up together, and the child slaps Snap only when they show the same time.",
+  "key": "decide if clock and digital display agree"
+ },
+ "digital-twin-writer": {
+  "title": "Digital Twin",
+  "play": "An analogue clock is shown and the child taps number keys to write its digital twin, like 3:30.",
+  "key": "write digital time shown by analogue clock"
+ },
+ "syllabus-g1-compares-and-orders-durations": {
+  "title": "Shortest to Longest",
+  "play": "Four activity cards are dragged onto a staircase so the quickest sits on the bottom step and the slowest on the top.",
+  "key": "order activities from shortest to longest"
+ },
+ "how-long-does-it-take": {
+  "title": "Pick the Time Tool",
+  "play": "An event appears and the child grabs the best tool for measuring it: stopwatch, clock or calendar.",
+  "key": "choose the time tool matching an event's length"
+ },
+ "seconds-minutes-hours-sort": {
+  "title": "Unit Shelves",
+  "play": "Event cards are dropped onto shelves labelled seconds, minutes, hours, days and weeks, wherever each one fits best.",
+  "key": "sort events by best unit of time"
+ },
+ "yesterday-today-tomorrow": {
+  "title": "Find Today Frame",
+  "play": "A story says what happens tomorrow or yesterday on a named day, and the child slides a three-window frame along the week to land on today.",
+  "key": "work out today from a day told as tomorrow"
+ },
+ "syllabus-g1-months-and-seasons": {
+  "title": "Missing Month Pads",
+  "play": "A winding path of month and season pads has gaps, and the child drops the right name into each gap.",
+  "key": "fill missing months and seasons in year order"
+ },
+ "year-wheel-builder": {
+  "title": "Year Wheel",
+  "play": "The child drags month tiles round an empty circle in order and then colours each arc with its season.",
+  "key": "place months and seasons around a year circle"
+ },
+ "calendar-treasure-dates": {
+  "title": "Calendar Treasure Dates",
+  "play": "A treasure clue like 'the third Friday' is read out, and the child taps that square on a monthly calendar to dig it up.",
+  "key": "find the nth weekday on a month calendar"
+ },
+ "syllabus-g1-finds-date-on-calendar": {
+  "title": "Date Detective",
+  "play": "One date square is stamped on a monthly calendar, and the child follows its column up to name the weekday it falls on.",
+  "key": "name the weekday of a marked date"
+ },
+ "quarter-clock-match": {
+  "title": "Quarter Clock Match",
+  "play": "The child flips cards to pair each clock face with its words: o'clock, half past, quarter past or quarter to.",
+  "key": "match clock faces to time words"
+ },
+ "set-the-clock-quarter": {
+  "title": "Finish the Quarter Clock",
+  "play": "A clock shows only its hour hand, and the child picks which minute hand tile completes the quarter time named.",
+  "key": "pick the minute hand that completes quarter time"
+ },
+ "syllabus-g2-time-five-minutes-quarter-hour": {
+  "title": "Who Read It Wrong?",
+  "play": "Three characters each read the same clock aloud, and the child taps the one who read it wrongly.",
+  "key": "find the wrong reading of a clock"
+ },
+ "count-fives-clock": {
+  "title": "Snail Counts Fives",
+  "play": "A snail crawls from 12 round the clock face and the child taps each number as it counts 5, 10, 15 until it reaches the minute hand, then types the minutes.",
+  "key": "count in fives to read the minute hand"
+ },
+ "read-the-minute-hand": {
+  "title": "Which Clock Is Later?",
+  "play": "Two clocks show times to the five minutes, and the child taps the one showing the later time.",
+  "key": "compare two clocks to find the later time"
+ },
+ "am-or-pm-day-sort": {
+  "title": "a.m. or p.m.?",
+  "play": "Events from a child's day are dropped onto a timeline split into a.m. and p.m. halves.",
+  "key": "sort daily events into a.m. or p.m."
+ },
+ "how-many-in-a-year": {
+  "title": "Fill the Year Jar",
+  "play": "A jar is labelled with a unit like 'a year' and the child drops in smaller unit tokens, such as months, until it holds exactly the right number.",
+  "key": "fill a time container with the right count"
+ },
+ "syllabus-g2-days-weeks-months-counts": {
+  "title": "Fix the Time Fact",
+  "play": "A sign states a time fact with the wrong number, like 'a week has 12 days', and the child spins the number dial to repair it.",
+  "key": "repair a wrong number in a time fact"
+ },
+ "time-unit-ladder": {
+  "title": "Time Unit Ladder",
+  "play": "The child climbs down a ladder of units such as weeks, days, hours and minutes, choosing and applying the step multiplier to convert an amount.",
+  "key": "convert a time amount by stepping between units"
+ },
+ "days-in-each-month": {
+  "title": "Finish the Month",
+  "play": "A month calendar grid is missing its last days, and the child adds the right number of day tiles to finish the named month.",
+  "key": "add the right count of day tiles to a month"
+ },
+ "month-length-rhyme": {
+  "title": "Knuckle Months",
+  "play": "A pair of fists shows knuckles and dips, and the child taps along them naming the months to find which have 31 days and which are shorter.",
+  "key": "tap knuckles to decide month length"
+ },
+ "hour-hop-line": {
+  "title": "Hour Hop Line",
+  "play": "A frog hops along a line of whole hours from a start clock to an end clock, and the child counts the hops to say how many hours passed.",
+  "key": "hop along hour line to count elapsed hours"
+ },
+ "how-long-timeline": {
+  "title": "Where Does It End?",
+  "play": "A story gives a start time and a length in whole hours, and the child drags the end flag along a timeline to where the event finishes.",
+  "key": "find end time from start and whole-hour length"
+ },
+ "syllabus-g2-finds-durations-in-whole-and-half-hours": {
+  "title": "When Did It Start?",
+  "play": "A story gives an end time and how long it lasted, in whole or half hours, and the child winds a clock back to the start time.",
+  "key": "work backwards to find a start time"
+ },
+ "half-hour-train-trip": {
+  "title": "Half-Hour Train Trip",
+  "play": "The child lays whole-hour and half-hour track pieces from the departure clock to the arrival clock, then reads off the total trip time.",
+  "key": "lay hour and half-hour tiles to cover a trip"
+ },
+ "lesson-timetable-gap": {
+  "title": "Fit the Lesson Gap",
+  "play": "A school timetable has an empty slot between two lessons, and the child picks the lesson card whose length fills the gap exactly.",
+  "key": "fit an activity of the right length into a gap"
+ },
+ "clock-minute-hunt": {
+  "title": "Minute Hunt",
+  "play": "A spoken or written time like '23 minutes past 6' appears, and the child drags the minute hand to the exact tick while the hour hand glides into place.",
+  "key": "set clock hands to a stated time"
+ },
+ "syllabus-g3-tells-time-to-minute-converts-12-24": {
+  "title": "Time Sentence Builder",
+  "play": "A clock shows a time and the child snaps number and word tiles (minutes, past or to, hour) into a sentence slot that says what it shows.",
+  "key": "build time phrase from tiles by reading analogue clock"
+ },
+ "roman-face-clock": {
+  "title": "Museum Clock Repair",
+  "play": "The numerals have fallen off an old museum clock, so the child drags Roman numeral tiles to their places around the dial, then reads the time the hands show.",
+  "key": "place Roman numerals on dial, then read time"
+ },
+ "syllabus-g3-calculates-duration-within-hour": {
+  "title": "Sweep the Show",
+  "play": "A start clock and a show length are given, and the child drags the minute hand forward so a coloured wedge sweeps out the length, then reads where it stops.",
+  "key": "sweep clock hand forward by given minutes to end time"
+ },
+ "syllabus-g4-calculates-durations-crossing-hours-midnight": {
+  "title": "Midnight Mix-Up",
+  "play": "A friend's step-by-step working shows a trip crossing midnight, and the child taps the step where the answer went wrong and fixes it.",
+  "key": "find faulty step in duration across midnight"
+ },
+ "timeline-across-the-hour": {
+  "title": "Which Lasts Longer?",
+  "play": "Two bars sit on a shared timeline, each crossing an o'clock line, and the child works out each length and taps the longer one.",
+  "key": "compare two durations that cross an hour"
+ },
+ "when-does-it-end": {
+  "title": "Show Board Fixer",
+  "play": "A cinema board has rows with start, length and end, each missing one time, and the child fills in the missing start or end time using spinners.",
+  "key": "fill missing start or end time in schedule rows"
+ },
+ "syllabus-g3-converts-hours-minutes-seconds": {
+  "title": "Time Balance",
+  "play": "A balance has an amount like 2 hours on one side, and the child loads minute or second weights on the other until the scale sits level.",
+  "key": "balance equal time amounts using sixty weights"
+ },
+ "leap-year-detective": {
+  "title": "Four-Year Trail",
+  "play": "From a known leap year, the child hops along a trail of years four at a time and taps the years where the 29 February clue is found.",
+  "key": "skip count by four to find leap years"
+ },
+ "clock-twins-match": {
+  "title": "Twin Dial Setter",
+  "play": "A 12-hour time with am or pm is shown, and the child turns a 24-hour dial to the twin time that matches.",
+  "key": "set 24-hour display to match 12-hour time"
+ },
+ "syllabus-g4-converts-12-hour-and-24-hour-times": {
+  "title": "Which Rule Applies?",
+  "play": "Times fall from the sky, and the child sorts each into a rule bin: keep the same, add twelve, subtract twelve, or the midnight and noon special case.",
+  "key": "sort times by conversion rule needed"
+ },
+ "syllabus-g4-reads-timetables-and-plans-journeys": {
+  "title": "Fill the Timetable",
+  "play": "A bus timetable has empty cells, and the child spots the repeating gap between buses and types the missing times.",
+  "key": "fill missing timetable times using repeating gap"
+ },
+ "timetable-lookup-cards": {
+  "title": "Row and Column Finder",
+  "play": "A big timetable grid appears with a question like the 14:25 bus from the station, and the child drags a row and column highlighter to the cell holding the arrival time.",
+  "key": "locate row and column to read timetable time"
+ },
+ "connection-catcher": {
+  "title": "Latest Train Catcher",
+  "play": "A deadline and a walk time are shown, and the child slides a walk bar back from the deadline to see the latest arrival allowed, then taps the best train.",
+  "key": "subtract walk time from deadline, pick latest train"
+ },
+ "elapsed-time-number-line": {
+  "title": "Chain the Hops",
+  "play": "The child picks hop arcs from a tray, such as to the next hour, whole hours and the rest, and chains them along a time line from start to end, then reads the total.",
+  "key": "chain hop arcs on time line from start to end"
+ },
+ "finish-time-finder": {
+  "title": "Guess the Gap",
+  "play": "The child drags a marker to estimate how long it is between two clock times, then stacks hour and minute blocks to check the guess.",
+  "key": "estimate elapsed time then check with blocks"
+ },
+ "night-train-duration": {
+  "title": "Round the Midnight Ring",
+  "play": "A 24-hour ring has a train's departure and arrival marked, and the child drags a coloured arc across the midnight line and reads its length in hours and minutes.",
+  "key": "measure arc on 24-hour ring across midnight"
+ },
+ "calendar-jump": {
+  "title": "Row Hopper",
+  "play": "A frog sits on a date in a calendar grid, and the child sets how many weeks it hops down the rows, then names the date and weekday where it lands.",
+  "key": "move down calendar rows one per week"
+ },
+ "syllabus-g5-converts-seconds-minutes-hours-days-years": {
+  "title": "Pick the Machine",
+  "play": "A time amount arrives with a target unit, and the child chooses a multiply or divide machine such as ×7, ×24 or ×60 and feeds the number through.",
+  "key": "choose multiply or divide factor to convert units"
+ },
+ "decimal-hours-converter": {
+  "title": "Slice the Hour Pie",
+  "play": "A decimal like 0.25 or 2.5 hours is shown, and the child shades a matching part of hour circles and reads off the minutes.",
+  "key": "shade fraction of hour circle for decimal hours"
+ },
+ "minutes-to-hours-and-minutes": {
+  "title": "Pour the Minutes",
+  "play": "A pile of minutes is poured into hour jugs that each hold sixty, and the child counts the full jugs and the leftover minutes.",
+  "key": "group minutes into sixties and find leftover"
+ },
+ "journey-duration-calculator": {
+  "title": "Stop to Stop",
+  "play": "A route map shows stops with arrival times and a target travel time, and the child taps two stops whose time gap matches it.",
+  "key": "choose two stops with a target time gap"
+ },
+ "timetable-detective": {
+  "title": "Case of the Wrong Time",
+  "play": "A timetable lists departures, arrivals and stated journey lengths, and the child hunts for the one entry that does not fit and taps it.",
+  "key": "spot timetable time inconsistent with stated duration"
+ },
+ "overnight-train-planner": {
+  "title": "Midnight Express Builder",
+  "play": "The child lays leg blocks and wait blocks along a timeline that wraps past midnight, then reads the final arrival time.",
+  "key": "lay leg and wait blocks on timeline past midnight"
+ },
+ "syllabus-g5-plans-multi-leg-journey-timetables": {
+  "title": "Catch the Connection",
+  "play": "A two-leg journey has a missing wait at the changeover, and the child works out the wait that makes the second train and the final arrival fit.",
+  "key": "find missing wait in multi-leg journey"
+ },
+ "syllabus-g5-handles-time-zone-differences": {
+  "title": "Linked Clocks",
+  "play": "Two city clocks are joined by a string with a stated hour difference, and the child sets the second clock to match the time on the first.",
+  "key": "set second clock using given time difference"
+ },
+ "world-clock-sun-map": {
+  "title": "Sunrise Around the World",
+  "play": "A world map shows cities with sunlight and clocks, and the child drags the cities into a line from earliest local time to latest.",
+  "key": "order cities by local time from map"
+ },
+ "schedule-the-call": {
+  "title": "Call Window Slider",
+  "play": "Two stacked day bars show each city's sleeping hours, and the child slides a call marker to a time that is a sensible hour in both.",
+  "key": "slide marker to hour awake in both cities"
+ },
+ "time-difference-ruler": {
+  "title": "Hour Gap Ruler",
+  "play": "Two city clocks show different times, and the child stretches a ruler between them to measure the hour gap and says which city is ahead.",
+  "key": "measure hour gap between two city clocks"
+ },
+ "race-the-sand-timer": {
+  "title": "Quicker or Slower Than the Song?",
+  "play": "A one-minute song plays on a music box in the middle of the screen, and the child drags each activity card (like tying shoes, eating lunch, sneezing) to the 'quicker than the song' side or the 'slower than the song' side.",
+  "key": "sort events as shorter or longer than a benchmark"
+ },
+ "days-of-week-order": {
+  "title": "Spin the Week Wheel",
+  "play": "A round wheel of seven empty slots has one day name already set as the starting day, and the child drags the other day names into the slots in order, going round past Sunday and Monday to finish the circle.",
+  "key": "fill a cyclic week wheel from a given start day"
+ },
+ "digital-analogue-match": {
+  "title": "Alarm Maker",
+  "play": "A small story card says what happens and when, like 'football practice at twenty-five to five in the afternoon', and the child taps buttons to set the digital alarm hours and minutes and flips the a.m./p.m. switch to match.",
+  "key": "set digital time and a.m./p.m. from story"
+ },
+ "time-match-three-ways": {
+  "title": "Secret Door Keypad",
+  "play": "A talking door says a time in words, like 'twenty-five to eight', and the child types the matching digital time on a number keypad to open the door.",
+  "key": "type digital time from spoken time words"
+ },
+ "clock-jump-line": {
+  "title": "Shade the Slice",
+  "play": "A clock shows a start time and an end time within the same hour, and the child drags a coloured slice from one hand to the other, counts the minutes it covers and types how long it lasted.",
+  "key": "shade clock wedge between two times, state minutes"
+ },
+ "calendar-day-count": {
+  "title": "February Night Watch",
+  "play": "A guard stands at the clock tower on the night of 28 February, a year sign appears, and the child chooses whether the next day is 29 February or 1 March.",
+  "key": "decide the date after 28 February for given year"
+ },
+ "plan-my-trip": {
+  "title": "Who's Late?",
+  "play": "Friends each show the train they caught, its arrival time and their walk time, and the child drops each friend into the 'on time' or 'late' bin by working out when they reach school compared with the 08:30 bell.",
+  "key": "sort journeys into on time or late"
+ },
+ "syllabus-g4-uses-calendar-date-weeks-ahead": {
+  "title": "Weekly Club Dates",
+  "play": "A club meets on the same weekday each week and its row of date tickets has some blank, so the child types the missing dates by adding or taking away 7 days, including when the month changes, and names the weekday.",
+  "key": "fill missing weekly dates across a month change"
+ }
+}

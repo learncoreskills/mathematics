@@ -1,0 +1,4 @@
+{
+  "label": "Le plus grand carreau",
+  "description": "Trie des tailles de carreaux : le plus grand qui couvre exactement un sol, ceux qui conviennent en plus petit, et ceux qui ne conviennent pas."
+}

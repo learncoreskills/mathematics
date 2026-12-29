@@ -1,0 +1,4 @@
+{
+  "label": "Fair Average or Not",
+  "description": "Decide when a simple mean is fair and when a weighted mean is needed."
+}

@@ -1,0 +1,15 @@
+{
+  "id": "last-digit-clues",
+  "version": "2.0.0",
+  "interfaceVersion": 1,
+  "format": "choice",
+  "grade": "G2",
+  "competencyIds": [
+    "math.algebra.explains-patterns-in-tables"
+  ],
+  "tiers": [
+    1,
+    2
+  ],
+  "icon": "🔢"
+}

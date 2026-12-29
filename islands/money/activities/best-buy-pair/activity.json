@@ -1,0 +1,15 @@
+{
+  "id": "best-buy-pair",
+  "version": "2.0.0",
+  "interfaceVersion": 1,
+  "format": "choice",
+  "grade": "G3",
+  "competencyIds": [
+    "math.money.compares-prices-and-decides-affordability"
+  ],
+  "tiers": [
+    1,
+    2
+  ],
+  "icon": "🏷️"
+}

@@ -1,0 +1,15 @@
+{
+  "id": "count-on-hop-chart",
+  "version": "1.0.0",
+  "interfaceVersion": 1,
+  "format": "scene",
+  "grade": "G1",
+  "competencyIds": [
+    "math.number-sense.orders-numbers-to-100"
+  ],
+  "tiers": [
+    1,
+    2
+  ],
+  "icon": "🐸"
+}

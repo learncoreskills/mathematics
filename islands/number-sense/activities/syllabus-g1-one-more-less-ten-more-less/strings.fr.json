@@ -1,0 +1,17 @@
+{
+  "label": "1 de plus, 1 de moins, 10 de plus, 10 de moins",
+  "heading.frog": "Sauts de grenouille",
+  "op.more1": "1 de plus",
+  "op.less1": "1 de moins",
+  "op.more10": "10 de plus",
+  "op.less10": "10 de moins",
+  "p.hop1": "La grenouille est sur {n}. Saute à {a}.",
+  "p.hop2": "La grenouille est sur {n}. Saute à {a}, puis à {b}.",
+  "p.type1": "La grenouille est sur {n}. Saute à {a}. Écris où elle atterrit.",
+  "p.type2": "La grenouille est sur {n}. Saute à {a}, puis à {b}. Écris où elle atterrit.",
+  "om.right": "Oui ! La grenouille atterrit sur {end}.",
+  "om.more1.wrong": "Regarde encore. 1 de plus, c'est le nombre suivant quand on compte.",
+  "om.less1.wrong": "Regarde encore. 1 de moins, c'est le nombre juste avant.",
+  "om.more10.wrong": "Regarde encore. Une ligne plus bas, c'est 10 de plus. Le chiffre des unités ne change pas.",
+  "om.less10.wrong": "Regarde encore. Une ligne plus haut, c'est 10 de moins. Le chiffre des unités ne change pas."
+}

@@ -1,0 +1,15 @@
+{
+  "id": "what-do-we-need-to-know",
+  "version": "2.0.0",
+  "interfaceVersion": 1,
+  "format": "choice",
+  "grade": "G5",
+  "competencyIds": [
+    "math.problem-solving.solves-problem-missing-surplus-info"
+  ],
+  "tiers": [
+    1,
+    2
+  ],
+  "icon": "🔦"
+}

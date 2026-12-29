@@ -1,0 +1,15 @@
+{
+  "id": "syllabus-g5-rotates-shape-about-point",
+  "version": "2.0.0",
+  "interfaceVersion": 1,
+  "format": "choice",
+  "grade": "G5",
+  "competencyIds": [
+    "math.geometry.rotates-shape-about-point"
+  ],
+  "tiers": [
+    1,
+    2
+  ],
+  "icon": "🔄"
+}

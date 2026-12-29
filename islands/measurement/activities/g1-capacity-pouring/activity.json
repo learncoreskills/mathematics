@@ -1,0 +1,16 @@
+{
+  "id": "g1-capacity-pouring",
+  "version": "3.0.0",
+  "interfaceVersion": 1,
+  "format": "choice",
+  "grade": "G1",
+  "competencyIds": [
+    "math.measurement.compares-capacities"
+  ],
+  "tiers": [
+    1,
+    2,
+    3
+  ],
+  "icon": "🫗"
+}

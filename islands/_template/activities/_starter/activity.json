@@ -1,0 +1,9 @@
+{
+  "id": "starter",
+  "version": "0.1.0",
+  "interfaceVersion": 1,
+  "format": "numeric",
+  "competencyIds": ["math.replace-me"],
+  "tiers": [1],
+  "icon": "⭐"
+}

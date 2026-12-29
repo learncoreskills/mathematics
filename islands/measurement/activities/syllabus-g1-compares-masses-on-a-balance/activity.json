@@ -1,0 +1,16 @@
+{
+  "id": "syllabus-g1-compares-masses-on-a-balance",
+  "version": "3.0.0",
+  "interfaceVersion": 1,
+  "format": "choice",
+  "grade": "G1",
+  "competencyIds": [
+    "math.measurement.compares-masses-on-a-balance"
+  ],
+  "tiers": [
+    1,
+    2,
+    3
+  ],
+  "icon": "📦"
+}

@@ -1,0 +1,15 @@
+{
+  "id": "circumference-estimate-check",
+  "version": "2.0.0",
+  "interfaceVersion": 1,
+  "format": "choice",
+  "grade": "G6",
+  "competencyIds": [
+    "math.geometry.names-parts-of-circle"
+  ],
+  "tiers": [
+    1,
+    2
+  ],
+  "icon": "🎯"
+}

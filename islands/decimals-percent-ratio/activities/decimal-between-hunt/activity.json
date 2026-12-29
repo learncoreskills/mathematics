@@ -1,0 +1,15 @@
+{
+  "id": "decimal-between-hunt",
+  "version": "2.0.0",
+  "interfaceVersion": 1,
+  "format": "choice",
+  "grade": "G4",
+  "competencyIds": [
+    "math.decimals.compares-orders-decimals-three-places"
+  ],
+  "tiers": [
+    1,
+    2
+  ],
+  "icon": "🔎"
+}

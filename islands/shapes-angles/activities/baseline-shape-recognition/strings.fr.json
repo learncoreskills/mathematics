@@ -1,0 +1,8 @@
+{
+  "label": "Reconnaissance des formes",
+  "prompt": "{emoji} — quelle est cette forme ?",
+  "shape.circle": "cercle",
+  "shape.square": "carré",
+  "shape.triangle": "triangle",
+  "shape.rectangle": "rectangle"
+}

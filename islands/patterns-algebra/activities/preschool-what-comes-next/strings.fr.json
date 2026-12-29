@@ -1,0 +1,19 @@
+{
+  "label": "Qu'est-ce qui vient ensuite ?",
+  "ui.title.alg.lights": "Les projecteurs",
+  "q.lights": "L'orchestre continue ! Touche chaque case où l'on jouera {target}.",
+  "lt.lane": "Ce que l'orchestre a joué",
+  "lt.stage": "Les cases sombres",
+  "lt.target": "Allume",
+  "lt.spot": "Case",
+  "lt.lit": "allumée",
+  "lt.dark": "sombre",
+  "reason.wrong-start": "Tu as allumé les cases de l'autre son. Regarde le dernier son pour savoir à qui c'est le tour.",
+  "reason.missed-some": "Des cases sont encore sombres. Ce son revient encore et encore.",
+  "reason.extra-some": "Tu as allumé trop de cases. Les deux sons jouent chacun leur tour : celui-ci joue une case sur deux.",
+  "reason.off-turns": "Les deux sons jouent chacun leur tour. Celui-ci joue, attend, puis rejoue.",
+  "hint.1": "Dis les sons à voix haute. Un son, puis l'autre son.",
+  "hint.2": "Montre le dernier son. La première case sombre, c'est le tour de l'autre son.",
+  "hint.3": "Avance case par case. Chaque case a le son qui n'était pas juste avant.",
+  "description": "Regarde une suite de motifs et choisis ce qui vient ensuite."
+}

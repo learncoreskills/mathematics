@@ -1,0 +1,532 @@
+{
+ "jar-guess": {
+  "title": "Fuel Jar Guess",
+  "play": "A jar of fuel pellets flashes up, the child slides a marker to an 'about' amount (about 5, 10 or 20), then taps each pellet to count and see how close they were.",
+  "key": "guess rough amount, then count to check"
+ },
+ "preschool-estimate": {
+  "title": "Grab About Ten",
+  "play": "A heap of toy cars sits in a bay and the child scoops a handful they think is about ten into a lane, then counts the scoop to see if it was close.",
+  "key": "grab about ten, then count it"
+ },
+ "mirror-doubles": {
+  "title": "Twin Rockets",
+  "play": "One rocket has some dots on its wing and the child taps dots on its twin to match, then picks how many there are altogether.",
+  "key": "copy a set to mirror it, total both"
+ },
+ "preschool-doubles": {
+  "title": "Double Lanes",
+  "play": "Sum cards like 3 + 3 and 3 + 4 roll down the road and the child steers each into the 'double' or 'not double' lane, then taps the total of every double.",
+  "key": "sort sums into doubles, then state total"
+ },
+ "mirror-halves": {
+  "title": "Fold the Flag",
+  "play": "A flag shows an even number of stars and the child slides a fold line until both sides match, then says how many are on one side.",
+  "key": "slide fold line to split into equal halves"
+ },
+ "two-plates-halves": {
+  "title": "Fair Trucks",
+  "play": "A depot has 8 crates and three different pairs of loaded trucks, and the child taps the pair that carries equal loads, then says how many crates one truck holds as half of 8.",
+  "key": "pick which split of a set into two groups is equal"
+ },
+ "fact-flash-cards": {
+  "title": "Zoom Flash",
+  "play": "A card like '4 and 3' flashes and the child taps the answer on a keypad, and each answer speeds a little car further along with no penalty for being slow.",
+  "key": "answer a quick fact on a keypad"
+ },
+ "quick-twenty": {
+  "title": "Pit Stop Pairs",
+  "play": "A grid of number tiles sits in the pit lane with a target on a sign, and the child taps any two tiles that make it (or differ by it) to clear them.",
+  "key": "find two tiles matching a target total"
+ },
+ "count-on-dice-jump": {
+  "title": "Dice Jump",
+  "play": "Two dice roll and a hopper starts on the bigger number of a hidden track, and the child taps once per hop for the smaller number and then names where it lands.",
+  "key": "count on from the bigger number to total"
+ },
+ "syllabus-g1-add-subtract-within-20": {
+  "title": "Reverse Gear",
+  "play": "A car sits at a number on a 0 to 20 road and the child shifts into reverse and taps the count of steps back in their head, then names the spot it stops at.",
+  "key": "count back to answer a subtraction"
+ },
+ "make-ten-card-race": {
+  "title": "Ten Card Rally",
+  "play": "The child holds a card like 8 and picks from a fan the partner card that makes ten, then adds the leftover to cross the finish line.",
+  "key": "choose partner card that completes a ten"
+ },
+ "make-ten-frames": {
+  "title": "Tank Ten Frames",
+  "play": "Two ten frames sit side by side and the child drags counters from the second into the first until it is full, then reads off ten and the rest.",
+  "key": "move counters to fill a ten frame"
+ },
+ "double-mirror-dominoes": {
+  "title": "Mirror Dominoes",
+  "play": "A domino has one half showing and the child dials the other half so it mirrors the first, then says the double or the half it shows.",
+  "key": "complete a domino half to match"
+ },
+ "syllabus-g1-doubles-and-halves": {
+  "title": "Undo the Doubler",
+  "play": "A doubling machine shows only its output, like 14, and the child works out what number went in and flips the machine to halve and prove it.",
+  "key": "reverse a doubling to find the input"
+ },
+ "near-double-detective": {
+  "title": "Near Double Detective",
+  "play": "Detective notes explain sums like 6 + 7 as 'double 6 and one more' and the child taps the note whose total is wrong and fixes it.",
+  "key": "spot wrong total in near-double clue"
+ },
+ "syllabus-g1-doubles-and-near-doubles": {
+  "title": "Near Double Bays",
+  "play": "Cars carrying sums like 6 + 7 or 8 + 7 roll in and the child parks each in the bay of its nearest double, then tags it 'one more' or 'one less'.",
+  "key": "sort sums into nearest-double bays"
+ },
+ "subtract-through-ten": {
+  "title": "Climb the Gap",
+  "play": "A ladder starts at the small number, such as 9, and the child places a rung at 10 and then more rungs up to 15, and counts the rungs to find the gap.",
+  "key": "climb up from small number to find difference"
+ },
+ "think-add-to-subtract": {
+  "title": "Fact Family Garage",
+  "play": "A triangle card shows three numbers like 9, 6 and 15 and the child opens only the garage doors for the subtractions and additions that belong to it.",
+  "key": "pick facts from a fact family triangle"
+ },
+ "syllabus-g1-adds-subtracts-ten-mentally": {
+  "title": "Hundred Grid Cruise",
+  "play": "A token sits on a number in a hundred grid and the child steers it one row down or up for 10 more or 10 less, then names the new number.",
+  "key": "move a token one row on a grid"
+ },
+ "ten-lift-tower": {
+  "title": "Which Lift Moved?",
+  "play": "Two towers show the same building before and after the lift worked, and the child taps the lift card that explains the change, such as up one ten, down one ten or up two tens, and then reads the new number.",
+  "key": "tell which tens were added or removed between two towers"
+ },
+ "bridge-the-ten-hopscotch": {
+  "title": "Bridge the Ten Hopscotch",
+  "play": "A hopscotch path has a big square at the next ten and the child splits the number being added so the first hop lands exactly on that square, then hops the rest.",
+  "key": "split addend to land on next ten"
+ },
+ "syllabus-g2-add-subtract-one-digit-to-two-digit": {
+  "title": "Pit Crew Toolbox",
+  "play": "Sums and differences that cross a ten arrive one by one and the child picks the 'bridge up' or 'bridge down' tool from a toolbox and uses it to work out the answer.",
+  "key": "choose a bridging tool for each problem"
+ },
+ "back-over-ten-hop": {
+  "title": "Back Over Ten Hop",
+  "play": "A hopper stands on 52 and the child sets two sliders so the first hop back lands on the ten and the second uses up the rest of the 7.",
+  "key": "set two back-hops through a ten"
+ },
+ "syllabus-g2-uses-number-facts-to-10-to-know-multiples-of-10": {
+  "title": "Tens Twin Sort",
+  "play": "Fact cards like 40 + 60 and 30 + 70 drift in and the child drags each under the ones fact it is a twin of, such as 3 + 7 or 4 + 6.",
+  "key": "sort tens facts under their ones twin"
+ },
+ "tens-twin-facts": {
+  "title": "Tens Twin Swap",
+  "play": "A fact built from ones blocks, like 3 + 7, gets every block swapped for a ten-rod with a tap, and the child reads the new tens fact.",
+  "key": "swap ones for tens to read new fact"
+ },
+ "partition-and-jump": {
+  "title": "Split and Jump",
+  "play": "The child breaks the second number into tens and ones and drags them as a big hop and a small hop along a number line from the first number.",
+  "key": "split second number into tens and ones, hop"
+ },
+ "syllabus-g3-add-subtract-two-two-digit-mentally": {
+  "title": "Two Routes",
+  "play": "Two route maps for one sum, such as a split route and a 'jump too far, step back' route, appear and the child follows each in their head and picks the one that lands on the right answer.",
+  "key": "judge which of two mental routes works"
+ },
+ "plus-nine-shortcut": {
+  "title": "Plus Nine Shortcut",
+  "play": "To add 9 or 8 the child drags a full +10 jump and then a small step back, and sees the shortcut land on the same spot as a slow count.",
+  "key": "add near-ten by adding ten, stepping back"
+ },
+ "back-through-ten-frog": {
+  "title": "Repair the Frog Trail",
+  "play": "A frog's recorded trail of two back-hops, like 52 − 2 then − 4, has one wrong number and the child taps it and repairs the trail so the final landing is right.",
+  "key": "repair a wrong split in a back-bridge"
+ },
+ "tens-bonds-to-100": {
+  "title": "Fill to a Hundred",
+  "play": "A tank gauge shows a number of tens and the child drags ten-bars into the tank until it is full at 100, then says how many tens were needed.",
+  "key": "find the tens needed to reach 100"
+ },
+ "tens-jump-line": {
+  "title": "Tens Leap Landing",
+  "play": "A launcher is set to leap a number of tens along a line and the child taps where it will land before it flies, then watches to check.",
+  "key": "predict landing spot after tens jumps"
+ },
+ "derived-fact-match": {
+  "title": "Shrink the Fact",
+  "play": "A tens fact like 80 − 50 = 30 is shown on a big screen and the child shrinks it down by typing the basic ones fact it came from.",
+  "key": "find the basic fact behind a tens fact"
+ },
+ "mental-hundreds-hop": {
+  "title": "Card Hop to Target",
+  "play": "The child starts on a 3-digit number and picks jump cards like +300, +20 and +5 to hop to a target flag using as few cards as they can.",
+  "key": "choose jump cards to reach a target"
+ },
+ "mental-mix-challenge": {
+  "title": "Digit Dials",
+  "play": "A 3-digit combination lock shows a number and an instruction like +20, and the child turns the matching digit wheel the right amount to open it.",
+  "key": "turn the right digit wheel to add"
+ },
+ "which-digit-changes": {
+  "title": "Hundreds, Tens or Ones?",
+  "play": "Cards like 472 + 300, 472 + 20 and 472 + 5 are dragged into a hundreds, tens or ones bin by the digit that will change.",
+  "key": "sort additions by which digit changes"
+ },
+ "double-trouble-mirror": {
+  "title": "Double Trouble Mirror",
+  "play": "A number like 17 is made of tens rods and ones cubes, a mirror copies them, and the child pushes both sides together and reads the double.",
+  "key": "double tens and ones with block mirror"
+ },
+ "near-doubles-detective": {
+  "title": "Double Zone Parking",
+  "play": "A parking zone shows a range like 40 to 50 and the child picks a number on a dial whose double will park the car inside the zone.",
+  "key": "choose a number whose double fits a zone"
+ },
+ "syllabus-g2-doubles-halves-to-50": {
+  "title": "Double or Half?",
+  "play": "Arrows link number pairs like 17 to 34 and 86 to 43 and the child taps whether each arrow means 'double' or 'half', then fixes any pair that is wrong.",
+  "key": "tell whether a pair is double or half"
+ },
+ "half-it-hunt": {
+  "title": "Half It Hunt",
+  "play": "A clue says 'half of me is 43' and the child hunts along a number strip for the hidden number and taps it.",
+  "key": "find the number from its half"
+ },
+ "halving-machine": {
+  "title": "Halving Machine",
+  "play": "A number enters a machine with a tens chute and a ones chute and the child types half of each, then the machine joins them into the answer.",
+  "key": "halve tens and ones digits separately, join"
+ },
+ "midpoint-five-rule": {
+  "title": "The Halfway Flag",
+  "play": "Between two tens on a number line the child drags a flag to the halfway point, then drops numbers like 34 and 35 on the line to see which side they fall.",
+  "key": "mark the halfway point between two tens"
+ },
+ "round-or-not-sort": {
+  "title": "Tipping Point",
+  "play": "A hill stands between two tens such as 30 and 40, and the child slides a ball along it to the first number where the ball would roll up to 40 instead of back to 30.",
+  "key": "find the smallest number that rounds up to the next ten"
+ },
+ "about-how-many-receipt": {
+  "title": "About How Many Receipt",
+  "play": "A shop receipt lists exact amounts and the child rounds each line to a ten, then adds the rounded numbers to write an 'about' total.",
+  "key": "round each part to estimate a total"
+ },
+ "estimate-then-add": {
+  "title": "Estimate Then Add",
+  "play": "The child plants a flag on a number line for their estimate of a sum, then works out the exact answer and sees how near the flag was.",
+  "key": "place an estimate, then check exactly"
+ },
+ "syllabus-g2-estimates-sum-to-nearest-10": {
+  "title": "Lorry Load Check",
+  "play": "Two loads like 38 and 53 are to go on a lorry with a limit of 100 and the child estimates by rounding whether they will fit before the lorry sets off.",
+  "key": "estimate whether two amounts fit a limit"
+ },
+ "product-magnitude-check": {
+  "title": "Which Tank Holds More?",
+  "play": "Two fuel tanks show loads like 4 × 19 and 3 × 31, and the child rounds each in their head and taps the tank that holds more.",
+  "key": "compare two products by rounding factors"
+ },
+ "round-then-times": {
+  "title": "Round-Up Rockets",
+  "play": "Four rockets each carry 19 crates, and the child nudges each load up to a tidy 20 on a rounding dial so the stacked groups show the ballpark total.",
+  "key": "round a factor, then multiply the groups"
+ },
+ "syllabus-g3-estimates-by-rounding": {
+  "title": "Fix the Rounding",
+  "play": "An estimate sentence like 298 + 405 ≈ 200 + 400 has one badly rounded number, and the child taps it and dials it to a sensible round number.",
+  "key": "repair a badly rounded number in estimate"
+ },
+ "answer-detective": {
+  "title": "Digit Sleuth",
+  "play": "A solved sum has one wrong digit in its answer, and the child runs the reverse subtraction and taps the digit that breaks it.",
+  "key": "locate the wrong digit using inverse check"
+ },
+ "check-it-two-ways": {
+  "title": "Two-Lock Gate",
+  "play": "A gate has two locks, and the child opens it by filling in the rounded sum for one lock and the reverse subtraction for the other.",
+  "key": "complete rounding and inverse checks for one sum"
+ },
+ "syllabus-g2-checks-answers-with-inverse-and-estimating": {
+  "title": "Pick the Undo",
+  "play": "A subtraction like 72 − 38 = 34 is shown, and the child drags the addition that undoes it from a few look-alike cards.",
+  "key": "pick the inverse equation that checks a subtraction"
+ },
+ "syllabus-g3-recalls-table-facts-quickly": {
+  "title": "Catch the Answer",
+  "play": "A table fact like 7 × 8 appears while answer bubbles float up, and the child taps the right one before it drifts away.",
+  "key": "catch the matching product from floating answers"
+ },
+ "syllabus-g4-instant-table-fact-recall": {
+  "title": "Fact Relay",
+  "play": "A number runs through a times step and then a divide step, each answer becoming the next input, and the child types every result as fast as they can.",
+  "key": "chain table facts, each answer feeds the next"
+ },
+ "syllabus-g4-instant-table-fact-judgment": {
+  "title": "Truth Belt",
+  "play": "Fact cards like 6 × 8 = 48 ride a conveyor and the child swipes each one into the true bin or the false bin.",
+  "key": "sort equations into true and false"
+ },
+ "true-or-trap-facts": {
+  "title": "Next Door Facts",
+  "play": "A known fact such as 6 × 7 = 42 is lit up, and the child slides one more group of 6 on or off the array to reach the neighbouring fact and picks the correct product for 6 × 8 or 6 × 6.",
+  "key": "get a neighbouring table fact by adding or removing one group"
+ },
+ "syllabus-g3-bridges-through-10-and-100": {
+  "title": "Landmark Lanes",
+  "play": "Problems like 68 + 7 and 396 + 8 arrive, and the child sends each to the Ten lane or the Hundred lane depending on which landmark the jump crosses.",
+  "key": "sort problems by which landmark they cross"
+ },
+ "ten-bridge-hop": {
+  "title": "Start From the Finish",
+  "play": "A rocket landed on 75 after a hop of 7 that stopped at 70 on the way, and the child works back through the ten to find where it began.",
+  "key": "work backwards through a ten to find start"
+ },
+ "hundred-bridge-hop": {
+  "title": "Slide the Stop",
+  "play": "On a long number line the child slides a stop marker onto the nearest hundred, then hops the leftover to land on answers like 396 + 8 or 504 − 7.",
+  "key": "slide a stop to the hundred, hop the remainder"
+ },
+ "partition-or-compensate": {
+  "title": "Build the Route",
+  "play": "Jumbled step cards such as 47, + 30 and + 6 (or 62, − 30 and + 1) are dragged into order along a track to reach the answer.",
+  "key": "order step cards to build a mental route"
+ },
+ "tens-table-twist": {
+  "title": "Tens Rod Rows",
+  "play": "The child lays out rows of ten-rods, like 4 rows of 6 rods, and reads the total first in tens and then as a number.",
+  "key": "build rows of ten-rods, read the product"
+ },
+ "ballpark-bingo": {
+  "title": "Ballpark Bingo",
+  "play": "A problem like 298 + 405 is called out, and the child marks the bingo square that holds its rounded estimate.",
+  "key": "match a problem to its estimate"
+ },
+ "round-and-multiply-guess": {
+  "title": "Same Estimate",
+  "play": "The child is given an estimate like 300 and taps every product card, such as 49 × 6 or 52 × 6, that rounds to it.",
+  "key": "select products that round to a target"
+ },
+ "syllabus-g4-estimates-products-and-quotients": {
+  "title": "High or Low?",
+  "play": "After rounding 48 × 6 to 50 × 6, the child slides a marker to predict whether the exact answer is above or below the estimate, then checks it.",
+  "key": "predict if rounding made estimate high or low"
+ },
+ "syllabus-g4-calculates-tens-and-thousands-mentally": {
+  "title": "Missing Tens",
+  "play": "An equation like 30 × __ = 1,200 or 2,400 ÷ __ = 400 has a gap, and the child dials in the missing multiple of ten or hundred.",
+  "key": "find the missing multiple of ten"
+ },
+ "zero-count-sprint": {
+  "title": "Zero Stack",
+  "play": "The child sees the basic fact answer, like 12 for 30 × 40, and taps how many zeros to stack on the end before the timer runs out.",
+  "key": "choose how many zeros follow a basic fact"
+ },
+ "near-ten-jump": {
+  "title": "Round Note Change",
+  "play": "To add 99 or 298, the child hands over a round note and then works out the change to give back or the extra still owed.",
+  "key": "overpay a rounded amount, then correct it"
+ },
+ "syllabus-g4-rounding-compensation-mentally": {
+  "title": "Fix the Correction",
+  "play": "A compensation chain like 502 − 300 − 2 has the wrong correction step, and the child flips its sign or size to repair it.",
+  "key": "repair a wrong correction step after rounding"
+ },
+ "double-half-machine": {
+  "title": "Double-Half Machine",
+  "play": "The child presses halve on one factor and double on the other, again and again, until the sum becomes an easy one like 4 × 100.",
+  "key": "halve one factor, double the other repeatedly"
+ },
+ "round-then-multiply-bet": {
+  "title": "Bracket the Answer",
+  "play": "The child drags a low flag and a high flag around the product of 48 × 6 using rounded numbers, and a narrower bracket that still holds the exact answer wins more stars.",
+  "key": "bracket a product between two rounded bounds"
+ },
+ "compatible-numbers-match": {
+  "title": "Friendly Fit",
+  "play": "A division like 412 ÷ 8 appears, and the child picks the nearby number bubble, such as 400, that divides evenly by 8 to make the estimate.",
+  "key": "choose nearby dividend that divides evenly"
+ },
+ "mental-or-paper-sort": {
+  "title": "Trick Lanes",
+  "play": "Calculations like 346 + 99, 16 × 25 and 30 × 40 roll down the screen, and the child steers each into the lane of the quick trick that suits it.",
+  "key": "sort calculations by best mental strategy"
+ },
+ "strategy-picker": {
+  "title": "Trick Maker",
+  "play": "The child is handed a trick card, such as compensation, and builds a calculation from number tiles that the trick makes easy.",
+  "key": "build a calculation suited to a chosen strategy"
+ },
+ "fact-family-match": {
+  "title": "Fact Family Tiles",
+  "play": "Three tiles like 11, 12 and 132 sit beside a times fact, and the child arranges them into the matching division sentence.",
+  "key": "rearrange product-fact numbers into matching division"
+ },
+ "times-table-fact-sprint": {
+  "title": "Grid Zoom",
+  "play": "A product like 132 is called out, and the child taps the cell on a 12 × 12 grid where the row and column multiply to it before time runs out.",
+  "key": "tap the grid cell making a given product"
+ },
+ "split-and-multiply-race": {
+  "title": "Slice the Rectangle",
+  "play": "A rectangle for 48 × 6 is cut by a slider into a 40 part and an 8 part, and the child finds each area and adds them.",
+  "key": "split a rectangle, multiply parts, add"
+ },
+ "syllabus-g5-multiplies-two-digit-by-one-digit-mentally": {
+  "title": "Whole From the Parts",
+  "play": "Two partial products such as 240 and 48 are shown, and the child picks which multiplication they came from out of a few candidates.",
+  "key": "find the original product from partial products"
+ },
+ "tens-and-hundreds-blitz": {
+  "title": "Place Value Blitz",
+  "play": "The child drops the digit tiles of a basic fact like 7 × 3 and the right number of zero tiles into a place-value chart to build 21,000.",
+  "key": "place digits and zero placeholders in a value chart"
+ },
+ "zeros-sidestep": {
+  "title": "Zero Shuffle",
+  "play": "The child slides zeros from one factor over to the other, as in 70 × 300 and 700 × 30, and taps every pair that gives the same product.",
+  "key": "shift zeros between factors to find equal products"
+ },
+ "decimal-pairs-to-one": {
+  "title": "Under, Exactly, Over",
+  "play": "Decimal pairs like 0.6 + 0.7 appear, and the child sorts each into the bay for less than one, exactly one, or more than one.",
+  "key": "sort decimal pairs by total against one"
+ },
+ "syllabus-g5-calculates-simple-decimals-mentally": {
+  "title": "Jug Pour",
+  "play": "The child pours four scoops of 2.5 litres into a measuring jug and reads the level to see the total.",
+  "key": "combine repeated decimal amounts on a scale"
+ },
+ "known-fact-derive-puzzle": {
+  "title": "Link the Facts",
+  "play": "A known fact like 4 × 3 = 12 is shown, and the child drags the right link tile to connect it to 4 × 0.3 and reads the new answer.",
+  "key": "choose the operation linking a known fact to a new one"
+ },
+ "unit-fraction-first": {
+  "title": "Stack the Shares",
+  "play": "One share is given, such as ⅛ of 24 = 3, and the child stacks that many copies to make ⅜ and reads the total.",
+  "key": "stack copies of one share to make a fraction"
+ },
+ "percent-from-ten-percent-builder": {
+  "title": "Ten Percent Stacks",
+  "play": "The child stacks 10% blocks and half-blocks of an amount like 360 to build a target percentage and reads the total.",
+  "key": "build a percentage by combining 10% blocks"
+ },
+ "syllabus-g5-finds-common-percentages-mentally": {
+  "title": "Percent Slide",
+  "play": "The child slides the decimal point of 360 one or two places to the left to read off 10% and 1%.",
+  "key": "shift digits to find 10% and 1%"
+ },
+ "halve-the-halve": {
+  "title": "Two Tanks",
+  "play": "Water in a tank of 80 is poured half into a second tank and then half of that into a third, and the child reads the amount in the last tank.",
+  "key": "halve twice to find a quarter"
+ },
+ "quarter-and-three-quarters-shop": {
+  "title": "Sale Shelf",
+  "play": "A price tag like 80 carries a quarter-off sticker, and the child takes the quarter away and types the three-quarters price to pay.",
+  "key": "find a quarter, subtract for three quarters"
+ },
+ "round-then-calc-estimator": {
+  "title": "Dial the Factors",
+  "play": "The child turns a rounding dial on each factor of 4.8 × 52 to a friendly number and reads the estimated product on a gauge.",
+  "key": "dial each factor to a friendly round number"
+ },
+ "syllabus-g5-estimates-before-calculating": {
+  "title": "Size Order",
+  "play": "Several calculations like 4.8 × 52 and 0.9 × 31 are lined up, and the child puts them in order of estimated size without working them out.",
+  "key": "order calculations by estimated size"
+ },
+ "answer-in-the-right-ballpark": {
+  "title": "Right Size Door",
+  "play": "Three doors each hide a possible answer to 4.8 × 52, and the child opens the one whose size makes sense.",
+  "key": "choose the answer with a sensible size"
+ },
+ "ten-times-too-big-spotter": {
+  "title": "Move the Point",
+  "play": "A wrong answer such as 2,496 is shown for 4.8 × 52, and the child slides its decimal point to the place that fixes it.",
+  "key": "slide decimal point to repair an answer ten off"
+ },
+ "square-memory-pairs": {
+  "title": "Square Pairs",
+  "play": "The child flips cards to find matching pairs of a number's power, like 13² or 4³, and its value.",
+  "key": "flip cards to match a power with its value"
+ },
+ "square-sprint": {
+  "title": "Square Side Sprint",
+  "play": "A square with area 144 appears on the grid, and the child quickly picks its side length before the next one arrives.",
+  "key": "find side length from a square's area"
+ },
+ "chessboard-grains": {
+  "title": "Grain Piles",
+  "play": "Piles of grain like 256 sit at the edge of a chessboard, and the child drags each pile to the numbered square it belongs on as the grains double square by square.",
+  "key": "match a doubled pile to its square number"
+ },
+ "doubling-ladder": {
+  "title": "Anchor Ladder",
+  "play": "One rung shows 2⁸ = 256, and the child climbs up by doubling or down by halving, rung by rung, to reach a target power.",
+  "key": "step up or down from an anchor power"
+ },
+ "fermi-quest": {
+  "title": "Fermi Quest",
+  "play": "Pick a big question, then choose which everyday facts to round to one digit and type your own estimate before a size scale shows how close you were.",
+  "key": "invent own rough estimate, then compare scale"
+ },
+ "ballpark-bouncer": {
+  "title": "Ballpark Bouncer",
+  "play": "Each calculation card arrives with a claimed answer, and you wave it through or bounce it out by judging its size against a rounded check.",
+  "key": "accept or reject answer by rounding"
+ },
+ "estimate-before-you-press": {
+  "title": "Estimate Before You Press",
+  "play": "Slide a marker on a number line to where the answer should land, then press the calculator button to see if the real answer falls in your zone.",
+  "key": "estimate position on line, then check"
+ },
+ "three-way-check": {
+  "title": "Three Way Check",
+  "play": "Three solver robots show their answers to one problem, and you tap the robot whose answer disagrees with the other two after checking one by a second method.",
+  "key": "identify the wrong answer among three methods"
+ },
+ "undo-to-verify": {
+  "title": "Undo to Verify",
+  "play": "Run a finished calculation backwards on a reverse conveyor by choosing each inverse operation, and see if you end up at the starting number.",
+  "key": "choose inverse operations to undo a result"
+ },
+ "bridge-down-number-line": {
+  "title": "Crack the Crate of Ten",
+  "play": "The child sees 52 as crates of ten and loose animals, drags out loose ones to take away, then taps a full crate to open it and takes out the rest before reading how many are left.",
+  "key": "remove ones, then break a ten, read remainder"
+ },
+ "bridge-the-ten-hops": {
+  "title": "Top Up the Crate",
+  "play": "The child sees full crates and one part-packed crate, drags animals from the incoming group to top the part-packed crate up to ten, puts the rest in a new crate, and reads the total.",
+  "key": "top up a partial ten, then count leftovers"
+ },
+ "minus-nine-minus-eight": {
+  "title": "Row-Break Rambler",
+  "play": "A hundred-board shows a token at 52; the child walks it left, pausing exactly on the start of its row, then carries on across the row break onto the row above to land on the answer.",
+  "key": "walk back to row start, then onward"
+ },
+ "fact-grows-tens": {
+  "title": "Fact and Its Giant Twin",
+  "play": "The child gets a jumble of small and tens-sized number tiles and arranges them into two matching equations, a small fact and its grown-up tens twin.",
+  "key": "arrange tiles into a fact and its tens twin"
+ },
+ "round-to-ten-hop": {
+  "title": "Sweep or Top Up",
+  "play": "The child sees a number as ten-rods and loose cubes, then either sweeps the cubes away or adds cubes to complete the next rod, whichever takes fewer, and reads the rounded number.",
+  "key": "sweep or top up blocks to nearest ten"
+ },
+ "syllabus-g4-uses-doubling-and-halving-to-simplify": {
+  "title": "Slice and Restack",
+  "play": "A product is shown as a grid rectangle; the child slices it in half and restacks the piece to reshape it into easier sides, aiming for a round side length, then reads the area.",
+  "key": "cut and restack rectangle to easier sides"
+ },
+ "fermi-chain-builder": {
+  "title": "Zoomia Fact Chain",
+  "play": "Given a big question, the child picks only the useful fact tiles from a pile that includes distractors, rounds each to one significant figure, and links them by multiplying into a rough answer.",
+  "key": "select needed facts, round to 1 s.f., multiply"
+ }
+}

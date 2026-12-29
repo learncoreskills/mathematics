@@ -1,0 +1,14 @@
+{
+  "id": "baseline-concrete-addition-subtraction",
+  "version": "1.0.0",
+  "interfaceVersion": 1,
+  "format": "numeric",
+  "competencyIds": [
+    "math.addition.baseline-concrete"
+  ],
+  "tiers": [
+    "P",
+    1
+  ],
+  "icon": "🍎"
+}

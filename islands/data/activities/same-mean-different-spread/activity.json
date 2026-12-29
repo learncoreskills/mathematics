@@ -1,0 +1,15 @@
+{
+  "id": "same-mean-different-spread",
+  "version": "2.0.0",
+  "interfaceVersion": 1,
+  "format": "choice",
+  "grade": "G6",
+  "competencyIds": [
+    "math.data-graphs.calculates-mean"
+  ],
+  "tiers": [
+    1,
+    2
+  ],
+  "icon": "📊"
+}

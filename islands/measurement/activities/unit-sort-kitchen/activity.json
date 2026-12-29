@@ -1,0 +1,15 @@
+{
+  "id": "unit-sort-kitchen",
+  "version": "2.0.0",
+  "interfaceVersion": 1,
+  "format": "choice",
+  "grade": "G2",
+  "competencyIds": [
+    "math.measurement.metric-units-relationships"
+  ],
+  "tiers": [
+    1,
+    2
+  ],
+  "icon": "🥣"
+}

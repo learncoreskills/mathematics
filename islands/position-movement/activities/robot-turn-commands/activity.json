@@ -1,0 +1,15 @@
+{
+  "id": "robot-turn-commands",
+  "version": "2.0.0",
+  "interfaceVersion": 1,
+  "format": "choice",
+  "grade": "G3",
+  "competencyIds": [
+    "math.geometry.relates-turns-to-right-angles"
+  ],
+  "tiers": [
+    1,
+    2
+  ],
+  "icon": "🤖"
+}

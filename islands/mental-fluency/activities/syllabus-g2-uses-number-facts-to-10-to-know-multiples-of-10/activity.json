@@ -1,0 +1,15 @@
+{
+  "id": "syllabus-g2-uses-number-facts-to-10-to-know-multiples-of-10",
+  "version": "2.0.0",
+  "interfaceVersion": 1,
+  "format": "choice",
+  "grade": "G1",
+  "competencyIds": [
+    "math.mental-mathematics.uses-number-facts-to-10-to-know-multiples-of-10"
+  ],
+  "tiers": [
+    1,
+    2
+  ],
+  "icon": "🪄"
+}

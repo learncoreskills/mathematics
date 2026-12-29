@@ -1,0 +1,1004 @@
+{
+  "G5-NS-1": {
+    "title": "Lire et écrire les nombres jusqu'aux milliards",
+    "description": "Lit et écrit un nombre en lettres et en chiffres avec les bons groupes (8 431 000 se lit huit millions quatre cent trente et un mille).",
+    "ideas": {
+      "place-value-billion-reader": "glisse les chiffres dans un tableau des milliers, millions et milliards et écoute le nombre lu à voix haute"
+    }
+  },
+  "G5-NS-2": {
+    "title": "Sentir la taille d'un milliard",
+    "description": "Explique qu'un milliard, c'est mille millions, en le construisant avec des piles de milliers et de millions.",
+    "ideas": {
+      "billion-scale-explorer": "construis un milliard avec des piles de milliers et de millions",
+      "how-long-is-a-billion-seconds": "compare un million et un milliard de secondes sur une frise de calendrier"
+    }
+  },
+  "G5-NS-3": {
+    "title": "Comparer et ranger de grands nombres",
+    "description": "Range 4 205 000, 4 250 000 et 420 500 en regardant le plus haut rang qui diffère.",
+    "ideas": {
+      "big-number-duel": "deux grands nombres apparaissent, touche le plus grand le plus vite possible",
+      "population-ranking-board": "range des villes et des pays selon leur population"
+    }
+  },
+  "G5-NS-4": {
+    "title": "Arrondir de grands nombres dans une histoire",
+    "description": "Arrondit un nombre au rang qui convient à l'histoire (8 431 000 habitants, c'est environ 8 millions).",
+    "ideas": {
+      "round-the-headline": "réécris des titres de journaux avec des nombres arrondis",
+      "about-how-many-sign": "choisis l'arrondi qui convient à un panneau ou à une affiche"
+    }
+  },
+  "G5-NS-5": {
+    "title": "Nombres négatifs : ordre et valeur absolue",
+    "description": "Range −7, 2, −3 et 0 et dit que −4 est à 4 de zéro (valeur absolue).",
+    "ideas": {
+      "temperature-ladder-order": "fais glisser des cartes de température le long d'un thermomètre pour les ranger",
+      "distance-from-zero-walk": "fais marcher un personnage et lis sa distance à 0"
+    }
+  },
+  "G5-NS-6": {
+    "title": "Additionner et soustraire des entiers relatifs",
+    "description": "Calcule −3 + 5 et 2 − 6 en sautant sur une droite graduée.",
+    "ideas": {
+      "integer-lift-game": "monte et descends un ascenseur dans une tour avec des cartes positives et négatives ; arrête-toi à l'étage visé",
+      "hop-the-line-integers": "fais sauter une grenouille sur une droite graduée pour résoudre des sommes d'entiers relatifs écrites",
+      "temperature-gap-across-zero": "trouve combien de degrés séparent −4 °C et 7 °C sur un thermomètre"
+    }
+  },
+  "G5-NS-7": {
+    "title": "Une seule droite pour tous les nombres",
+    "description": "Place 0,7, ¾, −1,5 et 3 ensemble sur une même droite, aux bons endroits.",
+    "ideas": {
+      "one-line-zoom": "zoome sur une droite graduée, avant et arrière, pour placer des nombres de types différents",
+      "which-number-is-hiding": "retrouve le nombre mystère grâce à un indice sur une droite graduée",
+      "number-line-sort-race": "trie un paquet mélangé de fractions, de décimaux et d'entiers"
+    }
+  },
+  "G5-PV-1": {
+    "title": "Multiplier et diviser par 10, 100, 1000",
+    "description": "Décale les chiffres pour calculer 4,7 × 100 = 470 et 3 500 ÷ 1 000 = 3,5, et explique le décalage.",
+    "ideas": {
+      "powers-of-ten-slider": "fais glisser la virgule sur un grand affichage quand le nombre change d'échelle",
+      "digit-shift-machine": "entre un nombre dans des machines ×10 / ÷100 et prédis le résultat"
+    }
+  },
+  "G5-PV-2": {
+    "title": "Multiplier et diviser par 0,1 et 0,01",
+    "description": "Voit que ÷ 0,1 revient à × 10 et × 0,01 à ÷ 100 (6 × 0,1 = 0,6).",
+    "ideas": {
+      "scale-down-slider": "réduis et agrandis un nombre avec les facteurs 0,1 et 0,01",
+      "bigger-or-smaller-sorter": "trie des opérations selon qu'elles rendent un nombre plus grand ou plus petit"
+    }
+  },
+  "G5-PV-3": {
+    "title": "Lire et écrire les puissances de 10",
+    "description": "Écrit 1 000 = 10³ et lit 10⁵ comme 100 000.",
+    "ideas": {
+      "ten-power-match": "associe des nombres, des mots et des cartes 10ⁿ",
+      "exponent-tower-tens": "empile des zéros pour construire une puissance de dix"
+    }
+  },
+  "G5-PV-4": {
+    "title": "Arrondir un décimal à une position donnée",
+    "description": "Arrondit 3,476 au dixième (3,5) et au centième (3,48).",
+    "ideas": {
+      "nearest-hundredth-hopper": "fais sauter un nombre vers la plus proche de deux graduations voisines"
+    }
+  },
+  "G5-PV-5": {
+    "title": "Choisir un arrondi adapté à la situation",
+    "description": "Choisit jusqu'où arrondir une longueur, une foule ou une recette, et explique pourquoi.",
+    "ideas": {
+      "round-to-fit-the-job": "choisis jusqu'où arrondir pour une recette, une carte et une population, et défends ton choix",
+      "how-precise-is-enough": "repère quand trop ou trop peu de décimales rendent une réponse absurde"
+    }
+  },
+  "G5-PV-6": {
+    "title": "Valeur des chiffres d'un décimal jusqu'aux millièmes",
+    "description": "Dit ce que vaut chaque chiffre de 3,472 et écrit 3,47 = 3 + 4/10 + 7/100.",
+    "ideas": {
+      "decimal-place-value-chart": "dépose des chiffres dans un tableau unités/dixièmes/centièmes/millièmes et lis la valeur de chacun",
+      "expanded-form-builder": "construis un décimal avec ses morceaux et écris-le en écriture développée",
+      "thousandths-magnifier": "une loupe zoome dans un tableau de numération, des dixièmes aux millièmes, puis on écrit le nombre décimal en écriture développée (exploration)"
+    }
+  },
+  "G5-PV-7": {
+    "title": "Ordonner et placer des décimaux (millièmes)",
+    "description": "Range 0,305, 0,35 et 0,3 et les place sur une droite graduée zoomée au millième.",
+    "ideas": {
+      "decimal-zoom-line": "zoome sur une droite graduée pour placer des décimaux à 3 chiffres après la virgule",
+      "decimal-order-duel": "range des décimaux qui commencent par les mêmes chiffres"
+    }
+  },
+  "G5-OP-1": {
+    "title": "Multiplier des grands nombres par écrit",
+    "description": "Calcule 3 482 × 26 avec la multiplication posée et vérifie avec une estimation.",
+    "ideas": {
+      "partial-products-grid": "remplis une grille de produits partiels et additionne-les"
+    }
+  },
+  "G5-OP-2": {
+    "title": "Multiplier et diviser un décimal par un entier",
+    "description": "Calcule 3,45 × 6 et 7,2 ÷ 4 avec une méthode écrite.",
+    "ideas": {
+      "money-times-whole-machine": "achète plusieurs exemplaires d'un article à prix décimal et calcule le total"
+    }
+  },
+  "G5-OP-3": {
+    "title": "Décimal × décimal",
+    "description": "Utilise le changement d'échelle pour voir que 0,3 × 0,4 = 0,12 (3 × 4 = 12, puis ÷ 100).",
+    "ideas": {
+      "decimal-scaling-machine": "une machine montre les décalages ×10 / ÷10 qui gardent le produit d'un décimal égal",
+      "area-of-a-decimal-rectangle": "colorie une grille de 100 pour voir 0,3 × 0,4 comme une aire"
+    }
+  },
+  "G5-OP-4": {
+    "title": "Division posée par un nombre à 2 chiffres",
+    "description": "Calcule 925 ÷ 25 avec une méthode écrite.",
+    "ideas": {
+      "long-division-error-hunt": "trouve quelle étape d'une division posée est fausse"
+    }
+  },
+  "G5-OP-5": {
+    "title": "Exprimer le reste selon l'histoire",
+    "description": "Donne 50 ÷ 8 sous la forme 6 reste 2, 6 ¼ ou 6,25, selon ce que demande l'histoire.",
+    "ideas": {
+      "remainder-in-the-story": "choisis entier, fraction ou décimal pour répondre à une histoire",
+      "share-the-leftover": "que deviennent les restes dans une scène de partage équitable"
+    }
+  },
+  "G5-OP-6": {
+    "title": "Décimal ÷ décimal (découverte)",
+    "description": "Multiplie les deux nombres par 10 pour que 1,2 ÷ 0,3 devienne 12 ÷ 3 = 4.",
+    "ideas": {
+      "equal-quotient-pairs": "associe des divisions qui ont le même résultat (1,2 ÷ 0,3 et 12 ÷ 3)",
+      "how-many-quarters-fit": "compte combien de verres de 0,25 l remplissent une carafe de 3 l"
+    }
+  },
+  "G5-OP-7": {
+    "title": "Priorités des opérations",
+    "description": "Calcule 2 + 3 × 4 = 14 et 18 − 6 ÷ 3 = 16.",
+    "ideas": {
+      "order-of-operations-error-hunt": "trouve l'étape faite dans le mauvais ordre"
+    }
+  },
+  "G5-OP-8": {
+    "title": "Parenthèses et exposants dans les expressions",
+    "description": "Calcule 2 + 3² × 4 et (2 + 3)² × 4 et voit que les parenthèses changent le résultat ; écrit une expression avec parenthèses pour une histoire (3 × (4 + 5)).",
+    "ideas": {
+      "expression-tower-puzzle": "place des parenthèses et des opérations pour atteindre un but, puis explique l'ordre",
+      "power-first-spotter": "touche la partie de l'expression à calculer en premier"
+    }
+  },
+  "G5-OP-9": {
+    "title": "Choisir une méthode",
+    "description": "Choisit entre calcul mental, posé ou calculatrice pour 4 000 − 1 998 et 6 284 ÷ 17, et vérifie avec une estimation.",
+    "ideas": {
+      "method-matchmaker": "envoie chaque calcul vers l'outil qui lui convient le mieux"
+    }
+  },
+  "G5-OP-10": {
+    "title": "Addition et soustraction posées (entiers et décimaux)",
+    "description": "Calcule 12,5 + 3,482 et 20 − 7,35 en colonnes, en alignant les virgules.",
+    "ideas": {
+      "line-up-the-point-columns": "glisse les nombres en colonnes avec la virgule alignée, puis additionne ou soustrais",
+      "column-slip-hunt": "trouve la virgule mal alignée ou la retenue oubliée dans une opération posée"
+    }
+  },
+  "G5-FL-1": {
+    "title": "Calcul mental : 2 chiffres × 1 chiffre",
+    "description": "Calcule 48 × 6 en décomposant : 40 × 6 + 8 × 6.",
+    "ideas": {
+      "split-and-multiply-race": "bats la montre avec des produits en décomposant le nombre"
+    }
+  },
+  "G5-FL-2": {
+    "title": "Multiples de 10 et de 100 de tête",
+    "description": "Calcule 70 × 300 = 21 000 à partir de 7 × 3.",
+    "ideas": {
+      "zeros-sidestep": "mets les zéros de côté, multiplie, puis remets-les",
+      "tens-and-hundreds-blitz": "produits de multiples de 10 et de 100 en rafale"
+    }
+  },
+  "G5-FL-3": {
+    "title": "Décimaux simples de tête",
+    "description": "Calcule 0,6 + 0,7 = 1,3 et 2,5 × 4 = 10 de tête.",
+    "ideas": {
+      "decimal-pairs-to-one": "trouve les paires de décimaux qui font 1 et 10"
+    }
+  },
+  "G5-FL-4": {
+    "title": "Déduire de nouveaux faits à partir de faits connus",
+    "description": "Trouve 4 × 0,3 = 1,2 à partir de 4 × 3 = 12 et les ⅜ de 24 à partir de ⅛ de 24.",
+    "ideas": {
+      "known-fact-derive-puzzle": "à partir d'un fait résolu, déduis le plus de faits liés possible",
+      "unit-fraction-first": "trouve les ⅜ d'une quantité à partir de ⅛"
+    }
+  },
+  "G5-FL-5": {
+    "title": "Pourcentages usuels d'une quantité",
+    "description": "Trouve 50 %, 10 % et 1 % de 360 de tête (180, 36, 3,6).",
+    "ideas": {
+      "percent-from-ten-percent-builder": "construis n'importe quel multiple de 10 % à partir du morceau de 10 %"
+    }
+  },
+  "G5-FL-6": {
+    "title": "25 % et 75 % en coupant en deux et en quatre",
+    "description": "Trouve 25 % de 80 comme la moitié de la moitié, et 75 % comme 3 quarts.",
+    "ideas": {
+      "quarter-and-three-quarters-shop": "des pancartes de magasin demandent 25 % ou 75 % d'un prix",
+      "halve-the-halve": "coupe en deux deux fois pour obtenir 25 %, puis construis 75 %"
+    }
+  },
+  "G5-FL-7": {
+    "title": "Estimer avant de calculer",
+    "description": "Arrondit 4,8 × 52 en 5 × 50 et s'attend à environ 250 avant de calculer.",
+    "ideas": {
+      "round-then-calc-estimator": "choisis les nombres arrondis qui donnent une estimation rapide et proche"
+    }
+  },
+  "G5-FL-8": {
+    "title": "Repérer les réponses fausses d'un facteur dix",
+    "description": "Sait que 4,8 × 52 ne peut pas faire 24,96 ni 2 496, en vérifiant l'ordre de grandeur.",
+    "ideas": {
+      "ten-times-too-big-spotter": "touche les réponses impossibles dans un flot, d'après leur ordre de grandeur",
+      "answer-in-the-right-ballpark": "glisse un repère vers la zone plausible avant de calculer"
+    }
+  },
+  "G5-NT-1": {
+    "title": "Diviseurs communs",
+    "description": "Liste les diviseurs de 12 et de 18 et repère les diviseurs communs (1, 2, 3, 6).",
+    "ideas": {
+      "factor-pair-rectangles": "trouve tous les rectangles qui pavent un nombre de carrés"
+    }
+  },
+  "G5-NT-2": {
+    "title": "Nombres premiers inférieurs à 100",
+    "description": "Liste les nombres premiers inférieurs à 100 et teste si un nombre est premier (91 est-il premier ? 7 × 13, non).",
+    "ideas": {
+      "prime-sieve-race": "barre les multiples sur une grille de 100 contre la montre pour révéler les nombres premiers",
+      "prime-or-composite-sorter": "trie des cartes de nombres et donne un diviseur pour chaque nombre non premier"
+    }
+  },
+  "G5-NT-3": {
+    "title": "Décomposition en facteurs premiers (découverte)",
+    "description": "Construit un arbre de facteurs pour 60 = 2 × 2 × 3 × 5.",
+    "ideas": {
+      "factor-tree-builder": "fais glisser pour découper un nombre en branches jusqu'à n'avoir que des nombres premiers",
+      "prime-factor-fingerprint": "associe chaque nombre à son empreinte de facteurs premiers"
+    }
+  },
+  "G5-NT-4": {
+    "title": "PGCD et nombres premiers entre eux",
+    "description": "Trouve le PGCD de 12 et de 18 (6) et repère que 8 et 15 sont premiers entre eux.",
+    "ideas": {
+      "tile-the-floor-hcf": "trouve le plus grand carreau carré qui pave un sol de 12 × 18",
+      "coprime-matchmaker": "associe des nombres qui n'ont aucun diviseur commun autre que 1"
+    }
+  },
+  "G5-NT-5": {
+    "title": "Multiples communs et PPCM",
+    "description": "Trouve que deux bus partis ensemble se retrouvent après 12 minutes (PPCM de 4 et 6).",
+    "ideas": {
+      "hcf-lcm-word-puzzles": "des problèmes en histoires (deux bus partent ensemble, quand se retrouvent-ils ?) avant toute procédure",
+      "lcm-lights-flash": "deux lumières clignotent à des rythmes différents ; prédis le prochain clignotement commun"
+    }
+  },
+  "G5-NT-6": {
+    "title": "Critères de divisibilité par 2, 3, 4, 5, 6, 9, 10",
+    "description": "Dit sans diviser que 1 236 est divisible par 3 et par 4, mais pas par 9.",
+    "ideas": {
+      "divisible-or-not-sorter": "dépose les nombres dans les bonnes cases de critères"
+    }
+  },
+  "G5-NT-7": {
+    "title": "Divisibilité par 8 et par 11 (découverte)",
+    "description": "Explore pourquoi 1 232 est divisible par 8 (trois derniers chiffres) et 121 par 11 (somme alternée).",
+    "ideas": {
+      "explore-divisible-by-8-and-11": "un labo de découverte guidée pour les deux nouveaux critères",
+      "divisibility-detective": "utilise des indices pour nommer un nombre mystère"
+    }
+  },
+  "G5-NT-8": {
+    "title": "Carrés et cubes",
+    "description": "Connaît les carrés jusqu'à 12² et les cubes jusqu'à 5³ et lit les notations ² et ³.",
+    "ideas": {
+      "square-cube-staircase": "construis des carrés et des cubes avec des blocs et lis les nombres",
+      "square-and-cube-flashmatch": "associe une carte de puissance à sa valeur"
+    }
+  },
+  "G5-NT-9": {
+    "title": "Suites de nombres triangulaires, carrés et cubes",
+    "description": "Voit que 1, 3, 6, 10 augmentent de 2, 3, 4 et que deux nombres triangulaires voisins s'additionnent en un carré.",
+    "ideas": {
+      "triangular-number-stairs": "empile des points en triangles et lis la régularité",
+      "handshake-triangle-numbers": "compte les poignées de main dans un groupe et repère les nombres triangulaires"
+    }
+  },
+  "G5-FR-1": {
+    "title": "Trouver un dénominateur commun",
+    "description": "Écrit ⅔ et ¾ sous la forme 8/12 et 9/12.",
+    "ideas": {
+      "common-denominator-matcher": "associe deux fractions à des morceaux de même taille",
+      "fraction-wall-find-the-match": "trouve des barres équivalentes sur un mur de fractions"
+    }
+  },
+  "G5-FR-2": {
+    "title": "Additionner et soustraire des fractions inégales",
+    "description": "Calcule ⅔ + ¾ = 1 5/12 et ⅚ − ¼ = 7/12.",
+    "ideas": {
+      "fraction-sum-race": "enchaîne des sommes de fractions différentes ; les réponses simplifiées rapportent un bonus"
+    }
+  },
+  "G5-FR-3": {
+    "title": "Additionner et soustraire des nombres mixtes",
+    "description": "Calcule 3 ½ − 1 ¾ = 1 ¾ en regroupant.",
+    "ideas": {
+      "mixed-number-error-hunt": "trouve l'erreur dans une somme de nombres mixtes déjà résolue",
+      "recipe-mixed-totals": "additionne ou compare des quantités comme 2 ¼ tasses + 1 ⅔ tasse"
+    }
+  },
+  "G5-FR-4": {
+    "title": "Comparer et ranger des fractions supérieures à 1",
+    "description": "Range 7/4, 1 ½, 5/3 et 2 ⅙.",
+    "ideas": {
+      "fraction-number-line-sorter": "dépose des fractions et des nombres mixtes sur une droite graduée"
+    }
+  },
+  "G5-FR-5": {
+    "title": "La fraction comme division",
+    "description": "Lit ¾ comme 3 ÷ 4 et écrit 5 ÷ 2 sous la forme 2 ½.",
+    "ideas": {
+      "share-pizzas-fairly": "partage 3 pizzas entre 4 amis et nomme la part de chacun"
+    }
+  },
+  "G5-FR-6": {
+    "title": "Une fraction multipliée par un entier",
+    "description": "Calcule ⅗ × 20 = 12 et 4 × ⅔ = 2 ⅔.",
+    "ideas": {
+      "fraction-of-a-crowd": "trouve des fractions de groupes de personnes ou d'objets",
+      "times-whole-bar": "des barres montrent l'addition répétée d'une fraction"
+    }
+  },
+  "G5-FR-7": {
+    "title": "Fraction × fraction avec un modèle d'aire",
+    "description": "Colorie les ⅔ de ¾ sur une grille pour voir que ⅔ × ¾ = ½ et sait que le résultat est plus petit que chaque fraction.",
+    "ideas": {
+      "area-model-fraction-grid": "plie et colorie un rectangle pour construire le produit",
+      "smaller-or-bigger-product-sorter": "prédis si un produit rétrécit ou grandit"
+    }
+  },
+  "G5-FR-8": {
+    "title": "Fraction unitaire ÷ entier, entier ÷ fraction unitaire",
+    "description": "Calcule ⅓ ÷ 2 = ⅙ et 4 ÷ ⅓ = 12.",
+    "ideas": {
+      "share-a-slice-fairly": "partage une part entre des amis et nomme le morceau obtenu"
+    }
+  },
+  "G5-FR-9": {
+    "title": "Fraction ÷ fraction (découverte)",
+    "description": "Voit que ¾ ÷ ¼ = 3 et 4 ÷ ⅔ = 6 en comptant combien y tiennent.",
+    "ideas": {
+      "fraction-strip-division": "découpe des bandes pour voir combien de ⅔ tiennent dans 4",
+      "how-many-fit-tracks": "des pistes de longueurs différentes ; compte combien de morceaux y tiennent"
+    }
+  },
+  "G5-FR-10": {
+    "title": "Retrouver le tout à partir d'une partie",
+    "description": "Calcule que si les ⅗ d'un nombre valent 30, ce nombre est 50.",
+    "ideas": {
+      "find-the-whole-bar-puzzle": "une partie coloriée d'une barre est donnée ; reconstruis la barre entière",
+      "part-to-whole-restorer": "retrouve la quantité totale à partir d'un indice en fraction"
+    }
+  },
+  "G5-FR-11": {
+    "title": "Simplifier des fractions",
+    "description": "Simplifie 12/18 en ⅔ en divisant le haut et le bas par le diviseur commun 6.",
+    "ideas": {
+      "simplify-with-common-factors": "trouve un diviseur commun et divise les deux termes jusqu'à la fraction irréductible",
+      "lowest-terms-fraction-wall": "vérifie une fraction simplifiée avec un mur de fractions"
+    }
+  },
+  "G5-RP-1": {
+    "title": "Passer des fractions aux décimaux et aux pourcentages",
+    "description": "Convertit ⅛ = 0,125 = 12,5 % en divisant, lit un pourcentage comme « sur 100 » sur un carré de 100 (37 % = 37/100 = 0,37) et passe d'une forme à l'autre pour les valeurs courantes.",
+    "ideas": {
+      "fraction-to-decimal-machine": "divise le haut par le bas et regarde le décimal apparaître",
+      "fdp-card-match": "associe des cartes fraction, décimal et pourcentage, en commençant par colorier un carré de 100 pour chaque pourcentage"
+    }
+  },
+  "G5-RP-2": {
+    "title": "Ranger fractions, décimaux et pourcentages mélangés",
+    "description": "Range ⅗, 0,58 et 61 % du plus petit au plus grand.",
+    "ideas": {
+      "fdp-ranking-ladder": "grimpe à une échelle en rangeant des formes mélangées",
+      "closest-to-half-sorter": "trie des formes mélangées selon leur proximité avec ½"
+    }
+  },
+  "G5-RP-3": {
+    "title": "Pourcentage d'une quantité",
+    "description": "Trouve 15 % de 80 = 12 comme 10 % + 5 %.",
+    "ideas": {
+      "percent-by-building-blocks": "construis n'importe quel pourcentage avec des blocs de 10 %, 5 % et 1 %"
+    }
+  },
+  "G5-RP-4": {
+    "title": "Augmentation et réduction en pourcentage",
+    "description": "Calcule une remise de 25 % sur 40 € (30 €) et une hausse de 10 % sur 60 (66).",
+    "ideas": {
+      "sale-sign-puzzle": "associe des pancartes de magasin (25 % de remise, 10 % de plus) au nouveau prix"
+    }
+  },
+  "G5-RP-5": {
+    "title": "Quel pourcentage une quantité est d'une autre",
+    "description": "Dit que 12 sur 48, c'est 25 %.",
+    "ideas": {
+      "what-percent-spinner": "fais tourner la roue pour une partie et un tout, puis réponds : quel pourcentage ?",
+      "test-score-percent-cards": "transforme des notes comme 18 sur 24 en pourcentage"
+    }
+  },
+  "G5-RP-6": {
+    "title": "Retrouver le tout à partir d'un pourcentage",
+    "description": "Calcule que 45 est 30 % de 150.",
+    "ideas": {
+      "percent-detective": "des cartes indices donnent une partie et un pourcentage ; déduis le tout",
+      "reverse-the-sale": "à partir du prix soldé et de la remise, retrouve le prix d'origine"
+    }
+  },
+  "G5-RP-7": {
+    "title": "Notation des rapports et simplification",
+    "description": "Écrit 6 rouges pour 4 bleus sous la forme 6:4 = 3:2 et écrit a:b:c pour trois parties.",
+    "ideas": {
+      "ratio-tower-match": "associe des tours de blocs à des cartes a:b et a:b:c",
+      "ratio-simplify-race": "simplifie des rapports en divisant les deux termes par le même nombre"
+    }
+  },
+  "G5-RP-8": {
+    "title": "Partager une quantité selon un rapport",
+    "description": "Partage 20 selon le rapport 3:1 (15 et 5).",
+    "ideas": {
+      "share-the-prize-ratio": "partage un prix selon un rapport et vérifie que les parts redonnent le total"
+    }
+  },
+  "G5-RP-9": {
+    "title": "Proportionnalité : valeur unitaire et changement d'échelle",
+    "description": "Résout « 3 coûtent 12, combien coûtent 7 ? » (28).",
+    "ideas": {
+      "recipe-ratio-mixer": "agrandis et réduis une recette ou un mélange de peinture en gardant le même goût ou la même couleur"
+    }
+  },
+  "G5-RP-10": {
+    "title": "Taux unitaires et vitesse",
+    "description": "Trouve que 150 km en 3 h, c'est 50 km/h et s'en sert pour prédire une distance.",
+    "ideas": {
+      "speed-and-rate-race": "règle les vitesses de voitures jouets, prédis qui gagne, puis lance la course",
+      "unit-rate-grocery": "trouve le prix d'un seul article et sers-t'en pour n'importe quelle quantité"
+    }
+  },
+  "G5-RP-11": {
+    "title": "Convertir des unités par proportionnalité",
+    "description": "Convertit 72 km/h en 20 m/s et 250 cm en km.",
+    "ideas": {
+      "unit-conversion-ratio-puzzle": "convertis avec des chaînes de rapports",
+      "conversion-chain-builder": "enchaîne les facteurs de conversion dans le bon ordre"
+    }
+  },
+  "G5-ALG-1": {
+    "title": "Écrire des expressions avec une lettre",
+    "description": "Écrit n + 5 pour « 5 de plus qu'un nombre » et 3 × n pour « 3 fois un nombre ».",
+    "ideas": {
+      "expression-story-match": "associe des phrases à des expressions"
+    }
+  },
+  "G5-ALG-2": {
+    "title": "Remplacer dans une formule",
+    "description": "Utilise P = 2 × (l + w) avec l = 7 et w = 4 (22).",
+    "ideas": {
+      "formula-machine": "entre des valeurs dans une formule et lis le résultat"
+    }
+  },
+  "G5-ALG-3": {
+    "title": "Équations à une étape et vérification",
+    "description": "Résout n + 7 = 15 et 4 × n = 36 et vérifie en remplaçant.",
+    "ideas": {
+      "balance-scale-equation-puzzle": "garde une balance en équilibre en faisant la même chose des deux côtés"
+    }
+  },
+  "G5-ALG-4": {
+    "title": "Équations simples à deux étapes",
+    "description": "Résout 2n + 3 = 13 en défaisant les étapes (n = 5).",
+    "ideas": {
+      "two-step-mystery-number": "des indices de nombre mystère en deux étapes",
+      "undo-the-steps-machine": "fais fonctionner une machine à l'envers pour trouver l'entrée"
+    }
+  },
+  "G5-ALG-5": {
+    "title": "Paires qui vérifient une équation",
+    "description": "Trouve les paires avec a + b = 10 et a > b (9 et 1, 8 et 2, ...).",
+    "ideas": {
+      "sum-ten-pairs-grid": "remplis une grille avec toutes les paires qui respectent la règle"
+    }
+  },
+  "G5-ALG-6": {
+    "title": "Énoncer la règle d'une suite selon le rang",
+    "description": "Dit « 4 × rang + 1 » pour 5, 9, 13, 17.",
+    "ideas": {
+      "matchstick-pattern-rule": "construis les figures suivantes en allumettes et trouve la règle"
+    }
+  },
+  "G5-ALG-7": {
+    "title": "Utiliser une règle pour prédire un terme lointain",
+    "description": "Utilise la règle pour trouver le 50e terme (201).",
+    "ideas": {
+      "term-fifty-predictor": "prédis la 50e figure, puis teste avec la règle",
+      "rule-to-term-machine": "entre un rang, lis le terme"
+    }
+  },
+  "G5-ALG-8": {
+    "title": "Deux suites issues de deux règles",
+    "description": "Construit deux suites (ajouter 2 depuis 0, ajouter 4 depuis 0) et associe les termes : (2, 4), (4, 8).",
+    "ideas": {
+      "twin-pattern-table": "remplis un tableau à partir de deux règles et lis en travers"
+    }
+  },
+  "G5-ALG-9": {
+    "title": "Relations entre deux suites associées",
+    "description": "Voit que chaque terme d'une suite vaut le double de son partenaire et le dit.",
+    "ideas": {
+      "plot-the-twin-patterns": "place les paires ordonnées et regarde les points s'aligner",
+      "pair-relationship-spotter": "nomme le lien entre deux suites"
+    }
+  },
+  "G5-MEA-1": {
+    "title": "Convertir des unités métriques avec des décimaux",
+    "description": "Convertit 2,35 km = 2 350 m et 450 ml = 0,45 l.",
+    "ideas": {
+      "decimal-unit-converter": "fais glisser la virgule pour convertir"
+    }
+  },
+  "G5-MEA-2": {
+    "title": "Choisir des unités et convertir en deux étapes",
+    "description": "Choisit km, m ou cm selon la tâche et convertit des mm en m en passant par les cm.",
+    "ideas": {
+      "unit-ladder-climb": "grimpe l'échelle des unités en multipliant ou en divisant à chaque échelon",
+      "which-unit-matchmaker": "choisis l'unité qui convient à chaque objet réel"
+    }
+  },
+  "G5-MEA-3": {
+    "title": "Équivalents approximatifs anglo-saxons (facultatif)",
+    "description": "Sait qu'un pouce vaut environ 2,5 cm, un pied environ 30 cm, un mile environ 1,6 km, une livre environ 450 g et une pinte environ 570 ml.",
+    "ideas": {
+      "pound-or-kilo-guess": "devine laquelle de deux masses est la plus lourde",
+      "foot-mile-pint-guess": "choisis la longueur ou la quantité métrique la plus proche d'un pied, d'un mile ou d'une pinte"
+    }
+  },
+  "G5-MEA-4": {
+    "title": "Repères personnels",
+    "description": "Utilise sa main, son pas et sa taille pour estimer une pièce (environ 6 pas), une porte ou une étagère.",
+    "ideas": {
+      "pace-it-out-estimator": "estime en pas, puis mesure et compare"
+    }
+  },
+  "G5-MEA-5": {
+    "title": "Aire d'un parallélogramme",
+    "description": "Trouve l'aire d'un parallélogramme comme base × hauteur (6 × 4 = 24).",
+    "ideas": {
+      "shear-the-rectangle": "déplace un morceau pour transformer un parallélogramme en rectangle",
+      "base-and-height-hunt": "choisis la bonne base et la hauteur perpendiculaire"
+    }
+  },
+  "G5-MEA-6": {
+    "title": "Aire d'un triangle",
+    "description": "Trouve l'aire d'un triangle comme la moitié d'un rectangle base × hauteur.",
+    "ideas": {
+      "half-a-rectangle-triangle": "copie et fais tourner un triangle pour former un rectangle"
+    }
+  },
+  "G5-MEA-7": {
+    "title": "Aire et périmètre de figures composées de rectangles",
+    "description": "Trouve l'aire et le périmètre d'une figure en L en la découpant en rectangles.",
+    "ideas": {
+      "l-shape-garden-planner": "dessine un jardin et calcule le coût de la clôture et du gazon",
+      "same-area-different-perimeter": "redessine une figure pour garder la même aire mais changer le périmètre"
+    }
+  },
+  "G5-MEA-8": {
+    "title": "Volume des pavés droits et des assemblages",
+    "description": "Calcule V = L × l × h en cm³ et en m³ (4 × 3 × 2 = 24 cm³), y compris pour deux blocs collés.",
+    "ideas": {
+      "stack-the-unit-cubes": "remplis une boîte de cubes unités et compte les couches",
+      "compound-box-builder": "découpe une boîte composée en deux pavés droits et additionne"
+    }
+  },
+  "G5-MEA-9": {
+    "title": "Volume et contenance : ml et cm³",
+    "description": "Sait que 1 ml = 1 cm³ et 1 l = 1 000 cm³ (un cube de 10 cm contient 1 l).",
+    "ideas": {
+      "fill-the-tank-capacity": "trouve combien de litres tiennent dans un réservoir à partir de ses dimensions"
+    }
+  },
+  "G5-TIM-1": {
+    "title": "Convertir des unités de temps",
+    "description": "Convertit 3 semaines en jours et 2 jours en heures.",
+    "ideas": {
+      "time-unit-ladder": "monte et descends l'échelle des secondes aux siècles"
+    }
+  },
+  "G5-TIM-2": {
+    "title": "Durées décimales et mixtes",
+    "description": "Convertit 2,5 h = 150 min et 135 min = 2 h 15 min.",
+    "ideas": {
+      "decimal-hours-converter": "passe des heures décimales aux heures et minutes en glissant",
+      "minutes-to-hours-and-minutes": "transforme des minutes en h et min dans une histoire"
+    }
+  },
+  "G5-TIM-3": {
+    "title": "Lire des horaires et trouver des durées",
+    "description": "Trouve qu'un bus de 8 h 45 qui arrive à 10 h 20 met 1 h 35 min.",
+    "ideas": {
+      "timetable-detective": "lis un horaire pour répondre : qui, quand, combien de temps",
+      "journey-duration-calculator": "saute d'arrêt en arrêt dans un horaire et additionne les durées"
+    }
+  },
+  "G5-TIM-4": {
+    "title": "Trajets en plusieurs étapes à travers minuit",
+    "description": "Prévoit un voyage avec deux trajets, une attente et une arrivée après minuit.",
+    "ideas": {
+      "overnight-train-planner": "prévois un voyage de nuit en suivant le changement de date"
+    }
+  },
+  "G5-TIM-5": {
+    "title": "L'heure dans un autre fuseau (découverte)",
+    "description": "Dit que quand il est 10 h à Paris, il est 9 h à Londres.",
+    "ideas": {
+      "world-clock-sun-map": "observe le jour et la nuit sur une carte avec des horloges"
+    }
+  },
+  "G5-TIM-6": {
+    "title": "Planifier entre fuseaux horaires (découverte)",
+    "description": "Choisit une heure d'appel raisonnable dans deux villes.",
+    "ideas": {
+      "schedule-the-call": "trouve un créneau qui convient à deux villes",
+      "time-difference-ruler": "fais glisser deux bandes d'horloges pour lire le décalage"
+    }
+  },
+  "G5-MON-1": {
+    "title": "Comparer des offres selon le prix à l'unité",
+    "description": "Trouve que 2 pour 3 € (1,50 € l'un) est plus avantageux qu'à 1,75 € l'un.",
+    "ideas": {
+      "best-buy-shelf": "choisis le meilleur rapport qualité-prix parmi des articles en rayon",
+      "per-100g-label-race": "compare les prix au kilo ou aux 100 g sur des étiquettes"
+    }
+  },
+  "G5-MON-2": {
+    "title": "Prix après une remise en pourcentage",
+    "description": "Calcule une remise de 20 % sur 15 € (12 €).",
+    "ideas": {
+      "sale-price-calculator-shop": "calcule le prix d'articles après la remise indiquée sur la pancarte",
+      "discount-ladder": "grimpe une échelle de remises de 10 %, 20 %, 25 %"
+    }
+  },
+  "G5-MON-3": {
+    "title": "Rester dans un budget",
+    "description": "Choisit des articles dont le total fait au plus 20 € après une remise.",
+    "ideas": {
+      "twenty-euro-basket": "remplis un panier sans dépasser le budget"
+    }
+  },
+  "G5-MON-4": {
+    "title": "Vérifier un ticket de caisse",
+    "description": "Trouve la ligne fausse d'un ticket de caisse (mauvaise remise, mauvais prix unitaire).",
+    "ideas": {
+      "receipt-error-hunt": "trouve la ligne fausse sur un ticket de caisse",
+      "change-check-till": "vérifie la monnaie rendue"
+    }
+  },
+  "G5-GEO-1": {
+    "title": "Hiérarchie des figures",
+    "description": "Dit que tout carré est un rectangle et que tout rectangle est un parallélogramme.",
+    "ideas": {
+      "shape-family-tree-builder": "place les figures sur un arbre généalogique"
+    }
+  },
+  "G5-GEO-2": {
+    "title": "Propriétés qui définissent les quadrilatères",
+    "description": "Distingue un cerf-volant, un losange et un trapèze par les côtés, les parallèles et les diagonales.",
+    "ideas": {
+      "mystery-shape-twenty-questions": "devine la figure avec des questions oui/non sur ses propriétés",
+      "diagonal-detective": "reconnais une figure grâce à ses diagonales"
+    }
+  },
+  "G5-GEO-3": {
+    "title": "Les parties d'un cercle",
+    "description": "Nomme le centre, le rayon, le diamètre et la circonférence.",
+    "ideas": {
+      "circle-label-and-measure": "nomme les parties d'un cercle et mesure chacune"
+    }
+  },
+  "G5-GEO-4": {
+    "title": "Lien entre rayon et diamètre",
+    "description": "Sait que d = 2r, donc un cercle de rayon 4 cm a un diamètre de 8 cm.",
+    "ideas": {
+      "radius-diameter-flipper": "passe du rayon au diamètre et inversement",
+      "circle-in-a-box-measure": "mesure la largeur d'un cercle dans une boîte pour trouver le rayon"
+    }
+  },
+  "G5-GEO-5": {
+    "title": "Angles d'un triangle",
+    "description": "Trouve l'angle manquant d'un triangle qui a 50° et 60° (70°).",
+    "ideas": {
+      "missing-angle-triangle-puzzle": "trouve l'angle manquant dans une série de triangles"
+    }
+  },
+  "G5-GEO-6": {
+    "title": "Angles d'un quadrilatère",
+    "description": "Trouve l'angle manquant d'un quadrilatère qui a 90°, 80° et 100° (90°).",
+    "ideas": {
+      "quad-angle-tear-and-fit": "déchire les coins et assemble-les autour d'un point"
+    }
+  },
+  "G5-GEO-7": {
+    "title": "Angles opposés par le sommet",
+    "description": "Sait que lorsque deux droites se croisent, les angles opposés sont égaux (un angle de 65° fait face à un autre de 65°).",
+    "ideas": {
+      "crossing-lines-angle-pairs": "fais glisser une droite qui coupe l'autre et regarde les angles opposés rester égaux",
+      "find-the-crossed-angle": "trouve l'angle inconnu à un croisement"
+    }
+  },
+  "G5-GEO-8": {
+    "title": "Construire une figure à partir de consignes",
+    "description": "Trace un triangle de côtés 5 cm, 6 cm et 7 cm avec une règle, un rapporteur et un compas.",
+    "ideas": {
+      "protractor-triangle-builder": "construis un triangle à partir d'un côté et de deux angles",
+      "compass-circle-pattern": "dessine un motif avec des cercles tracés au compas"
+    }
+  },
+  "G5-GEO-9": {
+    "title": "Patrons de solides",
+    "description": "Dit quels patrons se plient en cube, en pavé droit, en prisme ou en pyramide.",
+    "ideas": {
+      "net-fold-tester": "plie un patron à l'écran pour voir s'il se ferme",
+      "draw-the-net": "dessine un patron de cube, de pavé droit ou de prisme et plie-le pour vérifier"
+    }
+  },
+  "G5-GEO-10": {
+    "title": "Vues de dessus, de face et de côté",
+    "description": "Associe un solide à ses vues de dessus, de face et de côté.",
+    "ideas": {
+      "top-front-side-match": "associe une maquette à ses trois vues",
+      "build-from-views": "construis le solide à partir de ses trois vues"
+    }
+  },
+  "G5-POS-1": {
+    "title": "Coordonnées du premier quadrant dans la vie réelle",
+    "description": "Lit et place une position comme (4, 7) sur le plan d'un parc.",
+    "ideas": {
+      "treasure-map-coordinates": "pars à la chasse au trésor avec des indices en coordonnées"
+    }
+  },
+  "G5-POS-2": {
+    "title": "Placer des points dans les quatre quadrants",
+    "description": "Place (−3, 2) et (4, −5) et lit les coordonnées d'un point.",
+    "ideas": {
+      "four-quadrant-battleship": "trouve des bateaux cachés grâce aux coordonnées"
+    }
+  },
+  "G5-POS-3": {
+    "title": "Compléter des figures avec des coordonnées",
+    "description": "Trouve le sommet manquant d'un rectangle (par exemple (1, 1), (4, 1), (4, 3) donne (1, 3)) et le symétrique d'un point.",
+    "ideas": {
+      "complete-the-rectangle": "trouve le quatrième coin",
+      "mirror-point-hunt": "trouve le symétrique d'un point grâce aux coordonnées"
+    }
+  },
+  "G5-POS-4": {
+    "title": "Lire l'échelle d'une carte",
+    "description": "Utilise 1 cm : 100 m pour lire que 4,5 cm représentent 450 m.",
+    "ideas": {
+      "map-distance-measurer": "mesure une distance sur une carte et convertis-la"
+    }
+  },
+  "G5-POS-5": {
+    "title": "Utiliser l'échelle sur des plans",
+    "description": "Dessine ou lit un plan à une échelle donnée (une pièce de 4 m à 1 cm : 1 m fait 4 cm).",
+    "ideas": {
+      "scale-a-room-plan": "dessine une pièce à l'échelle",
+      "scale-ratio-match": "associe des échelles et des distances réelles"
+    }
+  },
+  "G5-POS-6": {
+    "title": "Translater une figure",
+    "description": "Glisse une figure de 3 vers la droite et 2 vers le haut et écrit le déplacement en coordonnées.",
+    "ideas": {
+      "slide-to-target-grid": "glisse des figures sur une cible",
+      "describe-the-move-coordinates": "écris le déplacement qui a mené à la position"
+    }
+  },
+  "G5-POS-7": {
+    "title": "Faire la symétrie d'une figure",
+    "description": "Fait la symétrie d'une figure par rapport à l'axe des y et à une droite donnée et écrit les nouvelles coordonnées.",
+    "ideas": {
+      "mirror-line-grid-reflector": "fais la symétrie de figures par rapport à des droites sur une grille",
+      "reflect-in-axes-coordinates": "fais la symétrie de points par rapport aux axes et lis les nouvelles coordonnées"
+    }
+  },
+  "G5-POS-8": {
+    "title": "Rotation de 90° ou 180° (découverte)",
+    "description": "Tourne une figure d'un quart de tour (90°) ou d'un demi-tour (180°) autour d'un point et décrit le résultat.",
+    "ideas": {
+      "turn-it-90-explorer": "fais tourner de 90° ou de 180° et compare avec la figure de départ"
+    }
+  },
+  "G5-DAT-1": {
+    "title": "Mode et étendue",
+    "description": "Trouve le mode 5 et l'étendue 7 dans 2, 5, 5, 9, 3.",
+    "ideas": {
+      "data-set-mode-range-cards": "trie des cartes de données pour trouver le mode et l'étendue"
+    }
+  },
+  "G5-DAT-2": {
+    "title": "Moyenne",
+    "description": "Partage pour égaliser les données et calcule la moyenne (3, 5, 7 donnent 5).",
+    "ideas": {
+      "level-the-towers-mean": "égalise des tours de blocs pour voir la moyenne"
+    }
+  },
+  "G5-DAT-3": {
+    "title": "Quand la moyenne trompe",
+    "description": "Repère qu'une valeur extrême tire la moyenne (1, 2, 2, 3, 40).",
+    "ideas": {
+      "outlier-mean-trap": "ajoute une valeur extrême et regarde la moyenne bouger",
+      "which-average-best": "choisis le résumé le plus juste pour une série"
+    }
+  },
+  "G5-DAT-4": {
+    "title": "Médiane",
+    "description": "Trouve la médiane de 4, 9, 2, 7, 5 en rangeant (5).",
+    "ideas": {
+      "median-line-up-queue": "range des personnes par taille et trouve celle du milieu"
+    }
+  },
+  "G5-DAT-5": {
+    "title": "Lire un diagramme circulaire",
+    "description": "Lit qu'un secteur d'un quart représente 25 % et ¼ du total.",
+    "ideas": {
+      "pie-slice-percent-match": "associe des parts à des fractions et à des pourcentages"
+    }
+  },
+  "G5-DAT-6": {
+    "title": "Tracer un diagramme circulaire (découverte)",
+    "description": "Transforme 50 %, 30 %, 20 % en diagramme circulaire.",
+    "ideas": {
+      "build-a-pie-from-percentages": "fais glisser les séparations pour construire un diagramme circulaire",
+      "pie-from-fractions-strip": "plie une bande pour en faire un diagramme circulaire"
+    }
+  },
+  "G5-DAT-7": {
+    "title": "Graphiques en courbes à deux séries",
+    "description": "Lit deux courbes sur un même graphique et estime une valeur entre deux points.",
+    "ideas": {
+      "estimate-between-points": "lis la valeur entre deux points marqués"
+    }
+  },
+  "G5-DAT-8": {
+    "title": "Choisir le bon graphique",
+    "description": "Choisit un diagramme en barres, un graphique en courbes ou un diagramme circulaire selon les données.",
+    "ideas": {
+      "best-graph-chooser": "associe chaque question au meilleur graphique",
+      "same-data-three-graphs": "compare un même jeu de données dans trois graphiques"
+    }
+  },
+  "G5-DAT-9": {
+    "title": "Repérer un graphique trompeur",
+    "description": "Remarque un axe tronqué, une échelle absente ou un échantillon biaisé.",
+    "ideas": {
+      "truncated-axis-lens": "rétablis un axe coupé ou une période choisie à dessein et vois ce qui change",
+      "biased-sample-survey-spotter": "décide si l'échantillon d'une enquête est équitable"
+    }
+  },
+  "G5-PRB-1": {
+    "title": "Langage du hasard et échelle de 0 à 1",
+    "description": "Place « peu probable » près de 0,2 et « certain » à 1 sur une échelle.",
+    "ideas": {
+      "probability-line-sorter": "trie des événements sur une droite de 0 à 1"
+    }
+  },
+  "G5-PRB-2": {
+    "title": "Probabilités simples sous forme de fractions",
+    "description": "Écrit la chance d'obtenir un 5 avec un dé comme 1/6 et celle de tirer une bille rouge parmi 3 rouges sur 10 comme 3/10.",
+    "ideas": {
+      "spinner-fraction-maker": "nomme la chance de chaque couleur d'une roue",
+      "bag-of-marbles-fraction": "nomme la chance à partir du contenu d'un sac"
+    }
+  },
+  "G5-PRB-3": {
+    "title": "Équitable ou non",
+    "description": "Dit qu'une roue aux secteurs inégaux est injuste et en conçoit une équitable.",
+    "ideas": {
+      "fair-spinner-designer": "conçois une roue où chaque couleur a la même chance",
+      "fair-or-unfair-sorter": "trie des jeux en équitables et injustes"
+    }
+  },
+  "G5-PRB-4": {
+    "title": "Expériences et prédictions",
+    "description": "Prédit 25 piles sur 50 lancers, fait l'expérience et compare.",
+    "ideas": {
+      "predict-then-roll-lab": "prédis la fréquence de chaque somme avec deux dés, lance 100 fois, compare"
+    }
+  },
+  "G5-PRB-5": {
+    "title": "Plus d'essais, plus près de la prédiction",
+    "description": "Voit que 1 000 lancers se rapprochent mieux de la prédiction que 10 lancers.",
+    "ideas": {
+      "trials-slider-lab": "augmente le nombre d'essais et regarde les barres se stabiliser",
+      "fair-or-rigged-detective": "décide d'après les résultats si un dé est équilibré ou truqué"
+    }
+  },
+  "G5-PSR-1": {
+    "title": "Stratégies : remonter à l'envers et essayer-vérifier-ajuster",
+    "description": "Résout « je pense à un nombre, je le double, j'ajoute 3, j'obtiens 17 » en remontant à l'envers.",
+    "ideas": {
+      "work-backwards-puzzles": "défais une chaîne d'étapes pour retrouver le départ"
+    }
+  },
+  "G5-PSR-2": {
+    "title": "Stratégies : simplifier et chercher une régularité",
+    "description": "Essaie un cas plus petit pour trouver une régularité avant le grand cas.",
+    "ideas": {
+      "try-a-simpler-case": "résous une version plus petite pour voir la règle",
+      "look-for-a-pattern-puzzles": "trouve la régularité, puis utilise-la"
+    }
+  },
+  "G5-PSR-3": {
+    "title": "Informations manquantes et en trop",
+    "description": "Dit quelle information manque ou est inutile dans une histoire.",
+    "ideas": {
+      "what-do-we-need-to-know": "surligne ce qui est utile, inutile ou manquant"
+    }
+  },
+  "G5-PSR-4": {
+    "title": "Trouver sa propre erreur",
+    "description": "Trouve l'étape fausse dans une réponse déjà rédigée.",
+    "ideas": {
+      "spot-the-slip-worked-solution": "touche l'étape où une solution rédigée se trompe"
+    }
+  },
+  "G5-PSR-5": {
+    "title": "Toujours, parfois, jamais et contre-exemples",
+    "description": "Réfute « multiplier agrandit toujours » avec ½ × 6.",
+    "ideas": {
+      "always-sometimes-never-cards": "trie des affirmations et justifie chacune"
+    }
+  },
+  "G5-PSR-6": {
+    "title": "Problèmes à étapes avec fractions, décimaux et pourcentages",
+    "description": "Résout une histoire en 3 étapes, comme une sortie au magasin, et justifie chaque étape.",
+    "ideas": {
+      "shop-trip-puzzles": "prévois une sortie avec plusieurs fractions et remises"
+    }
+  },
+  "G5-PSR-7": {
+    "title": "Modèles en barres",
+    "description": "Dessine un modèle en barres pour « les ⅗ des bonbons sont rouges, 12 sont bleus ».",
+    "ideas": {
+      "draw-the-bar-first": "dessine un modèle en barres avant de calculer"
+    }
+  },
+  "G5-PSR-8": {
+    "title": "La réponse est-elle raisonnable ?",
+    "description": "Écarte une réponse grâce à une estimation ou au contexte.",
+    "ideas": {
+      "sense-check-stamp": "tamponne chaque réponse « sensée » ou « pas sensée »"
+    }
+  },
+  "G5-PSR-9": {
+    "title": "Bien utiliser la calculatrice",
+    "description": "Entre un calcul correctement, le vérifie avec une estimation et sait quand ne pas l'utiliser.",
+    "ideas": {
+      "calculator-keystroke-detective": "trouve la touche qui a donné un mauvais résultat",
+      "when-not-to-use-calculator": "choisis les cas où le calcul mental bat la calculatrice"
+    }
+  }
+}

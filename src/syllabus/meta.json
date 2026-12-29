@@ -1,0 +1,208 @@
+{
+  "levels": {
+    "K": {
+      "intro": {
+        "en": "Ages 4–6: playing with numbers up to 10, shapes, sizes and patterns through hands-on games.",
+        "fr": "Ages 4–6 : jouer avec les nombres jusqu'à 10, les formes, les tailles et les suites à travers des jeux concrets."
+      }
+    },
+    "G1": {
+      "intro": {
+        "en": "Ages 6–7: counting and adding within 20, reading the clock and recognising everyday shapes.",
+        "fr": "Ages 6–7 : compter et additionner jusqu'à 20, lire l'heure et reconnaître les formes du quotidien."
+      }
+    },
+    "G2": {
+      "intro": {
+        "en": "Ages 7–8: working with numbers to 100 and 1,000, subtraction, coins and simple measuring.",
+        "fr": "Ages 7–8 : travailler avec les nombres jusqu'à 100 et 1 000, la soustraction, les pièces de monnaie et des mesures simples."
+      }
+    },
+    "G3": {
+      "intro": {
+        "en": "Ages 8–9: multiplication and division, first fractions, and measuring length, mass and time.",
+        "fr": "Ages 8–9 : multiplication et division, premières fractions, et mesures de longueur, de masse et de temps."
+      }
+    },
+    "G4": {
+      "intro": {
+        "en": "Ages 9–10: larger numbers, fractions and decimals, area and perimeter, and angles.",
+        "fr": "Ages 9–10 : grands nombres, fractions et nombres décimaux, aire et périmètre, et angles."
+      }
+    },
+    "G5": {
+      "intro": {
+        "en": "Ages 10–11: fractions, decimals and percentages, ratios, and multi-step problems.",
+        "fr": "Ages 10–11 : fractions, nombres décimaux et pourcentages, rapports et problèmes à plusieurs étapes."
+      }
+    },
+    "G6": {
+      "intro": {
+        "en": "Ages 11–12: an optional bridge level toward middle school, which does not gate progress.",
+        "fr": "Ages 11–12 : un niveau passerelle facultatif vers le collège, qui ne bloque pas la progression."
+      }
+    }
+  },
+  "topics": {
+    "NS": {
+      "name": {
+        "en": "Number sense",
+        "fr": "Sens du nombre"
+      },
+      "description": {
+        "en": "Understanding what numbers mean, how to compare them and where they sit on the number line.",
+        "fr": "Comprendre ce que les nombres signifient, les comparer et les placer sur la droite numérique."
+      }
+    },
+    "PV": {
+      "name": {
+        "en": "Place value",
+        "fr": "Valeur de position"
+      },
+      "description": {
+        "en": "Knowing how the position of a digit gives it its value, from ones up to large numbers.",
+        "fr": "Savoir que la position d'un chiffre détermine sa valeur, des unités jusqu'aux grands nombres."
+      }
+    },
+    "OP": {
+      "name": {
+        "en": "Operations",
+        "fr": "Opérations"
+      },
+      "description": {
+        "en": "Adding, subtracting, multiplying and dividing, and knowing which to use.",
+        "fr": "Additionner, soustraire, multiplier et diviser, et savoir laquelle utiliser."
+      }
+    },
+    "FL": {
+      "name": {
+        "en": "Mental fluency",
+        "fr": "Calcul mental"
+      },
+      "description": {
+        "en": "Recalling number facts and calculating quickly in your head.",
+        "fr": "Se rappeler les faits numériques et calculer rapidement de tête."
+      }
+    },
+    "NT": {
+      "name": {
+        "en": "Number theory",
+        "fr": "Théorie des nombres"
+      },
+      "description": {
+        "en": "Exploring properties of whole numbers such as multiples, factors, primes and divisibility.",
+        "fr": "Explorer les propriétés des nombres entiers : multiples, facteurs, nombres premiers et divisibilité."
+      }
+    },
+    "FR": {
+      "name": {
+        "en": "Fractions",
+        "fr": "Fractions"
+      },
+      "description": {
+        "en": "Understanding parts of a whole, comparing fractions and calculating with them.",
+        "fr": "Comprendre les parties d'un tout, comparer des fractions et calculer avec elles."
+      }
+    },
+    "RP": {
+      "name": {
+        "en": "Decimals, percent and ratio",
+        "fr": "Nombres décimaux, pourcentages et rapports"
+      },
+      "description": {
+        "en": "Linking decimals, percentages and ratios as different ways to describe parts and comparisons.",
+        "fr": "Relier nombres décimaux, pourcentages et rapports comme manières de décrire des parties et des comparaisons."
+      }
+    },
+    "ALG": {
+      "name": {
+        "en": "Patterns and algebra",
+        "fr": "Suites et algèbre"
+      },
+      "description": {
+        "en": "Spotting and extending patterns, then using symbols and equations for unknown values.",
+        "fr": "Repérer et prolonger des suites, puis utiliser des symboles et des équations pour des valeurs inconnues."
+      }
+    },
+    "MEA": {
+      "name": {
+        "en": "Measurement",
+        "fr": "Mesure"
+      },
+      "description": {
+        "en": "Measuring length, mass, capacity and area with the right units and tools.",
+        "fr": "Mesurer la longueur, la masse, la capacité et l'aire avec les bons outils et les bonnes unités."
+      }
+    },
+    "TIM": {
+      "name": {
+        "en": "Time",
+        "fr": "Temps"
+      },
+      "description": {
+        "en": "Reading clocks and calendars and working out durations.",
+        "fr": "Lire l'horloge et le calendrier et calculer des durées."
+      }
+    },
+    "MON": {
+      "name": {
+        "en": "Money",
+        "fr": "Argent"
+      },
+      "description": {
+        "en": "Recognising coins and notes, counting money and making change.",
+        "fr": "Reconnaître les pièces et les billets, compter de l'argent et rendre la monnaie."
+      }
+    },
+    "GEO": {
+      "name": {
+        "en": "Shapes and angles",
+        "fr": "Formes et angles"
+      },
+      "description": {
+        "en": "Naming, describing and comparing 2D and 3D shapes, their sides and their angles.",
+        "fr": "Nommer, décrire et comparer des formes en 2D et en 3D, leurs côtés et leurs angles."
+      }
+    },
+    "POS": {
+      "name": {
+        "en": "Position and movement",
+        "fr": "Position et déplacement"
+      },
+      "description": {
+        "en": "Describing where things are and how they move, including symmetry and coordinates.",
+        "fr": "Décrire où se trouvent les objets et comment ils se déplacent, y compris la symétrie et les coordonnées."
+      }
+    },
+    "DAT": {
+      "name": {
+        "en": "Data",
+        "fr": "Données"
+      },
+      "description": {
+        "en": "Collecting, organising and reading data in tables and graphs.",
+        "fr": "Recueillir, organiser et lire des données dans des tableaux et des graphiques."
+      }
+    },
+    "PRB": {
+      "name": {
+        "en": "Chance",
+        "fr": "Probabilités"
+      },
+      "description": {
+        "en": "Talking about how likely events are and testing it with experiments.",
+        "fr": "Parler de la probabilité d'événements et la vérifier par des expériences."
+      }
+    },
+    "PSR": {
+      "name": {
+        "en": "Problem solving",
+        "fr": "Résolution de problèmes"
+      },
+      "description": {
+        "en": "Reading a problem, choosing a strategy and checking that the answer makes sense.",
+        "fr": "Lire un problème, choisir une stratégie et vérifier que la réponse est logique."
+      }
+    }
+  }
+}

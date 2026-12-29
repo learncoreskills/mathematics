@@ -1,0 +1,4 @@
+{
+  "label": "Droite ou point",
+  "description": "Trie des angles selon leur somme : une droite, un tour complet ou ni l'un ni l'autre."
+}

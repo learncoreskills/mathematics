@@ -1,0 +1,15 @@
+{
+  "id": "syllabus-g5-picks-method-mental-written-calculator",
+  "version": "2.0.0",
+  "interfaceVersion": 1,
+  "format": "choice",
+  "grade": "G5",
+  "competencyIds": [
+    "math.addition.picks-method-mental-written-calculator"
+  ],
+  "tiers": [
+    1,
+    2
+  ],
+  "icon": "🧰"
+}

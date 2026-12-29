@@ -1,0 +1,4 @@
+{
+  "label": "L'écart de l'ascenseur",
+  "description": "Associe chaque trajet d'ascenseur, au-dessus et au-dessous du sol, au nombre d'étages parcourus."
+}

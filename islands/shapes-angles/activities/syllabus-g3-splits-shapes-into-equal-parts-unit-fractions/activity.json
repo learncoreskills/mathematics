@@ -1,0 +1,15 @@
+{
+  "id": "syllabus-g3-splits-shapes-into-equal-parts-unit-fractions",
+  "version": "2.0.0",
+  "interfaceVersion": 1,
+  "format": "choice",
+  "grade": "G3",
+  "competencyIds": [
+    "math.geometry.splits-shapes-into-equal-parts-unit-fractions"
+  ],
+  "tiers": [
+    1,
+    2
+  ],
+  "icon": "🧩"
+}

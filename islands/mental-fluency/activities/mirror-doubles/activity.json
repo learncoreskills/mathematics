@@ -1,0 +1,16 @@
+{
+  "id": "mirror-doubles",
+  "version": "3.0.0",
+  "interfaceVersion": 1,
+  "format": "choice",
+  "grade": "K",
+  "competencyIds": [
+    "math.addition.preschool-doubles"
+  ],
+  "tiers": [
+    1,
+    2,
+    3
+  ],
+  "icon": "🚀"
+}

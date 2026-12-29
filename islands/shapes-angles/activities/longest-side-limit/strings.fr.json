@@ -1,0 +1,4 @@
+{
+  "label": "Limite du troisième côté",
+  "description": "Trouve le plus petit et le plus grand troisième côté entier qui ferme encore un triangle."
+}

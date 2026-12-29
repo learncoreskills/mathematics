@@ -1,0 +1,16 @@
+{
+  "id": "which-pizza-more",
+  "version": "3.0.0",
+  "interfaceVersion": 1,
+  "format": "choice",
+  "grade": "G2",
+  "competencyIds": [
+    "math.fractions.compares-fractions-same-numerator-denominator"
+  ],
+  "tiers": [
+    1,
+    2,
+    3
+  ],
+  "icon": "🍕"
+}

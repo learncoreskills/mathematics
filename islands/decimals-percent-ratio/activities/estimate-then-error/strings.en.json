@@ -1,0 +1,4 @@
+{
+  "label": "Estimate Then Error",
+  "description": "Sort guesses into close and far by their percent error."
+}

@@ -1,0 +1,4 @@
+{
+  "label": "Overlap Circles LCM",
+  "description": "Build the LCM from the prime factors of both numbers, shared primes counted once."
+}

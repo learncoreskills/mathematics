@@ -1,0 +1,15 @@
+{
+  "id": "bar-model-match",
+  "version": "2.0.0",
+  "interfaceVersion": 1,
+  "format": "choice",
+  "grade": "G3",
+  "competencyIds": [
+    "math.problem-solving.draws-bar-model-to-represent-problem"
+  ],
+  "tiers": [
+    1,
+    2
+  ],
+  "icon": "📊"
+}

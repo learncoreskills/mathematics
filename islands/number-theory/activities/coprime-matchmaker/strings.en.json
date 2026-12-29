@@ -1,0 +1,4 @@
+{
+  "label": "Co-prime Matchmaker",
+  "description": "Pair each number with the partner that shares no factor with it except 1."
+}

@@ -1,0 +1,15 @@
+{
+  "id": "calendar-treasure-dates",
+  "version": "2.0.0",
+  "interfaceVersion": 1,
+  "format": "choice",
+  "grade": "G1",
+  "competencyIds": [
+    "math.time.finds-date-on-calendar"
+  ],
+  "tiers": [
+    1,
+    2
+  ],
+  "icon": "🏴‍☠️"
+}

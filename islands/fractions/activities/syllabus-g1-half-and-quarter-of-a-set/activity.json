@@ -1,0 +1,16 @@
+{
+  "id": "syllabus-g1-half-and-quarter-of-a-set",
+  "version": "3.0.0",
+  "interfaceVersion": 1,
+  "format": "choice",
+  "grade": "G1",
+  "competencyIds": [
+    "math.fractions.half-and-quarter-of-a-set"
+  ],
+  "tiers": [
+    1,
+    2,
+    3
+  ],
+  "icon": "🍇"
+}

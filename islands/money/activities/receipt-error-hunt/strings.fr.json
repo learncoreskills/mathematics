@@ -1,0 +1,4 @@
+{
+  "label": "Chasse aux erreurs de ticket",
+  "description": "Trouve les lignes fausses d'un ticket de caisse : mauvais total, mauvaise remise ou mauvaise addition."
+}

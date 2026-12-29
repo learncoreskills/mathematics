@@ -1,0 +1,15 @@
+{
+  "id": "where-did-the-zero-go",
+  "version": "2.0.0",
+  "interfaceVersion": 1,
+  "format": "choice",
+  "grade": "G3",
+  "competencyIds": [
+    "math.mental-mathematics.multiplies-by-10-100-mentally"
+  ],
+  "tiers": [
+    1,
+    2
+  ],
+  "icon": "🕳️"
+}

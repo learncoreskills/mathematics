@@ -1,0 +1,4 @@
+{
+  "label": "Factor Tree",
+  "description": "Split a number down the tree and write its prime factors from smallest to biggest."
+}

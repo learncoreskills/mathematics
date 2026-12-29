@@ -1,0 +1,22 @@
+{
+  "label": "Points éclair",
+  "ui.title.ns.fireflyflash": "L'éclair des lucioles",
+  "q.fireflyflash.five": "Touche la lanterne. Regarde vite ! Touche le nombre que tu as vu.",
+  "q.fireflyflash.some": "Touche la lanterne. Cherche 5 et encore d'autres. Touche le nombre en tout.",
+  "flash.look": "Allumer la lanterne",
+  "flash.again": "Regarder encore",
+  "flash.shining": "L'image est allumée",
+  "flash.dark": "Il fait noir",
+  "flash.pads": "Nénuphars avec des nombres",
+  "hint.1": "Regarde toute la forme d'un seul coup.",
+  "hint.2": "Pense à un dé ou à tes doigts.",
+  "hint.five": "Trouve d'abord le 5 complet. Puis ajoute le reste.",
+  "hint.3": "Montre avec tes doigts ce que tu as vu. Puis touche.",
+  "reason.five": "C'est seulement un groupe de 5. Ajoute aussi l'autre groupe.",
+  "reason.some": "C'est un seul groupe. Mets-le avec l'autre.",
+  "reason.oneless": "Presque ! Regarde, il y en a un tout petit peu plus.",
+  "reason.onemore": "Presque ! Regarde, il y en a un tout petit peu moins.",
+  "reason.few": "Il y en a plus que ça. Regarde toute la forme.",
+  "reason.many": "C'est trop. Regarde toute la forme.",
+  "description": "Compte les points qui s'allument un instant et choisis le bon nombre."
+}

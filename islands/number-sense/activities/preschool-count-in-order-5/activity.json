@@ -1,0 +1,16 @@
+{
+  "id": "preschool-count-in-order-5",
+  "version": "1.0.0",
+  "interfaceVersion": 1,
+  "format": "choice",
+  "competencyIds": [
+    "math.number-sense.preschool-count-in-order"
+  ],
+  "tiers": [
+    1,
+    2,
+    3
+  ],
+  "icon": "🔢",
+  "weight": 1
+}

@@ -1,0 +1,21 @@
+{
+  "label": "Vrai ou faux ?",
+  "ui.title.alg.fib": "Chasse au bobard",
+  "q.fib": "{who} dit 4 calculs. 1 est faux. Touche-le, puis corrige-le !",
+  "fib.parrot": "Coco le perroquet",
+  "fib.monkey": "Momo le singe",
+  "fib.card": "Calcul",
+  "fib.cards": "Les calculs",
+  "fib.number": "Nombre",
+  "fib.numbers": "Les galets à nombres",
+  "fib.how": "Touche le calcul faux. Une case s'ouvre. Choisis le nombre qui le rend vrai.",
+  "hint.1": "Vérifie un calcul à la fois. Calcule chaque côté.",
+  "hint.2": "Le signe = veut dire que les deux côtés valent autant.",
+  "hint.3": "Compte à gauche du signe =. Puis compte à droite. Est-ce pareil ?",
+  "reason.true-one": "Ce calcul est vrai : les deux côtés valent autant. Cherche celui où ils sont différents.",
+  "reason.kept": "C'est le nombre que la marionnette a dit. Choisis-en un autre pour que les deux côtés valent autant.",
+  "reason.other-side": "C'est tout l'autre côté. Ce côté a aussi un autre nombre. Rends les deux côtés égaux.",
+  "reason.one-off": "Tu y es presque ! Recompte les deux côtés, petit à petit.",
+  "reason.uneven": "Mets ton nombre dans la case. Calcule chaque côté : ils doivent valoir autant.",
+  "description": "Trie des phrases de nombres dans la boîte des vraies et celle des fausses."
+}

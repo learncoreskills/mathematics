@@ -1,0 +1,16 @@
+{
+  "id": "preschool-how-long",
+  "version": "3.0.0",
+  "interfaceVersion": 1,
+  "format": "choice",
+  "grade": "K",
+  "competencyIds": [
+    "math.time.preschool-how-long"
+  ],
+  "tiers": [
+    1,
+    2,
+    3
+  ],
+  "icon": "⏳"
+}

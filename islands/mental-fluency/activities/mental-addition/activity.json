@@ -1,0 +1,18 @@
+{
+  "id": "mental-addition",
+  "version": "1.0.0",
+  "interfaceVersion": 1,
+  "format": "numeric",
+  "competencyIds": [
+    "math.addition.mental"
+  ],
+  "tiers": [
+    1,
+    2,
+    3,
+    4,
+    5
+  ],
+  "icon": "➕",
+  "key": "addition"
+}

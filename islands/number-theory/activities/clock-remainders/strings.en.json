@@ -1,0 +1,4 @@
+{
+  "label": "Clock Remainders",
+  "description": "Move the clock hand forward by many hours and use the remainder of the division by 12."
+}

@@ -1,0 +1,15 @@
+{
+  "id": "ten-bridge-hop",
+  "version": "2.0.0",
+  "interfaceVersion": 1,
+  "format": "choice",
+  "grade": "G3",
+  "competencyIds": [
+    "math.mental-mathematics.bridges-through-10-and-100"
+  ],
+  "tiers": [
+    1,
+    2
+  ],
+  "icon": "🌉"
+}

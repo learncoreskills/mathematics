@@ -1,0 +1,4 @@
+{
+  "label": "Les rectangles d'Euclide",
+  "description": "Pave un rectangle avec les plus grands carrés, encore et encore, pour trouver le PGCD."
+}

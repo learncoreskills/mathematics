@@ -1,0 +1,15 @@
+{
+  "id": "per-100g-label-race",
+  "version": "2.0.0",
+  "interfaceVersion": 1,
+  "format": "choice",
+  "grade": "G5",
+  "competencyIds": [
+    "math.money.compares-offers-by-unit-price"
+  ],
+  "tiers": [
+    1,
+    2
+  ],
+  "icon": "🏷️"
+}

@@ -1,0 +1,282 @@
+{
+ "what-can-i-buy": {
+  "title": "Coin or Free?",
+  "play": "Things from around Mintopia float past, and the child drops each one into the shop basket if you need money for it or onto the grass if it is free, like a cloud or a hug.",
+  "key": "sort things that cost money from free ones"
+ },
+ "coin-match-shop": {
+  "title": "Coin Shop",
+  "play": "Each toy has a tag showing a coin picture, and the child picks the matching coin from a tray and gives it to the shopkeeper.",
+  "key": "match tag picture to coin, hand it over"
+ },
+ "coin-memory": {
+  "title": "Coin Memory",
+  "play": "Face-down cards hide coins and their pictures, and the child flips two at a time to find each coin with its matching picture.",
+  "key": "remember positions to pair coin with picture"
+ },
+ "coin-snap": {
+  "title": "Coin Snap",
+  "play": "Coins and notes ride past on a conveyor belt while a voice names one, and the child taps it as it passes the snap line.",
+  "key": "tap the named coin on moving belt"
+ },
+ "syllabus-g1-recognises-coins-and-values": {
+  "title": "Name the Coins",
+  "play": "Coins and notes lie on a treasure table with name labels beside them, and the child drags each label onto the coin or note it names.",
+  "key": "drag name labels onto matching coins"
+ },
+ "coin-swap-shop": {
+  "title": "Coin Swap Shop",
+  "play": "A customer slides a pile of small coins into the swap machine, and the child chooses the single bigger coin or note worth the same to come out.",
+  "key": "swap a pile for one equal coin"
+ },
+ "coin-value-sort": {
+  "title": "Coin Value Shelves",
+  "play": "Shelves are labelled with values, and the child drags each coin and note onto the shelf that matches what it is worth.",
+  "key": "sort coins onto value-labelled shelves"
+ },
+ "coin-row-race": {
+  "title": "Coin Row Race",
+  "play": "A little runner hops along a row of same-value coins, and at each landing the child taps the next number in the skip-count until the runner reaches the end.",
+  "key": "skip-count along row of equal coins"
+ },
+ "count-the-fives-purse": {
+  "title": "Count the Fives Purse",
+  "play": "A target total glows on the purse, and the child drops same-value coins in one at a time until the purse reaches exactly that total.",
+  "key": "add equal coins until target total"
+ },
+ "purse-total-puzzle": {
+  "title": "Purse Total Puzzle",
+  "play": "A gnome counts a mixed purse out loud with a running total on a chain of signs, and the child taps the sign where the gnome's counting went wrong.",
+  "key": "find wrong step in mixed running total"
+ },
+ "syllabus-g1-counts-coins-to-20": {
+  "title": "Counting Coins up to 20",
+  "play": "The child drags mixed coins one at a time onto a number track from 0 to 20, and a marker hops forward by each coin's value to show the total.",
+  "key": "hop along track by each coin's value"
+ },
+ "corner-shop-pay": {
+  "title": "Corner Shop Pay",
+  "play": "A toy with a price tag sits on the counter, and the child drags coins from the till tray onto the counter until they exactly cover the price.",
+  "key": "pick coins to make a given price"
+ },
+ "syllabus-g1-pays-for-an-item": {
+  "title": "Which Purse Pays?",
+  "play": "Three open purses sit beside a priced toy, and the child taps the one purse whose coins add to exactly the price.",
+  "key": "choose the purse matching a price"
+ },
+ "enough-or-short": {
+  "title": "Enough or Short?",
+  "play": "Customers queue with a purse and a priced item, and the child sends each to the Go Home lane if the money is enough or the Need More lane if it is short.",
+  "key": "sort purse-price pairs into enough or short"
+ },
+ "purse-or-price": {
+  "title": "Price Slider",
+  "play": "A fixed purse of coins is shown, and the child slides a price tag up the shelf to the highest price the purse can still pay for.",
+  "key": "set highest price a purse covers"
+ },
+ "symbol-price-tags": {
+  "title": "Symbol Price Tags",
+  "play": "A shop window has price tags with mistakes like a symbol in the wrong place or the wrong symbol, and the child taps each wrong tag and fixes it.",
+  "key": "spot and fix wrongly written price tags"
+ },
+ "write-the-amount": {
+  "title": "Write the Amount",
+  "play": "A pile of coins sits on a tray, and the child counts them and types the total with its symbol onto a blank price tag.",
+  "key": "write coin pile total with symbol"
+ },
+ "coin-combinations-same-amount": {
+  "title": "Another Way to Pay",
+  "play": "A target amount is shown with one coin set already paid, and the child builds a second, different set of coins that makes the same amount.",
+  "key": "build a second different set for same amount"
+ },
+ "coin-purse-fill": {
+  "title": "Coin Slots",
+  "play": "A purse has only a few coin slots and a total written on it, and the child chooses coins to fill every slot so they add to exactly that total.",
+  "key": "fill limited slots to hit amount"
+ },
+ "fewest-coin-challenge": {
+  "title": "Fewest Coins",
+  "play": "The child pays an amount by dropping coins into a dish while a coin counter shows how many they used, trying to earn a star for hitting the smallest number.",
+  "key": "make amount using fewest coins"
+ },
+ "greedy-coin-hint": {
+  "title": "Biggest Coin First",
+  "play": "A hungry coin-muncher asks for the biggest coin that still fits in what is left to pay, and the child taps that coin each turn until nothing is left.",
+  "key": "apply largest-coin-that-fits rule stepwise"
+ },
+ "basket-total-builder": {
+  "title": "Basket Total Builder",
+  "play": "A basket has a target total on it, and the child picks two items from the shelf whose prices add up to exactly that total.",
+  "key": "choose two prices adding to target"
+ },
+ "money-coin-shop-scene": {
+  "title": "Shop Totals",
+  "play": "Each item's price is shown as tens rods and ones cubes, and the child pushes two prices together into the till and reads the new total.",
+  "key": "combine two prices using tens and ones blocks"
+ },
+ "syllabus-g2-finds-totals-and-change-within-100": {
+  "title": "Totals & Change",
+  "play": "A receipt shows price, money paid and change with one of the three hidden under a cloth, and the child works out the hidden amount and types it.",
+  "key": "find missing amount among price, paid, change"
+ },
+ "count-up-change-till": {
+  "title": "Climb to 100",
+  "play": "The child climbs a ladder from the price rung to the 100 rung by choosing hop sizes of tens and ones, and the hops added together are the change.",
+  "key": "hop from price up to amount paid"
+ },
+ "exact-change-bag": {
+  "title": "Exact Change Bag",
+  "play": "A customer pays with a 100 note and the shopkeeper offers three bags of change, and the child opens each and keeps the one that is exactly right.",
+  "key": "choose the correct change from offered options"
+ },
+ "price-tag-writer": {
+  "title": "Price Tag Writer",
+  "play": "A price is spoken as dollars and cents, and the child spins a dollars dial and two cents dials to set the tag, including a zero where needed.",
+  "key": "set dollar and cent dials to price"
+ },
+ "syllabus-g3-writes-money-in-decimal-notation": {
+  "title": "Money in Decimals",
+  "play": "Spoken prices on one side and written decimal tags on the other are joined by the child drawing a line between each matching pair.",
+  "key": "match spoken price to decimal notation"
+ },
+ "cents-dollars-swap": {
+  "title": "Cents-Dollars Swap",
+  "play": "Cards showing amounts in cents and in dollars drop from above, and the child slides each into the bucket holding its equal amount.",
+  "key": "group equal amounts written in cents and dollars"
+ },
+ "shopping-basket-total": {
+  "title": "Shopping Basket Total",
+  "play": "Two prices are stacked in a column on the till, and the child lines up the decimal points and drags in digits to add them.",
+  "key": "add decimal prices in aligned columns"
+ },
+ "syllabus-g3-adds-subtracts-money-and-gives-change": {
+  "title": "Money Totals & Change",
+  "play": "Short shop stories appear, and the child pulls the plus or minus lever for each one before the till shows the sum to solve.",
+  "key": "choose add or subtract for a story"
+ },
+ "best-buy-pair": {
+  "title": "Best Buy Pair",
+  "play": "Two similar items show close prices, and the child plants a flag on the cheaper one and then types how much cheaper it is.",
+  "key": "pick cheaper price and find difference"
+ },
+ "syllabus-g3-compares-prices-and-decides-affordability": {
+  "title": "Cheapest to Dearest",
+  "play": "A jumble of price tags sits on the floor, and the child hangs them on a shelf ladder in order from cheapest to dearest.",
+  "key": "order decimal prices least to greatest"
+ },
+ "can-i-buy-it": {
+  "title": "Can I Buy It?",
+  "play": "A wallet shows a budget bar, and the child drags items into a basket to fill it as far as possible without the bar going over.",
+  "key": "choose items fitting within a budget"
+ },
+ "syllabus-g4-estimates-total-cost-and-checks-change": {
+  "title": "Guess the Bill",
+  "play": "Before the till reveals the real total, the child plants an estimate flag on a number line, then sees how close it landed.",
+  "key": "estimate total then compare to exact"
+ },
+ "cashier-counter": {
+  "title": "Cashier Counter",
+  "play": "Each price is split into a euros pocket and a cents pocket, and the child adds the euros and the cents separately and combines them on the receipt.",
+  "key": "split prices into whole and parts, then add"
+ },
+ "change-count-back": {
+  "title": "Mystery Receipt",
+  "play": "A torn receipt shows the money handed over and the change given, and the child works backwards to fill in the hidden price.",
+  "key": "work backwards from change to price"
+ },
+ "price-times-quantity-shop": {
+  "title": "Price Times Quantity",
+  "play": "The child sees one item's price and a number of items, types a predicted total, then presses Buy to watch the till add them up and check.",
+  "key": "predict total of several equal-priced items"
+ },
+ "split-the-bill": {
+  "title": "Split the Bill",
+  "play": "A restaurant bill sits in the middle of the table, and the child sets how many friends and shares the money onto plates until every plate holds the same amount.",
+  "key": "share a total equally among people"
+ },
+ "party-shopping-list": {
+  "title": "Party Shopping",
+  "play": "A party plan lists guests and a budget, and the child uses plus and minus steppers to choose how many of each item to buy and sees the change left.",
+  "key": "choose quantities to meet needs within budget"
+ },
+ "syllabus-g4-solves-multi-step-shopping-problems-decimals": {
+  "title": "Shopping Problems",
+  "play": "Step cards for a shopping problem are jumbled, and the child puts them in the right order and then works through each step to the answer.",
+  "key": "order solution steps of a multi-step problem"
+ },
+ "can-i-afford-it": {
+  "title": "Can I Afford It",
+  "play": "A cart of items faces a wallet, and the child rounds each price up or down with tap buttons to see whether the whole cart is safely covered.",
+  "key": "round prices to judge if budget covers"
+ },
+ "change-detective": {
+  "title": "Estimate Detective",
+  "play": "A row of receipts each show a total and change, and the child taps the one whose change cannot be right by using a quick estimate.",
+  "key": "spot implausible change using an estimate"
+ },
+ "best-buy-shelf": {
+  "title": "Best Buy Shelf",
+  "play": "Packs on the shelf are split into single items by the child to see the price for one of each, then the best buy gets a gold ribbon.",
+  "key": "divide pack price to price each, compare"
+ },
+ "per-100g-label-race": {
+  "title": "Per 100 g Label Race",
+  "play": "Jars with different weights and prices come in, and the child scales each price to the same 100 g and drags the jars into order from cheapest to dearest.",
+  "key": "scale prices to a common amount, rank"
+ },
+ "syllabus-g5-compares-offers-by-unit-price": {
+  "title": "Beat the Rival Deal",
+  "play": "A rival stall has a deal with its price for one shown, and the child sets the price of their own 3-pack so it is a better deal by a small amount.",
+  "key": "set a price that beats a rival unit price"
+ },
+ "discount-ladder": {
+  "title": "Discount Ladder",
+  "play": "A price bar is cut into ten equal rungs; the child taps rungs to slice off the discount percentage (for example two rungs for 20%) and reads the sale price left on the bar.",
+  "key": "build percentage discount from tenth-slices of price"
+ },
+ "sale-price-calculator-shop": {
+  "title": "Sale Sticker Dial",
+  "play": "A shopkeeper wants an item to sell at a target price, so the child turns a percent-off dial and watches the sale price change until it matches the target.",
+  "key": "set percentage off to reach target sale price"
+ },
+ "syllabus-g5-stays-within-budget-after-discount": {
+  "title": "Staying Within Budget",
+  "play": "Shelf items show discount stickers and the child drags them into a basket, watching a budget meter, until the discounted total is as close to €20 as possible without going over.",
+  "key": "pick discounted items totalling within a budget"
+ },
+ "twenty-euro-basket": {
+  "title": "Basket Swap",
+  "play": "A full basket already costs more than €20 after discounts, so the child swaps single items for cheaper alternatives until the total fits under the limit.",
+  "key": "swap one item so discounted basket fits"
+ },
+ "receipt-error-hunt": {
+  "title": "Receipt Error Hunt",
+  "play": "A long till receipt prints out and the child taps the one line that is wrong, then types the correct amount to repair it.",
+  "key": "find and correct wrong line on receipt"
+ },
+ "preschool-money-play": {
+  "title": "Little Shopkeeper",
+  "play": "A customer walks up to the counter holding a coin and pointing at a toy on the shelf; the child taps that toy to hand it over, then the coin drops into the till with a happy jingle.",
+  "key": "give item in exchange for customer's money"
+ },
+ "syllabus-g2-uses-currency-symbols-and-writes-amounts": {
+  "title": "Price Tile Train",
+  "play": "A shopkeeper says or shows an amount in words, and the child drags scrambled digit and symbol tiles into the right order on a little train to write the price, such as 45c or $2.",
+  "key": "order tiles to write spoken amount with symbol"
+ },
+ "syllabus-g2-makes-amounts-with-different-coins-fewest": {
+  "title": "Empty Coin Bins",
+  "play": "Some coin bins in the till are empty, so the child pays the target amount using only the coins that are left, then tries again to find a way that uses fewer coins and earns a star.",
+  "key": "make amount using only available coin types"
+ },
+ "shop-till-change": {
+  "title": "Tick-Up Till",
+  "play": "A customer pays with a note and the till display shows the price; the child drags coins from the drawer into the customer's hand, the display counting up with each coin, and taps Stop when it reaches the note's value.",
+  "key": "hand coins while tally counts up to paid"
+ },
+ "change-check-till": {
+  "title": "Rival Tills",
+  "play": "Two tills printed receipts for the same basket side by side, and the child taps the line where they disagree, works out which one is correct, and stamps the faulty till with a red cross.",
+  "key": "compare two receipts, decide which line is right"
+ }
+}

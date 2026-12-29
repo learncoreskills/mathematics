@@ -1,0 +1,16 @@
+{
+  "id": "syllabus-g1-adds-subtracts-ten-mentally",
+  "version": "3.0.0",
+  "interfaceVersion": 1,
+  "format": "choice",
+  "grade": "G1",
+  "competencyIds": [
+    "math.mental-mathematics.adds-subtracts-ten-mentally"
+  ],
+  "tiers": [
+    1,
+    2,
+    3
+  ],
+  "icon": "⛵"
+}

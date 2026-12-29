@@ -1,0 +1,16 @@
+{
+  "id": "stack-the-tower",
+  "version": "3.0.0",
+  "interfaceVersion": 1,
+  "format": "choice",
+  "grade": "K",
+  "competencyIds": [
+    "math.geometry.preschool-roll-or-stack"
+  ],
+  "tiers": [
+    1,
+    2,
+    3
+  ],
+  "icon": "🗼"
+}

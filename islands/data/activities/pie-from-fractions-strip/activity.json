@@ -1,0 +1,15 @@
+{
+  "id": "pie-from-fractions-strip",
+  "version": "2.0.0",
+  "interfaceVersion": 1,
+  "format": "choice",
+  "grade": "G5",
+  "competencyIds": [
+    "math.data-graphs.finds-mode-range-data-set"
+  ],
+  "tiers": [
+    1,
+    2
+  ],
+  "icon": "📏"
+}

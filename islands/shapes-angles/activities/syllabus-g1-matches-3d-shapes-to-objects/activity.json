@@ -1,0 +1,16 @@
+{
+  "id": "syllabus-g1-matches-3d-shapes-to-objects",
+  "version": "3.0.0",
+  "interfaceVersion": 1,
+  "format": "choice",
+  "grade": "G1",
+  "competencyIds": [
+    "math.geometry.matches-3d-shapes-to-objects"
+  ],
+  "tiers": [
+    1,
+    2,
+    3
+  ],
+  "icon": "🏷️"
+}

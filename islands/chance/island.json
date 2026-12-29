@@ -1,0 +1,10 @@
+{
+  "id": "prb",
+  "order": 15,
+  "name": {
+    "en": "Chancery",
+    "fr": "Chancery"
+  },
+  "emblem": "🎲",
+  "colour": "#cf5bc4"
+}

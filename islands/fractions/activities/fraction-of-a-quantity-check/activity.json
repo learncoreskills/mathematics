@@ -1,0 +1,14 @@
+{
+  "id": "fraction-of-a-quantity-check",
+  "version": "1.0.0",
+  "interfaceVersion": 1,
+  "format": "choice",
+  "competencyIds": [
+    "math.fractions.finds-fraction-of-quantity"
+  ],
+  "tiers": [
+    1,
+    2
+  ],
+  "icon": "🎯"
+}

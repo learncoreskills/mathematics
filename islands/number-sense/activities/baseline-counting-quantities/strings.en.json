@@ -1,0 +1,9 @@
+{
+  "label": "Counting & Quantities",
+  "digit.prompt": "{emoji} — which number is this?",
+  "digit.caption": "Which number is this?",
+  "compare.prompt": "{left}   vs   {right} — which side has more?",
+  "compare.caption": "Which side has more?",
+  "compare.left": "Left group",
+  "compare.right": "Right group"
+}

@@ -1,0 +1,4 @@
+{
+  "label": "Chasse aux erreurs en colonnes",
+  "description": "Trie des calculs de décimaux en ceux qui sont justes et ceux qui contiennent une erreur."
+}

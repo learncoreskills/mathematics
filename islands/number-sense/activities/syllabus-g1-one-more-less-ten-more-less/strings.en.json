@@ -1,0 +1,17 @@
+{
+  "label": "1 More, 1 Less, 10 More, 10 Less",
+  "heading.frog": "Frog Hops",
+  "op.more1": "1 more",
+  "op.less1": "1 less",
+  "op.more10": "10 more",
+  "op.less10": "10 less",
+  "p.hop1": "The frog is on {n}. Hop to {a}.",
+  "p.hop2": "The frog is on {n}. Hop to {a}, then to {b}.",
+  "p.type1": "The frog is on {n}. Hop to {a}. Type where it lands.",
+  "p.type2": "The frog is on {n}. Hop to {a}, then to {b}. Type where it lands.",
+  "om.right": "Yes! The frog lands on {end}.",
+  "om.more1.wrong": "Look again. 1 more is the next number when you count.",
+  "om.less1.wrong": "Look again. 1 less is the number just before.",
+  "om.more10.wrong": "Look again. Down a row means 10 more. The ones digit stays the same.",
+  "om.less10.wrong": "Look again. Up a row means 10 less. The ones digit stays the same."
+}

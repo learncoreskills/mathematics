@@ -1,0 +1,15 @@
+{
+  "id": "rectilinear-perimeter-trace",
+  "version": "2.0.0",
+  "interfaceVersion": 1,
+  "format": "choice",
+  "grade": "G4",
+  "competencyIds": [
+    "math.measurement.uses-perimeter-and-missing-sides"
+  ],
+  "tiers": [
+    1,
+    2
+  ],
+  "icon": "🚶"
+}

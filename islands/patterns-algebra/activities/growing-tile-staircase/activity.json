@@ -1,0 +1,16 @@
+{
+  "id": "growing-tile-staircase",
+  "version": "3.0.0",
+  "interfaceVersion": 1,
+  "format": "choice",
+  "grade": "G1",
+  "competencyIds": [
+    "math.algebra.extends-growing-shape-pattern"
+  ],
+  "tiers": [
+    1,
+    2,
+    3
+  ],
+  "icon": "🪜"
+}

@@ -1,0 +1,4 @@
+{
+  "label": "Biggest Tile",
+  "description": "Sort tile sizes: the biggest square tile that covers a floor exactly, the ones that fit but are smaller, and the ones that do not fit."
+}

@@ -1,0 +1,4 @@
+{
+  "label": "Simplificateur de rapports",
+  "description": "Écris un rapport a : b sous la forme 1 : n en divisant les deux termes par le premier nombre."
+}

@@ -1,0 +1,16 @@
+{
+  "id": "fraction-split-puzzle",
+  "version": "3.0.0",
+  "interfaceVersion": 1,
+  "format": "choice",
+  "grade": "G4",
+  "competencyIds": [
+    "math.fractions.decomposes-fraction-into-sum"
+  ],
+  "tiers": [
+    1,
+    2,
+    3
+  ],
+  "icon": "✂️"
+}

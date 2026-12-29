@@ -1,0 +1,21 @@
+{
+  "label": "Compter plus loin",
+  "ui.title.ns.robotcount": "Le robot saute un nombre",
+  "q.robotcount": "Le robot compte à partir de {start}. Touche Oups quand il se trompe !",
+  "robot.lang": "fr-CA",
+  "robot.next": "Suivant ▶",
+  "robot.oops": "✋ Oups !",
+  "robot.hear": "🔊 Écouter",
+  "robot.again": "↺ Recommencer",
+  "robot.back": "Écouter encore",
+  "robot.ask": "Que doit dire le robot ?",
+  "robot.stones": "Le robot saute sur les pierres du ruisseau",
+  "reason.early": "Ces nombres étaient dans l'ordre. Compte avec le robot et arrête-le plus tard.",
+  "reason.late": "Le robot s'est trompé avant. Écoute de nouveau depuis le début.",
+  "reason.robot-word": "Le robot a dit ce nombre par erreur. Compte à partir du nombre d'avant.",
+  "reason.not-next": "Tu l'as arrêté au bon moment. Dis le nombre qui vient juste après celui d'avant.",
+  "hint.1": "Compte à voix haute avec le robot.",
+  "hint.2": "Dis ton prochain nombre avant de toucher Suivant.",
+  "hint.3": "Recommence. Compte lentement et vérifie chaque nombre du robot.",
+  "description": "Compte plus loin, jusqu'à 30, et choisis le nombre qui suit."
+}

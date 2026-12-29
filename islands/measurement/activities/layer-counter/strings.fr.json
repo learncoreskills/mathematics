@@ -1,0 +1,4 @@
+{
+  "label": "Compte les couches",
+  "description": "Compte combien de couches font un volume total, puis vérifie en les empilant de nouveau."
+}

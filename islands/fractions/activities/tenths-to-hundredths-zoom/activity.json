@@ -1,0 +1,16 @@
+{
+  "id": "tenths-to-hundredths-zoom",
+  "version": "3.0.0",
+  "interfaceVersion": 1,
+  "format": "choice",
+  "grade": "G3",
+  "competencyIds": [
+    "math.fractions.finds-equivalent-fractions-simplifies"
+  ],
+  "tiers": [
+    1,
+    2,
+    3
+  ],
+  "icon": "🔍"
+}

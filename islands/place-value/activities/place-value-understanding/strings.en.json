@@ -1,0 +1,19 @@
+{
+  "label": "Place Value Understanding",
+  "digit-value": "What is the value of the {place} digit in {number}?",
+  "compose.has": "Which number has {parts}?",
+  "compose.is": "Which number is {parts}?",
+  "part": "{digit} {place}",
+  "and": "and",
+  "place.units": "units",
+  "place.tens": "tens",
+  "place.hundreds": "hundreds",
+  "place.thousands": "thousands",
+  "place.ten-thousands": "ten-thousands",
+  "place.hundred-thousands": "hundred-thousands",
+  "place.millions": "millions",
+  "place.ones": "ones",
+  "place.tenths": "tenths",
+  "place.hundredths": "hundredths",
+  "place.thousandths": "thousandths"
+}

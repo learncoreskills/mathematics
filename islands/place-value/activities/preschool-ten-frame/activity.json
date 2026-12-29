@@ -1,0 +1,18 @@
+{
+  "id": "preschool-ten-frame",
+  "version": "3.0.0",
+  "interfaceVersion": 1,
+  "format": "choice",
+  "grade": "K",
+  "competencyIds": [
+    "math.number-sense.preschool-ten-frame"
+  ],
+  "tiers": [
+    1,
+    2,
+    3,
+    4,
+    5
+  ],
+  "icon": "🟦"
+}

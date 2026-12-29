@@ -1,0 +1,16 @@
+{
+  "id": "preschool-robot-says",
+  "version": "2.0.0",
+  "interfaceVersion": 1,
+  "format": "choice",
+  "grade": "K",
+  "competencyIds": [
+    "math.geometry.preschool-movement"
+  ],
+  "tiers": [
+    1,
+    2,
+    3
+  ],
+  "icon": "🤖"
+}

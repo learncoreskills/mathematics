@@ -1,0 +1,15 @@
+{
+  "id": "solid-sorter",
+  "version": "2.0.0",
+  "interfaceVersion": 1,
+  "format": "choice",
+  "grade": "G4",
+  "competencyIds": [
+    "math.geometry.describes-prisms-and-pyramids-by-faces-edges-vertices"
+  ],
+  "tiers": [
+    1,
+    2
+  ],
+  "icon": "🧊"
+}

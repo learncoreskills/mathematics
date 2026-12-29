@@ -1,0 +1,15 @@
+{
+  "id": "syllabus-g5-finds-any-percentage-of-quantity",
+  "version": "2.0.0",
+  "interfaceVersion": 1,
+  "format": "choice",
+  "grade": "G5",
+  "competencyIds": [
+    "math.percentages.finds-any-percentage-of-quantity"
+  ],
+  "tiers": [
+    1,
+    2
+  ],
+  "icon": "💯"
+}

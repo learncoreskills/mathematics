@@ -1,0 +1,4 @@
+{
+  "label": "Mémoire des paires à 10",
+  "description": "Retourne des cartes à points et trouve les deux qui font 10."
+}

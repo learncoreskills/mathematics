@@ -1,0 +1,15 @@
+{
+  "id": "back-through-ten-frog",
+  "version": "2.0.0",
+  "interfaceVersion": 1,
+  "format": "choice",
+  "grade": "G2",
+  "competencyIds": [
+    "math.mental-mathematics.add-subtract-one-digit-to-two-digit"
+  ],
+  "tiers": [
+    1,
+    2
+  ],
+  "icon": "🐸"
+}

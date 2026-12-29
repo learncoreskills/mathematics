@@ -1,0 +1,20 @@
+{
+  "label": "Que mesure-t-on ?",
+  "ui.title.mea.jobdocks": "Les aides du port",
+  "q.jobdocks": "Aide au port ! Touche l'outil qu'il faut pour chaque travail.",
+  "jd.tool.length": "Règle",
+  "jd.tool.weight": "Balance",
+  "jd.tool.capacity": "Gobelet",
+  "jd.tools": "Outils de mesure",
+  "jd.done": "Tes travaux",
+  "jd.job": "Travail",
+  "jd.read": "Lis-moi",
+  "jd.lang": "fr-FR",
+  "reason.need-length": "Relis les travaux. Pour savoir si c'est long, haut ou large, prends la règle.",
+  "reason.need-weight": "Relis les travaux. Pour savoir si c'est lourd à porter, prends la balance.",
+  "reason.need-capacity": "Relis les travaux. Pour savoir combien un récipient peut contenir, prends le gobelet.",
+  "hint.1": "Relis chaque travail. Que veux-tu savoir ?",
+  "hint.2": "Règle : c'est long comment ? Balance : c'est lourd comment ? Gobelet : on peut verser combien dedans ?",
+  "hint.3": "Mime le travail. Faut-il tendre le bras le long, soulever ou verser ?",
+  "description": "Choisis ce qu'on mesure : la longueur, le poids, ou ce que ça contient."
+}

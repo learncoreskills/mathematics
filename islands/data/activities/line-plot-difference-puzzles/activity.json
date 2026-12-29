@@ -1,0 +1,15 @@
+{
+  "id": "line-plot-difference-puzzles",
+  "version": "2.0.0",
+  "interfaceVersion": 1,
+  "format": "choice",
+  "grade": "G4",
+  "competencyIds": [
+    "math.data.draws-line-plots-with-fractions-of-a-unit"
+  ],
+  "tiers": [
+    1,
+    2
+  ],
+  "icon": "🧩"
+}

@@ -1,0 +1,16 @@
+{
+  "id": "fraction-hop-past-one",
+  "version": "2.0.0",
+  "interfaceVersion": 1,
+  "format": "choice",
+  "grade": "G3",
+  "competencyIds": [
+    "math.fractions.counts-in-tenths"
+  ],
+  "tiers": [
+    1,
+    2,
+    3
+  ],
+  "icon": "🦘"
+}

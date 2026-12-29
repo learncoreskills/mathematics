@@ -1,0 +1,7 @@
+{
+  "label": "Odd & Even",
+  "odd": "Odd",
+  "even": "Even",
+  "identify": "Is {n} odd or even?",
+  "oddOneOut": "Which of these numbers is the odd one out?"
+}

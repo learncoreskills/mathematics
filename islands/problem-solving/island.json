@@ -1,0 +1,10 @@
+{
+  "id": "psr",
+  "order": 16,
+  "name": {
+    "en": "Puzzleton",
+    "fr": "Puzzleton"
+  },
+  "emblem": "🕵️",
+  "colour": "#6f8296"
+}

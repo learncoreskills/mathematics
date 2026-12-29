@@ -1,0 +1,15 @@
+{
+  "id": "syllabus-g3-recalls-table-facts-quickly",
+  "version": "2.0.0",
+  "interfaceVersion": 1,
+  "format": "choice",
+  "grade": "G3",
+  "competencyIds": [
+    "math.mental-mathematics.recalls-table-facts-quickly"
+  ],
+  "tiers": [
+    1,
+    2
+  ],
+  "icon": "⚡"
+}

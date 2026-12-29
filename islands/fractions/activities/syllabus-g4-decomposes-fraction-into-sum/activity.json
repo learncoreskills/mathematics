@@ -1,0 +1,16 @@
+{
+  "id": "syllabus-g4-decomposes-fraction-into-sum",
+  "version": "2.0.0",
+  "interfaceVersion": 1,
+  "format": "choice",
+  "grade": "G4",
+  "competencyIds": [
+    "math.fractions.decomposes-fraction-into-sum"
+  ],
+  "tiers": [
+    1,
+    2,
+    3
+  ],
+  "icon": "✂️"
+}

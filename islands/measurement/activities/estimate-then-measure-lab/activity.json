@@ -1,0 +1,15 @@
+{
+  "id": "estimate-then-measure-lab",
+  "version": "2.0.0",
+  "interfaceVersion": 1,
+  "format": "choice",
+  "grade": "G4",
+  "competencyIds": [
+    "math.measurement.estimates-length-mass-volume"
+  ],
+  "tiers": [
+    1,
+    2
+  ],
+  "icon": "🔬"
+}

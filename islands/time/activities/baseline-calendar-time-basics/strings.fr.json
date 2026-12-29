@@ -1,0 +1,16 @@
+{
+  "label": "Calendrier et notions de temps",
+  "prompt.day-order": "Qu'est-ce qui vient en premier dans la journée ?",
+  "prompt.days-of-week": "Qu'est-ce qui vient en premier dans la semaine ?",
+  "day-order.0": "le matin",
+  "day-order.1": "l'après-midi",
+  "day-order.2": "le soir",
+  "day-order.3": "la nuit",
+  "days-of-week.0": "lundi",
+  "days-of-week.1": "mardi",
+  "days-of-week.2": "mercredi",
+  "days-of-week.3": "jeudi",
+  "days-of-week.4": "vendredi",
+  "days-of-week.5": "samedi",
+  "days-of-week.6": "dimanche"
+}

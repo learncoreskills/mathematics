@@ -1,0 +1,198 @@
+{
+  "id": "mathematics",
+  "name": {
+    "en": "The Math Sea",
+    "fr": "La mer des maths"
+  },
+  "islands": [
+    {
+      "id": "ns",
+      "slug": "number-sense",
+      "name": {
+        "en": "Numeria",
+        "fr": "Numeria"
+      },
+      "emblem": "🔢",
+      "colour": "#4c8df0"
+    },
+    {
+      "id": "pv",
+      "slug": "place-value",
+      "name": {
+        "en": "Blockopolis",
+        "fr": "Blockopolis"
+      },
+      "emblem": "🧱",
+      "colour": "#e8912d"
+    },
+    {
+      "id": "op",
+      "slug": "operations",
+      "name": {
+        "en": "Operon Isles",
+        "fr": "Operon Isles"
+      },
+      "emblem": "➕",
+      "colour": "#ec5d57"
+    },
+    {
+      "id": "fl",
+      "slug": "mental-fluency",
+      "name": {
+        "en": "Zoomia",
+        "fr": "Zoomia"
+      },
+      "emblem": "⚡",
+      "colour": "#1fb5d6",
+      "speed": true
+    },
+    {
+      "id": "nt",
+      "slug": "number-theory",
+      "name": {
+        "en": "Primoria",
+        "fr": "Primoria"
+      },
+      "emblem": "💎",
+      "colour": "#9a6bf0"
+    },
+    {
+      "id": "fr",
+      "slug": "fractions",
+      "name": {
+        "en": "Fractopia",
+        "fr": "Fractopia"
+      },
+      "emblem": "🍕",
+      "colour": "#c9693f"
+    },
+    {
+      "id": "rp",
+      "slug": "decimals-percent-ratio",
+      "name": {
+        "en": "Proportia",
+        "fr": "Proportia"
+      },
+      "emblem": "🥣",
+      "colour": "#17a58b"
+    },
+    {
+      "id": "alg",
+      "slug": "patterns-algebra",
+      "name": {
+        "en": "Patternia",
+        "fr": "Patternia"
+      },
+      "emblem": "🎵",
+      "colour": "#45ad52"
+    },
+    {
+      "id": "mea",
+      "slug": "measurement",
+      "name": {
+        "en": "Metrovia",
+        "fr": "Metrovia"
+      },
+      "emblem": "📏",
+      "colour": "#3a9ad9"
+    },
+    {
+      "id": "tim",
+      "slug": "time",
+      "name": {
+        "en": "Chronia",
+        "fr": "Chronia"
+      },
+      "emblem": "⏰",
+      "colour": "#7480ec"
+    },
+    {
+      "id": "mon",
+      "slug": "money",
+      "name": {
+        "en": "Mintopia",
+        "fr": "Mintopia"
+      },
+      "emblem": "🪙",
+      "colour": "#b8a03a"
+    },
+    {
+      "id": "geo",
+      "slug": "shapes-angles",
+      "name": {
+        "en": "Geomeria",
+        "fr": "Geomeria"
+      },
+      "emblem": "🔷",
+      "colour": "#ef7a3c"
+    },
+    {
+      "id": "pos",
+      "slug": "position-movement",
+      "name": {
+        "en": "Wayfinder Reach",
+        "fr": "Wayfinder Reach"
+      },
+      "emblem": "🧭",
+      "colour": "#2fa673"
+    },
+    {
+      "id": "dat",
+      "slug": "data",
+      "name": {
+        "en": "Chartlands",
+        "fr": "Chartlands"
+      },
+      "emblem": "📊",
+      "colour": "#5b7fe0"
+    },
+    {
+      "id": "prb",
+      "slug": "chance",
+      "name": {
+        "en": "Chancery",
+        "fr": "Chancery"
+      },
+      "emblem": "🎲",
+      "colour": "#cf5bc4"
+    },
+    {
+      "id": "psr",
+      "slug": "problem-solving",
+      "name": {
+        "en": "Puzzleton",
+        "fr": "Puzzleton"
+      },
+      "emblem": "🕵️",
+      "colour": "#6f8296"
+    }
+  ],
+  "creatures": [
+    {
+      "id": "zwip",
+      "power": "boost",
+      "home": "fl"
+    }
+  ],
+  "groups": [
+    {
+      "id": "math-1",
+      "helpers": [
+        {
+          "world": "ns",
+          "islander": "ana"
+        },
+        {
+          "world": "pv",
+          "islander": "bilal"
+        },
+        {
+          "world": "op",
+          "islander": "mina"
+        }
+      ],
+      "keyWorld": "fl",
+      "creature": "zwip"
+    }
+  ]
+}

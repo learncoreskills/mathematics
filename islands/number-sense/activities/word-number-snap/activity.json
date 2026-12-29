@@ -1,0 +1,15 @@
+{
+  "id": "word-number-snap",
+  "version": "1.0.0",
+  "interfaceVersion": 1,
+  "format": "choice",
+  "grade": "G1",
+  "competencyIds": [
+    "math.number-sense.number-words-to-20"
+  ],
+  "tiers": [
+    1,
+    2
+  ],
+  "icon": "🔤"
+}

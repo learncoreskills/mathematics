@@ -1,0 +1,130 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Subject catalogue (catalogueVersion 1)",
+  "description": "Validates catalogue/subject.json and catalogue/<level>.json. Rules JSON Schema cannot express are enforced by scripts/checkCatalogue.ts: topic code unique; skill id unique across the catalogue; skill order unique within (level, topic); entry order unique within the skill; entry tier within the activity's tiers; settings valid against the activity's settings schema.",
+  "oneOf": [{ "$ref": "#/$defs/subject" }, { "$ref": "#/$defs/level" }],
+  "$defs": {
+    "localized": {
+      "type": "object",
+      "required": ["en", "fr"],
+      "additionalProperties": false,
+      "properties": {
+        "en": { "type": "string", "minLength": 1 },
+        "fr": { "type": "string", "minLength": 1 }
+      }
+    },
+    "localizedOptional": {
+      "type": "object",
+      "required": ["en", "fr"],
+      "additionalProperties": false,
+      "properties": { "en": { "type": "string" }, "fr": { "type": "string" } }
+    },
+    "levelId": { "enum": ["K", "G1", "G2", "G3", "G4", "G5", "G6"] },
+    "subject": {
+      "type": "object",
+      "required": ["subjectId", "catalogueVersion", "levels", "topics"],
+      "additionalProperties": false,
+      "properties": {
+        "subjectId": { "type": "string", "minLength": 1 },
+        "catalogueVersion": { "type": "integer", "minimum": 1 },
+        "levels": {
+          "type": "array",
+          "minItems": 1,
+          "items": {
+            "type": "object",
+            "required": ["id", "ageBand", "gating", "order", "intro"],
+            "additionalProperties": false,
+            "properties": {
+              "id": { "$ref": "#/$defs/levelId" },
+              "ageBand": { "type": "string", "minLength": 1 },
+              "gating": { "type": "boolean" },
+              "order": { "type": "integer", "minimum": 1 },
+              "intro": { "$ref": "#/$defs/localized" }
+            }
+          }
+        },
+        "topics": {
+          "type": "array",
+          "minItems": 1,
+          "items": {
+            "type": "object",
+            "required": ["code", "order", "group", "title", "intro"],
+            "additionalProperties": false,
+            "properties": {
+              "code": { "type": "string", "pattern": "^[A-Z]+$" },
+              "order": { "type": "integer", "minimum": 1 },
+              "group": { "enum": ["Numbers", "Other"] },
+              "title": { "$ref": "#/$defs/localized" },
+              "intro": { "$ref": "#/$defs/localized" }
+            }
+          }
+        }
+      }
+    },
+    "enrichment": {
+      "type": "object",
+      "required": ["meaning", "examples", "commonMistakes"],
+      "additionalProperties": false,
+      "properties": {
+        "meaning": { "type": "string" },
+        "examples": { "type": "array", "items": { "type": "string" } },
+        "commonMistakes": { "type": "array", "items": { "type": "string" } }
+      }
+    },
+    "entry": {
+      "type": "object",
+      "required": ["activity", "role", "order"],
+      "additionalProperties": false,
+      "properties": {
+        "activity": { "type": "string", "pattern": "^[a-z0-9]+(-[a-z0-9]+)*$" },
+        "role": { "enum": ["primary", "reuse"] },
+        "order": { "type": "integer", "minimum": 1 },
+        "status": { "enum": ["built", "planned"] },
+        "decision": { "enum": ["KEEP", "TWEAK", "REDESIGN"] },
+        "regrade": { "type": "string" },
+        "idea": { "$ref": "#/$defs/localizedOptional" },
+        "tier": { "type": "integer", "minimum": 1 },
+        "settings": { "type": "object" },
+        "overrides": {
+          "type": "object",
+          "additionalProperties": false,
+          "properties": {
+            "questionCount": { "type": "integer", "minimum": 1, "maximum": 30 },
+            "timeLimitMs": { "type": "integer", "minimum": 0 }
+          }
+        }
+      }
+    },
+    "skill": {
+      "type": "object",
+      "required": ["id", "topic", "order", "referenceRows", "title", "description", "prerequisites", "activities"],
+      "additionalProperties": false,
+      "properties": {
+        "id": { "type": "string", "pattern": "^[A-Z0-9]+-[A-Z]+-[0-9]+$" },
+        "topic": { "type": "string", "pattern": "^[A-Z]+$" },
+        "order": { "type": "integer", "minimum": 1 },
+        "competencyId": { "type": "string", "minLength": 1 },
+        "referenceRows": { "type": "array", "items": { "type": "string", "minLength": 1 } },
+        "label": { "enum": ["introduce-only", "bridge", "explore"] },
+        "title": { "$ref": "#/$defs/localized" },
+        "description": { "$ref": "#/$defs/localized" },
+        "prerequisites": { "type": "array", "items": { "type": "string" } },
+        "enrichment": {
+          "type": "object",
+          "additionalProperties": false,
+          "properties": { "en": { "$ref": "#/$defs/enrichment" }, "fr": { "$ref": "#/$defs/enrichment" } }
+        },
+        "activities": { "type": "array", "items": { "$ref": "#/$defs/entry" } }
+      }
+    },
+    "level": {
+      "type": "object",
+      "required": ["level", "skills"],
+      "additionalProperties": false,
+      "properties": {
+        "level": { "$ref": "#/$defs/levelId" },
+        "skills": { "type": "array", "items": { "$ref": "#/$defs/skill" } }
+      }
+    }
+  }
+}

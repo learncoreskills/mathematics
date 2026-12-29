@@ -1,0 +1,16 @@
+{
+  "id": "preschool-goes-in-the-middle",
+  "version": "3.0.0",
+  "interfaceVersion": 1,
+  "format": "choice",
+  "grade": "K",
+  "competencyIds": [
+    "math.measurement.preschool-order-by-size"
+  ],
+  "tiers": [
+    1,
+    2,
+    3
+  ],
+  "icon": "↔️"
+}

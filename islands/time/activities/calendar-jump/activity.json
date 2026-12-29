@@ -1,0 +1,15 @@
+{
+  "id": "calendar-jump",
+  "version": "2.0.0",
+  "interfaceVersion": 1,
+  "format": "choice",
+  "grade": "G4",
+  "competencyIds": [
+    "math.time.uses-calendar-date-weeks-ahead"
+  ],
+  "tiers": [
+    1,
+    2
+  ],
+  "icon": "📅"
+}

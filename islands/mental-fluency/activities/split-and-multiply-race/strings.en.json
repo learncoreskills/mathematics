@@ -1,0 +1,4 @@
+{
+  "label": "Split and Multiply",
+  "description": "Split a 2-digit number into tens and ones, multiply each part, then add the two products."
+}

@@ -1,0 +1,16 @@
+{
+  "id": "copy-my-layout",
+  "version": "3.0.0",
+  "interfaceVersion": 1,
+  "format": "choice",
+  "grade": "K",
+  "competencyIds": [
+    "math.geometry.preschool-copy-build"
+  ],
+  "tiers": [
+    1,
+    2,
+    3
+  ],
+  "icon": "🟦"
+}

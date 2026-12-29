@@ -1,0 +1,15 @@
+{
+  "id": "draw-parallel-perpendicular-tool",
+  "version": "2.0.0",
+  "interfaceVersion": 1,
+  "format": "choice",
+  "grade": "G4",
+  "competencyIds": [
+    "math.geometry.identifies-points-lines-segments-rays-parallel-perpendicular"
+  ],
+  "tiers": [
+    1,
+    2
+  ],
+  "icon": "📏"
+}

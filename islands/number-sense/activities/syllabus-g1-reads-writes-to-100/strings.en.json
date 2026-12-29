@@ -1,0 +1,13 @@
+{
+  "label": "Reading & Writing Numbers to 100",
+  "heading.rocket": "Rocket Numbers",
+  "p.line": "The rocket is on the number line. Type its number on the digit pad.",
+  "p.words": "Write the number that the word names. Use the digit pad.",
+  "p.blocks": "How many are there in all? Type the number.",
+  "rw.right": "Yes! That is {n}.",
+  "rw.line.wrong": "Look again. The line starts at {b}. Count the hops to the rocket.",
+  "rw.digits.wrong": "Look again. Write the tens digit first, then the ones digit.",
+  "rw.blocks.wrong": "Look again. Count the tens rods, then the ones cubes. Tens go first.",
+  "rw.zero.wrong": "Look again. {t} tens and 0 ones. We still write the 0!",
+  "rw.hundred.wrong": "Look again. 10 tens make 100. We write it with three digits."
+}

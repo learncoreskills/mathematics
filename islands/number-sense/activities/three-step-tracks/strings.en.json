@@ -1,0 +1,23 @@
+{
+  "label": "Three Step Tracks",
+  "b0.prompt": "Count in 5s: 5, 10, 15, ? What comes next?",
+  "b0.o0": "20",
+  "b0.o1": "18",
+  "b0.o2": "25",
+  "b0.o3": "16",
+  "b1.prompt": "Count in 3s: 3, 6, 9, ? What comes next?",
+  "b1.o0": "12",
+  "b1.o1": "10",
+  "b1.o2": "11",
+  "b1.o3": "15",
+  "b2.prompt": "Count in 5s: 35, 40, 45, ? What comes next?",
+  "b2.o0": "50",
+  "b2.o1": "55",
+  "b2.o2": "48",
+  "b2.o3": "46",
+  "b3.prompt": "A frog hops 3 each time from 0. Where does it land on its 4th hop?",
+  "b3.o0": "12",
+  "b3.o1": "9",
+  "b3.o2": "10",
+  "b3.o3": "15"
+}

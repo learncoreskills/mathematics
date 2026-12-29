@@ -1,0 +1,15 @@
+import { defineWorldGame } from "../../../../shared/world-games/geomeria.js";
+
+import manifest from "./activity.json";
+import en from "./strings.en.json";
+import fr from "./strings.fr.json";
+
+// Geomeria, G1, Corner Cove: tie a string between two pegs and pull it tight, so it makes a straight line.
+export default defineWorldGame({
+  manifest,
+  label: { en: en.label, fr: fr.label },
+  land: "G1",
+  spec: { world: "geo", family: "stringtight" },
+  strings: { en, fr },
+  hint: (_question, attempts) => `hint.${Math.min(attempts, 3)}`,
+});

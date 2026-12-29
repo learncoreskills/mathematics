@@ -1,0 +1,16 @@
+{
+  "id": "preschool-longer-or-shorter",
+  "version": "2.0.0",
+  "interfaceVersion": 1,
+  "format": "choice",
+  "grade": "K",
+  "competencyIds": [
+    "math.measurement.preschool-direct-comparison"
+  ],
+  "tiers": [
+    1,
+    2,
+    3
+  ],
+  "icon": "📏"
+}

@@ -1,0 +1,26 @@
+{
+  "id": "starter-game",
+  "version": "0.1.0",
+  "interfaceVersion": 1,
+  "format": "game",
+  "competencyIds": [
+    "math.replace-me"
+  ],
+  "tiers": [
+    1,
+    2,
+    3
+  ],
+  "icon": "⭐",
+  "defaults": {
+    "questionCount": 10
+  },
+  "game": {
+    "protocol": 1,
+    "world": "numeria",
+    "languages": [
+      "en",
+      "fr"
+    ]
+  }
+}

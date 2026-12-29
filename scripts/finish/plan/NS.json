@@ -1,0 +1,777 @@
+{
+ "count-the-teens": {
+  "title": "Balloon Pop Parade",
+  "play": "Numbered balloons float up in a jumble and the child pops them in counting order from 1 up to 30.",
+  "key": "pop jumbled numbered balloons in order to 30"
+ },
+ "preschool-count-to-thirty": {
+  "title": "Robot Skips a Number",
+  "play": "A robot counts aloud toward 30 and skips a number word, and the child taps the moment it skipped and says the missing word.",
+  "key": "spot skipped number word in spoken count to 30"
+ },
+ "preschool-how-many-all-together": {
+  "title": "Fruit Basket Count",
+  "play": "The child moves each piece of fruit into a basket one at a time while a voice counts, then picks the numeral for how many are in the basket.",
+  "key": "move each object once, then name total"
+ },
+ "preschool-how-many-last-tag": {
+  "title": "Last Number Tag",
+  "play": "A helper counts a group aloud and number tags pile up beside it, and the child taps the one tag that tells how many there are.",
+  "key": "choose last number said as the total"
+ },
+ "preschool-one-to-one": {
+  "title": "Touch Once",
+  "play": "Scattered, overlapping critters need a tap each: a tapped critter gets a star, a second tap on it buzzes, and the child hunts for any untouched ones.",
+  "key": "tap scattered objects exactly once each"
+ },
+ "dot-pattern-snap": {
+  "title": "Dot Snap",
+  "play": "Dot cards flip over one after another and the child slaps SNAP when two in a row show the same amount, even if the dots are arranged differently.",
+  "key": "snap when consecutive dot patterns match in count"
+ },
+ "preschool-flash-dots": {
+  "title": "Flash Dots",
+  "play": "A pattern of dots lights up for a moment and the child taps the numeral that says how many there were.",
+  "key": "name briefly flashed dots without counting"
+ },
+ "ten-frame-flash": {
+  "title": "Ten-Frame Rebuild",
+  "play": "A ten-frame with counters flashes and hides, and the child puts counters into an empty frame to copy it from memory.",
+  "key": "rebuild a flashed ten-frame from memory"
+ },
+ "preschool-still-the-same": {
+  "title": "Still the Same?",
+  "play": "A group of toys is shuffled into a new layout (spread, packed or in a ring) and the child taps Same or Different to say whether the amount changed.",
+  "key": "judge whether count is unchanged after rearranging"
+ },
+ "preschool-which-row-has-more": {
+  "title": "Tricky Rows",
+  "play": "Two rows of objects sit side by side, one stretched long and one packed tight, and the child taps the row that has more.",
+  "key": "compare rows with different spacing, pick more"
+ },
+ "preschool-empty-basket": {
+  "title": "Empty Basket",
+  "play": "The child taps apples out of a basket one by one until it is empty, then picks the numeral for how many are left.",
+  "key": "remove all items, name the count left"
+ },
+ "preschool-is-zero-a-number": {
+  "title": "Zero Gate",
+  "play": "A gatekeeper only lets numbers through, and the child sorts cards such as 0, 7, letters and shapes into Number or Not a Number.",
+  "key": "sort cards into number or not, zero included"
+ },
+ "preschool-compare-groups": {
+  "title": "Pair Them Up",
+  "play": "The child draws a line from each item in one group to an item in the other and sees which group has leftovers.",
+  "key": "pair items across two groups, find leftovers"
+ },
+ "preschool-same-or-not": {
+  "title": "Make It Fair",
+  "play": "Two groups of treats are uneven, and the child adds or removes items from one group until both groups have the same amount.",
+  "key": "adjust one group to equal the other"
+ },
+ "preschool-which-has-more": {
+  "title": "More, Fewer, Same Chute",
+  "play": "Pairs of groups slide along a belt and the child sends each pair down the chute marked more, fewer or same.",
+  "key": "classify pairs of groups as more, fewer or same"
+ },
+ "preschool-give-n": {
+  "title": "Give Me Some",
+  "play": "The child taps a feeder to drop treats into an animal's bowl one at a time, and stops exactly at the number requested.",
+  "key": "drop items one at a time, stop at target"
+ },
+ "preschool-take-n": {
+  "title": "Leave Exactly",
+  "play": "A tray holds a bigger group, and the child removes pieces until exactly the asked number remains.",
+  "key": "remove items until exactly the target remains"
+ },
+ "preschool-number-hunt": {
+  "title": "Number Hunt",
+  "play": "A busy scene hides numerals among decorations, and the child finds the one that matches a group of dots shown at the top.",
+  "key": "find the matching numeral in a crowd"
+ },
+ "preschool-numeral-twins": {
+  "title": "Numeral Twins",
+  "play": "Numeral cards sit on one side and picture groups on the other, and the child draws a line from each numeral to the group with that amount.",
+  "key": "connect each numeral to its matching quantity"
+ },
+ "preschool-show-the-number": {
+  "title": "Key the Number",
+  "play": "A group of objects appears and the child taps the numeral keys to write how many there are.",
+  "key": "enter the numeral for a shown quantity"
+ },
+ "pop-up-one-more": {
+  "title": "Pop-Up One More",
+  "play": "A number is shown and several numbered bubbles pop up, and the child taps the bubble that is one more than the shown number.",
+  "key": "pick the number one more than shown"
+ },
+ "preschool-neighbour-houses": {
+  "title": "Neighbour Houses",
+  "play": "A street has one numbered house, and the child drags number plates to the empty houses just before and just after it.",
+  "key": "fill numbers directly before and after a given number"
+ },
+ "preschool-one-more-less": {
+  "title": "Tower Up, Tower Down",
+  "play": "The child adds or removes one block on a tower and changes the numeral sign to match the new amount.",
+  "key": "add or remove one item, update the numeral"
+ },
+ "preschool-count-backward": {
+  "title": "Frog Hops Back",
+  "play": "A frog starts on a numbered lily pad and the child taps pads in backward order down to 0 as it hops.",
+  "key": "tap numbered pads counting down from a start"
+ },
+ "preschool-count-on-from": {
+  "title": "Cover and Count On",
+  "play": "A covered group is labelled with its number and some loose items sit beside it, and the child counts on from the label to tell the total.",
+  "key": "count on from a labelled group to find total"
+ },
+ "preschool-hidden-bag": {
+  "title": "Hidden Bag",
+  "play": "A bag starts with a shown number of marbles, then marbles hop out one by one out of sight, and the child says how many are left inside.",
+  "key": "track how many remain as items leave hidden bag"
+ },
+ "rocket-countdown": {
+  "title": "Rocket Countdown",
+  "play": "A countdown starts from a number and the display fades partway, so the child keeps counting down in their head and taps LAUNCH exactly at zero.",
+  "key": "keep counting down silently, act at zero"
+ },
+ "line-up-the-cards": {
+  "title": "Line Up the Cards",
+  "play": "The child drags jumbled numeral cards 0 to 10 into the right order along a shelf.",
+  "key": "drag shuffled numeral cards into order 0-10"
+ },
+ "missing-card-hard": {
+  "title": "Missing Card",
+  "play": "A row of numeral cards has one card missing and the child picks from three choices which card belongs in the gap.",
+  "key": "name the missing card in a number row"
+ },
+ "preschool-number-track": {
+  "title": "Track Repair",
+  "play": "A number track has a few tiles swapped into the wrong places, and the child finds them and swaps them back.",
+  "key": "find swapped tiles on number track and fix"
+ },
+ "preschool-bigger-number": {
+  "title": "Beat the Number",
+  "play": "A target numeral is shown among a set of cards, and the child picks every card that is bigger than the target.",
+  "key": "select all cards bigger than a target"
+ },
+ "preschool-bigger-smaller-same": {
+  "title": "Crocodile Mouth",
+  "play": "A crocodile sits between two numerals and the child turns its mouth to open toward the bigger one, or shuts it if they are the same.",
+  "key": "choose the comparison sign between two numerals"
+ },
+ "decompose-to-ten": {
+  "title": "Slide the Divider",
+  "play": "A row of counters has a divider, and the child slides it to split the row into two parts and reads out the pair.",
+  "key": "slide divider to split a row into two parts"
+ },
+ "preschool-another-way": {
+  "title": "Make the Whole",
+  "play": "A whole number is shown with a pile of part cards, and the child picks the two cards that fit together to make it.",
+  "key": "pick two part cards that make the whole"
+ },
+ "preschool-two-hands": {
+  "title": "Two Hands",
+  "play": "The child raises fingers on a left and a right cartoon hand to make a number, then hunts for new ways to split it that are not yet in the list.",
+  "key": "show a number as fingers on two hands, find new splits"
+ },
+ "preschool-colour-the-nth": {
+  "title": "Colour the Nth",
+  "play": "A line of animals waits and the child colours the one at the named place, such as the third.",
+  "key": "colour the item at the named position"
+ },
+ "preschool-ordinal-or-count": {
+  "title": "Place or Amount?",
+  "play": "Phrases such as '3 ducks' and 'third duck' drop in and the child sorts each into a Place bin or a How Many bin.",
+  "key": "sort phrases into place or amount"
+ },
+ "preschool-who-is-nth": {
+  "title": "Race Places",
+  "play": "Runners cross a finish line and one is highlighted, and the child picks the place word (first to fifth, or last) that describes it.",
+  "key": "name a marked item's place in a line"
+ },
+ "preschool-pick-the-right-way": {
+  "title": "Spot the Backwards",
+  "play": "Several versions of a numeral are shown, some mirrored or oddly formed, and the child taps the one written correctly.",
+  "key": "pick the correctly formed numeral among faulty ones"
+ },
+ "trace-the-numeral": {
+  "title": "Trace the Numeral",
+  "play": "The child follows arrows with a finger to trace a numeral stroke by stroke in the right order.",
+  "key": "trace numeral along arrowed stroke path"
+ },
+ "trace-the-teens": {
+  "title": "Write the Teens",
+  "play": "A teen number word is spoken and the child writes both digits in the right order on a writing line, with a faint guide that fades.",
+  "key": "write two-digit numeral from spoken word"
+ },
+ "skip-count-hops": {
+  "title": "Skip-Count Hops",
+  "play": "A frog hops along a track and the child taps every second or fifth spot as the whole path chants along.",
+  "key": "tap every second or fifth spot along a track"
+ },
+ "tens-staircase": {
+  "title": "Tens Staircase",
+  "play": "The child stacks ten-rods one step at a time to build a staircase and chants 10, 20, 30 up to 100 as each step lands.",
+  "key": "stack ten-rods and chant tens to 100"
+ },
+ "syllabus-g2-counts-in-steps-of-2-3-5-10": {
+  "title": "Step Machine",
+  "play": "The child sets the start number and step size on a machine so that the numbers it prints match a target pattern, forwards or backwards.",
+  "key": "set start and step size to match a sequence"
+ },
+ "count-back-bridge-the-hundred": {
+  "title": "Bridge Planks",
+  "play": "A bridge counting backward crosses a hundred and has gaps, and the child drags numbered planks into the gaps so a walker can cross.",
+  "key": "fill planks counting back across a hundred"
+ },
+ "hundreds-odometer-count": {
+  "title": "Odometer",
+  "play": "A car's odometer wheels show a number and the child spins each digit wheel to show the next one as the number rolls over a hundred.",
+  "key": "turn digit wheels to show next number after rollover"
+ },
+ "syllabus-g2-counts-reads-writes-to-1000": {
+  "title": "Mile Markers",
+  "play": "A long road has milestone signs counting by 50s or 100s with some hidden, and the child types the missing three-digit numbers on a keypad.",
+  "key": "type hidden numbers in a count by 50s or 100s"
+ },
+ "number-dictation-cheque": {
+  "title": "Cheque from the Number Bank",
+  "play": "A banker speaks an amount aloud and the child types its digits into the boxes on a cheque, keeping a zero in any empty place.",
+  "key": "type digits for a spoken 3-digit number"
+ },
+ "number-name-match": {
+  "title": "Three-Way Number Cards",
+  "play": "Face-down cards hide digits, number words and expanded sums, and the child flips them to find triples that show the same number.",
+  "key": "match digit, word and expanded forms of one number"
+ },
+ "syllabus-g2-reads-writes-numbers-digits-words-expanded": {
+  "title": "Fix the Numeria Sign",
+  "play": "A signpost shows one number in digits, words and expanded form, but one version is wrong, so the child taps it and corrects it.",
+  "key": "find the form that disagrees, then repair it"
+ },
+ "digit-card-biggest-number": {
+  "title": "Make the Mightiest Number",
+  "play": "The child is dealt three digit cards and slides them into hundreds, tens and ones slots to build the biggest number, then the smallest.",
+  "key": "arrange three digit cards for greatest and least number"
+ },
+ "syllabus-g2-orders-numbers-to-1000": {
+  "title": "Number Stairs",
+  "play": "Four boulders with 3-digit numbers sit in a jumble and the child drags them onto stairs from lowest to highest, then picks the sign between two neighbours.",
+  "key": "order four 3-digit numbers and pick sign"
+ },
+ "last-digit-odd-even-sort": {
+  "title": "Odd Door, Even Door",
+  "play": "Numbers drop down the screen and the child sends each one through the odd or even door by looking at its last digit.",
+  "key": "sort falling numbers by last digit parity"
+ },
+ "odd-even-pairing-party": {
+  "title": "Pairing Party",
+  "play": "Guests arrive in a crowd and the child lines them up in pairs, sees whether anyone is left out, and then writes the matching double if all are paired.",
+  "key": "pair up a group, decide parity, write double"
+ },
+ "mystery-point-on-line": {
+  "title": "Mystery Flag on the Road",
+  "play": "A flag stands on a road marked 0, 500 and 1000 and the child works out its number and types it in.",
+  "key": "read the value of a marked point on a line"
+ },
+ "number-line-darts": {
+  "title": "Number Line Darts",
+  "play": "A number is called out and the child throws a dart at the spot on the 0 to 1000 line where it belongs, scoring more the closer it lands.",
+  "key": "place a given number on a 0-1000 line"
+ },
+ "syllabus-g2-places-numbers-on-number-line-0-1000": {
+  "title": "Put the Flag Right",
+  "play": "Number flags are planted on the line but one is in the wrong place, so the child finds it and drags it to where it should be.",
+  "key": "repair a wrongly placed number on a line"
+ },
+ "skip-count-rhythm-track": {
+  "title": "Drum the Count",
+  "play": "A drum beat keeps going and the child types the next number on every beat while counting in steps forwards or backwards from a start.",
+  "key": "type next skip-count numbers in time"
+ },
+ "skip-count-stepping-stones": {
+  "title": "Stepping Stone Stream",
+  "play": "At each hop the child picks the right stone from three that are showing numbers, to cross a stream in steps forwards or back.",
+  "key": "choose next number in a skip-count pattern"
+ },
+ "double-the-double-count": {
+  "title": "Double the Double",
+  "play": "A count in 2s runs along a path and the child taps only every second number, which turns it into the 4s, then again into the 8s.",
+  "key": "keep every second number to count in 4s, 8s"
+ },
+ "four-and-eight-train": {
+  "title": "The Number Train",
+  "play": "A train has carriages numbered in 4s or 8s with some labels missing, and the child drags number tiles onto the blank carriages.",
+  "key": "fill missing carriage numbers in 4s or 8s"
+ },
+ "fifty-coin-count": {
+  "title": "Treasure Chest Coins",
+  "play": "The child taps a pile of 50-coins one by one so the chest counter grows, then types the total after crossing a hundred.",
+  "key": "read running total counting coins in 50s"
+ },
+ "hundred-hop-rocket": {
+  "title": "Hundred Hop Rocket",
+  "play": "The rocket starts on a 3-digit planet and the child fires hundred-boosts up or down the ladder until it lands on the target planet.",
+  "key": "hop by hundreds from start to target"
+ },
+ "big-number-slide-reader": {
+  "title": "Block Board Reader",
+  "play": "The child slides thousand cubes and hundred flats onto a board and then reads the 4-digit number the blocks make.",
+  "key": "read 4-digit number from thousand and hundred blocks"
+ },
+ "meet-ten-thousand": {
+  "title": "Trading Post to Ten Thousand",
+  "play": "At a trading post the child swaps every ten hundred-flats for one thousand cube and keeps trading until the pile is as small as it can be, then names the total.",
+  "key": "regroup ten hundreds into a thousand"
+ },
+ "roman-clock-faces": {
+  "title": "Roman Clock Puzzle",
+  "play": "A clock face has some Roman numerals showing, and the child drags the matching digit tile onto each one, such as 9 onto IX.",
+  "key": "match digit tiles to Roman clock marks"
+ },
+ "roman-numeral-builder": {
+  "title": "Roman Stone Builder",
+  "play": "A target number is shown and the child assembles it from I, V, X, L and C stone tiles to make the Roman numeral.",
+  "key": "build a Roman numeral from tiles for a number"
+ },
+ "number-word-builder": {
+  "title": "Number Name Workshop",
+  "play": "A 4-digit numeral appears and the child assembles its name from word tiles, adding or leaving out the words that zeros call for.",
+  "key": "build number name from digits, handling zeros"
+ },
+ "syllabus-g3-reads-writes-orders-to-10000": {
+  "title": "Near-Miss Name Hunt",
+  "play": "A numeral is shown beside three names that sound almost alike, such as 6,205, 6,250 and 6,025, and the child picks the name that matches.",
+  "key": "choose the name matching a numeral among near-misses"
+ },
+ "biggest-number-cards": {
+  "title": "Spot the Difference Duel",
+  "play": "Two 4-digit numbers sit side by side and the child taps the first place where they differ, then says which is greater.",
+  "key": "find first differing place to compare two numbers"
+ },
+ "thousands-sorting-race": {
+  "title": "Squeeze It In",
+  "play": "A row of 4-digit numbers is already in order and the child drags a new number into the one gap where it fits.",
+  "key": "insert a number into its place in an ordered row"
+ },
+ "midpoint-finder": {
+  "title": "Halfway Gate",
+  "play": "A gate marks halfway on the 0 to 10,000 line and the child decides whether each number lands before or after it.",
+  "key": "judge a number against the halfway mark"
+ },
+ "syllabus-g3-places-numbers-on-number-line-to-10000": {
+  "title": "Thousand Sorting Bins",
+  "play": "The 0 to 10,000 line is split into thousand sections and the child drops each number into the section it lies in.",
+  "key": "sort numbers into the thousand they lie in"
+ },
+ "zoom-line-lander": {
+  "title": "Zoom Line Lander",
+  "play": "The child zooms into the line stage by stage, choosing the right thousand, then hundred, then ten, to land the craft on the target number.",
+  "key": "zoom in stage by stage to locate a number"
+ },
+ "skip-count-frog": {
+  "title": "Frog Leaps",
+  "play": "A frog leaps along lily pads in equal steps of 4, 6, 7, 8 or 9 and the child says which pad it will reach after a set number of leaps.",
+  "key": "predict landing after several equal hops"
+ },
+ "syllabus-g3-counts-in-multiples": {
+  "title": "Odd One in the Chain",
+  "play": "A chain of counted numbers has one wrong link and the child finds it and types the number that should be there.",
+  "key": "find the wrong number in a counting chain"
+ },
+ "quarter-coin-count": {
+  "title": "Quarter Purse",
+  "play": "The child takes 25-coins from a purse to pay an exact amount and sees how many coins it takes.",
+  "key": "choose how many 25s make an amount"
+ },
+ "thousand-steps": {
+  "title": "Back to the Bottom Step",
+  "play": "A few later steps on a staircase show their numbers and the child works backwards to say what the starting step was.",
+  "key": "work back from later counted numbers to the start"
+ },
+ "syllabus-g3-reads-roman-numerals-to-100": {
+  "title": "Split the Roman Stone",
+  "play": "A Roman numeral stone such as XXXIV breaks into parts the child names, and adding the parts gives the number.",
+  "key": "split a Roman numeral into parts and add"
+ },
+ "colder-or-warmer-cards": {
+  "title": "Colder Card Duel",
+  "play": "Two temperature cards appear, some below zero, and the child taps the colder one.",
+  "key": "pick the colder of two temperatures"
+ },
+ "thermometer-hop": {
+  "title": "Thermometer Flag Line-Up",
+  "play": "Temperature flags are dragged onto a tall thermometer so that they stand from coldest at the bottom to warmest at the top.",
+  "key": "place temperatures on a vertical thermometer"
+ },
+ "below-zero-lift": {
+  "title": "Below Zero Lift",
+  "play": "A lift in a building with floors under the ground moves a few floors at a time and the child names the floor it stops at.",
+  "key": "name the floor after moving down some floors"
+ },
+ "zero-crossing-count": {
+  "title": "Hop Over Zero",
+  "play": "A marker hops two at a time along a line that runs through zero and the child fills in each landing number.",
+  "key": "continue a count through zero in steps"
+ },
+ "syllabus-g4-reads-writes-orders-to-million": {
+  "title": "Number Inventor",
+  "play": "The child is given place clues such as a 0 in the hundred-thousands place and builds a number to fit them, then says its name.",
+  "key": "invent a number that meets place clues"
+ },
+ "bigger-number-duel": {
+  "title": "Draw and Place Duel",
+  "play": "Digit cards are drawn one at a time and the child must put each into a slot of a 7-digit number without moving it, trying to beat a rival's number.",
+  "key": "place drawn digits in slots to beat a rival"
+ },
+ "group-by-three-reader": {
+  "title": "Name the Groups",
+  "play": "A long number is split by commas and the child attaches billion, million or thousand labels to each group of three digits.",
+  "key": "label each comma group with its unit name"
+ },
+ "how-big-is-a-billion": {
+  "title": "Zero Ladder to a Billion",
+  "play": "The child adds zeros to a number three at a time and climbs a ladder of unit names until the number reaches a billion.",
+  "key": "add groups of three zeros to reach a unit"
+ },
+ "big-number-zoom-line": {
+  "title": "Label the Million Line",
+  "play": "A line from 0 to 1,000,000 is cut into equal parts and the child types the label on each unlabelled tick.",
+  "key": "label equal-part ticks on a million line"
+ },
+ "halfway-hunt": {
+  "title": "Halfway Hunt",
+  "play": "Two big landmark numbers are shown and the child drags a marker to the exact number halfway between them.",
+  "key": "find the number halfway between two big numbers"
+ },
+ "roman-clock-tower": {
+  "title": "Clock Tower Timeline",
+  "play": "Monuments with years in Roman numerals are placed along a timeline in the order they were built, earliest to latest.",
+  "key": "order Roman-numeral years on a timeline"
+ },
+ "syllabus-g4-reads-roman-numerals-to-1000": {
+  "title": "Change One Letter",
+  "play": "The child swaps a single symbol in a Roman year to make it worth exactly the target amount.",
+  "key": "change one symbol to reach a target Roman value"
+ },
+ "comma-style-compare": {
+  "title": "Comma Placer",
+  "play": "A plain row of digits appears with gaps between them, and the child taps where commas go for the Indian style and then the international style.",
+  "key": "place commas in a digit string by style"
+ },
+ "lakh-crore-reader": {
+  "title": "Lakh to Million Bridge",
+  "play": "A number written with lakh commas is shown and the child picks which of four numbers is worth the same in international commas.",
+  "key": "choose same-value number in the other comma style"
+ },
+ "temperature-swing-cards": {
+  "title": "Cut the Gap at Zero",
+  "play": "Two temperatures, one below and one above zero, are shown and the child splits the gap at zero, finds the two parts and adds them.",
+  "key": "split the gap at zero and add the parts"
+ },
+ "thermometer-walk": {
+  "title": "Thermometer Climb",
+  "play": "A climber walks up a tall thermometer or down a lift shaft from one temperature or floor to another while the child counts the steps.",
+  "key": "step a marker between two readings and count steps"
+ },
+ "place-value-billion-reader": {
+  "title": "Billion Reader",
+  "play": "Chunk cards like '5 billion', '62 million' and '9 thousand' sit in a tray, and the child drags them into the group boxes of a big place-value grid, filling any empty group with zeros to write the full numeral.",
+  "key": "assemble numeral from unit chunk cards, pad zeros"
+ },
+ "syllabus-g5-reads-orders-numbers-to-ten-million": {
+  "title": "Unit Bins",
+  "play": "Numerals up to ten million and beyond slide down a belt, and the child flicks each into the thousands, millions or billions bin according to the biggest group it is read with.",
+  "key": "sort numerals by their largest group unit"
+ },
+ "billion-scale-explorer": {
+  "title": "Build a Billion",
+  "play": "The child drags crates of 1,000 into a container until it flips into one bigger block, then repeats with those blocks until the counter reads one billion.",
+  "key": "stack thousands until they become next unit"
+ },
+ "how-long-is-a-billion-seconds": {
+  "title": "A Billion Seconds",
+  "play": "The child drags a pin on a timeline of minutes, days and years to guess how long a million seconds lasts, then watches it scale up a thousand times and moves the pin again for a billion seconds.",
+  "key": "estimate duration then scale up a thousandfold"
+ },
+ "big-number-duel": {
+  "title": "Big Number Duel",
+  "play": "Two big numbers are revealed one digit at a time from the left, and the child presses Stop as soon as they can tell which is bigger, scoring more for stopping earlier.",
+  "key": "reveal digits left to right, stop when winner decided"
+ },
+ "population-ranking-board": {
+  "title": "Ranking Board",
+  "play": "A board ranks towns from biggest to smallest population, but two neighbouring rows are in the wrong order, and the child finds them and swaps them into place.",
+  "key": "find and swap misordered pair in ranking"
+ },
+ "about-how-many-sign": {
+  "title": "About How Many?",
+  "play": "A short story gives an exact big number, and the child slides a rounding lens to the place that suits the story so the sign-painter can write an 'about' number.",
+  "key": "choose sensible rounding place for a context"
+ },
+ "round-the-headline": {
+  "title": "Round the Headline",
+  "play": "Newspaper headlines each show a rounded figure, and the child taps the one rounded wrongly, then fixes it using the exact number in the story.",
+  "key": "spot wrongly rounded figure and correct it"
+ },
+ "distance-from-zero-walk": {
+  "title": "Mirror at Zero",
+  "play": "A mirror stands at zero on the line, and the child drops a flag for the opposite number at the same distance on the other side, then reads how many steps each flag is from zero.",
+  "key": "place the opposite number at equal distance"
+ },
+ "syllabus-g5-orders-negatives-intervals-across-zero": {
+  "title": "Negatives and Intervals",
+  "play": "A gate opens over a stretch of the number line such as −5 to 2, and the child taps every floating integer card that lies inside the gate.",
+  "key": "select integers inside an interval across zero"
+ },
+ "temperature-ladder-order": {
+  "title": "Temperature Ladder",
+  "play": "Integer cards sit on ladder rungs, and the child orders them from coldest to warmest, then flips a switch to reorder the same cards by distance from zero.",
+  "key": "reorder integers by value, then by distance"
+ },
+ "hop-the-line-integers": {
+  "title": "Hop the Line",
+  "play": "An expression like −3 + 5 appears, and the child drags a hop arrow of the right length and direction from the start point on the line and reads where it lands.",
+  "key": "draw hop arrow for signed sum, read landing"
+ },
+ "integer-lift-game": {
+  "title": "Integer Lift",
+  "play": "A lift starts at one floor with a few buttons such as +4, −7 and +2, and the child presses a set of them so the lift ends at the target floor.",
+  "key": "choose button presses summing to target floor"
+ },
+ "temperature-gap-across-zero": {
+  "title": "Weather Log",
+  "play": "A weather log starts with one temperature, and the child types the new running temperature after each day's signed change card, passing below and above zero.",
+  "key": "update running total through signed daily changes"
+ },
+ "number-line-sort-race": {
+  "title": "Number Line Sort Race",
+  "play": "Cards showing fractions, decimals and negatives like 0.7, ¾, −1.5 and 3 must be dragged into slots from least to greatest before the timer runs out.",
+  "key": "order mixed fractions, decimals and negatives in a row"
+ },
+ "one-line-zoom": {
+  "title": "One Line for All",
+  "play": "A line has ticks labelled in different forms, and the child drags each number card onto the tick with the same value written another way, such as 0.75 onto ¾.",
+  "key": "match numbers to equal ticks in another form"
+ },
+ "which-number-is-hiding": {
+  "title": "Hidden Number",
+  "play": "A secret number hides behind a curtain, and the child plants 'greater than' and 'less than' flags on the line from clues until only a small stretch is left, then guesses it.",
+  "key": "narrow hidden number using greater-than, less-than clues"
+ },
+ "sign-pattern-detective": {
+  "title": "Sign Pattern Detective",
+  "play": "A table shows 3 × −4, 2 × −4, 1 × −4 with the answers climbing by 4, and the child continues the pattern past zero to discover what −1 × −4 must be.",
+  "key": "extend a product pattern past zero"
+ },
+ "sign-rules-tug-of-war": {
+  "title": "Sign Rules Tug of War",
+  "play": "Pullers on a rope are factors, and the child counts the negative pullers to decide whether the product team wins as plus or minus, then types the answer.",
+  "key": "decide product sign by counting negative factors"
+ },
+ "divide-and-check-machine": {
+  "title": "Divide and Check Machine",
+  "play": "The machine shows a division like −12 ÷ 3, the child types the quotient, then drops it into a checker that multiplies back and shows whether the original number returns.",
+  "key": "divide integers, verify by multiplying back"
+ },
+ "sign-slip-hunt": {
+  "title": "Sign Slip Hunt",
+  "play": "A page of division facts hides a few with the wrong sign, and the child taps each slip and rewrites the correct quotient.",
+  "key": "find wrong-sign quotients and correct them"
+ },
+ "sign-chain-relay": {
+  "title": "Sign Chain Relay",
+  "play": "A chain like −2 ? 5 ? 3 = −7 has empty operation slots, and the child picks × or + for each runner's baton so the chain hits the target.",
+  "key": "choose operations to make signed chain hit target"
+ },
+ "sign-sprint": {
+  "title": "Sign Sprint",
+  "play": "A bingo board holds signed answers, a caller shows products and quotients like −6 × 3, and the child stamps the matching cell before the next call.",
+  "key": "stamp board cell matching called signed result"
+ },
+ "rational-line-lander": {
+  "title": "Rational Line Lander",
+  "play": "The child turns a dial to choose how many equal parts the line is cut into, so that both −¾ and 0.2 land exactly on tick marks, then lands the markers.",
+  "key": "choose scale so both numbers sit on ticks"
+ },
+ "rational-arithmetic-relay": {
+  "title": "Rational Arithmetic Relay",
+  "play": "A sum mixes a fraction and a decimal such as −¾ + 0.25, and the child converts both to one form with a converter pad, then types the signed answer.",
+  "key": "convert to common form, add signed numbers"
+ },
+ "rational-jump-walk": {
+  "title": "Rational Jump Walk",
+  "play": "A walker stands at one point and wants to reach another on the line, and the child picks the jump card of the right size and direction that links them.",
+  "key": "find the jump linking two rational points"
+ },
+ "number-family-sort": {
+  "title": "Family Rings",
+  "play": "Nested rings for natural, integer, rational and 'not a fraction' sit on screen, and the child drags each number into the smallest ring it belongs to.",
+  "key": "place each number in its smallest family ring"
+ },
+ "which-family-wall": {
+  "title": "Which Family Wall",
+  "play": "A claim like 'every integer is a rational number' appears on the wall, and the child decides if it's true, and if not, picks a number card that breaks it.",
+  "key": "test an all-numbers claim, find counterexample"
+ },
+ "between-any-two": {
+  "title": "Between Any Two",
+  "play": "Two numbers such as 0.3 and 0.31 are shown, and the child types a number between them, which becomes a new bound, repeating to see how many times it can be done.",
+  "key": "repeatedly find number between, shrinking the gap"
+ },
+ "midpoint-hunt": {
+  "title": "Midpoint Hunt",
+  "play": "A line shows one end and the marked midpoint of a hidden segment, and the child drags the missing end flag to the right fraction or decimal.",
+  "key": "find missing endpoint from one end and midpoint"
+ },
+ "distance-across-zero": {
+  "title": "Rope Flags",
+  "play": "A flag stands at −7 and a rope of length 11 is given, and the child plants flags at both places the rope's other end could reach, one on each side.",
+  "key": "mark both points a set distance away"
+ },
+ "elevator-gap": {
+  "title": "Elevator Gap",
+  "play": "Two lifts each travel between a pair of floors above and below ground, and the child picks which lift covers the bigger gap.",
+  "key": "compare gaps of two pairs across zero"
+ },
+ "same-in-a-circle": {
+  "title": "Cottage Count Sort",
+  "play": "Groups of gnomes appear in lines, clumps, rings and wide scatters, and the child drags each group's picture to the cottage with the matching number door, so different-looking groups with the same count end up together.",
+  "key": "sort differently arranged groups into count bins"
+ },
+ "grab-a-handful": {
+  "title": "Picnic Plates",
+  "play": "Several plates each show a different number card, and the child shares acorns from one big pile so every plate gets exactly the amount on its card, with a happy bell when a plate is right.",
+  "key": "count out different amounts onto several plates"
+ },
+ "number-showdown": {
+  "title": "Wrong Crown Hunt",
+  "play": "Pairs of knights stand with a numeral banner each and a crown above one of them, and the child taps the pairs where the crown sits on the smaller number to take it away.",
+  "key": "spot wrongly crowned smaller numeral among pairs"
+ },
+ "number-word-match": {
+  "title": "Sign Painter's Gaps",
+  "play": "A shop sign shows a big numeral with its name written underneath but with the unit words missing, and the child drags million, thousand and hundred tiles into the gaps until the sign reads the number correctly.",
+  "key": "fill missing unit words in a number name"
+ },
+ "population-lineup": {
+  "title": "Smudged Sign Fix",
+  "play": "A ranked board of five towns has one population digit smudged, and the child turns a digit dial and watches whether the board stays in the right order, then locks in every digit that keeps it correct.",
+  "key": "choose digits that keep a ranked row valid"
+ },
+ "order-the-rationals": {
+  "title": "Robot's Reef Claim",
+  "play": "A robot diver claims which of two negative depths such as −¾ and −0.5 is higher, and the child stretches a measuring tape to each depth to test it, accepts or rejects the claim, then picks the rule card that explains why.",
+  "key": "test a claimed order of negatives, explain rule"
+ },
+ "count-on-hop-chart": {
+  "title": "Duckling Parade",
+  "play": "The first duckling in a long winding parade wears a number such as 67, and the child counts on along the line to tap the duckling that should wear a called number.",
+  "key": "find which item gets a counted-on number"
+ },
+ "missing-number-chart-patch": {
+  "title": "Fix the Number Chart",
+  "play": "Oddly shaped blank pieces have fallen out of a number chart up to 120, and the child works out which numbers each hole needs and drags in the piece that fits.",
+  "key": "fit numbered jigsaw pieces into chart holes"
+ },
+ "backwards-stairs": {
+  "title": "Backwards Dot Castle",
+  "play": "The child joins scattered numbered dots counting backwards from a number such as 83, drawing a hidden picture line by line.",
+  "key": "join dots in descending order to draw"
+ },
+ "skip-count-frog-hops": {
+  "title": "Frog's Fly Chase",
+  "play": "The child picks big leaps of 10 and small hops of 2, forwards or back, to land a frog exactly on a fly using as few jumps as possible.",
+  "key": "combine tens and twos to reach target"
+ },
+ "ten-jump-hundred-square": {
+  "title": "Kite Tails of Ten",
+  "play": "Loose numbered bows blow about, and the child ties each onto the kite tail where it belongs so every tail climbs or falls in tens.",
+  "key": "sort numbers into separate ten-step chains"
+ },
+ "five-hand-count": {
+  "title": "Muddy High Fives",
+  "play": "A line of handprints counts in fives but mud covers some last digits, and the child stamps a 0 or 5 onto each to restore the pattern.",
+  "key": "restore hidden ones digits in fives pattern"
+ },
+ "three-step-tracks": {
+  "title": "Meet at the Station",
+  "play": "One train stops every 3 squares and another every 5, and the child predicts and flags the first station where both will stop.",
+  "key": "find first shared stop of two step-counts"
+ },
+ "numeral-match-dash": {
+  "title": "Number Dash",
+  "play": "The child steers a running messenger into the lane whose gate shows the spoken number, dodging gates with swapped or backwards digits.",
+  "key": "steer to heard numeral, avoid digit swaps"
+ },
+ "syllabus-g1-reads-writes-to-100": {
+  "title": "Light-Up Signs",
+  "play": "The child sees bundles of ten and loose sticks, then switches light bars on and off to write that number on a two-digit sign.",
+  "key": "light segment bars to write counted amount"
+ },
+ "syllabus-g1-number-words-to-20": {
+  "title": "Number Word Crossword",
+  "play": "The child drags letter tiles into a small crossword where each clue is a numeral from 0 to 20 and the words share letters.",
+  "key": "spell number words into crossing grid"
+ },
+ "word-number-snap": {
+  "title": "Word Peek Pairs",
+  "play": "The child flips two face-down cards at a time, remembering where each one lies, to pair number words with their numerals.",
+  "key": "find hidden word and numeral pairs by memory"
+ },
+ "count-and-ordinal-race": {
+  "title": "Overtake Race",
+  "play": "Runners pass one another on screen, and the child keeps a chosen runner's place badge up to date from 1st to 20th.",
+  "key": "update a runner's place after each overtake"
+ },
+ "ordinal-queue-puzzle": {
+  "title": "Queue Puzzle",
+  "play": "The child arranges animals in a queue so that every clue, such as 'the fox is fourth' or 'the owl is just behind the fox', comes true.",
+  "key": "arrange a line to satisfy position clues"
+ },
+ "syllabus-g1-one-more-less-ten-more-less": {
+  "title": "Mystery Number Machine",
+  "play": "Numbers go into a machine and come out changed, and the child works out whether its hidden rule is 1 more, 1 less, 10 more or 10 less.",
+  "key": "infer one-or-ten rule from inputs and outputs"
+ },
+ "ten-more-chart-slide": {
+  "title": "Number Domino Trail",
+  "play": "The child lays dominoes end to end so that each number is exactly the 1 or 10 more or less that the joint asks for, until the trail reaches home.",
+  "key": "chain dominoes by one or ten changes"
+ },
+ "crocodile-mouth-compare": {
+  "title": "Hungry Crocodiles",
+  "play": "Two crocodiles with mouths already facing set ways sit in a row, and the child places three numbers around them so both comparisons are true.",
+  "key": "slot three numbers into a two-sign chain"
+ },
+ "syllabus-g1-compares-two-digit-numbers": {
+  "title": "Block Balance Builder",
+  "play": "The child sees a number and a <, > or = sign, then builds a number with ten-rods and cubes on the empty side to make the sentence true.",
+  "key": "build a number satisfying a given sign"
+ },
+ "number-line-lander": {
+  "title": "Flags Either Side",
+  "play": "A lander hovers over an unmarked part of a number line with its number showing, and the child chooses the two tens flags to plant just below and above it.",
+  "key": "choose the two tens bracketing a number"
+ },
+ "syllabus-g1-orders-numbers-to-100": {
+  "title": "No Moving Back",
+  "play": "Numbers arrive one at a time and the child locks each into one of several empty slots, leaving room so the whole row ends up in order.",
+  "key": "place arriving numbers into fixed slots, keeping order"
+ },
+ "guess-jar-check": {
+  "title": "Guess the Jar",
+  "play": "The child guesses how many beans are in a jar, tips them out, and loops them into tens to see how close the guess was.",
+  "key": "guess, then loop tens to check total"
+ },
+ "syllabus-g1-estimates-up-to-50": {
+  "title": "Scoop About Thirty",
+  "play": "With a jar of ten to compare against, the child pours different-sized scoops without counting until another jar holds about the asked amount, then checks it.",
+  "key": "scoop an approximate amount using a ten benchmark"
+ },
+ "count-back-rocket": {
+  "title": "Crack the Ten",
+  "play": "The child feeds a hungry number muncher one cube at a time from a pile of ten-rods and loose cubes, cracking open a rod when the loose ones run out, and sets the number dial to how many are left after each bite.",
+  "key": "break a ten, keep counting back"
+ }
+}

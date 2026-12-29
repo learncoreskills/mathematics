@@ -1,0 +1,15 @@
+{
+  "id": "spot-the-slip-worked-solution",
+  "version": "2.0.0",
+  "interfaceVersion": 1,
+  "format": "choice",
+  "grade": "G5",
+  "competencyIds": [
+    "math.mathematical-reasoning.finds-own-mistake-in-wrong-answer"
+  ],
+  "tiers": [
+    1,
+    2
+  ],
+  "icon": "🕵️"
+}

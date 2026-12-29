@@ -1,0 +1,15 @@
+{
+  "id": "syllabus-g4-solves-measurement-problems-four-operations",
+  "version": "2.0.0",
+  "interfaceVersion": 1,
+  "format": "choice",
+  "grade": "G4",
+  "competencyIds": [
+    "math.measurement.solves-measurement-problems-four-operations"
+  ],
+  "tiers": [
+    1,
+    2
+  ],
+  "icon": "🧪"
+}

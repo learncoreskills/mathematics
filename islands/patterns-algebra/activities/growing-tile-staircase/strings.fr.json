@@ -1,0 +1,13 @@
+{
+  "label": "L'escalier qui grandit",
+  "hint.1": "Regarde la forme 1, puis la forme 2. Quels carreaux sont nouveaux ?",
+  "hint.2": "Chaque forme garde les anciens carreaux et en ajoute toujours le même nombre.",
+  "hint.3": "Construis d'abord la forme 3. Puis ajoute les nouveaux carreaux là où l'escalier grandit.",
+  "reason.copied": "C'est la forme 3. La suivante est plus grande, alors ajoute les nouveaux carreaux.",
+  "reason.short": "C'est la forme 4. Fais grandir l'escalier encore une fois.",
+  "reason.few": "Il faut plus de carreaux. Compte les nouveaux dans chaque forme.",
+  "reason.many": "Il y a des carreaux en plus. Chaque nouvelle forme ajoute le même nombre.",
+  "reason.place": "Le compte est bon. Regarde comment l'escalier tourne et mets les carreaux là.",
+  "reason.rule": "Ton escalier est juste. Compte seulement les nouveaux carreaux d'une forme à l'autre.",
+  "description": "Construis la marche suivante d'un escalier qui grandit de la même quantité à chaque fois."
+}

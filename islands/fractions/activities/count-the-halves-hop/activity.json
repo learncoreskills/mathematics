@@ -1,0 +1,14 @@
+{
+  "id": "count-the-halves-hop",
+  "version": "1.0.0",
+  "interfaceVersion": 1,
+  "format": "choice",
+  "competencyIds": [
+    "math.fractions.counts-in-halves-and-quarters"
+  ],
+  "tiers": [
+    1,
+    2
+  ],
+  "icon": "🐸"
+}

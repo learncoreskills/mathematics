@@ -1,0 +1,15 @@
+{
+  "id": "calculator-keystroke-detective",
+  "version": "2.0.0",
+  "interfaceVersion": 1,
+  "format": "choice",
+  "grade": "G5",
+  "competencyIds": [
+    "math.mathematical-reasoning.uses-calculator-correctly-checks-estimate"
+  ],
+  "tiers": [
+    1,
+    2
+  ],
+  "icon": "🧮"
+}

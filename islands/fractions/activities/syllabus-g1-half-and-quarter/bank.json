@@ -1,0 +1,106 @@
+[
+  {
+    "key": "f0",
+    "kind": "find",
+    "tier": 1,
+    "correctValue": 4
+  },
+  {
+    "key": "f1",
+    "kind": "find",
+    "tier": 1,
+    "correctValue": 3
+  },
+  {
+    "key": "f2",
+    "kind": "find",
+    "tier": 1,
+    "correctValue": 2
+  },
+  {
+    "key": "f3",
+    "kind": "find",
+    "tier": 1,
+    "correctValue": 5
+  },
+  {
+    "key": "f4",
+    "kind": "find",
+    "tier": 2,
+    "correctValue": 3
+  },
+  {
+    "key": "f5",
+    "kind": "find",
+    "tier": 2,
+    "correctValue": 8
+  },
+  {
+    "key": "f6",
+    "kind": "find",
+    "tier": 2,
+    "correctValue": 4
+  },
+  {
+    "key": "f7",
+    "kind": "find",
+    "tier": 2,
+    "correctValue": 10
+  },
+  {
+    "key": "s0",
+    "kind": "split",
+    "tier": 1,
+    "correctIndex": 1,
+    "options": 2
+  },
+  {
+    "key": "s1",
+    "kind": "split",
+    "tier": 1,
+    "correctIndex": 0,
+    "options": 2
+  },
+  {
+    "key": "s2",
+    "kind": "split",
+    "tier": 1,
+    "correctIndex": 1,
+    "options": 2
+  },
+  {
+    "key": "s3",
+    "kind": "split",
+    "tier": 1,
+    "correctIndex": 0,
+    "options": 2
+  },
+  {
+    "key": "s4",
+    "kind": "split",
+    "tier": 2,
+    "correctIndex": 1,
+    "options": 2
+  },
+  {
+    "key": "s5",
+    "kind": "split",
+    "tier": 2,
+    "correctIndex": 0,
+    "options": 2
+  },
+  {
+    "key": "s6",
+    "kind": "split",
+    "tier": 2,
+    "correctIndex": 1,
+    "options": 2
+  },
+  {
+    "key": "s7",
+    "kind": "split",
+    "tier": 2,
+    "correctIndex": 0,
+    "options": 2
+  }
+]

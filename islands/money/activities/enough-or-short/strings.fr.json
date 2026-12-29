@@ -1,0 +1,4 @@
+{
+  "label": "Assez ou pas assez ?",
+  "description": "Trie les clients qui ont assez de ceux qui n'ont pas assez, et trouve combien il leur en faut de plus."
+}

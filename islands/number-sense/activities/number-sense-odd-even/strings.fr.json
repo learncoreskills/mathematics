@@ -1,0 +1,7 @@
+{
+  "label": "Pair et impair",
+  "odd": "Impair",
+  "even": "Pair",
+  "identify": "{n} est-il pair ou impair ?",
+  "oddOneOut": "Quel nombre est l'intrus ?"
+}

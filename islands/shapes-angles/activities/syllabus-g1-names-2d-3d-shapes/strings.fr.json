@@ -1,0 +1,21 @@
+{
+  "label": "Trésors de la marée : plat ou solide ?",
+  "ui.title.geo.shapecart": "Trésors de la marée",
+  "q.shapecart": "{n} formes arrivent sur l'eau. Pour chacune, touche Plate ou Solide. Puis touche son nom.",
+  "cart.flat": "Plate",
+  "cart.solid": "Solide",
+  "cart.kinds": "Plate ou solide",
+  "cart.names": "Noms des formes",
+  "cart.shape": "Forme",
+  "cart.row": "Formes sur l'eau",
+  "cart.pyramid": "Pyramide",
+  "reason.is-flat": "Une de ces formes est mince, comme un dessin sur une feuille. Elle est donc plate.",
+  "reason.is-solid": "Une de ces formes est épaisse. Tu pourrais la tenir : c'est un solide.",
+  "reason.solid-name": "Regarde encore chaque solide. Est-il rond ? A-t-il une pointe ? Ses faces sont-elles des carrés ?",
+  "reason.round": "Un cercle est rond, sans coins. Les autres formes plates ont des coins.",
+  "reason.four-sides": "Un carré a 4 côtés de même longueur. Ces rectangles ont 2 grands côtés et 2 petits côtés.",
+  "reason.count-sides": "Compte les côtés droits de chaque forme plate. Puis trouve son nom.",
+  "hint.1": "Une forme plate est mince, comme un dessin. Un solide est épais, et tu pourrais le tenir.",
+  "hint.2": "Pour une forme plate, compte les côtés droits. Un cercle n'en a pas.",
+  "hint.3": "Pour un solide, cherche les parties rondes, les pointes et les faces carrées."
+}

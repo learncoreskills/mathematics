@@ -1,0 +1,16 @@
+{
+  "id": "think-add-to-subtract",
+  "version": "3.0.0",
+  "interfaceVersion": 1,
+  "format": "choice",
+  "grade": "G1",
+  "competencyIds": [
+    "math.mental-mathematics.add-subtract-within-20"
+  ],
+  "tiers": [
+    1,
+    2,
+    3
+  ],
+  "icon": "💭"
+}

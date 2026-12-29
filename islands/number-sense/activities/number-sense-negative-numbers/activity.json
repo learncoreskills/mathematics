@@ -1,0 +1,17 @@
+{
+  "id": "number-sense-negative-numbers",
+  "version": "1.0.0",
+  "interfaceVersion": 1,
+  "format": "choice",
+  "competencyIds": [
+    "math.number-sense.negative-numbers"
+  ],
+  "tiers": [
+    1,
+    2,
+    3,
+    4,
+    5
+  ],
+  "icon": "🌡️"
+}

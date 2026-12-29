@@ -1,0 +1,927 @@
+{
+  "G4-NS-1": {
+    "title": "Lire et écrire les nombres jusqu'aux millions",
+    "description": "Lit et écrit 3 070 400 comme « trois millions soixante-dix mille quatre cents » et inversement.",
+    "ideas": {
+      "number-word-match": "associer les nombres chiffrés à leur écriture en lettres ou à leur lecture à voix haute, avec des pièges de zéros au milieu (association)"
+    }
+  },
+  "G4-NS-2": {
+    "title": "Comparer et ranger les nombres jusqu'aux millions",
+    "description": "Décide que 4 206 090 est plus grand que 4 196 999 en comparant à partir du rang le plus élevé et range 4 ou 5 nombres de ce type.",
+    "ideas": {
+      "bigger-number-duel": "duel de cartes : former le plus grand nombre avec des cartes-chiffres et le comparer à celui d'un partenaire (jeu)",
+      "population-lineup": "ranger du plus petit au plus grand des grands nombres de la vie réelle (villes, stades, montagnes) (tri)"
+    }
+  },
+  "G4-NS-3": {
+    "title": "Lire les milliards par tranches de 3 chiffres (bonus)",
+    "description": "Lit 2 340 000 000 comme « deux milliards trois cent quarante millions » en lisant chaque tranche de trois chiffres.",
+    "ideas": {
+      "group-by-three-reader": "glisser les séparateurs de tranches à leur place et lire chaque tranche à voix haute (construction)",
+      "how-big-is-a-billion": "histoire d'échelle : 1 000 millions empilés, comparés à des secondes ou à des pas (histoire)"
+    }
+  },
+  "G4-NS-4": {
+    "title": "Placer de grands nombres sur une droite graduée",
+    "description": "Place 640 000 sur une droite de 0 à 1 000 000 et trouve le milieu de 2 000 000 et 3 000 000 (la partie milliards est un approfondissement).",
+    "ideas": {
+      "big-number-zoom-line": "droite graduée zoomable de 0 à 1 000 000 000 : poser une épingle, l'échelle se précise pour vérifier l'estimation",
+      "halfway-hunt": "trouver le nombre situé à mi-chemin entre deux grands nombres sur une droite (énigme)"
+    }
+  },
+  "G4-NS-5": {
+    "title": "Chiffres romains jusqu'à M (local)",
+    "description": "Lit XIV, XLIX et MCMXC ainsi que la date gravée sur un monument.",
+    "ideas": {
+      "roman-clock-tower": "lire des chiffres romains sur des horloges et des dates de bâtiments (recherche et lecture)"
+    }
+  },
+  "G4-NS-6": {
+    "title": "Virgules lakh/crore (local)",
+    "description": "Lit 12,50,000 comme « douze lakhs cinquante mille » et sait que cela vaut 1 250 000.",
+    "ideas": {
+      "lakh-crore-reader": "passer d'une écriture à tranches de 3 chiffres à celle en lakh/crore et lire le nombre à voix haute en course",
+      "comma-style-compare": "trier des nombres écrits des deux façons en paires égales (association)"
+    }
+  },
+  "G4-NS-7": {
+    "title": "Compter à rebours en passant par zéro",
+    "description": "Compte 3, 1, −1, −3 sur une droite graduée et dit ce qui vient après −2 en remontant.",
+    "ideas": {
+      "below-zero-lift": "histoire : un ascenseur, une benne de mine et un thermomètre passent par zéro ; l'enfant les guide et note la position et le saut",
+      "zero-crossing-count": "sauter en avant et en arrière sur une droite en passant par zéro pour atteindre la cible (jeu)"
+    }
+  },
+  "G4-NS-8": {
+    "title": "Écart entre un nombre négatif et un nombre positif",
+    "description": "Trouve l'écart entre −4 °C et 7 °C (11 degrés) ou entre l'étage −2 et l'étage 3 (5 étages).",
+    "ideas": {
+      "thermometer-walk": "déplacer un personnage le long d'un thermomètre vertical pour répondre aux cartes « de combien fait-il plus chaud ? »",
+      "temperature-swing-cards": "associer deux températures ou deux étages à leur différence (cartes à associer)"
+    }
+  },
+  "G4-PV-1": {
+    "title": "Valeur des chiffres jusqu'aux millions",
+    "description": "Dit que le 4 de 3 482 150 vaut 400 000 et que le 3 vaut 3 000 000.",
+    "ideas": {
+      "digit-value-sort": "trier les cartes-chiffres d'un nombre selon leur valeur (tri)"
+    }
+  },
+  "G4-PV-2": {
+    "title": "Forme développée et règle du dix fois plus",
+    "description": "Écrit 3 482 150 comme 3 000 000 + 400 000 + … et explique pourquoi le 8 vaut dix fois le 8 situé un rang à sa droite.",
+    "ideas": {
+      "expanded-form-builder": "construire un nombre à partir de cartes de valeur et le lire (construction)",
+      "ten-times-ladder": "grimper à une échelle dont chaque barreau vaut 10 fois le précédent (jeu)"
+    }
+  },
+  "G4-PV-3": {
+    "title": "Valeur des chiffres décimaux jusqu'aux centièmes",
+    "description": "Dit que chaque chiffre de 2,71 vaut 2, 7/10 et 1/100, et écrit 3,47 = 3 + 4/10 + 7/100 en forme développée. Les millièmes sont en G5-PV-6.",
+    "ideas": {
+      "decimal-place-value-hundredths": "dire et écrire la valeur de chaque chiffre d'un décimal jusqu'aux centièmes (exploration)",
+      "hundredths-magnifier": "une loupe zoome dans un tableau de numération, des dixièmes aux centièmes, puis on écrit le nombre décimal en forme développée (exploration)"
+    }
+  },
+  "G4-PV-4": {
+    "title": "Arrondir un entier à une position donnée",
+    "description": "Arrondit 458 372 à 458 000 (millier le plus proche) et à 460 000 (dizaine de mille la plus proche) et explique pourquoi.",
+    "ideas": {
+      "round-to-the-landmark": "jeu : un nombre roule sur une colline entre deux repères ; l'enfant décide où il s'arrête et à quel rang",
+      "rounding-place-chooser": "choisir la bonne valeur arrondie pour un rang donné parmi des propositions (quiz)"
+    }
+  },
+  "G4-PV-5": {
+    "title": "Multiplier, diviser un entier par 10, 100, 1000",
+    "description": "Décale les chiffres pour obtenir 45 × 100 = 4 500 et 4 500 ÷ 1 000 = 4,5.",
+    "ideas": {
+      "digit-slider-machine": "construire une machine ×10 / ÷1 000 en faisant glisser des tuiles-chiffres de part et d'autre de la virgule, puis prévoir le résultat"
+    }
+  },
+  "G4-PV-6": {
+    "title": "Diviser des multiples de 10 et 100 par 10 et 100",
+    "description": "Dit que 4 500 ÷ 100 = 45, les chiffres se décalant vers la droite, comme l'opération inverse de × 100.",
+    "ideas": {
+      "undo-the-shift": "fais le décalage à l'envers : chaque carte × 100 a sa carte ÷ 100 ; jeu d'association",
+      "shift-or-zero-trap": "chasse à l'erreur : repérer où « on ajoute juste un zéro » ou un mauvais décalage a mené à l'erreur"
+    }
+  },
+  "G4-OP-1": {
+    "title": "Addition et soustraction posées de grands nombres",
+    "description": "Pose 4 687 + 2 759 et 5 003 − 2 768 en colonnes, avec retenues et échanges à travers les zéros.",
+    "ideas": {
+      "column-regroup-blocks": "faire les retenues et les échanges avec des blocs de base dix pendant que la somme en colonnes se met à jour (manipulation)",
+      "subtraction-error-hunt": "trouver l'échange erroné dans une soustraction posée résolue (chasse à l'erreur)"
+    }
+  },
+  "G4-OP-2": {
+    "title": "Vérifier un calcul par estimation et par l’inverse",
+    "description": "Vérifie 5 003 − 2 768 = 2 235 en arrondissant à 5 000 − 2 800 et en additionnant 2 235 + 2 768.",
+    "ideas": {
+      "inverse-check-detective": "décider quelle réponse résiste à la vérification par l'opération inverse (énigme)"
+    }
+  },
+  "G4-OP-3": {
+    "title": "Additionner et soustraire des décimaux en colonnes",
+    "description": "Aligne les virgules pour calculer 12,4 + 3,85 et 7 − 2,35, ainsi qu'un cas avec 3 décimales, 2,375 + 1,4.",
+    "ideas": {
+      "line-up-the-point": "glisser les chiffres dans des colonnes alignées, la virgule servant de colonne vertébrale (construction)"
+    }
+  },
+  "G4-OP-4": {
+    "title": "Multiplier un nombre de 3 ou 4 chiffres par un chiffre",
+    "description": "Calcule 4 237 × 6 avec un modèle d'aire, puis en colonne.",
+    "ideas": {
+      "area-model-builder": "construire un rectangle avec des blocs de base dix et lire les produits partiels",
+      "carry-the-crate": "multiplication posée avec des caisses qui se reportent au rang suivant (jeu)"
+    }
+  },
+  "G4-OP-5": {
+    "title": "Découvrir 4 chiffres × 2 chiffres",
+    "description": "Calcule 1 246 × 23 avec deux lignes de produits partiels qu'on additionne (découverte seulement).",
+    "ideas": {
+      "area-model-builder": "faire glisser et découper des rectangles pour 23 × 14",
+      "partial-product-lanes": "déposer chaque produit partiel dans sa ligne et faire le total (construction)"
+    }
+  },
+  "G4-OP-6": {
+    "title": "Multiplier et diviser un décimal par un nombre entier",
+    "description": "Obtient 2,5 × 4 = 10, 3,2 × 3 = 9,6 et un cas avec centièmes, 1,25 × 4 = 5, et partage 4,8 ÷ 4 = 1,2 (découverte seulement).",
+    "ideas": {
+      "decimal-times-whole-grid": "répéter une quantité coloriée sur une grille de 100 et lire le total, ou la partager en parts égales (visuel)"
+    }
+  },
+  "G4-OP-7": {
+    "title": "Diviser un nombre de 4 chiffres par un chiffre",
+    "description": "Calcule 735 ÷ 5 et 4 284 ÷ 6 en partageant rang par rang (division posée courte).",
+    "ideas": {
+      "share-out-long-division": "manipulation : partager des blocs de base dix en groupes égaux, échanger des dizaines contre des unités et noter chaque étape",
+      "short-division-stairs": "faire descendre les chiffres sur un escalier en écrivant le quotient et le reste (construction)"
+    }
+  },
+  "G4-OP-8": {
+    "title": "Décider quoi faire du reste",
+    "description": "Répond à « 58 enfants, 8 par bus » par 8 bus (on arrondit au-dessus) et à « 58 bonbons, 8 par boîte » par 7 boîtes (on ignore le reste).",
+    "ideas": {
+      "remainder-sort-stories": "trier des histoires : arrondir au-dessus, ignorer le reste ou le garder en fraction (tri de cartes)"
+    }
+  },
+  "G4-OP-9": {
+    "title": "Découvrir la division par un nombre de 2 chiffres",
+    "description": "Calcule 156 ÷ 12 en retirant des multiples de 12 (découverte, reste entier seulement).",
+    "ideas": {
+      "chunking-by-tens": "retirer des paquets de 10 fois et de 5 fois le diviseur jusqu'à ce qu'il n'en reste plus (construction)"
+    }
+  },
+  "G4-OP-10": {
+    "title": "« Fois plus » ou « de plus que »",
+    "description": "Dit que 12 est « 3 fois plus que 4 » mais « 8 de plus que 4 ».",
+    "ideas": {
+      "times-or-more-sort": "tri de cartes : classer des phrases d'histoires en « fois plus » ou « de plus que », avec une manche aux formulations piégeuses"
+    }
+  },
+  "G4-OP-11": {
+    "title": "Distributivité et associativité",
+    "description": "Calcule 25 × 4 × 7 comme 100 × 7 et 6 × 98 comme 6 × 100 − 6 × 2.",
+    "ideas": {
+      "regroup-factors-race": "réordonner les facteurs pour obtenir un produit rond et battre la montre (jeu)",
+      "split-and-multiply-builder": "décomposer un facteur sur un tableau de points et additionner les produits partiels (construction)"
+    }
+  },
+  "G4-OP-12": {
+    "title": "Priorité des opérations sans parenthèses",
+    "description": "Calcule 3 + 4 × 2 = 11 et 20 − 12 ÷ 4 = 17 en faisant × et ÷ avant + et −.",
+    "ideas": {
+      "order-of-operations-error-hunt": "chasse à l'erreur : trouver l'étape d'un exemple résolu qui a été faite dans le mauvais ordre",
+      "operation-order-race": "faire glisser les opérations dans le bon ordre, avec un score selon la vitesse (jeu)"
+    }
+  },
+  "G4-OP-13": {
+    "title": "Parenthèses dans les expressions",
+    "description": "Montre que (3 + 4) × 2 = 14 et place des parenthèses dans 2 + 3 × 4 pour obtenir 20.",
+    "ideas": {
+      "bracket-bonanza": "énigme : placer des parenthèses dans une suite de nombres et de signes pour atteindre un objectif",
+      "bracket-or-not-match": "associer des expressions avec et sans parenthèses à leur valeur (association)"
+    }
+  },
+  "G4-OP-14": {
+    "title": "Multiplier 2 chiffres par 2 chiffres",
+    "description": "Calcule 34 × 27 avec un modèle d'aire (30 × 27 + 4 × 27), puis en colonne avec deux lignes de produits partiels.",
+    "ideas": {
+      "area-model-builder": "faire glisser et découper des rectangles pour 23 × 14",
+      "two-by-two-box-method": "remplir une grille de quatre cases de produits partiels, puis la relier à la multiplication posée (construction)"
+    }
+  },
+  "G4-FL-1": {
+    "title": "Calculer mentalement avec des multiples de 10 et 100",
+    "description": "Calcule 30 × 40 = 1 200 et 2 400 ÷ 6 = 400 à partir de la table de base.",
+    "ideas": {
+      "zero-count-sprint": "faits en rafale avec des indices pour compter les zéros qui s'estompent peu à peu (entraînement)"
+    }
+  },
+  "G4-FL-2": {
+    "title": "Additionner et soustraire en arrondissant puis en compensant",
+    "description": "Calcule 346 + 99 comme 346 + 100 − 1 et 502 − 298 comme 502 − 300 + 2.",
+    "ideas": {
+      "near-ten-jump": "sauter jusqu'au nombre rond voisin sur une droite, puis corriger (construction)"
+    }
+  },
+  "G4-FL-3": {
+    "title": "Doubler et diviser par deux pour simplifier",
+    "description": "Transforme 16 × 25 en 8 × 50 puis en 4 × 100 = 400.",
+    "ideas": {
+      "double-half-machine": "des paires de nombres passent dans une machine à doubler et à diviser par deux jusqu'à ce que le produit soit facile (énigme)"
+    }
+  },
+  "G4-FL-4": {
+    "title": "Estimer des produits",
+    "description": "Estime 48 × 6 comme 50 × 6 = 300 et décide si 288 est vraisemblable.",
+    "ideas": {
+      "round-then-multiply-bet": "parier sur un intervalle pour un produit, puis découvrir la réponse exacte (jeu)"
+    }
+  },
+  "G4-FL-5": {
+    "title": "Estimer des quotients avec des nombres amis",
+    "description": "Estime 412 ÷ 8 comme 400 ÷ 8 = 50 avec des nombres compatibles.",
+    "ideas": {
+      "compatible-numbers-match": "associer chaque division à son nombre ami (association)"
+    }
+  },
+  "G4-FL-6": {
+    "title": "Choisir la meilleure stratégie de calcul mental",
+    "description": "Choisit la compensation pour 346 + 99, le double et la moitié pour 16 × 25 et les tables avec des dizaines pour 30 × 40.",
+    "ideas": {
+      "strategy-picker": "voir un calcul, choisir la stratégie la plus astucieuse et la justifier (quiz)",
+      "mental-or-paper-sort": "trier des calculs entre « facile dans ma tête » et « il me faut du papier » (tri)"
+    }
+  },
+  "G4-FL-7": {
+    "title": "Tables jusqu’à 12 × 12 et divisions associées",
+    "description": "Retrouve tout de suite 7 × 8 = 56, 12 × 11 = 132 et 132 ÷ 12 = 11.",
+    "ideas": {
+      "times-table-fact-sprint": "entraînement chronométré sur les tables jusqu'à 12 × 12, qui revient sur les faits ratés (entraînement)",
+      "fact-family-match": "associer chaque multiplication à ses deux divisions (association)"
+    }
+  },
+  "G4-NT-1": {
+    "title": "Trouver les paires de facteurs jusqu'à 100",
+    "description": "Liste toutes les paires de facteurs de 36 : 1×36, 2×18, 3×12, 4×9, 6×6.",
+    "ideas": {
+      "factor-rainbow": "relier les paires de facteurs par des arcs-en-ciel jusqu'à ce qu'il n'en manque plus (construction)"
+    }
+  },
+  "G4-NT-2": {
+    "title": "Reconnaître les multiples",
+    "description": "Dit que 56 est un multiple de 7 et liste les multiples de 9 jusqu'à 100.",
+    "ideas": {
+      "multiple-hopper": "sauter sur la droite graduée par sauts réguliers et marquer chaque arrivée (jeu)"
+    }
+  },
+  "G4-NT-3": {
+    "title": "Diviseurs communs de deux nombres",
+    "description": "Trouve que 12 et 18 ont en commun 1, 2, 3 et 6.",
+    "ideas": {
+      "common-factor-venn-sort": "faire glisser les diviseurs de deux nombres dans un diagramme de Venn et trouver ceux qu'ils partagent",
+      "shared-factor-match": "associer des paires de nombres à la liste de leurs diviseurs communs (association)"
+    }
+  },
+  "G4-NT-4": {
+    "title": "Nombre premier ou composé jusqu'à 100",
+    "description": "Décide que 47 est premier et que 51 (3 × 17) est composé.",
+    "ideas": {
+      "sieve-sweep": "barrer les multiples sur une grille de 100 jusqu'à ce qu'il ne reste que les nombres premiers (construction)"
+    }
+  },
+  "G4-NT-5": {
+    "title": "Critères de divisibilité par 2, 5 et 10",
+    "description": "Sait que 3 460 est divisible par 2, 5 et 10 et que 1 375 l'est seulement par 5.",
+    "ideas": {
+      "divisible-sort-chutes": "faire tomber les nombres dans les goulottes de 2, de 5, de 10 ou d'aucun (tri)"
+    }
+  },
+  "G4-NT-6": {
+    "title": "Nombres carrés et ²",
+    "description": "Construit 7² = 49 avec des carreaux et reconnaît 36 et 81 comme des carrés ; connaît les carrés jusqu'à 12².",
+    "ideas": {
+      "square-and-cube-builder": "construire des carrés avec des carreaux et des cubes avec des blocs, puis repérer quels totaux sont des carrés",
+      "square-number-spotter": "repérer les carrés dans une grille de nombres mélangés (recherche)"
+    }
+  },
+  "G4-NT-7": {
+    "title": "Nombres cubes et ³",
+    "description": "Construit 3³ = 27 avec des blocs et lit 2³ comme 2 × 2 × 2 = 8 ; connaît les cubes jusqu'à 5³ (125).",
+    "ideas": {
+      "square-and-cube-builder": "construire des carrés avec des carreaux et des cubes avec des blocs, puis repérer quels totaux sont des carrés",
+      "cube-stack-counter": "empiler des cubes unités pour former de plus grands cubes et compter le total (construction)",
+      "power-notation-match": "associer des expressions avec ² et ³ aux produits répétés correspondants (association)"
+    }
+  },
+  "G4-NT-8": {
+    "title": "Multiples communs de deux nombres (préparation 5e)",
+    "description": "Liste les multiples de 4 et de 6 et trouve ceux qu'ils ont en commun : 12, 24.",
+    "ideas": {
+      "common-multiple-hopper": "deux sauteurs avancent sur une même droite de 4 en 4 et de 6 en 6 et se retrouvent sur les arrivées communes (jeu)",
+      "shared-multiple-grid": "colorier les multiples de deux nombres sur une grille de 100 et lire ce qu'ils ont en commun (recherche)"
+    }
+  },
+  "G4-FR-1": {
+    "title": "Trouver des fractions équivalentes",
+    "description": "Montre que 3/4 = 6/8 = 9/12 en multipliant le numérateur et le dénominateur par le même nombre.",
+    "ideas": {
+      "fraction-wall-match": "jeu de mémoire : associer les bandes du mur de fractions qui ont la même longueur"
+    }
+  },
+  "G4-FR-2": {
+    "title": "Simplifier une fraction",
+    "description": "Réduit 12/18 à 2/3 en divisant le haut et le bas par le diviseur commun 6.",
+    "ideas": {
+      "factor-peel-simplifier": "retirer les diviseurs communs d'une fraction jusqu'à ce qu'elle ne puisse plus être simplifiée (énigme)"
+    }
+  },
+  "G4-FR-3": {
+    "title": "Comparer des fractions avec un repère",
+    "description": "Décide que 5/8 > 1/2 et que 3/7 < 1/2 sans dénominateur commun.",
+    "ideas": {
+      "half-or-more-sort": "trier des fractions : plus petites que ½, égales à ½ ou plus grandes que ½ (tri)",
+      "fraction-duel-cards": "duel de cartes de la fraction la plus grande, avec des indices de repères (jeu)"
+    }
+  },
+  "G4-FR-4": {
+    "title": "Comparer et ranger des fractions avec un dénominateur commun",
+    "description": "Range 3/4, 2/3 et 5/6 en les écrivant en douzièmes.",
+    "ideas": {
+      "common-denominator-lineup": "écrire des fractions avec un même dénominateur et les aligner sur une bande (construction)"
+    }
+  },
+  "G4-FR-5": {
+    "title": "Passer d'une fraction supérieure à 1 à un nombre mixte",
+    "description": "Écrit 11/4 sous la forme 2¾ et 3½ sous la forme 7/2.",
+    "ideas": {
+      "mixed-number-stack": "empiler des quarts de disque pour former des disques entiers et lire le nombre mixte (manipulation)"
+    }
+  },
+  "G4-FR-6": {
+    "title": "Additionner et soustraire des fractions de même dénominateur",
+    "description": "Calcule 5/8 + 7/8 = 12/8 = 1½ et 1 − 3/8 = 5/8.",
+    "ideas": {
+      "fraction-strip-add": "joindre et retirer des bandes sur une droite graduée et lire le total (construction)",
+      "wholes-and-parts-puzzle": "remplir des barres entières avec des morceaux de fractions et nommer ce qui reste (énigme)"
+    }
+  },
+  "G4-FR-7": {
+    "title": "Additionner et soustraire des dénominateurs liés",
+    "description": "Calcule 2/3 + 1/6 = 4/6 + 1/6 = 5/6.",
+    "ideas": {
+      "denominator-match-builder": "remplacer une bande par des morceaux plus petits et égaux pour que les deux dénominateurs soient les mêmes (construction)"
+    }
+  },
+  "G4-FR-8": {
+    "title": "Additionner et soustraire des nombres mixtes",
+    "description": "Calcule 2¼ + 1¾ = 4 et 3½ − 1¾ = 1¾.",
+    "ideas": {
+      "recipe-mixed-totals": "agrandir et combiner des quantités de recettes en nombres mixtes (histoire)",
+      "mixed-number-borrow": "casser un entier en fractions pour soustraire (construction)"
+    }
+  },
+  "G4-FR-9": {
+    "title": "Décomposer une fraction en somme",
+    "description": "Écrit 3/8 = 1/8 + 2/8 et 3/8 = 1/4 + 1/8.",
+    "ideas": {
+      "fraction-split-puzzle": "partager une barre d'autant de façons que possible (exploration)"
+    }
+  },
+  "G4-FR-10": {
+    "title": "Multiplier une fraction par un nombre entier",
+    "description": "Calcule 3 × 2/5 = 6/5 = 1 1/5 comme une addition répétée.",
+    "ideas": {
+      "fraction-groups-builder": "répéter n fois une bande de fraction et lire le total (construction)"
+    }
+  },
+  "G4-FR-11": {
+    "title": "Trouver une fraction d'une quantité",
+    "description": "Trouve 3/5 de 40 comme 3 × (40 ÷ 5) = 24 dans un problème.",
+    "ideas": {
+      "fraction-of-a-set-shop": "scènes de magasin où une part des articles est en promotion (histoire)"
+    }
+  },
+  "G4-RP-1": {
+    "title": "Comparer des nombres décimaux jusqu'aux millièmes",
+    "description": "Décide que 0,45 > 0,405 en comparant rang par rang.",
+    "ideas": {
+      "decimal-duel-cards": "duel de cartes du plus grand décimal, avec les mêmes premiers chiffres (jeu)"
+    }
+  },
+  "G4-RP-2": {
+    "title": "Ranger et placer des décimaux sur une droite graduée",
+    "description": "Place 0,405, 0,45 et 0,5 sur une droite qui zoome des dixièmes aux millièmes.",
+    "ideas": {
+      "decimal-number-line-pins": "épingler des décimaux sur une droite graduée qui zoome des dixièmes aux millièmes",
+      "decimal-between-hunt": "trouver un décimal situé entre deux décimaux donnés (énigme)"
+    }
+  },
+  "G4-RP-3": {
+    "title": "Arrondir des décimaux à l'unité",
+    "description": "Arrondit 6,48 à 6 et 6,5 à 7.",
+    "ideas": {
+      "round-the-price-tag": "arrondir des prix et des mesures à l'unité (quiz)"
+    }
+  },
+  "G4-RP-4": {
+    "title": "Additionner et soustraire des décimaux (argent, mesures)",
+    "description": "Calcule 4,75 € + 2,60 € et 3,4 m − 1,85 m en contexte.",
+    "ideas": {
+      "measure-sum-lab": "combiner et comparer des mesures décimales dans un laboratoire (histoire)"
+    }
+  },
+  "G4-RP-5": {
+    "title": "Pourcentage : « sur 100 »",
+    "description": "Colorie 25 carrés d'une grille de 100 et dit « 25 %, 25 sur 100 ».",
+    "ideas": {
+      "hundred-grid-painter": "colorier une grille de 100 selon un pourcentage donné et le nommer en fraction et en décimal"
+    }
+  },
+  "G4-RP-6": {
+    "title": "Relier pourcentage, fraction et décimal",
+    "description": "Associe 25 % = 25/100 = 0,25 = ¼, pour ½, ¼, ¾, ⅕, les dixièmes (7/10 = 0,7) et les centièmes.",
+    "ideas": {
+      "hundred-grid-painter": "colorier une grille de 100 selon un pourcentage donné et le nommer en fraction et en décimal",
+      "percent-fraction-decimal-match": "jeu de mémoire : associer les cartes de pourcentage, de fraction et de décimal",
+      "benchmark-percent-line": "placer 10 %, 25 %, 50 % et 75 % sur une droite (construction)"
+    }
+  },
+  "G4-ALG-1": {
+    "title": "Continuer une suite de nombres à partir de sa règle",
+    "description": "Continue 4, 7, 10, … à partir de « ajouter 3 ».",
+    "ideas": {
+      "pattern-machine-builder": "régler une règle dans une machine et regarder les termes qu'elle produit (construction)"
+    }
+  },
+  "G4-ALG-2": {
+    "title": "Remarquer ce que la règle ne dit pas",
+    "description": "Repère que 4, 7, 10, 13 alterne pair et impair alors que la règle dit seulement « ajouter 3 ».",
+    "ideas": {
+      "pattern-feature-hunt": "trouver des propriétés (parité, dernier chiffre) que la règle n'énonce pas (enquête)",
+      "rule-or-not-sort": "trier des phrases entre « vient de la règle » et « remarqué » (tri de cartes)"
+    }
+  },
+  "G4-ALG-3": {
+    "title": "Suites de figures qui grandissent",
+    "description": "Prévoit combien d'allumettes il faut pour la 6e figure à partir des quatre premières.",
+    "ideas": {
+      "growing-matchstick-patterns": "construire et prolonger des suites de figures en notant un tableau (construction)",
+      "shape-pattern-predictor": "prévoir une figure lointaine avant qu'elle soit révélée (jeu)"
+    }
+  },
+  "G4-ALG-4": {
+    "title": "Utiliser un symbole pour une inconnue",
+    "description": "Résout □ + 17 = 40 et 6 × □ = 54.",
+    "ideas": {
+      "balance-the-mystery-box": "balance à manipuler avec des boîtes de poids caché ; retirer des quantités égales des deux côtés pour trouver l'inconnue"
+    }
+  },
+  "G4-ALG-5": {
+    "title": "Inconnue dans une phrase à plusieurs étapes",
+    "description": "Résout 3 × □ + 4 = 19 en défaisant d'abord + 4 puis × 3.",
+    "ideas": {
+      "balance-the-mystery-box": "balance à manipuler avec des boîtes de poids caché ; retirer des quantités égales des deux côtés pour trouver l'inconnue",
+      "undo-the-steps-solver": "défaire chaque étape d'une chaîne pour retrouver le départ (énigme)"
+    }
+  },
+  "G4-ALG-6": {
+    "title": "Énoncer la règle entre deux colonnes",
+    "description": "Lit le tableau 1→5, 2→10, 3→15 et dit « multiplier par 5 ».",
+    "ideas": {
+      "function-machine-tables": "entrer des nombres dans une machine, remplir le tableau et nommer la règle (jeu)"
+    }
+  },
+  "G4-ALG-7": {
+    "title": "Règles de colonnes en deux étapes",
+    "description": "Trouve que 1→5, 2→8, 3→11 suit « × 3, puis + 2 ».",
+    "ideas": {
+      "two-step-machine": "enchaîner deux machines et prévoir le tableau (construction)",
+      "guess-my-rule-table": "jeu à deux : deviner une règle cachée en deux étapes à partir des lignes d'un tableau"
+    }
+  },
+  "G4-MEA-1": {
+    "title": "Relations entre les unités de longueur",
+    "description": "Convertit 3,5 km en 3 500 m et 450 cm en 4,5 m.",
+    "ideas": {
+      "length-ladder-converter": "faire glisser un nombre le long d'une échelle de km, m, cm, mm (construction)"
+    }
+  },
+  "G4-MEA-2": {
+    "title": "Relations entre les unités de masse et de contenance",
+    "description": "Convertit 2,4 kg en 2 400 g et 750 ml en 0,75 l.",
+    "ideas": {
+      "kg-g-l-ml-matchup": "associer des quantités égales exprimées en unités différentes (association)",
+      "conversion-table-builder": "remplir un tableau de conversion et repérer la régularité (construction)"
+    }
+  },
+  "G4-MEA-3": {
+    "title": "Estimer longueurs, masses et contenances",
+    "description": "Estime la longueur d'un bureau à environ 120 cm et une bouteille à environ 500 ml, puis vérifie.",
+    "ideas": {
+      "estimate-then-measure-lab": "estimer, mesurer avec un outil virtuel et marquer des points selon la précision (jeu)"
+    }
+  },
+  "G4-MEA-4": {
+    "title": "Lire des échelles aux graduations sans nombre",
+    "description": "Lit une balance de cuisine qui avance par pas de 20 g et où seul 100 g est indiqué.",
+    "ideas": {
+      "scale-reader-dials": "trouver la valeur de chaque trait, puis lire des cadrans, des verres doseurs et des règles (énigme)"
+    }
+  },
+  "G4-MEA-5": {
+    "title": "Résoudre des problèmes de mesures avec les quatre opérations",
+    "description": "Calcule combien de rubans de 35 cm on découpe dans 2,4 m, avec 10 cm de reste.",
+    "ideas": {
+      "recipe-and-ribbon-problems": "problèmes de recettes agrandies et de bricolage avec des unités (histoire)"
+    }
+  },
+  "G4-MEA-6": {
+    "title": "Aire d'un rectangle avec une formule",
+    "description": "Calcule 8 cm × 5 cm = 40 cm² et explique pourquoi c'est « carrés par rangée × rangées ».",
+    "ideas": {
+      "area-formula-tiles": "couvrir un rectangle de carrés unités, puis les remplacer par une formule (manipulation)",
+      "square-metres-floor-plan": "choisir cm² ou m² et trouver les aires des pièces sur un plan (histoire)"
+    }
+  },
+  "G4-MEA-7": {
+    "title": "Aire de figures composées de rectangles",
+    "description": "Découpe une figure en L en deux rectangles et obtient 12 + 8 = 20 cm².",
+    "ideas": {
+      "split-the-l-shape": "découper une figure à angles droits en rectangles de différentes façons et comparer les totaux (énigme)"
+    }
+  },
+  "G4-MEA-8": {
+    "title": "Périmètre de rectangles et de figures à angles droits",
+    "description": "Obtient 2 × (9 + 4) = 26 cm et fait le tour d'une figure en L pour additionner ses côtés.",
+    "ideas": {
+      "fence-the-garden": "clôturer un jardin et additionner les longueurs (histoire)",
+      "rectilinear-perimeter-trace": "suivre le contour d'une figure à angles droits, avec des côtés cachés à calculer (énigme)"
+    }
+  },
+  "G4-MEA-9": {
+    "title": "Trouver un côté manquant à partir du périmètre ou de l'aire",
+    "description": "Trouve qu'un rectangle d'aire 40 cm² et de longueur 8 cm a une largeur de 5 cm, et un côté manquant à partir d'un périmètre de 26 cm.",
+    "ideas": {
+      "missing-side-detective": "trouver le côté caché à partir du total donné (énigme)"
+    }
+  },
+  "G4-MEA-10": {
+    "title": "Même aire, périmètre différent",
+    "description": "Montre que 6 × 4 et 12 × 2 ont tous deux une aire de 24 cm² mais des périmètres de 20 et 28.",
+    "ideas": {
+      "same-area-different-fence": "construction : former le plus de rectangles possible d'aire 24 et comparer leurs clôtures",
+      "fence-budget-puzzle": "entourer une aire donnée avec le moins de clôture possible (énigme)"
+    }
+  },
+  "G4-TIM-1": {
+    "title": "Passer de l'heure sur 12 heures à l'heure sur 24 heures",
+    "description": "Convertit 3 h 45 de l'après-midi en 15:45 et 00:20 en 12 h 20 du matin.",
+    "ideas": {
+      "clock-twins-match": "associer des horloges sur 12 heures et sur 24 heures (jeu de mémoire)"
+    }
+  },
+  "G4-TIM-2": {
+    "title": "Lire un horaire",
+    "description": "Trouve dans un tableau le bus de 14:25 au départ d'une gare et son heure d'arrivée.",
+    "ideas": {
+      "timetable-lookup-cards": "répondre à des questions de recherche dans un horaire de bus ou de train (quiz)"
+    }
+  },
+  "G4-TIM-3": {
+    "title": "Planifier un trajet avec un horaire",
+    "description": "Choisit le train qui permet d'arriver à l'école avant 8 h 30 avec 10 minutes de marche.",
+    "ideas": {
+      "plan-my-trip": "trouver le dernier départ possible pour une arrivée donnée (énigme)",
+      "connection-catcher": "planifier un trajet avec un changement de train (énigme)"
+    }
+  },
+  "G4-TIM-4": {
+    "title": "Durées à cheval sur l'heure",
+    "description": "Calcule de 07:48 à 09:15 comme 1 h 27 min avec une frise du temps.",
+    "ideas": {
+      "elapsed-time-number-line": "sauter le long d'une frise du temps jusqu'à l'arrivée et additionner les sauts (construction)",
+      "finish-time-finder": "trouver l'heure de fin à partir d'un début et d'une durée (quiz)"
+    }
+  },
+  "G4-TIM-5": {
+    "title": "Durées à cheval sur minuit",
+    "description": "Calcule de 22:40 à 01:15 comme 2 h 35 min.",
+    "ideas": {
+      "night-train-duration": "histoire d'horaire de train de nuit avec arrivée le lendemain (histoire)"
+    }
+  },
+  "G4-TIM-6": {
+    "title": "Trouver une date quelques semaines plus tôt ou plus tard",
+    "description": "Trouve la date 3 semaines après le 14 mars et le jour de la semaine correspondant.",
+    "ideas": {
+      "calendar-jump": "sauter par semaines et par jours sur une page de calendrier (jeu)"
+    }
+  },
+  "G4-MON-1": {
+    "title": "Total et monnaie avec des montants décimaux",
+    "description": "Additionne 3,45 € + 2,80 € et trouve la monnaie rendue sur 10 €.",
+    "ideas": {
+      "cashier-counter": "passer des articles en caisse et rendre la monnaie avec des pièces et des billets (jeu de magasin)",
+      "change-count-back": "compter à partir du prix jusqu'au montant payé (construction)"
+    }
+  },
+  "G4-MON-2": {
+    "title": "Multiplier et diviser avec l'argent",
+    "description": "Calcule 4 × 2,45 € = 9,80 € et 7,80 € ÷ 4 = 1,95 € chacun.",
+    "ideas": {
+      "price-times-quantity-shop": "acheter plusieurs fois le même article et calculer le coût total (jeu de magasin)",
+      "split-the-bill": "partager une addition équitablement entre amis (histoire)"
+    }
+  },
+  "G4-MON-3": {
+    "title": "Problèmes d'achats à plusieurs étapes",
+    "description": "Prépare une liste pour une fête : 3 pizzas, 2 boissons chacun pour 6 invités, puis la monnaie rendue sur 50 €.",
+    "ideas": {
+      "party-shopping-list": "gérer le budget d'une fête avec plusieurs listes de prix (histoire)"
+    }
+  },
+  "G4-MON-4": {
+    "title": "Estimer une addition et vérifier la monnaie",
+    "description": "Arrondit 3,45 € + 6,80 € + 1,95 € à environ 12 € et repère que 5 € de monnaie rendue sur 20 € est faux.",
+    "ideas": {
+      "change-detective": "chasse à l'erreur : un ticket de caisse a une ligne fausse ou une monnaie fausse ; la repérer par estimation",
+      "can-i-afford-it": "estimer si un panier rentre dans le budget (quiz)"
+    }
+  },
+  "G4-GEO-1": {
+    "title": "Points, droites, segments et demi-droites",
+    "description": "Distingue un segment d'une demi-droite et d'une droite et les nomme (AB, demi-droite CD).",
+    "ideas": {
+      "line-family-sort": "trier des dessins en point, droite, segment et demi-droite (tri)"
+    }
+  },
+  "G4-GEO-2": {
+    "title": "Droites parallèles et perpendiculaires",
+    "description": "Trouve les paires de droites parallèles et perpendiculaires sur un plan ou sur une lettre et les trace.",
+    "ideas": {
+      "parallel-perpendicular-hunt": "repérer des paires sur un plan de ville ou sur une photo de bâtiment (recherche)",
+      "draw-parallel-perpendicular-tool": "tracer des droites avec une équerre virtuelle (construction)"
+    }
+  },
+  "G4-GEO-3": {
+    "title": "Nommer les types d'angles",
+    "description": "Appelle 45° aigu, 90° droit, 120° obtus, 180° plat et 250° rentrant.",
+    "ideas": {
+      "angle-type-sort": "trier des angles par type à l'œil, puis vérifier avec un angle droit (tri)"
+    }
+  },
+  "G4-GEO-4": {
+    "title": "Mesurer et tracer des angles avec un rapporteur",
+    "description": "Lit 65° sur la bonne graduation et trace un angle de 110°.",
+    "ideas": {
+      "protractor-reader": "lire des angles sur un rapporteur virtuel avec les deux graduations (quiz)",
+      "angle-builder": "faire glisser une demi-droite jusqu'à un angle cible (construction)"
+    }
+  },
+  "G4-GEO-5": {
+    "title": "Angles sur une droite et autour d'un point",
+    "description": "Trouve l'angle manquant : 180° − 125° = 55° sur une droite et 360° − 270° = 90° autour d'un point.",
+    "ideas": {
+      "straight-line-missing-angle": "trouver l'angle manquant sur une droite à l'aide d'une demi-droite qui glisse (énigme)",
+      "pizza-slice-angles": "des parts autour d'un point font 360°, trouver la part manquante (histoire)"
+    }
+  },
+  "G4-GEO-6": {
+    "title": "Classer les triangles selon leurs côtés",
+    "description": "Nomme isocèle un triangle de côtés 5, 5 et 8.",
+    "ideas": {
+      "triangle-sides-sort": "mesurer les côtés et trier les triangles en équilatéraux, isocèles et scalènes (tri)"
+    }
+  },
+  "G4-GEO-7": {
+    "title": "Classer les triangles selon leurs angles",
+    "description": "Nomme obtusangle un triangle ayant un angle de 100° et rectangle un triangle ayant un angle de 90°.",
+    "ideas": {
+      "triangle-angle-sort": "trier des triangles en rectangles, acutangles et obtusangles (tri)"
+    }
+  },
+  "G4-GEO-8": {
+    "title": "Polygones réguliers et irréguliers",
+    "description": "Explique qu'un losange est irrégulier car ses angles ne sont pas égaux, alors qu'un carré est régulier.",
+    "ideas": {
+      "regular-or-not-checker": "vérifier les côtés et les angles, puis déclarer régulier ou non (énigme)"
+    }
+  },
+  "G4-GEO-9": {
+    "title": "Trouver les axes de symétrie",
+    "description": "Trouve les 4 axes de symétrie d'un carré et l'unique axe d'un triangle isocèle.",
+    "ideas": {
+      "fold-and-find-mirrors": "plier une figure en papier virtuelle pour tester des axes possibles (manipulation)"
+    }
+  },
+  "G4-GEO-10": {
+    "title": "Compléter une figure symétrique",
+    "description": "Dessine l'autre moitié d'une figure par rapport à un axe vertical, horizontal ou oblique.",
+    "ideas": {
+      "symmetric-completion": "compléter un demi-dessin par rapport à des axes de symétrie verticaux, horizontaux et obliques",
+      "diagonal-mirror-puzzle": "dessiner le symétrique d'une figure par rapport à un axe oblique sur une grille (énigme)"
+    }
+  },
+  "G4-GEO-11": {
+    "title": "Parties d'un cercle et tracé au compas",
+    "description": "Nomme le centre, le rayon et le diamètre (diamètre = 2 × rayon) et trace un cercle de rayon 3 cm.",
+    "ideas": {
+      "compass-circle": "tracer des cercles et une fleur avec un compas virtuel à un rayon choisi",
+      "circle-parts-label-match": "nommer et associer le rayon, le diamètre et le centre sur des dessins (association)"
+    }
+  },
+  "G4-GEO-12": {
+    "title": "Faces, arêtes et sommets des prismes et des pyramides",
+    "description": "Dit qu'un prisme à base triangulaire a 5 faces, 9 arêtes et 6 sommets et qu'une pyramide à base carrée en a 5, 8 et 5.",
+    "ideas": {
+      "solid-sorter": "trier des solides d'aspect réel en prismes, pyramides et autres en comptant faces, arêtes et sommets"
+    }
+  },
+  "G4-POS-1": {
+    "title": "Placer et lire des coordonnées dans le premier quadrant",
+    "description": "Place (3, 5) et dit que le point est à 3 vers la droite et 5 vers le haut.",
+    "ideas": {
+      "treasure-map-coordinates": "trouver un trésor grâce à des coordonnées (jeu)"
+    }
+  },
+  "G4-POS-2": {
+    "title": "Tracer un polygone à partir de ses sommets",
+    "description": "Place (1, 1), (4, 1), (4, 3), (1, 3) et les relie pour voir un rectangle.",
+    "ideas": {
+      "connect-the-vertices": "relier des points placés pour faire apparaître un dessin (construction)",
+      "mystery-polygon-points": "nommer le sommet manquant d'une figure (énigme)"
+    }
+  },
+  "G4-POS-3": {
+    "title": "Les huit points cardinaux",
+    "description": "Nomme nord-est la direction entre le nord et l'est et prévoit un trajet avec ces directions.",
+    "ideas": {
+      "compass-rose-navigator": "diriger un bateau avec les points cardinaux (jeu)"
+    }
+  },
+  "G4-POS-4": {
+    "title": "Quarts de tour, demi-tours, trois quarts de tour",
+    "description": "Regarde vers le nord, tourne de 270° dans le sens des aiguilles d'une montre et dit vers où il regarde (l'ouest).",
+    "ideas": {
+      "robot-turn-routes": "programmer un robot avec des virages et des déplacements (énigme)",
+      "clock-turn-match": "associer des virages dans le sens des aiguilles d'une montre et dans le sens inverse qui mènent au même endroit (association)"
+    }
+  },
+  "G4-POS-5": {
+    "title": "Translater une figure et décrire le déplacement",
+    "description": "Fait glisser un triangle de « 2 vers la gauche, 3 vers le haut » et décrit le déplacement à partir du départ et de l'arrivée.",
+    "ideas": {
+      "slide-the-shape": "faire glisser une figure jusqu'à une cible et écrire la translation (jeu)"
+    }
+  },
+  "G4-POS-6": {
+    "title": "Trouver le symétrique d'un point par rapport à un axe",
+    "description": "Trouve le symétrique de (2, 5) par rapport à l'axe vertical x = 4 : (6, 5).",
+    "ideas": {
+      "mirror-point-hop": "faire sauter un point de l'autre côté de l'axe en gardant la même distance (construction)"
+    }
+  },
+  "G4-POS-7": {
+    "title": "Symétrique d’une figure (axe horizontal ou vertical)",
+    "description": "Trouve le symétrique d'un polygone entier en prenant le symétrique de chaque sommet.",
+    "ideas": {
+      "mirror-grid-shapes": "trouver le symétrique de figures par rapport à des axes horizontaux et verticaux (construction)",
+      "mirror-line-mystery": "retrouver l'axe de symétrie à partir d'une figure et de son image (énigme)"
+    }
+  },
+  "G4-DAT-1": {
+    "title": "Tracer et lire des diagrammes en barres avec une échelle",
+    "description": "Trace un diagramme en barres avec une échelle de 2 par carreau et lit une barre qui s'arrête entre deux graduations.",
+    "ideas": {
+      "bar-chart-scale-builder": "choisir l'échelle, construire les barres et corriger une mauvaise échelle (construction)"
+    }
+  },
+  "G4-DAT-2": {
+    "title": "Diagrammes en barres doubles",
+    "description": "Compare les garçons et les filles sur un diagramme en barres doubles (« 5 de plus préfèrent la natation »).",
+    "ideas": {
+      "compare-two-groups-double-bars": "construire un diagramme en barres doubles à partir de deux groupes de sondage (construction)",
+      "double-bar-question-cards": "répondre à des questions de comparaison à partir de barres doubles (quiz)"
+    }
+  },
+  "G4-DAT-3": {
+    "title": "Tracer et lire des graphiques en ligne",
+    "description": "Place la température à chaque heure et lit la valeur entre deux repères.",
+    "ideas": {
+      "temperature-line-drawer": "placer les températures d'une journée et relier les points (construction)"
+    }
+  },
+  "G4-DAT-4": {
+    "title": "Décrire l'évolution d'un graphique en ligne",
+    "description": "Dit « ça a monté jusqu'à midi, puis ça a baissé » et à quel moment le changement a été le plus rapide.",
+    "ideas": {
+      "trend-story-match": "associer un graphique en ligne à l'histoire qu'il raconte (association)",
+      "line-graph-story-writer": "écrire une courte légende pour la forme d'un graphique (écriture)"
+    }
+  },
+  "G4-DAT-5": {
+    "title": "Lire et compléter des tableaux à double entrée",
+    "description": "Complète un tableau à double entrée (classe × sport préféré) et répond à « combien de filles ont choisi le football ? ».",
+    "ideas": {
+      "fill-the-two-way-table": "remplir un tableau à partir de cartes de pointage et vérifier les totaux (construction)"
+    }
+  },
+  "G4-DAT-6": {
+    "title": "Diagrammes en points avec des fractions d'unité",
+    "description": "Place des longueurs de crayons au quart de cm sur un diagramme en points et trouve la différence entre le plus long et le plus court.",
+    "ideas": {
+      "ruler-measure-line-plot": "mesurer des objets avec une règle et placer chacun sur un diagramme en points (manipulation)",
+      "line-plot-difference-puzzles": "questions sur les totaux et les différences à partir d'un diagramme en points (énigme)"
+    }
+  },
+  "G4-DAT-7": {
+    "title": "Poser une question et recueillir des données",
+    "description": "Reformule « Aimes-tu le sport ? » en « Quel sport préfères-tu ? » et compte les réponses.",
+    "ideas": {
+      "question-sharpener": "améliorer des questions de sondage vagues pour qu'on puisse y répondre (réécriture)"
+    }
+  },
+  "G4-DAT-8": {
+    "title": "Choisir le graphique qui convient aux données",
+    "description": "Choisit un graphique en ligne pour la température sur une semaine et un diagramme en barres pour les fruits préférés.",
+    "ideas": {
+      "survey-to-graph-studio": "sondage de classe : recueillir les votes, essayer trois types de graphiques et défendre celui qui raconte le mieux l'histoire",
+      "graph-type-matchmaker": "associer des histoires de données au graphique le plus adapté (association)"
+    }
+  },
+  "G4-PRB-1": {
+    "title": "Lister tous les résultats d'une expérience",
+    "description": "Liste les 6 résultats d'un dé et les 4 de deux pièces (PP, PF, FP, FF).",
+    "ideas": {
+      "outcome-lister": "lister tous les résultats de dés, de pièces et de roues dans une grille organisée (construction)"
+    }
+  },
+  "G4-PRB-2": {
+    "title": "Résultats équiprobables ou non",
+    "description": "Dit qu'une roue à 3 couleurs avec des secteurs inégaux n'est pas équitable et explique pourquoi.",
+    "ideas": {
+      "spinner-fairness-lab": "faire tourner 50 fois une roue virtuelle, compter les résultats et décider si elle est équitable ou non",
+      "fair-or-not-sort": "trier des roues, des dés et des sacs entre équitables et non équitables (tri)"
+    }
+  },
+  "G4-PRB-3": {
+    "title": "Concevoir un jeu équitable ou non",
+    "description": "Redécoupe une roue pour qu'un joueur gagne environ deux fois plus souvent, ou pour la rendre équitable.",
+    "ideas": {
+      "build-an-unfair-game": "énigme de conception : redécouper une roue pour qu'un joueur gagne environ deux fois plus souvent",
+      "fair-share-spinner-builder": "construire une roue où chaque joueur a la même chance (construction)"
+    }
+  },
+  "G4-PSR-1": {
+    "title": "Problèmes à étapes avec opérations et unités variées",
+    "description": "Résout « 3 paquets de 250 g plus 1,5 kg, combien de kg ? » en convertissant d'abord.",
+    "ideas": {
+      "two-step-story-chain": "enchaîner deux ou trois étapes d'une histoire en choisissant chaque fois l'opération (histoire)",
+      "convert-then-solve": "repérer l'unité qui ne correspond pas avant de calculer (énigme)"
+    }
+  },
+  "G4-PSR-2": {
+    "title": "Schémas en barres pour « fois plus »",
+    "description": "Dessine une barre pour « Tom a 3 fois plus que Mia » et trouve les deux quantités.",
+    "ideas": {
+      "bar-model-builder": "faire glisser des segments de barre pour illustrer une histoire de comparaison (construction)"
+    }
+  },
+  "G4-PSR-3": {
+    "title": "Schémas en barres pour les problèmes de fractions",
+    "description": "Dessine 5 parts égales pour montrer que 3/5 d'une barre valent 24 et trouve le tout (40).",
+    "ideas": {
+      "bar-model-builder": "faire glisser des segments de barre pour illustrer une histoire de comparaison (construction)",
+      "fraction-bar-story": "lire une histoire de fraction et colorier la barre (histoire)",
+      "bar-model-match": "associer des histoires à leurs schémas en barres (association)"
+    }
+  },
+  "G4-PSR-4": {
+    "title": "Chercher méthodiquement toutes les solutions",
+    "description": "Liste tous les totaux possibles avec 2 pièces parmi {1, 2, 5, 10} dans un tableau ou un arbre organisé et sait qu'il n'en manque aucun.",
+    "ideas": {
+      "all-the-outfits-lister": "lister toutes les combinaisons de tenues dans un tableau ou un arbre (construction)",
+      "missing-solution-hunt": "trouver l'unique combinaison oubliée dans une liste (chasse à l'erreur)"
+    }
+  },
+  "G4-PSR-5": {
+    "title": "Expliquer et critiquer une méthode",
+    "description": "Explique 36 × 5 comme « la moitié de 36 × 10 » pour qu'un ami puisse suivre et dit ce qui ne va pas dans les étapes de quelqu'un d'autre.",
+    "ideas": {
+      "explain-it-to-a-friend": "enregistrer ou écrire une explication étape par étape pour un partenaire (oral)",
+      "spot-the-flawed-method": "critiquer la réponse détaillée d'un camarade (chasse à l'erreur)"
+    }
+  },
+  "G4-PSR-6": {
+    "title": "Conjectures et contre-exemples",
+    "description": "Teste « tous les nombres qui se terminent par 5 sont divisibles par 10 » et trouve 15 comme contre-exemple.",
+    "ideas": {
+      "always-sometimes-never-cards": "trier des affirmations en toujours, parfois et jamais vraies (tri)",
+      "counterexample-challenge": "trouver l'exemple qui contredit une affirmation (énigme)"
+    }
+  }
+}

@@ -1,0 +1,22 @@
+{
+  "label": "Cache-cache des jetons",
+  "ui.title.pv.shutter": "Le volet aux blocs",
+  "q.blockShutter": "Il y a {whole} blocs dans le cadre. Tu en vois {seen}. Combien sont cachés ?",
+  "q.blockShutterEmpty": "Il y a {whole} blocs, et ✕ veut dire vide. Tu en vois {seen}. Combien sont cachés ?",
+  "shutter.empty": "Cases vides :",
+  "shutter.total": "Blocs en tout :",
+  "shutter.frame": "Cadre de 10 cases. Blocs visibles :",
+  "shutter.how": "Ajoute un bloc pour chaque bloc caché. Touche un de tes blocs pour le reprendre. Puis ouvre le volet.",
+  "shutter.take": "Reprendre un bloc",
+  "shutter.pile": "Tes blocs :",
+  "shutter.add": "Ajouter un bloc",
+  "shutter.open": "Ouvrir le volet",
+  "reason.seen": "C'est le nombre de blocs que tu vois. Construis ceux qui sont derrière le volet.",
+  "reason.covered": "Les cases avec ✕ sont vides : rien ne s'y cache. Il y a {whole} blocs en tout. Compte de {seen} jusqu'à {whole}.",
+  "reason.few": "La partie cachée est plus grande. {seen} et tes blocs doivent faire {whole}.",
+  "reason.many": "La partie cachée est plus petite. {seen} et tes blocs doivent faire {whole}.",
+  "hint.1": "Le cadre a 2 rangées de 5 cases. Regarde où les blocs s'arrêtent.",
+  "hint.2": "Dis {seen}. Continue à compter jusqu'à {whole}. Ajoute un bloc à chaque nouveau nombre.",
+  "hint.3": "{seen} et encore quelques-uns font {whole}. Trouve combien avec tes doigts.",
+  "description": "Des jetons se cachent sous une feuille. Tu sais combien il y en a en tout : dis combien sont cachés."
+}

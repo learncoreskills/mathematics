@@ -1,0 +1,18 @@
+{
+  "id": "fl",
+  "order": 4,
+  "name": {
+    "en": "Zoomia",
+    "fr": "Zoomia"
+  },
+  "emblem": "⚡",
+  "colour": "#1fb5d6",
+  "speed": true,
+  "quest": {
+    "group": "math-1"
+  },
+  "creature": {
+    "id": "zwip",
+    "power": "boost"
+  }
+}

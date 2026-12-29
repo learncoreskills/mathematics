@@ -1,0 +1,4 @@
+{
+  "label": "Mets le négatif entre parenthèses",
+  "description": "Traque la parenthèse oubliée : trie des remplacements par des nombres négatifs entre justes et faux."
+}

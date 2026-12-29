@@ -1,0 +1,21 @@
+{
+  "label": "Fuel Jar Guess",
+  "ui.title.fl.jarguess": "Fuel Jar Guess",
+  "q.jarGuess": "Look at the fuel jar. Guess about how many. Then count to check!",
+  "jar.look": "Look",
+  "jar.again": "Look again",
+  "jar.closed": "The jar is closed",
+  "jar.guess": "Put your flag on a guess",
+  "jar.lock": "Open and count",
+  "jar.pellet": "Pellet",
+  "jar.counted": "You counted",
+  "jar.mine": "Your guess",
+  "jar.jar": "Fuel jar",
+  "jar.sample": "This jar has",
+  "reason.guess-low": "The jar had more pellets than your guess. A higher pile means a bigger number.",
+  "reason.guess-high": "The jar had fewer pellets than your guess. A low pile means a smaller number.",
+  "hint.1": "Watch how high the pellets go in the jar.",
+  "hint.2": "A low pile is a small number. A tall pile is a big number.",
+  "hint.3": "Think of your two hands: 10 fingers. Is the jar fewer, about the same, or more?",
+  "description": "Look at the jar, then count the beans out of it one by one to check your guess."
+}

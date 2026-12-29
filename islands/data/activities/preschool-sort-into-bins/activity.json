@@ -1,0 +1,16 @@
+{
+  "id": "preschool-sort-into-bins",
+  "version": "3.0.0",
+  "interfaceVersion": 1,
+  "format": "choice",
+  "grade": "K",
+  "competencyIds": [
+    "math.mathematical-reasoning.preschool-sorting"
+  ],
+  "tiers": [
+    1,
+    2,
+    3
+  ],
+  "icon": "🧺"
+}

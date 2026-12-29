@@ -1,0 +1,4 @@
+{
+  "label": "Trier les corrélations",
+  "description": "Trie des nuages de points en corrélation positive, négative, nulle, ou avec une valeur aberrante."
+}

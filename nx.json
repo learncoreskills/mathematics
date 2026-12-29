@@ -1,0 +1,8 @@
+{
+  "$schema": "./node_modules/nx/schemas/nx-schema.json",
+  "analytics": false,
+  "neverConnectToCloud": true,
+  "useDaemonProcess": false,
+  "defaultBase": "origin/main",
+  "plugins": ["./scripts/nx/islands.mjs"]
+}

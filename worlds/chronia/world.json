@@ -1,0 +1,19 @@
+{
+  "id": "chronia",
+  "name": { "en": "Chronia", "fr": "Chronia" },
+  "subjectArea": "time",
+  "mood": "A cosy golden-hour railway town: warm cream paper, brass and deep teal, round friendly shapes, steady and unhurried.",
+  "mascot": "🦉",
+  "props": ["🚂", "🚉", "🕰️", "🎫", "🌄"],
+  "voice": "Calm and encouraging, like a kind station master. Short sentences. Never hurry the child, never say wrong.",
+  "rules": [
+    "Use only the theme tokens (var(--...)) for colour; never write a colour literal.",
+    "Rounded shapes, thick ink outlines, one accent colour for the main action.",
+    "Time is shown the Chronia way: an analogue face with brass ticks beside a dark amber departure board."
+  ],
+  "variants": {
+    "morning": { "--bg-top": "#cfe8ff", "--bg-mid": "#f3f9ff", "--ground": "#b9d9a3", "--accent": "#ffd23f" },
+    "noon": { "--bg-top": "#a9dcff", "--bg-mid": "#eaf7ff", "--ground": "#a8d08d", "--accent": "#ffb703" },
+    "dusk": { "--bg-top": "#f6c9a8", "--bg-mid": "#fdeedd", "--ground": "#c8b88a", "--accent": "#ff9f43" }
+  }
+}

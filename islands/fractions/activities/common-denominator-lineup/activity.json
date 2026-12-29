@@ -1,0 +1,16 @@
+{
+  "id": "common-denominator-lineup",
+  "version": "3.0.0",
+  "interfaceVersion": 1,
+  "format": "choice",
+  "grade": "G4",
+  "competencyIds": [
+    "math.fractions.compares-orders-fractions-different-denominators"
+  ],
+  "tiers": [
+    1,
+    2,
+    3
+  ],
+  "icon": "📏"
+}

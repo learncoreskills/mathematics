@@ -1,0 +1,15 @@
+{
+  "id": "syllabus-g5-orders-negatives-intervals-across-zero",
+  "version": "2.0.0",
+  "interfaceVersion": 1,
+  "format": "choice",
+  "grade": "G5",
+  "competencyIds": [
+    "math.number-sense.orders-negatives-intervals-across-zero"
+  ],
+  "tiers": [
+    1,
+    2
+  ],
+  "icon": "🌡️"
+}

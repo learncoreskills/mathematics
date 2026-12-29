@@ -1,0 +1,15 @@
+{
+  "id": "overnight-train-planner",
+  "version": "2.0.0",
+  "interfaceVersion": 1,
+  "format": "choice",
+  "grade": "G5",
+  "competencyIds": [
+    "math.time.plans-multi-leg-journey-timetables"
+  ],
+  "tiers": [
+    1,
+    2
+  ],
+  "icon": "🌃"
+}

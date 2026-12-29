@@ -1,0 +1,15 @@
+{
+  "id": "why-not-back-to-start",
+  "version": "2.0.0",
+  "interfaceVersion": 1,
+  "format": "choice",
+  "grade": "G6",
+  "competencyIds": [
+    "math.percentages.calculates-percentage-increase-decrease"
+  ],
+  "tiers": [
+    1,
+    2
+  ],
+  "icon": "🔁"
+}

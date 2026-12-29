@@ -1,0 +1,4 @@
+{
+  "label": "Correlation Sort",
+  "description": "Sort graphs of points into positive, negative, no correlation, or with an outlier."
+}

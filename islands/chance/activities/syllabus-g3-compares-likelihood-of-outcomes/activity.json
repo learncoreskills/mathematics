@@ -1,0 +1,15 @@
+{
+  "id": "syllabus-g3-compares-likelihood-of-outcomes",
+  "version": "2.0.0",
+  "interfaceVersion": 1,
+  "format": "choice",
+  "grade": "G3",
+  "competencyIds": [
+    "math.probability.compares-likelihood-of-outcomes"
+  ],
+  "tiers": [
+    1,
+    2
+  ],
+  "icon": "🎲"
+}

@@ -1,0 +1,15 @@
+{
+  "id": "inverse-check-detective",
+  "version": "2.0.0",
+  "interfaceVersion": 1,
+  "format": "choice",
+  "grade": "G4",
+  "competencyIds": [
+    "math.addition.checks-results-rounding-inverse"
+  ],
+  "tiers": [
+    1,
+    2
+  ],
+  "icon": "🔍"
+}

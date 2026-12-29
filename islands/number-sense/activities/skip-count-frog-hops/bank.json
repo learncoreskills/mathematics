@@ -1,0 +1,1505 @@
+[
+  {
+    "key": "b0",
+    "tier": 1,
+    "ids": [
+      "a",
+      "b",
+      "c",
+      "d"
+    ],
+    "correctIndex": 0,
+    "scene": {
+      "type": "count-path",
+      "emoji": "🪷",
+      "paths": [
+        [
+          0,
+          10
+        ]
+      ],
+      "tap": {
+        "tags": "numbers",
+        "highlightLast": true,
+        "target": 1
+      }
+    },
+    "feedback": {
+      "b": "skip-count-frog-hops.byOnes",
+      "c": "skip-count-frog-hops.oneMore",
+      "d": "skip-count-frog-hops.oneShort"
+    }
+  },
+  {
+    "key": "b1",
+    "tier": 1,
+    "ids": [
+      "a",
+      "b",
+      "c",
+      "d"
+    ],
+    "correctIndex": 0,
+    "scene": {
+      "type": "count-path",
+      "emoji": "🪷",
+      "paths": [
+        [
+          0,
+          10,
+          20
+        ]
+      ],
+      "tap": {
+        "tags": "numbers",
+        "highlightLast": true,
+        "target": 2
+      }
+    },
+    "feedback": {
+      "b": "skip-count-frog-hops.byOnes",
+      "c": "skip-count-frog-hops.oneMore",
+      "d": "skip-count-frog-hops.oneShort"
+    }
+  },
+  {
+    "key": "b2",
+    "tier": 1,
+    "ids": [
+      "a",
+      "b",
+      "c",
+      "d"
+    ],
+    "correctIndex": 0,
+    "scene": {
+      "type": "count-path",
+      "emoji": "🪷",
+      "paths": [
+        [
+          0,
+          10,
+          20,
+          30
+        ]
+      ],
+      "tap": {
+        "tags": "numbers",
+        "highlightLast": true,
+        "target": 3
+      }
+    },
+    "feedback": {
+      "b": "skip-count-frog-hops.byOnes",
+      "c": "skip-count-frog-hops.oneMore",
+      "d": "skip-count-frog-hops.oneShort"
+    }
+  },
+  {
+    "key": "b3",
+    "tier": 1,
+    "ids": [
+      "a",
+      "b",
+      "c",
+      "d"
+    ],
+    "correctIndex": 0,
+    "scene": {
+      "type": "count-path",
+      "emoji": "🪷",
+      "paths": [
+        [
+          0,
+          10,
+          20,
+          30,
+          40
+        ]
+      ],
+      "tap": {
+        "tags": "numbers",
+        "highlightLast": true,
+        "target": 4
+      }
+    },
+    "feedback": {
+      "b": "skip-count-frog-hops.byOnes",
+      "c": "skip-count-frog-hops.oneMore",
+      "d": "skip-count-frog-hops.oneShort"
+    }
+  },
+  {
+    "key": "b4",
+    "tier": 2,
+    "ids": [
+      "a",
+      "b",
+      "c",
+      "d"
+    ],
+    "correctIndex": 0,
+    "scene": {
+      "type": "count-path",
+      "emoji": "🪷",
+      "paths": [
+        [
+          0,
+          2,
+          4
+        ]
+      ],
+      "tap": {
+        "tags": "none",
+        "highlightLast": true,
+        "target": 2
+      }
+    },
+    "feedback": {
+      "b": "skip-count-frog-hops.byOnes",
+      "c": "skip-count-frog-hops.oneMore",
+      "d": "skip-count-frog-hops.oneShort"
+    }
+  },
+  {
+    "key": "b5",
+    "tier": 2,
+    "ids": [
+      "a",
+      "b",
+      "c",
+      "d"
+    ],
+    "correctIndex": 0,
+    "scene": {
+      "type": "count-path",
+      "emoji": "🪷",
+      "paths": [
+        [
+          0,
+          2,
+          4,
+          6
+        ]
+      ],
+      "tap": {
+        "tags": "none",
+        "highlightLast": true,
+        "target": 3
+      }
+    },
+    "feedback": {
+      "b": "skip-count-frog-hops.byOnes",
+      "c": "skip-count-frog-hops.oneMore",
+      "d": "skip-count-frog-hops.oneShort"
+    }
+  },
+  {
+    "key": "b6",
+    "tier": 2,
+    "ids": [
+      "a",
+      "b",
+      "c",
+      "d"
+    ],
+    "correctIndex": 0,
+    "scene": {
+      "type": "count-path",
+      "emoji": "🪷",
+      "paths": [
+        [
+          0,
+          2,
+          4,
+          6,
+          8
+        ]
+      ],
+      "tap": {
+        "tags": "none",
+        "highlightLast": true,
+        "target": 4
+      }
+    },
+    "feedback": {
+      "b": "skip-count-frog-hops.byOnes",
+      "c": "skip-count-frog-hops.oneMore",
+      "d": "skip-count-frog-hops.oneShort"
+    }
+  },
+  {
+    "key": "b7",
+    "tier": 2,
+    "ids": [
+      "a",
+      "b",
+      "c",
+      "d"
+    ],
+    "correctIndex": 0,
+    "scene": {
+      "type": "count-path",
+      "emoji": "🪷",
+      "paths": [
+        [
+          0,
+          2,
+          4,
+          6,
+          8,
+          10
+        ]
+      ],
+      "tap": {
+        "tags": "none",
+        "highlightLast": true,
+        "target": 5
+      }
+    },
+    "feedback": {
+      "b": "skip-count-frog-hops.byOnes",
+      "c": "skip-count-frog-hops.oneMore",
+      "d": "skip-count-frog-hops.oneShort"
+    }
+  },
+  {
+    "key": "b8",
+    "tier": 2,
+    "ids": [
+      "a",
+      "b",
+      "c",
+      "d"
+    ],
+    "correctIndex": 0,
+    "scene": {
+      "type": "count-path",
+      "emoji": "🪷",
+      "paths": [
+        [
+          0,
+          2,
+          4,
+          6,
+          8,
+          10,
+          12
+        ]
+      ],
+      "tap": {
+        "tags": "none",
+        "highlightLast": true,
+        "target": 6
+      }
+    },
+    "feedback": {
+      "b": "skip-count-frog-hops.byOnes",
+      "c": "skip-count-frog-hops.oneMore",
+      "d": "skip-count-frog-hops.oneShort"
+    }
+  },
+  {
+    "key": "b9",
+    "tier": 2,
+    "ids": [
+      "a",
+      "b",
+      "c",
+      "d"
+    ],
+    "correctIndex": 0,
+    "scene": {
+      "type": "count-path",
+      "emoji": "🪷",
+      "paths": [
+        [
+          0,
+          2,
+          4,
+          6,
+          8,
+          10,
+          12,
+          14
+        ]
+      ],
+      "tap": {
+        "tags": "none",
+        "highlightLast": true,
+        "target": 7
+      }
+    },
+    "feedback": {
+      "b": "skip-count-frog-hops.byOnes",
+      "c": "skip-count-frog-hops.oneMore",
+      "d": "skip-count-frog-hops.oneShort"
+    }
+  },
+  {
+    "key": "b10",
+    "tier": 2,
+    "ids": [
+      "a",
+      "b",
+      "c",
+      "d"
+    ],
+    "correctIndex": 0,
+    "scene": {
+      "type": "count-path",
+      "emoji": "🪷",
+      "paths": [
+        [
+          0,
+          2,
+          4,
+          6,
+          8,
+          10,
+          12,
+          14,
+          16
+        ]
+      ],
+      "tap": {
+        "tags": "none",
+        "highlightLast": true,
+        "target": 8
+      }
+    },
+    "feedback": {
+      "b": "skip-count-frog-hops.byOnes",
+      "c": "skip-count-frog-hops.oneMore",
+      "d": "skip-count-frog-hops.oneShort"
+    }
+  },
+  {
+    "key": "b11",
+    "tier": 2,
+    "ids": [
+      "a",
+      "b",
+      "c",
+      "d"
+    ],
+    "correctIndex": 0,
+    "scene": {
+      "type": "count-path",
+      "emoji": "🪷",
+      "paths": [
+        [
+          0,
+          2,
+          4,
+          6,
+          8,
+          10,
+          12,
+          14,
+          16,
+          18
+        ]
+      ],
+      "tap": {
+        "tags": "none",
+        "highlightLast": true,
+        "target": 9
+      }
+    },
+    "feedback": {
+      "b": "skip-count-frog-hops.byOnes",
+      "c": "skip-count-frog-hops.oneMore",
+      "d": "skip-count-frog-hops.oneShort"
+    }
+  },
+  {
+    "key": "b12",
+    "tier": 2,
+    "ids": [
+      "a",
+      "b",
+      "c",
+      "d"
+    ],
+    "correctIndex": 0,
+    "scene": {
+      "type": "count-path",
+      "emoji": "🪷",
+      "paths": [
+        [
+          4,
+          6,
+          8
+        ]
+      ],
+      "tap": {
+        "tags": "none",
+        "highlightLast": true,
+        "target": 2
+      }
+    },
+    "feedback": {
+      "b": "skip-count-frog-hops.byOnes",
+      "c": "skip-count-frog-hops.oneMore",
+      "d": "skip-count-frog-hops.oneShort"
+    }
+  },
+  {
+    "key": "b13",
+    "tier": 2,
+    "ids": [
+      "a",
+      "b",
+      "c",
+      "d"
+    ],
+    "correctIndex": 0,
+    "scene": {
+      "type": "count-path",
+      "emoji": "🪷",
+      "paths": [
+        [
+          4,
+          6,
+          8,
+          10
+        ]
+      ],
+      "tap": {
+        "tags": "none",
+        "highlightLast": true,
+        "target": 3
+      }
+    },
+    "feedback": {
+      "b": "skip-count-frog-hops.byOnes",
+      "c": "skip-count-frog-hops.oneMore",
+      "d": "skip-count-frog-hops.oneShort"
+    }
+  },
+  {
+    "key": "b14",
+    "tier": 2,
+    "ids": [
+      "a",
+      "b",
+      "c",
+      "d"
+    ],
+    "correctIndex": 0,
+    "scene": {
+      "type": "count-path",
+      "emoji": "🪷",
+      "paths": [
+        [
+          4,
+          6,
+          8,
+          10,
+          12
+        ]
+      ],
+      "tap": {
+        "tags": "none",
+        "highlightLast": true,
+        "target": 4
+      }
+    },
+    "feedback": {
+      "b": "skip-count-frog-hops.byOnes",
+      "c": "skip-count-frog-hops.oneMore",
+      "d": "skip-count-frog-hops.oneShort"
+    }
+  },
+  {
+    "key": "b15",
+    "tier": 2,
+    "ids": [
+      "a",
+      "b",
+      "c",
+      "d"
+    ],
+    "correctIndex": 0,
+    "scene": {
+      "type": "count-path",
+      "emoji": "🪷",
+      "paths": [
+        [
+          6,
+          8,
+          10
+        ]
+      ],
+      "tap": {
+        "tags": "none",
+        "highlightLast": true,
+        "target": 2
+      }
+    },
+    "feedback": {
+      "b": "skip-count-frog-hops.byOnes",
+      "c": "skip-count-frog-hops.oneMore",
+      "d": "skip-count-frog-hops.oneShort"
+    }
+  },
+  {
+    "key": "b16",
+    "tier": 2,
+    "ids": [
+      "a",
+      "b",
+      "c",
+      "d"
+    ],
+    "correctIndex": 0,
+    "scene": {
+      "type": "count-path",
+      "emoji": "🪷",
+      "paths": [
+        [
+          6,
+          8,
+          10,
+          12
+        ]
+      ],
+      "tap": {
+        "tags": "none",
+        "highlightLast": true,
+        "target": 3
+      }
+    },
+    "feedback": {
+      "b": "skip-count-frog-hops.byOnes",
+      "c": "skip-count-frog-hops.oneMore",
+      "d": "skip-count-frog-hops.oneShort"
+    }
+  },
+  {
+    "key": "b17",
+    "tier": 2,
+    "ids": [
+      "a",
+      "b",
+      "c",
+      "d"
+    ],
+    "correctIndex": 0,
+    "scene": {
+      "type": "count-path",
+      "emoji": "🪷",
+      "paths": [
+        [
+          6,
+          8,
+          10,
+          12,
+          14
+        ]
+      ],
+      "tap": {
+        "tags": "none",
+        "highlightLast": true,
+        "target": 4
+      }
+    },
+    "feedback": {
+      "b": "skip-count-frog-hops.byOnes",
+      "c": "skip-count-frog-hops.oneMore",
+      "d": "skip-count-frog-hops.oneShort"
+    }
+  },
+  {
+    "key": "b18",
+    "tier": 2,
+    "ids": [
+      "a",
+      "b",
+      "c",
+      "d"
+    ],
+    "correctIndex": 0,
+    "scene": {
+      "type": "count-path",
+      "emoji": "🪷",
+      "paths": [
+        [
+          12,
+          14,
+          16
+        ]
+      ],
+      "tap": {
+        "tags": "none",
+        "highlightLast": true,
+        "target": 2
+      }
+    },
+    "feedback": {
+      "b": "skip-count-frog-hops.byOnes",
+      "c": "skip-count-frog-hops.oneMore",
+      "d": "skip-count-frog-hops.oneShort"
+    }
+  },
+  {
+    "key": "b19",
+    "tier": 2,
+    "ids": [
+      "a",
+      "b",
+      "c",
+      "d"
+    ],
+    "correctIndex": 0,
+    "scene": {
+      "type": "count-path",
+      "emoji": "🪷",
+      "paths": [
+        [
+          12,
+          14,
+          16,
+          18
+        ]
+      ],
+      "tap": {
+        "tags": "none",
+        "highlightLast": true,
+        "target": 3
+      }
+    },
+    "feedback": {
+      "b": "skip-count-frog-hops.byOnes",
+      "c": "skip-count-frog-hops.oneMore",
+      "d": "skip-count-frog-hops.oneShort"
+    }
+  },
+  {
+    "key": "b20",
+    "tier": 2,
+    "ids": [
+      "a",
+      "b",
+      "c",
+      "d"
+    ],
+    "correctIndex": 0,
+    "scene": {
+      "type": "count-path",
+      "emoji": "🪷",
+      "paths": [
+        [
+          12,
+          14,
+          16,
+          18,
+          20
+        ]
+      ],
+      "tap": {
+        "tags": "none",
+        "highlightLast": true,
+        "target": 4
+      }
+    },
+    "feedback": {
+      "b": "skip-count-frog-hops.byOnes",
+      "c": "skip-count-frog-hops.oneMore",
+      "d": "skip-count-frog-hops.oneShort"
+    }
+  },
+  {
+    "key": "b21",
+    "tier": 2,
+    "ids": [
+      "a",
+      "b",
+      "c",
+      "d"
+    ],
+    "correctIndex": 0,
+    "scene": {
+      "type": "count-path",
+      "emoji": "🪷",
+      "paths": [
+        [
+          18,
+          20,
+          22
+        ]
+      ],
+      "tap": {
+        "tags": "none",
+        "highlightLast": true,
+        "target": 2
+      }
+    },
+    "feedback": {
+      "b": "skip-count-frog-hops.byOnes",
+      "c": "skip-count-frog-hops.oneMore",
+      "d": "skip-count-frog-hops.oneShort"
+    }
+  },
+  {
+    "key": "b22",
+    "tier": 2,
+    "ids": [
+      "a",
+      "b",
+      "c",
+      "d"
+    ],
+    "correctIndex": 0,
+    "scene": {
+      "type": "count-path",
+      "emoji": "🪷",
+      "paths": [
+        [
+          18,
+          20,
+          22,
+          24
+        ]
+      ],
+      "tap": {
+        "tags": "none",
+        "highlightLast": true,
+        "target": 3
+      }
+    },
+    "feedback": {
+      "b": "skip-count-frog-hops.byOnes",
+      "c": "skip-count-frog-hops.oneMore",
+      "d": "skip-count-frog-hops.oneShort"
+    }
+  },
+  {
+    "key": "b23",
+    "tier": 2,
+    "ids": [
+      "a",
+      "b",
+      "c",
+      "d"
+    ],
+    "correctIndex": 0,
+    "scene": {
+      "type": "count-path",
+      "emoji": "🪷",
+      "paths": [
+        [
+          18,
+          20,
+          22,
+          24,
+          26
+        ]
+      ],
+      "tap": {
+        "tags": "none",
+        "highlightLast": true,
+        "target": 4
+      }
+    },
+    "feedback": {
+      "b": "skip-count-frog-hops.byOnes",
+      "c": "skip-count-frog-hops.oneMore",
+      "d": "skip-count-frog-hops.oneShort"
+    }
+  },
+  {
+    "key": "b24",
+    "tier": 2,
+    "ids": [
+      "a",
+      "b",
+      "c",
+      "d"
+    ],
+    "correctIndex": 0,
+    "scene": {
+      "type": "count-path",
+      "emoji": "🪷",
+      "paths": [
+        [
+          24,
+          26,
+          28
+        ]
+      ],
+      "tap": {
+        "tags": "none",
+        "highlightLast": true,
+        "target": 2
+      }
+    },
+    "feedback": {
+      "b": "skip-count-frog-hops.byOnes",
+      "c": "skip-count-frog-hops.oneMore",
+      "d": "skip-count-frog-hops.oneShort"
+    }
+  },
+  {
+    "key": "b25",
+    "tier": 2,
+    "ids": [
+      "a",
+      "b",
+      "c",
+      "d"
+    ],
+    "correctIndex": 0,
+    "scene": {
+      "type": "count-path",
+      "emoji": "🪷",
+      "paths": [
+        [
+          24,
+          26,
+          28,
+          30
+        ]
+      ],
+      "tap": {
+        "tags": "none",
+        "highlightLast": true,
+        "target": 3
+      }
+    },
+    "feedback": {
+      "b": "skip-count-frog-hops.byOnes",
+      "c": "skip-count-frog-hops.oneMore",
+      "d": "skip-count-frog-hops.oneShort"
+    }
+  },
+  {
+    "key": "b26",
+    "tier": 2,
+    "ids": [
+      "a",
+      "b",
+      "c",
+      "d"
+    ],
+    "correctIndex": 0,
+    "scene": {
+      "type": "count-path",
+      "emoji": "🪷",
+      "paths": [
+        [
+          24,
+          26,
+          28,
+          30,
+          32
+        ]
+      ],
+      "tap": {
+        "tags": "none",
+        "highlightLast": true,
+        "target": 4
+      }
+    },
+    "feedback": {
+      "b": "skip-count-frog-hops.byOnes",
+      "c": "skip-count-frog-hops.oneMore",
+      "d": "skip-count-frog-hops.oneShort"
+    }
+  },
+  {
+    "key": "b27",
+    "tier": 2,
+    "ids": [
+      "a",
+      "b",
+      "c",
+      "d"
+    ],
+    "correctIndex": 0,
+    "scene": {
+      "type": "count-path",
+      "emoji": "🪷",
+      "paths": [
+        [
+          36,
+          38,
+          40
+        ]
+      ],
+      "tap": {
+        "tags": "none",
+        "highlightLast": true,
+        "target": 2
+      }
+    },
+    "feedback": {
+      "b": "skip-count-frog-hops.byOnes",
+      "c": "skip-count-frog-hops.oneMore",
+      "d": "skip-count-frog-hops.oneShort"
+    }
+  },
+  {
+    "key": "b28",
+    "tier": 2,
+    "ids": [
+      "a",
+      "b",
+      "c",
+      "d"
+    ],
+    "correctIndex": 0,
+    "scene": {
+      "type": "count-path",
+      "emoji": "🪷",
+      "paths": [
+        [
+          36,
+          38,
+          40,
+          42
+        ]
+      ],
+      "tap": {
+        "tags": "none",
+        "highlightLast": true,
+        "target": 3
+      }
+    },
+    "feedback": {
+      "b": "skip-count-frog-hops.byOnes",
+      "c": "skip-count-frog-hops.oneMore",
+      "d": "skip-count-frog-hops.oneShort"
+    }
+  },
+  {
+    "key": "b29",
+    "tier": 2,
+    "ids": [
+      "a",
+      "b",
+      "c",
+      "d"
+    ],
+    "correctIndex": 0,
+    "scene": {
+      "type": "count-path",
+      "emoji": "🪷",
+      "paths": [
+        [
+          36,
+          38,
+          40,
+          42,
+          44
+        ]
+      ],
+      "tap": {
+        "tags": "none",
+        "highlightLast": true,
+        "target": 4
+      }
+    },
+    "feedback": {
+      "b": "skip-count-frog-hops.byOnes",
+      "c": "skip-count-frog-hops.oneMore",
+      "d": "skip-count-frog-hops.oneShort"
+    }
+  },
+  {
+    "key": "b30",
+    "tier": 2,
+    "ids": [
+      "a",
+      "b",
+      "c",
+      "d"
+    ],
+    "correctIndex": 0,
+    "scene": {
+      "type": "count-path",
+      "emoji": "🪷",
+      "paths": [
+        [
+          5,
+          15,
+          25
+        ]
+      ],
+      "tap": {
+        "tags": "none",
+        "highlightLast": true,
+        "target": 2
+      }
+    },
+    "feedback": {
+      "b": "skip-count-frog-hops.byOnes",
+      "c": "skip-count-frog-hops.oneMore",
+      "d": "skip-count-frog-hops.oneShort"
+    }
+  },
+  {
+    "key": "b31",
+    "tier": 2,
+    "ids": [
+      "a",
+      "b",
+      "c",
+      "d"
+    ],
+    "correctIndex": 0,
+    "scene": {
+      "type": "count-path",
+      "emoji": "🪷",
+      "paths": [
+        [
+          5,
+          15,
+          25,
+          35
+        ]
+      ],
+      "tap": {
+        "tags": "none",
+        "highlightLast": true,
+        "target": 3
+      }
+    },
+    "feedback": {
+      "b": "skip-count-frog-hops.byOnes",
+      "c": "skip-count-frog-hops.oneMore",
+      "d": "skip-count-frog-hops.oneShort"
+    }
+  },
+  {
+    "key": "b32",
+    "tier": 2,
+    "ids": [
+      "a",
+      "b",
+      "c",
+      "d"
+    ],
+    "correctIndex": 0,
+    "scene": {
+      "type": "count-path",
+      "emoji": "🪷",
+      "paths": [
+        [
+          5,
+          15,
+          25,
+          35,
+          45
+        ]
+      ],
+      "tap": {
+        "tags": "none",
+        "highlightLast": true,
+        "target": 4
+      }
+    },
+    "feedback": {
+      "b": "skip-count-frog-hops.byOnes",
+      "c": "skip-count-frog-hops.oneMore",
+      "d": "skip-count-frog-hops.oneShort"
+    }
+  },
+  {
+    "key": "b33",
+    "tier": 2,
+    "ids": [
+      "a",
+      "b",
+      "c",
+      "d"
+    ],
+    "correctIndex": 0,
+    "scene": {
+      "type": "count-path",
+      "emoji": "🪷",
+      "paths": [
+        [
+          10,
+          20,
+          30
+        ]
+      ],
+      "tap": {
+        "tags": "none",
+        "highlightLast": true,
+        "target": 2
+      }
+    },
+    "feedback": {
+      "b": "skip-count-frog-hops.byOnes",
+      "c": "skip-count-frog-hops.oneMore",
+      "d": "skip-count-frog-hops.oneShort"
+    }
+  },
+  {
+    "key": "b34",
+    "tier": 2,
+    "ids": [
+      "a",
+      "b",
+      "c",
+      "d"
+    ],
+    "correctIndex": 0,
+    "scene": {
+      "type": "count-path",
+      "emoji": "🪷",
+      "paths": [
+        [
+          10,
+          20,
+          30,
+          40
+        ]
+      ],
+      "tap": {
+        "tags": "none",
+        "highlightLast": true,
+        "target": 3
+      }
+    },
+    "feedback": {
+      "b": "skip-count-frog-hops.byOnes",
+      "c": "skip-count-frog-hops.oneMore",
+      "d": "skip-count-frog-hops.oneShort"
+    }
+  },
+  {
+    "key": "b35",
+    "tier": 2,
+    "ids": [
+      "a",
+      "b",
+      "c",
+      "d"
+    ],
+    "correctIndex": 0,
+    "scene": {
+      "type": "count-path",
+      "emoji": "🪷",
+      "paths": [
+        [
+          10,
+          20,
+          30,
+          40,
+          50
+        ]
+      ],
+      "tap": {
+        "tags": "none",
+        "highlightLast": true,
+        "target": 4
+      }
+    },
+    "feedback": {
+      "b": "skip-count-frog-hops.byOnes",
+      "c": "skip-count-frog-hops.oneMore",
+      "d": "skip-count-frog-hops.oneShort"
+    }
+  },
+  {
+    "key": "b36",
+    "tier": 2,
+    "ids": [
+      "a",
+      "b",
+      "c",
+      "d"
+    ],
+    "correctIndex": 0,
+    "scene": {
+      "type": "count-path",
+      "emoji": "🪷",
+      "paths": [
+        [
+          20,
+          30,
+          40
+        ]
+      ],
+      "tap": {
+        "tags": "none",
+        "highlightLast": true,
+        "target": 2
+      }
+    },
+    "feedback": {
+      "b": "skip-count-frog-hops.byOnes",
+      "c": "skip-count-frog-hops.oneMore",
+      "d": "skip-count-frog-hops.oneShort"
+    }
+  },
+  {
+    "key": "b37",
+    "tier": 2,
+    "ids": [
+      "a",
+      "b",
+      "c",
+      "d"
+    ],
+    "correctIndex": 0,
+    "scene": {
+      "type": "count-path",
+      "emoji": "🪷",
+      "paths": [
+        [
+          20,
+          30,
+          40,
+          50
+        ]
+      ],
+      "tap": {
+        "tags": "none",
+        "highlightLast": true,
+        "target": 3
+      }
+    },
+    "feedback": {
+      "b": "skip-count-frog-hops.byOnes",
+      "c": "skip-count-frog-hops.oneMore",
+      "d": "skip-count-frog-hops.oneShort"
+    }
+  },
+  {
+    "key": "b38",
+    "tier": 2,
+    "ids": [
+      "a",
+      "b",
+      "c",
+      "d"
+    ],
+    "correctIndex": 0,
+    "scene": {
+      "type": "count-path",
+      "emoji": "🪷",
+      "paths": [
+        [
+          20,
+          30,
+          40,
+          50,
+          60
+        ]
+      ],
+      "tap": {
+        "tags": "none",
+        "highlightLast": true,
+        "target": 4
+      }
+    },
+    "feedback": {
+      "b": "skip-count-frog-hops.byOnes",
+      "c": "skip-count-frog-hops.oneMore",
+      "d": "skip-count-frog-hops.oneShort"
+    }
+  },
+  {
+    "key": "b39",
+    "tier": 2,
+    "ids": [
+      "a",
+      "b",
+      "c",
+      "d"
+    ],
+    "correctIndex": 0,
+    "scene": {
+      "type": "count-path",
+      "emoji": "🪷",
+      "paths": [
+        [
+          30,
+          40,
+          50
+        ]
+      ],
+      "tap": {
+        "tags": "none",
+        "highlightLast": true,
+        "target": 2
+      }
+    },
+    "feedback": {
+      "b": "skip-count-frog-hops.byOnes",
+      "c": "skip-count-frog-hops.oneMore",
+      "d": "skip-count-frog-hops.oneShort"
+    }
+  },
+  {
+    "key": "b40",
+    "tier": 2,
+    "ids": [
+      "a",
+      "b",
+      "c",
+      "d"
+    ],
+    "correctIndex": 0,
+    "scene": {
+      "type": "count-path",
+      "emoji": "🪷",
+      "paths": [
+        [
+          30,
+          40,
+          50,
+          60
+        ]
+      ],
+      "tap": {
+        "tags": "none",
+        "highlightLast": true,
+        "target": 3
+      }
+    },
+    "feedback": {
+      "b": "skip-count-frog-hops.byOnes",
+      "c": "skip-count-frog-hops.oneMore",
+      "d": "skip-count-frog-hops.oneShort"
+    }
+  },
+  {
+    "key": "b41",
+    "tier": 2,
+    "ids": [
+      "a",
+      "b",
+      "c",
+      "d"
+    ],
+    "correctIndex": 0,
+    "scene": {
+      "type": "count-path",
+      "emoji": "🪷",
+      "paths": [
+        [
+          30,
+          40,
+          50,
+          60,
+          70
+        ]
+      ],
+      "tap": {
+        "tags": "none",
+        "highlightLast": true,
+        "target": 4
+      }
+    },
+    "feedback": {
+      "b": "skip-count-frog-hops.byOnes",
+      "c": "skip-count-frog-hops.oneMore",
+      "d": "skip-count-frog-hops.oneShort"
+    }
+  },
+  {
+    "key": "b42",
+    "tier": 2,
+    "ids": [
+      "a",
+      "b",
+      "c",
+      "d"
+    ],
+    "correctIndex": 0,
+    "scene": {
+      "type": "count-path",
+      "emoji": "🪷",
+      "paths": [
+        [
+          40,
+          50,
+          60
+        ]
+      ],
+      "tap": {
+        "tags": "none",
+        "highlightLast": true,
+        "target": 2
+      }
+    },
+    "feedback": {
+      "b": "skip-count-frog-hops.byOnes",
+      "c": "skip-count-frog-hops.oneMore",
+      "d": "skip-count-frog-hops.oneShort"
+    }
+  },
+  {
+    "key": "b43",
+    "tier": 2,
+    "ids": [
+      "a",
+      "b",
+      "c",
+      "d"
+    ],
+    "correctIndex": 0,
+    "scene": {
+      "type": "count-path",
+      "emoji": "🪷",
+      "paths": [
+        [
+          40,
+          50,
+          60,
+          70
+        ]
+      ],
+      "tap": {
+        "tags": "none",
+        "highlightLast": true,
+        "target": 3
+      }
+    },
+    "feedback": {
+      "b": "skip-count-frog-hops.byOnes",
+      "c": "skip-count-frog-hops.oneMore",
+      "d": "skip-count-frog-hops.oneShort"
+    }
+  },
+  {
+    "key": "b44",
+    "tier": 2,
+    "ids": [
+      "a",
+      "b",
+      "c",
+      "d"
+    ],
+    "correctIndex": 0,
+    "scene": {
+      "type": "count-path",
+      "emoji": "🪷",
+      "paths": [
+        [
+          40,
+          50,
+          60,
+          70,
+          80
+        ]
+      ],
+      "tap": {
+        "tags": "none",
+        "highlightLast": true,
+        "target": 4
+      }
+    },
+    "feedback": {
+      "b": "skip-count-frog-hops.byOnes",
+      "c": "skip-count-frog-hops.oneMore",
+      "d": "skip-count-frog-hops.oneShort"
+    }
+  }
+]

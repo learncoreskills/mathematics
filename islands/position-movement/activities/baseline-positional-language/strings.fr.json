@@ -1,0 +1,13 @@
+{
+  "label": "Vocabulaire de position",
+  "prompt": "{scene}\nOù est {subject} ?",
+  "subject.0": "🐱 le chat",
+  "subject.1": "🐶 le chien",
+  "subject.2": "⭐ l'étoile",
+  "subject.3": "🧸 le jouet",
+  "position.on": "sur",
+  "position.under": "sous",
+  "position.behind": "derrière",
+  "position.between": "entre",
+  "position.next-to": "à côté de"
+}

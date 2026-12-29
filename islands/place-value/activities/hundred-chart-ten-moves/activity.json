@@ -1,0 +1,17 @@
+{
+  "id": "hundred-chart-ten-moves",
+  "version": "2.0.0",
+  "interfaceVersion": 1,
+  "format": "choice",
+  "grade": "G2",
+  "competencyIds": [
+    "math.place-value.adds-subtracts-10-or-100"
+  ],
+  "tiers": [
+    1,
+    2,
+    3,
+    4
+  ],
+  "icon": "🔢"
+}

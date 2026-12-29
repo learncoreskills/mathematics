@@ -1,0 +1,1217 @@
+[
+  {
+    "key": "b0",
+    "tier": 1,
+    "ids": [
+      "w0,w1_2,w1,w1_1_2,w2",
+      "w0,w2,w1_1_2,w1,w1_2",
+      "w0,w1,w1_2,w1_1_2,w2",
+      "w0,w1_2,w1_1_2,w1,w2",
+      "w0,w1_2,w1,w2,w1_1_2",
+      "w0,w1,w1_1_2,w2,w1_2"
+    ],
+    "correctIndex": 0,
+    "scene": {
+      "type": "slot-order",
+      "variant": "track",
+      "slots": [
+        {
+          "id": "s0",
+          "fixed": "w0",
+          "glyph": "🐸"
+        },
+        {
+          "id": "s1",
+          "glyph": "🐸"
+        },
+        {
+          "id": "s2",
+          "glyph": "🐸"
+        },
+        {
+          "id": "s3",
+          "glyph": "🐸"
+        },
+        {
+          "id": "s4",
+          "glyph": "🐸"
+        }
+      ],
+      "cards": [
+        {
+          "id": "w0",
+          "glyph": "0"
+        },
+        {
+          "id": "w1_2",
+          "glyph": "1/2"
+        },
+        {
+          "id": "w1",
+          "glyph": "1"
+        },
+        {
+          "id": "w1_1_2",
+          "glyph": "1 1/2"
+        },
+        {
+          "id": "w2",
+          "glyph": "2"
+        }
+      ],
+      "solution": [
+        "w0",
+        "w1_2",
+        "w1",
+        "w1_1_2",
+        "w2"
+      ],
+      "hints": {
+        "wrong": "count-the-halves-hop.same",
+        "swapped": "count-the-halves-hop.order",
+        "reversed": "count-the-halves-hop.order"
+      },
+      "misses": {
+        "w0,w2,w1_1_2,w1,w1_2": "count-the-halves-hop.same",
+        "w0,w1,w1_2,w1_1_2,w2": "count-the-halves-hop.same",
+        "w0,w1_2,w1_1_2,w1,w2": "count-the-halves-hop.same",
+        "w0,w1_2,w1,w2,w1_1_2": "count-the-halves-hop.same",
+        "w0,w1,w1_1_2,w2,w1_2": "count-the-halves-hop.same"
+      },
+      "layoutSeed": 15945712,
+      "background": "track"
+    },
+    "feedback": {
+      "w0,w2,w1_1_2,w1,w1_2": "count-the-halves-hop.same",
+      "w0,w1,w1_2,w1_1_2,w2": "count-the-halves-hop.same",
+      "w0,w1_2,w1_1_2,w1,w2": "count-the-halves-hop.same",
+      "w0,w1_2,w1,w2,w1_1_2": "count-the-halves-hop.same",
+      "w0,w1,w1_1_2,w2,w1_2": "count-the-halves-hop.same"
+    }
+  },
+  {
+    "key": "b1",
+    "tier": 1,
+    "ids": [
+      "w0,w1_2,w1,w1_1_2,w2",
+      "w0,w1_1_2,w1,w1_2,w2",
+      "w0,w1,w1_2,w1_1_2,w2",
+      "w0,w1_2,w1_1_2,w1,w2",
+      "w0,w1,w1_1_2,w1_2,w2"
+    ],
+    "correctIndex": 0,
+    "scene": {
+      "type": "slot-order",
+      "variant": "track",
+      "slots": [
+        {
+          "id": "s0",
+          "fixed": "w0",
+          "glyph": "🐸"
+        },
+        {
+          "id": "s1",
+          "glyph": "🐸"
+        },
+        {
+          "id": "s2",
+          "glyph": "🐸"
+        },
+        {
+          "id": "s3",
+          "glyph": "🐸"
+        },
+        {
+          "id": "s4",
+          "fixed": "w2",
+          "glyph": "🐸"
+        }
+      ],
+      "cards": [
+        {
+          "id": "w0",
+          "glyph": "0"
+        },
+        {
+          "id": "w1_2",
+          "glyph": "1/2"
+        },
+        {
+          "id": "w1",
+          "glyph": "1"
+        },
+        {
+          "id": "w1_1_2",
+          "glyph": "1 1/2"
+        },
+        {
+          "id": "w2",
+          "glyph": "2"
+        }
+      ],
+      "solution": [
+        "w0",
+        "w1_2",
+        "w1",
+        "w1_1_2",
+        "w2"
+      ],
+      "hints": {
+        "wrong": "count-the-halves-hop.same",
+        "swapped": "count-the-halves-hop.order",
+        "reversed": "count-the-halves-hop.order"
+      },
+      "misses": {
+        "w0,w1_1_2,w1,w1_2,w2": "count-the-halves-hop.same",
+        "w0,w1,w1_2,w1_1_2,w2": "count-the-halves-hop.same",
+        "w0,w1_2,w1_1_2,w1,w2": "count-the-halves-hop.same",
+        "w0,w1,w1_1_2,w1_2,w2": "count-the-halves-hop.same"
+      },
+      "layoutSeed": 15946673,
+      "background": "track"
+    },
+    "feedback": {
+      "w0,w1_1_2,w1,w1_2,w2": "count-the-halves-hop.same",
+      "w0,w1,w1_2,w1_1_2,w2": "count-the-halves-hop.same",
+      "w0,w1_2,w1_1_2,w1,w2": "count-the-halves-hop.same",
+      "w0,w1,w1_1_2,w1_2,w2": "count-the-halves-hop.same"
+    }
+  },
+  {
+    "key": "b2",
+    "tier": 1,
+    "ids": [
+      "w0,w1_2,w1,w1_1_2,w2",
+      "w0,w2,w1,w1_1_2,w1_2",
+      "w0,w1_1_2,w1,w1_2,w2",
+      "w0,w1_2,w1,w2,w1_1_2",
+      "w0,w1_1_2,w1,w2,w1_2"
+    ],
+    "correctIndex": 0,
+    "scene": {
+      "type": "slot-order",
+      "variant": "track",
+      "slots": [
+        {
+          "id": "s0",
+          "fixed": "w0",
+          "glyph": "🐸"
+        },
+        {
+          "id": "s1",
+          "glyph": "🐸"
+        },
+        {
+          "id": "s2",
+          "fixed": "w1",
+          "glyph": "🐸"
+        },
+        {
+          "id": "s3",
+          "glyph": "🐸"
+        },
+        {
+          "id": "s4",
+          "glyph": "🐸"
+        }
+      ],
+      "cards": [
+        {
+          "id": "w0",
+          "glyph": "0"
+        },
+        {
+          "id": "w1_2",
+          "glyph": "1/2"
+        },
+        {
+          "id": "w1",
+          "glyph": "1"
+        },
+        {
+          "id": "w1_1_2",
+          "glyph": "1 1/2"
+        },
+        {
+          "id": "w2",
+          "glyph": "2"
+        }
+      ],
+      "solution": [
+        "w0",
+        "w1_2",
+        "w1",
+        "w1_1_2",
+        "w2"
+      ],
+      "hints": {
+        "wrong": "count-the-halves-hop.same",
+        "swapped": "count-the-halves-hop.order",
+        "reversed": "count-the-halves-hop.order"
+      },
+      "misses": {
+        "w0,w2,w1,w1_1_2,w1_2": "count-the-halves-hop.same",
+        "w0,w1_1_2,w1,w1_2,w2": "count-the-halves-hop.same",
+        "w0,w1_2,w1,w2,w1_1_2": "count-the-halves-hop.same",
+        "w0,w1_1_2,w1,w2,w1_2": "count-the-halves-hop.same"
+      },
+      "layoutSeed": 15947634,
+      "background": "track"
+    },
+    "feedback": {
+      "w0,w2,w1,w1_1_2,w1_2": "count-the-halves-hop.same",
+      "w0,w1_1_2,w1,w1_2,w2": "count-the-halves-hop.same",
+      "w0,w1_2,w1,w2,w1_1_2": "count-the-halves-hop.same",
+      "w0,w1_1_2,w1,w2,w1_2": "count-the-halves-hop.same"
+    }
+  },
+  {
+    "key": "b3",
+    "tier": 1,
+    "ids": [
+      "w0,w1_2,w1,w1_1_2,w2",
+      "w0,w1_2,w1_1_2,w1,w2"
+    ],
+    "correctIndex": 0,
+    "scene": {
+      "type": "slot-order",
+      "variant": "track",
+      "slots": [
+        {
+          "id": "s0",
+          "fixed": "w0",
+          "glyph": "🐸"
+        },
+        {
+          "id": "s1",
+          "fixed": "w1_2",
+          "glyph": "🐸"
+        },
+        {
+          "id": "s2",
+          "glyph": "🐸"
+        },
+        {
+          "id": "s3",
+          "glyph": "🐸"
+        },
+        {
+          "id": "s4",
+          "fixed": "w2",
+          "glyph": "🐸"
+        }
+      ],
+      "cards": [
+        {
+          "id": "w0",
+          "glyph": "0"
+        },
+        {
+          "id": "w1_2",
+          "glyph": "1/2"
+        },
+        {
+          "id": "w1",
+          "glyph": "1"
+        },
+        {
+          "id": "w1_1_2",
+          "glyph": "1 1/2"
+        },
+        {
+          "id": "w2",
+          "glyph": "2"
+        }
+      ],
+      "solution": [
+        "w0",
+        "w1_2",
+        "w1",
+        "w1_1_2",
+        "w2"
+      ],
+      "hints": {
+        "wrong": "count-the-halves-hop.same",
+        "swapped": "count-the-halves-hop.order",
+        "reversed": "count-the-halves-hop.order"
+      },
+      "misses": {
+        "w0,w1_2,w1_1_2,w1,w2": "count-the-halves-hop.same"
+      },
+      "layoutSeed": 15948595,
+      "background": "track"
+    },
+    "feedback": {
+      "w0,w1_2,w1_1_2,w1,w2": "count-the-halves-hop.same"
+    }
+  },
+  {
+    "key": "b4",
+    "tier": 2,
+    "ids": [
+      "w0,w1_2,w1,w1_1_2,w2,w2_1_2,w3",
+      "w0,w3,w2_1_2,w2,w1_1_2,w1,w1_2",
+      "w0,w1,w1_2,w1_1_2,w2,w2_1_2,w3",
+      "w0,w1_2,w1_1_2,w1,w2,w2_1_2,w3",
+      "w0,w1_2,w1,w2,w1_1_2,w2_1_2,w3",
+      "w0,w1_2,w1,w1_1_2,w2_1_2,w2,w3",
+      "w0,w1_2,w1,w1_1_2,w2,w3,w2_1_2"
+    ],
+    "correctIndex": 0,
+    "scene": {
+      "type": "slot-order",
+      "variant": "track",
+      "slots": [
+        {
+          "id": "s0",
+          "fixed": "w0"
+        },
+        {
+          "id": "s1"
+        },
+        {
+          "id": "s2"
+        },
+        {
+          "id": "s3"
+        },
+        {
+          "id": "s4"
+        },
+        {
+          "id": "s5"
+        },
+        {
+          "id": "s6"
+        }
+      ],
+      "cards": [
+        {
+          "id": "w0",
+          "glyph": "0"
+        },
+        {
+          "id": "w1_2",
+          "glyph": "1/2"
+        },
+        {
+          "id": "w1",
+          "glyph": "1"
+        },
+        {
+          "id": "w1_1_2",
+          "glyph": "1 1/2"
+        },
+        {
+          "id": "w2",
+          "glyph": "2"
+        },
+        {
+          "id": "w2_1_2",
+          "glyph": "2 1/2"
+        },
+        {
+          "id": "w3",
+          "glyph": "3"
+        }
+      ],
+      "solution": [
+        "w0",
+        "w1_2",
+        "w1",
+        "w1_1_2",
+        "w2",
+        "w2_1_2",
+        "w3"
+      ],
+      "hints": {
+        "wrong": "count-the-halves-hop.same",
+        "swapped": "count-the-halves-hop.order",
+        "reversed": "count-the-halves-hop.order"
+      },
+      "misses": {
+        "w0,w3,w2_1_2,w2,w1_1_2,w1,w1_2": "count-the-halves-hop.same",
+        "w0,w1,w1_2,w1_1_2,w2,w2_1_2,w3": "count-the-halves-hop.same",
+        "w0,w1_2,w1_1_2,w1,w2,w2_1_2,w3": "count-the-halves-hop.same",
+        "w0,w1_2,w1,w2,w1_1_2,w2_1_2,w3": "count-the-halves-hop.same",
+        "w0,w1_2,w1,w1_1_2,w2_1_2,w2,w3": "count-the-halves-hop.same",
+        "w0,w1_2,w1,w1_1_2,w2,w3,w2_1_2": "count-the-halves-hop.same"
+      },
+      "layoutSeed": 15975565,
+      "background": "track"
+    },
+    "feedback": {
+      "w0,w3,w2_1_2,w2,w1_1_2,w1,w1_2": "count-the-halves-hop.same",
+      "w0,w1,w1_2,w1_1_2,w2,w2_1_2,w3": "count-the-halves-hop.same",
+      "w0,w1_2,w1_1_2,w1,w2,w2_1_2,w3": "count-the-halves-hop.same",
+      "w0,w1_2,w1,w2,w1_1_2,w2_1_2,w3": "count-the-halves-hop.same",
+      "w0,w1_2,w1,w1_1_2,w2_1_2,w2,w3": "count-the-halves-hop.same",
+      "w0,w1_2,w1,w1_1_2,w2,w3,w2_1_2": "count-the-halves-hop.same"
+    }
+  },
+  {
+    "key": "b5",
+    "tier": 2,
+    "ids": [
+      "w0,w1_2,w1,w1_1_2,w2,w2_1_2,w3",
+      "w0,w2_1_2,w2,w1_1_2,w1,w1_2,w3",
+      "w0,w1,w1_2,w1_1_2,w2,w2_1_2,w3",
+      "w0,w1_2,w1_1_2,w1,w2,w2_1_2,w3",
+      "w0,w1_2,w1,w2,w1_1_2,w2_1_2,w3",
+      "w0,w1_2,w1,w1_1_2,w2_1_2,w2,w3",
+      "w0,w1,w1_1_2,w2,w2_1_2,w1_2,w3"
+    ],
+    "correctIndex": 0,
+    "scene": {
+      "type": "slot-order",
+      "variant": "track",
+      "slots": [
+        {
+          "id": "s0",
+          "fixed": "w0"
+        },
+        {
+          "id": "s1"
+        },
+        {
+          "id": "s2"
+        },
+        {
+          "id": "s3"
+        },
+        {
+          "id": "s4"
+        },
+        {
+          "id": "s5"
+        },
+        {
+          "id": "s6",
+          "fixed": "w3"
+        }
+      ],
+      "cards": [
+        {
+          "id": "w0",
+          "glyph": "0"
+        },
+        {
+          "id": "w1_2",
+          "glyph": "1/2"
+        },
+        {
+          "id": "w1",
+          "glyph": "1"
+        },
+        {
+          "id": "w1_1_2",
+          "glyph": "1 1/2"
+        },
+        {
+          "id": "w2",
+          "glyph": "2"
+        },
+        {
+          "id": "w2_1_2",
+          "glyph": "2 1/2"
+        },
+        {
+          "id": "w3",
+          "glyph": "3"
+        }
+      ],
+      "solution": [
+        "w0",
+        "w1_2",
+        "w1",
+        "w1_1_2",
+        "w2",
+        "w2_1_2",
+        "w3"
+      ],
+      "hints": {
+        "wrong": "count-the-halves-hop.same",
+        "swapped": "count-the-halves-hop.order",
+        "reversed": "count-the-halves-hop.order"
+      },
+      "misses": {
+        "w0,w2_1_2,w2,w1_1_2,w1,w1_2,w3": "count-the-halves-hop.same",
+        "w0,w1,w1_2,w1_1_2,w2,w2_1_2,w3": "count-the-halves-hop.same",
+        "w0,w1_2,w1_1_2,w1,w2,w2_1_2,w3": "count-the-halves-hop.same",
+        "w0,w1_2,w1,w2,w1_1_2,w2_1_2,w3": "count-the-halves-hop.same",
+        "w0,w1_2,w1,w1_1_2,w2_1_2,w2,w3": "count-the-halves-hop.same",
+        "w0,w1,w1_1_2,w2,w2_1_2,w1_2,w3": "count-the-halves-hop.same"
+      },
+      "layoutSeed": 15976526,
+      "background": "track"
+    },
+    "feedback": {
+      "w0,w2_1_2,w2,w1_1_2,w1,w1_2,w3": "count-the-halves-hop.same",
+      "w0,w1,w1_2,w1_1_2,w2,w2_1_2,w3": "count-the-halves-hop.same",
+      "w0,w1_2,w1_1_2,w1,w2,w2_1_2,w3": "count-the-halves-hop.same",
+      "w0,w1_2,w1,w2,w1_1_2,w2_1_2,w3": "count-the-halves-hop.same",
+      "w0,w1_2,w1,w1_1_2,w2_1_2,w2,w3": "count-the-halves-hop.same",
+      "w0,w1,w1_1_2,w2,w2_1_2,w1_2,w3": "count-the-halves-hop.same"
+    }
+  },
+  {
+    "key": "b6",
+    "tier": 2,
+    "ids": [
+      "w0,w1_2,w1,w1_1_2,w2,w2_1_2,w3",
+      "w0,w3,w2_1_2,w1_1_2,w2,w1,w1_2",
+      "w0,w1,w1_2,w1_1_2,w2,w2_1_2,w3",
+      "w0,w1_2,w1_1_2,w1,w2,w2_1_2,w3",
+      "w0,w1_2,w1,w2_1_2,w2,w1_1_2,w3",
+      "w0,w1_2,w1,w1_1_2,w2,w3,w2_1_2",
+      "w0,w1,w1_1_2,w2_1_2,w2,w3,w1_2"
+    ],
+    "correctIndex": 0,
+    "scene": {
+      "type": "slot-order",
+      "variant": "track",
+      "slots": [
+        {
+          "id": "s0",
+          "fixed": "w0"
+        },
+        {
+          "id": "s1"
+        },
+        {
+          "id": "s2"
+        },
+        {
+          "id": "s3"
+        },
+        {
+          "id": "s4",
+          "fixed": "w2"
+        },
+        {
+          "id": "s5"
+        },
+        {
+          "id": "s6"
+        }
+      ],
+      "cards": [
+        {
+          "id": "w0",
+          "glyph": "0"
+        },
+        {
+          "id": "w1_2",
+          "glyph": "1/2"
+        },
+        {
+          "id": "w1",
+          "glyph": "1"
+        },
+        {
+          "id": "w1_1_2",
+          "glyph": "1 1/2"
+        },
+        {
+          "id": "w2",
+          "glyph": "2"
+        },
+        {
+          "id": "w2_1_2",
+          "glyph": "2 1/2"
+        },
+        {
+          "id": "w3",
+          "glyph": "3"
+        }
+      ],
+      "solution": [
+        "w0",
+        "w1_2",
+        "w1",
+        "w1_1_2",
+        "w2",
+        "w2_1_2",
+        "w3"
+      ],
+      "hints": {
+        "wrong": "count-the-halves-hop.same",
+        "swapped": "count-the-halves-hop.order",
+        "reversed": "count-the-halves-hop.order"
+      },
+      "misses": {
+        "w0,w3,w2_1_2,w1_1_2,w2,w1,w1_2": "count-the-halves-hop.same",
+        "w0,w1,w1_2,w1_1_2,w2,w2_1_2,w3": "count-the-halves-hop.same",
+        "w0,w1_2,w1_1_2,w1,w2,w2_1_2,w3": "count-the-halves-hop.same",
+        "w0,w1_2,w1,w2_1_2,w2,w1_1_2,w3": "count-the-halves-hop.same",
+        "w0,w1_2,w1,w1_1_2,w2,w3,w2_1_2": "count-the-halves-hop.same",
+        "w0,w1,w1_1_2,w2_1_2,w2,w3,w1_2": "count-the-halves-hop.same"
+      },
+      "layoutSeed": 15977487,
+      "background": "track"
+    },
+    "feedback": {
+      "w0,w3,w2_1_2,w1_1_2,w2,w1,w1_2": "count-the-halves-hop.same",
+      "w0,w1,w1_2,w1_1_2,w2,w2_1_2,w3": "count-the-halves-hop.same",
+      "w0,w1_2,w1_1_2,w1,w2,w2_1_2,w3": "count-the-halves-hop.same",
+      "w0,w1_2,w1,w2_1_2,w2,w1_1_2,w3": "count-the-halves-hop.same",
+      "w0,w1_2,w1,w1_1_2,w2,w3,w2_1_2": "count-the-halves-hop.same",
+      "w0,w1,w1_1_2,w2_1_2,w2,w3,w1_2": "count-the-halves-hop.same"
+    }
+  },
+  {
+    "key": "b7",
+    "tier": 2,
+    "ids": [
+      "w0,w1_2,w1,w1_1_2,w2,w2_1_2,w3",
+      "w0,w2_1_2,w1,w2,w1_1_2,w1_2,w3",
+      "w0,w1_1_2,w1,w1_2,w2,w2_1_2,w3",
+      "w0,w1_2,w1,w2,w1_1_2,w2_1_2,w3",
+      "w0,w1_2,w1,w1_1_2,w2_1_2,w2,w3",
+      "w0,w1_1_2,w1,w2,w2_1_2,w1_2,w3"
+    ],
+    "correctIndex": 0,
+    "scene": {
+      "type": "slot-order",
+      "variant": "track",
+      "slots": [
+        {
+          "id": "s0",
+          "fixed": "w0"
+        },
+        {
+          "id": "s1"
+        },
+        {
+          "id": "s2",
+          "fixed": "w1"
+        },
+        {
+          "id": "s3"
+        },
+        {
+          "id": "s4"
+        },
+        {
+          "id": "s5"
+        },
+        {
+          "id": "s6",
+          "fixed": "w3"
+        }
+      ],
+      "cards": [
+        {
+          "id": "w0",
+          "glyph": "0"
+        },
+        {
+          "id": "w1_2",
+          "glyph": "1/2"
+        },
+        {
+          "id": "w1",
+          "glyph": "1"
+        },
+        {
+          "id": "w1_1_2",
+          "glyph": "1 1/2"
+        },
+        {
+          "id": "w2",
+          "glyph": "2"
+        },
+        {
+          "id": "w2_1_2",
+          "glyph": "2 1/2"
+        },
+        {
+          "id": "w3",
+          "glyph": "3"
+        }
+      ],
+      "solution": [
+        "w0",
+        "w1_2",
+        "w1",
+        "w1_1_2",
+        "w2",
+        "w2_1_2",
+        "w3"
+      ],
+      "hints": {
+        "wrong": "count-the-halves-hop.same",
+        "swapped": "count-the-halves-hop.order",
+        "reversed": "count-the-halves-hop.order"
+      },
+      "misses": {
+        "w0,w2_1_2,w1,w2,w1_1_2,w1_2,w3": "count-the-halves-hop.same",
+        "w0,w1_1_2,w1,w1_2,w2,w2_1_2,w3": "count-the-halves-hop.same",
+        "w0,w1_2,w1,w2,w1_1_2,w2_1_2,w3": "count-the-halves-hop.same",
+        "w0,w1_2,w1,w1_1_2,w2_1_2,w2,w3": "count-the-halves-hop.same",
+        "w0,w1_1_2,w1,w2,w2_1_2,w1_2,w3": "count-the-halves-hop.same"
+      },
+      "layoutSeed": 15978448,
+      "background": "track"
+    },
+    "feedback": {
+      "w0,w2_1_2,w1,w2,w1_1_2,w1_2,w3": "count-the-halves-hop.same",
+      "w0,w1_1_2,w1,w1_2,w2,w2_1_2,w3": "count-the-halves-hop.same",
+      "w0,w1_2,w1,w2,w1_1_2,w2_1_2,w3": "count-the-halves-hop.same",
+      "w0,w1_2,w1,w1_1_2,w2_1_2,w2,w3": "count-the-halves-hop.same",
+      "w0,w1_1_2,w1,w2,w2_1_2,w1_2,w3": "count-the-halves-hop.same"
+    }
+  },
+  {
+    "key": "b8",
+    "tier": 2,
+    "ids": [
+      "w1_4,w1_2,w3_4,w1,w1_1_4,w1_1_2,w1_3_4,w2",
+      "w1_4,w2,w1_3_4,w1_1_2,w1_1_4,w1,w3_4,w1_2",
+      "w1_4,w3_4,w1_2,w1,w1_1_4,w1_1_2,w1_3_4,w2",
+      "w1_4,w1_2,w1,w3_4,w1_1_4,w1_1_2,w1_3_4,w2",
+      "w1_4,w1_2,w3_4,w1_1_4,w1,w1_1_2,w1_3_4,w2",
+      "w1_4,w1_2,w3_4,w1,w1_1_2,w1_1_4,w1_3_4,w2",
+      "w1_4,w1_2,w3_4,w1,w1_1_4,w1_3_4,w1_1_2,w2"
+    ],
+    "correctIndex": 0,
+    "scene": {
+      "type": "slot-order",
+      "variant": "track",
+      "slots": [
+        {
+          "id": "s0",
+          "fixed": "w1_4"
+        },
+        {
+          "id": "s1"
+        },
+        {
+          "id": "s2"
+        },
+        {
+          "id": "s3"
+        },
+        {
+          "id": "s4"
+        },
+        {
+          "id": "s5"
+        },
+        {
+          "id": "s6"
+        },
+        {
+          "id": "s7"
+        }
+      ],
+      "cards": [
+        {
+          "id": "w1_4",
+          "glyph": "1/4"
+        },
+        {
+          "id": "w1_2",
+          "glyph": "1/2"
+        },
+        {
+          "id": "w3_4",
+          "glyph": "3/4"
+        },
+        {
+          "id": "w1",
+          "glyph": "1"
+        },
+        {
+          "id": "w1_1_4",
+          "glyph": "1 1/4"
+        },
+        {
+          "id": "w1_1_2",
+          "glyph": "1 1/2"
+        },
+        {
+          "id": "w1_3_4",
+          "glyph": "1 3/4"
+        },
+        {
+          "id": "w2",
+          "glyph": "2"
+        }
+      ],
+      "solution": [
+        "w1_4",
+        "w1_2",
+        "w3_4",
+        "w1",
+        "w1_1_4",
+        "w1_1_2",
+        "w1_3_4",
+        "w2"
+      ],
+      "hints": {
+        "wrong": "count-the-halves-hop.quarters",
+        "swapped": "count-the-halves-hop.order",
+        "reversed": "count-the-halves-hop.order"
+      },
+      "misses": {
+        "w1_4,w2,w1_3_4,w1_1_2,w1_1_4,w1,w3_4,w1_2": "count-the-halves-hop.quarters",
+        "w1_4,w3_4,w1_2,w1,w1_1_4,w1_1_2,w1_3_4,w2": "count-the-halves-hop.quarters",
+        "w1_4,w1_2,w1,w3_4,w1_1_4,w1_1_2,w1_3_4,w2": "count-the-halves-hop.quarters",
+        "w1_4,w1_2,w3_4,w1_1_4,w1,w1_1_2,w1_3_4,w2": "count-the-halves-hop.quarters",
+        "w1_4,w1_2,w3_4,w1,w1_1_2,w1_1_4,w1_3_4,w2": "count-the-halves-hop.quarters",
+        "w1_4,w1_2,w3_4,w1,w1_1_4,w1_3_4,w1_1_2,w2": "count-the-halves-hop.quarters"
+      },
+      "layoutSeed": 16005387,
+      "background": "track"
+    },
+    "feedback": {
+      "w1_4,w2,w1_3_4,w1_1_2,w1_1_4,w1,w3_4,w1_2": "count-the-halves-hop.quarters",
+      "w1_4,w3_4,w1_2,w1,w1_1_4,w1_1_2,w1_3_4,w2": "count-the-halves-hop.quarters",
+      "w1_4,w1_2,w1,w3_4,w1_1_4,w1_1_2,w1_3_4,w2": "count-the-halves-hop.quarters",
+      "w1_4,w1_2,w3_4,w1_1_4,w1,w1_1_2,w1_3_4,w2": "count-the-halves-hop.quarters",
+      "w1_4,w1_2,w3_4,w1,w1_1_2,w1_1_4,w1_3_4,w2": "count-the-halves-hop.quarters",
+      "w1_4,w1_2,w3_4,w1,w1_1_4,w1_3_4,w1_1_2,w2": "count-the-halves-hop.quarters"
+    }
+  },
+  {
+    "key": "b9",
+    "tier": 2,
+    "ids": [
+      "w1_4,w1_2,w3_4,w1,w1_1_4,w1_1_2,w1_3_4,w2",
+      "w1_4,w1_3_4,w1_1_2,w1_1_4,w1,w3_4,w1_2,w2",
+      "w1_4,w3_4,w1_2,w1,w1_1_4,w1_1_2,w1_3_4,w2",
+      "w1_4,w1_2,w1,w3_4,w1_1_4,w1_1_2,w1_3_4,w2",
+      "w1_4,w1_2,w3_4,w1_1_4,w1,w1_1_2,w1_3_4,w2",
+      "w1_4,w1_2,w3_4,w1,w1_1_2,w1_1_4,w1_3_4,w2",
+      "w1_4,w1_2,w3_4,w1,w1_1_4,w1_3_4,w1_1_2,w2"
+    ],
+    "correctIndex": 0,
+    "scene": {
+      "type": "slot-order",
+      "variant": "track",
+      "slots": [
+        {
+          "id": "s0",
+          "fixed": "w1_4"
+        },
+        {
+          "id": "s1"
+        },
+        {
+          "id": "s2"
+        },
+        {
+          "id": "s3"
+        },
+        {
+          "id": "s4"
+        },
+        {
+          "id": "s5"
+        },
+        {
+          "id": "s6"
+        },
+        {
+          "id": "s7",
+          "fixed": "w2"
+        }
+      ],
+      "cards": [
+        {
+          "id": "w1_4",
+          "glyph": "1/4"
+        },
+        {
+          "id": "w1_2",
+          "glyph": "1/2"
+        },
+        {
+          "id": "w3_4",
+          "glyph": "3/4"
+        },
+        {
+          "id": "w1",
+          "glyph": "1"
+        },
+        {
+          "id": "w1_1_4",
+          "glyph": "1 1/4"
+        },
+        {
+          "id": "w1_1_2",
+          "glyph": "1 1/2"
+        },
+        {
+          "id": "w1_3_4",
+          "glyph": "1 3/4"
+        },
+        {
+          "id": "w2",
+          "glyph": "2"
+        }
+      ],
+      "solution": [
+        "w1_4",
+        "w1_2",
+        "w3_4",
+        "w1",
+        "w1_1_4",
+        "w1_1_2",
+        "w1_3_4",
+        "w2"
+      ],
+      "hints": {
+        "wrong": "count-the-halves-hop.quarters",
+        "swapped": "count-the-halves-hop.order",
+        "reversed": "count-the-halves-hop.order"
+      },
+      "misses": {
+        "w1_4,w1_3_4,w1_1_2,w1_1_4,w1,w3_4,w1_2,w2": "count-the-halves-hop.quarters",
+        "w1_4,w3_4,w1_2,w1,w1_1_4,w1_1_2,w1_3_4,w2": "count-the-halves-hop.quarters",
+        "w1_4,w1_2,w1,w3_4,w1_1_4,w1_1_2,w1_3_4,w2": "count-the-halves-hop.quarters",
+        "w1_4,w1_2,w3_4,w1_1_4,w1,w1_1_2,w1_3_4,w2": "count-the-halves-hop.quarters",
+        "w1_4,w1_2,w3_4,w1,w1_1_2,w1_1_4,w1_3_4,w2": "count-the-halves-hop.quarters",
+        "w1_4,w1_2,w3_4,w1,w1_1_4,w1_3_4,w1_1_2,w2": "count-the-halves-hop.quarters"
+      },
+      "layoutSeed": 16006348,
+      "background": "track"
+    },
+    "feedback": {
+      "w1_4,w1_3_4,w1_1_2,w1_1_4,w1,w3_4,w1_2,w2": "count-the-halves-hop.quarters",
+      "w1_4,w3_4,w1_2,w1,w1_1_4,w1_1_2,w1_3_4,w2": "count-the-halves-hop.quarters",
+      "w1_4,w1_2,w1,w3_4,w1_1_4,w1_1_2,w1_3_4,w2": "count-the-halves-hop.quarters",
+      "w1_4,w1_2,w3_4,w1_1_4,w1,w1_1_2,w1_3_4,w2": "count-the-halves-hop.quarters",
+      "w1_4,w1_2,w3_4,w1,w1_1_2,w1_1_4,w1_3_4,w2": "count-the-halves-hop.quarters",
+      "w1_4,w1_2,w3_4,w1,w1_1_4,w1_3_4,w1_1_2,w2": "count-the-halves-hop.quarters"
+    }
+  },
+  {
+    "key": "b10",
+    "tier": 2,
+    "ids": [
+      "w1_4,w1_2,w3_4,w1,w1_1_4,w1_1_2,w1_3_4,w2",
+      "w1_4,w2,w1_3_4,w1,w1_1_2,w1_1_4,w3_4,w1_2",
+      "w1_4,w3_4,w1_2,w1,w1_1_4,w1_1_2,w1_3_4,w2",
+      "w1_4,w1_2,w1_1_4,w1,w3_4,w1_1_2,w1_3_4,w2",
+      "w1_4,w1_2,w3_4,w1,w1_1_2,w1_1_4,w1_3_4,w2",
+      "w1_4,w1_2,w3_4,w1,w1_1_4,w1_3_4,w1_1_2,w2",
+      "w1_4,w1_2,w3_4,w1,w1_1_4,w1_1_2,w2,w1_3_4"
+    ],
+    "correctIndex": 0,
+    "scene": {
+      "type": "slot-order",
+      "variant": "track",
+      "slots": [
+        {
+          "id": "s0",
+          "fixed": "w1_4"
+        },
+        {
+          "id": "s1"
+        },
+        {
+          "id": "s2"
+        },
+        {
+          "id": "s3",
+          "fixed": "w1"
+        },
+        {
+          "id": "s4"
+        },
+        {
+          "id": "s5"
+        },
+        {
+          "id": "s6"
+        },
+        {
+          "id": "s7"
+        }
+      ],
+      "cards": [
+        {
+          "id": "w1_4",
+          "glyph": "1/4"
+        },
+        {
+          "id": "w1_2",
+          "glyph": "1/2"
+        },
+        {
+          "id": "w3_4",
+          "glyph": "3/4"
+        },
+        {
+          "id": "w1",
+          "glyph": "1"
+        },
+        {
+          "id": "w1_1_4",
+          "glyph": "1 1/4"
+        },
+        {
+          "id": "w1_1_2",
+          "glyph": "1 1/2"
+        },
+        {
+          "id": "w1_3_4",
+          "glyph": "1 3/4"
+        },
+        {
+          "id": "w2",
+          "glyph": "2"
+        }
+      ],
+      "solution": [
+        "w1_4",
+        "w1_2",
+        "w3_4",
+        "w1",
+        "w1_1_4",
+        "w1_1_2",
+        "w1_3_4",
+        "w2"
+      ],
+      "hints": {
+        "wrong": "count-the-halves-hop.quarters",
+        "swapped": "count-the-halves-hop.order",
+        "reversed": "count-the-halves-hop.order"
+      },
+      "misses": {
+        "w1_4,w2,w1_3_4,w1,w1_1_2,w1_1_4,w3_4,w1_2": "count-the-halves-hop.quarters",
+        "w1_4,w3_4,w1_2,w1,w1_1_4,w1_1_2,w1_3_4,w2": "count-the-halves-hop.quarters",
+        "w1_4,w1_2,w1_1_4,w1,w3_4,w1_1_2,w1_3_4,w2": "count-the-halves-hop.quarters",
+        "w1_4,w1_2,w3_4,w1,w1_1_2,w1_1_4,w1_3_4,w2": "count-the-halves-hop.quarters",
+        "w1_4,w1_2,w3_4,w1,w1_1_4,w1_3_4,w1_1_2,w2": "count-the-halves-hop.quarters",
+        "w1_4,w1_2,w3_4,w1,w1_1_4,w1_1_2,w2,w1_3_4": "count-the-halves-hop.quarters"
+      },
+      "layoutSeed": 16007309,
+      "background": "track"
+    },
+    "feedback": {
+      "w1_4,w2,w1_3_4,w1,w1_1_2,w1_1_4,w3_4,w1_2": "count-the-halves-hop.quarters",
+      "w1_4,w3_4,w1_2,w1,w1_1_4,w1_1_2,w1_3_4,w2": "count-the-halves-hop.quarters",
+      "w1_4,w1_2,w1_1_4,w1,w3_4,w1_1_2,w1_3_4,w2": "count-the-halves-hop.quarters",
+      "w1_4,w1_2,w3_4,w1,w1_1_2,w1_1_4,w1_3_4,w2": "count-the-halves-hop.quarters",
+      "w1_4,w1_2,w3_4,w1,w1_1_4,w1_3_4,w1_1_2,w2": "count-the-halves-hop.quarters",
+      "w1_4,w1_2,w3_4,w1,w1_1_4,w1_1_2,w2,w1_3_4": "count-the-halves-hop.quarters"
+    }
+  },
+  {
+    "key": "b11",
+    "tier": 2,
+    "ids": [
+      "w1_4,w1_2,w3_4,w1,w1_1_4,w1_1_2,w1_3_4,w2",
+      "w1_4,w1_3_4,w1_1_2,w1,w1_1_4,w3_4,w1_2,w2",
+      "w1_4,w3_4,w1_2,w1,w1_1_4,w1_1_2,w1_3_4,w2",
+      "w1_4,w1_2,w1_1_4,w1,w3_4,w1_1_2,w1_3_4,w2",
+      "w1_4,w1_2,w3_4,w1,w1_1_2,w1_1_4,w1_3_4,w2",
+      "w1_4,w1_2,w3_4,w1,w1_1_4,w1_3_4,w1_1_2,w2",
+      "w1_4,w3_4,w1_1_4,w1,w1_1_2,w1_3_4,w1_2,w2"
+    ],
+    "correctIndex": 0,
+    "scene": {
+      "type": "slot-order",
+      "variant": "track",
+      "slots": [
+        {
+          "id": "s0",
+          "fixed": "w1_4"
+        },
+        {
+          "id": "s1"
+        },
+        {
+          "id": "s2"
+        },
+        {
+          "id": "s3",
+          "fixed": "w1"
+        },
+        {
+          "id": "s4"
+        },
+        {
+          "id": "s5"
+        },
+        {
+          "id": "s6"
+        },
+        {
+          "id": "s7",
+          "fixed": "w2"
+        }
+      ],
+      "cards": [
+        {
+          "id": "w1_4",
+          "glyph": "1/4"
+        },
+        {
+          "id": "w1_2",
+          "glyph": "1/2"
+        },
+        {
+          "id": "w3_4",
+          "glyph": "3/4"
+        },
+        {
+          "id": "w1",
+          "glyph": "1"
+        },
+        {
+          "id": "w1_1_4",
+          "glyph": "1 1/4"
+        },
+        {
+          "id": "w1_1_2",
+          "glyph": "1 1/2"
+        },
+        {
+          "id": "w1_3_4",
+          "glyph": "1 3/4"
+        },
+        {
+          "id": "w2",
+          "glyph": "2"
+        }
+      ],
+      "solution": [
+        "w1_4",
+        "w1_2",
+        "w3_4",
+        "w1",
+        "w1_1_4",
+        "w1_1_2",
+        "w1_3_4",
+        "w2"
+      ],
+      "hints": {
+        "wrong": "count-the-halves-hop.quarters",
+        "swapped": "count-the-halves-hop.order",
+        "reversed": "count-the-halves-hop.order"
+      },
+      "misses": {
+        "w1_4,w1_3_4,w1_1_2,w1,w1_1_4,w3_4,w1_2,w2": "count-the-halves-hop.quarters",
+        "w1_4,w3_4,w1_2,w1,w1_1_4,w1_1_2,w1_3_4,w2": "count-the-halves-hop.quarters",
+        "w1_4,w1_2,w1_1_4,w1,w3_4,w1_1_2,w1_3_4,w2": "count-the-halves-hop.quarters",
+        "w1_4,w1_2,w3_4,w1,w1_1_2,w1_1_4,w1_3_4,w2": "count-the-halves-hop.quarters",
+        "w1_4,w1_2,w3_4,w1,w1_1_4,w1_3_4,w1_1_2,w2": "count-the-halves-hop.quarters",
+        "w1_4,w3_4,w1_1_4,w1,w1_1_2,w1_3_4,w1_2,w2": "count-the-halves-hop.quarters"
+      },
+      "layoutSeed": 16008270,
+      "background": "track"
+    },
+    "feedback": {
+      "w1_4,w1_3_4,w1_1_2,w1,w1_1_4,w3_4,w1_2,w2": "count-the-halves-hop.quarters",
+      "w1_4,w3_4,w1_2,w1,w1_1_4,w1_1_2,w1_3_4,w2": "count-the-halves-hop.quarters",
+      "w1_4,w1_2,w1_1_4,w1,w3_4,w1_1_2,w1_3_4,w2": "count-the-halves-hop.quarters",
+      "w1_4,w1_2,w3_4,w1,w1_1_2,w1_1_4,w1_3_4,w2": "count-the-halves-hop.quarters",
+      "w1_4,w1_2,w3_4,w1,w1_1_4,w1_3_4,w1_1_2,w2": "count-the-halves-hop.quarters",
+      "w1_4,w3_4,w1_1_4,w1,w1_1_2,w1_3_4,w1_2,w2": "count-the-halves-hop.quarters"
+    }
+  }
+]

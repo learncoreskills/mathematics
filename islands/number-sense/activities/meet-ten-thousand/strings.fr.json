@@ -1,0 +1,18 @@
+{
+  "label": "Découvrir dix mille",
+  "legend": "🟥 = 1 millier   🟩 = 1 centaine   🟦 = 1 dizaine   🟨 = 1 unité",
+  "place.prompt": "Quelle est la valeur du chiffre {d} dans {n} ?",
+  "regroup.count.prompt": "Combien de centaines font 1 millier ?",
+  "regroup.name.prompt": "10 centaines font 1 ___. Quel mot va dans le blanc ?",
+  "regroup.add.prompt": "{t} milliers et 10 centaines font ensemble quel nombre ?",
+  "zero.prompt": "Milliers : {th}, centaines : {h}, dizaines : {te}, unités : {o}. Quel nombre est-ce ?",
+  "lang": "fr",
+  "order.greatest.prompt": "Quel est le plus grand nombre ?",
+  "order.smallest.prompt": "Quel est le plus petit nombre ?",
+  "words.toNumber.prompt": "Quel nombre s'écrit « {w} » ?",
+  "words.toWords.prompt": "Comment écrit-on {n} en lettres ?",
+  "unit.thousand": "millier",
+  "unit.hundred": "centaine",
+  "unit.ten": "dizaine",
+  "unit.ten-thousand": "dix mille"
+}

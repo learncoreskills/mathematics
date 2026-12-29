@@ -1,0 +1,15 @@
+{
+  "id": "frog-lands-on-multiples",
+  "version": "2.0.0",
+  "interfaceVersion": 1,
+  "format": "choice",
+  "grade": "G2",
+  "competencyIds": [
+    "math.multiplication.all-facts-to-10-x-10"
+  ],
+  "tiers": [
+    1,
+    2
+  ],
+  "icon": "🐸"
+}

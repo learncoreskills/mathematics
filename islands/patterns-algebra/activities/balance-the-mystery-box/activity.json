@@ -1,0 +1,15 @@
+{
+  "id": "balance-the-mystery-box",
+  "version": "2.0.0",
+  "interfaceVersion": 1,
+  "format": "choice",
+  "grade": "G4",
+  "competencyIds": [
+    "math.mathematical-reasoning.uses-symbol-box-for-unknown"
+  ],
+  "tiers": [
+    1,
+    2
+  ],
+  "icon": "⚖️"
+}

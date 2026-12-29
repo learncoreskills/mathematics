@@ -1,0 +1,4 @@
+{
+  "label": "Le trieur de dernier chiffre",
+  "description": "Regarde seulement le dernier chiffre pour ranger chaque nombre chez les pairs ou les impairs."
+}

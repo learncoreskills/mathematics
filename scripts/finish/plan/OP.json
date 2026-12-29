@@ -1,0 +1,837 @@
+{
+ "preschool-act-out-add-take": {
+  "title": "Ducks Come Ashore",
+  "play": "A story is told about ducks on the beach and some more swimming in, and the child drags the arriving ducks onto the sand one by one, then taps the total.",
+  "key": "drag arriving objects in, count total"
+ },
+ "preschool-all-together": {
+  "title": "Two Islands, One Pile",
+  "play": "Two islands each hold a pile of coconuts, and the child pushes both piles onto one cargo raft and taps how many are on the raft.",
+  "key": "merge two separate groups, find total"
+ },
+ "preschool-how-many-altogether": {
+  "title": "Flash and Fill",
+  "play": "Two small groups of shells flash briefly and hide, and the child fills a ten-frame with counters to show how many there were altogether.",
+  "key": "fill ten-frame with total of flashed groups"
+ },
+ "one-more-one-less": {
+  "title": "One Fewer Barrel",
+  "play": "A crane shows a row of barrels and a story says one rolls away, so the child takes exactly one barrel off and taps the number left.",
+  "key": "remove exactly one, name what's left"
+ },
+ "preschool-how-many-left": {
+  "title": "Tide Takes Crabs",
+  "play": "Crabs sit on the sand and a wave sweeps some out to sea, then the child taps the number still on the sand.",
+  "key": "watch items leave, name amount left"
+ },
+ "snack-nibbles": {
+  "title": "Guess the Nibbles",
+  "play": "A monkey has a plate of snacks and will eat some, so the child picks how many will be left first and then watches the monkey eat to check.",
+  "key": "predict what's left, then check"
+ },
+ "preschool-story-plus-or-minus": {
+  "title": "Plus or Minus Bridge",
+  "play": "A short animated story plays on an island and the child drags a plus or minus plank onto the broken bridge to say what happened.",
+  "key": "choose sign for a joining or leaving story"
+ },
+ "preschool-which-picture": {
+  "title": "Which Picture Fits?",
+  "play": "A big plus or minus sign shines on a gate and the child taps which of two pictures shows birds arriving or birds flying away to match it.",
+  "key": "match plus or minus sign to picture"
+ },
+ "draw-the-story": {
+  "title": "Sketch the Story",
+  "play": "The child draws the story on a sandy slate with a finger, adding dots for joiners or crossing out leavers, then counts and taps the answer.",
+  "key": "draw story marks, count result"
+ },
+ "preschool-solve-it": {
+  "title": "Finger Hands",
+  "play": "Two cartoon hands wait for a story, and the child taps fingers up to show the starting number, then more or fewer fingers, and reads the answer.",
+  "key": "show story on fingers, read answer"
+ },
+ "preschool-number-sentences": {
+  "title": "Story Match Lines",
+  "play": "Three little story pictures and three number sentences sit on opposite shores, and the child draws a line from each story to its sentence.",
+  "key": "link story pictures to matching number sentences"
+ },
+ "sentence-builder": {
+  "title": "Build the Sentence",
+  "play": "A picture story shows on a signboard and the child drags number and sign tiles into the empty slots to write its number sentence.",
+  "key": "build sentence from tiles for picture story"
+ },
+ "make-ten-friends": {
+  "title": "Fill the Ferry",
+  "play": "A ten-seat ferry already has some passengers, and the child drags friends aboard until it is full, then taps how many they added.",
+  "key": "fill ten-frame, name missing partner"
+ },
+ "preschool-make-ten": {
+  "title": "Fill the Ten Tray",
+  "play": "A tray with ten coin slots has some coins already in it and a heap of spare coins beside it, and the child drags spare coins into the empty slots until the tray is full, then says how many were added.",
+  "key": "add coins to complete a row of ten"
+ },
+ "ten-pairs-match": {
+  "title": "Shell Pair Pop",
+  "play": "A grid of numbered shells sits on the beach and the child taps two shells that together make ten to pop them, clearing the board.",
+  "key": "tap two numbers that total ten"
+ },
+ "five-fact-fishing": {
+  "title": "Fact Fishing",
+  "play": "A hook shows a small plus or minus fact and the child casts the line to catch the fish wearing the answer.",
+  "key": "catch fish showing the fact's answer"
+ },
+ "preschool-facts-within-five": {
+  "title": "Fact Sorting Bins",
+  "play": "Fact cards like 2 + 1 and 4 − 1 slide along a belt and the child drops each into the bin labelled with its answer from 0 to 5.",
+  "key": "sort fact cards by their answer"
+ },
+ "bridge-to-twenty": {
+  "title": "Bridge Hops",
+  "play": "A frog stands on a number line and the child hops it first up to ten, then hops the leftover steps to land on the teen answer.",
+  "key": "hop to ten, then hop remainder"
+ },
+ "teen-train": {
+  "title": "Teen Train",
+  "play": "Two ten-frame train carriages hold counters, and the child moves counters from the second into the first until it is full, then reads the teen number.",
+  "key": "move counters to fill ten, read teen"
+ },
+ "fair-or-not-plates": {
+  "title": "Deal the Cookies",
+  "play": "A pile of cookies and two or three hungry friends wait, and the child deals the cookies out one at a time onto the plates until none are left.",
+  "key": "deal items out one at a time equally"
+ },
+ "preschool-fair-shares": {
+  "title": "Fair or Not Fair?",
+  "play": "Cakes cut into parts and sets split across plates appear, and the child stamps each as fair or not fair.",
+  "key": "judge splits as equal or unequal"
+ },
+ "equal-groups-bags": {
+  "title": "Party Bags",
+  "play": "A request like three bags with two toys each appears, and the child drops toys into the bags until every bag holds the same number.",
+  "key": "fill bags with same count each"
+ },
+ "groups-of-snap": {
+  "title": "Groups Snap!",
+  "play": "Two cards flip up showing bags of shells, and the child slams the snap button only when both show the same number of bags with the same number in each.",
+  "key": "snap when two displays show same grouping"
+ },
+ "syllabus-g1-number-bonds-within-10": {
+  "title": "Split to Make Ten",
+  "play": "A sum like 8 + 5 appears and the child breaks the 5 into two pieces with a drag, the first piece filling the ten, then writes the total.",
+  "key": "split an addend to reach ten"
+ },
+ "swap-and-check-towers": {
+  "title": "Swap and Check Towers",
+  "play": "The child builds a tower of 3 blocks then 8 blocks, flips the order to build 8 then 3, and checks that both towers reach the same height.",
+  "key": "swap addends, check totals match"
+ },
+ "syllabus-g1-swap-and-group-addends": {
+  "title": "Easier Way Round",
+  "play": "A sum like 2 + 9 is shown with two ways to write it and the child picks the order that is easier to count on from, then hops the stepping stones.",
+  "key": "choose easier order to count on"
+ },
+ "friendly-pairs-trio": {
+  "title": "Friendly Pairs Trio",
+  "play": "Three numbered boats float in a bay and the child links the two that make ten, then adds the third boat's number to get the total.",
+  "key": "pair two making ten, add third"
+ },
+ "three-dice-ten-hunt": {
+  "title": "Hidden Third Die",
+  "play": "Two dice that make ten sit beside a covered third die and a shown total, and the child works out the number under the cover.",
+  "key": "find hidden addend from total and ten pair"
+ },
+ "difference-towers": {
+  "title": "Difference Towers",
+  "play": "A red tower and a shorter blue tower stand side by side, and the child adds blocks to the short one until they match and reads how many were added.",
+  "key": "compare two towers, find the gap"
+ },
+ "missing-part-bag": {
+  "title": "Missing Part Bag",
+  "play": "A bag holds a known total and some items are tipped out, and the child works out how many are still inside before opening it.",
+  "key": "find part left in bag from total"
+ },
+ "three-kinds-of-minus": {
+  "title": "Three Kinds of Minus",
+  "play": "Story cards land on the dock and the child sorts each into the take away, difference or missing part basket.",
+  "key": "sort subtraction stories by meaning"
+ },
+ "fact-family-houses": {
+  "title": "Fact Family Houses",
+  "play": "A house shows three numbers on its roof and the child drops tiles into four windows to write all the related facts.",
+  "key": "write all four facts from a trio"
+ },
+ "syllabus-g1-related-addition-subtraction-facts": {
+  "title": "Odd One Out Fact",
+  "play": "Four facts sit on a signpost and one does not belong to the number family, so the child finds and removes the odd one.",
+  "key": "find fact not in the family"
+ },
+ "syllabus-g1-adds-to-two-digit-number": {
+  "title": "Hundred Chart Hops",
+  "play": "A pawn stands on a number on a hundred chart and the child moves it along for ones or down for tens to land on the answer.",
+  "key": "move on chart to add ones or tens"
+ },
+ "tens-ones-blocks-add": {
+  "title": "Tens and Ones Blocks",
+  "play": "A number is built from rods and cubes and the child drags extra rods or cubes onto it and reads the new number.",
+  "key": "add rods or cubes to blocks, read number"
+ },
+ "syllabus-g1-subtracts-multiples-of-ten": {
+  "title": "Remove the Rods",
+  "play": "A stack of ten-rods stands on a dock and the child lifts off the number of rods the sum asks for and counts the rods left.",
+  "key": "remove rods, count tens left"
+ },
+ "syllabus-g2-adds-subtracts-multiples-of-10": {
+  "title": "Tens Machine Rule",
+  "play": "A machine turns numbers in to numbers out by adding or taking tens, and the child watches a few runs and sets the rule dial.",
+  "key": "find tens step rule from input output"
+ },
+ "syllabus-g2-adds-subtracts-within-100-fluently": {
+  "title": "Steer to the Island",
+  "play": "A mixed plus or minus sum appears and the child steers a boat to the island labelled with the answer on a map of numbered islands.",
+  "key": "pick island matching mixed answer within 100"
+ },
+ "tens-then-ones-jump-line": {
+  "title": "Build the Jumps",
+  "play": "An empty number line has a start and an end number and the child places a big tens jump and then small ones hops to bridge them.",
+  "key": "place tens jump then ones jump"
+ },
+ "regroup-the-blocks": {
+  "title": "Bundle the Blocks",
+  "play": "Two block numbers are pushed together and when ten or more cubes pile up the child drags ten of them into a new rod, then reads the total.",
+  "key": "combine blocks, bundle ten ones into ten"
+ },
+ "syllabus-g2-add-subtract-two-digit-with-regrouping": {
+  "title": "Column Carry Cove",
+  "play": "A sum or take away is laid out in tens and ones columns and the child fills each digit box, adding a carried ten or crossing out a ten to open it.",
+  "key": "complete column sum with carried or opened ten"
+ },
+ "trade-ten-for-ones": {
+  "title": "Trade Ten for Ones",
+  "play": "A take away has too few cubes to remove, so the child breaks a ten-rod into ten cubes and then removes the amount and reads what remains.",
+  "key": "break a ten to take away"
+ },
+ "sticker-sheet-groups": {
+  "title": "Sticker Sheet Groups",
+  "play": "A sticker sheet shows equal groups of stickers and the child drags tiles to write the repeated addition and the times sentence for it.",
+  "key": "write repeated addition and times sentence"
+ },
+ "syllabus-g2-writes-equal-groups-and-arrays-as-multiplication": {
+  "title": "Tip into Rows",
+  "play": "Several baskets each hold the same number of fruit and the child tips them out into neat rows to make an array, then picks the multiplication that fits.",
+  "key": "rearrange equal groups into array rows"
+ },
+ "array-turner": {
+  "title": "Array Turner",
+  "play": "An array of rows and columns sits on a crate and the child turns it a quarter and reads the new rows-by-columns sentence.",
+  "key": "rotate array, rewrite factors swapped"
+ },
+ "syllabus-g2-arrays-show-multiplication-commutative": {
+  "title": "Matching Turned Arrays",
+  "play": "Array cards lie face up and the child pairs those that are the same array turned on its side, leaving out ones with different totals.",
+  "key": "pair arrays with swapped factors, spot intruders"
+ },
+ "fair-share-picnic": {
+  "title": "Picnic Sentence",
+  "play": "A picture shows a picnic shared out between friends and the child builds the division sentence and the linked times sentence from tiles.",
+  "key": "write divide sentence and linked times fact"
+ },
+ "share-or-group-sort": {
+  "title": "Share or Group?",
+  "play": "Story cards drift in on waves and the child sorts each into the sharing basket or the grouping basket.",
+  "key": "sort stories as sharing or grouping"
+ },
+ "syllabus-g2-division-sharing-grouping-remainders": {
+  "title": "Pack the Crates",
+  "play": "A pile of pears and crates that each hold a set number are given, and the child packs full crates and counts the crates and leftover pears.",
+  "key": "pack equal crates, name leftovers"
+ },
+ "array-rows-skip-count": {
+  "title": "Tap the Rows",
+  "play": "A grid of coconut rows sits on the sand; the child taps row after row while a counter calls 5, 10, 15, 20, then types the total.",
+  "key": "tap array rows, skip-count to total"
+ },
+ "syllabus-g2-times-tables-2-5-10": {
+  "title": "Which Gear?",
+  "play": "A crate machine turns each number fed in into a bigger one; the child studies a few in-and-out pairs and picks the 2, 5 or 10 gear that makes them all work.",
+  "key": "choose which table from input-output pairs"
+ },
+ "table-track-runner": {
+  "title": "Hop Size Dial",
+  "play": "A runner waits at the start of a shore track dotted with flags; the child turns a dial to pick the hop size so every hop lands on a flag.",
+  "key": "choose hop size to land on target"
+ },
+ "ten-frame-facts-puzzle": {
+  "title": "Frame Jigsaw",
+  "play": "Jigsaw pieces show ten-frames with some dots crossed out or added; the child slides each piece next to the equation tile it shows.",
+  "key": "match ten-frame picture to equation tile"
+ },
+ "within-ten-flash-race": {
+  "title": "Bigger Answer Boats",
+  "play": "Two boats each flash a quick fact like 7 − 4 and 6 + 3; the child taps the boat with the bigger answer before they sail off.",
+  "key": "compare two flashed facts, tap larger answer"
+ },
+ "bond-bubble-pop": {
+  "title": "Pop in Order",
+  "play": "Bubbles holding sums like 8 + 7 and 9 + 6 drift up from the sea; the child pops them from smallest total to largest.",
+  "key": "pop sum bubbles from smallest to largest"
+ },
+ "fact-flash-race": {
+  "title": "Wrong Wave",
+  "play": "A row of addition facts to 20 rides in on waves and the child taps the one card whose answer is wrong before the waves reach the beach.",
+  "key": "spot the wrong sum in a row"
+ },
+ "syllabus-g2-number-bonds-within-20": {
+  "title": "Seesaw Pairs",
+  "play": "A seesaw shows a total on one side, like 15; the child drags two weight blocks onto the other side so it balances, such as 8 and 7.",
+  "key": "choose two parts that balance a total"
+ },
+ "subtraction-lighthouse": {
+  "title": "Lighthouse Voyage",
+  "play": "A ship sits at 15 on the harbour chart and the harbour flag shows 6; the child sets the lighthouse beam for how far back to sail so the ship arrives.",
+  "key": "find amount taken from start to end"
+ },
+ "g2-check-subtraction-with-addition": {
+  "title": "Add It Back Scales",
+  "play": "A claimed answer like 52 − 17 = 35 appears; the child puts the answer and the amount taken on a balance, sees if they weigh the same as the start, then taps keep or fix.",
+  "key": "add answer back to check subtraction"
+ },
+ "syllabus-g2-addition-commutative-subtraction-not": {
+  "title": "Swap Machine",
+  "play": "A swap machine flips the two numbers in a sum or take-away; the child first guesses whether the answer stays, then runs it and files the card under same or changed.",
+  "key": "predict if swapping numbers keeps the answer"
+ },
+ "syllabus-g3-checks-subtraction-with-inverse-addition": {
+  "title": "Round and Judge",
+  "play": "The child drags each number of a big subtraction to its nearest hundred on a number line, does the quick sum, and picks which of three claimed answers is close.",
+  "key": "round both numbers to judge answer"
+ },
+ "column-carry-machine": {
+  "title": "Closest to the Target",
+  "play": "Four digit cards go into the empty boxes of a two-digit plus two-digit column sum; the child arranges them so the total lands as near the target as possible.",
+  "key": "place digit cards for sum nearest target"
+ },
+ "sum-bridge-puzzle": {
+  "title": "Sum Bridge",
+  "play": "A bridge of stacked planks has each plank equal to the sum of the two below it; the child works out the empty planks up to the top.",
+  "key": "fill sum pyramid by adding neighbours"
+ },
+ "trade-a-ten-subtraction": {
+  "title": "Open or Not?",
+  "play": "Two-digit subtraction cards roll along a conveyor and the child tosses each into the open-a-ten crate or the no-opening crate, then solves the ones that land there.",
+  "key": "sort subtractions by whether a ten must open"
+ },
+ "g2-add-four-2digit": {
+  "title": "Tens Tray, Ones Tray",
+  "play": "Four numbers split into tens rods and ones cubes; the child drops the tens in one tray and the ones in the other, totals each, and joins them.",
+  "key": "split four numbers into tens and ones trays"
+ },
+ "shopping-list-total": {
+  "title": "Fill the Purse",
+  "play": "A purse shows an exact amount; the child picks up to four items from the market shelves whose prices add up to exactly that.",
+  "key": "choose items whose prices total target"
+ },
+ "syllabus-g2-adds-up-to-four-two-digit-numbers": {
+  "title": "Find the Fourth",
+  "play": "A treasure chest shows the total of four numbers and three of them are written on tags; the child works out the hidden fourth and slots it in.",
+  "key": "find missing fourth number from total"
+ },
+ "draw-the-blocks-subtract": {
+  "title": "Cross Out the Blocks",
+  "play": "The child stamps hundred, ten and one blocks on a mat for the big number, then crosses blocks off to take away, breaking a hundred into tens when short.",
+  "key": "cross out blocks, breaking a hundred"
+ },
+ "g2-add-within-1000-models": {
+  "title": "Top Up the Pile",
+  "play": "A pile of hundreds, tens and ones blocks must reach a target number; the child adds blocks from the bin until the pile matches exactly.",
+  "key": "add blocks to pile to reach target"
+ },
+ "syllabus-g2-adds-subtracts-within-1000-base-ten": {
+  "title": "Missed Trade",
+  "play": "A block picture of a sum has ten or more rods or cubes left untraded; the child taps the spot, trades them for the bigger block, and reads the true answer.",
+  "key": "find missed trade in block picture"
+ },
+ "column-and-blocks-link": {
+  "title": "Column Meets Blocks",
+  "play": "A written column sum sits beside a block mat; as each column step lights up, the child picks the block move that matches it, such as trade ten tens or open a hundred.",
+  "key": "match each column step to block move"
+ },
+ "syllabus-g3-add-subtract-three-digit-columns": {
+  "title": "Line Up the Ledger",
+  "play": "Numbers from a harbour story are dragged into a column grid so every digit sits under its own place, then the child works the column.",
+  "key": "align digits by place, then calculate"
+ },
+ "zero-trouble-columns": {
+  "title": "Zero Dominoes",
+  "play": "Jumbled cards show each exchange needed for 403 − 168; the child lines them up in the right order so the hundred opens, then the tens, then the ones.",
+  "key": "order exchange steps across a zero"
+ },
+ "array-to-sentence": {
+  "title": "Stretch the Grid",
+  "play": "A sentence like 4 × 3 appears and the child drags the grid corner until it has 4 rows of 3, watching 3 + 3 + 3 + 3 build beside it.",
+  "key": "stretch a grid to match times sentence"
+ },
+ "equal-groups-to-times": {
+  "title": "Groups or Size?",
+  "play": "Given a sentence like 4 × 3, the child picks which of three pictures shows 4 groups of 3, not 3 groups of 4.",
+  "key": "tell group count from group size"
+ },
+ "division-from-the-table": {
+  "title": "Turn Times into Divide",
+  "play": "Tiles making 6 × 5 = 30 sit on the dock; the child rearranges the same tiles to build the two matching division sentences.",
+  "key": "rearrange times tiles into division sentences"
+ },
+ "table-tennis-2-5-10": {
+  "title": "Return the Serve",
+  "play": "A ball is served carrying a times fact; the child moves the paddle to the division fact that undoes it and hits it back.",
+  "key": "pick division that undoes a times fact"
+ },
+ "double-for-four": {
+  "title": "Double the Twos",
+  "play": "A 2 × 6 array of shells appears; the child drags a copy beside it to double it and reads off the 4 × 6 total.",
+  "key": "double a twos array to make fours"
+ },
+ "syllabus-g3-times-tables-3-4-8": {
+  "title": "Split the Array",
+  "play": "A big array of 3, 4 or 8 rows appears; the child drags a cut line to break it into two facts they already know, then adds the parts.",
+  "key": "cut array into two known facts, add"
+ },
+ "three-and-four-array-builder": {
+  "title": "Fill the Deck",
+  "play": "A ship's deck outline holds a number of squares, like 24; the child lays strips of 4 until it is full and counts the strips to see the division.",
+  "key": "fill grid with equal strips, count strips"
+ },
+ "syllabus-g3-all-facts-to-10-x-10": {
+  "title": "Fill the Gaps Grid",
+  "play": "A times grid has covered cells; the child uncovers each by starting from a known neighbouring fact and adding or taking away a row.",
+  "key": "fill grid gaps from neighbouring facts"
+ },
+ "syllabus-g3-times-tables-6-7-9": {
+  "title": "Fold a Finger",
+  "play": "Ten hands are shown; to answer 9 × 4 the child folds down the 4th finger and reads the fingers on the left as tens and on the right as ones.",
+  "key": "fold finger to read a nine fact"
+ },
+ "syllabus-g3-multiplication-commutative-division-not": {
+  "title": "Mirror Grid",
+  "play": "A times grid is half known; the child taps a blank cell, then its mirror across the diagonal to borrow the answer, and finds that a division cell has no mirror.",
+  "key": "use mirror fact across grid diagonal"
+ },
+ "zero-and-one-magic-doors": {
+  "title": "Magic Doors",
+  "play": "A pile of items walks through a door and comes out changed; the child picks the times-0 or times-1 door that turns the pile into the result shown.",
+  "key": "pick door that turns pile into result"
+ },
+ "grid-method-tiles": {
+  "title": "Area Tiles",
+  "play": "The child splits 23 × 4 into a tens box and a ones box, drops the matching product tiles in each, and joins them for the total.",
+  "key": "split into area boxes, add partial products"
+ },
+ "syllabus-g3-multiplies-by-multiple-of-10": {
+  "title": "Slide to Tens",
+  "play": "A fact like 4 × 3 = 12 sits in a place-value chart; the child slides its digits one column left to answer 4 × 30, then tries 4 × 60.",
+  "key": "slide digits left to multiply by tens"
+ },
+ "syllabus-g3-multiplies-two-digit-by-one-digit-written": {
+  "title": "Stack the Partials",
+  "play": "The child multiplies each digit of 47 by 6 in turn, drops each partial product onto a stack in its right place, and adds the stack.",
+  "key": "multiply each place, stack partial products"
+ },
+ "syllabus-g3-divides-by-thinking-multiplication": {
+  "title": "Dial the Missing",
+  "play": "A crate machine reads 8 × ? = 32; the child turns a dial for the missing number until the machine shows 32.",
+  "key": "dial missing factor to reach product"
+ },
+ "share-the-leftovers": {
+  "title": "Deal the Rods",
+  "play": "The child deals tens rods one by one into 3 trays, trades the leftover rod for ten ones, deals those on, and reads what each tray holds.",
+  "key": "share tens, trade leftover ten, share ones"
+ },
+ "syllabus-g2-meets-remainders-in-sharing": {
+  "title": "Nothing Left Over?",
+  "play": "A pile of 14 shells and a slider for group size; the child tries sizes and marks the ones that leave none over.",
+  "key": "find group sizes that leave none over"
+ },
+ "syllabus-g3-divides-with-remainder": {
+  "title": "Big Bites",
+  "play": "A pile of 87 sits on the beach; the child takes big chunks of 4 (like 20 fours), then smaller ones, until fewer than 4 remain, and reads the quotient and remainder.",
+  "key": "take big chunks of divisor until remainder"
+ },
+ "carry-the-crate": {
+  "title": "Carry the Crate",
+  "play": "Two four-digit stacks of crates are added column by column; the child drops a carry crate above the next column wherever a column reaches ten or more.",
+  "key": "place carries in overflowing columns"
+ },
+ "exchange-station": {
+  "title": "New Digits",
+  "play": "A four-digit subtraction has empty exchange boxes; the child writes the reduced digit and the grown digit after each exchange, then finishes the column.",
+  "key": "write new digits after exchanging"
+ },
+ "syllabus-g4-add-subtract-four-digit-across-zeros": {
+  "title": "Shift Both",
+  "play": "The child slides both numbers of a subtraction equally along a number line until the top number has no zeros, then subtracts.",
+  "key": "shift both numbers equally to avoid zeros"
+ },
+ "zero-bridge-subtract": {
+  "title": "Hop Up the Bridge",
+  "play": "The child hops up from 2,768 to landmark numbers like 3,000 and 5,000 and then 5,003, and adds the hop sizes to find the difference.",
+  "key": "count up in landmark jumps to find difference"
+ },
+ "broken-column-hunt": {
+  "title": "Fix the Faulty Column",
+  "play": "A finished column subtraction hides exactly one broken column; the child taps it, finds the slip, and corrects the digits.",
+  "key": "find the faulty column in worked sum"
+ },
+ "syllabus-g4-knows-tables-to-12x12": {
+  "title": "Ten Plus Extra",
+  "play": "The child builds 12 × 7 by laying down a 10 × 7 block and adding two more rows of 7 (or one row for 11 × 9), then reads the total.",
+  "key": "build 11 or 12 fact from ten plus extra"
+ },
+ "table-gap-puzzle": {
+  "title": "Stepping Stone Gaps",
+  "play": "A river of stepping stones shows multiples of 11 or 12 with some stones missing, and the child drops the right number onto each gap to cross to the isle.",
+  "key": "fill missing stones in 11 or 12 multiples"
+ },
+ "twelve-pack-division": {
+  "title": "Dock Sorter",
+  "play": "Cargo totals roll in and the child drags each to the 11-pack dock or the 12-pack dock that fits it exactly (or to the reef if neither does), then types how many packs it makes.",
+  "key": "choose which pack size divides total exactly"
+ },
+ "grid-method-builder": {
+  "title": "Peek-a-Box Grid",
+  "play": "A grid for 47 × 6 shows its total and one covered box, and the child works out the number hiding under the cover.",
+  "key": "find hidden grid box from total"
+ },
+ "syllabus-g4-multiplies-three-digit-by-one-digit": {
+  "title": "Carry Up the Column",
+  "play": "The child multiplies each digit of 4,237 by 6 starting at the ones place, typing the digit and flinging the carry into the next column.",
+  "key": "multiply column digit by digit, carry up"
+ },
+ "share-out-leftovers": {
+  "title": "Leftover Flag",
+  "play": "On a line of multiples of the divisor, the child slides a flag to the biggest multiple that does not pass the pile and reads the gap as the leftovers.",
+  "key": "find largest multiple below, read leftover gap"
+ },
+ "short-division-stack": {
+  "title": "Multiply It Back",
+  "play": "Three islanders give different answers to 4,375 ÷ 5, and the child multiplies each back digit by digit and picks the one that rebuilds the total.",
+  "key": "pick quotient that multiplies back to total"
+ },
+ "syllabus-g4-divides-three-digit-by-one-digit-with-remainder": {
+  "title": "Bus-Stop Writer",
+  "play": "The child writes one answer digit above each place of the big number and carries the small leftover into the next place until the division is finished.",
+  "key": "write quotient digit per place, carry remainder"
+ },
+ "area-model-multiplier": {
+  "title": "Cut the Island",
+  "play": "A rectangular island measures 23 by 14, and the child drags cutting lines on its two sides to split tens from ones, then taps each of the four pieces to name its area.",
+  "key": "cut both sides, name four piece areas"
+ },
+ "partial-products-sum-race": {
+  "title": "Boat Race Totals",
+  "play": "Four boats carry partial products like 200, 80, 30 and 12, and the child matches each boat to the pair of parts that makes it, then adds all four to cross the finish line.",
+  "key": "match partial products to part-pairs, add"
+ },
+ "bracket-first": {
+  "title": "Bubble First",
+  "play": "The bracket glows like a bubble, and the child types the bubble's answer first, then the final answer for 3 × (4 + 2) and for the same numbers without the bubble.",
+  "key": "work out bracket first, then whole"
+ },
+ "bracket-or-not-pairs": {
+  "title": "Same or Different?",
+  "play": "Two cards show the same numbers, one with brackets and one without, and the child predicts whether the answers match, then flips the cards to check.",
+  "key": "predict if brackets change the answer"
+ },
+ "syllabus-g4-uses-distributive-associative-properties": {
+  "title": "Name the Trick",
+  "play": "A mental shortcut plays out step by step, and the child picks which rule it used: swap the order, split a number, or regroup the factors.",
+  "key": "name which property a shortcut used"
+ },
+ "three-factor-shortcut": {
+  "title": "Turn the Crate",
+  "play": "A crate of coconuts measuring 2 by 7 by 5 rotates onto different faces, and the child writes the multiplication for each view and sees every order gives 70.",
+  "key": "rotate block stack, see order doesn't matter"
+ },
+ "split-and-multiply": {
+  "title": "Balance the Split",
+  "play": "A seesaw has 7 × 14 on one side and 7 × 10 + 7 × ? on the other, and the child fills in the missing number to make it balance.",
+  "key": "fill missing part of split to balance"
+ },
+ "vanishing-multiplier": {
+  "title": "Gate Chain",
+  "play": "A pile of coconuts passes through a chain of gates such as ×1, ×0 and ÷5, and the child predicts how big the pile is at the end before watching it travel.",
+  "key": "predict pile after chain of zero and one gates"
+ },
+ "zero-and-one-facts": {
+  "title": "Hidden Factor Hut",
+  "play": "Facts like 7 × ? = 7 or ? × 5 = 0 have a covered number, and the child types the hidden number that makes each fact true.",
+  "key": "find hidden factor in zero or one fact"
+ },
+ "column-regroup-blocks": {
+  "title": "Trade Count Challenge",
+  "play": "The child turns digit dials for the bottom number under 5,003 so the subtraction needs exactly the target number of trades across zeros, then solves it with blocks.",
+  "key": "choose digits to need set number of trades"
+ },
+ "inverse-check-detective": {
+  "title": "Two Suspects",
+  "play": "Two sailors give different answers to the same sum, and the child uses rounding to rule one out and adding back to prove the other.",
+  "key": "choose between two answers using checks"
+ },
+ "line-up-the-point": {
+  "title": "Zero Padding",
+  "play": "Numbers like 7 and 2.35 are stacked for a sum, and the child adds zero tiles so every number ends at the same decimal place before subtracting.",
+  "key": "pad with zeros to match decimal places"
+ },
+ "syllabus-g5-adds-subtracts-whole-decimals-columns": {
+  "title": "Missing Decimal",
+  "play": "A column sum like 12.4 + ? = 16.25 has a hidden number, and the child finds it by subtracting in neatly aligned columns.",
+  "key": "find missing decimal addend by column subtraction"
+ },
+ "area-model-builder": {
+  "title": "Read the Map",
+  "play": "A finished area map shows coloured pieces with their areas, and the child works out which two numbers were multiplied and adds the pieces to get the total.",
+  "key": "read multiplication from area picture"
+ },
+ "partial-product-lanes": {
+  "title": "Shift the Lane",
+  "play": "Two lanes hold the partial products of 1,246 × 23, and the child slides the tens lane one place left with a zero placeholder, then adds the lanes.",
+  "key": "shift second row left, add rows"
+ },
+ "syllabus-g5-multiplies-four-digit-by-two-digit": {
+  "title": "Land in the Zone",
+  "play": "The child marks a landing zone by rounding 3,482 × 26, then works the full written multiplication and sees whether the answer lands inside the zone.",
+  "key": "estimate zone, then check long multiplication"
+ },
+ "decimal-times-whole-grid": {
+  "title": "Shade the Grids",
+  "play": "The child shades 1.25 on hundred-grids four times and counts the full grids and squares for the total, or splits a shaded 4.8 into four equal piles.",
+  "key": "shade repeated decimal on grids, read total"
+ },
+ "syllabus-g5-multiplies-divides-decimals-by-whole-numbers": {
+  "title": "Point Placer",
+  "play": "A whole-number result such as 2070 from 345 × 6 is shown, and the child drops the decimal point into the answer for 3.45 × 6, or for 7.2 ÷ 4.",
+  "key": "place decimal point in whole-number result"
+ },
+ "share-out-long-division": {
+  "title": "Perfect Share Maker",
+  "play": "The child turns digit wheels to build a 4-digit number that shares evenly among 6 islands and watches the place-by-place sharing leave nothing over.",
+  "key": "choose digits so number divides exactly"
+ },
+ "short-division-stairs": {
+  "title": "Share or Join",
+  "play": "Going down a staircase of digits, the child decides at each step whether the digit can be shared now or must join the next digit first.",
+  "key": "decide share now or join next digit"
+ },
+ "remainder-sort-stories": {
+  "title": "Add One or Leave It",
+  "play": "Story cards about leftovers are dragged onto a boat marked 'add one more' or a boat marked 'leave out' depending on what the leftover needs.",
+  "key": "sort stories by round up or drop"
+ },
+ "chunking-by-tens": {
+  "title": "Fill the Plot",
+  "play": "A garden plot has area 156 and height 12, and the child adds width strips (10 wide, 2 wide, 1 wide) until the area is filled, then totals the widths.",
+  "key": "add width strips to fill area"
+ },
+ "syllabus-g5-divides-by-two-digit-expresses-remainder": {
+  "title": "Test the Digit",
+  "play": "For each step of 925 ÷ 25 the child tries digit tiles against a list of multiples of 25 to find the biggest that fits underneath, then writes it above.",
+  "key": "test digits using divisor multiples list"
+ },
+ "syllabus-g4-tells-times-as-many-from-more-than": {
+  "title": "Bar Builder",
+  "play": "The child builds bars from unit blocks so Tom has 3 times as many as Mia, adjusting until the two bars match the given total.",
+  "key": "build bar model from times-as-many total"
+ },
+ "times-or-more-sort": {
+  "title": "Stretch or Stack",
+  "play": "Two towers are shown, and the child picks a stretch lever (times as many) or a stack lever (more than) that turns the short tower into the tall one, then reads the matching phrase.",
+  "key": "choose multiply or add to match towers"
+ },
+ "regroup-factors-race": {
+  "title": "Break and Regroup",
+  "play": "The child breaks a factor into smaller factors and regroups the tiles, like 16 × 25 as 4 × 4 × 25 or 25 × 4 × 7, so a round product appears fast.",
+  "key": "break a factor to regroup into round product"
+ },
+ "split-and-multiply-builder": {
+  "title": "Nearly Round Shortcut",
+  "play": "For 6 × 98 the child swaps 98 for 100 − 2 and builds 6 × 100 take away 6 × 2 from tiles to get the answer.",
+  "key": "multiply by near-round number, subtract extra"
+ },
+ "operation-order-race": {
+  "title": "Sign Slots",
+  "play": "Blank slots sit between numbers like 3 _ 4 _ 2, and the child drops + and × signs in until the answer hits the target, remembering × and ÷ go first.",
+  "key": "slot signs to hit target using order"
+ },
+ "order-of-operations-error-hunt": {
+  "title": "Fix the Order",
+  "play": "A crewmate's worked line like 18 − 6 ÷ 3 is shown as step tiles in the wrong order, and the child drags the tiles into the right order to find the true answer.",
+  "key": "reorder steps of a worked expression correctly"
+ },
+ "bracket-bonanza": {
+  "title": "Bracket Placer",
+  "play": "The child drags a pair of brackets onto different spots in 2 + 3 × 4 until the answer reaches the target of 20.",
+  "key": "place brackets to reach target value"
+ },
+ "two-by-two-box-method": {
+  "title": "Two Strips",
+  "play": "34 × 27 appears as a wide island, and the child slices the 34 into 30 and 4, solves each strip as 30 × 27 and 4 × 27, and adds them.",
+  "key": "split one factor into two strips, add"
+ },
+ "partial-products-grid": {
+  "title": "Fill the Worked Grid",
+  "play": "A half-finished partial-products grid for 3,482 × 26 has blank cells, and the child fills them in and finds the total.",
+  "key": "fill blank cells in worked partial products"
+ },
+ "money-times-whole-machine": {
+  "title": "Coin Machine",
+  "play": "A price like 3.45 is loaded as whole coins and small coins, and the child multiplies each part by 6 and trades 100 small coins for a whole one, or shares 7.2 among 4.",
+  "key": "multiply whole and small parts separately, trade"
+ },
+ "area-of-a-decimal-rectangle": {
+  "title": "Stretch the Pool",
+  "play": "On a hundred-square pool the child drags two edges to 0.3 and 0.4 and counts the shaded hundredths to read the area.",
+  "key": "stretch rectangle on hundredths grid, read area"
+ },
+ "decimal-scaling-machine": {
+  "title": "Scale Gates",
+  "play": "Both decimals pass through ×10 gates until they are whole, and the child counts the gates, multiplies, then shrinks the product back by the same gates.",
+  "key": "count scaling gates, undo on product"
+ },
+ "long-division-error-hunt": {
+  "title": "Division Detective",
+  "play": "A worked 925 ÷ 25 has one wrong line, and the child taps it and rewrites that line correctly.",
+  "key": "find and repair wrong line in long division"
+ },
+ "remainder-in-the-story": {
+  "title": "Pick the Answer Form",
+  "play": "Story signs about rope, cars and money each need 6 r 2, 6¼ or 6.25, and the child picks the right form and a reason tile that explains the choice.",
+  "key": "choose remainder form with reason"
+ },
+ "share-the-leftover": {
+  "title": "Slice the Leftover",
+  "play": "After 50 ÷ 8 leaves 2 loaves, the child cuts the leftover loaves into equal slices for the 8 sailors and reads each share as a fraction, then a decimal.",
+  "key": "slice leftover into equal parts, name fraction"
+ },
+ "equal-quotient-pairs": {
+  "title": "Twin Divisions",
+  "play": "Division cards float around, and the child pairs the cards that scale to the same answer, like 1.2 ÷ 0.3 and 12 ÷ 3.",
+  "key": "pair divisions that scale to same answer"
+ },
+ "how-many-quarters-fit": {
+  "title": "How Many Planks Fit?",
+  "play": "The child lays 0.3-long planks along a 1.2 jetty and counts how many fit, then scales both numbers up to 12 and 3 to confirm.",
+  "key": "lay short planks along length, count fits"
+ },
+ "expression-tower-puzzle": {
+  "title": "Story Brackets",
+  "play": "A short story is told, such as 3 crates each holding 4 red and 5 blue shells, and the child builds the matching expression from number, sign and bracket tiles, then watches a picture check whether it fits.",
+  "key": "build bracketed expression for a story"
+ },
+ "power-first-spotter": {
+  "title": "Power Reach",
+  "play": "A little power number floats over an expression like (2 + 3)² × 4 or 2 + 3² × 4, the child taps how much of it the power covers, then works out the value.",
+  "key": "tap what the exponent applies to, evaluate"
+ },
+ "method-matchmaker": {
+  "title": "Tool Dock",
+  "play": "Calculation cards like 4,000 − 1,998 and 6,284 ÷ 17 arrive on the quay and the child drags each one to the mental, written or calculator dock.",
+  "key": "sort calculations into mental, written, calculator"
+ },
+ "syllabus-g5-picks-method-mental-written-calculator": {
+  "title": "Estimate Gate",
+  "play": "A calculator hands back an answer that might have a mis-pressed key, and the child rounds the numbers to estimate, then opens the gate for answers that fit and rejects ones that don't.",
+  "key": "estimate to accept or reject a result"
+ },
+ "column-slip-hunt": {
+  "title": "Fill the Gauge",
+  "play": "A column sum like 12.5 + 3.482 is partly worked with some answer digits and carries hidden, and the child types the missing digits and carries, keeping the point in line.",
+  "key": "fill missing digits in decimal column working"
+ },
+ "bracket-bandit": {
+  "title": "Bandit Bags",
+  "play": "A bandit holds a bracket like −3 × (4 + 5) as a loot bag, the child taps the bag to collapse it to one number, then multiplies by the negative and picks the sign.",
+  "key": "collapse bracket first, then multiply by negative"
+ },
+ "order-chain-builder": {
+  "title": "Missing Link",
+  "play": "A chain such as 2 − 3 × ? = 14 has one link missing, and the child types the whole number, negatives allowed, that makes the chain reach its stated value.",
+  "key": "find missing negative number to reach value"
+ },
+ "power-order-puzzle": {
+  "title": "Power Duel",
+  "play": "Two expressions with squares, cubes and roots, like 2 + 3² and √16 − 2³, face off, and the child works out both and places each result on a number line to see which is bigger.",
+  "key": "evaluate two power-root expressions, compare on line"
+ },
+ "which-first-sort": {
+  "title": "First Step Bins",
+  "play": "Expression cards drift in and the child drops each into the bin for the step that must happen first: bracket, power or root, times or divide, or add or subtract.",
+  "key": "sort expressions by which step comes first"
+ },
+ "column-why": {
+  "title": "Why the Zero",
+  "play": "In 23 × 14 the second row of the written method starts with a zero, and the child slides the area model's ten-strip to see why, then picks the explanation that fits.",
+  "key": "explain placeholder zero using area pieces"
+ },
+ "distribute-detective": {
+  "title": "Trick Inspector",
+  "play": "A mental trick like 7 × 98 = 7 × 100 − 2 is shown step by step, and the child finds which part the trick forgot to multiply and fixes it.",
+  "key": "find the part a trick forgot to multiply"
+ },
+ "binomial-area-lab": {
+  "title": "Tile Rectangle Lab",
+  "play": "The child is given side lengths x + 3 and x + 2 and drags x² squares, x strips and unit squares into place to fill the rectangle, then counts the four kinds of piece.",
+  "key": "assemble tiles into rectangle for given sides"
+ },
+ "match-area-to-product": {
+  "title": "Tile Pile Match",
+  "play": "A picture of four labelled area pieces appears next to three bracket products, and the child taps the product that the pieces make, avoiding look-alikes with swapped numbers.",
+  "key": "match four-piece area picture to product"
+ },
+ "index-law-machine": {
+  "title": "Power Merge Machine",
+  "play": "The child feeds two power cards such as 2³ and 2⁴ into a machine that unpacks them into rows of repeated factors, counts all the 2s, and writes the single power that comes out.",
+  "key": "count combined repeated factors, write one power"
+ },
+ "index-law-slip-hunt": {
+  "title": "Split the Power",
+  "play": "A big power like 2⁹ sits on a rock and the child breaks it into as many two-power products as possible, such as 2³ × 2⁶ or 2⁴ × 2⁵, each of which has to merge back to 2⁹.",
+  "key": "split a power into two multiplied powers"
+ },
+ "bond-pairs-memory": {
+  "title": "Bond Ladder Climb",
+  "play": "A lighthouse ladder shows a different number on each rung in jumbled order, and the child types or taps the partner that makes 10 before the rising tide reaches that rung, lighting it up when correct.",
+  "key": "recall ten's partner from memory against the clock"
+ },
+ "turn-the-array": {
+  "title": "Twin Sentence Dock",
+  "play": "The child drags number tiles and a sign onto a ferry to build a sentence (tiles include 0 and 1), then a mirror dock swaps the two numbers and the child sets whether the twin stays equal or breaks apart, trying a times sentence and a divide sentence with the same tiles.",
+  "key": "build sentence, swap its numbers, judge which operations survive"
+ },
+ "syllabus-g4-checks-results-rounding-inverse": {
+  "title": "Catch the Slip",
+  "play": "A sailor's logbook shows finished sums with a hidden slip, and the child picks the Round-and-Estimate lens or the Reverse-Add lens, runs it, and sees whether it exposes the slip, then taps the lens that really catches each one.",
+  "key": "choose estimate or inverse check to catch an error"
+ },
+ "subtraction-error-hunt": {
+  "title": "Bead Rail Trader",
+  "play": "A four-digit number sits as beads on thousands, hundreds, tens and ones rails, and the child slides beads off to subtract, dragging a bead from the next rail to unpack into ten beads whenever a rail runs short, even cascading across zero rails, then reads the beads left.",
+  "key": "subtract on bead rails, trading across zero rails"
+ },
+ "syllabus-g4-decides-what-to-do-with-remainder": {
+  "title": "Stranded on the Pier",
+  "play": "A crew plan sends out a number of boats or boxes for a story, the child watches the load run and sees children left stranded on the pier or a box left half empty, then adds or removes one container until the plan fits what the story needs.",
+  "key": "repair container count so leftovers are handled sensibly"
+ },
+ "bracket-or-not-match": {
+  "title": "Every Bracket Home",
+  "play": "Four numbers and signs sit in a row, and the child drags bracket pairs into every possible spot, watching a log fill with each different value, until they have collected all the values and named the biggest and smallest.",
+  "key": "try bracket positions to find every possible value"
+ },
+ "syllabus-g5-applies-order-of-operations": {
+  "title": "Merge the Rope",
+  "play": "Number and sign tiles hang on a rope, and the child taps the sign to fuse next, merging its two neighbours into one result tile, until a single answer is left; a wrong choice makes the rope snap back with a hint.",
+  "key": "choose which operation to fuse next, evaluate expression"
+ },
+ "line-up-the-point-columns": {
+  "title": "Bridge the Point",
+  "play": "A column sum or take-away sits above a bridge at the decimal point, and the child works right to left, picking each answer digit and dragging any carry or traded ten over the bridge to the next column, adding ghost zeros to the shorter number where needed.",
+  "key": "work decimal column step by step across the point"
+ }
+}

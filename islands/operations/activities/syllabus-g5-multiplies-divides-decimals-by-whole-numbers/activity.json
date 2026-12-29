@@ -1,0 +1,15 @@
+{
+  "id": "syllabus-g5-multiplies-divides-decimals-by-whole-numbers",
+  "version": "2.0.0",
+  "interfaceVersion": 1,
+  "format": "choice",
+  "grade": "G5",
+  "competencyIds": [
+    "math.decimals.multiplies-divides-decimals-by-whole-numbers"
+  ],
+  "tiers": [
+    1,
+    2
+  ],
+  "icon": "💲"
+}

@@ -1,0 +1,14 @@
+{
+  "id": "ns",
+  "order": 1,
+  "name": {
+    "en": "Numeria",
+    "fr": "Numeria"
+  },
+  "emblem": "🔢",
+  "colour": "#4c8df0",
+  "quest": {
+    "group": "math-1",
+    "islander": "ana"
+  }
+}

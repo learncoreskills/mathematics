@@ -1,0 +1,15 @@
+{
+  "id": "syllabus-g2-addition-commutative-subtraction-not",
+  "version": "2.0.0",
+  "interfaceVersion": 1,
+  "format": "choice",
+  "grade": "G2",
+  "competencyIds": [
+    "math.mathematical-reasoning.addition-commutative-subtraction-not"
+  ],
+  "tiers": [
+    1,
+    2
+  ],
+  "icon": "🔄"
+}

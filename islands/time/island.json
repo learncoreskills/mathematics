@@ -1,0 +1,10 @@
+{
+  "id": "tim",
+  "order": 10,
+  "name": {
+    "en": "Chronia",
+    "fr": "Chronia"
+  },
+  "emblem": "⏰",
+  "colour": "#7480ec"
+}

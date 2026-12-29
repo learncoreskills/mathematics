@@ -1,0 +1,15 @@
+{
+  "label": "AB Bead String",
+  "ui.title.alg.beads": "Bead Beats",
+  "q.beads": "Keep the beat going. Thread {n} more beads.",
+  "beads.string": "The bead string",
+  "beads.bowl": "Bead bowl",
+  "beads.spot": "empty spot",
+  "reason.same-twice": "AB beads take turns. One kind, then the other kind.",
+  "reason.wrong-start": "Look at the last bead on the string. The other one comes next.",
+  "reason.other-bead": "This string uses only two kinds of beads. Find those two on it.",
+  "hint.1": "Say each bead aloud, from the start.",
+  "hint.2": "Tap the beat: two beads, then the same two again.",
+  "hint.3": "Point to the last bead. Take the other one of the pair. Keep taking turns.",
+  "description": "Thread the missing beads to keep the bead pattern going."
+}

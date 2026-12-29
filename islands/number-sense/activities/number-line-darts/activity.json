@@ -1,0 +1,15 @@
+{
+  "id": "number-line-darts",
+  "version": "2.0.0",
+  "interfaceVersion": 1,
+  "format": "choice",
+  "grade": "G2",
+  "competencyIds": [
+    "math.number-sense.places-numbers-on-number-line-0-1000"
+  ],
+  "tiers": [
+    1,
+    2
+  ],
+  "icon": "🎯"
+}

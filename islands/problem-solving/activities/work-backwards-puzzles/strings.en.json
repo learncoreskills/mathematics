@@ -1,0 +1,4 @@
+{
+  "label": "Work Backwards",
+  "description": "Undo a chain of steps from the end to find where a story started."
+}

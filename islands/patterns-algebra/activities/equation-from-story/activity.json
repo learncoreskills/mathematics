@@ -1,0 +1,15 @@
+{
+  "id": "equation-from-story",
+  "version": "2.0.0",
+  "interfaceVersion": 1,
+  "format": "choice",
+  "grade": "G6",
+  "competencyIds": [
+    "math.mathematical-reasoning.solves-one-step-equation-checks"
+  ],
+  "tiers": [
+    1,
+    2
+  ],
+  "icon": "📖"
+}

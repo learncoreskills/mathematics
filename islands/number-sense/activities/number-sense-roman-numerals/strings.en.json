@@ -1,0 +1,5 @@
+{
+  "label": "Roman Numerals",
+  "promptRead": "Which number does the Roman numeral {numeral} represent?",
+  "promptWrite": "Which Roman numeral represents {n}?"
+}

@@ -1,0 +1,14 @@
+{
+  "id": "op",
+  "order": 3,
+  "name": {
+    "en": "Operon Isles",
+    "fr": "Operon Isles"
+  },
+  "emblem": "➕",
+  "colour": "#ec5d57",
+  "quest": {
+    "group": "math-1",
+    "islander": "mina"
+  }
+}

@@ -1,0 +1,467 @@
+{
+ "fill-the-frame": {
+  "title": "Fill the Frame",
+  "play": "A target number shows on a sign and the child taps cells of an empty ten-frame window to fill exactly that many, seeing how many cells stay empty.",
+  "key": "build a number by filling ten-frame cells"
+ },
+ "hide-the-counters": {
+  "title": "Hide the Counters",
+  "play": "A ten-frame with all cells full is partly covered by a sliding shutter, and the child sees the counters that show and picks how many are hiding underneath.",
+  "key": "find the hidden part from the visible part of ten"
+ },
+ "preschool-ten-frame": {
+  "title": "Flash and Tell",
+  "play": "A ten-frame flashes for one second then disappears, and the child taps the number they remember seeing, then replays the flash to check.",
+  "key": "recall a number from a brief ten-frame flash"
+ },
+ "which-frame-is-right": {
+  "title": "Which Frame Is Right?",
+  "play": "A number is shown with three different ten-frames, and the child taps the frame whose full and empty parts match that number.",
+  "key": "choose the frame that matches a given number"
+ },
+ "bundle-the-sticks": {
+  "title": "Bundle the Sticks",
+  "play": "Loose sticks are scattered on a builder's yard and the child draws a loop around ten of them to tie one bundle, then counts the bundles and any left over.",
+  "key": "group ten scattered ones into one bundle"
+ },
+ "ten-frame-trade-up": {
+  "title": "Trade Up for a Ten",
+  "play": "A trader holds one ten-rod and the child taps which piles of loose cubes could be swapped for it, because they hold exactly the same amount.",
+  "key": "decide which piles of ones equal one ten"
+ },
+ "ten-rod-shop": {
+  "title": "Ten-Rod Shop",
+  "play": "A shop item has a price like 60, and the child pays by dragging the right number of ten-rods onto the counter.",
+  "key": "pay a whole-ten price with ten-rods"
+ },
+ "tens-hundred-square-jump": {
+  "title": "Jump by Tens",
+  "play": "A frog sits on a hundred square and the child taps jumps that each land one row down, counting tens, to reach the target whole ten.",
+  "key": "hop down a tens column to a target"
+ },
+ "build-it-with-blocks": {
+  "title": "Build It with Blocks",
+  "play": "A 2-digit number is shown and the child drags ten-rods and single cubes onto an empty mat until the blocks make that number.",
+  "key": "build a 2-digit number from tens and ones"
+ },
+ "teen-towers": {
+  "title": "Teen Towers",
+  "play": "A row of towers each carries a number label, and the child taps the one tower built with the wrong blocks and fixes it.",
+  "key": "spot the tower that doesn't match its number"
+ },
+ "place-value-mat-flip": {
+  "title": "Place-Value Mat Flip",
+  "play": "A picture of rods and cubes sits above two face-down digit tiles, and the child flips each tile to the right digit to name the blocks' number.",
+  "key": "set tens and ones digit tiles to name blocks"
+ },
+ "read-the-blocks": {
+  "title": "Read the Blocks",
+  "play": "Several block pictures and several number cards sit in two columns, and the child drags a line to join each picture to its number.",
+  "key": "match block pictures to their 2-digit numbers"
+ },
+ "digit-value-detective": {
+  "title": "Digit Value Detective",
+  "play": "A 2-digit number is shown and the detective is asked for the digit worth a given amount like 40, which the child taps.",
+  "key": "find the digit worth a given amount"
+ },
+ "swap-the-digits": {
+  "title": "Swap the Digits",
+  "play": "The child guesses which is bigger, then swaps the two digits of a number like 47 and watches the blocks change to see 74.",
+  "key": "predict then compare a number and its swapped digits"
+ },
+ "block-builder-trade-mat": {
+  "title": "Block Builder Trade Mat",
+  "play": "A mat starts with a heap of loose tens and the child trades every ten of them for a hundred flat until the fewest blocks show the number.",
+  "key": "trade ten tens for a hundred to simplify"
+ },
+ "bundle-the-hundred": {
+  "title": "Bundle the Hundred",
+  "play": "Ten-rods drop one by one while the child says each count 10, 20, 30 and taps stop at 100 to wrap them into one hundred block.",
+  "key": "skip-count tens to reach one hundred"
+ },
+ "syllabus-g2-partitions-three-digit-numbers": {
+  "title": "Slice the Skyscraper",
+  "play": "A tall block tower shows a 3-digit number and the child drags a slicer to cut it into hundreds, tens and ones parts and labels each.",
+  "key": "split a 3-digit number into hundreds, tens, ones"
+ },
+ "digit-spotlight": {
+  "title": "Digit Spotlight",
+  "play": "A spotlight lights one digit of a 3-digit number and the child picks from worth cards what that digit is worth.",
+  "key": "choose the worth of a highlighted digit"
+ },
+ "place-value-mystery-number": {
+  "title": "Place Value Mystery Number",
+  "play": "Clue notes like 'my tens digit is worth 70' appear one by one and the child fills in digit slots to reveal the hidden number.",
+  "key": "deduce a number from digit-worth clues"
+ },
+ "syllabus-g2-digit-value-in-three-digit-number": {
+  "title": "Biggest Number Builder",
+  "play": "The child drags three digit tiles into hundreds, tens and ones slots to make the biggest number they can, then the game shows each digit's worth.",
+  "key": "place digit tiles to make the largest number"
+ },
+ "swap-the-zero": {
+  "title": "Swap the Zero",
+  "play": "The child slides the zero tile into different places among digits to make 305, 350 and 35, and watches the blocks change each time.",
+  "key": "move the zero and compare the numbers"
+ },
+ "zero-keeper-game": {
+  "title": "Zero Keeper",
+  "play": "A block mat has an empty tens column and the child chooses the digit tiles, including the zero keeper, to write the number it shows.",
+  "key": "write digits from blocks with an empty place"
+ },
+ "regroup-shuffle": {
+  "title": "Regroup Shuffle",
+  "play": "The child breaks a ten-rod into ten cubes to make a split like 3 tens and 13 ones, matching a target number of tens.",
+  "key": "break a ten into ones to match a split"
+ },
+ "syllabus-g2-partitions-in-non-standard-ways": {
+  "title": "Same Number Sorter",
+  "play": "Cards like '2 tens and 23 ones' are dropped into a 'makes 43' bin or a 'does not' bin.",
+  "key": "sort tens-and-ones splits by whether they match"
+ },
+ "many-ways-to-build": {
+  "title": "Many Ways to Build",
+  "play": "The child builds the same 3-digit number with different mixes of hundreds, tens and ones blocks and collects every new way on a trophy wall.",
+  "key": "invent different block builds of one number"
+ },
+ "partition-swap-puzzle": {
+  "title": "Partition Swap Puzzle",
+  "play": "A number such as 352 is shown as a split with one count missing, and the child drags the right number tile to complete it.",
+  "key": "fill the missing count in an alternate split"
+ },
+ "hundred-chart-ten-moves": {
+  "title": "Hundred Chart Ten Moves",
+  "play": "A token sits on a number in a big chart and the child taps the square that is ten more or ten less as asked.",
+  "key": "tap the chart square ten more or less"
+ },
+ "syllabus-g2-adds-subtracts-10-or-100": {
+  "title": "Mystery Number Machine",
+  "play": "A machine turns numbers in to numbers out, and after seeing a few pairs the child picks its rule from plus or minus 10 or 100 buttons.",
+  "key": "work out the rule from input-output pairs"
+ },
+ "ten-more-ten-less-lift": {
+  "title": "Ten More, Ten Less Lift",
+  "play": "A lift passes floors counted by tens with some floor signs missing, and the child types the missing floor numbers.",
+  "key": "fill missing numbers in a count by tens"
+ },
+ "hundred-tower-builder": {
+  "title": "Hundred Tower Builder",
+  "play": "The child adds or removes one hundred flat on a block tower and reads the new number of the tower.",
+  "key": "add or remove a hundred block, read the number"
+ },
+ "odometer-100-more": {
+  "title": "Odometer 100 More",
+  "play": "A car odometer shows a number and the child turns only the right wheel to make it 100 more or 100 less.",
+  "key": "turn the correct wheel to change by 100"
+ },
+ "syllabus-g2-adds-subtracts-100": {
+  "title": "Spot the Slip",
+  "play": "A list of plus and minus 100 sums sits on a signboard and the child taps the wrong answers and corrects them.",
+  "key": "find and fix wrong answers in 100 sums"
+ },
+ "digit-spotlight-4-digit": {
+  "title": "Thousand Tower Spotlight",
+  "play": "The child slides a digit tile into the thousands, hundreds, tens or ones column so that it is worth the target amount shown.",
+  "key": "place a digit in the column giving a target worth"
+ },
+ "digit-worth-cards": {
+  "title": "Digit Worth Cards",
+  "play": "Two 4-digit number cards each have one digit highlighted, and the child taps the card whose highlighted digit is worth more.",
+  "key": "compare worth of highlighted digits in two numbers"
+ },
+ "syllabus-g3-digit-value-and-partitioning-4-digit": {
+  "title": "Expand the Number",
+  "play": "The child drags worth tiles like 4,000, 300 and 6 into an addition sum until it adds up to the 4-digit number.",
+  "key": "assemble the expanded sum from worth tiles"
+ },
+ "zero-placeholder-spot": {
+  "title": "Zero Placeholder Spot",
+  "play": "The child taps the zero in numbers like 4,306 and chooses what it is doing, such as holding an empty tens place.",
+  "key": "say which place a zero holds empty"
+ },
+ "number-hop": {
+  "title": "Number Hop",
+  "play": "A frog on a number line sits at a start number and the child picks hop sizes of 1, 10, 100 or 1000 to reach a target.",
+  "key": "choose hop sizes to reach a target number"
+ },
+ "syllabus-g3-adds-subtracts-1-10-100-1000": {
+  "title": "Biggest Jump Race",
+  "play": "Three racers start from the same number and make different jumps, and the child lines them up from smallest to biggest result.",
+  "key": "order results of different place-value jumps"
+ },
+ "which-digit-changes-4-digit": {
+  "title": "Which Digit Changes?",
+  "play": "A 4-digit number with an add or take-away instruction is shown, and the child taps every digit that will change.",
+  "key": "tap every digit changed by adding or subtracting"
+ },
+ "nearest-ten-sort": {
+  "title": "Nearest Ten Sort",
+  "play": "Number cards fall onto a conveyor and the child sends each one to the bin of the ten it is nearest to.",
+  "key": "sort numbers by their nearest ten"
+ },
+ "syllabus-g3-rounds-to-nearest-10": {
+  "title": "Round Rule Check",
+  "play": "For a number the child taps the digit that decides the rounding, picks round up or stay, then types the rounded number.",
+  "key": "choose the deciding digit and rounding direction"
+ },
+ "round-it-right": {
+  "title": "Round It Right",
+  "play": "A board lists numbers with their rounded hundreds, and the child taps the one rounded wrongly and corrects it.",
+  "key": "find the wrongly rounded number to a hundred"
+ },
+ "syllabus-g3-rounds-to-nearest-100": {
+  "title": "Round-To Maker",
+  "play": "The child turns digit dials to make their own number that rounds to a hundred given by the sign, and the game checks it.",
+  "key": "invent a number that rounds to a given hundred"
+ },
+ "which-hundred-snap": {
+  "title": "Which Hundred Snap",
+  "play": "The child first drags a marker to where a number sits between two hundreds on a number line, then the line snaps to show which hundred is nearer.",
+  "key": "place number between hundreds then find nearer one"
+ },
+ "digit-slide": {
+  "title": "Digit Slide",
+  "play": "Digit tiles sit on a place-value grid and the child slides each one two columns left for times 100, then fills the gaps with zeros.",
+  "key": "slide digits left on a grid and fill zeros"
+ },
+ "syllabus-g3-multiplies-by-10-100-mentally": {
+  "title": "Pick the Multiplier",
+  "play": "A number and its product appear, like 64 and 6,400, and the child quickly picks the times 10 or times 100 button that links them.",
+  "key": "choose the multiplier that turns a number into its product"
+ },
+ "syllabus-g4-multiplies-divides-by-10-100-1000": {
+  "title": "Double Machine Combo",
+  "play": "A number rolls through two linked machines like ×100 then ÷10, and the child picks the single machine that does the same job.",
+  "key": "combine two power-of-ten shifts into one"
+ },
+ "where-did-the-zero-go": {
+  "title": "Zero Count Forecast",
+  "play": "Shown a number and a ×10, ×100 or ×1000 button, the child picks how many digits the answer will have, then zeros slide in to check the guess.",
+  "key": "predict digit count after multiplying by ten-power"
+ },
+ "four-digit-place-peek": {
+  "title": "Curtain Column Peek",
+  "play": "A block tower picture of a 4-digit number has one column hidden behind a curtain, and the child taps how many blocks are behind it.",
+  "key": "find hidden column count from the number"
+ },
+ "thousand-block-stack": {
+  "title": "Tallest Tower Rank",
+  "play": "Three stacks of thousand cubes, flats, rods and units stand in the city, and the child drags them into order from smallest to largest.",
+  "key": "order block-pictured 4-digit numbers by size"
+ },
+ "syllabus-g4-extends-place-value-to-millions": {
+  "title": "Million Number Words",
+  "play": "A big number with comma groups is shown, and the child drags word chips like 'three million' and 'four hundred eighty-two thousand' into order to name it.",
+  "key": "match number words to digits to millions"
+ },
+ "expanded-form-builder": {
+  "title": "Squash the Sum",
+  "play": "An expanded sum like 3,000,000 + 400,000 + 80,000 + … is pressed together, and the child types the standard number, keeping zeros in empty places.",
+  "key": "write standard number from expanded form"
+ },
+ "ten-times-ladder": {
+  "title": "Rung Multiplier",
+  "play": "A number has two matching digits, and the child climbs a ladder from one to the other and picks how many times bigger the left digit is.",
+  "key": "state how many times bigger a repeated digit is"
+ },
+ "decimal-place-value-hundredths": {
+  "title": "Shade the Grid",
+  "play": "The child shades whole flats, tenth strips and hundredth squares on a hundred-grid until it shows a decimal like 2.71.",
+  "key": "shade grids to build a decimal"
+ },
+ "hundredths-magnifier": {
+  "title": "Split the Block",
+  "play": "A whole block is cut into ten pieces, then a piece into ten more, and the child names each piece size as whole, tenth or hundredth.",
+  "key": "name block piece after splitting by ten"
+ },
+ "syllabus-g5-extends-place-value-right-of-decimal": {
+  "title": "Fix the Decimal Sum",
+  "play": "A decimal's expanded form is shown with one wrong fraction term, and the child taps the bad term and swaps in the right one.",
+  "key": "spot wrong term in decimal expanded form"
+ },
+ "round-to-the-landmark": {
+  "title": "Because Landmark",
+  "play": "A big number is rounded to a landmark on a map, and the child picks the sentence that explains why it landed there.",
+  "key": "pick the reason a number rounds that way"
+ },
+ "rounding-place-chooser": {
+  "title": "Which Place Was Rounded?",
+  "play": "The child sees a number and its rounded result, like 458,372 and 460,000, and taps the place that was rounded.",
+  "key": "identify rounding place from rounded result"
+ },
+ "digit-slider-machine": {
+  "title": "Fill the Machine Log",
+  "play": "A machine has one fixed rule like ×1000 or ÷100, and the child types the missing outputs in its log table.",
+  "key": "complete outputs table for one shift rule"
+ },
+ "shift-or-zero-trap": {
+  "title": "Whole or Point?",
+  "play": "Division cards fall toward two chutes, and the child sends each to 'whole-number answer' or 'needs a decimal point'.",
+  "key": "sort divisions by whole or decimal answer"
+ },
+ "powers-of-ten-slider": {
+  "title": "Point Slip Hunt",
+  "play": "A worked line shows a decimal point moved in several steps, and the child taps the step where it slipped the wrong way or too far.",
+  "key": "find the wrong decimal-point move"
+ },
+ "bigger-or-smaller-sorter": {
+  "title": "Grow or Shrink?",
+  "play": "Calculations like 6 × 0.1 and 6 ÷ 0.1 appear, and the child sorts each into a 'bigger' or 'smaller' bin before any working.",
+  "key": "predict whether multiplying by decimal grows or shrinks"
+ },
+ "scale-down-slider": {
+  "title": "Same Job Twin",
+  "play": "A calculation like 6 × 0.01 is shown, and the child picks the whole-number operation that does exactly the same thing.",
+  "key": "choose equal whole-number operation for decimal factor"
+ },
+ "exponent-tower-tens": {
+  "title": "Stack the Tens",
+  "play": "Given 10⁴, the child stacks that many ten-blocks in a multiplying tower and reads the value at the top.",
+  "key": "build repeated-ten product from exponent"
+ },
+ "ten-power-match": {
+  "title": "Zero Counter Wall",
+  "play": "A number like 100,000 is painted on a wall, and the child taps each zero to count them and picks the matching power of ten.",
+  "key": "count zeros to find the exponent"
+ },
+ "nearest-hundredth-hopper": {
+  "title": "Place Ladder Hop",
+  "play": "A frog hops down lily pads labelled ones, tenths and hundredths, and the child types the rounded value at each pad.",
+  "key": "round one decimal at successive places"
+ },
+ "syllabus-g5-rounds-decimals-to-given-places": {
+  "title": "Double Target Maker",
+  "play": "The child types a three-decimal number that rounds to one target at 1 d.p. and another at 2 d.p.",
+  "key": "invent decimal meeting two rounding targets"
+ },
+ "how-precise-is-enough": {
+  "title": "Precision Dial",
+  "play": "A situation card shows a length, crowd or recipe, and the child turns a dial to the roughest rounding that still does the job.",
+  "key": "choose coarsest rounding place that still works"
+ },
+ "round-to-fit-the-job": {
+  "title": "Up, Down or Nearest",
+  "play": "Job cards like buying tiles or fitting a shelf are dragged to a round-up, round-down or round-nearest sign.",
+  "key": "choose round up, down or nearest for a job"
+ },
+ "decimal-place-value-chart": {
+  "title": "Worth Row Writer",
+  "play": "A decimal sits in a place-value chart, and the child types the fraction worth beneath each digit.",
+  "key": "write fraction worth under each decimal digit"
+ },
+ "thousandths-magnifier": {
+  "title": "Same Digit Lineup",
+  "play": "Cards like 0.5, 0.05 and 0.005 share a digit, and the child lines them up from least to most worth.",
+  "key": "order same digit by place worth"
+ },
+ "decimal-order-duel": {
+  "title": "Decimal Duel",
+  "play": "Two decimals with different lengths face off, and the child taps the bigger one before the timer runs out.",
+  "key": "pick larger of two decimals of different lengths"
+ },
+ "decimal-zoom-line": {
+  "title": "Zoom and Drop",
+  "play": "The child zooms a number line in tenth by tenth and drops a decimal like 0.305 at its exact spot.",
+  "key": "place decimal on zoomed number line"
+ },
+ "digit-highlighter": {
+  "title": "Light the Real Digits",
+  "play": "The child taps the digits that count as significant in a number and leaves the leading zeros dark.",
+  "key": "tap significant digits, skip leading zeros"
+ },
+ "which-digits-count": {
+  "title": "Sig Fig Bins",
+  "play": "Number cards are dragged into bins labelled 1, 2, 3 or 4 significant figures.",
+  "key": "sort numbers by significant figure count"
+ },
+ "round-or-wrong": {
+  "title": "Same Rounding Twins",
+  "play": "Two numbers appear with a chosen number of s.f., and the child decides whether they round to the same value.",
+  "key": "decide if two numbers share the same s.f. rounding"
+ },
+ "sf-snap": {
+  "title": "Cut and Snap",
+  "play": "The child drags a cutter after the chosen significant digit, checks the next digit, and types the rounded number.",
+  "key": "cut after nth significant digit then round"
+ },
+ "how-precise-headline": {
+  "title": "Too Exact Headline",
+  "play": "Newspaper headlines carry numbers, and the child taps the falsely precise ones and trims them to a sensible s.f.",
+  "key": "spot and trim falsely precise numbers"
+ },
+ "measure-to-sf": {
+  "title": "Quick Estimate Check",
+  "play": "A product like 4.8 × 21 appears, and the child rounds each factor to 1 s.f., picks the estimate, then checks it against the exact answer.",
+  "key": "round to one s.f. to estimate product"
+ },
+ "planet-scale-cards": {
+  "title": "Planet Distance Writer",
+  "play": "A planet distance in full is shown, and the child builds it as A × 10ⁿ by choosing the digits and the exponent.",
+  "key": "write large number as A × 10ⁿ"
+ },
+ "standard-or-not": {
+  "title": "Standard Form Sorter",
+  "play": "Number cards like 45 × 10⁵ and 4.5 × 10⁶ are sorted into 'standard form' or 'not standard form'.",
+  "key": "sort numbers by being in standard form"
+ },
+ "biggest-by-exponent": {
+  "title": "Exponent Shelves",
+  "play": "The child puts standard-form cards on shelves by exponent, then ranks the cards on each shelf by A.",
+  "key": "group by exponent then rank within group"
+ },
+ "giant-showdown": {
+  "title": "Make It True",
+  "play": "A comparison like 3 × 10^? > 9 × 10⁷ has a blank exponent, and the child picks the exponent that makes it true.",
+  "key": "choose exponent to make comparison true"
+ },
+ "exponent-match-up": {
+  "title": "Tiny Power Pairs",
+  "play": "Power cards like 10⁻² and decimal cards like 0.01 are flipped and paired up.",
+  "key": "pair negative power with its decimal"
+ },
+ "place-value-ladder": {
+  "title": "Label the Columns",
+  "play": "A place-value chart has bare column headers, and the child drags powers of ten from 10² down to 10⁻² onto them.",
+  "key": "label place-value columns with powers of ten"
+ },
+ "powers-of-ten-zoom": {
+  "title": "Zoom Step Counter",
+  "play": "A ruler zooms in tenfold at each tap, and the child stops at the level that shows a tiny decimal and names its power of ten.",
+  "key": "count zoom steps to reach a small decimal"
+ },
+ "preschool-teen-numbers": {
+  "title": "Crane Budget",
+  "play": "A crane can lift only a set number of pieces, so the child taps rods and single cubes onto the building site to make the target number without going over the piece limit.",
+  "key": "build a number within a piece limit"
+ },
+ "partition-puzzle": {
+  "title": "Slice the Number",
+  "play": "A 4-digit number is shown as a brick wall and the child drags a saw between its digits, then types each slice's full worth and leaves the empty place out of the sum.",
+  "key": "slice number into place-value parts with zeros"
+ },
+ "odometer-roll": {
+  "title": "Rewind the Tape",
+  "play": "A meter shows its reading after a jump of 1, 10, 100 or 1,000, and the child rewinds the tape by setting the reading it showed before the jump.",
+  "key": "work back to start number before a jump"
+ },
+ "round-to-ten-hill": {
+  "title": "Tip the Hill",
+  "play": "A ball sits on a hill between two tens with its ones digit missing, and the child taps every ones digit card from 0 to 9 that would make the ball roll up to the higher ten.",
+  "key": "choose which ones digits round up"
+ },
+ "digit-value-sort": {
+  "title": "Skyline Makeover",
+  "play": "A tall number sign must rise or fall by a shown amount, so the child picks one digit to change and dials its new value to make that exact difference.",
+  "key": "change one digit to make a given difference"
+ },
+ "undo-the-shift": {
+  "title": "Crate Packer",
+  "play": "A truck unloads a round load of bricks and the child fills crates that each hold 10 or 100, then says how many full crates there are.",
+  "key": "find how many tens or hundreds fit in multiple"
+ },
+ "digit-shift-machine": {
+  "title": "Twin Totals",
+  "play": "Cards such as 4.7 × 100, 47 × 10 and 4,700 ÷ 10 float on screen, and the child drags the ones with equal value onto the same platform.",
+  "key": "group power-of-ten expressions with equal results"
+ }
+}

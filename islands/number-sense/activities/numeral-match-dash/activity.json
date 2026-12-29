@@ -1,0 +1,15 @@
+{
+  "id": "numeral-match-dash",
+  "version": "1.0.0",
+  "interfaceVersion": 1,
+  "format": "choice",
+  "grade": "G1",
+  "competencyIds": [
+    "math.number-sense.reads-writes-to-100"
+  ],
+  "tiers": [
+    1,
+    2
+  ],
+  "icon": "🏃"
+}

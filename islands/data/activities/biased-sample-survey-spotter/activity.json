@@ -1,0 +1,15 @@
+{
+  "id": "biased-sample-survey-spotter",
+  "version": "2.0.0",
+  "interfaceVersion": 1,
+  "format": "choice",
+  "grade": "G5",
+  "competencyIds": [
+    "math.data-graphs.spots-misleading-graph"
+  ],
+  "tiers": [
+    1,
+    2
+  ],
+  "icon": "🔍"
+}

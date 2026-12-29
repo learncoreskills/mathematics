@@ -1,0 +1,7 @@
+{
+  "label": "Nombres premiers et facteurs",
+  "isPrime": "{n} est-il un nombre premier ?",
+  "isFactor": "{d} est-il un facteur de {n} ?",
+  "yes": "Oui",
+  "no": "Non"
+}

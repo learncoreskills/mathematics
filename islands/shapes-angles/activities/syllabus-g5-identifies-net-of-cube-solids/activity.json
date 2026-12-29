@@ -1,0 +1,15 @@
+{
+  "id": "syllabus-g5-identifies-net-of-cube-solids",
+  "version": "2.0.0",
+  "interfaceVersion": 1,
+  "format": "choice",
+  "grade": "G5",
+  "competencyIds": [
+    "math.geometry.identifies-net-of-cube-solids"
+  ],
+  "tiers": [
+    1,
+    2
+  ],
+  "icon": "🧊"
+}

@@ -1,0 +1,23 @@
+{
+  "label": "Depot Train Builder",
+  "ui.title.alg.depot": "Depot Train Builder",
+  "q.depotTrain": "Find the part that repeats. Tap the car where it first ends. Then fill the empty spots. Joined cars stay together.",
+  "dp.track": "The train",
+  "dp.engine": "Engine",
+  "dp.car": "Train car",
+  "dp.spot": "Empty spot",
+  "dp.depot": "Depot",
+  "dp.left": "Left:",
+  "hint.1": "Say the cars out loud, starting at the engine. Listen for where it starts again.",
+  "hint.2": "Tap the car where the repeating part first ends. Say that part again and again along the track.",
+  "hint.3": "Point at one empty spot at a time and say which car goes there. Then find depot cars that match.",
+  "reason.restart": "Look at where the train stops. Carry on from that last car, even in the middle of a part.",
+  "reason.backwards": "Read from the engine to the end. Keep the cars in that order.",
+  "reason.doubles": "Some colours come two or more times in a row. Count each car.",
+  "reason.last-car": "The pattern goes through all of its cars again. Say the whole part out loud.",
+  "reason.one-car": "One car is out of turn. Say the cars from the engine and point to each one.",
+  "reason.part-short": "The part holds every car before it all starts again. Look for where it begins again.",
+  "reason.part-double": "That is the repeating part more than once. Tap where it first ends.",
+  "reason.part-long": "Find where the first cars come back. The part ends just before them.",
+  "description": "Add wagons to carry on a repeating pattern."
+}

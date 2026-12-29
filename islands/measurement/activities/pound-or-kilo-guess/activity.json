@@ -1,0 +1,15 @@
+{
+  "id": "pound-or-kilo-guess",
+  "version": "2.0.0",
+  "interfaceVersion": 1,
+  "format": "choice",
+  "grade": "G5",
+  "competencyIds": [
+    "math.measurement.knows-imperial-metric-rough-equivalence"
+  ],
+  "tiers": [
+    1,
+    2
+  ],
+  "icon": "🔮"
+}

@@ -1,0 +1,15 @@
+{
+  "id": "shopping-list-total",
+  "version": "2.0.0",
+  "interfaceVersion": 1,
+  "format": "choice",
+  "grade": "G2",
+  "competencyIds": [
+    "math.addition.adds-up-to-four-two-digit-numbers"
+  ],
+  "tiers": [
+    1,
+    2
+  ],
+  "icon": "🛒"
+}

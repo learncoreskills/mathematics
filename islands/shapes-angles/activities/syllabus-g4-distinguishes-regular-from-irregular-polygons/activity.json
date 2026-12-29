@@ -1,0 +1,15 @@
+{
+  "id": "syllabus-g4-distinguishes-regular-from-irregular-polygons",
+  "version": "2.0.0",
+  "interfaceVersion": 1,
+  "format": "choice",
+  "grade": "G4",
+  "competencyIds": [
+    "math.geometry.distinguishes-regular-from-irregular-polygons"
+  ],
+  "tiers": [
+    1,
+    2
+  ],
+  "icon": "⬡"
+}

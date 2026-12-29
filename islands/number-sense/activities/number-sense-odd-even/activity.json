@@ -1,0 +1,17 @@
+{
+  "id": "number-sense-odd-even",
+  "version": "1.0.0",
+  "interfaceVersion": 1,
+  "format": "choice",
+  "competencyIds": [
+    "math.number-sense.odd-even"
+  ],
+  "tiers": [
+    1,
+    2,
+    3,
+    4,
+    5
+  ],
+  "icon": "🔀"
+}

@@ -1,0 +1,4 @@
+{
+  "label": "Les nombres premiers entre eux",
+  "description": "Associe chaque nombre au partenaire avec qui il n'a aucun facteur commun autre que 1."
+}

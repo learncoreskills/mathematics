@@ -1,0 +1,15 @@
+{
+  "id": "can-i-buy-it",
+  "version": "2.0.0",
+  "interfaceVersion": 1,
+  "format": "choice",
+  "grade": "G3",
+  "competencyIds": [
+    "math.money.estimates-total-cost-and-checks-change"
+  ],
+  "tiers": [
+    1,
+    2
+  ],
+  "icon": "👛"
+}

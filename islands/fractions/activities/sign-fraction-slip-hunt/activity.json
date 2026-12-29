@@ -1,0 +1,16 @@
+{
+  "id": "sign-fraction-slip-hunt",
+  "version": "2.0.0",
+  "interfaceVersion": 1,
+  "format": "choice",
+  "grade": "G6",
+  "competencyIds": [
+    "math.fractions.multiplies-fraction-by-whole-or-fraction"
+  ],
+  "tiers": [
+    1,
+    2,
+    3
+  ],
+  "icon": "🐞"
+}

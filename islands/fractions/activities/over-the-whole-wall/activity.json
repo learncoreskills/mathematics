@@ -1,0 +1,16 @@
+{
+  "id": "over-the-whole-wall",
+  "version": "3.0.0",
+  "interfaceVersion": 1,
+  "format": "choice",
+  "grade": "G3",
+  "competencyIds": [
+    "math.fractions.adds-subtracts-related-denominator-fractions"
+  ],
+  "tiers": [
+    1,
+    2,
+    3
+  ],
+  "icon": "🍰"
+}

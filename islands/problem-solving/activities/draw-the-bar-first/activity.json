@@ -1,0 +1,15 @@
+{
+  "id": "draw-the-bar-first",
+  "version": "2.0.0",
+  "interfaceVersion": 1,
+  "format": "choice",
+  "grade": "G5",
+  "competencyIds": [
+    "math.mathematical-reasoning.uses-bar-models-for-fractions-ratios-percentages"
+  ],
+  "tiers": [
+    1,
+    2
+  ],
+  "icon": "📊"
+}

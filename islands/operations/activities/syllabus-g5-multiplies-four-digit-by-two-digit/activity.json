@@ -1,0 +1,15 @@
+{
+  "id": "syllabus-g5-multiplies-four-digit-by-two-digit",
+  "version": "2.0.0",
+  "interfaceVersion": 1,
+  "format": "choice",
+  "grade": "G4",
+  "competencyIds": [
+    "math.multiplication.multiplies-four-digit-by-two-digit"
+  ],
+  "tiers": [
+    1,
+    2
+  ],
+  "icon": "✖️"
+}

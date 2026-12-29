@@ -1,0 +1,4 @@
+{
+  "label": "Vrai ou contre-exemple",
+  "description": "Décide si chaque affirmation est toujours vraie et, sinon, dépose un nombre qui la contredit."
+}

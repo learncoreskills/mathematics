@@ -1,0 +1,16 @@
+{
+  "id": "fold-and-compare",
+  "version": "3.0.0",
+  "interfaceVersion": 1,
+  "format": "choice",
+  "grade": "G1",
+  "competencyIds": [
+    "math.fractions.splits-shapes-into-equal-shares"
+  ],
+  "tiers": [
+    1,
+    2,
+    3
+  ],
+  "icon": "🗂️"
+}

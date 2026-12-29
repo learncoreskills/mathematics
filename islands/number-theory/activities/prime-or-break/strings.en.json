@@ -1,0 +1,4 @@
+{
+  "label": "Prime or Break",
+  "description": "Decide for each branch of a factor tree: it is prime so stop, or it splits again."
+}

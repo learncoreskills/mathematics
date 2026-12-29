@@ -1,0 +1,16 @@
+{
+  "id": "block-graph-stack",
+  "version": "3.0.0",
+  "interfaceVersion": 1,
+  "format": "choice",
+  "grade": "G1",
+  "competencyIds": [
+    "math.mathematical-reasoning.sorts-objects-by-criterion"
+  ],
+  "tiers": [
+    1,
+    2,
+    3
+  ],
+  "icon": "🧱"
+}

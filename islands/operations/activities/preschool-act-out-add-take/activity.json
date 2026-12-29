@@ -1,0 +1,16 @@
+{
+  "id": "preschool-act-out-add-take",
+  "version": "3.0.0",
+  "interfaceVersion": 1,
+  "format": "choice",
+  "grade": "K",
+  "competencyIds": [
+    "math.addition.preschool-act-out-add-take"
+  ],
+  "tiers": [
+    1,
+    2,
+    3
+  ],
+  "icon": "🦆"
+}

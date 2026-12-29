@@ -1,0 +1,23 @@
+{
+  "label": "Week Song",
+  "ui.title.tim.weeksong": "Catch the Week Song",
+  "q.wsStart": "Sing the week! The song starts on {day}. Catch the next day.",
+  "q.wsRound": "The song starts on {day}. Sing all the way round the week.",
+  "q.wsHidden": "Start after {day}. Caught days hide. Keep your place!",
+  "ws.w.how": "Tap the day that comes next. Tap 🔊 to hear it.",
+  "ws.w.first": "First day:",
+  "ws.w.line": "Your song",
+  "ws.w.gap": "Empty note",
+  "ws.w.hidden": "Hidden day",
+  "ws.w.sky": "Falling days",
+  "ws.w.hear": "Hear",
+  "ws.w.caught": "Caught",
+  "ws.w.lang": "en-CA",
+  "reason.again": "That day was sung just now. Sing the day that comes after it.",
+  "reason.back": "That day came earlier in the song. Keep going forward.",
+  "reason.skip": "A day got jumped over. Say the days one by one.",
+  "hint.1": "Sing the week from the first day.",
+  "hint.2": "Say the last day you caught. Which day comes right after it?",
+  "hint.3": "Sing along: Monday, Tuesday, Wednesday, Thursday, Friday, Saturday, Sunday, then Monday again.",
+  "description": "Sing the week and put the day cards in order."
+}

@@ -1,0 +1,15 @@
+{
+  "id": "four-quadrant-battleship",
+  "version": "2.0.0",
+  "interfaceVersion": 1,
+  "format": "choice",
+  "grade": "G5",
+  "competencyIds": [
+    "math.geometry.plots-coordinates-all-four-quadrants"
+  ],
+  "tiers": [
+    1,
+    2
+  ],
+  "icon": "🚢"
+}

@@ -1,0 +1,16 @@
+{
+  "id": "g2-count-halves-quarters",
+  "version": "4.0.0",
+  "interfaceVersion": 1,
+  "format": "choice",
+  "grade": "G1",
+  "competencyIds": [
+    "math.fractions.counts-in-halves-and-quarters"
+  ],
+  "tiers": [
+    1,
+    2,
+    3
+  ],
+  "icon": "📏"
+}

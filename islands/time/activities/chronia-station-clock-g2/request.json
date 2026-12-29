@@ -1,0 +1,9 @@
+{
+  "id": "chronia-station-clock-g2",
+  "world": "chronia",
+  "subject": "mathematics",
+  "competencyIds": ["math.time.five-minutes-quarter-hour"],
+  "level": "G2",
+  "description": "The child is the station master of Chronia Central. Each train leaves when the big station clock shows its time; she sets the departure board to match, then sends the train off.",
+  "languages": ["en", "fr"]
+}

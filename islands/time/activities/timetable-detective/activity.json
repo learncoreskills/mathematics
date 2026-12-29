@@ -1,0 +1,15 @@
+{
+  "id": "timetable-detective",
+  "version": "2.0.0",
+  "interfaceVersion": 1,
+  "format": "choice",
+  "grade": "G5",
+  "competencyIds": [
+    "math.time.converts-seconds-minutes-hours-days-years"
+  ],
+  "tiers": [
+    1,
+    2
+  ],
+  "icon": "🚆"
+}

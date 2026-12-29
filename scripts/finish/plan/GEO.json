@@ -1,0 +1,792 @@
+{
+ "preschool-name-shapes": {
+  "title": "Feed the Shape Gobbler",
+  "play": "A hungry Gobbler asks for a circle, triangle or square by name, and the child drags the right shape from a small pile into its mouth.",
+  "key": "pick the named shape from a pile"
+ },
+ "shape-bingo": {
+  "title": "Shape Bingo Bash",
+  "play": "The caller shows a shape and the child stamps every cell on their bingo card that holds that shape, big or small, until a line is complete.",
+  "key": "stamp all grid cells showing called shape"
+ },
+ "shape-sorter-box": {
+  "title": "Shape Sorter Box",
+  "play": "The child drags each chunky shape to the lid of a toy box and drops it through the hole with the same outline.",
+  "key": "drop shape into hole with same outline"
+ },
+ "preschool-is-it-a-rectangle": {
+  "title": "Rectangle Gate",
+  "play": "Shapes march towards a gate, and the child swipes tilted, long or thin rectangles and hexagons through while sending every other shape back.",
+  "key": "swipe through only tilted target shapes"
+ },
+ "preschool-match-shapes": {
+  "title": "Same Shape Strings",
+  "play": "Two columns of shapes in different sizes and colours sit side by side, and the child draws a string between each pair that is the same shape.",
+  "key": "draw lines linking same shapes across columns"
+ },
+ "shape-pairs-trail": {
+  "title": "Stepping Stone Trail",
+  "play": "A sign shows a shape and the child hops their traveller across a river, stepping only on stones that show the same shape in other sizes and colours.",
+  "key": "hop a path through matching shapes"
+ },
+ "shape-shadow-match": {
+  "title": "Odd Shadow Out",
+  "play": "Three shadows appear on a cave wall, two cast by the same kind of shape and one different, and the child taps the odd one so its colour shows.",
+  "key": "spot the different shape among three"
+ },
+ "preschool-count-the-sides": {
+  "title": "Trace the Sides",
+  "play": "The child runs a finger along each side of a big shape, each side lights up and ticks a counter, and then they choose the number for the total.",
+  "key": "trace each side, then pick total"
+ },
+ "side-tapper": {
+  "title": "Pen Sticks",
+  "play": "A sign shows a number such as 4, and the child lays that many straight fence sticks around a gap to close a pen shape.",
+  "key": "build closed shape with given side count"
+ },
+ "corner-pop": {
+  "title": "Corner Pop",
+  "play": "Balloons float over a shape and the child pops only the ones sitting on its corners, then sees how many popped.",
+  "key": "tap only the corners of a shape"
+ },
+ "corners-and-curves": {
+  "title": "Pointy or Round Hoops",
+  "play": "The child drags shapes into one of two hoops, one for shapes that have corners and one for shapes with none.",
+  "key": "sort shapes into has corners or none"
+ },
+ "preschool-sides-or-corners": {
+  "title": "Ladybird Stop",
+  "play": "A ladybird crawls around a shape and stops at spots, and the child presses the Side button or the Corner button for each stop.",
+  "key": "label highlighted part as side or corner"
+ },
+ "preschool-name-the-thing": {
+  "title": "Name Tag Parade",
+  "play": "Four solids stand on a stage and the child drags a word tag (cube, sphere, cylinder or cone) onto each one.",
+  "key": "drag name tags onto solid shapes"
+ },
+ "preschool-solid-match": {
+  "title": "Solid Flip Pairs",
+  "play": "The child flips face-down cards two at a time to find the pairs that show the same solid in different colours.",
+  "key": "flip cards to find matching solid pairs"
+ },
+ "solid-bingo": {
+  "title": "Solid Fishing Pond",
+  "play": "Solids float past on a pond and the child casts a hook to catch the one whose name the fisher calls out.",
+  "key": "catch named solid as it floats past"
+ },
+ "preschool-solid-or-flat": {
+  "title": "Letterbox or Toy Chest",
+  "play": "Items appear one at a time and the child pushes flat ones into the thin letterbox slot and carries solid ones to the toy chest.",
+  "key": "send items to flat or solid place"
+ },
+ "shadow-guess": {
+  "title": "Lamp Turner",
+  "play": "The child turns an object under a lamp and watches its shadow change, then says whether it is flat or solid.",
+  "key": "rotate object, judge flat or solid from shadow"
+ },
+ "preschool-roll-or-stack": {
+  "title": "Ramp Predictor",
+  "play": "A solid sits at the top of a ramp, the child guesses Roll or Stay, then lets go and watches to see if they were right.",
+  "key": "predict roll or stay, then test"
+ },
+ "solids-roll-bins": {
+  "title": "Tilt the Tray",
+  "play": "Solids sit on a tray and the child tilts it so that only the rollers drop into the basket while the others stay put.",
+  "key": "tilt tray to gather only rolling solids"
+ },
+ "stack-the-tower": {
+  "title": "Tallest Tower",
+  "play": "The child picks solids from a shelf and drops them one on another, finding that some wobble and fall, to build a tower that stays up.",
+  "key": "build tower choosing solids that stay stacked"
+ },
+ "preschool-bigger-shape": {
+  "title": "Fill the Outline",
+  "play": "A big picture outline is empty and the child drags three to five shape pieces into it until every gap is filled.",
+  "key": "fill an outline with shape pieces"
+ },
+ "tangram-two": {
+  "title": "Pick Two Pieces",
+  "play": "A target shape glows and the child picks the two pieces from a tray that snap together to make it.",
+  "key": "choose pieces that join into target"
+ },
+ "two-make-one": {
+  "title": "Slide Together",
+  "play": "The child slides two shapes together until their edges touch, then names the new shape they have made.",
+  "key": "join two pieces, name the new shape"
+ },
+ "preschool-shape-hunt": {
+  "title": "Shape Hunt in Town",
+  "play": "A busy Geomeria street scene and a shape card are shown, and the child taps every object in the scene that has that shape.",
+  "key": "tap scene objects with target shape"
+ },
+ "preschool-shapes-around": {
+  "title": "Trace and Name",
+  "play": "An everyday object appears, the child traces its outline with a finger until it turns into a shape, then picks that shape's name for their album.",
+  "key": "trace object outline and name shape"
+ },
+ "shape-name-hunt": {
+  "title": "Spell the Shape",
+  "play": "A shape appears and the child taps letter tiles in order to spell its name, such as hexagon or pentagon.",
+  "key": "spell the name of a shown shape"
+ },
+ "syllabus-g1-names-2d-3d-shapes": {
+  "title": "Flat or Solid, Then Name",
+  "play": "Mixed flat shapes and solids roll in, and for each the child first taps Flat or Solid and then chooses its name from that group.",
+  "key": "decide flat or solid, then name it"
+ },
+ "syllabus-g1-shape-orientation-invariance": {
+  "title": "Turn and Stretch to Fit",
+  "play": "The child drags handles to turn and resize a shape until it fits exactly into a frame that is tilted and a different size.",
+  "key": "rotate and resize shape to fit frame"
+ },
+ "tilted-shape-sort": {
+  "title": "Tilted Hoop Sort",
+  "play": "Tilted, stretched and tiny shapes are dragged into labelled hoops such as Triangles and Rectangles.",
+  "key": "sort turned and resized shapes by kind"
+ },
+ "sides-and-corners-count": {
+  "title": "Bead the Shape",
+  "play": "The child places a bead on every side and a different bead on every corner of a shape, then compares the two totals.",
+  "key": "mark sides and corners, compare totals"
+ },
+ "what-makes-a-triangle": {
+  "title": "Triangle Repair Shop",
+  "play": "A broken triangle has a gap, a curved side or four sides, and the child fixes it with the repair tools until it is a real triangle.",
+  "key": "repair broken shape into a triangle"
+ },
+ "mystery-solid-bag": {
+  "title": "Feel the Mystery Bag",
+  "play": "The child drags a hand around inside a bag, touch clues such as flat face, point and curve appear, and they then name the hidden solid.",
+  "key": "use touch clues to name hidden solid"
+ },
+ "shape-scavenger-hunt": {
+  "title": "Geomeria Shower",
+  "play": "Everyday objects fall from the sky and the child slides a basket to catch only those that match the solid on the sign.",
+  "key": "catch falling objects matching target solid"
+ },
+ "syllabus-g1-matches-3d-shapes-to-objects": {
+  "title": "Wrong Label Fixer",
+  "play": "Objects in a shop have solid-name labels and some are wrong, so the child finds the mistakes and swaps in the right label.",
+  "key": "find wrongly labelled objects and fix"
+ },
+ "block-tower-model": {
+  "title": "Copy the Block Tower",
+  "play": "A picture of a tower made of cubes and cuboids is shown and the child stacks blocks to build the same tower.",
+  "key": "stack blocks to copy a model"
+ },
+ "syllabus-g1-builds-composite-shapes": {
+  "title": "Invent a Creature",
+  "play": "The child freely arranges shapes to make a creature or building of their own, then lists how many of each shape they used.",
+  "key": "invent a picture, then list its pieces"
+ },
+ "tangram-house": {
+  "title": "House Splitter",
+  "play": "A house picture is shown and the child draws cut lines to split it into its basic shapes, then names the pieces.",
+  "key": "split a figure into its basic shapes"
+ },
+ "syllabus-g1-copies-a-figure-on-a-grid": {
+  "title": "Colour the Squares",
+  "play": "A figure made of coloured squares is shown and the child colours the same squares on an empty grid to copy it.",
+  "key": "colour grid squares to copy a figure"
+ },
+ "curved-or-straight-sort": {
+  "title": "Straight or Curved Roads",
+  "play": "Pieces of road and rope are dragged into a Straight basket or a Curved basket.",
+  "key": "sort lines into straight and curved"
+ },
+ "syllabus-g1-straight-and-curved-lines": {
+  "title": "Build the Path",
+  "play": "A request says how many straight and curved pieces to use, and the child lays them end to end to connect two towns.",
+  "key": "assemble path from straight and curved pieces"
+ },
+ "connect-the-dots-ruler": {
+  "title": "Ruler Bridge",
+  "play": "The child slides a ruler so it touches two dots and then draws along its edge to build a straight bridge.",
+  "key": "line up ruler between two dots, draw"
+ },
+ "ruler-line-draw": {
+  "title": "Pull the String Tight",
+  "play": "A loose string hangs between two pegs and the child drags the middle until it is pulled tight and straight.",
+  "key": "stretch taut string between two points"
+ },
+ "polygon-name-match": {
+  "title": "Polygon Name Strings",
+  "play": "Polygons on one side and name cards on the other are linked by strings, using the number of sides to decide each pair.",
+  "key": "link polygons to names by side count"
+ },
+ "syllabus-g2-describes-polygons-by-sides-and-vertices": {
+  "title": "Peg Board Polygons",
+  "play": "A polygon name is given and the child places the right number of pegs on a board and stretches a band around them to build it.",
+  "key": "build polygon from name using pegs"
+ },
+ "vertex-tap-count": {
+  "title": "Vertex Crowd Tap",
+  "play": "A crowd of polygons appears and the child taps only those whose number of vertices matches the target number.",
+  "key": "tap all polygons with given vertex count"
+ },
+ "mystery-shape-clues": {
+  "title": "Mystery Shape Clues",
+  "play": "Clue cards about sides and corners flip over one at a time while candidate shapes fade away, until the child names the mystery shape.",
+  "key": "deduce shape from property clues"
+ },
+ "shape-twins": {
+  "title": "Twin Spotter",
+  "play": "Two shapes such as a square and a rectangle sit side by side and the child taps the properties from a list that both share.",
+  "key": "pick properties two shapes share"
+ },
+ "syllabus-g2-counts-shape-properties": {
+  "title": "Rule Hoops Sort",
+  "play": "The child drags flat shapes into overlapping hoops such as Square Corner and Five Sides, then sorts solids by flat faces, curved surface and rolling.",
+  "key": "sort shapes into hoops by property rules"
+ },
+ "faces-of-the-solid": {
+  "title": "Cube Painter",
+  "play": "Spin a big cube with a finger or arrow keys and tap each flat face once to paint it, then count the painted faces and pick the name of the shape each face makes.",
+  "key": "paint every cube face, count, name face shape"
+ },
+ "solid-sticker-count": {
+  "title": "Corner and Edge Stickers",
+  "play": "Stick blue strips on every edge and red dots on every corner of a see-through cube, then read the two counters and tell which total is bigger.",
+  "key": "mark all edges and vertices on wireframe, count"
+ },
+ "syllabus-g2-counts-faces-edges-vertices-of-3d-shapes": {
+  "title": "Cube Fact Machine",
+  "play": "Set three dials for how many faces, edges and corners you think a cube has, then press Go and watch the machine light up each part to see which dials were right.",
+  "key": "predict cube's three counts, then check"
+ },
+ "odd-one-out-shape": {
+  "title": "Odd One Out",
+  "play": "Five shapes sit on a shelf and four of them share a secret feature, so tap the one that breaks the pattern and see its feature get counted.",
+  "key": "find shape breaking a shared property"
+ },
+ "sort-shapes-by-properties": {
+  "title": "Name the Rule",
+  "play": "Two baskets of shapes are already sorted, so read what is inside each and drag the rule label that explains the sorting onto each basket.",
+  "key": "infer sorting rule from two groups"
+ },
+ "draw-on-dot-grid": {
+  "title": "Five-Side Fence",
+  "play": "Drag a ruler between dots on a dot grid to draw straight fence pieces until you have closed a pen with exactly five sides.",
+  "key": "draw closed shape with five sides"
+ },
+ "shape-recipe-draw": {
+  "title": "Shape Recipe",
+  "play": "Read a recipe card with two ingredients, like five sides and one square corner, and draw a shape on the grid that uses both.",
+  "key": "draw shape meeting two listed features"
+ },
+ "syllabus-g2-draws-shapes-with-given-attributes": {
+  "title": "Fix the Shape",
+  "play": "A six-sided shape is drawn on the grid, so drag its corner dots, merging two together, until it has exactly five sides, and watch the side counter.",
+  "key": "edit drawn shape to have given sides"
+ },
+ "fold-and-mirror-butterfly": {
+  "title": "Mirror Butterfly",
+  "play": "Slide a vertical fold line across a butterfly and let the wings flap over to see if both halves match, stopping where they fit exactly.",
+  "key": "slide fold line until halves match"
+ },
+ "syllabus-g2-recognises-line-of-symmetry": {
+  "title": "Mirror Painter",
+  "play": "Half a picture is painted beside a dotted fold line, so colour the squares on the other side until the picture matches its mirror.",
+  "key": "complete mirror half across fold line"
+ },
+ "symmetric-or-not": {
+  "title": "Fold Flap Test",
+  "play": "Each card shows a shape with a dotted line, so you stamp Mirror or Not Mirror and then flip the flap to see if your stamp was right.",
+  "key": "judge whether fold line matches halves"
+ },
+ "corner-checker": {
+  "title": "Set Square Tester",
+  "play": "Drag a paper set square into each corner of drawn shapes and tap every corner where it fits snugly.",
+  "key": "test corners with set square, mark fits"
+ },
+ "right-angle-room-hunt": {
+  "title": "Open the Hinge",
+  "play": "Swing a door, a book or a laptop lid open by dragging it until it makes a perfect square corner with its frame and the corner clicks.",
+  "key": "swing arm until corner is square"
+ },
+ "syllabus-g2-recognises-right-angles": {
+  "title": "Fold Your Own Corner",
+  "play": "Fold a sheet of paper twice to make your own corner tester, then slide it into the corners of a few objects to find which ones fit.",
+  "key": "fold paper into corner tester, test objects"
+ },
+ "draw-segment-ruler": {
+  "title": "Draw a Seven",
+  "play": "Put a pencil on a start dot, line a ruler up with it, and drag along the ruler to stop exactly at the 7 cm mark.",
+  "key": "draw segment of given centimetre length"
+ },
+ "measure-the-segment-trail": {
+  "title": "Stepping Stone Lengths",
+  "play": "Slide a ruler so its zero sits at the start of each path piece and enter the length it reaches to unlock the next stone.",
+  "key": "measure segment length with a ruler"
+ },
+ "syllabus-g2-line-segments-and-points-on-a-straight-line": {
+  "title": "Longer Path Duel",
+  "play": "Two paths are shown, so tap the one you think is longer, then lay the ruler along both to check your guess.",
+  "key": "estimate longer segment, then measure both"
+ },
+ "connect-the-straight-dots": {
+  "title": "Nudge the Middle Star",
+  "play": "Stars A and C are fixed and star B is off to the side, so drag B until the ruler covers all three in one straight line.",
+  "key": "move middle point onto line of other two"
+ },
+ "rows-times-columns-link": {
+  "title": "Peek Behind the Curtain",
+  "play": "A curtain hides most of a rectangle of squares and shows only the first row and first column, so work out how many squares there are in all and lift the curtain to check.",
+  "key": "find total squares from one row and column"
+ },
+ "syllabus-g2-splits-rectangle-into-rows-and-columns": {
+  "title": "Cut the Chocolate",
+  "play": "Draw straight cut lines across a plain rectangle until it breaks into exactly three rows and four columns of equal squares.",
+  "key": "draw dividing lines for given rows and columns"
+ },
+ "tile-the-rectangle": {
+  "title": "Lay the Strips",
+  "play": "Drag strips of four tiles onto an empty floor one row at a time until the floor is covered, then count how many strips and tiles you used.",
+  "key": "lay row strips to cover rectangle"
+ },
+ "rectangle-club": {
+  "title": "Rectangle Club Door",
+  "play": "Shapes queue at a club door that only admits shapes with four right angles and equal opposite sides, so you wave each shape in or send it away.",
+  "key": "admit shapes meeting rectangle rules"
+ },
+ "square-is-a-rectangle": {
+  "title": "Many Names",
+  "play": "A shape sits in a spotlight surrounded by name tags, and you flick over every tag that truthfully names it, including the less obvious ones.",
+  "key": "choose every true name for shape"
+ },
+ "kite-and-trapezoid-spot": {
+  "title": "Stick Builder",
+  "play": "Pick four sticks of different lengths from a pile and hinge them together to build a kite or a trapezoid, as asked on the order card.",
+  "key": "choose stick lengths to build named quadrilateral"
+ },
+ "lean-the-rectangle": {
+  "title": "Lean the Frame",
+  "play": "Drag the top edge of a rectangle frame sideways so it leans, then tap each name that still fits the leaning shape, such as parallelogram or rhombus.",
+  "key": "slide top edge, name resulting shape"
+ },
+ "quad-sorting-hoops": {
+  "title": "Mystery Hoop Zone",
+  "play": "Three overlapping hoops have one glowing region left empty, so choose from a tray the shape that belongs exactly in that region.",
+  "key": "pick shape fitting a given overlap region"
+ },
+ "syllabus-g3-classifies-quadrilaterals": {
+  "title": "Shape Maker Switches",
+  "play": "Flip switches for equal sides, right angles and parallel pairs on a machine that morphs a shape, and set them so it produces the target quadrilateral.",
+  "key": "set property switches to make target shape"
+ },
+ "name-the-piece": {
+  "title": "Quarter Cutter",
+  "play": "Draw two cut lines through a square so it falls into four pieces of equal area, then tap a piece and pick the fraction that names it.",
+  "key": "cut square into four equal parts, name one"
+ },
+ "fair-share-cutter": {
+  "title": "Zigzag Halves",
+  "play": "Draw a bendy cut across a square cake and watch a balance scale to see whether the two sides weigh the same.",
+  "key": "draw bendy cut giving equal halves"
+ },
+ "same-area-different-look": {
+  "title": "Another Half",
+  "play": "One half of a coloured grid is shown, so colour a different-looking set of squares that is still exactly half of the board.",
+  "key": "invent another half with same area"
+ },
+ "syllabus-g3-identifies-right-angles": {
+  "title": "Clock Hand Corner",
+  "play": "Drag the minute hand of a clock until it makes a quarter turn from the hour hand, then read the time it shows.",
+  "key": "set clock hands a quarter turn apart"
+ },
+ "angle-compare-sort": {
+  "title": "Open Wider Lineup",
+  "play": "Three hinged gates stand open at different widths, so lay a corner checker beside each and drag them into a row from smallest to widest.",
+  "key": "order three angles using right angle checker"
+ },
+ "syllabus-g4-names-acute-right-obtuse-straight-reflex-angles": {
+  "title": "Swing the Arm",
+  "play": "Read an angle name such as obtuse or reflex, then swing a robot arm around its joint to make an angle of that kind.",
+  "key": "swing arm to make named angle type"
+ },
+ "syllabus-g3-identifies-parallel-perpendicular-lines": {
+  "title": "Floor Plan Stickers",
+  "play": "Pairs of walls on a floor plan blink one by one, and you stick a Parallel or Perpendicular label on each pair.",
+  "key": "label highlighted line pairs on plan"
+ },
+ "syllabus-g4-identifies-points-lines-segments-rays-parallel-perpendicular": {
+  "title": "Draw the Name",
+  "play": "A name card says something like ray CD or segment AB, so drag between the lettered points to draw exactly that, with arrows or end dots in the right places.",
+  "key": "draw figure from its written name"
+ },
+ "horizon-and-plumb": {
+  "title": "Level and Plumb",
+  "play": "Tilt a shelf until the spirit-level bubble sits in the middle, and hang a picture on a weighted string until it is upright, naming each as horizontal or vertical.",
+  "key": "tilt object until level or upright, name"
+ },
+ "line-drawing-challenge": {
+  "title": "Road Planner",
+  "play": "A town grid has one road marked, so draw new roads across the grid that run parallel to it and pass through the marked houses.",
+  "key": "draw lines parallel to given line on grid"
+ },
+ "straws-and-clay-build": {
+  "title": "Straws and Clay",
+  "play": "Press clay balls onto straw ends and join them to build a cube or a pyramid as asked, then count the straws used.",
+  "key": "build solid from straws and clay, count edges"
+ },
+ "syllabus-g4-describes-prisms-and-pyramids-by-faces-edges-vertices": {
+  "title": "Solid Detective",
+  "play": "A clue card gives counts of faces, edges and vertices, and you pick which of several spinning solids matches all three numbers.",
+  "key": "identify solid from its three counts"
+ },
+ "build-and-view": {
+  "title": "Build from Views",
+  "play": "Three picture cards show the top, front and side of a stack, so place cubes on a building mat until all three views match.",
+  "key": "build block stack matching three views"
+ },
+ "syllabus-g3-recognizes-3d-shapes-from-views": {
+  "title": "Camera Tour",
+  "play": "Slide a camera around a solid on a ring and stop where the camera's picture matches the given top, front or side view.",
+  "key": "move camera to match view picture"
+ },
+ "line-family-sort": {
+  "title": "Line Family Photos",
+  "play": "Drag each drawn figure into the Segment, Ray or Line frame depending on how its ends are marked, then pick its name tag, like AB.",
+  "key": "sort figures into segment, ray, line"
+ },
+ "draw-parallel-perpendicular-tool": {
+  "title": "Slide the Set Square",
+  "play": "Rest a set square on a ruler and slide it along to a marked point, then draw a line there that is parallel or perpendicular as the task says.",
+  "key": "slide set square to draw parallel line"
+ },
+ "parallel-perpendicular-hunt": {
+  "title": "Letter Line Tracer",
+  "play": "Big letters like E, H and N appear, and you trace pairs of their strokes in one colour for parallel and another for perpendicular.",
+  "key": "colour-trace parallel and perpendicular stroke pairs"
+ },
+ "angle-type-sort": {
+  "title": "Degree Cards",
+  "play": "Cards with degrees such as 45° and 250° slide in, and you drop each into the bin for acute, right, obtuse, straight or reflex.",
+  "key": "sort degree measures into angle types"
+ },
+ "angle-builder": {
+  "title": "Angle Builder",
+  "play": "Place a protractor on a base line, then drag the second arm to the correct reading on the right scale to draw the angle asked for.",
+  "key": "draw angle of given degrees with protractor"
+ },
+ "syllabus-g4-measures-draws-angle-with-protractor": {
+  "title": "Protractor Parking",
+  "play": "Drag and turn a see-through protractor until its centre sits on the corner and its zero line lies along one arm, then read off the angle.",
+  "key": "align protractor on tilted angle, read degrees"
+ },
+ "pizza-slice-angles": {
+  "title": "Last Slice Wanted",
+  "play": "A round pizza has some slices cut with their angles shown, and the child drops the one wedge card that exactly fills the gap.",
+  "key": "pick wedge card filling gap around point"
+ },
+ "straight-line-missing-angle": {
+  "title": "Swing the Signpost",
+  "play": "A signpost arm stands on a straight road with one angle shown, and the child swings the arm until the other angle on the live readout makes a straight line.",
+  "key": "swing ray to set missing straight-line angle"
+ },
+ "syllabus-g4-angles-on-line-and-around-point": {
+  "title": "Line or Circle?",
+  "play": "Each picture has one unknown angle, so the child first picks the 180° or the 360° rule card and then types the missing angle.",
+  "key": "choose 180 or 360 rule, type missing angle"
+ },
+ "syllabus-g4-classifies-triangles-by-sides-and-angles": {
+  "title": "Gallery Slip-ups",
+  "play": "Triangles hang in a gallery with name plaques and side lengths, and the child taps every plaque that names its triangle wrongly and corrects it.",
+  "key": "find wrongly named triangle from side lengths"
+ },
+ "triangle-sides-sort": {
+  "title": "Side Sorting Slides",
+  "play": "Triangle cards with marked side lengths come down a track, and the child sends each into the equilateral, isosceles or scalene chute.",
+  "key": "sort triangles by side lengths"
+ },
+ "syllabus-g3-classifies-triangles": {
+  "title": "Roaming Apex",
+  "play": "Drag the top corner of a triangle along a rail, watch its angles change, and paint the rail zones where the triangle is acute, right or obtuse.",
+  "key": "drag apex, mark zones for each angle type"
+ },
+ "triangle-angle-sort": {
+  "title": "Guess the Triangle",
+  "play": "The child looks at a drawn triangle and guesses acute, right or obtuse, then flips it over to reveal the angles and see if the guess was right.",
+  "key": "predict triangle type by eye, then check"
+ },
+ "regular-or-not-checker": {
+  "title": "Equal-Check Stamps",
+  "play": "Use stamps to compare pairs of sides and pairs of angles on a polygon, then stamp the whole shape regular or irregular.",
+  "key": "test sides and angles equal, give verdict"
+ },
+ "syllabus-g4-distinguishes-regular-from-irregular-polygons": {
+  "title": "Why Not Regular?",
+  "play": "An irregular polygon appears and the child taps the reason card that explains it: sides not equal, angles not equal, or both.",
+  "key": "pick which equality fails in irregular polygon"
+ },
+ "fold-and-find-mirrors": {
+  "title": "Mirror Line Hunt",
+  "play": "Tap two points on a shape's outline to draw a fold line, and keep only the lines whose halves match until every mirror is found.",
+  "key": "draw every fold line that works"
+ },
+ "syllabus-g4-finds-lines-of-symmetry": {
+  "title": "Mirror Count Shelves",
+  "play": "Shape cards wait on a table and the child shelves each one under 0, 1, 2 or 4 lines of symmetry.",
+  "key": "sort shapes by number of symmetry lines"
+ },
+ "diagonal-mirror-puzzle": {
+  "title": "Corner Reflections",
+  "play": "A diagonal mirror crosses a grid beside half a figure, and the child places a dot at the mirrored spot of each corner, then joins the dots.",
+  "key": "place reflected corners across diagonal mirror"
+ },
+ "symmetric-completion": {
+  "title": "Mirror Mend",
+  "play": "A mirror picture looks finished but a few squares are wrong, so the child taps the mismatched squares and repaints them.",
+  "key": "repair wrong squares to restore symmetry"
+ },
+ "circle-parts-label-match": {
+  "title": "Wheel Label Drop",
+  "play": "Drag the name tags centre, radius and diameter onto the matching parts of a big drawn wheel.",
+  "key": "drag part names onto circle diagram"
+ },
+ "compass-circle": {
+  "title": "Compass Spinner",
+  "play": "Open a compass until the pencil sits at 3 cm on the ruler, then spin it round to draw the circle.",
+  "key": "set compass opening to given radius, draw"
+ },
+ "syllabus-g4-names-parts-of-a-circle": {
+  "title": "String Across the Circle",
+  "play": "A request asks for a radius or a diameter, and the child drags a string between points on a circle to make exactly that part.",
+  "key": "draw requested radius or diameter on circle"
+ },
+ "solid-sorter": {
+  "title": "Same Base, Two Solids",
+  "play": "Pick a base shape so a prism and a pyramid appear on it, set the faces, edges and vertices dials for each, then spin them to check.",
+  "key": "compare prism and pyramid counts on same base"
+ },
+ "shape-family-tree-builder": {
+  "title": "Family Tree Orchard",
+  "play": "Drag shape cards onto the branches of a family tree so each shape hangs under the wider family it belongs to.",
+  "key": "place shapes into family tree branches"
+ },
+ "syllabus-g5-classifies-2d-shapes-in-hierarchy": {
+  "title": "Who Belongs?",
+  "play": "A family name such as parallelogram is shown above a gallery, and the child taps every shape that belongs to that family.",
+  "key": "select every shape belonging to named family"
+ },
+ "diagonal-detective": {
+  "title": "Crossing Sticks",
+  "play": "Slide two diagonal sticks to set their lengths, crossing angle and crossing point, join their ends into a quadrilateral and name it.",
+  "key": "set two diagonals, join ends, name quadrilateral"
+ },
+ "mystery-shape-twenty-questions": {
+  "title": "Ask the Sphinx",
+  "play": "Pick yes-or-no property questions from a menu to narrow down a hidden quadrilateral, then name it using as few questions as possible.",
+  "key": "choose property questions to identify hidden quadrilateral"
+ },
+ "circle-label-and-measure": {
+  "title": "Roll the Wheel",
+  "play": "Roll a wheel through one full turn along a ribbon, then tap the ribbon length as the circumference and label the other parts.",
+  "key": "roll wheel one turn to find circumference"
+ },
+ "circle-in-a-box-measure": {
+  "title": "Snug Circle Box",
+  "play": "Resize a circle until it just touches all four sides of a square box of a given width, then set its radius.",
+  "key": "fit circle in box, find radius"
+ },
+ "radius-diameter-flipper": {
+  "title": "Double or Halve",
+  "play": "Wheel orders arrive as a radius or a diameter, and the child chooses the double or halve machine setting and feeds in the number.",
+  "key": "choose double or halve to convert radius diameter"
+ },
+ "missing-angle-triangle-puzzle": {
+  "title": "Smallest Corner First",
+  "play": "Three triangles each hide one angle, and the child works them out and lines the triangles up from smallest hidden angle to largest.",
+  "key": "order triangles by missing angle size"
+ },
+ "syllabus-g4-triangle-angles-sum-180": {
+  "title": "Tear and Line Up",
+  "play": "Tear the three corners off a paper triangle and line them up along a straight edge to see them make a straight line.",
+  "key": "arrange torn corners to show sum 180"
+ },
+ "quad-angle-tear-and-fit": {
+  "title": "Cut It in Two",
+  "play": "Draw a diagonal cut across a quadrilateral to make two triangles, then use them to find its missing angle.",
+  "key": "split quadrilateral into triangles to find angle"
+ },
+ "syllabus-g5-finds-unknown-angles-angle-sums": {
+  "title": "Angle Scales",
+  "play": "A balance holds a triangle or quadrilateral's known angles on one pan, and the child picks the weight for the hidden angle that makes it level.",
+  "key": "choose weight balancing angle total of shape"
+ },
+ "crossing-lines-angle-pairs": {
+  "title": "Matching Wedges",
+  "play": "Two lines cross to make four coloured wedges, and the child taps the pairs of wedges that face each other and are equal.",
+  "key": "tap equal angle pairs facing each other"
+ },
+ "find-the-crossed-angle": {
+  "title": "Scissor Setter",
+  "play": "Turn one blade of a pair of scissors until the angle opposite the shown one reads the target size.",
+  "key": "rotate line to make opposite angle given size"
+ },
+ "compass-circle-pattern": {
+  "title": "Two Arcs Meet",
+  "play": "With a 7 cm base drawn, set the compasses to 5 cm and 6 cm and swing arcs from each end, then join the crossing point to make the triangle.",
+  "key": "arcs from both ends locate triangle apex"
+ },
+ "protractor-triangle-builder": {
+  "title": "Angle then Side",
+  "play": "Draw the base with a ruler, aim a ray at the shown angle using a protractor, mark the length along it and close the triangle.",
+  "key": "draw sides at set angle with protractor"
+ },
+ "syllabus-g5-draws-shape-accurately-from-specification": {
+  "title": "Drawing Steps Desk",
+  "play": "Shuffled drawing steps for a triangle must be put in order, and the child picks the ruler, protractor or compasses for each step.",
+  "key": "order drawing steps, choose tool for each"
+ },
+ "draw-the-net": {
+  "title": "Fold-Out Builder",
+  "play": "Drag faces onto a grid to build a net for the requested solid, then press fold to see if it closes up.",
+  "key": "arrange faces into net for given solid"
+ },
+ "net-fold-tester": {
+  "title": "Will It Fold?",
+  "play": "A flat net is shown and the child says yes or no to whether it folds into the named solid, then watches the fold to find out.",
+  "key": "predict whether net folds, then test"
+ },
+ "syllabus-g5-identifies-net-of-cube-solids": {
+  "title": "Net Matchmaker",
+  "play": "Net cards slide in and the child drops each one under the cube, cuboid, prism or pyramid it would fold into.",
+  "key": "sort net pictures by solid they fold into"
+ },
+ "build-from-views": {
+  "title": "Draw the Three Views",
+  "play": "A block solid sits on a turntable, and the child colours three grids to draw how it looks from the top, front and side.",
+  "key": "colour grid to draw top, front, side views"
+ },
+ "top-front-side-match": {
+  "title": "Which Solid Fits?",
+  "play": "Three view cards are shown and the child picks which of three turning solids matches all of them.",
+  "key": "pick solid matching three given views"
+ },
+ "angle-chase": {
+  "title": "Domino Angles",
+  "play": "In a diagram of crossing lines, solving one angle lights up the next, and the child chains from the given angle to the target one.",
+  "key": "chain missing angles through connected diagram"
+ },
+ "line-and-point-fill": {
+  "title": "Highlight and Fill",
+  "play": "For each unknown angle the child highlights the angles that together make a line or full turn with it, then types its value.",
+  "key": "highlight angles used, then find missing"
+ },
+ "cross-lines-explorer": {
+  "title": "Spin the Crossroads",
+  "play": "Turn one road through a crossroads, log the four angle readings in a table, and spot what always matches.",
+  "key": "rotate crossing line, discover opposite angle rule"
+ },
+ "opposite-or-not": {
+  "title": "Opposite Detector",
+  "play": "A pair of angles is highlighted in a diagram, and the child flips a lever for vertically opposite or not, then picks the reason card.",
+  "key": "decide if highlighted pair is vertically opposite"
+ },
+ "f-or-z-hunt": {
+  "title": "Trace the Letter",
+  "play": "Trace an F or a Z across two parallel lines and a crossing line, then tap the pair of angles the letter points to and say if they are equal.",
+  "key": "trace F or Z to find equal angles"
+ },
+ "parallel-lines-explorer": {
+  "title": "Fill the Eight",
+  "play": "With one angle given on a crossing line over parallel lines, the child drags the two possible values into all eight angle spots.",
+  "key": "place two angle values into eight positions"
+ },
+ "co-interior-check": {
+  "title": "Parallel Roads Test",
+  "play": "Two roads are cut by a crossing path with an angle shown on each, and the child adds the inside pair to decide whether the roads are parallel.",
+  "key": "add co-interior angles to test parallel lines"
+ },
+ "reason-card-match": {
+  "title": "Reason Builder",
+  "play": "For each step of a worked angle solution, the child snaps word tiles together to build a short correct reason.",
+  "key": "assemble reason sentence from word tiles"
+ },
+ "reason-or-wrong": {
+  "title": "Wrong Reason Detective",
+  "play": "A worked angle solution has a reason beside each step, and the child taps those that do not justify the step and rewrites them.",
+  "key": "spot invalid reasons in worked angle solution"
+ },
+ "compass-studio": {
+  "title": "Compass Studio",
+  "play": "On a free canvas the child gets a segment and an angle, swings compass arcs and draws ruler lines to build a perpendicular bisector and an angle bisector, and the studio checks each against its measured halves.",
+  "key": "construct bisectors with compass arcs and ruler"
+ },
+ "treasure-by-bisector": {
+  "title": "Treasure by Bisector",
+  "play": "A map shows two palm trees and a coast corner, and the child draws the bisector lines whose crossing point is the buried treasure, then taps it to dig.",
+  "key": "locate point by intersecting two bisectors"
+ },
+ "stick-triangle-lab": {
+  "title": "Stick Triangle Lab",
+  "play": "The child picks three sticks of different lengths from a bin, hinges them on a workbench to see which triangle they form, and sorts each build into one pile if it closed and another if it did not.",
+  "key": "test three stick lengths, sort closes or not"
+ },
+ "longest-side-limit": {
+  "title": "Longest Side Limit",
+  "play": "Two sides of a triangle are fixed and the child drags the end of a third side along a slider to find the shortest and longest lengths that still let the triangle close, then locks both limits.",
+  "key": "find range of third side that closes"
+ },
+ "flexible-frame": {
+  "title": "Flexible Frame",
+  "play": "The child wiggles a four-stick frame that sways and a three-stick frame that stays rigid, then drags the frames' corners to see which can change shape and chooses which one a gate needs to hold firm.",
+  "key": "compare wobbly frame to rigid triangle"
+ },
+ "same-triangle-sorter": {
+  "title": "Same Triangle Sorter",
+  "play": "Cut-out triangles with labelled side lengths slide along a belt and the child drops each into a bin of triangles that must be identical copies because their three sides match, or into a bin for those that differ.",
+  "key": "sort triangles by matching three side lengths"
+ },
+ "tilted-shapes": {
+  "title": "Shape Poses Poster",
+  "play": "The child picks a rectangle or a hexagon from a toy box, then stretches and spins it into five empty poster frames so every pose looks different (tilted, long and thin, tall, small), and each pose gets a 'still a rectangle!' or 'still a hexagon!' stamp.",
+  "key": "invent five different poses of one shape"
+ },
+ "dot-paper-twin": {
+  "title": "Pen Robot Boat",
+  "play": "A small boat is drawn on dot paper, and the child lines up arrow cards (right, up, diagonal) to program a pen robot that draws an identical copy on the empty dot paper beside it.",
+  "key": "sequence unit steps to copy a figure"
+ },
+ "ruler-line-up": {
+  "title": "Wonky Fence Post",
+  "play": "Five posts stand in a field and four of them sit on one hidden straight line; the child can lay a see-through ruler anywhere to test, then taps the post that sticks out of the row.",
+  "key": "find the point off a straight line"
+ },
+ "syllabus-g3-splits-shapes-into-equal-parts-unit-fractions": {
+  "title": "Stamp the Slice",
+  "play": "A single slice labelled 1/4 (or 1/3, 1/6) sits beside an empty cake outline, and the child stamps copies of the slice around the outline until the whole cake is rebuilt with no gaps.",
+  "key": "copy a unit-fraction piece to rebuild the whole"
+ },
+ "corner-checker-hunt": {
+  "title": "Quarter Turn Tour",
+  "play": "A tour-guide penguin stands on a map facing one way, and the child picks turn cards (quarter, half, three-quarter) to make it face each landmark in turn, watching the turn sweep out a coloured wedge.",
+  "key": "choose fraction-of-a-turn steps to face a target"
+ },
+ "protractor-reader": {
+  "title": "Small or Big Angle",
+  "play": "A tilted angle sits under a see-through protractor showing two number scales; the child first decides whether the angle is smaller or bigger than the quarter-turn guide, then taps the matching number on the correct scale.",
+  "key": "judge acute or obtuse, then choose scale reading"
+ },
+ "syllabus-g5-names-parts-of-circle": {
+  "title": "Wagon Wheel Workshop",
+  "play": "In a wheelmaker's workshop the child reads a job card for each loose part (hub, spoke, cross-bar, rim rope) and fits it onto the bare wooden wheel in the place its description says, then spins the wheel to see if it runs true.",
+  "key": "place circle parts from their descriptions"
+ },
+ "angle-chain-puzzle": {
+  "title": "Rewind the Rails",
+  "play": "Two or three railway signals sit along crossing tracks, the last one showing a final angle, and the child winds the chain back signal by signal, choosing the rule used at each link and dialling in the earlier angle until the starting angle is found.",
+  "key": "work backwards through angle rules to start"
+ },
+ "arc-triangle-builder": {
+  "title": "Slipped Arc",
+  "play": "A friend's compass construction of a triangle with sides 5, 6 and 7 has come out the wrong shape, and the child taps the arc whose opening was set to the wrong length, resets it, and redraws the arcs to get the right apex.",
+  "key": "find which compass arc radius was wrong"
+ },
+ "will-it-close": {
+  "title": "Shortcut Hunt",
+  "play": "The child drags a middle town around a map while meters show the direct road against the detour through it, tries to find a spot where the detour is shorter, then uses what they found to say which sets of three road lengths can make a town triangle.",
+  "key": "explore detour versus direct to find triangle rule"
+ }
+}

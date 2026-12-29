@@ -1,0 +1,22 @@
+{
+  "label": "Cottage Count Sort",
+  "ui.title.ns.cottagesort": "Cottage Count Sort",
+  "q.cottagesort": "Count each group of gnomes. Send it to the cottage with that number. Then tap Done.",
+  "q.cottagesort.yard": "Count the gnomes in each yard. Send each group to the cottage with just as many. Then tap Done.",
+  "cottagesort.group": "Group",
+  "cottagesort.groups": "Groups of gnomes",
+  "cottagesort.cottage": "Cottage",
+  "cottagesort.gnome": "Gnome",
+  "cottagesort.yard": "Yard",
+  "cottagesort.mat": "Counting mat",
+  "cottagesort.send": "Tap a gnome to mark it. Tap a door to send the group.",
+  "cottagesort.done": "Done",
+  "reason.line": "Count the gnomes in the line again. Tap each one to mark it.",
+  "reason.ring": "Count the ring again. Mark your first gnome, then go round once.",
+  "reason.clump": "Gnomes close together can look like fewer. Count each one in that bunch.",
+  "reason.wide": "Spread-out gnomes can look like more. Count each one in that group.",
+  "hint.1": "Tap a gnome as you count it. The yellow mark shows it is counted.",
+  "hint.2": "Standing close or far apart keeps the same number of gnomes.",
+  "hint.3": "Count every group again, one gnome at a time. Groups with the same number share a cottage.",
+  "description": "The same things move into a circle, a pile or spread out. How many are there now?"
+}

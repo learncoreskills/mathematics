@@ -1,0 +1,4 @@
+{
+  "label": "Opposés ou pas",
+  "description": "Trie des paires d'angles d'un croisement : opposés (égaux) et voisins (font 180°)."
+}

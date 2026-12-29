@@ -1,0 +1,4 @@
+{
+  "label": "Heures et minutes",
+  "description": "Additionne et soustrais des durées en heures et minutes, avec retenue et emprunt d'une heure."
+}

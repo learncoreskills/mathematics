@@ -1,0 +1,16 @@
+{
+  "id": "hidden-start-puzzles",
+  "version": "3.0.0",
+  "interfaceVersion": 1,
+  "format": "choice",
+  "grade": "G1",
+  "competencyIds": [
+    "math.mathematical-reasoning.finds-missing-number-in-equation"
+  ],
+  "tiers": [
+    1,
+    2,
+    3
+  ],
+  "icon": "🦇"
+}

@@ -1,0 +1,15 @@
+{
+  "id": "syllabus-g3-converts-hours-minutes-seconds",
+  "version": "2.0.0",
+  "interfaceVersion": 1,
+  "format": "choice",
+  "grade": "G3",
+  "competencyIds": [
+    "math.time.converts-hours-minutes-seconds"
+  ],
+  "tiers": [
+    1,
+    2
+  ],
+  "icon": "⏳"
+}

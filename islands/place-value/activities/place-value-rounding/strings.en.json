@@ -1,0 +1,8 @@
+{
+  "label": "Rounding",
+  "promptTier1": "Round {n} to the nearest 10.",
+  "promptTier2": "Round {n} to the nearest 100.",
+  "promptTier3": "Round {n} to the nearest 1,000.",
+  "promptTier4": "Round {n} to 1 decimal place.",
+  "promptTier5": "Round {n} to 2 decimal places."
+}

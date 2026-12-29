@@ -1,0 +1,7 @@
+{
+  "label": "Primes & Factors",
+  "isPrime": "Is {n} a prime number?",
+  "isFactor": "Is {d} a factor of {n}?",
+  "yes": "Yes",
+  "no": "No"
+}

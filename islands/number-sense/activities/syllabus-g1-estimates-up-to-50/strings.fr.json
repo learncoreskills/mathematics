@@ -1,0 +1,11 @@
+{
+  "label": "Estimer jusqu'à 50",
+  "heading.jar": "Pot de boutons",
+  "heading.guess": "La meilleure estimation",
+  "p.hopBlocks": "Les boutons sont groupés par dizaines. Environ combien y en a-t-il dans le pot ? Saute sur la dizaine la plus proche.",
+  "p.hopDots": "Environ combien de boutons y a-t-il dans le pot ? Saute sur la dizaine la plus proche.",
+  "p.better": "Environ combien de boutons y a-t-il dans le pot ? Quelle estimation est la meilleure ?",
+  "p.typed": "Écris ta meilleure estimation du nombre de boutons dans le pot. Un nombre proche suffit !",
+  "est.right": "Belle estimation ! Près de {band}.",
+  "est.wrong": "Regarde encore. Groupe les boutons par dizaines : environ {band}."
+}

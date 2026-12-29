@@ -1,0 +1,16 @@
+{
+  "label": "Calendar & Time Basics",
+  "prompt.day-order": "Which comes first in the day?",
+  "prompt.days-of-week": "Which comes first in the week?",
+  "day-order.0": "morning",
+  "day-order.1": "afternoon",
+  "day-order.2": "evening",
+  "day-order.3": "night",
+  "days-of-week.0": "Monday",
+  "days-of-week.1": "Tuesday",
+  "days-of-week.2": "Wednesday",
+  "days-of-week.3": "Thursday",
+  "days-of-week.4": "Friday",
+  "days-of-week.5": "Saturday",
+  "days-of-week.6": "Sunday"
+}

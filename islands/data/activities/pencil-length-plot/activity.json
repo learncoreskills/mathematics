@@ -1,0 +1,15 @@
+{
+  "id": "pencil-length-plot",
+  "version": "2.0.0",
+  "interfaceVersion": 1,
+  "format": "choice",
+  "grade": "G2",
+  "competencyIds": [
+    "math.data-graphs.records-measurements-on-line-plot"
+  ],
+  "tiers": [
+    1,
+    2
+  ],
+  "icon": "✏️"
+}

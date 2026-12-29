@@ -1,0 +1,13 @@
+{
+  "label": "Positional Language",
+  "prompt": "{scene}\nWhere is {subject}?",
+  "subject.0": "🐱 the cat",
+  "subject.1": "🐶 the dog",
+  "subject.2": "⭐ the star",
+  "subject.3": "🧸 the toy",
+  "position.on": "on",
+  "position.under": "under",
+  "position.behind": "behind",
+  "position.between": "between",
+  "position.next-to": "next to"
+}

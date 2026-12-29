@@ -1,0 +1,15 @@
+{
+  "id": "syllabus-g4-tells-times-as-many-from-more-than",
+  "version": "2.0.0",
+  "interfaceVersion": 1,
+  "format": "choice",
+  "grade": "G4",
+  "competencyIds": [
+    "math.multiplication.tells-times-as-many-from-more-than"
+  ],
+  "tiers": [
+    1,
+    2
+  ],
+  "icon": "✖️"
+}

@@ -1,0 +1,10 @@
+{
+  "label": "Saute en comptant",
+  "prompt.one": "La grenouille part de {start}. Elle saute {hop} fois. Où atterrit-elle ?",
+  "prompt.many": "La grenouille part de {start}. Elle saute {hop} fois. Où atterrit-elle ?",
+  "count-on-hop-chart.startCounted": "Commence sur le nombre, puis compte les suivants.",
+  "count-on-hop-chart.tooFar": "Un saut de trop. Arrête-toi après le dernier saut.",
+  "count-on-hop-chart.hopsOnly": "C'est le nombre de sauts. Dis le nombre où la grenouille atterrit.",
+  "count-on-hop-chart.stayed": "La grenouille a bougé. Compte à partir du départ.",
+  "description": "Touche les nénuphars sur lesquels la grenouille saute, puis dis sur quel nombre elle atterrit."
+}

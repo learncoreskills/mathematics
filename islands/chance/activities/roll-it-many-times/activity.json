@@ -1,0 +1,15 @@
+{
+  "id": "roll-it-many-times",
+  "version": "2.0.0",
+  "interfaceVersion": 1,
+  "format": "choice",
+  "grade": "G6",
+  "competencyIds": [
+    "math.probability.compares-observed-frequencies-with-prediction"
+  ],
+  "tiers": [
+    1,
+    2
+  ],
+  "icon": "🎲"
+}

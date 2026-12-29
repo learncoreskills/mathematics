@@ -1,0 +1,16 @@
+{
+  "id": "syllabus-g5-interprets-fraction-as-division",
+  "version": "2.0.0",
+  "interfaceVersion": 1,
+  "format": "choice",
+  "grade": "G5",
+  "competencyIds": [
+    "math.fractions.interprets-fraction-as-division"
+  ],
+  "tiers": [
+    1,
+    2,
+    3
+  ],
+  "icon": "➗"
+}

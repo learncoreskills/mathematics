@@ -1,0 +1,15 @@
+{
+  "id": "syllabus-g5-estimates-before-calculating",
+  "version": "2.0.0",
+  "interfaceVersion": 1,
+  "format": "choice",
+  "grade": "G5",
+  "competencyIds": [
+    "math.mathematical-reasoning.estimates-before-calculating"
+  ],
+  "tiers": [
+    1,
+    2
+  ],
+  "icon": "🔍"
+}

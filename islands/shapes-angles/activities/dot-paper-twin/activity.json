@@ -1,0 +1,16 @@
+{
+  "id": "dot-paper-twin",
+  "version": "3.0.0",
+  "interfaceVersion": 1,
+  "format": "choice",
+  "grade": "G1",
+  "competencyIds": [
+    "math.geometry.copies-a-figure-on-a-grid"
+  ],
+  "tiers": [
+    1,
+    2,
+    3
+  ],
+  "icon": "⚫"
+}

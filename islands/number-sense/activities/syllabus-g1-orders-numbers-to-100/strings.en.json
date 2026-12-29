@@ -1,0 +1,11 @@
+{
+  "label": "Ordering Numbers to 100",
+  "heading.train": "Number Train",
+  "p.asc": "Put the number cards on the train in order. Smallest first!",
+  "p.desc": "Put the number cards on the train in order. Biggest first!",
+  "p.gap": "Which number goes in the empty carriage?",
+  "or.right": "All aboard! The numbers are in order.",
+  "or.small.wrong": "Look again. Which is smaller, {x} or {y}?",
+  "or.gap.right": "Yes! {n} fits in the empty carriage.",
+  "or.gap.wrong": "Look again. The missing number is bigger than {lo} and smaller than {hi}."
+}

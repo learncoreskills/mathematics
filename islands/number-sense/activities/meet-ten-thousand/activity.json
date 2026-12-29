@@ -1,0 +1,15 @@
+{
+  "id": "meet-ten-thousand",
+  "version": "2.3.0",
+  "interfaceVersion": 1,
+  "format": "choice",
+  "grade": "G2",
+  "competencyIds": [
+    "math.number-sense.reads-writes-orders-to-10000"
+  ],
+  "tiers": [
+    1,
+    2
+  ],
+  "icon": "🔟"
+}

@@ -1,0 +1,4 @@
+{
+  "label": "Last-Digit Sorter",
+  "description": "Look only at the last digit to send each number to the even or the odd bin."
+}

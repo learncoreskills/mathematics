@@ -1,0 +1,3795 @@
+{
+  "level": "G1",
+  "skills": [
+    {
+      "id": "G1-NS-1",
+      "topic": "NS",
+      "order": 1,
+      "referenceRows": [
+        "G1.NUM.1"
+      ],
+      "title": {
+        "en": "Count on within 120 from any number",
+        "fr": "Compter en avançant jusqu'à 120 depuis n'importe quel nombre"
+      },
+      "description": {
+        "en": "Counts forwards within 120 starting from any number, not only from 0 or 1. Example: starts at 67 and says \"67, 68, 69, 70…\".",
+        "fr": "Compte en avançant jusqu'à 120 en partant de n'importe quel nombre, pas seulement de 0 ou de 1. Exemple : part de 67 et dit « 67, 68, 69, 70… »."
+      },
+      "prerequisites": [
+        "K-NS-16"
+      ],
+      "activities": [
+        {
+          "activity": "count-on-hop-chart",
+          "role": "primary",
+          "order": 1,
+          "status": "built"
+        },
+        {
+          "activity": "missing-number-chart-patch",
+          "role": "primary",
+          "order": 2,
+          "status": "built"
+        }
+      ]
+    },
+    {
+      "id": "G1-NS-2",
+      "topic": "NS",
+      "order": 2,
+      "referenceRows": [
+        "G1.NUM.1"
+      ],
+      "title": {
+        "en": "Count back within 120",
+        "fr": "Compter à rebours jusqu'à 120"
+      },
+      "description": {
+        "en": "Counts backwards within 120 from any number, including across a tens boundary. Example: from 83 says \"82, 81, 80, 79…\".",
+        "fr": "Compte à rebours dans les nombres jusqu'à 120 depuis n'importe quel nombre, y compris en passant une dizaine. Exemple : depuis 83, dit « 82, 81, 80, 79… »."
+      },
+      "prerequisites": [
+        "G1-NS-1"
+      ],
+      "activities": [
+        {
+          "activity": "count-back-rocket",
+          "role": "primary",
+          "order": 1,
+          "status": "built"
+        },
+        {
+          "activity": "backwards-stairs",
+          "role": "primary",
+          "order": 2,
+          "status": "built"
+        }
+      ]
+    },
+    {
+      "id": "G1-NS-3",
+      "topic": "NS",
+      "order": 3,
+      "competencyId": "math.number-sense.counts-in-steps-of-2-3-5-10",
+      "referenceRows": [
+        "G1.NUM.4"
+      ],
+      "title": {
+        "en": "Skip-count in 2s and 10s",
+        "fr": "Compter de 2 en 2 et de 10 en 10"
+      },
+      "description": {
+        "en": "Counts in steps of 2 and 10 from 0 and from any start, forwards and back. Example: 30, 40, 50 and 14, 16, 18.",
+        "fr": "Compte de 2 en 2 et de 10 en 10 depuis 0 ou depuis un nombre quelconque, en avant et en arrière. Exemple : 30, 40, 50 et 14, 16, 18."
+      },
+      "prerequisites": [
+        "G1-NS-2"
+      ],
+      "activities": [
+        {
+          "activity": "syllabus-g2-counts-in-steps-of-2-3-5-10",
+          "role": "reuse",
+          "order": 1,
+          "status": "built"
+        },
+        {
+          "activity": "skip-count-frog-hops",
+          "role": "primary",
+          "order": 2,
+          "status": "built"
+        },
+        {
+          "activity": "ten-jump-hundred-square",
+          "role": "primary",
+          "order": 3,
+          "status": "built"
+        }
+      ]
+    },
+    {
+      "id": "G1-NS-4",
+      "topic": "NS",
+      "order": 4,
+      "competencyId": "math.number-sense.orders-numbers-to-100",
+      "referenceRows": [
+        "G1.NUM.4"
+      ],
+      "title": {
+        "en": "Skip-count in 5s (and 3s, introduce-only)",
+        "fr": "Compter de 5 en 5 (et de 3 en 3, en découverte)"
+      },
+      "description": {
+        "en": "Counts in 5s to 100 and sees the pattern in the ones digit; explores counting in 3s. Example: \"five, ten, fifteen…\" on the hundred-square.",
+        "fr": "Compte de 5 en 5 jusqu'à 100 et repère la régularité du chiffre des unités ; explore le comptage de 3 en 3. Exemple : « cinq, dix, quinze… » sur le tableau de 100."
+      },
+      "prerequisites": [
+        "G1-NS-3"
+      ],
+      "activities": [
+        {
+          "activity": "five-hand-count",
+          "role": "primary",
+          "order": 1,
+          "status": "built"
+        },
+        {
+          "activity": "three-step-tracks",
+          "role": "primary",
+          "order": 2,
+          "status": "built"
+        },
+        {
+          "activity": "syllabus-g2-counts-in-steps-of-2-3-5-10",
+          "role": "reuse",
+          "order": 3,
+          "status": "built"
+        }
+      ]
+    },
+    {
+      "id": "G1-NS-5",
+      "topic": "NS",
+      "order": 5,
+      "referenceRows": [
+        "G1.NUM.2"
+      ],
+      "title": {
+        "en": "Read and write numerals to 100",
+        "fr": "Lire et écrire les nombres jusqu'à 100 en chiffres"
+      },
+      "description": {
+        "en": "Reads and writes any number to 100 in digits, with digits the right way round. Example: writes \"36\", not \"63\".",
+        "fr": "Lit et écrit tout nombre jusqu'à 100 en chiffres, avec les chiffres dans le bon sens. Exemple : écrit « 36 » et non « 63 »."
+      },
+      "prerequisites": [
+        "G1-NS-4"
+      ],
+      "activities": [
+        {
+          "activity": "syllabus-g1-reads-writes-to-100",
+          "role": "primary",
+          "order": 1,
+          "status": "built",
+          "decision": "REDESIGN"
+        },
+        {
+          "activity": "numeral-match-dash",
+          "role": "primary",
+          "order": 2,
+          "status": "built"
+        }
+      ]
+    },
+    {
+      "id": "G1-NS-6",
+      "topic": "NS",
+      "order": 6,
+      "referenceRows": [
+        "G1.NUM.3"
+      ],
+      "title": {
+        "en": "Number words zero to twenty",
+        "fr": "Les nombres en lettres de zéro à vingt"
+      },
+      "description": {
+        "en": "Reads and writes the number words from zero to twenty. Example: matches \"fourteen\" to 14.",
+        "fr": "Lit et écrit les nombres en lettres de zéro à vingt. Exemple : associe « quatorze » à 14."
+      },
+      "prerequisites": [
+        "G1-NS-5"
+      ],
+      "activities": [
+        {
+          "activity": "syllabus-g1-number-words-to-20",
+          "role": "primary",
+          "order": 1,
+          "status": "built",
+          "decision": "REDESIGN"
+        },
+        {
+          "activity": "word-number-snap",
+          "role": "primary",
+          "order": 2,
+          "status": "built"
+        }
+      ]
+    },
+    {
+      "id": "G1-NS-7",
+      "topic": "NS",
+      "order": 7,
+      "referenceRows": [
+        "G1.NUM.8"
+      ],
+      "title": {
+        "en": "Ordinals first to tenth",
+        "fr": "Les nombres ordinaux, premier à dixième"
+      },
+      "description": {
+        "en": "Uses first to tenth, and on to 11th-20th, for position in a line or row. Example: \"the cat is fourth in the queue\", \"the twelfth runner\".",
+        "fr": "Utilise premier à dixième, puis jusqu'à vingtième, pour dire une position dans une file ou une rangée. Exemple : « le chat est quatrième dans la file », « le douzième coureur »."
+      },
+      "prerequisites": [
+        "G1-NS-6"
+      ],
+      "activities": [
+        {
+          "activity": "count-and-ordinal-race",
+          "role": "primary",
+          "order": 1,
+          "status": "built"
+        },
+        {
+          "activity": "ordinal-queue-puzzle",
+          "role": "primary",
+          "order": 2,
+          "status": "built"
+        }
+      ]
+    },
+    {
+      "id": "G1-NS-8",
+      "topic": "NS",
+      "order": 8,
+      "referenceRows": [
+        "G1.NUM.5"
+      ],
+      "title": {
+        "en": "One more, one less, ten more, ten less",
+        "fr": "Un de plus, un de moins, dix de plus, dix de moins"
+      },
+      "description": {
+        "en": "Finds one or ten more or less than any number to 100. Example: ten more than 47 is 57.",
+        "fr": "Trouve un ou dix de plus ou de moins qu'un nombre jusqu'à 100. Exemple : dix de plus que 47, c'est 57."
+      },
+      "prerequisites": [
+        "G1-NS-7"
+      ],
+      "activities": [
+        {
+          "activity": "syllabus-g1-one-more-less-ten-more-less",
+          "role": "primary",
+          "order": 1,
+          "status": "built",
+          "decision": "REDESIGN"
+        },
+        {
+          "activity": "ten-more-chart-slide",
+          "role": "primary",
+          "order": 2,
+          "status": "built"
+        }
+      ]
+    },
+    {
+      "id": "G1-NS-9",
+      "topic": "NS",
+      "order": 9,
+      "referenceRows": [
+        "G1.NUM.6"
+      ],
+      "title": {
+        "en": "Compare two numbers with <, > and =",
+        "fr": "Comparer deux nombres avec <, > et ="
+      },
+      "description": {
+        "en": "Compares two 2-digit numbers and records the result with a symbol. Example: 47 > 39.",
+        "fr": "Compare deux nombres à 2 chiffres et note le résultat avec un symbole. Exemple : 47 > 39."
+      },
+      "prerequisites": [
+        "G1-NS-8"
+      ],
+      "activities": [
+        {
+          "activity": "syllabus-g1-compares-two-digit-numbers",
+          "role": "primary",
+          "order": 1,
+          "status": "built",
+          "decision": "REDESIGN"
+        },
+        {
+          "activity": "crocodile-mouth-compare",
+          "role": "primary",
+          "order": 2,
+          "status": "built"
+        }
+      ]
+    },
+    {
+      "id": "G1-NS-10",
+      "topic": "NS",
+      "order": 10,
+      "referenceRows": [
+        "G1.NUM.7"
+      ],
+      "title": {
+        "en": "Order and place numbers on a line or 100-square",
+        "fr": "Ranger et placer des nombres sur une droite ou un tableau"
+      },
+      "description": {
+        "en": "Orders numbers to 100 and places one between its neighbours on a number line. Example: puts 47 between 40 and 50.",
+        "fr": "Range des nombres jusqu'à 100 et place un nombre entre ses voisins sur une droite numérique. Exemple : place 47 entre 40 et 50."
+      },
+      "prerequisites": [
+        "G1-NS-9"
+      ],
+      "activities": [
+        {
+          "activity": "syllabus-g1-orders-numbers-to-100",
+          "role": "primary",
+          "order": 1,
+          "status": "built",
+          "decision": "REDESIGN"
+        },
+        {
+          "activity": "number-line-lander",
+          "role": "primary",
+          "order": 2,
+          "status": "built"
+        }
+      ]
+    },
+    {
+      "id": "G1-NS-11",
+      "topic": "NS",
+      "order": 11,
+      "referenceRows": [
+        "G1.NUM.9"
+      ],
+      "title": {
+        "en": "Estimate a collection to 50 and check",
+        "fr": "Estimer une collection jusqu'à 50 et vérifier"
+      },
+      "description": {
+        "en": "Estimates a collection up to 50 and checks by grouping in tens. Example: guesses 30 beans, finds 37.",
+        "fr": "Estime une collection jusqu'à 50 et vérifie en groupant par dizaines. Exemple : devine 30 haricots, en trouve 37."
+      },
+      "prerequisites": [
+        "G1-NS-10"
+      ],
+      "activities": [
+        {
+          "activity": "syllabus-g1-estimates-up-to-50",
+          "role": "primary",
+          "order": 1,
+          "status": "built",
+          "decision": "REDESIGN"
+        },
+        {
+          "activity": "guess-jar-check",
+          "role": "primary",
+          "order": 2,
+          "status": "built"
+        }
+      ]
+    },
+    {
+      "id": "G1-PV-1",
+      "topic": "PV",
+      "order": 1,
+      "referenceRows": [
+        "G1.PV.2"
+      ],
+      "title": {
+        "en": "Ten ones make one ten",
+        "fr": "Dix unités font une dizaine"
+      },
+      "description": {
+        "en": "Bundles ten ones into one ten and knows they are the same amount. Example: 10 loose sticks become 1 bundle.",
+        "fr": "Regroupe dix unités en une dizaine et sait que c'est la même quantité. Exemple : 10 bâtonnets seuls deviennent 1 fagot."
+      },
+      "prerequisites": [
+        "K-PV-1"
+      ],
+      "activities": [
+        {
+          "activity": "bundle-the-sticks",
+          "role": "primary",
+          "order": 1,
+          "status": "built"
+        },
+        {
+          "activity": "ten-frame-trade-up",
+          "role": "primary",
+          "order": 2,
+          "status": "built"
+        }
+      ]
+    },
+    {
+      "id": "G1-PV-2",
+      "topic": "PV",
+      "order": 2,
+      "referenceRows": [
+        "G1.PV.2"
+      ],
+      "title": {
+        "en": "Whole tens, 10 to 90",
+        "fr": "Les dizaines entières, de 10 à 90"
+      },
+      "description": {
+        "en": "Knows 10, 20 … 90 are 1 to 9 tens with 0 ones. Example: 60 is 6 tens.",
+        "fr": "Sait que 10, 20 … 90 sont 1 à 9 dizaines avec 0 unité. Exemple : 60, c'est 6 dizaines."
+      },
+      "prerequisites": [
+        "G1-PV-1"
+      ],
+      "activities": [
+        {
+          "activity": "bundle-the-sticks",
+          "role": "reuse",
+          "order": 1,
+          "status": "built"
+        },
+        {
+          "activity": "tens-hundred-square-jump",
+          "role": "primary",
+          "order": 2,
+          "status": "built"
+        },
+        {
+          "activity": "ten-rod-shop",
+          "role": "primary",
+          "order": 3,
+          "status": "built"
+        }
+      ]
+    },
+    {
+      "id": "G1-PV-3",
+      "topic": "PV",
+      "order": 3,
+      "referenceRows": [
+        "G1.PV.1"
+      ],
+      "title": {
+        "en": "Build a 2-digit number with tens and ones",
+        "fr": "Construire un nombre à 2 chiffres avec dizaines et unités"
+      },
+      "description": {
+        "en": "Builds any 2-digit number from blocks or bundles. Example: builds 43 with 4 tens and 3 ones.",
+        "fr": "Construit n'importe quel nombre à 2 chiffres avec des blocs ou des fagots. Exemple : construit 43 avec 4 dizaines et 3 unités."
+      },
+      "prerequisites": [
+        "G1-PV-2"
+      ],
+      "activities": [
+        {
+          "activity": "preschool-teen-numbers",
+          "role": "primary",
+          "order": 1,
+          "status": "built",
+          "decision": "TWEAK",
+          "regrade": "g1"
+        },
+        {
+          "activity": "bundle-the-sticks",
+          "role": "reuse",
+          "order": 2,
+          "status": "built"
+        },
+        {
+          "activity": "teen-towers",
+          "role": "primary",
+          "order": 3,
+          "status": "built"
+        },
+        {
+          "activity": "build-it-with-blocks",
+          "role": "primary",
+          "order": 4,
+          "status": "built"
+        }
+      ]
+    },
+    {
+      "id": "G1-PV-4",
+      "topic": "PV",
+      "order": 4,
+      "referenceRows": [
+        "G1.PV.1"
+      ],
+      "title": {
+        "en": "Name a number from its blocks",
+        "fr": "Nommer un nombre à partir de ses blocs"
+      },
+      "description": {
+        "en": "Reads the tens and ones in a picture and says the number. Example: 3 rods and 8 cubes is 38.",
+        "fr": "Lit les dizaines et les unités sur une image et dit le nombre. Exemple : 3 barres et 8 cubes, c'est 38."
+      },
+      "prerequisites": [
+        "G1-PV-3"
+      ],
+      "activities": [
+        {
+          "activity": "read-the-blocks",
+          "role": "primary",
+          "order": 1,
+          "status": "built"
+        },
+        {
+          "activity": "place-value-mat-flip",
+          "role": "primary",
+          "order": 2,
+          "status": "built"
+        }
+      ]
+    },
+    {
+      "id": "G1-PV-6",
+      "topic": "PV",
+      "order": 5,
+      "referenceRows": [
+        "G1.PV.1"
+      ],
+      "title": {
+        "en": "The value of each digit",
+        "fr": "La valeur de chaque chiffre"
+      },
+      "description": {
+        "en": "Says what each digit is worth and that digit order matters. Example: in 47 the 4 is 40, so 47 and 74 differ.",
+        "fr": "Dit ce que vaut chaque chiffre et que l'ordre des chiffres compte. Exemple : dans 47, le 4 vaut 40 ; 47 et 74 sont différents."
+      },
+      "prerequisites": [
+        "G1-PV-4"
+      ],
+      "activities": [
+        {
+          "activity": "digit-value-detective",
+          "role": "primary",
+          "order": 1,
+          "status": "built"
+        },
+        {
+          "activity": "swap-the-digits",
+          "role": "primary",
+          "order": 2,
+          "status": "built"
+        }
+      ]
+    },
+    {
+      "id": "G1-OP-1",
+      "topic": "OP",
+      "order": 1,
+      "referenceRows": [
+        "G1.AS.1"
+      ],
+      "title": {
+        "en": "Bonds to 10 by heart",
+        "fr": "Les compléments à 10 par cœur"
+      },
+      "description": {
+        "en": "Recalls every pair that makes 10 instantly. Example: 3 and ? make 10.",
+        "fr": "Connaît tout de suite chaque paire qui fait 10. Exemple : 3 et ? font 10."
+      },
+      "prerequisites": [
+        "K-OP-10"
+      ],
+      "activities": [
+        {
+          "activity": "syllabus-g1-number-bonds-within-10",
+          "role": "primary",
+          "order": 1,
+          "status": "built",
+          "decision": "REDESIGN"
+        },
+        {
+          "activity": "bond-pairs-memory",
+          "role": "primary",
+          "order": 2,
+          "status": "built"
+        }
+      ]
+    },
+    {
+      "id": "G1-OP-2",
+      "topic": "OP",
+      "order": 2,
+      "referenceRows": [
+        "G1.AS.4"
+      ],
+      "title": {
+        "en": "Swap addends",
+        "fr": "Échanger les termes d'une addition"
+      },
+      "description": {
+        "en": "Knows 3 + 8 = 8 + 3 and uses it to start from the bigger number. Example: 2 + 9 as 9 + 2.",
+        "fr": "Sait que 3 + 8 = 8 + 3 et s'en sert pour partir du plus grand nombre. Exemple : 2 + 9 devient 9 + 2."
+      },
+      "prerequisites": [
+        "G1-OP-1"
+      ],
+      "activities": [
+        {
+          "activity": "syllabus-g1-swap-and-group-addends",
+          "role": "primary",
+          "order": 1,
+          "status": "built",
+          "decision": "REDESIGN"
+        },
+        {
+          "activity": "swap-and-check-towers",
+          "role": "primary",
+          "order": 2,
+          "status": "built"
+        }
+      ]
+    },
+    {
+      "id": "G1-OP-3",
+      "topic": "OP",
+      "order": 3,
+      "referenceRows": [
+        "G1.AS.4"
+      ],
+      "title": {
+        "en": "Add three numbers using friendly pairs",
+        "fr": "Additionner trois nombres avec des paires amies"
+      },
+      "description": {
+        "en": "Adds three 1-digit numbers by spotting a pair that makes 10. Example: 4 + 8 + 6 = 18 by pairing 4 and 6.",
+        "fr": "Additionne trois nombres à 1 chiffre en repérant une paire qui fait 10. Exemple : 4 + 8 + 6 = 18 en associant 4 et 6."
+      },
+      "prerequisites": [
+        "G1-OP-2"
+      ],
+      "activities": [
+        {
+          "activity": "friendly-pairs-trio",
+          "role": "primary",
+          "order": 1,
+          "status": "built"
+        },
+        {
+          "activity": "three-dice-ten-hunt",
+          "role": "primary",
+          "order": 2,
+          "status": "built"
+        }
+      ]
+    },
+    {
+      "id": "G1-OP-4",
+      "topic": "OP",
+      "order": 4,
+      "competencyId": "math.problem-solving.choose-addition-or-subtraction",
+      "referenceRows": [
+        "G1.AS.7"
+      ],
+      "title": {
+        "en": "Three meanings of subtraction",
+        "fr": "Les trois sens de la soustraction"
+      },
+      "description": {
+        "en": "Tells take away, difference and missing part apart. Example: \"how many more red than blue\" is a difference.",
+        "fr": "Distingue enlever, écart et partie manquante. Exemple : « combien de rouges en plus que de bleus » est un écart."
+      },
+      "prerequisites": [
+        "G1-OP-3"
+      ],
+      "activities": [
+        {
+          "activity": "three-kinds-of-minus",
+          "role": "primary",
+          "order": 1,
+          "status": "built"
+        },
+        {
+          "activity": "difference-towers",
+          "role": "primary",
+          "order": 2,
+          "status": "built"
+        },
+        {
+          "activity": "missing-part-bag",
+          "role": "primary",
+          "order": 3,
+          "status": "built"
+        }
+      ]
+    },
+    {
+      "id": "G1-OP-5",
+      "topic": "OP",
+      "order": 5,
+      "referenceRows": [
+        "G1.AS.3"
+      ],
+      "title": {
+        "en": "Related addition and subtraction facts",
+        "fr": "Additions et soustractions liées"
+      },
+      "description": {
+        "en": "Writes the fact family of a trio. Example: 3 + 4 = 7 gives 7 − 4 = 3.",
+        "fr": "Écrit la famille de calculs d'un trio de nombres. Exemple : 3 + 4 = 7 donne 7 − 4 = 3."
+      },
+      "prerequisites": [
+        "G1-OP-4"
+      ],
+      "activities": [
+        {
+          "activity": "syllabus-g1-related-addition-subtraction-facts",
+          "role": "primary",
+          "order": 1,
+          "status": "built",
+          "decision": "REDESIGN"
+        },
+        {
+          "activity": "fact-family-houses",
+          "role": "primary",
+          "order": 2,
+          "status": "built"
+        }
+      ]
+    },
+    {
+      "id": "G1-OP-6",
+      "topic": "OP",
+      "order": 6,
+      "referenceRows": [
+        "G1.AS.5"
+      ],
+      "title": {
+        "en": "Add a 1-digit number or tens to a 2-digit number",
+        "fr": "Ajouter des unités ou des dizaines à un nombre à 2 chiffres"
+      },
+      "description": {
+        "en": "Adds ones or whole tens using place value. Example: 34 + 5 = 39 and 34 + 20 = 54.",
+        "fr": "Ajoute des unités ou des dizaines entières avec la valeur de position. Exemple : 34 + 5 = 39 et 34 + 20 = 54."
+      },
+      "prerequisites": [
+        "G1-OP-5"
+      ],
+      "activities": [
+        {
+          "activity": "syllabus-g1-adds-to-two-digit-number",
+          "role": "primary",
+          "order": 1,
+          "status": "built",
+          "decision": "REDESIGN"
+        },
+        {
+          "activity": "tens-ones-blocks-add",
+          "role": "primary",
+          "order": 2,
+          "status": "built"
+        }
+      ]
+    },
+    {
+      "id": "G1-OP-7",
+      "topic": "OP",
+      "order": 7,
+      "referenceRows": [
+        "G1.AS.6"
+      ],
+      "title": {
+        "en": "Subtract whole tens",
+        "fr": "Soustraire des dizaines entières"
+      },
+      "description": {
+        "en": "Subtracts a multiple of 10 from a multiple of 10. Example: 70 − 30 = 40.",
+        "fr": "Soustrait une dizaine entière d'une dizaine entière. Exemple : 70 − 30 = 40."
+      },
+      "prerequisites": [
+        "G1-OP-6"
+      ],
+      "activities": [
+        {
+          "activity": "syllabus-g1-subtracts-multiples-of-ten",
+          "role": "primary",
+          "order": 1,
+          "status": "built",
+          "decision": "REDESIGN"
+        },
+        {
+          "activity": "syllabus-g2-adds-subtracts-multiples-of-10",
+          "role": "reuse",
+          "order": 2,
+          "status": "built"
+        }
+      ]
+    },
+    {
+      "id": "G1-OP-8",
+      "topic": "OP",
+      "order": 8,
+      "referenceRows": [
+        "G2.AS.2"
+      ],
+      "label": "introduce-only",
+      "title": {
+        "en": "Add and subtract within 100 by tens then ones",
+        "fr": "Additionner et soustraire jusqu'à 100 : dizaines puis unités"
+      },
+      "description": {
+        "en": "Splits the second number into tens and ones and jumps along a line. Example: 34 + 25 as 34 + 20 + 5.",
+        "fr": "Sépare le deuxième nombre en dizaines et unités et saute sur une droite. Exemple : 34 + 25 comme 34 + 20 + 5."
+      },
+      "prerequisites": [
+        "G1-OP-7"
+      ],
+      "activities": [
+        {
+          "activity": "syllabus-g2-adds-subtracts-within-100-fluently",
+          "role": "primary",
+          "order": 1,
+          "status": "built",
+          "decision": "REDESIGN",
+          "regrade": "g2"
+        },
+        {
+          "activity": "tens-then-ones-jump-line",
+          "role": "primary",
+          "order": 2,
+          "status": "built"
+        }
+      ]
+    },
+    {
+      "id": "G1-OP-9",
+      "topic": "OP",
+      "order": 9,
+      "competencyId": "math.addition.adds-to-two-digit-number",
+      "referenceRows": [
+        "G2.AS.3"
+      ],
+      "label": "introduce-only",
+      "title": {
+        "en": "2-digit ± 2-digit with regrouping",
+        "fr": "Calculs à 2 chiffres avec échange"
+      },
+      "description": {
+        "en": "Meets regrouping with tens-and-ones blocks, no formal column. Example: 34 + 28 as 5 tens and 12 ones.",
+        "fr": "Découvre l'échange avec des blocs de dizaines et d'unités, sans opération posée. Exemple : 34 + 28 comme 5 dizaines et 12 unités."
+      },
+      "prerequisites": [
+        "G1-OP-8"
+      ],
+      "activities": [
+        {
+          "activity": "syllabus-g2-add-subtract-two-digit-with-regrouping",
+          "role": "reuse",
+          "order": 1,
+          "status": "built"
+        },
+        {
+          "activity": "trade-ten-for-ones",
+          "role": "primary",
+          "order": 2,
+          "status": "built"
+        },
+        {
+          "activity": "regroup-the-blocks",
+          "role": "primary",
+          "order": 3,
+          "status": "built"
+        }
+      ]
+    },
+    {
+      "id": "G1-OP-10",
+      "topic": "OP",
+      "order": 10,
+      "referenceRows": [
+        "G2.MD.1",
+        "G1.MD.1"
+      ],
+      "label": "introduce-only",
+      "title": {
+        "en": "Equal groups as repeated addition and ×",
+        "fr": "Groupes égaux : addition répétée et ×"
+      },
+      "description": {
+        "en": "Writes equal groups as repeated addition and a multiplication. Example: 4 groups of 5 is 5 + 5 + 5 + 5 = 4 × 5.",
+        "fr": "Écrit des groupes égaux comme une addition répétée et une multiplication. Exemple : 4 groupes de 5, c'est 5 + 5 + 5 + 5 = 4 × 5."
+      },
+      "prerequisites": [
+        "G1-OP-9"
+      ],
+      "activities": [
+        {
+          "activity": "syllabus-g2-writes-equal-groups-and-arrays-as-multiplication",
+          "role": "primary",
+          "order": 1,
+          "status": "built",
+          "decision": "REDESIGN",
+          "regrade": "g2"
+        },
+        {
+          "activity": "sticker-sheet-groups",
+          "role": "primary",
+          "order": 2,
+          "status": "built"
+        }
+      ]
+    },
+    {
+      "id": "G1-OP-11",
+      "topic": "OP",
+      "order": 11,
+      "referenceRows": [
+        "G2.MD.4"
+      ],
+      "label": "introduce-only",
+      "title": {
+        "en": "Arrays and 3 × 5 = 5 × 3",
+        "fr": "Tableaux de points et 3 × 5 = 5 × 3"
+      },
+      "description": {
+        "en": "Shows with an array that the order of a product can swap. Example: 3 rows of 5 is also 5 columns of 3.",
+        "fr": "Montre avec un tableau de points que l'ordre d'un produit peut changer. Exemple : 3 rangées de 5, c'est aussi 5 colonnes de 3."
+      },
+      "prerequisites": [
+        "G1-OP-10"
+      ],
+      "activities": [
+        {
+          "activity": "syllabus-g2-arrays-show-multiplication-commutative",
+          "role": "primary",
+          "order": 1,
+          "status": "built",
+          "decision": "REDESIGN",
+          "regrade": "g2"
+        },
+        {
+          "activity": "array-turner",
+          "role": "primary",
+          "order": 2,
+          "status": "built"
+        }
+      ]
+    },
+    {
+      "id": "G1-OP-12",
+      "topic": "OP",
+      "order": 12,
+      "competencyId": "math.multiplication-division.doubles-and-halves",
+      "referenceRows": [
+        "G2.MD.3",
+        "G1.MD.2"
+      ],
+      "label": "introduce-only",
+      "title": {
+        "en": "Sharing vs grouping and ÷",
+        "fr": "Partager ou regrouper, et ÷"
+      },
+      "description": {
+        "en": "Tells sharing from grouping, writes it with ÷, and links ÷ to ×. Example: 12 shared by 3 is 12 ÷ 3, and 12 ÷ 3 = 4 because 3 × 4 = 12.",
+        "fr": "Distingue partager et regrouper, l'écrit avec ÷ et relie ÷ à ×. Exemple : 12 partagés en 3, c'est 12 ÷ 3 ; 12 ÷ 3 = 4 car 3 × 4 = 12."
+      },
+      "prerequisites": [
+        "G1-OP-11"
+      ],
+      "activities": [
+        {
+          "activity": "syllabus-g2-division-sharing-grouping-remainders",
+          "role": "reuse",
+          "order": 1,
+          "status": "built"
+        },
+        {
+          "activity": "share-or-group-sort",
+          "role": "primary",
+          "order": 2,
+          "status": "built"
+        },
+        {
+          "activity": "fair-share-picnic",
+          "role": "primary",
+          "order": 3,
+          "status": "built"
+        }
+      ]
+    },
+    {
+      "id": "G1-OP-13",
+      "topic": "OP",
+      "order": 13,
+      "competencyId": "math.multiplication-division.doubles-and-halves",
+      "referenceRows": [
+        "G2.MD.2"
+      ],
+      "label": "introduce-only",
+      "title": {
+        "en": "Skip-count to the 2, 5 and 10 table facts",
+        "fr": "Table de 2, 5 et 10 en comptant par sauts"
+      },
+      "description": {
+        "en": "Reaches table facts by skip-counting along arrays, never as a gate. Example: 4 × 5 by counting 5, 10, 15, 20.",
+        "fr": "Trouve les résultats des tables en comptant par sauts sur des tableaux de points, sans jamais en faire un obstacle. Exemple : 4 × 5 en comptant 5, 10, 15, 20."
+      },
+      "prerequisites": [
+        "G1-OP-12"
+      ],
+      "activities": [
+        {
+          "activity": "syllabus-g2-times-tables-2-5-10",
+          "role": "reuse",
+          "order": 1,
+          "status": "built"
+        },
+        {
+          "activity": "table-track-runner",
+          "role": "primary",
+          "order": 2,
+          "status": "built"
+        },
+        {
+          "activity": "array-rows-skip-count",
+          "role": "primary",
+          "order": 3,
+          "status": "built"
+        }
+      ]
+    },
+    {
+      "id": "G1-OP-14",
+      "topic": "OP",
+      "order": 14,
+      "competencyId": "math.addition.number-bonds-within-10",
+      "referenceRows": [
+        "G1.AS.2"
+      ],
+      "title": {
+        "en": "Add and subtract within 10 fluently",
+        "fr": "Additionner et soustraire dans 10 avec aisance"
+      },
+      "description": {
+        "en": "Recalls sums and differences within 10 instantly. Example: 7 − 4 = 3 and 6 + 3 = 9 without counting.",
+        "fr": "Connaît tout de suite les sommes et les différences dans 10. Exemple : 7 − 4 = 3 et 6 + 3 = 9 sans compter."
+      },
+      "prerequisites": [
+        "G1-OP-13"
+      ],
+      "activities": [
+        {
+          "activity": "syllabus-g1-number-bonds-within-10",
+          "role": "reuse",
+          "order": 1,
+          "status": "built"
+        },
+        {
+          "activity": "within-ten-flash-race",
+          "role": "primary",
+          "order": 2,
+          "status": "built"
+        },
+        {
+          "activity": "ten-frame-facts-puzzle",
+          "role": "primary",
+          "order": 3,
+          "status": "built"
+        }
+      ]
+    },
+    {
+      "id": "G1-FL-1",
+      "topic": "FL",
+      "order": 1,
+      "referenceRows": [
+        "G1.MM.1"
+      ],
+      "title": {
+        "en": "Count on within 20 without fingers",
+        "fr": "Compter en avançant jusqu'à 20 sans les doigts"
+      },
+      "description": {
+        "en": "Adds and subtracts within 20 by counting on or back in the head. Example: 9 + 3 by counting on 10, 11, 12.",
+        "fr": "Additionne et soustrait jusqu'à 20 en comptant en avant ou en arrière dans sa tête. Exemple : 9 + 3 en comptant 10, 11, 12."
+      },
+      "prerequisites": [
+        "K-FL-4"
+      ],
+      "activities": [
+        {
+          "activity": "syllabus-g1-add-subtract-within-20",
+          "role": "primary",
+          "order": 1,
+          "status": "built",
+          "decision": "REDESIGN"
+        },
+        {
+          "activity": "count-on-dice-jump",
+          "role": "primary",
+          "order": 2,
+          "status": "built"
+        }
+      ]
+    },
+    {
+      "id": "G1-FL-2",
+      "topic": "FL",
+      "order": 2,
+      "competencyId": "math.mental-mathematics.add-subtract-within-20",
+      "referenceRows": [
+        "G1.AS.2"
+      ],
+      "title": {
+        "en": "Make ten to add",
+        "fr": "Faire dix pour additionner"
+      },
+      "description": {
+        "en": "Fills a ten, then adds the rest. Example: 8 + 5 as 8 + 2 + 3.",
+        "fr": "Complète une dizaine, puis ajoute le reste. Exemple : 8 + 5 comme 8 + 2 + 3."
+      },
+      "prerequisites": [
+        "G1-FL-1"
+      ],
+      "activities": [
+        {
+          "activity": "make-ten-frames",
+          "role": "primary",
+          "order": 1,
+          "status": "built"
+        },
+        {
+          "activity": "make-ten-card-race",
+          "role": "primary",
+          "order": 2,
+          "status": "built"
+        },
+        {
+          "activity": "syllabus-g1-number-bonds-within-10",
+          "role": "reuse",
+          "order": 3,
+          "status": "built"
+        }
+      ]
+    },
+    {
+      "id": "G1-FL-3",
+      "topic": "FL",
+      "order": 3,
+      "referenceRows": [
+        "G1.MD.3",
+        "G1.MM.2"
+      ],
+      "title": {
+        "en": "Doubles and halves",
+        "fr": "Doubles et moitiés"
+      },
+      "description": {
+        "en": "Recalls doubles to 10 + 10 and halves even numbers to 20. Example: double 7 is 14, half of 14 is 7.",
+        "fr": "Connaît les doubles jusqu'à 10 + 10 et les moitiés des nombres pairs jusqu'à 20. Exemple : le double de 7 est 14, la moitié de 14 est 7."
+      },
+      "prerequisites": [
+        "G1-FL-2"
+      ],
+      "activities": [
+        {
+          "activity": "syllabus-g1-doubles-and-halves",
+          "role": "primary",
+          "order": 1,
+          "status": "built",
+          "decision": "REDESIGN"
+        },
+        {
+          "activity": "double-mirror-dominoes",
+          "role": "primary",
+          "order": 2,
+          "status": "built"
+        }
+      ]
+    },
+    {
+      "id": "G1-FL-4",
+      "topic": "FL",
+      "order": 4,
+      "referenceRows": [
+        "G1.MM.2"
+      ],
+      "title": {
+        "en": "Near doubles",
+        "fr": "Presque-doubles"
+      },
+      "description": {
+        "en": "Uses a double and one more or less. Example: 6 + 7 as double 6 and one more.",
+        "fr": "Utilise un double plus ou moins un. Exemple : 6 + 7 comme le double de 6 plus 1."
+      },
+      "prerequisites": [
+        "G1-FL-3"
+      ],
+      "activities": [
+        {
+          "activity": "syllabus-g1-doubles-and-near-doubles",
+          "role": "primary",
+          "order": 1,
+          "status": "built",
+          "decision": "REDESIGN"
+        },
+        {
+          "activity": "near-double-detective",
+          "role": "primary",
+          "order": 2,
+          "status": "built"
+        }
+      ]
+    },
+    {
+      "id": "G1-FL-5",
+      "topic": "FL",
+      "order": 5,
+      "referenceRows": [
+        "G1.AS.2",
+        "G1.AS.3"
+      ],
+      "title": {
+        "en": "Subtract within 20 by thinking addition",
+        "fr": "Soustraire jusqu'à 20 en pensant à l'addition"
+      },
+      "description": {
+        "en": "Subtracts by finding what to add. Example: 15 − 9, think 9 + 6 = 15.",
+        "fr": "Soustrait en cherchant ce qu'il faut ajouter. Exemple : 15 − 9, penser 9 + 6 = 15."
+      },
+      "prerequisites": [
+        "G1-FL-4"
+      ],
+      "activities": [
+        {
+          "activity": "think-add-to-subtract",
+          "role": "primary",
+          "order": 1,
+          "status": "built"
+        },
+        {
+          "activity": "subtract-through-ten",
+          "role": "primary",
+          "order": 2,
+          "status": "built"
+        }
+      ]
+    },
+    {
+      "id": "G1-FL-6",
+      "topic": "FL",
+      "order": 6,
+      "referenceRows": [
+        "G1.MM.3"
+      ],
+      "title": {
+        "en": "Add or subtract 10 mentally",
+        "fr": "Ajouter ou enlever 10 de tête"
+      },
+      "description": {
+        "en": "Adds or subtracts 10 to or from any 2-digit number. Example: 10 less than 63 is 53.",
+        "fr": "Ajoute ou enlève 10 à n'importe quel nombre à 2 chiffres. Exemple : 10 de moins que 63, c'est 53."
+      },
+      "prerequisites": [
+        "G1-FL-5"
+      ],
+      "activities": [
+        {
+          "activity": "syllabus-g1-adds-subtracts-ten-mentally",
+          "role": "primary",
+          "order": 1,
+          "status": "built",
+          "decision": "REDESIGN"
+        },
+        {
+          "activity": "ten-lift-tower",
+          "role": "primary",
+          "order": 2,
+          "status": "built"
+        }
+      ]
+    },
+    {
+      "id": "G1-FL-7",
+      "topic": "FL",
+      "order": 7,
+      "referenceRows": [
+        "G2.MM.1"
+      ],
+      "label": "introduce-only",
+      "title": {
+        "en": "Bridge ten when adding (47 + 8)",
+        "fr": "Passer la dizaine en additionnant (47 + 8)"
+      },
+      "description": {
+        "en": "Adds a 1-digit number to a 2-digit number across a ten. Example: 47 + 8 = 47 + 3 + 5 = 55.",
+        "fr": "Ajoute un nombre à 1 chiffre à un nombre à 2 chiffres en passant une dizaine. Exemple : 47 + 8 = 47 + 3 + 5 = 55."
+      },
+      "prerequisites": [
+        "G1-FL-6"
+      ],
+      "activities": [
+        {
+          "activity": "syllabus-g2-add-subtract-one-digit-to-two-digit",
+          "role": "reuse",
+          "order": 1,
+          "status": "built"
+        },
+        {
+          "activity": "bridge-the-ten-hopscotch",
+          "role": "primary",
+          "order": 2,
+          "status": "built"
+        }
+      ]
+    },
+    {
+      "id": "G1-FL-8",
+      "topic": "FL",
+      "order": 8,
+      "referenceRows": [
+        "G2.MM.1"
+      ],
+      "label": "introduce-only",
+      "title": {
+        "en": "Bridge ten when subtracting (52 − 7)",
+        "fr": "Passer la dizaine en soustrayant (52 − 7)"
+      },
+      "description": {
+        "en": "Subtracts a 1-digit number across a ten. Example: 52 − 7 = 52 − 2 − 5 = 45.",
+        "fr": "Soustrait un nombre à 1 chiffre en passant une dizaine. Exemple : 52 − 7 = 52 − 2 − 5 = 45."
+      },
+      "prerequisites": [
+        "G1-FL-7"
+      ],
+      "activities": [
+        {
+          "activity": "back-over-ten-hop",
+          "role": "primary",
+          "order": 1,
+          "status": "built"
+        },
+        {
+          "activity": "bridge-down-number-line",
+          "role": "primary",
+          "order": 2,
+          "status": "built"
+        }
+      ]
+    },
+    {
+      "id": "G1-FL-9",
+      "topic": "FL",
+      "order": 9,
+      "referenceRows": [
+        "G2.MM.4"
+      ],
+      "label": "introduce-only",
+      "title": {
+        "en": "Derive tens facts from number facts",
+        "fr": "Déduire les calculs de dizaines d'un calcul simple"
+      },
+      "description": {
+        "en": "Uses a fact to 10 to know the tens fact. Example: 3 + 7 = 10 so 30 + 70 = 100.",
+        "fr": "Utilise un calcul dans 10 pour connaître celui des dizaines. Exemple : 3 + 7 = 10 donc 30 + 70 = 100."
+      },
+      "prerequisites": [
+        "G1-FL-8"
+      ],
+      "activities": [
+        {
+          "activity": "syllabus-g2-uses-number-facts-to-10-to-know-multiples-of-10",
+          "role": "primary",
+          "order": 1,
+          "status": "built",
+          "decision": "REDESIGN",
+          "regrade": "g2"
+        },
+        {
+          "activity": "tens-twin-facts",
+          "role": "primary",
+          "order": 2,
+          "status": "built"
+        }
+      ]
+    },
+    {
+      "id": "G1-FL-10",
+      "topic": "FL",
+      "order": 10,
+      "referenceRows": [
+        "G3.MM.1"
+      ],
+      "label": "introduce-only",
+      "title": {
+        "en": "2-digit ± 2-digit mentally",
+        "fr": "Calculer de tête à 2 chiffres"
+      },
+      "description": {
+        "en": "Meets splitting or compensating in the head, never gating. Example: 34 + 20 + 5, or 38 + 20 − 1.",
+        "fr": "Découvre la décomposition ou la compensation de tête, sans jamais en faire un obstacle. Exemple : 34 + 20 + 5, ou 38 + 20 − 1."
+      },
+      "prerequisites": [
+        "G1-FL-9"
+      ],
+      "activities": [
+        {
+          "activity": "syllabus-g3-add-subtract-two-two-digit-mentally",
+          "role": "primary",
+          "order": 1,
+          "status": "built",
+          "decision": "REDESIGN",
+          "regrade": "g3"
+        },
+        {
+          "activity": "partition-and-jump",
+          "role": "primary",
+          "order": 2,
+          "status": "built"
+        }
+      ]
+    },
+    {
+      "id": "G1-NT-1",
+      "topic": "NT",
+      "order": 1,
+      "competencyId": "math.number-sense.odd-even-numbers-and-doubles",
+      "referenceRows": [
+        "G2.NUM.6"
+      ],
+      "label": "introduce-only",
+      "title": {
+        "en": "Odd and even by pairing",
+        "fr": "Pair et impair en faisant des paires"
+      },
+      "description": {
+        "en": "Pairs objects and sees whether one is left over. Example: 14 pairs off with none left, so it is even.",
+        "fr": "Fait des paires d'objets et regarde s'il en reste un. Exemple : 14 forme des paires sans reste, il est pair."
+      },
+      "prerequisites": [
+        "K-NT-2"
+      ],
+      "activities": [
+        {
+          "activity": "odd-even-pairing-trains",
+          "role": "primary",
+          "order": 1,
+          "status": "built"
+        },
+        {
+          "activity": "pair-up-party",
+          "role": "primary",
+          "order": 2,
+          "status": "built"
+        }
+      ]
+    },
+    {
+      "id": "G1-NT-2",
+      "topic": "NT",
+      "order": 2,
+      "competencyId": "math.number-sense.odd-even-numbers-and-doubles",
+      "referenceRows": [
+        "G2.NUM.6"
+      ],
+      "label": "introduce-only",
+      "title": {
+        "en": "Odd and even on the 100-square and by last digit",
+        "fr": "Pair ou impair : tableau de 100 et dernier chiffre"
+      },
+      "description": {
+        "en": "Sees odd and even stripes and decides from the last digit. Example: 38 ends in 8, so it is even.",
+        "fr": "Voit les bandes de pairs et d'impairs et décide d'après le dernier chiffre. Exemple : 38 finit par 8, il est pair."
+      },
+      "prerequisites": [
+        "G1-NT-1"
+      ],
+      "activities": [
+        {
+          "activity": "hundred-square-patterns",
+          "role": "primary",
+          "order": 1,
+          "status": "built"
+        },
+        {
+          "activity": "last-digit-sorter",
+          "role": "primary",
+          "order": 2,
+          "status": "built"
+        }
+      ]
+    },
+    {
+      "id": "G1-NT-3",
+      "topic": "NT",
+      "order": 3,
+      "competencyId": "math.number-sense.odd-even-numbers-and-doubles",
+      "referenceRows": [
+        "G2.NUM.6"
+      ],
+      "label": "introduce-only",
+      "title": {
+        "en": "An even number is a double",
+        "fr": "Un nombre pair est un double"
+      },
+      "description": {
+        "en": "Writes an even number as a double. Example: 14 = 7 + 7.",
+        "fr": "Écrit un nombre pair comme un double. Exemple : 14 = 7 + 7."
+      },
+      "prerequisites": [
+        "G1-NT-2"
+      ],
+      "activities": [
+        {
+          "activity": "syllabus-g2-odd-even-numbers-and-doubles",
+          "role": "primary",
+          "order": 1,
+          "status": "built",
+          "decision": "REDESIGN",
+          "regrade": "g2"
+        },
+        {
+          "activity": "double-it-split",
+          "role": "primary",
+          "order": 2,
+          "status": "built"
+        }
+      ]
+    },
+    {
+      "id": "G1-FR-1",
+      "topic": "FR",
+      "order": 1,
+      "competencyId": "math.fractions.splits-shapes-into-equal-shares",
+      "referenceRows": [
+        "G2.FR.1",
+        "G1.FR.1"
+      ],
+      "title": {
+        "en": "Equal and unequal shares",
+        "fr": "Parts égales et parts inégales"
+      },
+      "description": {
+        "en": "Splits a shape into equal shares and rejects unequal splits. Example: folds a rectangle into two matching parts.",
+        "fr": "Partage une forme en parts égales et refuse les partages inégaux. Exemple : plie un rectangle en deux parties identiques."
+      },
+      "prerequisites": [
+        "K-FR-4"
+      ],
+      "activities": [
+        {
+          "activity": "syllabus-g2-splits-shapes-into-equal-shares",
+          "role": "primary",
+          "order": 1,
+          "status": "built",
+          "decision": "REDESIGN",
+          "regrade": "g2"
+        },
+        {
+          "activity": "shape-splitter",
+          "role": "primary",
+          "order": 2,
+          "status": "built"
+        }
+      ]
+    },
+    {
+      "id": "G1-FR-2",
+      "topic": "FR",
+      "order": 2,
+      "competencyId": "math.fractions.thirds-quarters-fifths",
+      "referenceRows": [
+        "G2.FR.1",
+        "G1.FR.1"
+      ],
+      "label": "introduce-only",
+      "title": {
+        "en": "Halves, thirds and quarters by name",
+        "fr": "Moitiés, tiers et quarts par leur nom"
+      },
+      "description": {
+        "en": "Names shares of 2, 3 or 4, knowing equal shares need not look alike. Example: two different cuts of a square can both be quarters.",
+        "fr": "Nomme les parts quand on partage en 2, 3 ou 4, en sachant que des parts égales n'ont pas toujours le même aspect. Exemple : deux découpes différentes d'un carré peuvent toutes deux donner des quarts."
+      },
+      "prerequisites": [
+        "G1-FR-1"
+      ],
+      "activities": [
+        {
+          "activity": "syllabus-g2-thirds-quarters-fifths",
+          "role": "primary",
+          "order": 1,
+          "status": "built",
+          "decision": "REDESIGN",
+          "regrade": "g2"
+        },
+        {
+          "activity": "same-share-different-shape",
+          "role": "primary",
+          "order": 2,
+          "status": "built"
+        }
+      ]
+    },
+    {
+      "id": "G1-FR-3",
+      "topic": "FR",
+      "order": 3,
+      "competencyId": "math.fractions.reads-writes-fractions-and-matches-pictures",
+      "referenceRows": [
+        "G2.FR.2"
+      ],
+      "label": "introduce-only",
+      "title": {
+        "en": "Read and write 1/2, 1/3, 1/4",
+        "fr": "Lire et écrire 1/2, 1/3, 1/4"
+      },
+      "description": {
+        "en": "Reads and writes unit fractions and matches them to pictures. Example: writes 1/4 for one of four parts.",
+        "fr": "Lit et écrit les fractions unitaires et les associe à des images. Exemple : écrit 1/4 pour une part sur quatre."
+      },
+      "prerequisites": [
+        "G1-FR-2"
+      ],
+      "activities": [
+        {
+          "activity": "syllabus-g2-reads-writes-fractions-and-matches-pictures",
+          "role": "primary",
+          "order": 1,
+          "status": "built",
+          "decision": "REDESIGN",
+          "regrade": "g2"
+        },
+        {
+          "activity": "fraction-card-match",
+          "role": "primary",
+          "order": 2,
+          "status": "built"
+        }
+      ]
+    },
+    {
+      "id": "G1-FR-4",
+      "topic": "FR",
+      "order": 4,
+      "competencyId": "math.fractions.splits-shapes-into-equal-shares",
+      "referenceRows": [
+        "G2.FR.2"
+      ],
+      "label": "introduce-only",
+      "title": {
+        "en": "Three quarters",
+        "fr": "Trois quarts"
+      },
+      "description": {
+        "en": "Shades and names 3/4 as three of four equal parts. Example: shades 3/4 of a rectangle cut four ways.",
+        "fr": "Colorie et nomme 3/4 comme trois parts égales sur quatre. Exemple : colorie 3/4 d'un rectangle coupé en quatre."
+      },
+      "prerequisites": [
+        "G1-FR-3"
+      ],
+      "activities": [
+        {
+          "activity": "shade-three-quarters",
+          "role": "primary",
+          "order": 1,
+          "status": "built"
+        },
+        {
+          "activity": "fraction-pizza-orders",
+          "role": "primary",
+          "order": 2,
+          "status": "built"
+        }
+      ]
+    },
+    {
+      "id": "G1-FR-5",
+      "topic": "FR",
+      "order": 5,
+      "competencyId": "math.fractions.splits-shapes-into-equal-shares",
+      "referenceRows": [
+        "G2.FR.4"
+      ],
+      "label": "introduce-only",
+      "title": {
+        "en": "Two quarters equal one half",
+        "fr": "Deux quarts font une moitié"
+      },
+      "description": {
+        "en": "Sees 2/4 and 1/2 are the same amount. Example: folds a half into two quarters.",
+        "fr": "Voit que 2/4 et 1/2 représentent la même quantité. Exemple : plie une moitié en deux quarts."
+      },
+      "prerequisites": [
+        "G1-FR-4"
+      ],
+      "activities": [
+        {
+          "activity": "two-quarters-make-a-half",
+          "role": "primary",
+          "order": 1,
+          "status": "built"
+        },
+        {
+          "activity": "fold-and-compare",
+          "role": "primary",
+          "order": 2,
+          "status": "built"
+        }
+      ]
+    },
+    {
+      "id": "G1-FR-6",
+      "topic": "FR",
+      "order": 6,
+      "competencyId": "math.fractions.half-and-quarter-of-a-set",
+      "referenceRows": [
+        "G1.FR.2"
+      ],
+      "title": {
+        "en": "Half of a set",
+        "fr": "La moitié d'un ensemble"
+      },
+      "description": {
+        "en": "Shares a small set into two equal groups. Example: half of 8 is 4.",
+        "fr": "Partage un petit ensemble en deux groupes égaux. Exemple : la moitié de 8, c'est 4."
+      },
+      "prerequisites": [
+        "G1-FR-5"
+      ],
+      "activities": [
+        {
+          "activity": "syllabus-g1-half-and-quarter-of-a-set",
+          "role": "primary",
+          "order": 1,
+          "status": "built",
+          "decision": "REDESIGN"
+        },
+        {
+          "activity": "fair-halves-sort",
+          "role": "primary",
+          "order": 2,
+          "status": "built"
+        }
+      ]
+    },
+    {
+      "id": "G1-FR-7",
+      "topic": "FR",
+      "order": 7,
+      "competencyId": "math.fractions.finds-fraction-of-a-quantity",
+      "referenceRows": [
+        "G2.FR.3"
+      ],
+      "label": "introduce-only",
+      "title": {
+        "en": "A third or quarter of a set",
+        "fr": "Un tiers ou un quart d'un ensemble"
+      },
+      "description": {
+        "en": "Finds a third or quarter of a small set, then a non-unit share. Example: 1/4 of 12 is 3, and 3/4 of 12 is 9.",
+        "fr": "Trouve un tiers ou un quart d'un petit ensemble, puis une part de plusieurs unités. Exemple : 1/4 de 12, c'est 3, et 3/4 de 12, c'est 9."
+      },
+      "prerequisites": [
+        "G1-FR-6"
+      ],
+      "activities": [
+        {
+          "activity": "syllabus-g2-finds-fraction-of-a-quantity",
+          "role": "primary",
+          "order": 1,
+          "status": "built",
+          "decision": "REDESIGN",
+          "regrade": "g2"
+        },
+        {
+          "activity": "quarter-the-cubes",
+          "role": "primary",
+          "order": 2,
+          "status": "built"
+        }
+      ]
+    },
+    {
+      "id": "G1-FR-8",
+      "topic": "FR",
+      "order": 8,
+      "competencyId": "math.fractions.counts-in-halves-and-quarters",
+      "referenceRows": [
+        "G2.FR.5"
+      ],
+      "label": "introduce-only",
+      "title": {
+        "en": "Count in halves and quarters",
+        "fr": "Compter en demis et en quarts"
+      },
+      "description": {
+        "en": "Counts along a track in halves and quarters. Example: 1/4, 1/2, 3/4, 1, 1 1/4.",
+        "fr": "Compte le long d'une piste en demis et en quarts. Exemple : 1/4, 1/2, 3/4, 1, 1 1/4."
+      },
+      "prerequisites": [
+        "G1-FR-7"
+      ],
+      "activities": [
+        {
+          "activity": "syllabus-g2-counts-in-halves-and-quarters",
+          "role": "primary",
+          "order": 1,
+          "status": "built",
+          "decision": "REDESIGN",
+          "regrade": "g2"
+        },
+        {
+          "activity": "g2-count-halves-quarters",
+          "role": "primary",
+          "order": 2,
+          "status": "built"
+        }
+      ]
+    },
+    {
+      "id": "G1-ALG-1",
+      "topic": "ALG",
+      "order": 1,
+      "competencyId": "math.algebra.equals-means-the-same-as",
+      "referenceRows": [
+        "G1.ALG.1"
+      ],
+      "title": {
+        "en": "The equals sign means \"the same as\"",
+        "fr": "Le signe égal veut dire « pareil que »"
+      },
+      "description": {
+        "en": "Reads = as balance. Example: 3 + 4 = 5 + 2.",
+        "fr": "Lit = comme un équilibre. Exemple : 3 + 4 = 5 + 2."
+      },
+      "prerequisites": [
+        "K-ALG-5"
+      ],
+      "activities": [
+        {
+          "activity": "syllabus-g1-equals-means-the-same-as",
+          "role": "primary",
+          "order": 1,
+          "status": "built",
+          "decision": "REDESIGN"
+        },
+        {
+          "activity": "balance-the-scale",
+          "role": "primary",
+          "order": 2,
+          "status": "built"
+        }
+      ]
+    },
+    {
+      "id": "G1-ALG-2",
+      "topic": "ALG",
+      "order": 2,
+      "competencyId": "math.algebra.equals-means-the-same-as",
+      "referenceRows": [
+        "G1.ALG.1"
+      ],
+      "title": {
+        "en": "True or false equations",
+        "fr": "Égalités vraies ou fausses"
+      },
+      "description": {
+        "en": "Judges a statement true or false. Example: 7 = 8 − 1 is true.",
+        "fr": "Juge si une égalité est vraie ou fausse. Exemple : 7 = 8 − 1 est vrai."
+      },
+      "prerequisites": [
+        "G1-ALG-1"
+      ],
+      "activities": [
+        {
+          "activity": "true-or-false-sentences",
+          "role": "primary",
+          "order": 1,
+          "status": "built"
+        },
+        {
+          "activity": "equation-sorter",
+          "role": "primary",
+          "order": 2,
+          "status": "built"
+        }
+      ]
+    },
+    {
+      "id": "G1-ALG-3",
+      "topic": "ALG",
+      "order": 3,
+      "competencyId": "math.algebra.finds-missing-number",
+      "referenceRows": [
+        "G1.ALG.2"
+      ],
+      "title": {
+        "en": "Missing addend or result",
+        "fr": "Terme manquant ou résultat manquant"
+      },
+      "description": {
+        "en": "Finds the missing number in an addition or at the end. Example: 8 + ? = 11.",
+        "fr": "Trouve le nombre manquant dans une addition ou à la fin. Exemple : 8 + ? = 11."
+      },
+      "prerequisites": [
+        "G1-ALG-2"
+      ],
+      "activities": [
+        {
+          "activity": "syllabus-g1-finds-missing-number",
+          "role": "primary",
+          "order": 1,
+          "status": "built",
+          "decision": "REDESIGN"
+        },
+        {
+          "activity": "mystery-box-sums",
+          "role": "primary",
+          "order": 2,
+          "status": "built"
+        }
+      ]
+    },
+    {
+      "id": "G1-ALG-4",
+      "topic": "ALG",
+      "order": 4,
+      "competencyId": "math.mathematical-reasoning.finds-missing-number-in-equation",
+      "referenceRows": [
+        "G1.ALG.2"
+      ],
+      "title": {
+        "en": "Missing start or subtrahend",
+        "fr": "Départ manquant ou nombre soustrait manquant"
+      },
+      "description": {
+        "en": "Finds the missing number at the start or in a subtraction. Example: ? − 3 = 5.",
+        "fr": "Trouve le nombre manquant au début ou dans une soustraction. Exemple : ? − 3 = 5."
+      },
+      "prerequisites": [
+        "G1-ALG-3"
+      ],
+      "activities": [
+        {
+          "activity": "syllabus-g2-finds-missing-number-in-equation",
+          "role": "reuse",
+          "order": 1,
+          "status": "built"
+        },
+        {
+          "activity": "hidden-start-puzzles",
+          "role": "primary",
+          "order": 2,
+          "status": "built"
+        }
+      ]
+    },
+    {
+      "id": "G1-ALG-5",
+      "topic": "ALG",
+      "order": 5,
+      "competencyId": "math.mathematical-reasoning.continues-repeating-pattern",
+      "referenceRows": [
+        "G1.ALG.3"
+      ],
+      "title": {
+        "en": "Extend a repeating pattern",
+        "fr": "Prolonger une suite qui se répète"
+      },
+      "description": {
+        "en": "Continues and describes a repeating pattern. Example: red, blue, blue, red, blue, blue…",
+        "fr": "Continue et décrit une suite qui se répète. Exemple : rouge, bleu, bleu, rouge, bleu, bleu…"
+      },
+      "prerequisites": [
+        "G1-ALG-4"
+      ],
+      "activities": [
+        {
+          "activity": "syllabus-g1-continues-repeating-pattern",
+          "role": "primary",
+          "order": 1,
+          "status": "built",
+          "decision": "REDESIGN"
+        },
+        {
+          "activity": "pattern-train-builder",
+          "role": "primary",
+          "order": 2,
+          "status": "built"
+        }
+      ]
+    },
+    {
+      "id": "G1-ALG-6",
+      "topic": "ALG",
+      "order": 6,
+      "competencyId": "math.algebra.extends-number-pattern-and-states-rule",
+      "referenceRows": [
+        "G1.ALG.3"
+      ],
+      "title": {
+        "en": "Number patterns and their rule",
+        "fr": "Suites de nombres et leur règle"
+      },
+      "description": {
+        "en": "Extends a number pattern and states the rule. Example: 2, 4, 6, 8 is \"add 2\".",
+        "fr": "Prolonge une suite de nombres et énonce la règle. Exemple : 2, 4, 6, 8 suit la règle « ajouter 2 »."
+      },
+      "prerequisites": [
+        "G1-ALG-5"
+      ],
+      "activities": [
+        {
+          "activity": "pattern-detective",
+          "role": "primary",
+          "order": 1,
+          "status": "built"
+        },
+        {
+          "activity": "rule-machine-peek",
+          "role": "primary",
+          "order": 2,
+          "status": "built"
+        }
+      ]
+    },
+    {
+      "id": "G1-ALG-7",
+      "topic": "ALG",
+      "order": 7,
+      "competencyId": "math.algebra.extends-growing-shape-pattern",
+      "referenceRows": [
+        "G1.ALG.3"
+      ],
+      "title": {
+        "en": "Growing shape patterns",
+        "fr": "Suites de formes qui grandissent"
+      },
+      "description": {
+        "en": "Extends a growing shape pattern and says how it grows. Example: a staircase grows by one tile each step.",
+        "fr": "Prolonge une suite de formes qui grandit et dit comment elle grandit. Exemple : un escalier gagne une tuile à chaque marche."
+      },
+      "prerequisites": [
+        "G1-ALG-6"
+      ],
+      "activities": [
+        {
+          "activity": "growing-tile-staircase",
+          "role": "primary",
+          "order": 1,
+          "status": "built"
+        },
+        {
+          "activity": "next-shape-builder",
+          "role": "primary",
+          "order": 2,
+          "status": "built"
+        }
+      ]
+    },
+    {
+      "id": "G1-MEA-1",
+      "topic": "MEA",
+      "order": 1,
+      "competencyId": "math.measurement.orders-and-compares-lengths",
+      "referenceRows": [
+        "G1.MEA.1"
+      ],
+      "title": {
+        "en": "Order lengths directly",
+        "fr": "Ranger des longueurs en les comparant directement"
+      },
+      "description": {
+        "en": "Orders three objects by length. Example: pencil, crayon, rubber from longest.",
+        "fr": "Range trois objets selon leur longueur. Exemple : crayon, feutre, gomme, du plus long au plus court."
+      },
+      "prerequisites": [
+        "K-MEA-6"
+      ],
+      "activities": [
+        {
+          "activity": "syllabus-g1-orders-and-compares-lengths",
+          "role": "primary",
+          "order": 1,
+          "status": "built",
+          "decision": "REDESIGN"
+        },
+        {
+          "activity": "g1-compare-order-length",
+          "role": "primary",
+          "order": 2,
+          "status": "built"
+        }
+      ]
+    },
+    {
+      "id": "G1-MEA-2",
+      "topic": "MEA",
+      "order": 2,
+      "competencyId": "math.measurement.orders-and-compares-lengths",
+      "referenceRows": [
+        "G1.MEA.1"
+      ],
+      "title": {
+        "en": "Compare lengths using a third object",
+        "fr": "Comparer des longueurs avec un troisième objet"
+      },
+      "description": {
+        "en": "Compares two objects that cannot sit side by side using string or a stick. Example: does the table fit the door?",
+        "fr": "Compare deux objets qu'on ne peut pas mettre côte à côte avec une ficelle ou un bâton. Exemple : la table passe-t-elle par la porte ?"
+      },
+      "prerequisites": [
+        "G1-MEA-1"
+      ],
+      "activities": [
+        {
+          "activity": "string-stick-compare",
+          "role": "primary",
+          "order": 1,
+          "status": "built"
+        },
+        {
+          "activity": "fit-through-the-door",
+          "role": "primary",
+          "order": 2,
+          "status": "built"
+        }
+      ]
+    },
+    {
+      "id": "G1-MEA-3",
+      "topic": "MEA",
+      "order": 3,
+      "competencyId": "math.measurement.orders-and-compares-lengths",
+      "referenceRows": [
+        "G1.MEA.2"
+      ],
+      "title": {
+        "en": "Measure with units end to end",
+        "fr": "Mesurer avec des unités bout à bout"
+      },
+      "description": {
+        "en": "Lays identical units with no gaps or overlaps. Example: the pencil is 6 cubes.",
+        "fr": "Pose des unités identiques sans trou ni chevauchement. Exemple : le crayon mesure 6 cubes."
+      },
+      "prerequisites": [
+        "G1-MEA-2"
+      ],
+      "activities": [
+        {
+          "activity": "g1-nonstandard-units",
+          "role": "primary",
+          "order": 1,
+          "status": "built"
+        },
+        {
+          "activity": "lay-it-end-to-end",
+          "role": "primary",
+          "order": 2,
+          "status": "built"
+        }
+      ]
+    },
+    {
+      "id": "G1-MEA-4",
+      "topic": "MEA",
+      "order": 4,
+      "competencyId": "math.measurement.length-in-cm",
+      "referenceRows": [
+        "G1.MEA.2"
+      ],
+      "title": {
+        "en": "Estimate then measure in units (bridge to standard cm)",
+        "fr": "Estimer puis mesurer en unités (vers le cm)"
+      },
+      "description": {
+        "en": "Guesses a length in units and checks. Example: guesses 5 clips and finds 6.",
+        "fr": "Devine une longueur en unités et vérifie. Exemple : devine 5 trombones et en trouve 6."
+      },
+      "prerequisites": [
+        "G1-MEA-3"
+      ],
+      "activities": [
+        {
+          "activity": "syllabus-g1-length-in-cm",
+          "role": "primary",
+          "order": 1,
+          "status": "built",
+          "decision": "REDESIGN"
+        },
+        {
+          "activity": "guess-the-clips",
+          "role": "primary",
+          "order": 2,
+          "status": "built"
+        },
+        {
+          "activity": "gaps-and-overlaps-error-hunt",
+          "role": "primary",
+          "order": 3,
+          "status": "built"
+        }
+      ]
+    },
+    {
+      "id": "G1-MEA-5",
+      "topic": "MEA",
+      "order": 5,
+      "competencyId": "math.measurement.compares-masses-on-a-balance",
+      "referenceRows": [
+        "G1.MEA.3"
+      ],
+      "title": {
+        "en": "Compare masses on a balance",
+        "fr": "Comparer des masses avec une balance"
+      },
+      "description": {
+        "en": "Says heavier, lighter or balances. Example: the apple is heavier than the pear.",
+        "fr": "Dit plus lourd, plus léger ou en équilibre. Exemple : la pomme est plus lourde que la poire."
+      },
+      "prerequisites": [
+        "G1-MEA-4"
+      ],
+      "activities": [
+        {
+          "activity": "syllabus-g1-compares-masses-on-a-balance",
+          "role": "primary",
+          "order": 1,
+          "status": "built",
+          "decision": "REDESIGN"
+        },
+        {
+          "activity": "g1-mass-balance",
+          "role": "primary",
+          "order": 2,
+          "status": "built"
+        }
+      ]
+    },
+    {
+      "id": "G1-MEA-6",
+      "topic": "MEA",
+      "order": 6,
+      "competencyId": "math.measurement.orders-and-compares-lengths",
+      "referenceRows": [
+        "G1.MEA.3"
+      ],
+      "title": {
+        "en": "Measure mass with uniform units",
+        "fr": "Mesurer une masse avec des unités identiques"
+      },
+      "description": {
+        "en": "Balances an object with identical units. Example: three cubes balance the apple.",
+        "fr": "Équilibre un objet avec des unités identiques. Exemple : trois cubes équilibrent la pomme."
+      },
+      "prerequisites": [
+        "G1-MEA-5"
+      ],
+      "activities": [
+        {
+          "activity": "cubes-to-balance",
+          "role": "primary",
+          "order": 1,
+          "status": "built"
+        },
+        {
+          "activity": "how-many-cubes-weigh",
+          "role": "primary",
+          "order": 2,
+          "status": "built"
+        }
+      ]
+    },
+    {
+      "id": "G1-MEA-7",
+      "topic": "MEA",
+      "order": 7,
+      "competencyId": "math.measurement.compares-capacities",
+      "referenceRows": [
+        "G1.MEA.4"
+      ],
+      "title": {
+        "en": "Compare capacities by pouring",
+        "fr": "Comparer des capacités en versant"
+      },
+      "description": {
+        "en": "Pours between containers to see which holds more. Example: the jug holds more than the cup.",
+        "fr": "Verse d'un récipient à l'autre pour voir lequel contient le plus. Exemple : la carafe contient plus que la tasse."
+      },
+      "prerequisites": [
+        "G1-MEA-6"
+      ],
+      "activities": [
+        {
+          "activity": "syllabus-g1-compares-capacities",
+          "role": "primary",
+          "order": 1,
+          "status": "built",
+          "decision": "REDESIGN"
+        },
+        {
+          "activity": "g1-capacity-pouring",
+          "role": "primary",
+          "order": 2,
+          "status": "built"
+        }
+      ]
+    },
+    {
+      "id": "G1-MEA-8",
+      "topic": "MEA",
+      "order": 8,
+      "competencyId": "math.measurement.vocabulary",
+      "referenceRows": [
+        "G1.MEA.4"
+      ],
+      "title": {
+        "en": "Full, half full, empty and measurement words",
+        "fr": "Plein, à moitié plein, vide et mots de mesure"
+      },
+      "description": {
+        "en": "Uses full, half full, empty and the comparison vocabulary. Example: \"the bottle is half full\".",
+        "fr": "Utilise plein, à moitié plein, vide et le vocabulaire de comparaison. Exemple : « la bouteille est à moitié pleine »."
+      },
+      "prerequisites": [
+        "G1-MEA-7"
+      ],
+      "activities": [
+        {
+          "activity": "syllabus-g1-measurement-vocabulary",
+          "role": "primary",
+          "order": 1,
+          "status": "built",
+          "decision": "REDESIGN"
+        },
+        {
+          "activity": "full-half-empty-fill",
+          "role": "primary",
+          "order": 2,
+          "status": "built"
+        }
+      ]
+    },
+    {
+      "id": "G1-TIM-1",
+      "topic": "TIM",
+      "order": 1,
+      "competencyId": "math.time.hour-half-hour",
+      "referenceRows": [
+        "G1.TIM.1"
+      ],
+      "title": {
+        "en": "Read the hour",
+        "fr": "Lire l'heure juste"
+      },
+      "description": {
+        "en": "Reads and sets o'clock on analogue and digital clocks. Example: 7 o'clock.",
+        "fr": "Lit et règle les heures pile sur des horloges à aiguilles et numériques. Exemple : 7 heures."
+      },
+      "prerequisites": [
+        "K-TIM-7"
+      ],
+      "activities": [
+        {
+          "activity": "syllabus-g1-time-hour-half-hour",
+          "role": "primary",
+          "order": 1,
+          "status": "built",
+          "decision": "REDESIGN"
+        },
+        {
+          "activity": "set-the-clock-hour",
+          "role": "primary",
+          "order": 2,
+          "status": "built"
+        }
+      ]
+    },
+    {
+      "id": "G1-TIM-2",
+      "topic": "TIM",
+      "order": 2,
+      "competencyId": "math.time.hour-half-hour",
+      "referenceRows": [
+        "G1.TIM.1"
+      ],
+      "title": {
+        "en": "Read the half hour",
+        "fr": "Lire la demi-heure"
+      },
+      "description": {
+        "en": "Reads and sets half past. Example: half past 3.",
+        "fr": "Lit et règle l'heure et demie. Exemple : 3 heures et demie."
+      },
+      "prerequisites": [
+        "G1-TIM-1"
+      ],
+      "activities": [
+        {
+          "activity": "half-past-clock-set",
+          "role": "primary",
+          "order": 1,
+          "status": "built"
+        },
+        {
+          "activity": "hour-or-half-sort",
+          "role": "primary",
+          "order": 2,
+          "status": "built"
+        }
+      ]
+    },
+    {
+      "id": "G1-TIM-3",
+      "topic": "TIM",
+      "order": 3,
+      "competencyId": "math.time.hour-half-hour",
+      "referenceRows": [
+        "G1.TIM.1"
+      ],
+      "title": {
+        "en": "Match analogue and digital time",
+        "fr": "Associer heure à aiguilles et heure numérique"
+      },
+      "description": {
+        "en": "Matches a clock face to its digital display and writes it. Example: 3:30 is half past 3.",
+        "fr": "Associe un cadran à son affichage numérique et l'écrit. Exemple : 3:30, c'est 3 heures et demie."
+      },
+      "prerequisites": [
+        "G1-TIM-2"
+      ],
+      "activities": [
+        {
+          "activity": "clock-match-snap",
+          "role": "primary",
+          "order": 1,
+          "status": "built"
+        },
+        {
+          "activity": "digital-twin-writer",
+          "role": "primary",
+          "order": 2,
+          "status": "built"
+        }
+      ]
+    },
+    {
+      "id": "G1-TIM-4",
+      "topic": "TIM",
+      "order": 4,
+      "competencyId": "math.time.compares-and-orders-durations",
+      "referenceRows": [
+        "G1.TIM.3"
+      ],
+      "title": {
+        "en": "Compare and order durations",
+        "fr": "Comparer et ranger des durées"
+      },
+      "description": {
+        "en": "Says which takes longer and orders events by length. Example: eating lunch takes longer than washing hands.",
+        "fr": "Dit ce qui dure le plus longtemps et range des événements selon leur durée. Exemple : déjeuner dure plus longtemps que se laver les mains."
+      },
+      "prerequisites": [
+        "G1-TIM-3"
+      ],
+      "activities": [
+        {
+          "activity": "syllabus-g1-compares-and-orders-durations",
+          "role": "primary",
+          "order": 1,
+          "status": "built",
+          "decision": "REDESIGN"
+        },
+        {
+          "activity": "race-the-sand-timer",
+          "role": "primary",
+          "order": 2,
+          "status": "built"
+        }
+      ]
+    },
+    {
+      "id": "G1-TIM-5",
+      "topic": "TIM",
+      "order": 5,
+      "competencyId": "math.time.hour-half-hour",
+      "referenceRows": [
+        "G1.TIM.3"
+      ],
+      "title": {
+        "en": "Rough units of time",
+        "fr": "Unités de temps approximatives"
+      },
+      "description": {
+        "en": "Picks seconds, minutes, hours, days or weeks for an event. Example: brushing teeth takes minutes, a school day hours, a holiday weeks.",
+        "fr": "Choisit secondes, minutes, heures, jours ou semaines pour un événement. Exemple : se brosser les dents prend des minutes, une journée d'école des heures, des vacances des semaines."
+      },
+      "prerequisites": [
+        "G1-TIM-4"
+      ],
+      "activities": [
+        {
+          "activity": "seconds-minutes-hours-sort",
+          "role": "primary",
+          "order": 1,
+          "status": "built"
+        },
+        {
+          "activity": "how-long-does-it-take",
+          "role": "primary",
+          "order": 2,
+          "status": "built"
+        }
+      ]
+    },
+    {
+      "id": "G1-TIM-6",
+      "topic": "TIM",
+      "order": 6,
+      "competencyId": "math.time.hour-half-hour",
+      "referenceRows": [
+        "G1.TIM.2"
+      ],
+      "title": {
+        "en": "Days of the week in order",
+        "fr": "Les jours de la semaine dans l'ordre"
+      },
+      "description": {
+        "en": "Names the days in order, with before and after. Example: the day after Tuesday is Wednesday.",
+        "fr": "Nomme les jours dans l'ordre, avec avant et après. Exemple : le jour après mardi est mercredi."
+      },
+      "prerequisites": [
+        "G1-TIM-5"
+      ],
+      "activities": [
+        {
+          "activity": "days-of-week-order",
+          "role": "primary",
+          "order": 1,
+          "status": "built"
+        },
+        {
+          "activity": "yesterday-today-tomorrow",
+          "role": "primary",
+          "order": 2,
+          "status": "built"
+        }
+      ]
+    },
+    {
+      "id": "G1-TIM-7",
+      "topic": "TIM",
+      "order": 7,
+      "competencyId": "math.time.months-and-seasons",
+      "referenceRows": [
+        "G1.TIM.2"
+      ],
+      "title": {
+        "en": "Months and seasons in order",
+        "fr": "Les mois et les saisons dans l'ordre"
+      },
+      "description": {
+        "en": "Names the months and seasons in order. Example: after spring comes summer.",
+        "fr": "Nomme les mois et les saisons dans l'ordre. Exemple : après le printemps vient l'été."
+      },
+      "prerequisites": [
+        "G1-TIM-6"
+      ],
+      "activities": [
+        {
+          "activity": "syllabus-g1-months-and-seasons",
+          "role": "primary",
+          "order": 1,
+          "status": "built",
+          "decision": "REDESIGN"
+        },
+        {
+          "activity": "year-wheel-builder",
+          "role": "primary",
+          "order": 2,
+          "status": "built"
+        }
+      ]
+    },
+    {
+      "id": "G1-TIM-8",
+      "topic": "TIM",
+      "order": 8,
+      "competencyId": "math.time.finds-date-on-calendar",
+      "referenceRows": [
+        "G1.TIM.4"
+      ],
+      "title": {
+        "en": "Find a date and weekday on a calendar",
+        "fr": "Trouver une date et un jour sur un calendrier"
+      },
+      "description": {
+        "en": "Reads a monthly calendar. Example: finds the third Friday.",
+        "fr": "Lit un calendrier mensuel. Exemple : trouve le troisième vendredi."
+      },
+      "prerequisites": [
+        "G1-TIM-7"
+      ],
+      "activities": [
+        {
+          "activity": "syllabus-g1-finds-date-on-calendar",
+          "role": "primary",
+          "order": 1,
+          "status": "built",
+          "decision": "REDESIGN"
+        },
+        {
+          "activity": "calendar-treasure-dates",
+          "role": "primary",
+          "order": 2,
+          "status": "built"
+        }
+      ]
+    },
+    {
+      "id": "G1-MON-1",
+      "topic": "MON",
+      "order": 1,
+      "competencyId": "math.money.recognises-coins-and-values",
+      "referenceRows": [
+        "G1.MON.1"
+      ],
+      "title": {
+        "en": "Name coins and notes",
+        "fr": "Nommer les pièces et les billets"
+      },
+      "description": {
+        "en": "Names local coins and notes. Example: points to the 5-coin.",
+        "fr": "Nomme les pièces et les billets de la monnaie locale. Exemple : montre la pièce de 5."
+      },
+      "prerequisites": [
+        "K-MON-2"
+      ],
+      "activities": [
+        {
+          "activity": "syllabus-g1-recognises-coins-and-values",
+          "role": "primary",
+          "order": 1,
+          "status": "built",
+          "decision": "REDESIGN"
+        },
+        {
+          "activity": "coin-snap",
+          "role": "primary",
+          "order": 2,
+          "status": "built"
+        }
+      ]
+    },
+    {
+      "id": "G1-MON-2",
+      "topic": "MON",
+      "order": 2,
+      "competencyId": "math.money.recognises-coins-and-values",
+      "referenceRows": [
+        "G1.MON.1"
+      ],
+      "title": {
+        "en": "Know each coin's value",
+        "fr": "Connaître la valeur de chaque pièce"
+      },
+      "description": {
+        "en": "Knows what each coin and note is worth and swaps equal values. Example: five 1-coins equal one 5-coin.",
+        "fr": "Sait ce que vaut chaque pièce et chaque billet et échange des valeurs égales. Exemple : cinq pièces de 1 valent une pièce de 5."
+      },
+      "prerequisites": [
+        "G1-MON-1"
+      ],
+      "activities": [
+        {
+          "activity": "coin-value-sort",
+          "role": "primary",
+          "order": 1,
+          "status": "built"
+        },
+        {
+          "activity": "coin-swap-shop",
+          "role": "primary",
+          "order": 2,
+          "status": "built"
+        }
+      ]
+    },
+    {
+      "id": "G1-MON-3",
+      "topic": "MON",
+      "order": 3,
+      "competencyId": "math.money.recognises-coins-and-values",
+      "referenceRows": [
+        "G1.MON.2"
+      ],
+      "title": {
+        "en": "Count coins of one value",
+        "fr": "Compter des pièces de même valeur"
+      },
+      "description": {
+        "en": "Counts a row of same coins by skip-counting. Example: four 5-coins is 20.",
+        "fr": "Compte une rangée de pièces identiques en comptant par sauts. Exemple : quatre pièces de 5 font 20."
+      },
+      "prerequisites": [
+        "G1-MON-2"
+      ],
+      "activities": [
+        {
+          "activity": "count-the-fives-purse",
+          "role": "primary",
+          "order": 1,
+          "status": "built"
+        },
+        {
+          "activity": "coin-row-race",
+          "role": "primary",
+          "order": 2,
+          "status": "built"
+        }
+      ]
+    },
+    {
+      "id": "G1-MON-4",
+      "topic": "MON",
+      "order": 4,
+      "competencyId": "math.money.counts-coins-to-20",
+      "referenceRows": [
+        "G1.MON.2"
+      ],
+      "title": {
+        "en": "Count mixed coins to 20",
+        "fr": "Compter des pièces différentes jusqu'à 20"
+      },
+      "description": {
+        "en": "Counts a mixed collection to 20. Example: 5 + 5 + 5 + 2 = 17.",
+        "fr": "Compte un ensemble de pièces différentes jusqu'à 20. Exemple : 5 + 5 + 5 + 2 = 17."
+      },
+      "prerequisites": [
+        "G1-MON-3"
+      ],
+      "activities": [
+        {
+          "activity": "syllabus-g1-counts-coins-to-20",
+          "role": "primary",
+          "order": 1,
+          "status": "built",
+          "decision": "REDESIGN"
+        },
+        {
+          "activity": "purse-total-puzzle",
+          "role": "primary",
+          "order": 2,
+          "status": "built"
+        }
+      ]
+    },
+    {
+      "id": "G1-MON-5",
+      "topic": "MON",
+      "order": 5,
+      "competencyId": "math.money.pays-for-an-item",
+      "referenceRows": [
+        "G1.MON.3"
+      ],
+      "title": {
+        "en": "Pay for an item under 20",
+        "fr": "Payer un objet à moins de 20"
+      },
+      "description": {
+        "en": "Picks coins that pay for an item. Example: three 5-coins and a 2-coin buy a 17 toy.",
+        "fr": "Choisit les pièces pour payer un objet. Exemple : trois pièces de 5 et une pièce de 2 paient un jouet à 17."
+      },
+      "prerequisites": [
+        "G1-MON-4"
+      ],
+      "activities": [
+        {
+          "activity": "syllabus-g1-pays-for-an-item",
+          "role": "primary",
+          "order": 1,
+          "status": "built",
+          "decision": "REDESIGN"
+        },
+        {
+          "activity": "corner-shop-pay",
+          "role": "primary",
+          "order": 2,
+          "status": "built"
+        }
+      ]
+    },
+    {
+      "id": "G1-MON-6",
+      "topic": "MON",
+      "order": 6,
+      "competencyId": "math.money.recognises-coins-and-values",
+      "referenceRows": [
+        "G1.MON.3"
+      ],
+      "title": {
+        "en": "Is the money enough?",
+        "fr": "A-t-on assez d'argent ?"
+      },
+      "description": {
+        "en": "Says whether a purse covers a price. Example: 12 is not enough for 15.",
+        "fr": "Dit si un porte-monnaie couvre un prix. Exemple : 12 ne suffit pas pour 15."
+      },
+      "prerequisites": [
+        "G1-MON-5"
+      ],
+      "activities": [
+        {
+          "activity": "purse-or-price",
+          "role": "primary",
+          "order": 1,
+          "status": "built"
+        },
+        {
+          "activity": "enough-or-short",
+          "role": "primary",
+          "order": 2,
+          "status": "built"
+        }
+      ]
+    },
+    {
+      "id": "G1-GEO-1",
+      "topic": "GEO",
+      "order": 1,
+      "competencyId": "math.geometry.names-2d-3d-shapes",
+      "referenceRows": [
+        "G1.GEO.1"
+      ],
+      "title": {
+        "en": "Name 2D shapes",
+        "fr": "Nommer les figures planes"
+      },
+      "description": {
+        "en": "Names circle, triangle, square, rectangle, pentagon and hexagon. Example: \"that is a hexagon\".",
+        "fr": "Nomme cercle, triangle, carré, rectangle, pentagone et hexagone. Exemple : « ça, c'est un hexagone »."
+      },
+      "prerequisites": [
+        "K-GEO-10"
+      ],
+      "activities": [
+        {
+          "activity": "syllabus-g1-names-2d-3d-shapes",
+          "role": "primary",
+          "order": 1,
+          "status": "built",
+          "decision": "REDESIGN"
+        },
+        {
+          "activity": "shape-name-hunt",
+          "role": "primary",
+          "order": 2,
+          "status": "built"
+        }
+      ]
+    },
+    {
+      "id": "G1-GEO-2",
+      "topic": "GEO",
+      "order": 2,
+      "competencyId": "math.geometry.shape-orientation-invariance",
+      "referenceRows": [
+        "G1.GEO.1"
+      ],
+      "title": {
+        "en": "Shapes in any size and orientation",
+        "fr": "Des formes de toute taille et dans toutes les positions"
+      },
+      "description": {
+        "en": "Knows a shape stays the same when turned or resized. Example: a tilted triangle is still a triangle.",
+        "fr": "Sait qu'une forme reste la même quand on la tourne ou qu'on change sa taille. Exemple : un triangle penché reste un triangle."
+      },
+      "prerequisites": [
+        "G1-GEO-1"
+      ],
+      "activities": [
+        {
+          "activity": "syllabus-g1-shape-orientation-invariance",
+          "role": "primary",
+          "order": 1,
+          "status": "built",
+          "decision": "REDESIGN"
+        },
+        {
+          "activity": "tilted-shape-sort",
+          "role": "primary",
+          "order": 2,
+          "status": "built"
+        }
+      ]
+    },
+    {
+      "id": "G1-GEO-3",
+      "topic": "GEO",
+      "order": 3,
+      "competencyId": "math.geometry.names-2d-3d-shapes",
+      "referenceRows": [
+        "G1.GEO.3"
+      ],
+      "title": {
+        "en": "What makes a triangle a triangle",
+        "fr": "Ce qui fait un triangle"
+      },
+      "description": {
+        "en": "Says it is closed with 3 straight sides, and colour and size do not matter. Example: rejects a shape with a curved side.",
+        "fr": "Dit qu'il est fermé avec 3 côtés droits, et que la couleur et la taille n'y changent rien. Exemple : refuse une forme avec un côté courbe."
+      },
+      "prerequisites": [
+        "G1-GEO-2"
+      ],
+      "activities": [
+        {
+          "activity": "what-makes-a-triangle",
+          "role": "primary",
+          "order": 1,
+          "status": "built"
+        },
+        {
+          "activity": "sides-and-corners-count",
+          "role": "primary",
+          "order": 2,
+          "status": "built"
+        }
+      ]
+    },
+    {
+      "id": "G1-GEO-4",
+      "topic": "GEO",
+      "order": 4,
+      "competencyId": "math.geometry.names-2d-3d-shapes",
+      "referenceRows": [
+        "G1.GEO.2"
+      ],
+      "title": {
+        "en": "Name 3D solids",
+        "fr": "Nommer les solides 3D"
+      },
+      "description": {
+        "en": "Names cube, cuboid, sphere, cylinder, cone and pyramid. Example: picks the cone from a bag.",
+        "fr": "Nomme cube, pavé droit, sphère, cylindre, cône et pyramide. Exemple : choisit le cône dans un sac."
+      },
+      "prerequisites": [
+        "G1-GEO-3"
+      ],
+      "activities": [
+        {
+          "activity": "syllabus-g1-names-2d-3d-shapes",
+          "role": "reuse",
+          "order": 1,
+          "status": "built"
+        },
+        {
+          "activity": "mystery-solid-bag",
+          "role": "primary",
+          "order": 2,
+          "status": "built"
+        }
+      ]
+    },
+    {
+      "id": "G1-GEO-5",
+      "topic": "GEO",
+      "order": 5,
+      "competencyId": "math.geometry.matches-3d-shapes-to-objects",
+      "referenceRows": [
+        "G1.GEO.2"
+      ],
+      "title": {
+        "en": "Link solids to everyday objects",
+        "fr": "Relier les solides aux objets du quotidien"
+      },
+      "description": {
+        "en": "Matches solids to things around us. Example: a can is a cylinder.",
+        "fr": "Associe des solides à des objets autour de nous. Exemple : une boîte de conserve est un cylindre."
+      },
+      "prerequisites": [
+        "G1-GEO-4"
+      ],
+      "activities": [
+        {
+          "activity": "syllabus-g1-matches-3d-shapes-to-objects",
+          "role": "primary",
+          "order": 1,
+          "status": "built",
+          "decision": "REDESIGN"
+        },
+        {
+          "activity": "shape-scavenger-hunt",
+          "role": "primary",
+          "order": 2,
+          "status": "built"
+        }
+      ]
+    },
+    {
+      "id": "G1-GEO-6",
+      "topic": "GEO",
+      "order": 6,
+      "competencyId": "math.geometry.builds-composite-shapes",
+      "referenceRows": [
+        "G1.GEO.4"
+      ],
+      "title": {
+        "en": "Build composite shapes",
+        "fr": "Construire des formes composées"
+      },
+      "description": {
+        "en": "Builds a bigger shape from others, in 2D and from 3D blocks. Example: a house from a square and a triangle, or a tower model from cubes and cuboids.",
+        "fr": "Construit une forme plus grande avec d'autres, en 2D et avec des blocs 3D. Exemple : une maison avec un carré et un triangle, ou une tour avec des cubes et des pavés."
+      },
+      "prerequisites": [
+        "G1-GEO-5"
+      ],
+      "activities": [
+        {
+          "activity": "syllabus-g1-builds-composite-shapes",
+          "role": "primary",
+          "order": 1,
+          "status": "built",
+          "decision": "REDESIGN"
+        },
+        {
+          "activity": "tangram-house",
+          "role": "primary",
+          "order": 2,
+          "status": "built"
+        },
+        {
+          "activity": "block-tower-model",
+          "role": "primary",
+          "order": 3,
+          "status": "built"
+        }
+      ]
+    },
+    {
+      "id": "G1-GEO-7",
+      "topic": "GEO",
+      "order": 7,
+      "competencyId": "math.geometry.copies-a-figure-on-a-grid",
+      "referenceRows": [
+        "G1.GEO.5"
+      ],
+      "title": {
+        "en": "Copy a figure on a grid",
+        "fr": "Copier une figure sur un quadrillage"
+      },
+      "description": {
+        "en": "Copies a figure on square or dot paper. Example: copies a small boat.",
+        "fr": "Copie une figure sur du papier quadrillé ou pointé. Exemple : copie un petit bateau."
+      },
+      "prerequisites": [
+        "G1-GEO-6"
+      ],
+      "activities": [
+        {
+          "activity": "syllabus-g1-copies-a-figure-on-a-grid",
+          "role": "primary",
+          "order": 1,
+          "status": "built",
+          "decision": "REDESIGN"
+        },
+        {
+          "activity": "dot-paper-twin",
+          "role": "primary",
+          "order": 2,
+          "status": "built"
+        }
+      ]
+    },
+    {
+      "id": "G1-GEO-8",
+      "topic": "GEO",
+      "order": 8,
+      "competencyId": "math.geometry.straight-and-curved-lines",
+      "referenceRows": [
+        "G1.GEO.6"
+      ],
+      "title": {
+        "en": "Straight and curved lines",
+        "fr": "Lignes droites et lignes courbes"
+      },
+      "description": {
+        "en": "Tells straight from curved lines. Example: a road bend is curved.",
+        "fr": "Distingue une ligne droite d'une ligne courbe. Exemple : le virage d'une route est courbe."
+      },
+      "prerequisites": [
+        "G1-GEO-7"
+      ],
+      "activities": [
+        {
+          "activity": "syllabus-g1-straight-and-curved-lines",
+          "role": "primary",
+          "order": 1,
+          "status": "built",
+          "decision": "REDESIGN"
+        },
+        {
+          "activity": "curved-or-straight-sort",
+          "role": "primary",
+          "order": 2,
+          "status": "built"
+        }
+      ]
+    },
+    {
+      "id": "G1-GEO-9",
+      "topic": "GEO",
+      "order": 9,
+      "competencyId": "math.geometry.names-2d-3d-shapes",
+      "referenceRows": [
+        "G1.GEO.6"
+      ],
+      "title": {
+        "en": "Draw a straight line with a ruler",
+        "fr": "Tracer une ligne droite à la règle"
+      },
+      "description": {
+        "en": "Joins two points with a straight line. Example: draws between two dots.",
+        "fr": "Relie deux points par une ligne droite. Exemple : trace entre deux points."
+      },
+      "prerequisites": [
+        "G1-GEO-8"
+      ],
+      "activities": [
+        {
+          "activity": "ruler-line-draw",
+          "role": "primary",
+          "order": 1,
+          "status": "built"
+        },
+        {
+          "activity": "connect-the-dots-ruler",
+          "role": "primary",
+          "order": 2,
+          "status": "built"
+        }
+      ]
+    },
+    {
+      "id": "G1-POS-1",
+      "topic": "POS",
+      "order": 1,
+      "competencyId": "math.position.left-and-right",
+      "referenceRows": [
+        "G1.POS.1"
+      ],
+      "title": {
+        "en": "Left and right",
+        "fr": "Gauche et droite"
+      },
+      "description": {
+        "en": "Uses left and right from own position. Example: \"raise your left hand\".",
+        "fr": "Utilise gauche et droite à partir de sa propre position. Exemple : « lève ta main gauche »."
+      },
+      "prerequisites": [
+        "K-POS-6"
+      ],
+      "activities": [
+        {
+          "activity": "syllabus-g1-left-and-right",
+          "role": "primary",
+          "order": 1,
+          "status": "built",
+          "decision": "REDESIGN"
+        },
+        {
+          "activity": "left-right-simon",
+          "role": "primary",
+          "order": 2,
+          "status": "built"
+        }
+      ]
+    },
+    {
+      "id": "G1-POS-2",
+      "topic": "POS",
+      "order": 2,
+      "competencyId": "math.geometry.describes-route",
+      "referenceRows": [
+        "G1.POS.2"
+      ],
+      "title": {
+        "en": "Steps forward and backward",
+        "fr": "Pas en avant et pas en arrière"
+      },
+      "description": {
+        "en": "Describes a route as steps. Example: \"three steps forward\".",
+        "fr": "Décrit un trajet en pas. Exemple : « trois pas en avant »."
+      },
+      "prerequisites": [
+        "G1-POS-1"
+      ],
+      "activities": [
+        {
+          "activity": "syllabus-g1-describes-route",
+          "role": "primary",
+          "order": 1,
+          "status": "built",
+          "decision": "REDESIGN"
+        },
+        {
+          "activity": "follow-my-steps",
+          "role": "primary",
+          "order": 2,
+          "status": "built"
+        }
+      ]
+    },
+    {
+      "id": "G1-POS-3",
+      "topic": "POS",
+      "order": 3,
+      "competencyId": "math.geometry.describes-turns-quarter-half-three-quarter",
+      "referenceRows": [
+        "G1.POS.2"
+      ],
+      "title": {
+        "en": "Whole, half and quarter turns",
+        "fr": "Tour entier, demi-tour et quart de tour"
+      },
+      "description": {
+        "en": "Names whole, half and quarter turns. Example: a quarter turn right.",
+        "fr": "Nomme le tour entier, le demi-tour et le quart de tour. Exemple : un quart de tour vers la droite."
+      },
+      "prerequisites": [
+        "G1-POS-2"
+      ],
+      "activities": [
+        {
+          "activity": "syllabus-g2-describes-turns-quarter-half-three-quarter",
+          "role": "reuse",
+          "order": 1,
+          "status": "built"
+        },
+        {
+          "activity": "turn-the-puppet",
+          "role": "primary",
+          "order": 2,
+          "status": "built"
+        }
+      ]
+    },
+    {
+      "id": "G1-POS-4",
+      "topic": "POS",
+      "order": 4,
+      "competencyId": "math.position.left-and-right",
+      "referenceRows": [
+        "G1.POS.2"
+      ],
+      "title": {
+        "en": "Program a floor robot path",
+        "fr": "Programmer le trajet d'un robot"
+      },
+      "description": {
+        "en": "Combines steps and turns into a path. Example: \"two steps forward, quarter turn right\".",
+        "fr": "Combine des pas et des tours pour faire un trajet. Exemple : « deux pas en avant, un quart de tour à droite »."
+      },
+      "prerequisites": [
+        "G1-POS-3"
+      ],
+      "activities": [
+        {
+          "activity": "g1-route-robot-grid",
+          "role": "primary",
+          "order": 1,
+          "status": "built"
+        },
+        {
+          "activity": "floor-robot-obstacle-course",
+          "role": "primary",
+          "order": 2,
+          "status": "built"
+        }
+      ]
+    },
+    {
+      "id": "G1-POS-5",
+      "topic": "POS",
+      "order": 5,
+      "competencyId": "math.position.locates-objects-on-a-plan",
+      "referenceRows": [
+        "G1.POS.3"
+      ],
+      "title": {
+        "en": "Find objects on a room plan",
+        "fr": "Trouver des objets sur le plan d'une pièce"
+      },
+      "description": {
+        "en": "Locates objects on a simple plan. Example: \"the bin is by the door\" on the plan.",
+        "fr": "Repère des objets sur un plan simple. Exemple : « la poubelle est près de la porte » sur le plan."
+      },
+      "prerequisites": [
+        "G1-POS-4"
+      ],
+      "activities": [
+        {
+          "activity": "syllabus-g1-locates-objects-on-a-plan",
+          "role": "primary",
+          "order": 1,
+          "status": "built",
+          "decision": "REDESIGN"
+        },
+        {
+          "activity": "classroom-plan-hunt",
+          "role": "primary",
+          "order": 2,
+          "status": "built"
+        }
+      ]
+    },
+    {
+      "id": "G1-DAT-1",
+      "topic": "DAT",
+      "order": 1,
+      "competencyId": "math.mathematical-reasoning.sorts-objects-by-criterion",
+      "referenceRows": [
+        "G1.DAT.1"
+      ],
+      "title": {
+        "en": "Sort by one criterion and explain the rule",
+        "fr": "Trier selon un critère et expliquer la règle"
+      },
+      "description": {
+        "en": "Sorts by one property and names the rule. Example: red and not red.",
+        "fr": "Trie selon une propriété et nomme la règle. Exemple : rouge et pas rouge."
+      },
+      "prerequisites": [
+        "K-DAT-4"
+      ],
+      "activities": [
+        {
+          "activity": "syllabus-g1-sorts-objects-by-criterion",
+          "role": "primary",
+          "order": 1,
+          "status": "built",
+          "decision": "REDESIGN"
+        },
+        {
+          "activity": "mystery-rule-sort",
+          "role": "primary",
+          "order": 2,
+          "status": "built"
+        }
+      ]
+    },
+    {
+      "id": "G1-DAT-2",
+      "topic": "DAT",
+      "order": 2,
+      "competencyId": "math.mathematical-reasoning.sorts-objects-by-criterion",
+      "referenceRows": [
+        "G1.DAT.1"
+      ],
+      "title": {
+        "en": "Sort by two criteria in Venn or Carroll layout",
+        "fr": "Trier selon deux critères : Venn ou tableau de Carroll"
+      },
+      "description": {
+        "en": "Sorts by two properties. Example: red and round in overlapping hoops.",
+        "fr": "Trie selon deux propriétés. Exemple : rouge et rond dans deux cerceaux qui se chevauchent."
+      },
+      "prerequisites": [
+        "G1-DAT-1"
+      ],
+      "activities": [
+        {
+          "activity": "venn-hoops-sort",
+          "role": "primary",
+          "order": 1,
+          "status": "built"
+        },
+        {
+          "activity": "carroll-table-fill",
+          "role": "primary",
+          "order": 2,
+          "status": "built"
+        }
+      ]
+    },
+    {
+      "id": "G1-DAT-3",
+      "topic": "DAT",
+      "order": 3,
+      "competencyId": "math.mathematical-reasoning.sorts-objects-by-criterion",
+      "referenceRows": [
+        "G1.DAT.2"
+      ],
+      "title": {
+        "en": "Build a 1:1 pictogram or block graph",
+        "fr": "Construire un pictogramme ou un graphique en blocs 1 pour 1"
+      },
+      "description": {
+        "en": "Builds a graph with up to 3 categories. Example: stacks 5 red and 3 blue icons.",
+        "fr": "Construit un graphique avec jusqu'à 3 catégories. Exemple : empile 5 icônes rouges et 3 bleues."
+      },
+      "prerequisites": [
+        "G1-DAT-2"
+      ],
+      "activities": [
+        {
+          "activity": "pictogram-build",
+          "role": "primary",
+          "order": 1,
+          "status": "built"
+        },
+        {
+          "activity": "block-graph-stack",
+          "role": "primary",
+          "order": 2,
+          "status": "built"
+        }
+      ]
+    },
+    {
+      "id": "G1-DAT-4",
+      "topic": "DAT",
+      "order": 4,
+      "competencyId": "math.data-graphs.reads-simple-pictogram",
+      "referenceRows": [
+        "G1.DAT.2"
+      ],
+      "title": {
+        "en": "Read a graph: how many more or fewer",
+        "fr": "Lire un graphique : combien de plus ou de moins"
+      },
+      "description": {
+        "en": "Answers questions from a graph. Example: 5 red, 3 blue, so 2 more red.",
+        "fr": "Répond à des questions à partir d'un graphique. Exemple : 5 rouges, 3 bleus, donc 2 rouges de plus."
+      },
+      "prerequisites": [
+        "G1-DAT-3"
+      ],
+      "activities": [
+        {
+          "activity": "syllabus-g1-reads-simple-pictogram",
+          "role": "primary",
+          "order": 1,
+          "status": "built",
+          "decision": "REDESIGN"
+        },
+        {
+          "activity": "more-or-fewer-detective",
+          "role": "primary",
+          "order": 2,
+          "status": "built"
+        }
+      ]
+    },
+    {
+      "id": "G1-PRB-1",
+      "topic": "PRB",
+      "order": 1,
+      "competencyId": "math.probability.certain-possible-impossible",
+      "referenceRows": [
+        "G1.PRB.1"
+      ],
+      "title": {
+        "en": "Sort events: certain, possible, impossible",
+        "fr": "Classer des événements : certain, possible, impossible"
+      },
+      "description": {
+        "en": "Sorts everyday events into will, might and can't happen (non-gating). Example: \"the sun will rise\" is certain.",
+        "fr": "Classe des événements du quotidien en « va arriver », « peut arriver » et « ne peut pas arriver » (sans obstacle). Exemple : « le soleil va se lever » est certain."
+      },
+      "prerequisites": [],
+      "activities": [
+        {
+          "activity": "syllabus-g1-certain-possible-impossible",
+          "role": "primary",
+          "order": 1,
+          "status": "built",
+          "decision": "REDESIGN"
+        },
+        {
+          "activity": "syllabus-g2-describes-events-certain-likely-unlikely-impossible",
+          "role": "reuse",
+          "order": 2,
+          "status": "built"
+        },
+        {
+          "activity": "sure-maybe-never-sort",
+          "role": "primary",
+          "order": 3,
+          "status": "built"
+        }
+      ]
+    },
+    {
+      "id": "G1-PRB-2",
+      "topic": "PRB",
+      "order": 2,
+      "competencyId": "math.probability.certain-possible-impossible",
+      "referenceRows": [
+        "G1.PRB.1"
+      ],
+      "title": {
+        "en": "Predict, then check (non-gating)",
+        "fr": "Prédire, puis vérifier (sans obstacle)"
+      },
+      "description": {
+        "en": "Predicts \"sure, maybe or never\" and checks by trying. Example: a bag of only blue counters can never give red.",
+        "fr": "Prédit « sûr, peut-être ou jamais » et vérifie en essayant. Exemple : un sac avec seulement des jetons bleus ne peut jamais donner du rouge."
+      },
+      "prerequisites": [
+        "G1-PRB-1"
+      ],
+      "activities": [
+        {
+          "activity": "spinner-guess",
+          "role": "primary",
+          "order": 1,
+          "status": "built"
+        },
+        {
+          "activity": "bag-of-colours-guess",
+          "role": "primary",
+          "order": 2,
+          "status": "built"
+        }
+      ]
+    },
+    {
+      "id": "G1-PSR-1",
+      "topic": "PSR",
+      "order": 1,
+      "competencyId": "math.problem-solving.choose-addition-or-subtraction",
+      "referenceRows": [
+        "G1.PSR.1"
+      ],
+      "title": {
+        "en": "Choose + or −",
+        "fr": "Choisir + ou −"
+      },
+      "description": {
+        "en": "Decides add or subtract for a story. Example: \"3 flew away\" means subtract.",
+        "fr": "Décide s'il faut additionner ou soustraire pour une histoire. Exemple : « 3 se sont envolés » veut dire soustraire."
+      },
+      "prerequisites": [
+        "K-PSR-4"
+      ],
+      "activities": [
+        {
+          "activity": "syllabus-g1-choose-addition-or-subtraction",
+          "role": "primary",
+          "order": 1,
+          "status": "built",
+          "decision": "REDESIGN"
+        },
+        {
+          "activity": "plus-or-minus-story-sort",
+          "role": "primary",
+          "order": 2,
+          "status": "built"
+        }
+      ]
+    },
+    {
+      "id": "G1-PSR-2",
+      "topic": "PSR",
+      "order": 2,
+      "competencyId": "math.problem-solving.solves-one-step-word-problem",
+      "referenceRows": [
+        "G1.PSR.1"
+      ],
+      "title": {
+        "en": "The four story types",
+        "fr": "Les quatre types d'histoires"
+      },
+      "description": {
+        "en": "Recognises add to, take from, put together and compare stories. Example: \"how many more\" is compare.",
+        "fr": "Reconnaît les histoires où l'on ajoute, où l'on enlève, où l'on réunit et où l'on compare. Exemple : « combien de plus » est une comparaison."
+      },
+      "prerequisites": [
+        "G1-PSR-1"
+      ],
+      "activities": [
+        {
+          "activity": "syllabus-g2-solves-one-step-word-problem",
+          "role": "reuse",
+          "order": 1,
+          "status": "built"
+        },
+        {
+          "activity": "story-type-detective",
+          "role": "primary",
+          "order": 2,
+          "status": "built"
+        },
+        {
+          "activity": "act-it-out-stories",
+          "role": "primary",
+          "order": 3,
+          "status": "built"
+        }
+      ]
+    },
+    {
+      "id": "G1-PSR-3",
+      "topic": "PSR",
+      "order": 3,
+      "competencyId": "math.problem-solving.unknown-start-change-or-result",
+      "referenceRows": [
+        "G1.PSR.2"
+      ],
+      "title": {
+        "en": "Unknown start, change or result",
+        "fr": "Départ, changement ou résultat inconnu"
+      },
+      "description": {
+        "en": "Solves when any part is missing. Example: \"There were __, 3 flew away, 5 are left.\"",
+        "fr": "Résout un problème quand une partie manque. Exemple : « Il y en avait __, 3 se sont envolés, il en reste 5. »"
+      },
+      "prerequisites": [
+        "G1-PSR-2"
+      ],
+      "activities": [
+        {
+          "activity": "syllabus-g1-unknown-start-change-or-result",
+          "role": "primary",
+          "order": 1,
+          "status": "built",
+          "decision": "REDESIGN"
+        },
+        {
+          "activity": "hidden-number-stories",
+          "role": "primary",
+          "order": 2,
+          "status": "built"
+        }
+      ]
+    },
+    {
+      "id": "G1-PSR-4",
+      "topic": "PSR",
+      "order": 4,
+      "competencyId": "math.problem-solving.choose-addition-or-subtraction",
+      "referenceRows": [
+        "G1.PSR.3"
+      ],
+      "title": {
+        "en": "Represent a story with objects and a drawing",
+        "fr": "Représenter une histoire avec des objets et un dessin"
+      },
+      "description": {
+        "en": "Shows a story with objects or a quick drawing. Example: draws 5 birds and crosses out 3.",
+        "fr": "Montre une histoire avec des objets ou un dessin rapide. Exemple : dessine 5 oiseaux et en barre 3."
+      },
+      "prerequisites": [
+        "G1-PSR-3"
+      ],
+      "activities": [
+        {
+          "activity": "draw-the-story",
+          "role": "reuse",
+          "order": 1,
+          "status": "built"
+        },
+        {
+          "activity": "cube-bar-story",
+          "role": "primary",
+          "order": 2,
+          "status": "built"
+        }
+      ]
+    },
+    {
+      "id": "G1-PSR-5",
+      "topic": "PSR",
+      "order": 5,
+      "competencyId": "math.problem-solving.represents-problem-as-number-sentence",
+      "referenceRows": [
+        "G1.PSR.3"
+      ],
+      "title": {
+        "en": "Write the number sentence",
+        "fr": "Écrire le calcul"
+      },
+      "description": {
+        "en": "Writes a sentence for a story. Example: 8 − 3 = 5.",
+        "fr": "Écrit un calcul pour une histoire. Exemple : 8 − 3 = 5."
+      },
+      "prerequisites": [
+        "G1-PSR-4"
+      ],
+      "activities": [
+        {
+          "activity": "syllabus-g1-represents-problem-as-number-sentence",
+          "role": "primary",
+          "order": 1,
+          "status": "built",
+          "decision": "REDESIGN"
+        },
+        {
+          "activity": "story-to-sentence-match",
+          "role": "primary",
+          "order": 2,
+          "status": "built"
+        }
+      ]
+    },
+    {
+      "id": "G1-PSR-6",
+      "topic": "PSR",
+      "order": 6,
+      "competencyId": "math.problem-solving.choose-addition-or-subtraction",
+      "referenceRows": [
+        "G1.PSR.4"
+      ],
+      "title": {
+        "en": "Explain how you found the answer",
+        "fr": "Expliquer comment on a trouvé la réponse"
+      },
+      "description": {
+        "en": "Says how the answer was found. Example: \"I counted back three from eight\".",
+        "fr": "Dit comment il a trouvé la réponse. Exemple : « J'ai reculé de trois depuis huit »."
+      },
+      "prerequisites": [
+        "G1-PSR-5"
+      ],
+      "activities": [
+        {
+          "activity": "tell-how-you-know",
+          "role": "primary",
+          "order": 1,
+          "status": "built"
+        },
+        {
+          "activity": "explain-it-to-the-puppet",
+          "role": "primary",
+          "order": 2,
+          "status": "built"
+        }
+      ]
+    },
+    {
+      "id": "G1-PSR-7",
+      "topic": "PSR",
+      "order": 7,
+      "competencyId": "math.problem-solving.checks-an-answer-another-way",
+      "referenceRows": [
+        "G1.PSR.4"
+      ],
+      "title": {
+        "en": "Check an answer another way",
+        "fr": "Vérifier une réponse autrement"
+      },
+      "description": {
+        "en": "Checks with a second method. Example: adds back to check a subtraction.",
+        "fr": "Vérifie avec une deuxième méthode. Exemple : additionne pour vérifier une soustraction."
+      },
+      "prerequisites": [
+        "G1-PSR-6"
+      ],
+      "activities": [
+        {
+          "activity": "syllabus-g1-checks-an-answer-another-way",
+          "role": "primary",
+          "order": 1,
+          "status": "built",
+          "decision": "REDESIGN"
+        },
+        {
+          "activity": "spot-the-wrong-answer",
+          "role": "primary",
+          "order": 2,
+          "status": "built"
+        }
+      ]
+    }
+  ]
+}

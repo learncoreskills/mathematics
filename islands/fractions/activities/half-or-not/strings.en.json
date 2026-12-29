@@ -1,0 +1,18 @@
+{
+  "label": "Half or Not?",
+  "ui.title.half-baskets": "Half Baskets",
+  "q.halfBaskets": "Is the pink part half of the biscuit? Put each biscuit in a basket.",
+  "ui.half": "A half",
+  "ui.notHalf": "Not a half",
+  "ui.biscuit": "Biscuit",
+  "ui.takeBack": "Take back",
+  "ui.choose": "Now pick a basket.",
+  "ui.allSorted": "All sorted! Press Go.",
+  "reason.uneven": "A biscuit in “A half” has a big part and a small part. Halves are the same size.",
+  "reason.parts": "A biscuit in “A half” has more than 2 parts. For halves, cut into just 2 equal parts.",
+  "reason.missed": "A biscuit in “Not a half” has 2 parts of the same size. Its pink part is a half.",
+  "hint.1": "Look at the cut. Are the parts the same size?",
+  "hint.2": "Count the parts. Halves are 2 equal parts.",
+  "hint.3": "Pretend to lift one part and turn it. Does it fit right on the other part?",
+  "description": "Sort the shapes: the ones cut into two equal parts are halves, the others are not."
+}

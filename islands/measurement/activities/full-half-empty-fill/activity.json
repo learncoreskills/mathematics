@@ -1,0 +1,16 @@
+{
+  "id": "full-half-empty-fill",
+  "version": "3.0.0",
+  "interfaceVersion": 1,
+  "format": "choice",
+  "grade": "G1",
+  "competencyIds": [
+    "math.measurement.vocabulary"
+  ],
+  "tiers": [
+    1,
+    2,
+    3
+  ],
+  "icon": "🥛"
+}

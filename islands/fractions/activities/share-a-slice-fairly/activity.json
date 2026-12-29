@@ -1,0 +1,16 @@
+{
+  "id": "share-a-slice-fairly",
+  "version": "3.0.0",
+  "interfaceVersion": 1,
+  "format": "choice",
+  "grade": "G5",
+  "competencyIds": [
+    "math.fractions.divides-unit-fractions-and-wholes"
+  ],
+  "tiers": [
+    1,
+    2,
+    3
+  ],
+  "icon": "🍰"
+}

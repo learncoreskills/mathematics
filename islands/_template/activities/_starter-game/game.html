@@ -1,0 +1,102 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title></title>
+<style>
+.ask{font-size:2.6rem;font-weight:700;text-align:center;padding:24px 12px}
+.answers{display:grid;grid-template-columns:repeat(3,1fr);gap:12px}
+.answers button{font-size:1.8rem;font-weight:700;min-height:88px}
+.answers button.right{background:var(--accent);color:var(--accent-ink)}
+</style>
+</head>
+<body>
+<main id="app"></main>
+<script type="application/json" id="strings">{}</script>
+<script>
+// A standalone game (spec 094). It talks to the app only through messages: hello, ready, item (one per question) and
+// result. Replace `ask` with your own questions and `showRound` with your own scene; keep the rest.
+(function () {
+  "use strict";
+  var V = 1, COMPETENCY = "math.replace-me", TOTAL = 10, MAX_TRIES = 3;
+  var S = JSON.parse(document.getElementById("strings").textContent), app = document.getElementById("app");
+  var st = { lang: "en", seed: 1, tier: 1, paused: false };
+  var rounds = [], items = [], at = 0, begun = 0, asked = 0, ended = null, pausedFor = 0, pausedAt = 0;
+
+  function send(m) { m.v = V; parent.postMessage(m, "*"); }
+  function tr(k, o) { return S[st.lang][k].replace(/\{(\w+)\}/g, function (_, n) { return o[n]; }); }
+  // Time played, without the pauses.
+  function clock() { return performance.now() - pausedFor - (st.paused ? performance.now() - pausedAt : 0); }
+  function node(tag, cls, text) { var e = document.createElement(tag); if (cls) e.className = cls; if (text !== undefined) e.textContent = text; return e; }
+  function button(cls, text, onclick) { var b = node("button", cls, text); b.type = "button"; b.onclick = onclick; return b; }
+
+  // Every question comes from the seed (mulberry32), so a session can be played again exactly.
+  function random(seed) { var s = seed >>> 0; return function () { s = (s + 0x6d2b79f5) >>> 0; var t = s; t = Math.imul(t ^ (t >>> 15), t | 1); t ^= t + Math.imul(t ^ (t >>> 7), t | 61); return ((t ^ (t >>> 14)) >>> 0) / 4294967296; }; }
+  function ask(r) {
+    var max = 5 * st.tier, a = 1 + Math.floor(r() * max), b = 1 + Math.floor(r() * max), sum = a + b, first = sum - Math.floor(r() * 3);
+    return { id: a + "-" + b, text: a + " + " + b, right: String(sum), choices: [first, first + 1, first + 2].map(String) };
+  }
+  function makeRounds() {
+    var r = random(st.seed), seen = {}, out = [];
+    while (out.length < TOTAL) { var q = ask(r); if (!seen[q.id]) { seen[q.id] = 1; out.push(q); } }
+    return out;
+  }
+
+  function centre(icon, title, text, action, onclick) {
+    var c = node("div", "center"); app.textContent = "";
+    c.appendChild(node("div", "big", icon)); c.appendChild(node("h1", "", title)); c.appendChild(node("p", "", text)); c.appendChild(button("primary", action, onclick));
+    app.appendChild(c);
+  }
+  function start() { rounds = makeRounds(); items = []; at = 0; ended = null; begun = clock(); showRound(); }
+
+  function showRound() {
+    var q = rounds[at], tries = 0, answers = node("div", "answers"), msg = node("div", "msg panel");
+    asked = clock(); app.textContent = ""; msg.setAttribute("role", "status");
+    app.appendChild(node("p", "", tr("question", { n: at + 1, total: TOTAL }))); app.appendChild(node("div", "ask panel", q.text));
+    q.choices.forEach(function (choice) {
+      var b = button("", choice, function () {
+        if (st.paused) return;
+        tries++;
+        if (choice !== q.right && tries < MAX_TRIES) { b.disabled = true; msg.textContent = tr("again"); return; }
+        Array.prototype.forEach.call(answers.children, function (x) { x.disabled = true; if (x.textContent === q.right) x.className = "right"; });
+        msg.textContent = tr(choice === q.right ? "yes" : "reveal", { answer: q.right });
+        var item = { type: "item", competencyId: COMPETENCY, questionId: q.id, correct: choice === q.right, attempts: tries, hintsUsed: 0, correctAnswer: q.right, submittedAnswer: choice, timeMs: Math.round(clock() - asked) };
+        items.push(item); send(item);
+        var next = button("primary", tr("next"), function () { if (st.paused) return; at++; if (at < TOTAL) showRound(); else showEnd(); });
+        app.appendChild(next); next.focus();
+      });
+      answers.appendChild(b);
+    });
+    app.appendChild(answers); app.appendChild(msg);
+  }
+
+  function firstTry() { return items.filter(function (i) { return i.correct && i.attempts === 1; }).length; }
+  function result(final) {
+    return { type: "result", score: items.length ? firstTry() / items.length : 0, items: items.length, correct: firstTry(), total: TOTAL, durationMs: begun ? Math.ceil((ended === null ? clock() : ended) - begun) : 0, final: final };
+  }
+  function showEnd() { ended = clock(); centre("🏅", tr("done"), tr("score", { correct: firstTry(), total: TOTAL }), tr("replay"), start); send(result(true)); }
+
+  function pause(on) {
+    if (on === st.paused) return;
+    if (on) pausedAt = performance.now(); else pausedFor += performance.now() - pausedAt;
+    st.paused = on;
+    if (on) { var o = node("div", "overlay", tr("paused")); o.id = "overlay"; o.setAttribute("role", "status"); document.body.appendChild(o); } else document.getElementById("overlay").remove();
+  }
+
+  window.addEventListener("message", function (e) {
+    var m = e.data; if (e.source !== parent || !m || m.v !== V) return;
+    if (m.type === "init") {
+      st.lang = m.lang === "fr" ? "fr" : "en"; st.seed = m.seed | 0; st.tier = Math.min(3, Math.max(1, m.tier | 0));
+      document.documentElement.lang = st.lang; document.title = tr("label"); document.body.className = m.reducedMotion ? "rm" : "";
+      centre("⭐", tr("label"), tr("intro"), tr("start"), start); send({ type: "ready" });
+    } else if (m.type === "pause") pause(true);
+    else if (m.type === "resume") pause(false);
+    else if (m.type === "getResult") send(result(ended !== null));
+  });
+  window.addEventListener("error", function (e) { send({ type: "error", message: String(e.message || "error") }); });
+  send({ type: "hello" });
+})();
+</script>
+</body>
+</html>

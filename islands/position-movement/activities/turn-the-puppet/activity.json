@@ -1,0 +1,15 @@
+{
+  "id": "turn-the-puppet",
+  "version": "2.0.0",
+  "interfaceVersion": 1,
+  "format": "choice",
+  "grade": "G1",
+  "competencyIds": [
+    "math.geometry.describes-turns-quarter-half-three-quarter"
+  ],
+  "tiers": [
+    1,
+    2
+  ],
+  "icon": "🔄"
+}

@@ -1,0 +1,15 @@
+{
+  "id": "number-dictation-cheque",
+  "version": "2.0.0",
+  "interfaceVersion": 1,
+  "format": "choice",
+  "grade": "G2",
+  "competencyIds": [
+    "math.number-sense.reads-writes-numbers-digits-words-expanded"
+  ],
+  "tiers": [
+    1,
+    2
+  ],
+  "icon": "🧾"
+}

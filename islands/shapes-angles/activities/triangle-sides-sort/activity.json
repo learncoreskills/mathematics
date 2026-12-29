@@ -1,0 +1,15 @@
+{
+  "id": "triangle-sides-sort",
+  "version": "2.0.0",
+  "interfaceVersion": 1,
+  "format": "choice",
+  "grade": "G4",
+  "competencyIds": [
+    "math.geometry.classifies-triangles-by-sides-and-angles"
+  ],
+  "tiers": [
+    1,
+    2
+  ],
+  "icon": "🔺"
+}

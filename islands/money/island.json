@@ -1,0 +1,10 @@
+{
+  "id": "mon",
+  "order": 11,
+  "name": {
+    "en": "Mintopia",
+    "fr": "Mintopia"
+  },
+  "emblem": "🪙",
+  "colour": "#b8a03a"
+}

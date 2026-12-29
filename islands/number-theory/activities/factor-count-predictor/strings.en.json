@@ -1,0 +1,4 @@
+{
+  "label": "Factor Count Predictor",
+  "description": "Add 1 to each exponent and multiply to predict how many factors a number has."
+}

@@ -1,0 +1,15 @@
+{
+  "id": "lesson-timetable-gap",
+  "version": "2.0.0",
+  "interfaceVersion": 1,
+  "format": "choice",
+  "grade": "G2",
+  "competencyIds": [
+    "math.time.finds-durations-in-whole-and-half-hours"
+  ],
+  "tiers": [
+    1,
+    2
+  ],
+  "icon": "📚"
+}

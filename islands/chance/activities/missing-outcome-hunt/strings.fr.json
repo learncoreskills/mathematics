@@ -1,0 +1,4 @@
+{
+  "label": "Chasse à l'issue manquante",
+  "description": "Trouve les issues qui manquent dans une liste de pièce, de roulette ou de dé, sans répétition."
+}

@@ -1,0 +1,23 @@
+{
+  "label": "Missing Card",
+  "ui.title.ns.cardgap": "Missing Card",
+  "q.cardgap.one": "The cards count up, but one fell in the creek. Tap the + where it goes. Tap its number, then tap Go!",
+  "q.cardgap.two": "The cards go from 0 to 10, but two fell in the creek. For each lost card, tap its + and its number. Then tap Go!",
+  "cardgap.card": "Card",
+  "cardgap.newCard": "New card",
+  "cardgap.gap": "Plus",
+  "cardgap.number": "Number",
+  "cardgap.numbers": "Numbers for the lost card",
+  "cardgap.row": "Cards over the creek",
+  "cardgap.pickGap": "Tap a + between the cards.",
+  "cardgap.pickNumber": "Now tap the lost number.",
+  "cardgap.full": "Tap Go! Or tap a yellow card to take it back.",
+  "hint.1": "Point at each card and say its number. Listen for a number you skip.",
+  "hint.2": "Count out loud, one number for each card. Stop when the card says a different number.",
+  "hint.3": "Start at the first card. Ask: what number comes next? Check every pair of cards.",
+  "reason.gapPlace": "That is a lost number. Its + is between the number just before it and the number just after it.",
+  "reason.gapNumber": "You found the right place. Count up from the card before it. Say the very next number.",
+  "reason.gapTwice": "That number is already on a card. Each number comes only once.",
+  "reason.gapBoth": "Count the cards from left to right. Find the two cards where you skip a number.",
+  "reason.gapOrder": "Check your new cards. Each one goes where counting skips it, smaller number first."
+}

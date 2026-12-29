@@ -1,0 +1,13 @@
+{
+  "label": "Growing Staircase",
+  "hint.1": "Look at shape 1, then shape 2. Which tiles are new?",
+  "hint.2": "Each shape keeps the old tiles and adds the same number of new ones.",
+  "hint.3": "Build shape 3 first. Then add the new tiles where the stairs grow.",
+  "reason.copied": "That is shape 3. The next one is bigger, so add the new tiles.",
+  "reason.short": "That is shape 4. Grow the stairs one more time.",
+  "reason.few": "The stairs need more tiles. Count the new ones in each shape.",
+  "reason.many": "That has extra tiles. Each new shape adds the same number.",
+  "reason.place": "The count fits. Now look how the stairs turn and move the tiles there.",
+  "reason.rule": "Your stairs are right. Now count only the new tiles from one shape to the next.",
+  "description": "Build the next step of a staircase that grows by the same amount each time."
+}

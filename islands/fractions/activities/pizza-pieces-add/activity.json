@@ -1,0 +1,16 @@
+{
+  "id": "pizza-pieces-add",
+  "version": "3.0.0",
+  "interfaceVersion": 1,
+  "format": "choice",
+  "grade": "G3",
+  "competencyIds": [
+    "math.fractions.add-subtract-fractions-same-denominator"
+  ],
+  "tiers": [
+    1,
+    2,
+    3
+  ],
+  "icon": "🍕"
+}

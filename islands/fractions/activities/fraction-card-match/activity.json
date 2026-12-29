@@ -1,0 +1,16 @@
+{
+  "id": "fraction-card-match",
+  "version": "4.0.0",
+  "interfaceVersion": 1,
+  "format": "choice",
+  "grade": "G1",
+  "competencyIds": [
+    "math.fractions.reads-writes-fractions-and-matches-pictures"
+  ],
+  "tiers": [
+    1,
+    2,
+    3
+  ],
+  "icon": "🃏"
+}

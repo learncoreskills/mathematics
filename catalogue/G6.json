@@ -1,0 +1,3435 @@
+{
+  "level": "G6",
+  "skills": [
+    {
+      "id": "G6-NS-1",
+      "topic": "NS",
+      "order": 1,
+      "competencyId": "math.number-sense.orders-negatives-intervals-across-zero",
+      "referenceRows": [
+        "NEW"
+      ],
+      "title": {
+        "en": "Multiplying integers: the sign rules",
+        "fr": "Multiplier des entiers : les règles des signes"
+      },
+      "description": {
+        "en": "Multiplies two integers using sign rules (−4 × −3 = 12, −4 × 3 = −12).",
+        "fr": "Multiplie deux entiers relatifs avec les règles des signes (−4 × −3 = 12, −4 × 3 = −12)."
+      },
+      "prerequisites": [
+        "G5-NS-7"
+      ],
+      "activities": [
+        {
+          "activity": "sign-rules-tug-of-war",
+          "role": "primary",
+          "order": 1,
+          "status": "built"
+        },
+        {
+          "activity": "sign-pattern-detective",
+          "role": "primary",
+          "order": 2,
+          "status": "built"
+        }
+      ]
+    },
+    {
+      "id": "G6-NS-2",
+      "topic": "NS",
+      "order": 2,
+      "competencyId": "math.number-sense.orders-negatives-intervals-across-zero",
+      "referenceRows": [
+        "NEW"
+      ],
+      "title": {
+        "en": "Dividing integers and the inverse link",
+        "fr": "Diviser des entiers et le lien avec la multiplication"
+      },
+      "description": {
+        "en": "Divides integers using the sign rules and checks by multiplying back (−12 ÷ 3 = −4 because −4 × 3 = −12).",
+        "fr": "Divise des entiers relatifs avec les règles des signes et vérifie en multipliant (−12 ÷ 3 = −4 car −4 × 3 = −12)."
+      },
+      "prerequisites": [
+        "G6-NS-1"
+      ],
+      "activities": [
+        {
+          "activity": "divide-and-check-machine",
+          "role": "primary",
+          "order": 1,
+          "status": "built"
+        },
+        {
+          "activity": "sign-slip-hunt",
+          "role": "primary",
+          "order": 2,
+          "status": "built"
+        }
+      ]
+    },
+    {
+      "id": "G6-NS-3",
+      "topic": "NS",
+      "order": 3,
+      "competencyId": "math.number-sense.orders-negatives-intervals-across-zero",
+      "referenceRows": [
+        "NEW"
+      ],
+      "title": {
+        "en": "Signed fluency and mixed operations",
+        "fr": "Aisance avec les signes et calculs mixtes"
+      },
+      "description": {
+        "en": "Recalls signed products and quotients mentally and chooses the right sign in mixed chains (−2 × 5 + 3 = −7).",
+        "fr": "Retrouve de tête produits et quotients signés et choisit le bon signe dans des enchaînements (−2 × 5 + 3 = −7)."
+      },
+      "prerequisites": [
+        "G6-NS-2"
+      ],
+      "activities": [
+        {
+          "activity": "sign-sprint",
+          "role": "primary",
+          "order": 1,
+          "status": "built"
+        },
+        {
+          "activity": "sign-chain-relay",
+          "role": "primary",
+          "order": 2,
+          "status": "built"
+        }
+      ]
+    },
+    {
+      "id": "G6-NS-4",
+      "topic": "NS",
+      "order": 4,
+      "competencyId": "math.number-sense.orders-negatives-intervals-across-zero",
+      "referenceRows": [
+        "NEW"
+      ],
+      "title": {
+        "en": "Negative fractions and decimals on the line",
+        "fr": "Fractions et décimaux négatifs sur la droite"
+      },
+      "description": {
+        "en": "Places and orders −¾, −0.5 and 0.2 on one number line (−¾ < −0.5).",
+        "fr": "Place et range −¾, −0,5 et 0,2 sur une même droite graduée (−¾ < −0,5)."
+      },
+      "prerequisites": [
+        "G6-NS-3"
+      ],
+      "activities": [
+        {
+          "activity": "rational-line-lander",
+          "role": "primary",
+          "order": 1,
+          "status": "built"
+        },
+        {
+          "activity": "order-the-rationals",
+          "role": "primary",
+          "order": 2,
+          "status": "built"
+        }
+      ]
+    },
+    {
+      "id": "G6-NS-5",
+      "topic": "NS",
+      "order": 5,
+      "competencyId": "math.number-sense.orders-negatives-intervals-across-zero",
+      "referenceRows": [
+        "NEW"
+      ],
+      "title": {
+        "en": "Adding and subtracting rational numbers",
+        "fr": "Additionner et soustraire des nombres rationnels"
+      },
+      "description": {
+        "en": "Adds and subtracts signed fractions and decimals (−¾ + 0.25 = −½).",
+        "fr": "Additionne et soustrait des fractions et des décimaux signés (−¾ + 0,25 = −½)."
+      },
+      "prerequisites": [
+        "G6-NS-4"
+      ],
+      "activities": [
+        {
+          "activity": "rational-arithmetic-relay",
+          "role": "primary",
+          "order": 1,
+          "status": "built"
+        },
+        {
+          "activity": "rational-jump-walk",
+          "role": "primary",
+          "order": 2,
+          "status": "built"
+        }
+      ]
+    },
+    {
+      "id": "G6-NS-6",
+      "topic": "NS",
+      "order": 6,
+      "competencyId": "math.number-sense.reads-orders-numbers-to-ten-million",
+      "referenceRows": [
+        "NEW",
+        "USEFUL"
+      ],
+      "title": {
+        "en": "Number families",
+        "fr": "Les familles de nombres"
+      },
+      "description": {
+        "en": "Sorts numbers into natural, integer, rational and \"not a fraction\" (π, √2: idea only).",
+        "fr": "Range les nombres en naturels, entiers relatifs, rationnels et « pas une fraction » (π, √2 : simple idée)."
+      },
+      "prerequisites": [
+        "G6-NS-5"
+      ],
+      "activities": [
+        {
+          "activity": "number-family-sort",
+          "role": "primary",
+          "order": 1,
+          "status": "built"
+        },
+        {
+          "activity": "which-family-wall",
+          "role": "primary",
+          "order": 2,
+          "status": "built"
+        }
+      ]
+    },
+    {
+      "id": "G6-NS-7",
+      "topic": "NS",
+      "order": 7,
+      "competencyId": "math.number-sense.reads-orders-numbers-to-ten-million",
+      "referenceRows": [
+        "NEW",
+        "USEFUL"
+      ],
+      "title": {
+        "en": "Density: always another number between",
+        "fr": "Densité : il y a toujours un nombre entre deux"
+      },
+      "description": {
+        "en": "Finds a number between two given fractions or decimals and explains why it never runs out (between 0.3 and 0.31 sits 0.305).",
+        "fr": "Trouve un nombre entre deux fractions ou décimaux donnés et explique pourquoi cela ne s'arrête jamais (entre 0,3 et 0,31 il y a 0,305)."
+      },
+      "prerequisites": [
+        "G6-NS-6"
+      ],
+      "activities": [
+        {
+          "activity": "between-any-two",
+          "role": "primary",
+          "order": 1,
+          "status": "built"
+        },
+        {
+          "activity": "midpoint-hunt",
+          "role": "primary",
+          "order": 2,
+          "status": "built"
+        }
+      ]
+    },
+    {
+      "id": "G6-NS-8",
+      "topic": "NS",
+      "order": 8,
+      "competencyId": "math.number-sense.orders-negatives-intervals-across-zero",
+      "referenceRows": [
+        "NEW",
+        "USEFUL"
+      ],
+      "title": {
+        "en": "Distance between numbers",
+        "fr": "Distance entre deux nombres"
+      },
+      "description": {
+        "en": "Finds distance as |a − b| across zero (from −7 to 4 is 11).",
+        "fr": "Trouve la distance avec |a − b|, même en traversant zéro (de −7 à 4, c'est 11)."
+      },
+      "prerequisites": [
+        "G6-NS-7"
+      ],
+      "activities": [
+        {
+          "activity": "distance-across-zero",
+          "role": "primary",
+          "order": 1,
+          "status": "built"
+        },
+        {
+          "activity": "elevator-gap",
+          "role": "primary",
+          "order": 2,
+          "status": "built"
+        }
+      ]
+    },
+    {
+      "id": "G6-PV-1",
+      "topic": "PV",
+      "order": 1,
+      "referenceRows": [
+        "NEW"
+      ],
+      "title": {
+        "en": "Identify significant figures in a number",
+        "fr": "Repérer les chiffres significatifs d'un nombre"
+      },
+      "description": {
+        "en": "Identifies the significant digits, ignoring leading zeros (0.004 73 has 3; 48 000 may have 2).",
+        "fr": "Repère les chiffres significatifs en ignorant les zéros du début (0,004 73 en a 3 ; 48 000 peut en avoir 2)."
+      },
+      "prerequisites": [
+        "G5-PV-7"
+      ],
+      "activities": [
+        {
+          "activity": "which-digits-count",
+          "role": "primary",
+          "order": 1,
+          "status": "built"
+        },
+        {
+          "activity": "digit-highlighter",
+          "role": "primary",
+          "order": 2,
+          "status": "built"
+        }
+      ]
+    },
+    {
+      "id": "G6-PV-2",
+      "topic": "PV",
+      "order": 2,
+      "referenceRows": [
+        "NEW"
+      ],
+      "title": {
+        "en": "Round to 1, 2 or 3 significant figures",
+        "fr": "Arrondir à 1, 2 ou 3 chiffres significatifs"
+      },
+      "description": {
+        "en": "Rounds to 1, 2 or 3 s.f. (48 215 → 48 000; 0.004 73 → 0.0047).",
+        "fr": "Arrondit à 1, 2 ou 3 chiffres significatifs (48 215 → 48 000 ; 0,004 73 → 0,0047)."
+      },
+      "prerequisites": [
+        "G6-PV-1"
+      ],
+      "activities": [
+        {
+          "activity": "sf-snap",
+          "role": "primary",
+          "order": 1,
+          "status": "built"
+        },
+        {
+          "activity": "round-or-wrong",
+          "role": "primary",
+          "order": 2,
+          "status": "built"
+        }
+      ]
+    },
+    {
+      "id": "G6-PV-3",
+      "topic": "PV",
+      "order": 3,
+      "referenceRows": [
+        "NEW"
+      ],
+      "title": {
+        "en": "Choose sensible accuracy and estimate to 1 s.f.",
+        "fr": "Précision adaptée et estimation à 1 chiffre significatif"
+      },
+      "description": {
+        "en": "Chooses a sensible s.f. for a context (a measured length, a population) and estimates 4.8 × 21 as 5 × 20.",
+        "fr": "Choisit une précision raisonnable selon le contexte (une longueur mesurée, une population) et estime 4,8 × 21 par 5 × 20."
+      },
+      "prerequisites": [
+        "G6-PV-2"
+      ],
+      "activities": [
+        {
+          "activity": "measure-to-sf",
+          "role": "primary",
+          "order": 1,
+          "status": "built"
+        },
+        {
+          "activity": "how-precise-headline",
+          "role": "primary",
+          "order": 2,
+          "status": "built"
+        }
+      ]
+    },
+    {
+      "id": "G6-PV-4",
+      "topic": "PV",
+      "order": 4,
+      "referenceRows": [
+        "NEW"
+      ],
+      "title": {
+        "en": "Write large numbers in standard form",
+        "fr": "Écrire les grands nombres en notation scientifique"
+      },
+      "description": {
+        "en": "Writes large numbers as A × 10ⁿ with 1 ≤ A < 10 and converts back (4 500 000 = 4.5 × 10⁶).",
+        "fr": "Écrit les grands nombres sous la forme A × 10ⁿ avec 1 ≤ A < 10 et revient en arrière (4 500 000 = 4,5 × 10⁶)."
+      },
+      "prerequisites": [
+        "G6-PV-3"
+      ],
+      "activities": [
+        {
+          "activity": "planet-scale-cards",
+          "role": "primary",
+          "order": 1,
+          "status": "built"
+        },
+        {
+          "activity": "standard-or-not",
+          "role": "primary",
+          "order": 2,
+          "status": "built"
+        }
+      ]
+    },
+    {
+      "id": "G6-PV-5",
+      "topic": "PV",
+      "order": 5,
+      "referenceRows": [
+        "NEW"
+      ],
+      "title": {
+        "en": "Compare numbers in standard form",
+        "fr": "Comparer des nombres en notation scientifique"
+      },
+      "description": {
+        "en": "Orders large numbers by exponent first, then by A (3 × 10⁸ > 9 × 10⁷).",
+        "fr": "Range de grands nombres d'abord par l'exposant, puis par A (3 × 10⁸ > 9 × 10⁷)."
+      },
+      "prerequisites": [
+        "G6-PV-4"
+      ],
+      "activities": [
+        {
+          "activity": "biggest-by-exponent",
+          "role": "primary",
+          "order": 1,
+          "status": "built"
+        },
+        {
+          "activity": "giant-showdown",
+          "role": "primary",
+          "order": 2,
+          "status": "built"
+        }
+      ]
+    },
+    {
+      "id": "G6-PV-6",
+      "topic": "PV",
+      "order": 6,
+      "competencyId": "math.decimals.rounds-decimals-to-given-places",
+      "referenceRows": [
+        "NEW"
+      ],
+      "title": {
+        "en": "Zero and negative powers of ten as decimals",
+        "fr": "Puissances de dix nulles et négatives en décimaux"
+      },
+      "description": {
+        "en": "Reads 10⁰ = 1, 10⁻¹ = 0.1, 10⁻² = 0.01 as place-value columns and moves between powers of ten and decimals.",
+        "fr": "Lit 10⁰ = 1, 10⁻¹ = 0,1, 10⁻² = 0,01 comme des colonnes de valeur de position et passe des puissances de dix aux décimaux."
+      },
+      "prerequisites": [
+        "G6-PV-5"
+      ],
+      "activities": [
+        {
+          "activity": "place-value-ladder",
+          "role": "primary",
+          "order": 1,
+          "status": "built"
+        },
+        {
+          "activity": "exponent-match-up",
+          "role": "primary",
+          "order": 2,
+          "status": "built"
+        },
+        {
+          "activity": "powers-of-ten-zoom",
+          "role": "primary",
+          "order": 3,
+          "status": "built"
+        }
+      ]
+    },
+    {
+      "id": "G6-OP-1",
+      "topic": "OP",
+      "order": 1,
+      "competencyId": "math.mathematical-reasoning.applies-order-of-operations",
+      "referenceRows": [
+        "NEW"
+      ],
+      "title": {
+        "en": "Order of operations with negatives",
+        "fr": "Priorités opératoires avec des négatifs"
+      },
+      "description": {
+        "en": "Evaluates with negatives and brackets (−3 × (4 + 5) = −27; 2 − 3 × −4 = 14).",
+        "fr": "Calcule avec des négatifs et des parenthèses (−3 × (4 + 5) = −27 ; 2 − 3 × −4 = 14)."
+      },
+      "prerequisites": [
+        "G5-OP-10"
+      ],
+      "activities": [
+        {
+          "activity": "bracket-bandit",
+          "role": "primary",
+          "order": 1,
+          "status": "built"
+        },
+        {
+          "activity": "order-chain-builder",
+          "role": "primary",
+          "order": 2,
+          "status": "built"
+        }
+      ]
+    },
+    {
+      "id": "G6-OP-2",
+      "topic": "OP",
+      "order": 2,
+      "competencyId": "math.mathematical-reasoning.applies-order-of-operations",
+      "referenceRows": [
+        "NEW"
+      ],
+      "title": {
+        "en": "Powers and roots inside expressions",
+        "fr": "Puissances et racines dans les expressions"
+      },
+      "description": {
+        "en": "Evaluates with squares, cubes and roots in the order (2 + 3² = 11; √16 − 2³ = −4).",
+        "fr": "Calcule avec carrés, cubes et racines dans le bon ordre (2 + 3² = 11 ; √16 − 2³ = −4)."
+      },
+      "prerequisites": [
+        "G6-OP-1"
+      ],
+      "activities": [
+        {
+          "activity": "power-order-puzzle",
+          "role": "primary",
+          "order": 1,
+          "status": "built"
+        },
+        {
+          "activity": "which-first-sort",
+          "role": "primary",
+          "order": 2,
+          "status": "built"
+        }
+      ]
+    },
+    {
+      "id": "G6-OP-3",
+      "topic": "OP",
+      "order": 3,
+      "competencyId": "math.multiplication.multiplies-four-digit-by-two-digit",
+      "referenceRows": [
+        "NEW",
+        "USEFUL"
+      ],
+      "title": {
+        "en": "Area model of column multiplication",
+        "fr": "Modèle d'aire de la multiplication posée"
+      },
+      "description": {
+        "en": "Explains 23 × 14 as four pieces on an area model and links it to the written method.",
+        "fr": "Explique 23 × 14 avec quatre morceaux d'un modèle d'aire et le relie à la méthode écrite."
+      },
+      "prerequisites": [
+        "G6-OP-2"
+      ],
+      "activities": [
+        {
+          "activity": "area-model-builder",
+          "role": "reuse",
+          "order": 1,
+          "status": "built"
+        },
+        {
+          "activity": "column-why",
+          "role": "primary",
+          "order": 2,
+          "status": "built"
+        }
+      ]
+    },
+    {
+      "id": "G6-OP-4",
+      "topic": "OP",
+      "order": 4,
+      "competencyId": "math.multiplication.uses-distributive-associative-properties",
+      "referenceRows": [
+        "NEW",
+        "USEFUL"
+      ],
+      "title": {
+        "en": "The distributive law",
+        "fr": "La distributivité"
+      },
+      "description": {
+        "en": "Uses a(b + c) = ab + ac to calculate (7 × 98 = 7 × 100 − 7 × 2) and to explain mental tricks.",
+        "fr": "Utilise a(b + c) = ab + ac pour calculer (7 × 98 = 7 × 100 − 7 × 2) et expliquer des astuces de calcul mental."
+      },
+      "prerequisites": [
+        "G6-OP-3"
+      ],
+      "activities": [
+        {
+          "activity": "split-and-multiply",
+          "role": "reuse",
+          "order": 1,
+          "status": "built"
+        },
+        {
+          "activity": "distribute-detective",
+          "role": "primary",
+          "order": 2,
+          "status": "built"
+        }
+      ]
+    },
+    {
+      "id": "G6-OP-5",
+      "topic": "OP",
+      "order": 5,
+      "competencyId": "math.algebra.writes-expressions-with-a-letter",
+      "referenceRows": [
+        "NEW"
+      ],
+      "title": {
+        "en": "Area model of products of binomials",
+        "fr": "Modèle d'aire du produit de deux binômes"
+      },
+      "description": {
+        "en": "Shows (x + 3)(x + 2) as four area pieces (introduce only).",
+        "fr": "Montre (x + 3)(x + 2) comme quatre morceaux d'aire (simple découverte)."
+      },
+      "prerequisites": [
+        "G6-OP-4"
+      ],
+      "activities": [
+        {
+          "activity": "binomial-area-lab",
+          "role": "primary",
+          "order": 1,
+          "status": "built"
+        },
+        {
+          "activity": "match-area-to-product",
+          "role": "primary",
+          "order": 2,
+          "status": "built"
+        }
+      ]
+    },
+    {
+      "id": "G6-OP-6",
+      "topic": "OP",
+      "order": 6,
+      "competencyId": "math.number-sense.finds-factors-common-multiples",
+      "referenceRows": [
+        "NEW"
+      ],
+      "title": {
+        "en": "Multiplying powers with the same base",
+        "fr": "Multiplier des puissances de même base"
+      },
+      "description": {
+        "en": "Applies aᵐ × aⁿ = aᵐ⁺ⁿ with small whole-number powers (2³ × 2⁴ = 2⁷; introduce only).",
+        "fr": "Applique aᵐ × aⁿ = aᵐ⁺ⁿ avec de petites puissances entières (2³ × 2⁴ = 2⁷ ; simple découverte)."
+      },
+      "prerequisites": [
+        "G6-OP-5"
+      ],
+      "activities": [
+        {
+          "activity": "index-law-machine",
+          "role": "primary",
+          "order": 1,
+          "status": "built"
+        },
+        {
+          "activity": "index-law-slip-hunt",
+          "role": "primary",
+          "order": 2,
+          "status": "built"
+        }
+      ]
+    },
+    {
+      "id": "G6-FL-1",
+      "topic": "FL",
+      "order": 1,
+      "competencyId": "math.mental-mathematics.multiplies-two-digit-by-one-digit-mentally",
+      "referenceRows": [
+        "NEW"
+      ],
+      "title": {
+        "en": "Instant recall of squares and cubes",
+        "fr": "Connaître par cœur carrés et cubes"
+      },
+      "description": {
+        "en": "Recalls squares to 15² and cubes to 5³.",
+        "fr": "Connaît les carrés jusqu'à 15² et les cubes jusqu'à 5³."
+      },
+      "prerequisites": [
+        "G5-FL-8"
+      ],
+      "activities": [
+        {
+          "activity": "square-sprint",
+          "role": "primary",
+          "order": 1,
+          "status": "built"
+        },
+        {
+          "activity": "square-memory-pairs",
+          "role": "primary",
+          "order": 2,
+          "status": "built"
+        }
+      ]
+    },
+    {
+      "id": "G6-FL-2",
+      "topic": "FL",
+      "order": 2,
+      "competencyId": "math.mental-mathematics.multiplies-two-digit-by-one-digit-mentally",
+      "referenceRows": [
+        "NEW",
+        "USEFUL"
+      ],
+      "title": {
+        "en": "Powers of 2 and doubling chains",
+        "fr": "Puissances de 2 et suites de doublements"
+      },
+      "description": {
+        "en": "Recalls powers of 2 to 2¹⁰ (2⁸ = 256) and uses them as doubling anchors.",
+        "fr": "Connaît les puissances de 2 jusqu'à 2¹⁰ (2⁸ = 256) et s'en sert comme repères de doublement."
+      },
+      "prerequisites": [
+        "G6-FL-1"
+      ],
+      "activities": [
+        {
+          "activity": "doubling-ladder",
+          "role": "primary",
+          "order": 1,
+          "status": "built"
+        },
+        {
+          "activity": "chessboard-grains",
+          "role": "primary",
+          "order": 2,
+          "status": "built"
+        }
+      ]
+    },
+    {
+      "id": "G6-FL-3",
+      "topic": "FL",
+      "order": 3,
+      "competencyId": "math.mathematical-reasoning.estimates-before-calculating",
+      "referenceRows": [
+        "USEFUL"
+      ],
+      "title": {
+        "en": "Fermi estimates to 1 s.f.",
+        "fr": "Estimations de Fermi à 1 chiffre significatif"
+      },
+      "description": {
+        "en": "Breaks a big question into rough 1 s.f. parts and multiplies (hairs on a head ≈ 100 000).",
+        "fr": "Découpe une grande question en petites parties approchées à 1 chiffre significatif et multiplie (cheveux sur une tête ≈ 100 000)."
+      },
+      "prerequisites": [
+        "G6-FL-2"
+      ],
+      "activities": [
+        {
+          "activity": "fermi-quest",
+          "role": "primary",
+          "order": 1,
+          "status": "built"
+        },
+        {
+          "activity": "fermi-chain-builder",
+          "role": "primary",
+          "order": 2,
+          "status": "built"
+        }
+      ]
+    },
+    {
+      "id": "G6-FL-4",
+      "topic": "FL",
+      "order": 4,
+      "competencyId": "math.mathematical-reasoning.estimates-before-calculating",
+      "referenceRows": [
+        "USEFUL"
+      ],
+      "title": {
+        "en": "Checking by estimate",
+        "fr": "Vérifier par une estimation"
+      },
+      "description": {
+        "en": "Judges whether an answer is reasonable by rounding first (48 × 21 is about 1 000).",
+        "fr": "Juge si une réponse est raisonnable en arrondissant d'abord (48 × 21 fait environ 1 000)."
+      },
+      "prerequisites": [
+        "G6-FL-3"
+      ],
+      "activities": [
+        {
+          "activity": "ballpark-bouncer",
+          "role": "primary",
+          "order": 1,
+          "status": "built"
+        },
+        {
+          "activity": "estimate-before-you-press",
+          "role": "primary",
+          "order": 2,
+          "status": "built"
+        }
+      ]
+    },
+    {
+      "id": "G6-FL-5",
+      "topic": "FL",
+      "order": 5,
+      "competencyId": "math.problem-solving.checks-answers-with-inverse-and-estimating",
+      "referenceRows": [
+        "USEFUL"
+      ],
+      "title": {
+        "en": "Checking by inverse and by a second method",
+        "fr": "Vérifier par l'opération inverse ou par une autre méthode"
+      },
+      "description": {
+        "en": "Checks a result by undoing it or by solving another way, and spots which of three solvers is wrong.",
+        "fr": "Vérifie un résultat en le défaisant ou en le résolvant autrement, et repère lequel de trois élèves se trompe."
+      },
+      "prerequisites": [
+        "G6-FL-4"
+      ],
+      "activities": [
+        {
+          "activity": "three-way-check",
+          "role": "primary",
+          "order": 1,
+          "status": "built"
+        },
+        {
+          "activity": "undo-to-verify",
+          "role": "primary",
+          "order": 2,
+          "status": "built"
+        }
+      ]
+    },
+    {
+      "id": "G6-NT-1",
+      "topic": "NT",
+      "order": 1,
+      "competencyId": "math.number-sense.finds-factors-common-multiples",
+      "referenceRows": [
+        "NEW"
+      ],
+      "title": {
+        "en": "Square roots of perfect squares",
+        "fr": "Racines carrées des carrés parfaits"
+      },
+      "description": {
+        "en": "Finds √ of perfect squares (√144 = 12) and knows root undoes square.",
+        "fr": "Trouve la racine carrée des carrés parfaits (√144 = 12) et sait qu'elle défait le carré."
+      },
+      "prerequisites": [
+        "G5-NT-9"
+      ],
+      "activities": [
+        {
+          "activity": "square-garden",
+          "role": "primary",
+          "order": 1,
+          "status": "built"
+        },
+        {
+          "activity": "root-or-not-wall",
+          "role": "primary",
+          "order": 2,
+          "status": "built"
+        }
+      ]
+    },
+    {
+      "id": "G6-NT-2",
+      "topic": "NT",
+      "order": 2,
+      "competencyId": "math.number-sense.finds-factors-common-multiples",
+      "referenceRows": [
+        "NEW"
+      ],
+      "title": {
+        "en": "Cube roots of perfect cubes",
+        "fr": "Racines cubiques des cubes parfaits"
+      },
+      "description": {
+        "en": "Finds ∛ of perfect cubes (∛64 = 4) and knows root undoes cube.",
+        "fr": "Trouve la racine cubique des cubes parfaits (∛64 = 4) et sait qu'elle défait le cube."
+      },
+      "prerequisites": [
+        "G6-NT-1"
+      ],
+      "activities": [
+        {
+          "activity": "cube-stack-builder",
+          "role": "primary",
+          "order": 1,
+          "status": "built"
+        },
+        {
+          "activity": "root-match-up",
+          "role": "primary",
+          "order": 2,
+          "status": "built"
+        }
+      ]
+    },
+    {
+      "id": "G6-NT-3",
+      "topic": "NT",
+      "order": 3,
+      "competencyId": "math.number-sense.finds-factors-common-multiples",
+      "referenceRows": [
+        "NEW"
+      ],
+      "title": {
+        "en": "Estimating non-perfect roots",
+        "fr": "Estimer des racines qui ne tombent pas juste"
+      },
+      "description": {
+        "en": "Places √20 between 4 and 5, then refines to 4.4 by trial.",
+        "fr": "Place √20 entre 4 et 5, puis l'affine à 4,4 par essais."
+      },
+      "prerequisites": [
+        "G6-NT-2"
+      ],
+      "activities": [
+        {
+          "activity": "root-squeeze",
+          "role": "primary",
+          "order": 1,
+          "status": "built"
+        },
+        {
+          "activity": "guess-and-square",
+          "role": "primary",
+          "order": 2,
+          "status": "built"
+        }
+      ]
+    },
+    {
+      "id": "G6-NT-4",
+      "topic": "NT",
+      "order": 4,
+      "competencyId": "math.number-sense.finds-factors-common-multiples",
+      "referenceRows": [
+        "NEW"
+      ],
+      "title": {
+        "en": "Prime factorisation with index notation",
+        "fr": "Décomposition en facteurs premiers avec les puissances"
+      },
+      "description": {
+        "en": "Writes 360 = 2³ × 3² × 5 using a factor tree.",
+        "fr": "Écrit 360 = 2³ × 3² × 5 avec un arbre de facteurs."
+      },
+      "prerequisites": [
+        "G6-NT-3"
+      ],
+      "activities": [
+        {
+          "activity": "factor-tree-forest",
+          "role": "primary",
+          "order": 1,
+          "status": "built"
+        },
+        {
+          "activity": "prime-or-break",
+          "role": "primary",
+          "order": 2,
+          "status": "built"
+        }
+      ]
+    },
+    {
+      "id": "G6-NT-5",
+      "topic": "NT",
+      "order": 5,
+      "competencyId": "math.number-sense.finds-factors-common-multiples",
+      "referenceRows": [
+        "NEW"
+      ],
+      "title": {
+        "en": "HCF from prime factorisations",
+        "fr": "PGCD à partir des facteurs premiers"
+      },
+      "description": {
+        "en": "Reads the HCF off shared primes (HCF of 36 and 60 is 2² × 3 = 12).",
+        "fr": "Lit le PGCD sur les premiers communs (le PGCD de 36 et 60 est 2² × 3 = 12)."
+      },
+      "prerequisites": [
+        "G6-NT-4"
+      ],
+      "activities": [
+        {
+          "activity": "overlap-circles-hcf",
+          "role": "primary",
+          "order": 1,
+          "status": "built"
+        },
+        {
+          "activity": "biggest-tile",
+          "role": "primary",
+          "order": 2,
+          "status": "built"
+        }
+      ]
+    },
+    {
+      "id": "G6-NT-6",
+      "topic": "NT",
+      "order": 6,
+      "competencyId": "math.number-sense.finds-factors-common-multiples",
+      "referenceRows": [
+        "NEW"
+      ],
+      "title": {
+        "en": "LCM from prime factorisations",
+        "fr": "PPCM à partir des facteurs premiers"
+      },
+      "description": {
+        "en": "Reads the LCM off all the primes at their highest power (LCM of 12 and 18 is 36).",
+        "fr": "Lit le PPCM sur tous les premiers avec leur plus grande puissance (le PPCM de 12 et 18 est 36)."
+      },
+      "prerequisites": [
+        "G6-NT-5"
+      ],
+      "activities": [
+        {
+          "activity": "gear-meet",
+          "role": "primary",
+          "order": 1,
+          "status": "built"
+        },
+        {
+          "activity": "overlap-circles-lcm",
+          "role": "primary",
+          "order": 2,
+          "status": "built"
+        }
+      ]
+    },
+    {
+      "id": "G6-NT-7",
+      "topic": "NT",
+      "order": 7,
+      "competencyId": "math.number-sense.finds-factors-common-multiples",
+      "referenceRows": [
+        "NEW"
+      ],
+      "title": {
+        "en": "Roots of perfect squares and cubes via factorisation",
+        "fr": "Racines de carrés et cubes parfaits par factorisation"
+      },
+      "description": {
+        "en": "Finds √ and ∛ of larger perfect powers by halving or thirding the indices (√(2⁴ × 3²) = 12).",
+        "fr": "Trouve la racine carrée ou cubique de grandes puissances parfaites en divisant les exposants par 2 ou par 3 (√(2⁴ × 3²) = 12)."
+      },
+      "prerequisites": [
+        "G6-NT-6"
+      ],
+      "activities": [
+        {
+          "activity": "root-by-factors",
+          "role": "primary",
+          "order": 1,
+          "status": "built"
+        },
+        {
+          "activity": "perfect-power-test",
+          "role": "primary",
+          "order": 2,
+          "status": "built"
+        }
+      ]
+    },
+    {
+      "id": "G6-NT-8",
+      "topic": "NT",
+      "order": 8,
+      "competencyId": "math.number-sense.finds-factors-common-multiples",
+      "referenceRows": [
+        "USEFUL"
+      ],
+      "title": {
+        "en": "Counting factors and Euclid's algorithm",
+        "fr": "Compter les diviseurs et algorithme d'Euclide"
+      },
+      "description": {
+        "en": "Counts factors from the exponents (2³ × 3² has 4 × 3 = 12) and finds an HCF by repeated remainders.",
+        "fr": "Compte les diviseurs grâce aux exposants (2³ × 3² en a 4 × 3 = 12) et trouve un PGCD par restes successifs."
+      },
+      "prerequisites": [
+        "G6-NT-7"
+      ],
+      "activities": [
+        {
+          "activity": "euclid-rectangles",
+          "role": "primary",
+          "order": 1,
+          "status": "built"
+        },
+        {
+          "activity": "factor-count-predictor",
+          "role": "primary",
+          "order": 2,
+          "status": "built"
+        }
+      ]
+    },
+    {
+      "id": "G6-NT-9",
+      "topic": "NT",
+      "order": 9,
+      "competencyId": "math.number-sense.knows-divisibility-tests",
+      "referenceRows": [
+        "USEFUL"
+      ],
+      "title": {
+        "en": "Remainders, clocks and number patterns",
+        "fr": "Restes, horloges et régularités numériques"
+      },
+      "description": {
+        "en": "Uses remainders (weekday in 100 days, last digit of 7ⁿ), finds patterns in triangular, square, Fibonacci and perfect numbers, and uses the digital root (casting out nines) as a check on sums and products.",
+        "fr": "Utilise les restes (jour de la semaine dans 100 jours, dernier chiffre de 7ⁿ), trouve des régularités dans les nombres triangulaires, carrés, de Fibonacci et parfaits, et utilise la racine numérique (preuve par neuf) pour contrôler sommes et produits."
+      },
+      "prerequisites": [
+        "G6-NT-8"
+      ],
+      "activities": [
+        {
+          "activity": "clock-remainders",
+          "role": "primary",
+          "order": 1,
+          "status": "built"
+        },
+        {
+          "activity": "sieve-and-pattern-hunt",
+          "role": "primary",
+          "order": 2,
+          "status": "built"
+        },
+        {
+          "activity": "nines-check-clock",
+          "role": "primary",
+          "order": 3,
+          "status": "built"
+        }
+      ]
+    },
+    {
+      "id": "G6-FR-1",
+      "topic": "FR",
+      "order": 1,
+      "competencyId": "math.fractions.adds-subtracts-fractions-different-denominators",
+      "referenceRows": [
+        "NEW"
+      ],
+      "title": {
+        "en": "Adding and subtracting signed fractions",
+        "fr": "Additionner et soustraire des fractions signées"
+      },
+      "description": {
+        "en": "Adds and subtracts negative fractions (−½ + ¼ = −¼; ¾ − 1½ = −¾).",
+        "fr": "Additionne et soustrait des fractions négatives (−½ + ¼ = −¼ ; ¾ − 1½ = −¾)."
+      },
+      "prerequisites": [
+        "G5-FR-11"
+      ],
+      "activities": [
+        {
+          "activity": "fraction-balance-signs",
+          "role": "primary",
+          "order": 1,
+          "status": "built"
+        },
+        {
+          "activity": "signed-fraction-walk",
+          "role": "primary",
+          "order": 2,
+          "status": "built"
+        }
+      ]
+    },
+    {
+      "id": "G6-FR-2",
+      "topic": "FR",
+      "order": 2,
+      "competencyId": "math.fractions.multiplies-fraction-by-whole-or-fraction",
+      "referenceRows": [
+        "NEW"
+      ],
+      "title": {
+        "en": "Multiplying and dividing signed fractions",
+        "fr": "Multiplier et diviser des fractions signées"
+      },
+      "description": {
+        "en": "Multiplies and divides negative fractions (−½ ÷ ¼ = −2), and signed decimals or mixed decimal-fraction pairs (−0.5 × 0.2 = −0.1; −1.2 ÷ 0.4 = −3).",
+        "fr": "Multiplie et divise des fractions négatives (−½ ÷ ¼ = −2), ainsi que des décimaux signés ou des paires décimal-fraction (−0,5 × 0,2 = −0,1 ; −1,2 ÷ 0,4 = −3)."
+      },
+      "prerequisites": [
+        "G6-FR-1"
+      ],
+      "activities": [
+        {
+          "activity": "how-many-quarters",
+          "role": "primary",
+          "order": 1,
+          "status": "built"
+        },
+        {
+          "activity": "sign-fraction-slip-hunt",
+          "role": "primary",
+          "order": 2,
+          "status": "built"
+        },
+        {
+          "activity": "signed-decimal-mixer",
+          "role": "primary",
+          "order": 3,
+          "status": "built"
+        }
+      ]
+    },
+    {
+      "id": "G6-FR-3",
+      "topic": "FR",
+      "order": 3,
+      "competencyId": "math.fractions.multiplies-fraction-by-whole-or-fraction",
+      "referenceRows": [
+        "NEW"
+      ],
+      "title": {
+        "en": "Fraction of a fraction",
+        "fr": "Fraction d'une fraction"
+      },
+      "description": {
+        "en": "Finds ¾ of ⅖ = 3/10 by folding or an area model.",
+        "fr": "Trouve ¾ de ⅖ = 3/10 par pliage ou modèle d'aire."
+      },
+      "prerequisites": [
+        "G6-FR-2"
+      ],
+      "activities": [
+        {
+          "activity": "fraction-of-fraction-folds",
+          "role": "primary",
+          "order": 1,
+          "status": "built"
+        },
+        {
+          "activity": "overlap-grid-fractions",
+          "role": "primary",
+          "order": 2,
+          "status": "built"
+        }
+      ]
+    },
+    {
+      "id": "G6-FR-4",
+      "topic": "FR",
+      "order": 4,
+      "competencyId": "math.fractions.interprets-fraction-as-division",
+      "referenceRows": [
+        "NEW"
+      ],
+      "title": {
+        "en": "Complex fractions",
+        "fr": "Fractions complexes"
+      },
+      "description": {
+        "en": "Simplifies a fraction over a fraction (½ ÷ ¾ shown as (1/2)/(3/4) = 2/3).",
+        "fr": "Simplifie une fraction sur une fraction (½ ÷ ¾ s'écrit (1/2)/(3/4) = 2/3)."
+      },
+      "prerequisites": [
+        "G6-FR-3"
+      ],
+      "activities": [
+        {
+          "activity": "stacked-fraction-solver",
+          "role": "primary",
+          "order": 1,
+          "status": "built"
+        },
+        {
+          "activity": "complex-match",
+          "role": "primary",
+          "order": 2,
+          "status": "built"
+        }
+      ]
+    },
+    {
+      "id": "G6-FR-5",
+      "topic": "FR",
+      "order": 5,
+      "competencyId": "math.fractions.interprets-fraction-as-division",
+      "referenceRows": [
+        "NEW"
+      ],
+      "title": {
+        "en": "Unit rates with fractions",
+        "fr": "Taux unitaires avec des fractions"
+      },
+      "description": {
+        "en": "Finds a rate from fractional quantities (½ mile in ¼ hour is 2 miles per hour).",
+        "fr": "Trouve un taux à partir de quantités fractionnaires (½ mile en ¼ d'heure fait 2 miles par heure)."
+      },
+      "prerequisites": [
+        "G6-FR-4"
+      ],
+      "activities": [
+        {
+          "activity": "slow-snail-rates",
+          "role": "primary",
+          "order": 1,
+          "status": "built"
+        },
+        {
+          "activity": "rate-per-one-cards",
+          "role": "primary",
+          "order": 2,
+          "status": "built"
+        }
+      ]
+    },
+    {
+      "id": "G6-FR-6",
+      "topic": "FR",
+      "order": 6,
+      "competencyId": "math.fractions.compares-orders-fractions-mixed-numbers",
+      "referenceRows": [
+        "USEFUL"
+      ],
+      "title": {
+        "en": "Comparing fractions by cross-multiplication",
+        "fr": "Comparer des fractions par produits en croix"
+      },
+      "description": {
+        "en": "Compares 5/7 and 8/11 by cross-multiplying (55 vs 56).",
+        "fr": "Compare 5/7 et 8/11 par produits en croix (55 contre 56)."
+      },
+      "prerequisites": [
+        "G6-FR-5"
+      ],
+      "activities": [
+        {
+          "activity": "cross-multiply-duel",
+          "role": "primary",
+          "order": 1,
+          "status": "built"
+        },
+        {
+          "activity": "cross-why-explorer",
+          "role": "primary",
+          "order": 2,
+          "status": "built"
+        }
+      ]
+    },
+    {
+      "id": "G6-FR-7",
+      "topic": "FR",
+      "order": 7,
+      "competencyId": "math.decimals.compares-orders-decimals-three-places",
+      "referenceRows": [
+        "NEW",
+        "USEFUL"
+      ],
+      "title": {
+        "en": "Fractions as terminating or recurring decimals",
+        "fr": "Fractions en décimaux : finis ou périodiques"
+      },
+      "description": {
+        "en": "Converts by division (⅐ = 0.142857…) and tests when a fraction terminates.",
+        "fr": "Convertit par division (⅐ = 0,142857…) et teste quand un décimal s'arrête."
+      },
+      "prerequisites": [
+        "G6-FR-6"
+      ],
+      "activities": [
+        {
+          "activity": "recurring-detective",
+          "role": "primary",
+          "order": 1,
+          "status": "built"
+        },
+        {
+          "activity": "terminate-or-repeat-sort",
+          "role": "primary",
+          "order": 2,
+          "status": "built"
+        }
+      ]
+    },
+    {
+      "id": "G6-FR-8",
+      "topic": "FR",
+      "order": 8,
+      "competencyId": "math.decimals.compares-orders-decimals-three-places",
+      "referenceRows": [
+        "USEFUL"
+      ],
+      "title": {
+        "en": "0.999… = 1 and the five faces of a fraction",
+        "fr": "0,999… = 1 et les cinq visages d'une fraction"
+      },
+      "description": {
+        "en": "Proves 0.999… = 1 with ⅓ + ⅓ + ⅓ and switches among part-whole, number, quotient, ratio and operator views of ⅔.",
+        "fr": "Prouve que 0,999… = 1 avec ⅓ + ⅓ + ⅓ et passe d'une vue à l'autre de ⅔ : partie-tout, nombre, quotient, rapport, opérateur."
+      },
+      "prerequisites": [
+        "G6-FR-7"
+      ],
+      "activities": [
+        {
+          "activity": "is-point-nine-nine-one",
+          "role": "primary",
+          "order": 1,
+          "status": "built"
+        },
+        {
+          "activity": "five-faces-of-a-fraction",
+          "role": "primary",
+          "order": 2,
+          "status": "built"
+        }
+      ]
+    },
+    {
+      "id": "G6-RP-1",
+      "topic": "RP",
+      "order": 1,
+      "competencyId": "math.percentages.finds-any-percentage-of-quantity",
+      "referenceRows": [
+        "NEW"
+      ],
+      "title": {
+        "en": "Percent as a multiplier",
+        "fr": "Le pourcentage comme multiplicateur"
+      },
+      "description": {
+        "en": "Uses ×1.2 for +20% and ×0.85 for −15%, including above 100% (130% of 40 = 52).",
+        "fr": "Utilise ×1,2 pour +20 % et ×0,85 pour −15 %, y compris au-dessus de 100 % (130 % de 40 = 52)."
+      },
+      "prerequisites": [
+        "G5-RP-11"
+      ],
+      "activities": [
+        {
+          "activity": "multiplier-machine",
+          "role": "primary",
+          "order": 1,
+          "status": "built"
+        },
+        {
+          "activity": "percent-to-multiplier-match",
+          "role": "primary",
+          "order": 2,
+          "status": "built"
+        }
+      ]
+    },
+    {
+      "id": "G6-RP-2",
+      "topic": "RP",
+      "order": 2,
+      "competencyId": "math.percentages.calculates-percentage-increase-decrease",
+      "referenceRows": [
+        "NEW"
+      ],
+      "title": {
+        "en": "Repeated percentage change",
+        "fr": "Variations en pourcentage successives"
+      },
+      "description": {
+        "en": "Chains multipliers (two 10% rises make ×1.21; +10% then −10% is not back to start).",
+        "fr": "Enchaîne des multiplicateurs (deux hausses de 10 % font ×1,21 ; +10 % puis −10 % ne ramène pas au départ)."
+      },
+      "prerequisites": [
+        "G6-RP-1"
+      ],
+      "activities": [
+        {
+          "activity": "why-not-back-to-start",
+          "role": "primary",
+          "order": 1,
+          "status": "built"
+        },
+        {
+          "activity": "chain-the-change",
+          "role": "primary",
+          "order": 2,
+          "status": "built"
+        }
+      ]
+    },
+    {
+      "id": "G6-RP-3",
+      "topic": "RP",
+      "order": 3,
+      "competencyId": "math.percentages.finds-any-percentage-of-quantity",
+      "referenceRows": [
+        "NEW"
+      ],
+      "title": {
+        "en": "Reverse percentages",
+        "fr": "Pourcentages inversés"
+      },
+      "description": {
+        "en": "Finds the original by dividing by the multiplier (after 20% off it is 48, so 60).",
+        "fr": "Retrouve la valeur de départ en divisant par le multiplicateur (après 20 % de réduction on a 48, donc 60)."
+      },
+      "prerequisites": [
+        "G6-RP-2"
+      ],
+      "activities": [
+        {
+          "activity": "undo-the-percent",
+          "role": "primary",
+          "order": 1,
+          "status": "built"
+        },
+        {
+          "activity": "sale-detective",
+          "role": "primary",
+          "order": 2,
+          "status": "built"
+        }
+      ]
+    },
+    {
+      "id": "G6-RP-4",
+      "topic": "RP",
+      "order": 4,
+      "competencyId": "math.percentages.calculates-percentage-increase-decrease",
+      "referenceRows": [
+        "NEW"
+      ],
+      "title": {
+        "en": "Percent error",
+        "fr": "Erreur en pourcentage"
+      },
+      "description": {
+        "en": "Expresses an error as a percent of the true value (guessed 45, actual 50, error 10%). Pure arithmetic only.",
+        "fr": "Exprime une erreur en pourcentage de la vraie valeur (estimé 45, réel 50, erreur de 10 %). Arithmétique pure seulement."
+      },
+      "prerequisites": [
+        "G6-RP-3"
+      ],
+      "activities": [
+        {
+          "activity": "percent-error-dartboard",
+          "role": "primary",
+          "order": 1,
+          "status": "built"
+        },
+        {
+          "activity": "estimate-then-error",
+          "role": "primary",
+          "order": 2,
+          "status": "built"
+        }
+      ]
+    },
+    {
+      "id": "G6-RP-5",
+      "topic": "RP",
+      "order": 5,
+      "competencyId": "math.number-sense.understands-ratio-shares-quantity",
+      "referenceRows": [
+        "NEW"
+      ],
+      "title": {
+        "en": "Ratios as 1 : n and equivalent ratios",
+        "fr": "Rapports 1 : n et rapports équivalents"
+      },
+      "description": {
+        "en": "Rewrites 4 : 10 as 1 : 2.5 and compares ratios.",
+        "fr": "Réécrit 4 : 10 en 1 : 2,5 et compare des rapports."
+      },
+      "prerequisites": [
+        "G6-RP-4"
+      ],
+      "activities": [
+        {
+          "activity": "ratio-simplifier",
+          "role": "primary",
+          "order": 1,
+          "status": "built"
+        },
+        {
+          "activity": "which-mix-is-stronger",
+          "role": "primary",
+          "order": 2,
+          "status": "built"
+        }
+      ]
+    },
+    {
+      "id": "G6-RP-6",
+      "topic": "RP",
+      "order": 6,
+      "competencyId": "math.number-sense.understands-ratio-shares-quantity",
+      "referenceRows": [
+        "NEW"
+      ],
+      "title": {
+        "en": "Sharing in three-part ratios",
+        "fr": "Partager selon un rapport à trois parts"
+      },
+      "description": {
+        "en": "Shares a quantity in a 3-part ratio (£60 as pure number in 2 : 3 : 5 = 12, 18, 30), with mixed units.",
+        "fr": "Partage une quantité selon un rapport à 3 parts (60 en nombre pur selon 2 : 3 : 5 donne 12, 18, 30), avec des unités mélangées."
+      },
+      "prerequisites": [
+        "G6-RP-5"
+      ],
+      "activities": [
+        {
+          "activity": "three-part-share",
+          "role": "primary",
+          "order": 1,
+          "status": "built"
+        },
+        {
+          "activity": "ratio-recipe-split",
+          "role": "primary",
+          "order": 2,
+          "status": "built"
+        }
+      ]
+    },
+    {
+      "id": "G6-RP-7",
+      "topic": "RP",
+      "order": 7,
+      "competencyId": "math.mathematical-reasoning.solves-simple-scaling-problems",
+      "referenceRows": [
+        "NEW"
+      ],
+      "title": {
+        "en": "Direct proportion and the constant k",
+        "fr": "Proportionnalité directe et coefficient k"
+      },
+      "description": {
+        "en": "Uses y = kx and finds k from one pair (3 books cost 12, so k = 4).",
+        "fr": "Utilise y = kx et trouve k à partir d'un couple (3 livres coûtent 12, donc k = 4)."
+      },
+      "prerequisites": [
+        "G6-RP-6"
+      ],
+      "activities": [
+        {
+          "activity": "find-the-k",
+          "role": "primary",
+          "order": 1,
+          "status": "built"
+        },
+        {
+          "activity": "proportion-table-fill",
+          "role": "primary",
+          "order": 2,
+          "status": "built"
+        }
+      ]
+    },
+    {
+      "id": "G6-RP-8",
+      "topic": "RP",
+      "order": 8,
+      "competencyId": "math.mathematical-reasoning.solves-simple-scaling-problems",
+      "referenceRows": [
+        "NEW"
+      ],
+      "title": {
+        "en": "Inverse proportion",
+        "fr": "Proportionnalité inverse"
+      },
+      "description": {
+        "en": "Recognises that more workers mean fewer days (xy constant: 6 workers take 4 days, so 3 take 8).",
+        "fr": "Reconnaît que plus d'ouvriers, c'est moins de jours (xy constant : 6 ouvriers mettent 4 jours, donc 3 en mettent 8)."
+      },
+      "prerequisites": [
+        "G6-RP-7"
+      ],
+      "activities": [
+        {
+          "activity": "direct-or-inverse",
+          "role": "primary",
+          "order": 1,
+          "status": "built"
+        },
+        {
+          "activity": "workers-and-days",
+          "role": "primary",
+          "order": 2,
+          "status": "built"
+        }
+      ]
+    },
+    {
+      "id": "G6-RP-9",
+      "topic": "RP",
+      "order": 9,
+      "competencyId": "math.mathematical-reasoning.solves-simple-scaling-problems",
+      "referenceRows": [
+        "USEFUL"
+      ],
+      "title": {
+        "en": "Additive vs multiplicative reasoning",
+        "fr": "Raisonnement additif ou multiplicatif"
+      },
+      "description": {
+        "en": "Tells \"add the same amount\" from \"scale by the same factor\" (a recipe for 2 scaled to 5 by adding 3 is wrong).",
+        "fr": "Distingue « ajouter la même quantité » de « multiplier par le même facteur » (passer d'une recette pour 2 à une pour 5 en ajoutant 3 est faux)."
+      },
+      "prerequisites": [
+        "G6-RP-8"
+      ],
+      "activities": [
+        {
+          "activity": "recipe-scaler-trap",
+          "role": "primary",
+          "order": 1,
+          "status": "built"
+        },
+        {
+          "activity": "add-or-multiply-sort",
+          "role": "primary",
+          "order": 2,
+          "status": "built"
+        }
+      ]
+    },
+    {
+      "id": "G6-ALG-1",
+      "topic": "ALG",
+      "order": 1,
+      "competencyId": "math.algebra.writes-expressions-with-a-letter",
+      "referenceRows": [
+        "NEW"
+      ],
+      "title": {
+        "en": "Writing expressions from words",
+        "fr": "Écrire des expressions à partir de mots"
+      },
+      "description": {
+        "en": "Turns words into expressions (3 more than twice n is 2n + 3).",
+        "fr": "Traduit des mots en expressions (3 de plus que le double de n s'écrit 2n + 3)."
+      },
+      "prerequisites": [
+        "G5-ALG-9"
+      ],
+      "activities": [
+        {
+          "activity": "word-to-expression-match",
+          "role": "primary",
+          "order": 1,
+          "status": "built"
+        },
+        {
+          "activity": "function-machine-build",
+          "role": "primary",
+          "order": 2,
+          "status": "built"
+        }
+      ]
+    },
+    {
+      "id": "G6-ALG-2",
+      "topic": "ALG",
+      "order": 2,
+      "competencyId": "math.algebra.writes-expressions-with-a-letter",
+      "referenceRows": [
+        "NEW"
+      ],
+      "title": {
+        "en": "Terms, coefficients and like terms",
+        "fr": "Termes, coefficients et termes semblables"
+      },
+      "description": {
+        "en": "Names terms and coefficients and spots like terms (3a and 5a are like; 3a and 3b are not).",
+        "fr": "Nomme termes et coefficients et repère les termes semblables (3a et 5a sont semblables ; 3a et 3b ne le sont pas)."
+      },
+      "prerequisites": [
+        "G6-ALG-1"
+      ],
+      "activities": [
+        {
+          "activity": "like-terms-sorter",
+          "role": "primary",
+          "order": 1,
+          "status": "built"
+        },
+        {
+          "activity": "algebra-tiles-lab",
+          "role": "primary",
+          "order": 2,
+          "status": "built"
+        }
+      ]
+    },
+    {
+      "id": "G6-ALG-3",
+      "topic": "ALG",
+      "order": 3,
+      "competencyId": "math.algebra.writes-expressions-with-a-letter",
+      "referenceRows": [
+        "NEW"
+      ],
+      "title": {
+        "en": "Collecting like terms",
+        "fr": "Réduire une expression"
+      },
+      "description": {
+        "en": "Simplifies 3a + 2a − a = 4a and 3a + 2b − a + b = 2a + 3b.",
+        "fr": "Simplifie 3a + 2a − a = 4a et 3a + 2b − a + b = 2a + 3b."
+      },
+      "prerequisites": [
+        "G6-ALG-2"
+      ],
+      "activities": [
+        {
+          "activity": "tile-collector",
+          "role": "primary",
+          "order": 1,
+          "status": "built"
+        },
+        {
+          "activity": "simplify-slip-hunt",
+          "role": "primary",
+          "order": 2,
+          "status": "built"
+        }
+      ]
+    },
+    {
+      "id": "G6-ALG-4",
+      "topic": "ALG",
+      "order": 4,
+      "competencyId": "math.mathematical-reasoning.uses-letter-for-unknown-substitutes",
+      "referenceRows": [
+        "NEW"
+      ],
+      "title": {
+        "en": "Substituting positive values",
+        "fr": "Remplacer par des valeurs positives"
+      },
+      "description": {
+        "en": "Evaluates formulas by substitution (perimeter P = 2l + 2w with l = 5, w = 3).",
+        "fr": "Calcule des formules en remplaçant les lettres (périmètre P = 2l + 2w avec l = 5, w = 3)."
+      },
+      "prerequisites": [
+        "G6-ALG-3"
+      ],
+      "activities": [
+        {
+          "activity": "substitution-scavenger",
+          "role": "primary",
+          "order": 1,
+          "status": "built"
+        },
+        {
+          "activity": "value-or-not",
+          "role": "primary",
+          "order": 2,
+          "status": "built"
+        }
+      ]
+    },
+    {
+      "id": "G6-ALG-5",
+      "topic": "ALG",
+      "order": 5,
+      "competencyId": "math.mathematical-reasoning.uses-letter-for-unknown-substitutes",
+      "referenceRows": [
+        "NEW"
+      ],
+      "title": {
+        "en": "Substituting negative values",
+        "fr": "Remplacer par des valeurs négatives"
+      },
+      "description": {
+        "en": "Substitutes negatives (a = −2 in 3a + 5 gives −1; a² gives 4).",
+        "fr": "Remplace par des négatifs (a = −2 dans 3a + 5 donne −1 ; a² donne 4)."
+      },
+      "prerequisites": [
+        "G6-ALG-4"
+      ],
+      "activities": [
+        {
+          "activity": "negative-sub-sprint",
+          "role": "primary",
+          "order": 1,
+          "status": "built"
+        },
+        {
+          "activity": "bracket-your-negative",
+          "role": "primary",
+          "order": 2,
+          "status": "built"
+        }
+      ]
+    },
+    {
+      "id": "G6-ALG-6",
+      "topic": "ALG",
+      "order": 6,
+      "competencyId": "math.algebra.writes-expressions-with-a-letter",
+      "referenceRows": [
+        "NEW"
+      ],
+      "title": {
+        "en": "Expanding a single bracket",
+        "fr": "Développer avec une seule parenthèse"
+      },
+      "description": {
+        "en": "Expands 2(x + 3) = 2x + 6 and 3(2x − 1) = 6x − 3.",
+        "fr": "Développe 2(x + 3) = 2x + 6 et 3(2x − 1) = 6x − 3."
+      },
+      "prerequisites": [
+        "G6-ALG-5"
+      ],
+      "activities": [
+        {
+          "activity": "bracket-boxes",
+          "role": "primary",
+          "order": 1,
+          "status": "built"
+        },
+        {
+          "activity": "expand-slip-hunt",
+          "role": "primary",
+          "order": 2,
+          "status": "built"
+        }
+      ]
+    },
+    {
+      "id": "G6-ALG-7",
+      "topic": "ALG",
+      "order": 7,
+      "competencyId": "math.algebra.completes-function-machine-tables",
+      "referenceRows": [
+        "NEW"
+      ],
+      "title": {
+        "en": "Function machines and working backwards",
+        "fr": "Machines à fonctions et calcul à rebours"
+      },
+      "description": {
+        "en": "Reads a one- or two-step machine and inverts it (×3 + 2 gives 17, so the input is 5).",
+        "fr": "Lit une machine à une ou deux étapes et l'inverse (×3 + 2 donne 17, donc l'entrée est 5)."
+      },
+      "prerequisites": [
+        "G6-ALG-6"
+      ],
+      "activities": [
+        {
+          "activity": "function-machine-reverse",
+          "role": "primary",
+          "order": 1,
+          "status": "built"
+        },
+        {
+          "activity": "mystery-machine-guess",
+          "role": "primary",
+          "order": 2,
+          "status": "built"
+        }
+      ]
+    },
+    {
+      "id": "G6-ALG-8",
+      "topic": "ALG",
+      "order": 8,
+      "competencyId": "math.mathematical-reasoning.solves-one-step-equation-checks",
+      "referenceRows": [
+        "NEW"
+      ],
+      "title": {
+        "en": "Solving one-step and two-step equations",
+        "fr": "Résoudre des équations à une ou deux étapes"
+      },
+      "description": {
+        "en": "Solves 3x + 5 = 20 by balancing and checks the answer (x = 5).",
+        "fr": "Résout 3x + 5 = 20 en équilibrant et vérifie la réponse (x = 5)."
+      },
+      "prerequisites": [
+        "G6-ALG-7"
+      ],
+      "activities": [
+        {
+          "activity": "balance-scales-two-step",
+          "role": "primary",
+          "order": 1,
+          "status": "built"
+        },
+        {
+          "activity": "check-your-x",
+          "role": "primary",
+          "order": 2,
+          "status": "built"
+        }
+      ]
+    },
+    {
+      "id": "G6-ALG-9",
+      "topic": "ALG",
+      "order": 9,
+      "competencyId": "math.mathematical-reasoning.solves-one-step-equation-checks",
+      "referenceRows": [
+        "NEW"
+      ],
+      "title": {
+        "en": "Forming equations from stories",
+        "fr": "Mettre un problème en équation"
+      },
+      "description": {
+        "en": "Chooses the equation, then solves (\"3 pens and a £2 ruler cost £11\" gives 3p + 2 = 11, in pure number).",
+        "fr": "Choisit l'équation, puis résout (« 3 stylos et une règle à 2 € coûtent 11 € » donne 3p + 2 = 11, en nombres purs)."
+      },
+      "prerequisites": [
+        "G6-ALG-8"
+      ],
+      "activities": [
+        {
+          "activity": "equation-from-story",
+          "role": "primary",
+          "order": 1,
+          "status": "built"
+        },
+        {
+          "activity": "think-of-a-number",
+          "role": "primary",
+          "order": 2,
+          "status": "built"
+        }
+      ]
+    },
+    {
+      "id": "G6-ALG-10",
+      "topic": "ALG",
+      "order": 10,
+      "competencyId": "math.mathematical-reasoning.expresses-general-rule-for-sequence",
+      "referenceRows": [
+        "NEW"
+      ],
+      "title": {
+        "en": "The nth term of an arithmetic sequence",
+        "fr": "Le terme général d'une suite arithmétique"
+      },
+      "description": {
+        "en": "Finds the nth term from the common difference (5, 8, 11 … gives 3n + 2) and the 50th term. Taught here only.",
+        "fr": "Trouve le terme général à partir de la différence constante (5, 8, 11 … donne 3n + 2) et le 50e terme. Vu seulement ici."
+      },
+      "prerequisites": [
+        "G6-ALG-9"
+      ],
+      "activities": [
+        {
+          "activity": "nth-term-matchsticks",
+          "role": "primary",
+          "order": 1,
+          "status": "built"
+        },
+        {
+          "activity": "difference-detective",
+          "role": "primary",
+          "order": 2,
+          "status": "built"
+        }
+      ]
+    },
+    {
+      "id": "G6-MEA-1",
+      "topic": "MEA",
+      "order": 1,
+      "competencyId": "math.geometry.names-parts-of-circle",
+      "referenceRows": [
+        "NEW"
+      ],
+      "title": {
+        "en": "Parts of a circle and where π comes from",
+        "fr": "Les parties d'un cercle et l'origine de π"
+      },
+      "description": {
+        "en": "Names radius, diameter and circumference, and finds the ratio C ÷ d ≈ 3.14 by rolling.",
+        "fr": "Nomme rayon, diamètre et circonférence, et trouve le rapport C ÷ d ≈ 3,14 en faisant rouler."
+      },
+      "prerequisites": [
+        "G5-MEA-9"
+      ],
+      "activities": [
+        {
+          "activity": "wheel-roll-pi",
+          "role": "primary",
+          "order": 1,
+          "status": "built"
+        },
+        {
+          "activity": "string-around-it",
+          "role": "primary",
+          "order": 2,
+          "status": "built"
+        }
+      ]
+    },
+    {
+      "id": "G6-MEA-2",
+      "topic": "MEA",
+      "order": 2,
+      "competencyId": "math.geometry.names-parts-of-circle",
+      "referenceRows": [
+        "NEW"
+      ],
+      "title": {
+        "en": "Circumference",
+        "fr": "La circonférence"
+      },
+      "description": {
+        "en": "Uses C = πd and C = 2πr (d = 10 cm gives about 31.4 cm).",
+        "fr": "Utilise C = πd et C = 2πr (d = 10 cm donne environ 31,4 cm)."
+      },
+      "prerequisites": [
+        "G6-MEA-1"
+      ],
+      "activities": [
+        {
+          "activity": "fence-the-circle",
+          "role": "primary",
+          "order": 1,
+          "status": "built"
+        },
+        {
+          "activity": "circumference-estimate-check",
+          "role": "primary",
+          "order": 2,
+          "status": "built"
+        }
+      ]
+    },
+    {
+      "id": "G6-MEA-3",
+      "topic": "MEA",
+      "order": 3,
+      "competencyId": "math.measurement.area-triangles-parallelograms",
+      "referenceRows": [
+        "NEW"
+      ],
+      "title": {
+        "en": "Area of a circle",
+        "fr": "L'aire d'un disque"
+      },
+      "description": {
+        "en": "Uses A = πr² and tells r² from 2r (r = 3 gives about 28.3).",
+        "fr": "Utilise A = πr² et distingue r² de 2r (r = 3 donne environ 28,3)."
+      },
+      "prerequisites": [
+        "G6-MEA-2"
+      ],
+      "activities": [
+        {
+          "activity": "circle-cut-and-unroll",
+          "role": "primary",
+          "order": 1,
+          "status": "built"
+        },
+        {
+          "activity": "radius-or-diameter-hunt",
+          "role": "primary",
+          "order": 2,
+          "status": "built"
+        }
+      ]
+    },
+    {
+      "id": "G6-MEA-4",
+      "topic": "MEA",
+      "order": 4,
+      "competencyId": "math.measurement.area-triangles-parallelograms",
+      "referenceRows": [
+        "NEW"
+      ],
+      "title": {
+        "en": "Comparing circles",
+        "fr": "Comparer des cercles"
+      },
+      "description": {
+        "en": "Compares circle sizes in context (is one 16 cm pizza bigger than two 10 cm ones?).",
+        "fr": "Compare la taille de cercles en contexte (une pizza de 16 cm est-elle plus grande que deux de 10 cm ?)."
+      },
+      "prerequisites": [
+        "G6-MEA-3"
+      ],
+      "activities": [
+        {
+          "activity": "pizza-or-two",
+          "role": "primary",
+          "order": 1,
+          "status": "built"
+        },
+        {
+          "activity": "which-circle-bigger",
+          "role": "primary",
+          "order": 2,
+          "status": "built"
+        }
+      ]
+    },
+    {
+      "id": "G6-MEA-5",
+      "topic": "MEA",
+      "order": 5,
+      "competencyId": "math.measurement.calculates-volume-cuboid",
+      "referenceRows": [
+        "NEW"
+      ],
+      "title": {
+        "en": "Volume of cuboids as layers",
+        "fr": "Volume d'un pavé droit par couches"
+      },
+      "description": {
+        "en": "Computes volume as base area × height by layers (3 × 4 × 5 = 60), and recognises a prism as a solid with a constant cross-section, naming that cross-section.",
+        "fr": "Calcule le volume comme aire de la base × hauteur par couches (3 × 4 × 5 = 60), et reconnaît un prisme comme un solide à section constante, en nommant cette section."
+      },
+      "prerequisites": [
+        "G6-MEA-4"
+      ],
+      "activities": [
+        {
+          "activity": "prism-stack",
+          "role": "primary",
+          "order": 1,
+          "status": "built"
+        },
+        {
+          "activity": "layer-counter",
+          "role": "primary",
+          "order": 2,
+          "status": "built"
+        },
+        {
+          "activity": "prism-or-not-sort",
+          "role": "primary",
+          "order": 3,
+          "status": "built"
+        }
+      ]
+    },
+    {
+      "id": "G6-MEA-6",
+      "topic": "MEA",
+      "order": 6,
+      "competencyId": "math.measurement.calculates-volume-cuboid",
+      "referenceRows": [
+        "NEW"
+      ],
+      "title": {
+        "en": "Volume of triangular prisms",
+        "fr": "Volume d'un prisme à base triangulaire"
+      },
+      "description": {
+        "en": "Computes triangular-prism volume as triangle area × length.",
+        "fr": "Calcule le volume d'un prisme triangulaire comme aire du triangle × longueur."
+      },
+      "prerequisites": [
+        "G6-MEA-5"
+      ],
+      "activities": [
+        {
+          "activity": "slice-the-prism",
+          "role": "primary",
+          "order": 1,
+          "status": "built"
+        },
+        {
+          "activity": "tent-volume",
+          "role": "primary",
+          "order": 2,
+          "status": "built"
+        }
+      ]
+    },
+    {
+      "id": "G6-MEA-7",
+      "topic": "MEA",
+      "order": 7,
+      "competencyId": "math.measurement.calculates-volume-cuboid",
+      "referenceRows": [
+        "NEW"
+      ],
+      "title": {
+        "en": "Volume of circular prisms (cylinder idea)",
+        "fr": "Volume d'un prisme circulaire (le cylindre)"
+      },
+      "description": {
+        "en": "Computes V = πr²h as base area × height.",
+        "fr": "Calcule V = πr²h comme aire de la base × hauteur."
+      },
+      "prerequisites": [
+        "G6-MEA-6"
+      ],
+      "activities": [
+        {
+          "activity": "can-or-box",
+          "role": "primary",
+          "order": 1,
+          "status": "built"
+        },
+        {
+          "activity": "stack-of-coins",
+          "role": "primary",
+          "order": 2,
+          "status": "built"
+        }
+      ]
+    },
+    {
+      "id": "G6-MEA-8",
+      "topic": "MEA",
+      "order": 8,
+      "competencyId": "math.measurement.converts-metric-units-two-steps",
+      "referenceRows": [
+        "NEW"
+      ],
+      "title": {
+        "en": "Speed, distance and time",
+        "fr": "Vitesse, distance et durée"
+      },
+      "description": {
+        "en": "Computes speed = distance ÷ time and rearranges (120 km in 2 h is 60 km/h; 60 km/h for 3 h is 180 km).",
+        "fr": "Calcule vitesse = distance ÷ durée et réarrange (120 km en 2 h font 60 km/h ; 60 km/h pendant 3 h font 180 km)."
+      },
+      "prerequisites": [
+        "G6-MEA-7"
+      ],
+      "activities": [
+        {
+          "activity": "sprinter-vs-cyclist",
+          "role": "primary",
+          "order": 1,
+          "status": "built"
+        },
+        {
+          "activity": "dst-triangle-sort",
+          "role": "primary",
+          "order": 2,
+          "status": "built"
+        }
+      ]
+    },
+    {
+      "id": "G6-MEA-9",
+      "topic": "MEA",
+      "order": 9,
+      "competencyId": "math.measurement.converts-metric-units-two-steps",
+      "referenceRows": [
+        "NEW"
+      ],
+      "title": {
+        "en": "Converting compound units and density-style rates",
+        "fr": "Convertir des unités composées et des taux de densité"
+      },
+      "description": {
+        "en": "Converts km/h ↔ m/s (72 km/h = 20 m/s), uses g per cm³, keeps units.",
+        "fr": "Convertit km/h ↔ m/s (72 km/h = 20 m/s), utilise des g par cm³ et garde les unités."
+      },
+      "prerequisites": [
+        "G6-MEA-8"
+      ],
+      "activities": [
+        {
+          "activity": "speed-converter-race",
+          "role": "primary",
+          "order": 1,
+          "status": "built"
+        },
+        {
+          "activity": "unit-chain-puzzle",
+          "role": "primary",
+          "order": 2,
+          "status": "built"
+        }
+      ]
+    },
+    {
+      "id": "G6-GEO-1",
+      "topic": "GEO",
+      "order": 1,
+      "competencyId": "math.geometry.angles-on-line-and-around-point",
+      "referenceRows": [
+        "NEW"
+      ],
+      "title": {
+        "en": "Angles on a line and at a point",
+        "fr": "Angles sur une droite et autour d'un point"
+      },
+      "description": {
+        "en": "Uses 180° and 360° to find missing angles with a reason (\"angles on a line sum to 180°\").",
+        "fr": "Utilise 180° et 360° pour trouver des angles manquants avec une raison (« les angles sur une droite font 180° »)."
+      },
+      "prerequisites": [
+        "G5-GEO-10"
+      ],
+      "activities": [
+        {
+          "activity": "angle-chase",
+          "role": "primary",
+          "order": 1,
+          "status": "built"
+        },
+        {
+          "activity": "line-and-point-fill",
+          "role": "primary",
+          "order": 2,
+          "status": "built"
+        }
+      ]
+    },
+    {
+      "id": "G6-GEO-2",
+      "topic": "GEO",
+      "order": 2,
+      "competencyId": "math.geometry.finds-unknown-angles-angle-sums",
+      "referenceRows": [
+        "NEW"
+      ],
+      "title": {
+        "en": "Vertically opposite angles",
+        "fr": "Angles opposés par le sommet"
+      },
+      "description": {
+        "en": "Knows opposite angles are equal and gives the reason.",
+        "fr": "Sait que les angles opposés sont égaux et donne la raison."
+      },
+      "prerequisites": [
+        "G6-GEO-1"
+      ],
+      "activities": [
+        {
+          "activity": "cross-lines-explorer",
+          "role": "primary",
+          "order": 1,
+          "status": "built"
+        },
+        {
+          "activity": "opposite-or-not",
+          "role": "primary",
+          "order": 2,
+          "status": "built"
+        }
+      ]
+    },
+    {
+      "id": "G6-GEO-3",
+      "topic": "GEO",
+      "order": 3,
+      "competencyId": "math.geometry.finds-unknown-angles-angle-sums",
+      "referenceRows": [
+        "NEW"
+      ],
+      "title": {
+        "en": "Corresponding and alternate angles",
+        "fr": "Angles correspondants et alternes-internes"
+      },
+      "description": {
+        "en": "Identifies and uses corresponding and alternate angles on parallel lines (the F and Z shapes).",
+        "fr": "Repère et utilise les angles correspondants et alternes-internes entre parallèles (les formes en F et en Z)."
+      },
+      "prerequisites": [
+        "G6-GEO-2"
+      ],
+      "activities": [
+        {
+          "activity": "parallel-lines-explorer",
+          "role": "primary",
+          "order": 1,
+          "status": "built"
+        },
+        {
+          "activity": "f-or-z-hunt",
+          "role": "primary",
+          "order": 2,
+          "status": "built"
+        }
+      ]
+    },
+    {
+      "id": "G6-GEO-4",
+      "topic": "GEO",
+      "order": 4,
+      "competencyId": "math.geometry.finds-unknown-angles-angle-sums",
+      "referenceRows": [
+        "NEW"
+      ],
+      "title": {
+        "en": "Co-interior angles and multi-step angle chains",
+        "fr": "Angles co-internes et enchaînements d'angles"
+      },
+      "description": {
+        "en": "Uses co-interior angles (sum 180°) and chains two or more rules.",
+        "fr": "Utilise les angles co-internes (somme 180°) et enchaîne deux règles ou plus."
+      },
+      "prerequisites": [
+        "G6-GEO-3"
+      ],
+      "activities": [
+        {
+          "activity": "angle-chain-puzzle",
+          "role": "primary",
+          "order": 1,
+          "status": "built"
+        },
+        {
+          "activity": "co-interior-check",
+          "role": "primary",
+          "order": 2,
+          "status": "built"
+        }
+      ]
+    },
+    {
+      "id": "G6-GEO-5",
+      "topic": "GEO",
+      "order": 5,
+      "competencyId": "math.geometry.triangle-angles-sum-180",
+      "referenceRows": [
+        "NEW",
+        "USEFUL"
+      ],
+      "title": {
+        "en": "Writing angle reasons",
+        "fr": "Rédiger les raisons en angles"
+      },
+      "description": {
+        "en": "Writes a short valid reason for each step and spots invalid ones.",
+        "fr": "Écrit une courte raison valable à chaque étape et repère celles qui ne le sont pas."
+      },
+      "prerequisites": [
+        "G6-GEO-4"
+      ],
+      "activities": [
+        {
+          "activity": "reason-or-wrong",
+          "role": "primary",
+          "order": 1,
+          "status": "built"
+        },
+        {
+          "activity": "reason-card-match",
+          "role": "primary",
+          "order": 2,
+          "status": "built"
+        }
+      ]
+    },
+    {
+      "id": "G6-GEO-6",
+      "topic": "GEO",
+      "order": 6,
+      "competencyId": "math.geometry.draws-shape-accurately-from-specification",
+      "referenceRows": [
+        "NEW"
+      ],
+      "title": {
+        "en": "Perpendicular and angle bisectors",
+        "fr": "Médiatrices et bissectrices"
+      },
+      "description": {
+        "en": "Constructs a perpendicular bisector and an angle bisector with compass and ruler.",
+        "fr": "Construit une médiatrice et une bissectrice au compas et à la règle."
+      },
+      "prerequisites": [
+        "G6-GEO-5"
+      ],
+      "activities": [
+        {
+          "activity": "compass-studio",
+          "role": "primary",
+          "order": 1,
+          "status": "built"
+        },
+        {
+          "activity": "treasure-by-bisector",
+          "role": "primary",
+          "order": 2,
+          "status": "built"
+        }
+      ]
+    },
+    {
+      "id": "G6-GEO-7",
+      "topic": "GEO",
+      "order": 7,
+      "competencyId": "math.geometry.draws-shape-accurately-from-specification",
+      "referenceRows": [
+        "NEW"
+      ],
+      "title": {
+        "en": "Constructing a triangle from three sides",
+        "fr": "Construire un triangle à partir de ses trois côtés"
+      },
+      "description": {
+        "en": "Constructs a triangle from three sides (SSS) with compass arcs.",
+        "fr": "Construit un triangle à partir de trois côtés (CCC) avec des arcs de compas."
+      },
+      "prerequisites": [
+        "G6-GEO-6"
+      ],
+      "activities": [
+        {
+          "activity": "arc-triangle-builder",
+          "role": "primary",
+          "order": 1,
+          "status": "built"
+        },
+        {
+          "activity": "stick-triangle-lab",
+          "role": "primary",
+          "order": 2,
+          "status": "built"
+        }
+      ]
+    },
+    {
+      "id": "G6-GEO-8",
+      "topic": "GEO",
+      "order": 8,
+      "competencyId": "math.geometry.triangle-angles-sum-180",
+      "referenceRows": [
+        "NEW"
+      ],
+      "title": {
+        "en": "Triangle inequality",
+        "fr": "Inégalité triangulaire"
+      },
+      "description": {
+        "en": "Knows two sides must sum to more than the third (3, 4, 8 will not close).",
+        "fr": "Sait que deux côtés doivent avoir une somme supérieure au troisième (3, 4, 8 ne se ferme pas)."
+      },
+      "prerequisites": [
+        "G6-GEO-7"
+      ],
+      "activities": [
+        {
+          "activity": "will-it-close",
+          "role": "primary",
+          "order": 1,
+          "status": "built"
+        },
+        {
+          "activity": "longest-side-limit",
+          "role": "primary",
+          "order": 2,
+          "status": "built"
+        }
+      ]
+    },
+    {
+      "id": "G6-GEO-9",
+      "topic": "GEO",
+      "order": 9,
+      "competencyId": "math.geometry.classifies-2d-shapes-in-hierarchy",
+      "referenceRows": [
+        "NEW"
+      ],
+      "title": {
+        "en": "SSS and congruent triangles (idea)",
+        "fr": "Trois côtés égaux et triangles superposables (idée)"
+      },
+      "description": {
+        "en": "Knows three equal sides force the same triangle (introduce only).",
+        "fr": "Sait que trois côtés égaux imposent le même triangle (simple découverte)."
+      },
+      "prerequisites": [
+        "G6-GEO-8"
+      ],
+      "activities": [
+        {
+          "activity": "same-triangle-sorter",
+          "role": "primary",
+          "order": 1,
+          "status": "built"
+        },
+        {
+          "activity": "flexible-frame",
+          "role": "primary",
+          "order": 2,
+          "status": "built"
+        }
+      ]
+    },
+    {
+      "id": "G6-POS-1",
+      "topic": "POS",
+      "order": 1,
+      "competencyId": "math.geometry.translates-reflects-shape-on-grid",
+      "referenceRows": [
+        "NEW"
+      ],
+      "title": {
+        "en": "Enlarging by a whole-number scale factor",
+        "fr": "Agrandir avec un facteur d'échelle entier"
+      },
+      "description": {
+        "en": "Enlarges a shape on a grid from a centre by scale factor 2 or 3.",
+        "fr": "Agrandit une figure sur une grille depuis un centre avec un facteur d'échelle de 2 ou 3."
+      },
+      "prerequisites": [
+        "G5-POS-8"
+      ],
+      "activities": [
+        {
+          "activity": "enlarge-from-centre",
+          "role": "primary",
+          "order": 1,
+          "status": "built"
+        },
+        {
+          "activity": "ray-and-measure",
+          "role": "primary",
+          "order": 2,
+          "status": "built"
+        }
+      ]
+    },
+    {
+      "id": "G6-POS-2",
+      "topic": "POS",
+      "order": 2,
+      "competencyId": "math.geometry.translates-reflects-shape-on-grid",
+      "referenceRows": [
+        "NEW"
+      ],
+      "title": {
+        "en": "Fractional scale factors and finding the scale factor",
+        "fr": "Facteurs d'échelle fractionnaires et recherche du facteur"
+      },
+      "description": {
+        "en": "Enlarges by ½ and finds the scale factor between similar shapes (6 cm to 15 cm is ×2.5).",
+        "fr": "Agrandit par ½ et trouve le facteur d'échelle entre figures semblables (de 6 cm à 15 cm, c'est ×2,5)."
+      },
+      "prerequisites": [
+        "G6-POS-1"
+      ],
+      "activities": [
+        {
+          "activity": "shrink-ray",
+          "role": "primary",
+          "order": 1,
+          "status": "built"
+        },
+        {
+          "activity": "similar-or-not",
+          "role": "primary",
+          "order": 2,
+          "status": "built"
+        }
+      ]
+    },
+    {
+      "id": "G6-POS-3",
+      "topic": "POS",
+      "order": 3,
+      "competencyId": "math.measurement.calculates-area-rectangle-compound",
+      "referenceRows": [
+        "NEW"
+      ],
+      "title": {
+        "en": "Lengths scale by k, area by k²",
+        "fr": "Les longueurs changent par k, les aires par k²"
+      },
+      "description": {
+        "en": "Knows doubling lengths quadruples the area (k = 3 gives 9 times).",
+        "fr": "Sait que doubler les longueurs multiplie l'aire par 4 (k = 3 donne 9 fois)."
+      },
+      "prerequisites": [
+        "G6-POS-2"
+      ],
+      "activities": [
+        {
+          "activity": "photocopier-puzzle",
+          "role": "primary",
+          "order": 1,
+          "status": "built"
+        },
+        {
+          "activity": "square-count-grow",
+          "role": "primary",
+          "order": 2,
+          "status": "built"
+        }
+      ]
+    },
+    {
+      "id": "G6-DAT-1",
+      "topic": "DAT",
+      "order": 1,
+      "competencyId": "math.data.reads-line-graphs-with-two-series",
+      "referenceRows": [
+        "NEW"
+      ],
+      "title": {
+        "en": "Plotting scatter graphs",
+        "fr": "Tracer un nuage de points"
+      },
+      "description": {
+        "en": "Plots paired data (height vs arm span) with sensible axes.",
+        "fr": "Place des données par paires (taille et envergure des bras) avec des axes bien choisis."
+      },
+      "prerequisites": [
+        "G5-DAT-9"
+      ],
+      "activities": [
+        {
+          "activity": "height-vs-armspan",
+          "role": "primary",
+          "order": 1,
+          "status": "built"
+        },
+        {
+          "activity": "scatter-builder",
+          "role": "primary",
+          "order": 2,
+          "status": "built"
+        }
+      ]
+    },
+    {
+      "id": "G6-DAT-2",
+      "topic": "DAT",
+      "order": 2,
+      "competencyId": "math.data.reads-line-graphs-with-two-series",
+      "referenceRows": [
+        "NEW"
+      ],
+      "title": {
+        "en": "Describing correlation",
+        "fr": "Décrire une corrélation"
+      },
+      "description": {
+        "en": "Describes positive, negative or no correlation and spots outliers.",
+        "fr": "Décrit une corrélation positive, négative ou nulle et repère les valeurs aberrantes."
+      },
+      "prerequisites": [
+        "G6-DAT-1"
+      ],
+      "activities": [
+        {
+          "activity": "correlation-sort",
+          "role": "primary",
+          "order": 1,
+          "status": "built"
+        },
+        {
+          "activity": "story-to-scatter",
+          "role": "primary",
+          "order": 2,
+          "status": "built"
+        }
+      ]
+    },
+    {
+      "id": "G6-DAT-3",
+      "topic": "DAT",
+      "order": 3,
+      "competencyId": "math.data.reads-line-graphs-with-two-series",
+      "referenceRows": [
+        "NEW"
+      ],
+      "title": {
+        "en": "Line of best fit by eye",
+        "fr": "Droite d'ajustement à l'œil"
+      },
+      "description": {
+        "en": "Draws a line of best fit by eye and uses it to estimate a value.",
+        "fr": "Trace une droite d'ajustement à l'œil et s'en sert pour estimer une valeur."
+      },
+      "prerequisites": [
+        "G6-DAT-2"
+      ],
+      "activities": [
+        {
+          "activity": "best-fit-slider",
+          "role": "primary",
+          "order": 1,
+          "status": "built"
+        },
+        {
+          "activity": "estimate-from-the-line",
+          "role": "primary",
+          "order": 2,
+          "status": "built"
+        }
+      ]
+    },
+    {
+      "id": "G6-DAT-4",
+      "topic": "DAT",
+      "order": 4,
+      "competencyId": "math.data-graphs.spots-misleading-graph",
+      "referenceRows": [
+        "NEW",
+        "USEFUL"
+      ],
+      "title": {
+        "en": "Correlation is not cause",
+        "fr": "Corrélation n'est pas causalité"
+      },
+      "description": {
+        "en": "Distinguishes correlation from causation in simple claims.",
+        "fr": "Distingue corrélation et causalité dans des affirmations simples."
+      },
+      "prerequisites": [
+        "G6-DAT-3"
+      ],
+      "activities": [
+        {
+          "activity": "correlation-or-cause",
+          "role": "primary",
+          "order": 1,
+          "status": "built"
+        },
+        {
+          "activity": "hidden-third-thing",
+          "role": "primary",
+          "order": 2,
+          "status": "built"
+        }
+      ]
+    },
+    {
+      "id": "G6-DAT-5",
+      "topic": "DAT",
+      "order": 5,
+      "competencyId": "math.data-graphs.calculates-mean",
+      "referenceRows": [
+        "NEW"
+      ],
+      "title": {
+        "en": "Comparing two data sets with mean and range",
+        "fr": "Comparer deux séries : moyenne et étendue"
+      },
+      "description": {
+        "en": "Defends a claim using mean and range (the team with the higher mean but larger range is less consistent).",
+        "fr": "Défend une affirmation avec la moyenne et l'étendue (l'équipe qui a la meilleure moyenne mais une plus grande étendue est moins régulière)."
+      },
+      "prerequisites": [
+        "G6-DAT-4"
+      ],
+      "activities": [
+        {
+          "activity": "which-team-is-better",
+          "role": "primary",
+          "order": 1,
+          "status": "built"
+        },
+        {
+          "activity": "same-mean-different-spread",
+          "role": "primary",
+          "order": 2,
+          "status": "built"
+        }
+      ]
+    },
+    {
+      "id": "G6-DAT-6",
+      "topic": "DAT",
+      "order": 6,
+      "competencyId": "math.data-graphs.calculates-mean",
+      "referenceRows": [
+        "NEW"
+      ],
+      "title": {
+        "en": "Weighted average (light intro)",
+        "fr": "Moyenne pondérée (petite introduction)"
+      },
+      "description": {
+        "en": "Finds a mean when some values count more (2 quizzes at 70 and 1 test at 85 weighted 1 : 1 : 2).",
+        "fr": "Trouve une moyenne quand certaines valeurs comptent plus (2 quiz à 70 et 1 examen à 85, coefficients 1 : 1 : 2)."
+      },
+      "prerequisites": [
+        "G6-DAT-5"
+      ],
+      "activities": [
+        {
+          "activity": "weighted-grade-lab",
+          "role": "primary",
+          "order": 1,
+          "status": "built"
+        },
+        {
+          "activity": "fair-average-or-not",
+          "role": "primary",
+          "order": 2,
+          "status": "built"
+        }
+      ]
+    },
+    {
+      "id": "G6-PRB-1",
+      "topic": "PRB",
+      "order": 1,
+      "competencyId": "math.probability.lists-outcomes-and-judges-equally-likely",
+      "referenceRows": [
+        "NEW"
+      ],
+      "title": {
+        "en": "Listing outcomes systematically",
+        "fr": "Lister les issues de façon systématique"
+      },
+      "description": {
+        "en": "Lists all outcomes of two events in an ordered list or table (coin and spinner).",
+        "fr": "Liste toutes les issues de deux événements dans une liste ordonnée ou un tableau (pièce et roue)."
+      },
+      "prerequisites": [
+        "G5-PRB-5"
+      ],
+      "activities": [
+        {
+          "activity": "outcome-lister",
+          "role": "reuse",
+          "order": 1,
+          "status": "built"
+        },
+        {
+          "activity": "missing-outcome-hunt",
+          "role": "primary",
+          "order": 2,
+          "status": "built"
+        }
+      ]
+    },
+    {
+      "id": "G6-PRB-2",
+      "topic": "PRB",
+      "order": 2,
+      "competencyId": "math.probability.lists-outcomes-and-judges-equally-likely",
+      "referenceRows": [
+        "NEW"
+      ],
+      "title": {
+        "en": "Sample-space tables",
+        "fr": "Tableaux de l'univers des possibles"
+      },
+      "description": {
+        "en": "Builds a 6 × 6 table for two dice and counts favourable cells (P(sum 7) = 6/36).",
+        "fr": "Construit un tableau 6 × 6 pour deux dés et compte les cases favorables (P(somme 7) = 6/36)."
+      },
+      "prerequisites": [
+        "G6-PRB-1"
+      ],
+      "activities": [
+        {
+          "activity": "two-dice-grid",
+          "role": "primary",
+          "order": 1,
+          "status": "built"
+        },
+        {
+          "activity": "sum-frequency-chart",
+          "role": "primary",
+          "order": 2,
+          "status": "built"
+        }
+      ]
+    },
+    {
+      "id": "G6-PRB-3",
+      "topic": "PRB",
+      "order": 3,
+      "competencyId": "math.probability.lists-outcomes-and-judges-equally-likely",
+      "referenceRows": [
+        "NEW"
+      ],
+      "title": {
+        "en": "Tree diagrams",
+        "fr": "Arbres de probabilités"
+      },
+      "description": {
+        "en": "Draws a tree for two events and counts or multiplies along branches.",
+        "fr": "Dessine un arbre pour deux événements et compte ou multiplie le long des branches."
+      },
+      "prerequisites": [
+        "G6-PRB-2"
+      ],
+      "activities": [
+        {
+          "activity": "tree-diagram-maze",
+          "role": "primary",
+          "order": 1,
+          "status": "built"
+        },
+        {
+          "activity": "grow-the-tree",
+          "role": "primary",
+          "order": 2,
+          "status": "built"
+        }
+      ]
+    },
+    {
+      "id": "G6-PRB-4",
+      "topic": "PRB",
+      "order": 4,
+      "competencyId": "math.probability.lists-outcomes-and-judges-equally-likely",
+      "referenceRows": [
+        "NEW"
+      ],
+      "title": {
+        "en": "Probability as a fraction",
+        "fr": "La probabilité comme fraction"
+      },
+      "description": {
+        "en": "Gives probabilities as simplified fractions and checks they sum to 1.",
+        "fr": "Donne des probabilités en fractions simplifiées et vérifie que leur somme vaut 1."
+      },
+      "prerequisites": [
+        "G6-PRB-3"
+      ],
+      "activities": [
+        {
+          "activity": "probability-card-match",
+          "role": "primary",
+          "order": 1,
+          "status": "built"
+        },
+        {
+          "activity": "all-outcomes-add-up",
+          "role": "primary",
+          "order": 2,
+          "status": "built"
+        }
+      ]
+    },
+    {
+      "id": "G6-PRB-5",
+      "topic": "PRB",
+      "order": 5,
+      "competencyId": "math.probability.compares-observed-frequencies-with-prediction",
+      "referenceRows": [
+        "NEW"
+      ],
+      "title": {
+        "en": "Experiment versus theory",
+        "fr": "Expérience et théorie"
+      },
+      "description": {
+        "en": "Compares experimental frequencies with theory and knows more trials get closer.",
+        "fr": "Compare les fréquences observées à la théorie et sait que plus d'essais rapprochent des deux."
+      },
+      "prerequisites": [
+        "G6-PRB-4"
+      ],
+      "activities": [
+        {
+          "activity": "roll-it-many-times",
+          "role": "primary",
+          "order": 1,
+          "status": "built"
+        },
+        {
+          "activity": "lucky-streak-detective",
+          "role": "primary",
+          "order": 2,
+          "status": "built"
+        }
+      ]
+    },
+    {
+      "id": "G6-PRB-6",
+      "topic": "PRB",
+      "order": 6,
+      "competencyId": "math.probability.lists-outcomes-and-judges-equally-likely",
+      "referenceRows": [
+        "NEW"
+      ],
+      "title": {
+        "en": "Fair games",
+        "fr": "Jeux équitables"
+      },
+      "description": {
+        "en": "Decides whether a game is fair from the sample space and fixes it.",
+        "fr": "Décide si un jeu est équitable à partir des issues possibles et le corrige."
+      },
+      "prerequisites": [
+        "G6-PRB-5"
+      ],
+      "activities": [
+        {
+          "activity": "fair-game-designer",
+          "role": "primary",
+          "order": 1,
+          "status": "built"
+        },
+        {
+          "activity": "rigged-or-fair",
+          "role": "primary",
+          "order": 2,
+          "status": "built"
+        }
+      ]
+    },
+    {
+      "id": "G6-PSR-1",
+      "topic": "PSR",
+      "order": 1,
+      "competencyId": "math.problem-solving.makes-conjectures-and-finds-counterexamples",
+      "referenceRows": [
+        "NEW",
+        "USEFUL"
+      ],
+      "title": {
+        "en": "Proving with diagrams",
+        "fr": "Prouver avec des schémas"
+      },
+      "description": {
+        "en": "Shows a number claim is true with a diagram (odd + odd = even with dot pairs).",
+        "fr": "Montre qu'une affirmation sur les nombres est vraie avec un schéma (impair + impair = pair avec des paires de points)."
+      },
+      "prerequisites": [
+        "G5-PSR-9"
+      ],
+      "activities": [
+        {
+          "activity": "prove-it-with-dots",
+          "role": "primary",
+          "order": 1,
+          "status": "built"
+        },
+        {
+          "activity": "picture-proof-match",
+          "role": "primary",
+          "order": 2,
+          "status": "built"
+        }
+      ]
+    },
+    {
+      "id": "G6-PSR-2",
+      "topic": "PSR",
+      "order": 2,
+      "competencyId": "math.problem-solving.makes-conjectures-and-finds-counterexamples",
+      "referenceRows": [
+        "NEW",
+        "USEFUL"
+      ],
+      "title": {
+        "en": "Proving with letters",
+        "fr": "Prouver avec des lettres"
+      },
+      "description": {
+        "en": "Proves with letters (n + (n+1) + (n+2) = 3(n+1); 2k is even).",
+        "fr": "Prouve avec des lettres (n + (n+1) + (n+2) = 3(n+1) ; 2k est pair)."
+      },
+      "prerequisites": [
+        "G6-PSR-1"
+      ],
+      "activities": [
+        {
+          "activity": "letters-prove-it",
+          "role": "primary",
+          "order": 1,
+          "status": "built"
+        },
+        {
+          "activity": "consecutive-sum-lab",
+          "role": "primary",
+          "order": 2,
+          "status": "built"
+        }
+      ]
+    },
+    {
+      "id": "G6-PSR-3",
+      "topic": "PSR",
+      "order": 3,
+      "competencyId": "math.problem-solving.makes-conjectures-and-finds-counterexamples",
+      "referenceRows": [
+        "USEFUL"
+      ],
+      "title": {
+        "en": "Counterexamples",
+        "fr": "Contre-exemples"
+      },
+      "description": {
+        "en": "Refutes a false claim with one counterexample (\"squares are bigger than the number\": 0.5² = 0.25).",
+        "fr": "Réfute une affirmation fausse avec un seul contre-exemple (« un carré est plus grand que le nombre » : 0,5² = 0,25)."
+      },
+      "prerequisites": [
+        "G6-PSR-2"
+      ],
+      "activities": [
+        {
+          "activity": "counterexample-court",
+          "role": "primary",
+          "order": 1,
+          "status": "built"
+        },
+        {
+          "activity": "true-or-find-a-counter",
+          "role": "primary",
+          "order": 2,
+          "status": "built"
+        }
+      ]
+    },
+    {
+      "id": "G6-PSR-4",
+      "topic": "PSR",
+      "order": 4,
+      "competencyId": "math.problem-solving.makes-conjectures-and-finds-counterexamples",
+      "referenceRows": [
+        "USEFUL"
+      ],
+      "title": {
+        "en": "Conjecture, test, decide",
+        "fr": "Conjecturer, tester, décider"
+      },
+      "description": {
+        "en": "Tests a pattern claim with several cases and decides: true, false or still unproven.",
+        "fr": "Teste une affirmation sur une régularité avec plusieurs cas et décide : vraie, fausse ou pas encore prouvée."
+      },
+      "prerequisites": [
+        "G6-PSR-3"
+      ],
+      "activities": [
+        {
+          "activity": "pattern-claim-lab",
+          "role": "primary",
+          "order": 1,
+          "status": "built"
+        },
+        {
+          "activity": "enough-evidence-sort",
+          "role": "primary",
+          "order": 2,
+          "status": "built"
+        }
+      ]
+    },
+    {
+      "id": "G6-PSR-5",
+      "topic": "PSR",
+      "order": 5,
+      "competencyId": "math.problem-solving.explains-method-aloud",
+      "referenceRows": [
+        "USEFUL"
+      ],
+      "title": {
+        "en": "Finding and classifying errors",
+        "fr": "Trouver et classer les erreurs"
+      },
+      "description": {
+        "en": "Finds an error and tags it as sign, place value, carry or unit.",
+        "fr": "Trouve une erreur et la range : signe, valeur de position, retenue ou unité."
+      },
+      "prerequisites": [
+        "G6-PSR-4"
+      ],
+      "activities": [
+        {
+          "activity": "mistake-museum",
+          "role": "primary",
+          "order": 1,
+          "status": "built"
+        },
+        {
+          "activity": "error-type-sort",
+          "role": "primary",
+          "order": 2,
+          "status": "built"
+        }
+      ]
+    },
+    {
+      "id": "G6-PSR-6",
+      "topic": "PSR",
+      "order": 6,
+      "competencyId": "math.problem-solving.explains-method-aloud",
+      "referenceRows": [
+        "USEFUL"
+      ],
+      "title": {
+        "en": "Explaining and correcting a method",
+        "fr": "Expliquer et corriger une méthode"
+      },
+      "description": {
+        "en": "Writes what went wrong and fixes it (a student adds the unit but forgets to convert).",
+        "fr": "Écrit ce qui a mal tourné et le corrige (un élève ajoute l'unité mais oublie de convertir)."
+      },
+      "prerequisites": [
+        "G6-PSR-5"
+      ],
+      "activities": [
+        {
+          "activity": "fix-the-student",
+          "role": "primary",
+          "order": 1,
+          "status": "built"
+        },
+        {
+          "activity": "teach-it-back",
+          "role": "primary",
+          "order": 2,
+          "status": "built"
+        }
+      ]
+    }
+  ]
+}

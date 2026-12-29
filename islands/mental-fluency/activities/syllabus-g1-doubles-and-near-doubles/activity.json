@@ -1,0 +1,16 @@
+{
+  "id": "syllabus-g1-doubles-and-near-doubles",
+  "version": "3.0.0",
+  "interfaceVersion": 1,
+  "format": "choice",
+  "grade": "G1",
+  "competencyIds": [
+    "math.mental-mathematics.doubles-and-near-doubles"
+  ],
+  "tiers": [
+    1,
+    2,
+    3
+  ],
+  "icon": "🏎️"
+}

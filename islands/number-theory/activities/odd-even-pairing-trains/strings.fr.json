@@ -1,0 +1,4 @@
+{
+  "label": "Le train pair-impair",
+  "description": "Assieds les passagers deux par deux et regarde s'il en reste un debout : le nombre est alors impair."
+}

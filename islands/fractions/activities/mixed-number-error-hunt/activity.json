@@ -1,0 +1,16 @@
+{
+  "id": "mixed-number-error-hunt",
+  "version": "3.0.0",
+  "interfaceVersion": 1,
+  "format": "choice",
+  "grade": "G5",
+  "competencyIds": [
+    "math.fractions.adds-subtracts-fractions-different-denominators"
+  ],
+  "tiers": [
+    1,
+    2,
+    3
+  ],
+  "icon": "🔎"
+}

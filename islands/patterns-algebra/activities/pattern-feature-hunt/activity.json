@@ -1,0 +1,15 @@
+{
+  "id": "pattern-feature-hunt",
+  "version": "2.0.0",
+  "interfaceVersion": 1,
+  "format": "choice",
+  "grade": "G4",
+  "competencyIds": [
+    "math.algebra.generates-pattern-from-rule"
+  ],
+  "tiers": [
+    1,
+    2
+  ],
+  "icon": "🔎"
+}

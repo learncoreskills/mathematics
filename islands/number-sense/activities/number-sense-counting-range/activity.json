@@ -1,0 +1,16 @@
+{
+  "id": "number-sense-counting-range",
+  "version": "1.0.0",
+  "interfaceVersion": 1,
+  "format": "choice",
+  "competencyIds": [
+    "math.number-sense.counting-range"
+  ],
+  "tiers": [
+    1,
+    2,
+    3,
+    4
+  ],
+  "icon": "🔢"
+}

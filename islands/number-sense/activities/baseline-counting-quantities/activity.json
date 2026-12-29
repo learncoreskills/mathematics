@@ -1,0 +1,23 @@
+{
+  "id": "baseline-counting-quantities",
+  "version": "1.0.0",
+  "interfaceVersion": 1,
+  "format": "choice",
+  "competencyIds": [
+    "math.number-sense.baseline-counting",
+    "math.number-sense.baseline-subitizing",
+    "math.number-sense.baseline-digits",
+    "math.comparing-ordering.baseline-groups"
+  ],
+  "tiers": [
+    "P",
+    1
+  ],
+  "icon": "🔢",
+  "competencyLabels": {
+    "math.number-sense.baseline-counting": "Counting to 20",
+    "math.number-sense.baseline-subitizing": "Subitizing to 5",
+    "math.number-sense.baseline-digits": "Recognising digits",
+    "math.comparing-ordering.baseline-groups": "Comparing groups"
+  }
+}

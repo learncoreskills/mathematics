@@ -1,0 +1,15 @@
+{
+  "id": "bracket-first",
+  "version": "2.0.0",
+  "interfaceVersion": 1,
+  "format": "choice",
+  "grade": "G3",
+  "competencyIds": [
+    "math.addition.add-subtract-three-digit-columns"
+  ],
+  "tiers": [
+    1,
+    2
+  ],
+  "icon": "🧮"
+}

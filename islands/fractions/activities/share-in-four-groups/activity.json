@@ -1,0 +1,16 @@
+{
+  "id": "share-in-four-groups",
+  "version": "3.0.0",
+  "interfaceVersion": 1,
+  "format": "choice",
+  "grade": "G2",
+  "competencyIds": [
+    "math.fractions.finds-quarter-and-three-quarters-of-20"
+  ],
+  "tiers": [
+    1,
+    2,
+    3
+  ],
+  "icon": "🟠"
+}

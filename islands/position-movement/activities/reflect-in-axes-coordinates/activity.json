@@ -1,0 +1,15 @@
+{
+  "id": "reflect-in-axes-coordinates",
+  "version": "2.0.0",
+  "interfaceVersion": 1,
+  "format": "choice",
+  "grade": "G5",
+  "competencyIds": [
+    "math.position.uses-first-quadrant-coordinates-real-world"
+  ],
+  "tiers": [
+    1,
+    2
+  ],
+  "icon": "🔄"
+}

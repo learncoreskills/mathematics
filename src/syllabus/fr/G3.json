@@ -1,0 +1,972 @@
+{
+  "G3-NS-1": {
+    "title": "Lire et écrire les nombres jusqu'à 10 000",
+    "description": "Lit 6 205 à voix haute et écrit « quatre mille neuf » 4 009, en gérant les zéros au milieu du nombre.",
+    "ideas": {
+      "number-word-builder": "assemble un nombre avec des étiquettes de mots (dits ou écrits) et associe-le à ses chiffres ; jeu de construction et d'association"
+    }
+  },
+  "G3-NS-2": {
+    "title": "Comparer et ranger les nombres à 4 chiffres",
+    "description": "Range 5 342 ; 5 324 ; 4 999 et dit lequel est le plus grand en comparant d'abord les milliers, puis les centaines.",
+    "ideas": {
+      "thousands-sorting-race": "dépose des cartes-nombres dans l'ordre avant la fin du chrono ; jeu de tri",
+      "biggest-number-cards": "pioche 4 cartes-chiffres et place-les pour former le plus grand ou le plus petit nombre ; jeu de cartes"
+    }
+  },
+  "G3-NS-3": {
+    "title": "Placer un nombre sur une droite jusqu'à 10 000",
+    "description": "Place 6 250 sur une droite graduée de 0 à 10 000 en trouvant entre quels milliers il se situe, puis à peu près où.",
+    "ideas": {
+      "midpoint-finder": "trouve le milieu entre deux milliers indiqués et place des nombres par rapport à lui ; glisser-déposer"
+    }
+  },
+  "G3-NS-4": {
+    "title": "Lire des repères non gradués sur une droite agrandie",
+    "description": "Lit le nombre d'un repère sans étiquette sur une droite de 6 000 à 7 000 découpée en dizaines de centaines (le repère est 6 400).",
+    "ideas": {
+      "zoom-line-lander": "agrandis la droite étape par étape pour poser un marqueur sur une cible ; jeu"
+    }
+  },
+  "G3-NS-5": {
+    "title": "Compter de 4 en 4, 6 en 6, 7 en 7, 8 en 8 et 9 en 9",
+    "description": "Compte en avant et en arrière de 4 en 4, 6 en 6, 7 en 7, 8 en 8 et 9 en 9 à partir de n'importe quel multiple (42, 49, 56, 63, 72).",
+    "ideas": {
+      "skip-count-frog": "fais sauter une grenouille sur une ligne de nénuphars par bonds de 4, 6, 7, 8 ou 9 ; jeu"
+    }
+  },
+  "G3-NS-6": {
+    "title": "Compter de 25 en 25, 50 en 50, 100 en 100 et 1 000 en 1 000",
+    "description": "Compte 25, 50, 75, 100, 125, puis de 50 en 50 et de 100 en 100 (350, 400, 450), et 3 000, 4 000, 5 000, et dit le nombre qui suit 975.",
+    "ideas": {
+      "quarter-coin-count": "compte des piles de pièces de 25 cents pour atteindre un total ; comptage en histoire",
+      "thousand-steps": "grimpe une grande tour par bonds de 1 000 et dis où tu atterris ; jeu"
+    }
+  },
+  "G3-NS-7": {
+    "title": "Chiffres romains jusqu'à C (facultatif)",
+    "description": "Lit XXXIV comme 34 et écrit 49 XLIX avec I, V, X, L, C. Petit bonus local.",
+    "ideas": {
+      "roman-numeral-builder": "construis des nombres jusqu'à 100 avec des tuiles I, V, X, L, C et relis-les ; jeu de construction et d'association"
+    }
+  },
+  "G3-NS-8": {
+    "title": "Comparer des températures sous zéro (découverte)",
+    "description": "Dit que −3 °C est plus froid que −1 °C et range −4, −1, 2 sur un thermomètre vertical. Exploration seulement.",
+    "ideas": {
+      "thermometer-hop": "fais sauter un personnage le long d'un thermomètre vertical pour correspondre à des cartes météo ; jeu",
+      "colder-or-warmer-cards": "compare deux cartes de température et touche la plus froide ; tri éclair"
+    }
+  },
+  "G3-NS-9": {
+    "title": "Compter à rebours en passant par zéro (découverte)",
+    "description": "Compte 3, 2, 1, 0, −1, −2 et dit quel étage est deux niveaux sous le rez-de-chaussée. Exploration seulement.",
+    "ideas": {
+      "below-zero-lift": "prends un ascenseur à travers les sous-sols en comptant à rebours à travers 0 ; en histoire",
+      "zero-crossing-count": "fais passer un marqueur par zéro sur une droite et lis le nouveau nombre ; comptage guidé"
+    }
+  },
+  "G3-PV-1": {
+    "title": "Valeur de chaque chiffre d'un nombre à 4 chiffres",
+    "description": "Dit que le 3 de 4 306 vaut 300 et que le 4 vaut 4 000.",
+    "ideas": {
+      "digit-worth-cards": "associe chaque chiffre en surbrillance à sa carte-valeur ; jeu d'association",
+      "digit-spotlight-4-digit": "trouve le chiffre qui vaut une valeur donnée, ou le nombre qui contient ce chiffre ; choix multiple"
+    }
+  },
+  "G3-PV-2": {
+    "title": "Décomposer un nombre à 4 chiffres ; rôle du zéro",
+    "description": "Écrit 4 306 sous la forme 4 000 + 300 + 6 et dit à quoi sert le 0 à la place des dizaines.",
+    "ideas": {
+      "partition-puzzle": "décompose un nombre en tuiles de milliers, centaines, dizaines et unités pour remplir une cible ; casse-tête",
+      "zero-placeholder-spot": "repère quel nombre perd de la valeur si on enlève son zéro ; chasse vrai ou faux"
+    }
+  },
+  "G3-PV-3": {
+    "title": "Ajouter ou retirer 1, 10, 100, 1000",
+    "description": "Dit que 10 de plus que 4 396 font 4 406 et que 1 000 de moins que 5 090 font 4 090, sans calcul écrit.",
+    "ideas": {
+      "odometer-roll": "tourne les molettes d'un compteur de voiture pour ajouter ou enlever une position à la fois ; molettes à manipuler",
+      "which-digit-changes-4-digit": "dis quel chiffre change quand on ajoute ou retire 1, 10, 100 ou 1 000 ; choix multiple",
+      "number-hop": "saute sur la droite numérique de 1, 10, 100 ou 1 000 et dis où tu atterris ; réponse numérique"
+    }
+  },
+  "G3-PV-4": {
+    "title": "Arrondir à la dizaine près",
+    "description": "Arrondit 4 376 à 4 380 et 2 455 à 2 460, en décidant avec le chiffre des unités.",
+    "ideas": {
+      "round-to-ten-hill": "fais rouler une balle sur une colline entre deux dizaines pour voir où atterrit un nombre ; droite numérique interactive",
+      "nearest-ten-sort": "choisis le nombre qui s'arrondit à une dizaine donnée ; tri"
+    }
+  },
+  "G3-PV-5": {
+    "title": "Arrondir à la centaine près",
+    "description": "Arrondit 4 376 à 4 400 et 2 450 à 2 500, en décidant avec le chiffre des dizaines.",
+    "ideas": {
+      "which-hundred-snap": "fais glisser un nombre vers la centaine la plus proche sur une droite et explique pourquoi ; glisser et justifier",
+      "round-it-right": "repère le nombre bien arrondi à la centaine la plus proche ; chasse à l'erreur"
+    }
+  },
+  "G3-PV-6": {
+    "title": "Multiplier par 10 et 100 en décalant les chiffres",
+    "description": "Explique que 35 × 100 = 3 500 : chaque chiffre avance de deux rangs vers la gauche et des zéros occupent les places vides.",
+    "ideas": {
+      "digit-slide": "fais glisser les chiffres sur un tableau de numération quand on multiplie par 10 ou 100 ; construction avec une énigme « où est passé le zéro ? »",
+      "where-did-the-zero-go": "vois les zéros qui occupent les places vides après un décalage ; choix multiple"
+    }
+  },
+  "G3-PV-7": {
+    "title": "Lire un nombre à 4 chiffres avec des blocs (introduction)",
+    "description": "Lit 2 345 comme 2 milliers, 3 centaines, 4 dizaines, 5 unités avec des blocs. Déplacé depuis G2 (introduction).",
+    "ideas": {
+      "thousand-block-stack": "exploration : ajoute des blocs de mille à un nombre à 3 chiffres et lis le nouveau nombre",
+      "four-digit-place-peek": "jette un œil à chaque rang d'un nombre à 4 chiffres"
+    }
+  },
+  "G3-OP-1": {
+    "title": "Addition posée jusqu'à 4 chiffres",
+    "description": "Additionne 3 478 + 2 356 en colonnes, avec une retenue dans n'importe quelle colonne.",
+    "ideas": {
+      "carry-the-crate": "échange dix unités, dizaines ou centaines contre une unité du rang suivant dans une histoire de caisses ; construction à manipuler"
+    }
+  },
+  "G3-OP-2": {
+    "title": "Soustraction posée jusqu'à 4 chiffres",
+    "description": "Soustrait 6 254 − 2 876 en colonnes, en échangeant avec le rang suivant quand il le faut.",
+    "ideas": {
+      "exchange-station": "casse un millier en dix centaines sur un tapis de numération avant de soustraire ; à manipuler"
+    }
+  },
+  "G3-OP-3": {
+    "title": "Soustraire en passant par des zéros",
+    "description": "Calcule 5 003 − 2 768 en échangeant à travers les zéros.",
+    "ideas": {
+      "zero-bridge-subtract": "fais passer l'échange le long d'une rangée de zéros avec une droite numérique ; casse-tête guidé"
+    }
+  },
+  "G3-OP-4": {
+    "title": "Vérifier avec l'inverse et une estimation",
+    "description": "Vérifie 5 003 − 2 768 = 2 235 en calculant 2 235 + 2 768 et en arrondissant pour voir que c'est proche de 2 200.",
+    "ideas": {
+      "broken-column-hunt": "trouve quelle colonne a une mauvaise retenue ou un mauvais échange dans des calculs corrigés ; chasse à l'erreur"
+    }
+  },
+  "G3-OP-5": {
+    "title": "Toutes les tables de multiplication jusqu'à 10 × 10",
+    "description": "Connaît 7 × 8 = 56 et 56 ÷ 7 = 8, et tous les autres faits jusqu'à 10 × 10."
+  },
+  "G3-OP-6": {
+    "title": "Commutativité et familles de calculs",
+    "description": "Utilise 6 × 4 = 4 × 6 pour réduire de moitié les faits à apprendre, et écrit les quatre calculs 6 × 4, 4 × 6, 24 ÷ 4, 24 ÷ 6 ; sait que la division n'est pas commutative.",
+    "ideas": {
+      "fact-family-houses": "remplis les pièces d'une maison de famille de calculs à partir de trois nombres ; casse-tête d'association"
+    }
+  },
+  "G3-OP-7": {
+    "title": "Les tables de 11 et 12 avec les divisions",
+    "description": "Connaît 12 × 7 = 84 et 96 ÷ 12 = 8, et 11 × 9 = 99.",
+    "ideas": {
+      "table-gap-puzzle": "remplis les cases manquantes d'une table de multiplication avec les faits que tu connais ; casse-tête",
+      "twelve-pack-division": "partage des caisses de 12 objets pour répondre aux divisions par 12 ; en histoire"
+    }
+  },
+  "G3-OP-8": {
+    "title": "Multiplier un nombre à 2 ou 3 chiffres par un chiffre",
+    "description": "Calcule 47 × 6 et 308 × 4 avec un tableau, des produits partiels ou la multiplication posée.",
+    "ideas": {
+      "grid-method-builder": "fais glisser des blocs de dizaines et d'unités dans un tableau et additionne les produits partiels ; construction à manipuler"
+    }
+  },
+  "G3-OP-9": {
+    "title": "Diviser par 1 chiffre, avec reste",
+    "description": "Calcule 87 ÷ 4 = 21 reste 3 et 453 ÷ 5 = 90 reste 3, en disant que le reste est ce qui reste.",
+    "ideas": {
+      "share-out-leftovers": "distribue des jetons à des amis et regarde ce qui reste ; partage à manipuler"
+    }
+  },
+  "G3-OP-10": {
+    "title": "Diviser un nombre à 4 chiffres par un chiffre (découverte)",
+    "description": "Calcule 4 375 ÷ 5 = 875 par division posée et vérifie en multipliant. Exploration seulement.",
+    "ideas": {
+      "short-division-stack": "reporte le reste au rang suivant grâce à une aide en colonnes ; exemple guidé"
+    }
+  },
+  "G3-OP-11": {
+    "title": "2 chiffres × 2 chiffres, modèle d'aire (découverte)",
+    "description": "Découpe 23 × 14 en 20 × 10, 20 × 4, 3 × 10, 3 × 4 et additionne les quatre produits partiels. Exploration seulement.",
+    "ideas": {
+      "area-model-multiplier": "découpe une grille en blocs de dizaines et d'unités pour construire un produit de 2 chiffres par 2 chiffres et vois les produits partiels s'additionner ; construction à manipuler",
+      "partial-products-sum-race": "associe chaque case d'un modèle d'aire à son produit et au total ; course d'association"
+    }
+  },
+  "G3-OP-12": {
+    "title": "Parenthèses et ordre des opérations (découverte)",
+    "description": "Dit que 3 × (4 + 2) = 18 mais que 3 × 4 + 2 = 14, car les parenthèses passent en premier. Exploration seulement.",
+    "ideas": {
+      "bracket-first": "place des parenthèses pour obtenir une valeur cible ; casse-tête avec vérification immédiate",
+      "bracket-or-not-pairs": "décide si deux expressions, avec et sans parenthèses, ont la même valeur ; association de paires"
+    }
+  },
+  "G3-OP-13": {
+    "title": "Multiplier trois nombres dans l'ordre voulu (découverte)",
+    "description": "Réordonne 2 × 7 × 5 en 2 × 5 × 7 = 10 × 7 = 70 et dit pourquoi l'ordre ne change rien. Exploration seulement.",
+    "ideas": {
+      "three-factor-shortcut": "réordonne 2 × 7 × 5 dans l'ordre le plus facile et explique pourquoi ; estime et vérifie"
+    }
+  },
+  "G3-OP-14": {
+    "title": "La distributivité comme stratégie (découverte)",
+    "description": "Calcule 7 × 14 comme 7 × 10 + 7 × 4 = 98. Exploration seulement.",
+    "ideas": {
+      "split-and-multiply": "sépare un facteur en dizaines et unités sur un tableau de points et additionne les deux produits ; tableau de points à manipuler"
+    }
+  },
+  "G3-OP-15": {
+    "title": "Les calculs × 0 et × 1",
+    "description": "Dit que 7 × 0 = 0 et 7 × 1 = 7, et que 0 ÷ 5 = 0, sachant que multiplier par 1 ne change rien et que multiplier par 0 donne 0. (OP-13/14 restent en exploration.)",
+    "ideas": {
+      "zero-and-one-facts": "trie des cartes de calculs dans les bacs « ne change pas » et « devient zéro » ; jeu de tri",
+      "vanishing-multiplier": "passe des nombres dans des machines × 0 et × 1 et devine le résultat ; jeu de machines"
+    }
+  },
+  "G3-FL-1": {
+    "title": "Connaître les tables instantanément",
+    "description": "Répond à 7 × 8 ou 54 ÷ 6 en environ 3 secondes."
+  },
+  "G3-FL-2": {
+    "title": "Juger des calculs de table instantanément",
+    "description": "Dit d'un coup d'œil que 6 × 8 = 48 est vrai et que 7 × 8 = 54 est faux.",
+    "ideas": {
+      "true-or-trap-facts": "repère le calcul faux parmi les justes contre la montre ; jeu éclair"
+    }
+  },
+  "G3-FL-3": {
+    "title": "Passer par la dizaine",
+    "description": "Calcule 68 + 7 comme 68 + 2 + 5 = 75, et 8 + 6 comme 8 + 2 + 4.",
+    "ideas": {
+      "ten-bridge-hop": "saute le long d'une droite numérique en t'arrêtant à la dizaine suivante avant le reste ; jeu"
+    }
+  },
+  "G3-FL-4": {
+    "title": "Passer par la centaine",
+    "description": "Calcule 396 + 8 comme 396 + 4 + 4 = 404, et 504 − 7 comme 504 − 4 − 3.",
+    "ideas": {
+      "hundred-bridge-hop": "saute à la centaine suivante, puis fais le reste, sur une longue droite numérique ; jeu"
+    }
+  },
+  "G3-FL-9": {
+    "title": "Calcul mental : 2 chiffres ± 2 chiffres",
+    "description": "Calcule 47 + 36 comme 47 + 30 + 6 = 83 et 62 − 29 comme 62 − 30 + 1 = 33, en décomposant ou en compensant.",
+    "ideas": {
+      "partition-or-compensate": "choisis la méthode mentale la plus rapide (séparer les dizaines, ou arrondir et ajuster) pour chaque calcul ; jeu de choix de stratégie"
+    }
+  },
+  "G3-FL-5": {
+    "title": "Multiplier par 10 et 100 de tête",
+    "description": "Répond à 64 × 10 = 640 et 35 × 100 = 3 500 instantanément."
+  },
+  "G3-FL-6": {
+    "title": "Multiplier par des multiples de 10",
+    "description": "Calcule 4 × 60 = 240 comme 4 × 6 dizaines.",
+    "ideas": {
+      "tens-table-twist": "transforme un calcul connu en sa version « dizaines » ; association de calculs jumeaux"
+    }
+  },
+  "G3-FL-7": {
+    "title": "Estimer des sommes et des différences en arrondissant",
+    "description": "Dit que 298 + 405 font environ 700 et que 4 980 − 2 010 font environ 3 000.",
+    "ideas": {
+      "ballpark-bingo": "marque la case du bingo la plus proche de l'estimation de chaque somme ; jeu de bingo"
+    }
+  },
+  "G3-FL-8": {
+    "title": "Estimer des produits en arrondissant",
+    "description": "Dit que 49 × 6 font environ 50 × 6 = 300.",
+    "ideas": {
+      "round-and-multiply-guess": "choisis l'estimation la plus proche du vrai produit avant de voir la réponse ; estime et vérifie"
+    }
+  },
+  "G3-NT-1": {
+    "title": "Les multiples d'un nombre",
+    "description": "Liste les premiers multiples de 6 et dit que 42 est un multiple de 6.",
+    "ideas": {
+      "multiple-hunt": "colorie des multiples sur un tableau de 100 et repère ce que deux couches ont en commun ; casse-tête"
+    }
+  },
+  "G3-NT-2": {
+    "title": "Les paires de facteurs en rectangles",
+    "description": "Construit tous les rectangles avec 12 ou 24 carreaux et lit 24 = 1 × 24, 2 × 12, 3 × 8, 4 × 6.",
+    "ideas": {
+      "factor-pair-rectangles": "construis tous les rectangles avec 24 carreaux et lis les paires ; construction à manipuler"
+    }
+  },
+  "G3-NT-3": {
+    "title": "Toutes les paires de facteurs jusqu'à 100",
+    "description": "Liste 36 = 1 × 36, 2 × 18, 3 × 12, 4 × 9, 6 × 6 de façon organisée et sait quand s'arrêter.",
+    "ideas": {
+      "factor-pair-sweep": "teste les nombres dans l'ordre et note les paires qui marchent ; casse-tête de liste organisée"
+    }
+  },
+  "G3-NT-4": {
+    "title": "Bien utiliser « diviseur » et « multiple »",
+    "description": "Dit « 6 est un diviseur de 18 ; 18 est un multiple de 6 » et trie des nombres dans chaque groupe.",
+    "ideas": {
+      "factor-or-multiple-sorter": "trie des cartes-nombres dans le panier des diviseurs ou des multiples d'un nombre cible ; jeu de tri",
+      "which-word-fits": "complète des phrases « ☐ est un diviseur/multiple de ☐ » ; texte à compléter"
+    }
+  },
+  "G3-FR-1": {
+    "title": "Compter en dixièmes",
+    "description": "Compte 1/10, 2/10, … 10/10 et au-delà, sachant que les dixièmes viennent d'un tout coupé en dix.",
+    "ideas": {
+      "tenths-strip-count": "déroule une bande de dixièmes morceau par morceau en comptant à voix haute ; comptage à manipuler"
+    }
+  },
+  "G3-FR-2": {
+    "title": "Compter en centièmes",
+    "description": "Compte 1/100, 2/100 … et dit que dix centièmes font un dixième (découverte).",
+    "ideas": {
+      "hundredths-grid-count": "colorie un carré de 100 dixième par dixième puis centième par centième en comptant à voix haute ; à manipuler",
+      "ten-hundredths-make-a-tenth": "regroupe des carrés coloriés en colonnes de dixièmes ; jeu de regroupement"
+    }
+  },
+  "G3-FR-8": {
+    "title": "Fractions sur une droite de 0 à 1 et au-delà de 1",
+    "description": "Place 3/4 et 5/4 sur une droite de 0 à 2, en voyant les fractions comme des nombres qui ont une place.",
+    "ideas": {
+      "fraction-line-lander": "dépose des fractions sur une droite de 0 à 2 avec des repères en parts égales ; glisser-déposer",
+      "fraction-hop-past-one": "fais sauter une grenouille par quarts au-delà du repère 1 et nomme où elle atterrit ; jeu"
+    }
+  },
+  "G3-FR-3": {
+    "title": "Fractions équivalentes sur un mur de fractions",
+    "description": "Montre que ½ = 2/4 = 4/8 en alignant des bandes, avec des modèles seulement.",
+    "ideas": {
+      "fraction-wall-match": "fais glisser les bandes du mur de fractions pour trouver toutes celles égales à ⅔ ou ¾ ; association à manipuler"
+    }
+  },
+  "G3-FR-4": {
+    "title": "Dixièmes égaux à des centièmes",
+    "description": "Montre que 3/10 = 30/100 sur un carré de 100 en coloriant trois colonnes (modèles seulement, sans simplifier).",
+    "ideas": {
+      "tenths-to-hundredths-zoom": "agrandis une barre de dixièmes en centièmes et regarde les nombres changer ; interactif"
+    }
+  },
+  "G3-FR-9": {
+    "title": "Comparer des fractions de même dénominateur ou numérateur",
+    "description": "Dit que 3/8 > 2/8 (parts de même taille, plus nombreuses) et que 1/3 > 1/5 (moins de coupes, parts plus grandes), et justifie avec un modèle.",
+    "ideas": {
+      "bigger-slice-duel": "choisis la plus grande de deux fractions et justifie avec une barre ; duel de cartes",
+      "fraction-order-line": "range sur une droite des cartes de fractions de même dénominateur ou de même numérateur et dis pourquoi ; jeu de tri"
+    }
+  },
+  "G3-FR-5": {
+    "title": "Additionner des fractions de même dénominateur",
+    "description": "Calcule 3/8 + 2/8 = 5/8 avec une barre.",
+    "ideas": {
+      "pizza-pieces-add": "réunis des parts de deux pizzas et nomme le total ; construis et nomme"
+    }
+  },
+  "G3-FR-6": {
+    "title": "Additionner au-delà d'un entier",
+    "description": "Calcule 5/8 + 7/8 = 12/8 et voit que c'est plus qu'un entier. Pas encore de règle de conversion. Aperçu de G4, au-delà de G3.FR.6 « jusqu'à 1 ».",
+    "ideas": {
+      "over-the-whole-wall": "empile des bandes de fractions au-delà de la ligne « 1 » et lis le total ; à manipuler"
+    }
+  },
+  "G3-FR-7": {
+    "title": "Soustraire des fractions de même dénominateur",
+    "description": "Calcule 7/8 − 5/8 = 2/8 et 7/10 − 3/10 = 4/10. Simple aperçu de G4.FR.4 : 12/8 − 5/8 = 7/8.",
+    "ideas": {
+      "fraction-take-away": "enlève des bandes d'un total construit et lis ce qui reste ; à manipuler"
+    }
+  },
+  "G3-FR-10": {
+    "title": "Fraction d'une quantité",
+    "description": "Trouve ¼ de 20 = 5 et ¾ de 20 = 15, et résout un petit problème avec elles.",
+    "ideas": {
+      "share-the-stickers-fractions": "sépare un ensemble d'objets en groupes égaux et prends-en 1, 2 ou 3 ; partage à manipuler"
+    }
+  },
+  "G3-FR-11": {
+    "title": "Lire a/b comme a parts de taille 1/b",
+    "description": "Dit que 3/4 sont trois morceaux qui valent chacun 1/4, pour les dénominateurs 2, 3, 4, 6, 8 et 10.",
+    "ideas": {
+      "build-the-fraction": "colorie a parts d'une barre coupée en b pour construire a/b ; construis et nomme",
+      "parts-of-one-over-b": "dis combien de morceaux 1/b font une fraction donnée ; jeu d'association"
+    }
+  },
+  "G3-FR-12": {
+    "title": "Les nombres entiers comme fractions",
+    "description": "Dit que 3 = 3/1 et 4/4 = 1, et que 6/3 est au même endroit que 2.",
+    "ideas": {
+      "whole-as-fraction-match": "associe des nombres entiers et des fractions sur une droite ; jeu d'association",
+      "whole-wall-slices": "vois 4/4 remplir exactement un entier sur le mur ; à manipuler"
+    }
+  },
+  "G3-RP-1": {
+    "title": "La virgule dans les prix et les mesures",
+    "description": "Lit 3,45 $ et 1,5 m, sachant que la virgule sépare les unités entières des parties.",
+    "ideas": {
+      "point-meaning-sort": "trie des prix et des mesures selon la partie entière et la partie décimale ; jeu de tri"
+    }
+  },
+  "G3-RP-2": {
+    "title": "Valeur des chiffres décimaux jusqu'aux centièmes",
+    "description": "Dit que 3,45 c'est 3 unités, 4 dixièmes, 5 centièmes. Centièmes en découverte seulement.",
+    "ideas": {
+      "decimal-place-value-mat": "dépose des jetons-chiffres sur un tapis unités, dixièmes, centièmes ; construction à manipuler"
+    }
+  },
+  "G3-RP-3": {
+    "title": "Comparer des nombres décimaux à 2 décimales",
+    "description": "Dit que 3,45 est plus petit que 3,5 en comparant d'abord les dixièmes.",
+    "ideas": {
+      "decimal-duel": "duel de cartes « plus grand ou plus petit » avec des décimaux ; jeu de cartes"
+    }
+  },
+  "G3-RP-4": {
+    "title": "Ranger des nombres décimaux sur une droite",
+    "description": "Place 2,7 ; 2,07 ; 2,75 sur une droite de 2 à 3.",
+    "ideas": {
+      "decimal-number-line-jump": "fais sauter un jeton sur une droite agrandissable pour atteindre des décimaux cibles ; jeu"
+    }
+  },
+  "G3-RP-5": {
+    "title": "Arrondir des décimaux à l'entier le plus proche",
+    "description": "Arrondit 3,6 à 4 et 3,2 à 3, en regardant le chiffre des dixièmes (dixièmes seulement).",
+    "ideas": {
+      "which-whole-snap": "fais glisser un décimal vers l'entier le plus proche sur une droite ; glisser et justifier"
+    }
+  },
+  "G3-RP-6": {
+    "title": "Dixièmes et centièmes en écriture décimale",
+    "description": "Écrit 3/10 sous la forme 0,3 et 7/100 sous la forme 0,07 et les place sur une droite.",
+    "ideas": {
+      "fraction-to-decimal-match": "associe des cartes de fractions à des décimaux sur une droite commune ; jeu d'association"
+    }
+  },
+  "G3-RP-7": {
+    "title": "½, ¼ et ¾ en écriture décimale",
+    "description": "Connaît ½ = 0,5, ¼ = 0,25, ¾ = 0,75.",
+    "ideas": {
+      "quarter-coin-decimals": "lis 25 ¢, 50 ¢, 75 ¢ comme 0,25, 0,5, 0,75 d'un dollar ; en histoire",
+      "half-quarter-decimal-cards": "associe des fractions repères à des décimaux ; jeu de mémoire"
+    }
+  },
+  "G3-RP-8": {
+    "title": "Additionner et soustraire des dixièmes",
+    "description": "Calcule 0,4 + 0,3 = 0,7 et 1,2 − 0,5 = 0,7 (dixièmes seulement).",
+    "ideas": {
+      "tenths-tape-measure": "mesure des objets réels au dixième d'unité près et additionne deux longueurs ; estime et vérifie"
+    }
+  },
+  "G3-ALG-1": {
+    "title": "Nombre manquant dans une multiplication",
+    "description": "Résout ☐ × 6 = 42 en pensant : 6 fois combien font 42.",
+    "ideas": {
+      "mystery-box-multiply": "ouvre la boîte en trouvant le facteur caché ; casse-tête"
+    }
+  },
+  "G3-ALG-2": {
+    "title": "Nombre manquant dans une division",
+    "description": "Résout 56 ÷ ☐ = 8 et ☐ ÷ 7 = 6 avec la multiplication correspondante.",
+    "ideas": {
+      "division-detective": "utilise le calcul inverse pour trouver le diviseur ou le dividende manquant ; casse-tête d'indices"
+    }
+  },
+  "G3-ALG-3": {
+    "title": "Régularités dans les tables",
+    "description": "Explique pourquoi un nombre pair × n'importe quel nombre donne un nombre pair et repère la régularité des chiffres de la table de 9.",
+    "ideas": {
+      "table-pattern-spotter": "colorie des cases d'un tableau pour révéler une régularité et dis pourquoi ; exploration"
+    }
+  },
+  "G3-ALG-4": {
+    "title": "Compléter une machine entrée–sortie",
+    "description": "Remplit les sorties d'une machine « × 3 » pour les entrées 2, 5, 9."
+  },
+  "G3-ALG-5": {
+    "title": "Trouver la règle de la machine",
+    "description": "Voit que les entrées 2, 4, 6 donnent les sorties 8, 16, 24 et dit que la règle est × 4.",
+    "ideas": {
+      "g3-finds-machine-rule": "devine la règle d'une machine cachée à partir des entrées et des sorties ; jeu"
+    }
+  },
+  "G3-ALG-6": {
+    "title": "Continuer une suite de nombres",
+    "description": "Continue 7, 14, 21, … ou 100, 90, 80, … sur plusieurs termes.",
+    "ideas": {
+      "sequence-detective": "trouve les termes manquants d'une suite ; casse-tête"
+    }
+  },
+  "G3-ALG-7": {
+    "title": "Dire la règle d'une suite avec des mots",
+    "description": "Dit « on part de 4 et on ajoute 6 à chaque fois ».",
+    "ideas": {
+      "rule-in-a-sentence": "choisis la phrase qui correspond à une suite ; jeu d'association"
+    }
+  },
+  "G3-MEA-1": {
+    "title": "Connaître les unités métriques et leurs liens",
+    "description": "Connaît 1 m = 100 cm, 1 cm = 10 mm, 1 kg = 1 000 g, 1 l = 1 000 ml.",
+    "ideas": {
+      "unit-match-memory": "associe des mesures égales dans une grille de mémoire ; jeu de mémoire"
+    }
+  },
+  "G3-MEA-2": {
+    "title": "Comparer et ranger des mesures",
+    "description": "Range 3 rubans par longueur et dit quelle carafe contient le plus.",
+    "ideas": {
+      "measure-order-lineup": "range des mesures de la plus petite à la plus grande dans la même unité ; jeu de tri",
+      "which-holds-more": "compare des récipients en lisant leur contenance ; jeu éclair"
+    }
+  },
+  "G3-MEA-3": {
+    "title": "Additionner et soustraire des mesures",
+    "description": "Calcule 2 m 40 cm + 1 m 75 cm et 3 kg − 1 kg 500 g.",
+    "ideas": {
+      "ribbon-cut-lengths": "coupe et assemble des rubans pour atteindre une longueur cible ; en histoire"
+    }
+  },
+  "G3-MEA-4": {
+    "title": "Convertir entre unités voisines",
+    "description": "Dit que 2 kg = 2 000 g et 350 cm = 3 m 50 cm ; aussi 1 m 25 cm = 125 cm.",
+    "ideas": {
+      "unit-converter-machine": "mets une mesure dans un convertisseur et choisis l'unité ; jeu de machine"
+    }
+  },
+  "G3-MEA-5": {
+    "title": "Lire des échelles de 2 en 2, 5 en 5, 10 en 10",
+    "description": "Lit un thermomètre gradué de 2 en 2 et une règle graduée de 5 mm en 5 mm.",
+    "ideas": {
+      "ruler-and-jug-reader": "lis différents instruments pour atteindre une cible ; jeu de lecture"
+    }
+  },
+  "G3-MEA-6": {
+    "title": "Lire des échelles aux graduations non étiquetées",
+    "description": "Trouve le pas à partir de deux repères étiquetés et lit 250 g sur une balance graduée de 50 g en 50 g, ou 100 ml.",
+    "ideas": {
+      "missing-labels-scale": "étiquette les graduations vides avant de lire la mesure ; texte à compléter"
+    }
+  },
+  "G3-MEA-7": {
+    "title": "Estimer avec des repères",
+    "description": "Dit qu'une porte mesure environ 2 m et qu'une bouteille contient environ 1 l, et choisit l'unité qui convient."
+  },
+  "G3-MEA-8": {
+    "title": "Périmètre d'un polygone",
+    "description": "Mesure et additionne les côtés d'un rectangle ou d'un polygone : 5 + 3 + 5 + 3 = 16 cm.",
+    "ideas": {
+      "fence-the-garden": "prévois une clôture autour d'un jardin et calcule la longueur totale ; en histoire"
+    }
+  },
+  "G3-MEA-9": {
+    "title": "Trouver un côté manquant avec le périmètre",
+    "description": "Trouve le côté inconnu d'un rectangle de périmètre 20 cm dont les côtés sont 7 et ☐.",
+    "ideas": {
+      "mystery-side": "trouve le côté caché d'une figure à partir de son périmètre ; casse-tête"
+    }
+  },
+  "G3-MEA-10": {
+    "title": "Aire en comptant des carrés",
+    "description": "Compte des carreaux unités pour dire qu'une figure couvre 12 cm² (et des carrés de m² pour un sol ou un tapis).",
+    "ideas": {
+      "cover-the-floor": "recouvre un plan avec des carreaux carrés et compte-les ; à manipuler"
+    }
+  },
+  "G3-MEA-11": {
+    "title": "Aire d'un rectangle : rangées × colonnes",
+    "description": "Dit que 4 rangées de 6 carreaux font 24 et écrit longueur × largeur.",
+    "ideas": {
+      "array-to-area": "regarde un tableau de points se remplir de carreaux et écris la multiplication ; à manipuler"
+    }
+  },
+  "G3-MEA-12": {
+    "title": "Aire de figures faites de rectangles",
+    "description": "Découpe une figure en L en deux rectangles et additionne leurs aires, puis compare avec le périmètre.",
+    "ideas": {
+      "tile-the-floor": "carrelle le plan d'une pièce et clôture-la en comparant aire et périmètre ; construis et compte",
+      "l-shape-split": "découpe une figure en L en rectangles de différentes façons et vérifie que le total reste le même ; casse-tête"
+    }
+  },
+  "G3-TIM-1": {
+    "title": "Lire une horloge à aiguilles à la minute près",
+    "description": "Lit 4 h 37 et « 6 h 23 » (23 minutes après 6 heures) sur une horloge à aiguilles.",
+    "ideas": {
+      "clock-minute-hunt": "place les aiguilles sur une heure donnée ; horloge interactive"
+    }
+  },
+  "G3-TIM-2": {
+    "title": "Horloges avec chiffres romains",
+    "description": "Lit l'heure sur une horloge à chiffres romains, par exemple VII pour 7.",
+    "ideas": {
+      "roman-face-clock": "lis l'heure sur une horloge à chiffres romains et associe-la à l'heure numérique ; jeu d'association"
+    }
+  },
+  "G3-TIM-3": {
+    "title": "Écrire la même heure de trois façons",
+    "description": "Écrit 7 h 35 en numérique, dit « huit heures moins vingt-cinq » et les associe.",
+    "ideas": {
+      "time-match-three-ways": "associe des cartes d'horloge, d'heure numérique et de mots ; jeu de mémoire"
+    }
+  },
+  "G3-TIM-4": {
+    "title": "Durée à l'intérieur de l'heure",
+    "description": "Trouve que de 3 h 20 à 3 h 45, il y a 25 minutes.",
+    "ideas": {
+      "clock-jump-line": "saute le long d'une droite numérique de l'heure de début à l'heure de fin ; droite interactive"
+    }
+  },
+  "G3-TIM-5": {
+    "title": "Durée au-delà de l'heure",
+    "description": "Trouve que de 3 h 50 à 4 h 20, il y a 30 minutes en sautant jusqu'à 4 h.",
+    "ideas": {
+      "timeline-across-the-hour": "ajoute le saut jusqu'à l'heure suivante sur une frise du temps ; sauts guidés"
+    }
+  },
+  "G3-TIM-6": {
+    "title": "Trouver l'heure de fin ou de début avec une durée",
+    "description": "Dit qu'un film qui commence à 2 h 15 et dure 50 minutes se termine à 3 h 05.",
+    "ideas": {
+      "when-does-it-end": "organise l'emploi du temps d'une journée avec des heures de début et des durées ; en histoire"
+    }
+  },
+  "G3-TIM-7": {
+    "title": "Convertir heures, minutes et secondes",
+    "description": "Dit que 2 heures = 120 minutes et 3 minutes = 180 secondes.",
+    "ideas": {
+      "time-unit-ladder": "monte et descends l'échelle des unités pendant que tu convertis des cartes de temps ; jeu"
+    }
+  },
+  "G3-TIM-8": {
+    "title": "Années bissextiles (facultatif)",
+    "description": "Sait qu'une année bissextile a 366 jours et un 29 février, et trouve laquelle en est une dans une liste.",
+    "ideas": {
+      "leap-year-detective": "fouille des calendriers pour trouver l'année qui a un jour de plus ; casse-tête",
+      "calendar-day-count": "compte les jours d'un mois et d'une année en repérant février ; exploration"
+    }
+  },
+  "G3-MON-1": {
+    "title": "Écrire l'argent en écriture décimale",
+    "description": "Écrit 4 dollars 5 cents sous la forme 4,05 $.",
+    "ideas": {
+      "price-tag-writer": "écris le prix correspondant à des pièces ; écris et construis"
+    }
+  },
+  "G3-MON-2": {
+    "title": "Convertir dollars et cents",
+    "description": "Dit que 4,05 $ = 405 cents et que 250 cents = 2,50 $.",
+    "ideas": {
+      "cents-dollars-swap": "passe un prix des cents aux dollars et inversement ; jeu éclair"
+    }
+  },
+  "G3-MON-3": {
+    "title": "Additionner et soustraire des sommes d'argent",
+    "description": "Calcule 3,45 $ + 2,80 $ et 10,00 $ − 6,35 $.",
+    "ideas": {
+      "shopping-basket-total": "additionne les articles d'un panier ; jeu de courses"
+    }
+  },
+  "G3-MON-4": {
+    "title": "Rendre la monnaie en comptant en avançant",
+    "description": "Rend la monnaie sur 5 $ pour un achat de 3,40 $ en comptant 60 cents, puis 1 $.",
+    "ideas": {
+      "shop-till-change": "tiens la caisse : le client paie, l'enfant compte la monnaie avec des pièces ; jeu de rôle"
+    }
+  },
+  "G3-MON-5": {
+    "title": "Comparer des prix",
+    "description": "Dit lequel de 4,50 $ et 4,05 $ est moins cher et de combien.",
+    "ideas": {
+      "best-buy-pair": "compare deux prix de rayon et choisis le meilleur ; jeu de choix"
+    }
+  },
+  "G3-MON-6": {
+    "title": "Décider ce qu'on peut s'offrir",
+    "description": "Dit que 7,50 $ permettent d'acheter le livre à 3,20 $ et le jouet à 4 $, mais pas deux jouets.",
+    "ideas": {
+      "can-i-buy-it": "vérifie un panier par rapport à la somme d'un porte-monnaie ; jeu oui ou non"
+    }
+  },
+  "G3-GEO-1": {
+    "title": "Carrés et rectangles",
+    "description": "Dit qu'un rectangle a 4 angles droits et des côtés opposés égaux, et qu'un carré est aussi un rectangle.",
+    "ideas": {
+      "rectangle-club": "teste des figures avec les règles pour être un rectangle ; jeu de tri",
+      "square-is-a-rectangle": "vois un carré réussir tous les tests du rectangle ; énigme à dévoiler"
+    }
+  },
+  "G3-GEO-2": {
+    "title": "Losanges, parallélogrammes, trapèzes et cerfs-volants",
+    "description": "Appelle losange une figure à 4 côtés égaux sans angle droit, trapèze une figure avec une seule paire de côtés parallèles, et sait qu'un carré est aussi un losange.",
+    "ideas": {
+      "lean-the-rectangle": "incline un cadre rectangulaire en parallélogramme puis en losange et regarde ce qui reste égal ; à manipuler",
+      "kite-and-trapezoid-spot": "repère des cerfs-volants et des trapèzes dans une galerie de figures ; chasse au trésor"
+    }
+  },
+  "G3-GEO-3": {
+    "title": "Trier les quadrilatères selon leurs propriétés",
+    "description": "Trie des figures en groupes qui se chevauchent (4 côtés égaux, angles droits, côtés parallèles).",
+    "ideas": {
+      "quad-sorting-hoops": "fais glisser des figures dans des cerceaux de propriétés qui se chevauchent ; jeu de tri"
+    }
+  },
+  "G3-GEO-4": {
+    "title": "Parts égales comme fractions unitaires",
+    "description": "Partage un carré en 4 parts de même aire et nomme chacune 1/4.",
+    "ideas": {
+      "name-the-piece": "nomme chaque morceau avec une fraction unitaire ; jeu d'étiquettes"
+    }
+  },
+  "G3-GEO-5": {
+    "title": "Même aire, formes différentes",
+    "description": "Montre que deux morceaux découpés différemment dans le même carré sont tous deux des moitiés.",
+    "ideas": {
+      "fair-share-cutter": "découpe une figure en parts de même aire qui n'ont pas la même allure ; casse-tête à manipuler",
+      "same-area-different-look": "décide si des parts de formes différentes sont égales ; vrai ou faux"
+    }
+  },
+  "G3-GEO-6": {
+    "title": "Un angle comme un tour ; l'angle droit",
+    "description": "Dit qu'un angle droit est un quart de tour et trouve des angles droits dans une pièce.",
+    "ideas": {
+      "corner-checker-hunt": "utilise une équerre en papier pour trouver et trier des angles dans une scène ; chasse au trésor"
+    }
+  },
+  "G3-GEO-7": {
+    "title": "Plus petit, égal ou plus grand qu'un angle droit",
+    "description": "Dit lequel de trois angles est plus petit qu'un angle droit, avec une équerre.",
+    "ideas": {
+      "angle-compare-sort": "trie des angles dans les bacs plus petit, égal et plus grand ; jeu de tri"
+    }
+  },
+  "G3-GEO-8": {
+    "title": "Droites parallèles et perpendiculaires",
+    "description": "Repère des paires de droites parallèles et perpendiculaires dans un dessin et sur un plan d'étage."
+  },
+  "G3-GEO-9": {
+    "title": "Droites horizontales et verticales ; tracer des droites",
+    "description": "Nomme les droites horizontales et verticales et trace une droite parallèle à l'une d'elles sur un quadrillage.",
+    "ideas": {
+      "horizon-and-plumb": "distingue l'horizontale de la verticale dans une scène ; pointe et nomme",
+      "line-drawing-challenge": "trace des droites parallèles ou perpendiculaires à une droite donnée ; tâche de dessin"
+    }
+  },
+  "G3-GEO-10": {
+    "title": "Fabriquer des solides avec du matériel",
+    "description": "Construit un cube et une pyramide avec des pailles et de la pâte à modeler et compte les arêtes.",
+    "ideas": {
+      "straws-and-clay-build": "construis un solide et compte ses éléments ; à manipuler"
+    }
+  },
+  "G3-GEO-11": {
+    "title": "Reconnaître des solides sous différents points de vue",
+    "description": "Associe les vues de dessus, de face et de côté au solide.",
+    "ideas": {
+      "build-and-view": "construis une maquette à partir d'une image dessus-face-côté et vérifie en la faisant tourner ; construction à manipuler"
+    }
+  },
+  "G3-POS-1": {
+    "title": "Points cardinaux N, E, S, O",
+    "description": "Dit dans quelle direction un personnage se déplace et donne des consignes comme « va vers l'est de 3 ».",
+    "ideas": {
+      "compass-rose-run": "dirige un personnage avec des consignes de boussole ; jeu"
+    }
+  },
+  "G3-POS-2": {
+    "title": "Quarts de tour, demi-tours et tours complets",
+    "description": "Dit qu'un quart de tour fait 1 angle droit, un demi-tour 2, un tour complet 4.",
+    "ideas": {
+      "robot-turn-commands": "fais tourner un robot par quarts de tour et demi-tours pour le mettre face à une cible ; jeu de programmation"
+    }
+  },
+  "G3-POS-3": {
+    "title": "Repères de quadrillage sur un plan",
+    "description": "Trouve le musée en C4 sur un plan.",
+    "ideas": {
+      "map-square-finder": "repère des cases à partir de références sur un plan ; chasse au trésor"
+    }
+  },
+  "G3-POS-4": {
+    "title": "Décrire un trajet",
+    "description": "Dit « nord 2, tourne à droite, est 3 » pour traverser un plan.",
+    "ideas": {
+      "route-describer": "écris des consignes et regarde un personnage les suivre ; jeu de programmation"
+    }
+  },
+  "G3-POS-5": {
+    "title": "Lire des coordonnées (découverte)",
+    "description": "Lit le point (3, 5) comme 3 vers la droite et 5 vers le haut.",
+    "ideas": {
+      "across-then-up-hop": "fais sauter une grenouille vers la droite puis vers le haut pour lire un point ; jeu"
+    }
+  },
+  "G3-POS-6": {
+    "title": "Placer des points (découverte)",
+    "description": "Place (3, 5) et relie des points pour dessiner une figure.",
+    "ideas": {
+      "treasure-point-plot": "place les coordonnées des indices pour révéler une image cachée sur la carte ; casse-tête"
+    }
+  },
+  "G3-DAT-1": {
+    "title": "Lire des pictogrammes avec une échelle",
+    "description": "Lit un pictogramme où 1 symbole = 5 et dit que 3½ symboles font 17 ou 18, puis donne le total.",
+    "ideas": {
+      "symbol-worth-reader": "lis la légende avant de répondre aux questions ; jeu de lecture de légende"
+    }
+  },
+  "G3-DAT-2": {
+    "title": "Dessiner des pictogrammes avec une échelle",
+    "description": "Dessine 20 avec 4 symboles quand 1 symbole = 5.",
+    "ideas": {
+      "draw-the-pictogram": "construis un pictogramme à partir d'un relevé de points ; tâche de construction"
+    }
+  },
+  "G3-DAT-3": {
+    "title": "Lire et dessiner des diagrammes en barres avec une échelle",
+    "description": "Lit une barre au trait le plus proche sur une échelle de 2, 5 ou 10 et dessine une barre pour 35.",
+    "ideas": {
+      "scale-bar-builder": "fais glisser des barres pour correspondre à un tableau avec une échelle donnée ; tâche de construction"
+    }
+  },
+  "G3-DAT-4": {
+    "title": "Lire un tableau et comparer",
+    "description": "Dit quel groupe en a le plus à l'aide d'un tableau, y compris un tableau à double entrée simple (par exemple garçons/filles selon l'animal préféré)."
+  },
+  "G3-DAT-5": {
+    "title": "« Combien de plus ou de moins »",
+    "description": "Calcule 35 − 28 = 7 de plus.",
+    "ideas": {
+      "gap-finder": "trouve l'écart entre deux barres ; questions sur des diagrammes"
+    }
+  },
+  "G3-DAT-6": {
+    "title": "Questions à deux étapes sur des données",
+    "description": "Calcule le total de deux groupes, puis de combien il dépasse un troisième.",
+    "ideas": {
+      "two-step-chart-quest": "réponds dans l'ordre à des questions liées sur des diagrammes ; quête"
+    }
+  },
+  "G3-DAT-7": {
+    "title": "Lire des diagrammes à points en demis et en quarts",
+    "description": "Lit un diagramme où des croix se trouvent à 2½ et 2¾.",
+    "ideas": {
+      "plot-reader-puzzle": "lis le nombre de croix à chaque repère ; casse-tête"
+    }
+  },
+  "G3-DAT-8": {
+    "title": "Dessiner des diagrammes à points en demis et en quarts",
+    "description": "Mesure des longueurs et place des croix sur un diagramme à points.",
+    "ideas": {
+      "measure-and-plot-leaves": "mesure des feuilles au quart près et place-les sur le diagramme ; à manipuler"
+    }
+  },
+  "G3-DAT-9": {
+    "title": "Préparer une enquête",
+    "description": "Écrit une question et un plan pour récolter des données (par exemple le fruit préféré).",
+    "ideas": {
+      "survey-sticker-wall": "récolte des votes avec des gommettes ; enquête de classe"
+    }
+  },
+  "G3-DAT-10": {
+    "title": "Présenter des données et conclure",
+    "description": "Dessine un diagramme et dit ce qu'il montre.",
+    "ideas": {
+      "investigation-report": "choisis un diagramme et écris une conclusion en une phrase ; tâche d'écriture"
+    }
+  },
+  "G3-PRB-1": {
+    "title": "Lister tous les résultats possibles",
+    "description": "Liste les six faces d'un dé ou les couleurs d'une roue.",
+    "ideas": {
+      "outcome-lister": "nomme tous les résultats possibles d'un objet ; tâche de liste"
+    }
+  },
+  "G3-PRB-2": {
+    "title": "Plus ou moins probable",
+    "description": "Dit que sur une roue avec 3 cases rouges et 1 bleue, le rouge est plus probable.",
+    "ideas": {
+      "spinner-lab": "conçois une roue où le rouge est le plus probable mais pas certain ; construis et teste"
+    }
+  },
+  "G3-PRB-3": {
+    "title": "Comparer les résultats avec ce qu'on attend",
+    "description": "Lance un dé 30 fois et dit pourquoi le relevé n'est pas exactement égal partout.",
+    "ideas": {
+      "fair-or-rigged-dice": "lance deux dés plusieurs fois et décide lequel triche ; expérience et relevé",
+      "tally-then-compare": "fais une expérience et compare avec une prédiction ; expérience"
+    }
+  },
+  "G3-PSR-1": {
+    "title": "Problème à deux étapes avec une équation",
+    "description": "Résout « 28 pommes, on enlève 3 boîtes de 6 » avec 28 − 3 × 6 = ☐.",
+    "ideas": {
+      "two-step-story-equation": "transforme une histoire en équation avec une case pour l'inconnue ; constructeur d'équations"
+    }
+  },
+  "G3-PSR-2": {
+    "title": "Choisir les opérations",
+    "description": "Décide qu'un problème demande × puis + et explique pourquoi.",
+    "ideas": {
+      "which-operation-sorter": "trie les étapes d'une histoire selon les opérations ; jeu de tri"
+    }
+  },
+  "G3-PSR-3": {
+    "title": "Schémas en barres de comparaison",
+    "description": "Dessine deux barres, 24 et 17, et montre que la différence est 7.",
+    "ideas": {
+      "bar-model-match": "associe une histoire à son schéma en barres ; jeu d'association"
+    }
+  },
+  "G3-PSR-4": {
+    "title": "Schémas en barres « fois plus »",
+    "description": "Montre « 3 fois plus » avec une barre courte et une autre trois fois plus longue.",
+    "ideas": {
+      "g3-bar-model-comparison-times-as-many": "construis des barres de comparaison et de « fois plus » à partir d'une histoire ; à manipuler"
+    }
+  },
+  "G3-PSR-5": {
+    "title": "Juger si une réponse est raisonnable",
+    "description": "Dit que 78 + 49 = 227 est faux parce que ça devrait être proche de 130.",
+    "ideas": {
+      "sensible-or-silly": "accepte ou rejette des réponses en estimant ; jeu éclair"
+    }
+  },
+  "G3-PSR-6": {
+    "title": "Repérer une information manquante",
+    "description": "Dit que « Combien de monnaie ? » a besoin de la somme payée.",
+    "ideas": {
+      "missing-piece-problems": "trouve l'information manquante dans une histoire ; casse-tête"
+    }
+  },
+  "G3-PSR-7": {
+    "title": "Repérer une information en trop",
+    "description": "Barre le renseignement dont on n'a pas besoin.",
+    "ideas": {
+      "extra-facts-eraser": "efface les informations inutiles ; jeu de nettoyage"
+    }
+  },
+  "G3-PSR-8": {
+    "title": "Expliquer une méthode",
+    "description": "Dit dans l'ordre comment 24 × 3 a été calculé."
+  },
+  "G3-PSR-9": {
+    "title": "Comparer deux méthodes",
+    "description": "Dit laquelle de deux méthodes pour 99 + 36 est la plus rapide et pourquoi.",
+    "ideas": {
+      "two-ways-compare": "regarde deux méthodes résolues et choisis-en une ; tâche de comparaison"
+    }
+  },
+  "G3-PSR-10": {
+    "title": "Listes organisées pour trouver toutes les solutions",
+    "description": "Liste dans l'ordre toutes les paires de nombres dont la somme est 10."
+  },
+  "G3-PSR-11": {
+    "title": "Tableaux pour trouver toutes les solutions",
+    "description": "Utilise un tableau pour trouver toutes les tenues avec 3 hauts et 2 jupes.",
+    "ideas": {
+      "all-the-outfits-table": "remplis un tableau de combinaisons ; jeu de combinaisons"
+    }
+  }
+}

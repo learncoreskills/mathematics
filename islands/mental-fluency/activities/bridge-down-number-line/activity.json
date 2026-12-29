@@ -1,0 +1,16 @@
+{
+  "id": "bridge-down-number-line",
+  "version": "3.0.0",
+  "interfaceVersion": 1,
+  "format": "choice",
+  "grade": "G1",
+  "competencyIds": [
+    "math.addition.adds-to-two-digit-number"
+  ],
+  "tiers": [
+    1,
+    2,
+    3
+  ],
+  "icon": "📦"
+}

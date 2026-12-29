@@ -1,0 +1,15 @@
+{
+  "id": "square-memory-pairs",
+  "version": "2.0.0",
+  "interfaceVersion": 1,
+  "format": "choice",
+  "grade": "G6",
+  "competencyIds": [
+    "math.mental-mathematics.multiplies-two-digit-by-one-digit-mentally"
+  ],
+  "tiers": [
+    1,
+    2
+  ],
+  "icon": "🧠"
+}

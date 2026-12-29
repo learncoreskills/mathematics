@@ -1,0 +1,6 @@
+{
+  "label": "Carrés parfaits",
+  "recognize": "{n} est-il un nombre carré ?",
+  "yes": "Oui",
+  "no": "Non"
+}

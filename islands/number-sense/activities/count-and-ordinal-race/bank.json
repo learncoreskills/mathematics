@@ -1,0 +1,2729 @@
+[
+  {
+    "key": "b0",
+    "tier": 1,
+    "ids": [
+      "r0,r1,r2",
+      "r2,r1,r0",
+      "r1,r0,r2",
+      "r0,r2,r1",
+      "r1,r2,r0"
+    ],
+    "correctIndex": 0,
+    "scene": {
+      "type": "slot-order",
+      "variant": "track",
+      "slots": [
+        {
+          "id": "s0",
+          "label": "count-and-ordinal-race.place.1"
+        },
+        {
+          "id": "s1",
+          "label": "count-and-ordinal-race.place.2"
+        },
+        {
+          "id": "s2",
+          "label": "count-and-ordinal-race.place.3"
+        }
+      ],
+      "cards": [
+        {
+          "id": "r0",
+          "glyph": "🐱"
+        },
+        {
+          "id": "r1",
+          "glyph": "🐶"
+        },
+        {
+          "id": "r2",
+          "glyph": "🐰"
+        }
+      ],
+      "solution": [
+        "r0",
+        "r1",
+        "r2"
+      ],
+      "hints": {
+        "wrong": "count-and-ordinal-race.front",
+        "swapped": "count-and-ordinal-race.swap",
+        "reversed": "count-and-ordinal-race.front"
+      },
+      "misses": {
+        "r2,r1,r0": "count-and-ordinal-race.front",
+        "r1,r0,r2": "count-and-ordinal-race.swap",
+        "r0,r2,r1": "count-and-ordinal-race.swap",
+        "r1,r2,r0": "count-and-ordinal-race.front"
+      },
+      "layoutSeed": 514452,
+      "background": "track"
+    },
+    "feedback": {
+      "r2,r1,r0": "count-and-ordinal-race.front",
+      "r1,r0,r2": "count-and-ordinal-race.swap",
+      "r0,r2,r1": "count-and-ordinal-race.swap",
+      "r1,r2,r0": "count-and-ordinal-race.front"
+    }
+  },
+  {
+    "key": "b1",
+    "tier": 1,
+    "ids": [
+      "r0,r1,r2",
+      "r2,r1,r0",
+      "r1,r0,r2",
+      "r0,r2,r1",
+      "r1,r2,r0"
+    ],
+    "correctIndex": 0,
+    "scene": {
+      "type": "slot-order",
+      "variant": "track",
+      "slots": [
+        {
+          "id": "s0",
+          "label": "count-and-ordinal-race.place.1"
+        },
+        {
+          "id": "s1",
+          "label": "count-and-ordinal-race.place.2"
+        },
+        {
+          "id": "s2",
+          "label": "count-and-ordinal-race.place.3"
+        }
+      ],
+      "cards": [
+        {
+          "id": "r0",
+          "glyph": "🐻"
+        },
+        {
+          "id": "r1",
+          "glyph": "🐸"
+        },
+        {
+          "id": "r2",
+          "glyph": "🐢"
+        }
+      ],
+      "solution": [
+        "r0",
+        "r1",
+        "r2"
+      ],
+      "hints": {
+        "wrong": "count-and-ordinal-race.front",
+        "swapped": "count-and-ordinal-race.swap",
+        "reversed": "count-and-ordinal-race.front"
+      },
+      "misses": {
+        "r2,r1,r0": "count-and-ordinal-race.front",
+        "r1,r0,r2": "count-and-ordinal-race.swap",
+        "r0,r2,r1": "count-and-ordinal-race.swap",
+        "r1,r2,r0": "count-and-ordinal-race.front"
+      },
+      "layoutSeed": 514455,
+      "background": "track"
+    },
+    "feedback": {
+      "r2,r1,r0": "count-and-ordinal-race.front",
+      "r1,r0,r2": "count-and-ordinal-race.swap",
+      "r0,r2,r1": "count-and-ordinal-race.swap",
+      "r1,r2,r0": "count-and-ordinal-race.front"
+    }
+  },
+  {
+    "key": "b2",
+    "tier": 1,
+    "ids": [
+      "r0,r1,r2",
+      "r2,r1,r0",
+      "r1,r0,r2",
+      "r0,r2,r1",
+      "r1,r2,r0"
+    ],
+    "correctIndex": 0,
+    "scene": {
+      "type": "slot-order",
+      "variant": "track",
+      "slots": [
+        {
+          "id": "s0",
+          "label": "count-and-ordinal-race.place.1"
+        },
+        {
+          "id": "s1",
+          "label": "count-and-ordinal-race.place.2"
+        },
+        {
+          "id": "s2",
+          "label": "count-and-ordinal-race.place.3"
+        }
+      ],
+      "cards": [
+        {
+          "id": "r0",
+          "glyph": "🐵"
+        },
+        {
+          "id": "r1",
+          "glyph": "🦊"
+        },
+        {
+          "id": "r2",
+          "glyph": "🐼"
+        }
+      ],
+      "solution": [
+        "r0",
+        "r1",
+        "r2"
+      ],
+      "hints": {
+        "wrong": "count-and-ordinal-race.front",
+        "swapped": "count-and-ordinal-race.swap",
+        "reversed": "count-and-ordinal-race.front"
+      },
+      "misses": {
+        "r2,r1,r0": "count-and-ordinal-race.front",
+        "r1,r0,r2": "count-and-ordinal-race.swap",
+        "r0,r2,r1": "count-and-ordinal-race.swap",
+        "r1,r2,r0": "count-and-ordinal-race.front"
+      },
+      "layoutSeed": 514458,
+      "background": "track"
+    },
+    "feedback": {
+      "r2,r1,r0": "count-and-ordinal-race.front",
+      "r1,r0,r2": "count-and-ordinal-race.swap",
+      "r0,r2,r1": "count-and-ordinal-race.swap",
+      "r1,r2,r0": "count-and-ordinal-race.front"
+    }
+  },
+  {
+    "key": "b3",
+    "tier": 1,
+    "ids": [
+      "r0,r1,r2,r3",
+      "r3,r2,r1,r0",
+      "r1,r0,r2,r3",
+      "r0,r1,r3,r2",
+      "r1,r2,r3,r0"
+    ],
+    "correctIndex": 0,
+    "scene": {
+      "type": "slot-order",
+      "variant": "track",
+      "slots": [
+        {
+          "id": "s0",
+          "label": "count-and-ordinal-race.place.1"
+        },
+        {
+          "id": "s1",
+          "label": "count-and-ordinal-race.place.2"
+        },
+        {
+          "id": "s2",
+          "label": "count-and-ordinal-race.place.3"
+        },
+        {
+          "id": "s3",
+          "label": "count-and-ordinal-race.place.4"
+        }
+      ],
+      "cards": [
+        {
+          "id": "r0",
+          "glyph": "🐱"
+        },
+        {
+          "id": "r1",
+          "glyph": "🐶"
+        },
+        {
+          "id": "r2",
+          "glyph": "🐰"
+        },
+        {
+          "id": "r3",
+          "glyph": "🐻"
+        }
+      ],
+      "solution": [
+        "r0",
+        "r1",
+        "r2",
+        "r3"
+      ],
+      "hints": {
+        "wrong": "count-and-ordinal-race.front",
+        "swapped": "count-and-ordinal-race.swap",
+        "reversed": "count-and-ordinal-race.front"
+      },
+      "misses": {
+        "r3,r2,r1,r0": "count-and-ordinal-race.front",
+        "r1,r0,r2,r3": "count-and-ordinal-race.swap",
+        "r0,r1,r3,r2": "count-and-ordinal-race.swap",
+        "r1,r2,r3,r0": "count-and-ordinal-race.front"
+      },
+      "layoutSeed": 514483,
+      "background": "track"
+    },
+    "feedback": {
+      "r3,r2,r1,r0": "count-and-ordinal-race.front",
+      "r1,r0,r2,r3": "count-and-ordinal-race.swap",
+      "r0,r1,r3,r2": "count-and-ordinal-race.swap",
+      "r1,r2,r3,r0": "count-and-ordinal-race.front"
+    }
+  },
+  {
+    "key": "b4",
+    "tier": 1,
+    "ids": [
+      "r0,r1,r2,r3",
+      "r3,r2,r1,r0",
+      "r1,r0,r2,r3",
+      "r0,r1,r3,r2",
+      "r1,r2,r3,r0"
+    ],
+    "correctIndex": 0,
+    "scene": {
+      "type": "slot-order",
+      "variant": "track",
+      "slots": [
+        {
+          "id": "s0",
+          "label": "count-and-ordinal-race.place.1"
+        },
+        {
+          "id": "s1",
+          "label": "count-and-ordinal-race.place.2"
+        },
+        {
+          "id": "s2",
+          "label": "count-and-ordinal-race.place.3"
+        },
+        {
+          "id": "s3",
+          "label": "count-and-ordinal-race.place.4"
+        }
+      ],
+      "cards": [
+        {
+          "id": "r0",
+          "glyph": "🐻"
+        },
+        {
+          "id": "r1",
+          "glyph": "🐸"
+        },
+        {
+          "id": "r2",
+          "glyph": "🐢"
+        },
+        {
+          "id": "r3",
+          "glyph": "🐵"
+        }
+      ],
+      "solution": [
+        "r0",
+        "r1",
+        "r2",
+        "r3"
+      ],
+      "hints": {
+        "wrong": "count-and-ordinal-race.front",
+        "swapped": "count-and-ordinal-race.swap",
+        "reversed": "count-and-ordinal-race.front"
+      },
+      "misses": {
+        "r3,r2,r1,r0": "count-and-ordinal-race.front",
+        "r1,r0,r2,r3": "count-and-ordinal-race.swap",
+        "r0,r1,r3,r2": "count-and-ordinal-race.swap",
+        "r1,r2,r3,r0": "count-and-ordinal-race.front"
+      },
+      "layoutSeed": 514486,
+      "background": "track"
+    },
+    "feedback": {
+      "r3,r2,r1,r0": "count-and-ordinal-race.front",
+      "r1,r0,r2,r3": "count-and-ordinal-race.swap",
+      "r0,r1,r3,r2": "count-and-ordinal-race.swap",
+      "r1,r2,r3,r0": "count-and-ordinal-race.front"
+    }
+  },
+  {
+    "key": "b5",
+    "tier": 1,
+    "ids": [
+      "r0,r1,r2,r3",
+      "r3,r2,r1,r0",
+      "r1,r0,r2,r3",
+      "r0,r1,r3,r2",
+      "r1,r2,r3,r0"
+    ],
+    "correctIndex": 0,
+    "scene": {
+      "type": "slot-order",
+      "variant": "track",
+      "slots": [
+        {
+          "id": "s0",
+          "label": "count-and-ordinal-race.place.1"
+        },
+        {
+          "id": "s1",
+          "label": "count-and-ordinal-race.place.2"
+        },
+        {
+          "id": "s2",
+          "label": "count-and-ordinal-race.place.3"
+        },
+        {
+          "id": "s3",
+          "label": "count-and-ordinal-race.place.4"
+        }
+      ],
+      "cards": [
+        {
+          "id": "r0",
+          "glyph": "🐵"
+        },
+        {
+          "id": "r1",
+          "glyph": "🦊"
+        },
+        {
+          "id": "r2",
+          "glyph": "🐼"
+        },
+        {
+          "id": "r3",
+          "glyph": "🐯"
+        }
+      ],
+      "solution": [
+        "r0",
+        "r1",
+        "r2",
+        "r3"
+      ],
+      "hints": {
+        "wrong": "count-and-ordinal-race.front",
+        "swapped": "count-and-ordinal-race.swap",
+        "reversed": "count-and-ordinal-race.front"
+      },
+      "misses": {
+        "r3,r2,r1,r0": "count-and-ordinal-race.front",
+        "r1,r0,r2,r3": "count-and-ordinal-race.swap",
+        "r0,r1,r3,r2": "count-and-ordinal-race.swap",
+        "r1,r2,r3,r0": "count-and-ordinal-race.front"
+      },
+      "layoutSeed": 514489,
+      "background": "track"
+    },
+    "feedback": {
+      "r3,r2,r1,r0": "count-and-ordinal-race.front",
+      "r1,r0,r2,r3": "count-and-ordinal-race.swap",
+      "r0,r1,r3,r2": "count-and-ordinal-race.swap",
+      "r1,r2,r3,r0": "count-and-ordinal-race.front"
+    }
+  },
+  {
+    "key": "b6",
+    "tier": 1,
+    "ids": [
+      "r0,r1,r2,r3,r4",
+      "r4,r3,r2,r1,r0",
+      "r1,r0,r2,r3,r4",
+      "r0,r1,r2,r4,r3",
+      "r1,r2,r3,r4,r0"
+    ],
+    "correctIndex": 0,
+    "scene": {
+      "type": "slot-order",
+      "variant": "track",
+      "slots": [
+        {
+          "id": "s0",
+          "label": "count-and-ordinal-race.place.1"
+        },
+        {
+          "id": "s1",
+          "label": "count-and-ordinal-race.place.2"
+        },
+        {
+          "id": "s2",
+          "label": "count-and-ordinal-race.place.3"
+        },
+        {
+          "id": "s3",
+          "label": "count-and-ordinal-race.place.4"
+        },
+        {
+          "id": "s4",
+          "label": "count-and-ordinal-race.place.5"
+        }
+      ],
+      "cards": [
+        {
+          "id": "r0",
+          "glyph": "🐱"
+        },
+        {
+          "id": "r1",
+          "glyph": "🐶"
+        },
+        {
+          "id": "r2",
+          "glyph": "🐰"
+        },
+        {
+          "id": "r3",
+          "glyph": "🐻"
+        },
+        {
+          "id": "r4",
+          "glyph": "🐸"
+        }
+      ],
+      "solution": [
+        "r0",
+        "r1",
+        "r2",
+        "r3",
+        "r4"
+      ],
+      "hints": {
+        "wrong": "count-and-ordinal-race.front",
+        "swapped": "count-and-ordinal-race.swap",
+        "reversed": "count-and-ordinal-race.front"
+      },
+      "misses": {
+        "r4,r3,r2,r1,r0": "count-and-ordinal-race.front",
+        "r1,r0,r2,r3,r4": "count-and-ordinal-race.swap",
+        "r0,r1,r2,r4,r3": "count-and-ordinal-race.swap",
+        "r1,r2,r3,r4,r0": "count-and-ordinal-race.front"
+      },
+      "layoutSeed": 514514,
+      "background": "track"
+    },
+    "feedback": {
+      "r4,r3,r2,r1,r0": "count-and-ordinal-race.front",
+      "r1,r0,r2,r3,r4": "count-and-ordinal-race.swap",
+      "r0,r1,r2,r4,r3": "count-and-ordinal-race.swap",
+      "r1,r2,r3,r4,r0": "count-and-ordinal-race.front"
+    }
+  },
+  {
+    "key": "b7",
+    "tier": 1,
+    "ids": [
+      "r0,r1,r2,r3,r4",
+      "r4,r3,r2,r1,r0",
+      "r1,r0,r2,r3,r4",
+      "r0,r1,r2,r4,r3",
+      "r1,r2,r3,r4,r0"
+    ],
+    "correctIndex": 0,
+    "scene": {
+      "type": "slot-order",
+      "variant": "track",
+      "slots": [
+        {
+          "id": "s0",
+          "label": "count-and-ordinal-race.place.1"
+        },
+        {
+          "id": "s1",
+          "label": "count-and-ordinal-race.place.2"
+        },
+        {
+          "id": "s2",
+          "label": "count-and-ordinal-race.place.3"
+        },
+        {
+          "id": "s3",
+          "label": "count-and-ordinal-race.place.4"
+        },
+        {
+          "id": "s4",
+          "label": "count-and-ordinal-race.place.5"
+        }
+      ],
+      "cards": [
+        {
+          "id": "r0",
+          "glyph": "🐻"
+        },
+        {
+          "id": "r1",
+          "glyph": "🐸"
+        },
+        {
+          "id": "r2",
+          "glyph": "🐢"
+        },
+        {
+          "id": "r3",
+          "glyph": "🐵"
+        },
+        {
+          "id": "r4",
+          "glyph": "🦊"
+        }
+      ],
+      "solution": [
+        "r0",
+        "r1",
+        "r2",
+        "r3",
+        "r4"
+      ],
+      "hints": {
+        "wrong": "count-and-ordinal-race.front",
+        "swapped": "count-and-ordinal-race.swap",
+        "reversed": "count-and-ordinal-race.front"
+      },
+      "misses": {
+        "r4,r3,r2,r1,r0": "count-and-ordinal-race.front",
+        "r1,r0,r2,r3,r4": "count-and-ordinal-race.swap",
+        "r0,r1,r2,r4,r3": "count-and-ordinal-race.swap",
+        "r1,r2,r3,r4,r0": "count-and-ordinal-race.front"
+      },
+      "layoutSeed": 514517,
+      "background": "track"
+    },
+    "feedback": {
+      "r4,r3,r2,r1,r0": "count-and-ordinal-race.front",
+      "r1,r0,r2,r3,r4": "count-and-ordinal-race.swap",
+      "r0,r1,r2,r4,r3": "count-and-ordinal-race.swap",
+      "r1,r2,r3,r4,r0": "count-and-ordinal-race.front"
+    }
+  },
+  {
+    "key": "b8",
+    "tier": 1,
+    "ids": [
+      "r0,r1,r2,r3,r4",
+      "r4,r3,r2,r1,r0",
+      "r1,r0,r2,r3,r4",
+      "r0,r1,r2,r4,r3",
+      "r1,r2,r3,r4,r0"
+    ],
+    "correctIndex": 0,
+    "scene": {
+      "type": "slot-order",
+      "variant": "track",
+      "slots": [
+        {
+          "id": "s0",
+          "label": "count-and-ordinal-race.place.1"
+        },
+        {
+          "id": "s1",
+          "label": "count-and-ordinal-race.place.2"
+        },
+        {
+          "id": "s2",
+          "label": "count-and-ordinal-race.place.3"
+        },
+        {
+          "id": "s3",
+          "label": "count-and-ordinal-race.place.4"
+        },
+        {
+          "id": "s4",
+          "label": "count-and-ordinal-race.place.5"
+        }
+      ],
+      "cards": [
+        {
+          "id": "r0",
+          "glyph": "🐵"
+        },
+        {
+          "id": "r1",
+          "glyph": "🦊"
+        },
+        {
+          "id": "r2",
+          "glyph": "🐼"
+        },
+        {
+          "id": "r3",
+          "glyph": "🐯"
+        },
+        {
+          "id": "r4",
+          "glyph": "🐱"
+        }
+      ],
+      "solution": [
+        "r0",
+        "r1",
+        "r2",
+        "r3",
+        "r4"
+      ],
+      "hints": {
+        "wrong": "count-and-ordinal-race.front",
+        "swapped": "count-and-ordinal-race.swap",
+        "reversed": "count-and-ordinal-race.front"
+      },
+      "misses": {
+        "r4,r3,r2,r1,r0": "count-and-ordinal-race.front",
+        "r1,r0,r2,r3,r4": "count-and-ordinal-race.swap",
+        "r0,r1,r2,r4,r3": "count-and-ordinal-race.swap",
+        "r1,r2,r3,r4,r0": "count-and-ordinal-race.front"
+      },
+      "layoutSeed": 514520,
+      "background": "track"
+    },
+    "feedback": {
+      "r4,r3,r2,r1,r0": "count-and-ordinal-race.front",
+      "r1,r0,r2,r3,r4": "count-and-ordinal-race.swap",
+      "r0,r1,r2,r4,r3": "count-and-ordinal-race.swap",
+      "r1,r2,r3,r4,r0": "count-and-ordinal-race.front"
+    }
+  },
+  {
+    "key": "b9",
+    "tier": 2,
+    "ids": [
+      "r0,r1,r2,r3,r4,r5",
+      "r5,r4,r3,r2,r1,r0",
+      "r1,r0,r2,r3,r4,r5",
+      "r0,r1,r2,r3,r5,r4",
+      "r1,r2,r3,r4,r5,r0"
+    ],
+    "correctIndex": 0,
+    "scene": {
+      "type": "slot-order",
+      "variant": "track",
+      "slots": [
+        {
+          "id": "s0",
+          "label": "count-and-ordinal-race.place.1"
+        },
+        {
+          "id": "s1",
+          "label": "count-and-ordinal-race.place.2"
+        },
+        {
+          "id": "s2",
+          "label": "count-and-ordinal-race.place.3"
+        },
+        {
+          "id": "s3",
+          "label": "count-and-ordinal-race.place.4"
+        },
+        {
+          "id": "s4",
+          "label": "count-and-ordinal-race.place.5"
+        },
+        {
+          "id": "s5",
+          "label": "count-and-ordinal-race.place.6"
+        }
+      ],
+      "cards": [
+        {
+          "id": "r0",
+          "glyph": "🐱"
+        },
+        {
+          "id": "r1",
+          "glyph": "🐶"
+        },
+        {
+          "id": "r2",
+          "glyph": "🐰"
+        },
+        {
+          "id": "r3",
+          "glyph": "🐻"
+        },
+        {
+          "id": "r4",
+          "glyph": "🐸"
+        },
+        {
+          "id": "r5",
+          "glyph": "🐢"
+        }
+      ],
+      "solution": [
+        "r0",
+        "r1",
+        "r2",
+        "r3",
+        "r4",
+        "r5"
+      ],
+      "hints": {
+        "wrong": "count-and-ordinal-race.front",
+        "swapped": "count-and-ordinal-race.swap",
+        "reversed": "count-and-ordinal-race.front"
+      },
+      "misses": {
+        "r5,r4,r3,r2,r1,r0": "count-and-ordinal-race.front",
+        "r1,r0,r2,r3,r4,r5": "count-and-ordinal-race.swap",
+        "r0,r1,r2,r3,r5,r4": "count-and-ordinal-race.swap",
+        "r1,r2,r3,r4,r5,r0": "count-and-ordinal-race.front"
+      },
+      "layoutSeed": 515506,
+      "background": "track"
+    },
+    "feedback": {
+      "r5,r4,r3,r2,r1,r0": "count-and-ordinal-race.front",
+      "r1,r0,r2,r3,r4,r5": "count-and-ordinal-race.swap",
+      "r0,r1,r2,r3,r5,r4": "count-and-ordinal-race.swap",
+      "r1,r2,r3,r4,r5,r0": "count-and-ordinal-race.front"
+    }
+  },
+  {
+    "key": "b10",
+    "tier": 2,
+    "ids": [
+      "r0,r1,r2,r3,r4,r5",
+      "r5,r4,r3,r2,r1,r0",
+      "r1,r0,r2,r3,r4,r5",
+      "r0,r1,r2,r3,r5,r4",
+      "r1,r2,r3,r4,r5,r0"
+    ],
+    "correctIndex": 0,
+    "scene": {
+      "type": "slot-order",
+      "variant": "track",
+      "slots": [
+        {
+          "id": "s0",
+          "label": "count-and-ordinal-race.place.1"
+        },
+        {
+          "id": "s1",
+          "label": "count-and-ordinal-race.place.2"
+        },
+        {
+          "id": "s2",
+          "label": "count-and-ordinal-race.place.3"
+        },
+        {
+          "id": "s3",
+          "label": "count-and-ordinal-race.place.4"
+        },
+        {
+          "id": "s4",
+          "label": "count-and-ordinal-race.place.5"
+        },
+        {
+          "id": "s5",
+          "label": "count-and-ordinal-race.place.6"
+        }
+      ],
+      "cards": [
+        {
+          "id": "r0",
+          "glyph": "🐻"
+        },
+        {
+          "id": "r1",
+          "glyph": "🐸"
+        },
+        {
+          "id": "r2",
+          "glyph": "🐢"
+        },
+        {
+          "id": "r3",
+          "glyph": "🐵"
+        },
+        {
+          "id": "r4",
+          "glyph": "🦊"
+        },
+        {
+          "id": "r5",
+          "glyph": "🐼"
+        }
+      ],
+      "solution": [
+        "r0",
+        "r1",
+        "r2",
+        "r3",
+        "r4",
+        "r5"
+      ],
+      "hints": {
+        "wrong": "count-and-ordinal-race.front",
+        "swapped": "count-and-ordinal-race.swap",
+        "reversed": "count-and-ordinal-race.front"
+      },
+      "misses": {
+        "r5,r4,r3,r2,r1,r0": "count-and-ordinal-race.front",
+        "r1,r0,r2,r3,r4,r5": "count-and-ordinal-race.swap",
+        "r0,r1,r2,r3,r5,r4": "count-and-ordinal-race.swap",
+        "r1,r2,r3,r4,r5,r0": "count-and-ordinal-race.front"
+      },
+      "layoutSeed": 515509,
+      "background": "track"
+    },
+    "feedback": {
+      "r5,r4,r3,r2,r1,r0": "count-and-ordinal-race.front",
+      "r1,r0,r2,r3,r4,r5": "count-and-ordinal-race.swap",
+      "r0,r1,r2,r3,r5,r4": "count-and-ordinal-race.swap",
+      "r1,r2,r3,r4,r5,r0": "count-and-ordinal-race.front"
+    }
+  },
+  {
+    "key": "b11",
+    "tier": 2,
+    "ids": [
+      "r0,r1,r2,r3,r4,r5",
+      "r5,r4,r3,r2,r1,r0",
+      "r1,r0,r2,r3,r4,r5",
+      "r0,r1,r2,r3,r5,r4",
+      "r1,r2,r3,r4,r5,r0"
+    ],
+    "correctIndex": 0,
+    "scene": {
+      "type": "slot-order",
+      "variant": "track",
+      "slots": [
+        {
+          "id": "s0",
+          "label": "count-and-ordinal-race.place.1"
+        },
+        {
+          "id": "s1",
+          "label": "count-and-ordinal-race.place.2"
+        },
+        {
+          "id": "s2",
+          "label": "count-and-ordinal-race.place.3"
+        },
+        {
+          "id": "s3",
+          "label": "count-and-ordinal-race.place.4"
+        },
+        {
+          "id": "s4",
+          "label": "count-and-ordinal-race.place.5"
+        },
+        {
+          "id": "s5",
+          "label": "count-and-ordinal-race.place.6"
+        }
+      ],
+      "cards": [
+        {
+          "id": "r0",
+          "glyph": "🐵"
+        },
+        {
+          "id": "r1",
+          "glyph": "🦊"
+        },
+        {
+          "id": "r2",
+          "glyph": "🐼"
+        },
+        {
+          "id": "r3",
+          "glyph": "🐯"
+        },
+        {
+          "id": "r4",
+          "glyph": "🐱"
+        },
+        {
+          "id": "r5",
+          "glyph": "🐶"
+        }
+      ],
+      "solution": [
+        "r0",
+        "r1",
+        "r2",
+        "r3",
+        "r4",
+        "r5"
+      ],
+      "hints": {
+        "wrong": "count-and-ordinal-race.front",
+        "swapped": "count-and-ordinal-race.swap",
+        "reversed": "count-and-ordinal-race.front"
+      },
+      "misses": {
+        "r5,r4,r3,r2,r1,r0": "count-and-ordinal-race.front",
+        "r1,r0,r2,r3,r4,r5": "count-and-ordinal-race.swap",
+        "r0,r1,r2,r3,r5,r4": "count-and-ordinal-race.swap",
+        "r1,r2,r3,r4,r5,r0": "count-and-ordinal-race.front"
+      },
+      "layoutSeed": 515512,
+      "background": "track"
+    },
+    "feedback": {
+      "r5,r4,r3,r2,r1,r0": "count-and-ordinal-race.front",
+      "r1,r0,r2,r3,r4,r5": "count-and-ordinal-race.swap",
+      "r0,r1,r2,r3,r5,r4": "count-and-ordinal-race.swap",
+      "r1,r2,r3,r4,r5,r0": "count-and-ordinal-race.front"
+    }
+  },
+  {
+    "key": "b12",
+    "tier": 2,
+    "ids": [
+      "r0,r1,r2,r3,r4,r5,r6",
+      "r6,r5,r4,r3,r2,r1,r0",
+      "r1,r0,r2,r3,r4,r5,r6",
+      "r0,r1,r2,r3,r4,r6,r5",
+      "r1,r2,r3,r4,r5,r6,r0"
+    ],
+    "correctIndex": 0,
+    "scene": {
+      "type": "slot-order",
+      "variant": "track",
+      "slots": [
+        {
+          "id": "s0",
+          "label": "count-and-ordinal-race.place.1"
+        },
+        {
+          "id": "s1",
+          "label": "count-and-ordinal-race.place.2"
+        },
+        {
+          "id": "s2",
+          "label": "count-and-ordinal-race.place.3"
+        },
+        {
+          "id": "s3",
+          "label": "count-and-ordinal-race.place.4"
+        },
+        {
+          "id": "s4",
+          "label": "count-and-ordinal-race.place.5"
+        },
+        {
+          "id": "s5",
+          "label": "count-and-ordinal-race.place.6"
+        },
+        {
+          "id": "s6",
+          "label": "count-and-ordinal-race.place.7"
+        }
+      ],
+      "cards": [
+        {
+          "id": "r0",
+          "glyph": "🐱"
+        },
+        {
+          "id": "r1",
+          "glyph": "🐶"
+        },
+        {
+          "id": "r2",
+          "glyph": "🐰"
+        },
+        {
+          "id": "r3",
+          "glyph": "🐻"
+        },
+        {
+          "id": "r4",
+          "glyph": "🐸"
+        },
+        {
+          "id": "r5",
+          "glyph": "🐢"
+        },
+        {
+          "id": "r6",
+          "glyph": "🐵"
+        }
+      ],
+      "solution": [
+        "r0",
+        "r1",
+        "r2",
+        "r3",
+        "r4",
+        "r5",
+        "r6"
+      ],
+      "hints": {
+        "wrong": "count-and-ordinal-race.front",
+        "swapped": "count-and-ordinal-race.swap",
+        "reversed": "count-and-ordinal-race.front"
+      },
+      "misses": {
+        "r6,r5,r4,r3,r2,r1,r0": "count-and-ordinal-race.front",
+        "r1,r0,r2,r3,r4,r5,r6": "count-and-ordinal-race.swap",
+        "r0,r1,r2,r3,r4,r6,r5": "count-and-ordinal-race.swap",
+        "r1,r2,r3,r4,r5,r6,r0": "count-and-ordinal-race.front"
+      },
+      "layoutSeed": 515537,
+      "background": "track"
+    },
+    "feedback": {
+      "r6,r5,r4,r3,r2,r1,r0": "count-and-ordinal-race.front",
+      "r1,r0,r2,r3,r4,r5,r6": "count-and-ordinal-race.swap",
+      "r0,r1,r2,r3,r4,r6,r5": "count-and-ordinal-race.swap",
+      "r1,r2,r3,r4,r5,r6,r0": "count-and-ordinal-race.front"
+    }
+  },
+  {
+    "key": "b13",
+    "tier": 2,
+    "ids": [
+      "r0,r1,r2,r3,r4,r5,r6",
+      "r6,r5,r4,r3,r2,r1,r0",
+      "r1,r0,r2,r3,r4,r5,r6",
+      "r0,r1,r2,r3,r4,r6,r5",
+      "r1,r2,r3,r4,r5,r6,r0"
+    ],
+    "correctIndex": 0,
+    "scene": {
+      "type": "slot-order",
+      "variant": "track",
+      "slots": [
+        {
+          "id": "s0",
+          "label": "count-and-ordinal-race.place.1"
+        },
+        {
+          "id": "s1",
+          "label": "count-and-ordinal-race.place.2"
+        },
+        {
+          "id": "s2",
+          "label": "count-and-ordinal-race.place.3"
+        },
+        {
+          "id": "s3",
+          "label": "count-and-ordinal-race.place.4"
+        },
+        {
+          "id": "s4",
+          "label": "count-and-ordinal-race.place.5"
+        },
+        {
+          "id": "s5",
+          "label": "count-and-ordinal-race.place.6"
+        },
+        {
+          "id": "s6",
+          "label": "count-and-ordinal-race.place.7"
+        }
+      ],
+      "cards": [
+        {
+          "id": "r0",
+          "glyph": "🐻"
+        },
+        {
+          "id": "r1",
+          "glyph": "🐸"
+        },
+        {
+          "id": "r2",
+          "glyph": "🐢"
+        },
+        {
+          "id": "r3",
+          "glyph": "🐵"
+        },
+        {
+          "id": "r4",
+          "glyph": "🦊"
+        },
+        {
+          "id": "r5",
+          "glyph": "🐼"
+        },
+        {
+          "id": "r6",
+          "glyph": "🐯"
+        }
+      ],
+      "solution": [
+        "r0",
+        "r1",
+        "r2",
+        "r3",
+        "r4",
+        "r5",
+        "r6"
+      ],
+      "hints": {
+        "wrong": "count-and-ordinal-race.front",
+        "swapped": "count-and-ordinal-race.swap",
+        "reversed": "count-and-ordinal-race.front"
+      },
+      "misses": {
+        "r6,r5,r4,r3,r2,r1,r0": "count-and-ordinal-race.front",
+        "r1,r0,r2,r3,r4,r5,r6": "count-and-ordinal-race.swap",
+        "r0,r1,r2,r3,r4,r6,r5": "count-and-ordinal-race.swap",
+        "r1,r2,r3,r4,r5,r6,r0": "count-and-ordinal-race.front"
+      },
+      "layoutSeed": 515540,
+      "background": "track"
+    },
+    "feedback": {
+      "r6,r5,r4,r3,r2,r1,r0": "count-and-ordinal-race.front",
+      "r1,r0,r2,r3,r4,r5,r6": "count-and-ordinal-race.swap",
+      "r0,r1,r2,r3,r4,r6,r5": "count-and-ordinal-race.swap",
+      "r1,r2,r3,r4,r5,r6,r0": "count-and-ordinal-race.front"
+    }
+  },
+  {
+    "key": "b14",
+    "tier": 2,
+    "ids": [
+      "r0,r1,r2,r3,r4,r5,r6",
+      "r6,r5,r4,r3,r2,r1,r0",
+      "r1,r0,r2,r3,r4,r5,r6",
+      "r0,r1,r2,r3,r4,r6,r5",
+      "r1,r2,r3,r4,r5,r6,r0"
+    ],
+    "correctIndex": 0,
+    "scene": {
+      "type": "slot-order",
+      "variant": "track",
+      "slots": [
+        {
+          "id": "s0",
+          "label": "count-and-ordinal-race.place.1"
+        },
+        {
+          "id": "s1",
+          "label": "count-and-ordinal-race.place.2"
+        },
+        {
+          "id": "s2",
+          "label": "count-and-ordinal-race.place.3"
+        },
+        {
+          "id": "s3",
+          "label": "count-and-ordinal-race.place.4"
+        },
+        {
+          "id": "s4",
+          "label": "count-and-ordinal-race.place.5"
+        },
+        {
+          "id": "s5",
+          "label": "count-and-ordinal-race.place.6"
+        },
+        {
+          "id": "s6",
+          "label": "count-and-ordinal-race.place.7"
+        }
+      ],
+      "cards": [
+        {
+          "id": "r0",
+          "glyph": "🐵"
+        },
+        {
+          "id": "r1",
+          "glyph": "🦊"
+        },
+        {
+          "id": "r2",
+          "glyph": "🐼"
+        },
+        {
+          "id": "r3",
+          "glyph": "🐯"
+        },
+        {
+          "id": "r4",
+          "glyph": "🐱"
+        },
+        {
+          "id": "r5",
+          "glyph": "🐶"
+        },
+        {
+          "id": "r6",
+          "glyph": "🐰"
+        }
+      ],
+      "solution": [
+        "r0",
+        "r1",
+        "r2",
+        "r3",
+        "r4",
+        "r5",
+        "r6"
+      ],
+      "hints": {
+        "wrong": "count-and-ordinal-race.front",
+        "swapped": "count-and-ordinal-race.swap",
+        "reversed": "count-and-ordinal-race.front"
+      },
+      "misses": {
+        "r6,r5,r4,r3,r2,r1,r0": "count-and-ordinal-race.front",
+        "r1,r0,r2,r3,r4,r5,r6": "count-and-ordinal-race.swap",
+        "r0,r1,r2,r3,r4,r6,r5": "count-and-ordinal-race.swap",
+        "r1,r2,r3,r4,r5,r6,r0": "count-and-ordinal-race.front"
+      },
+      "layoutSeed": 515543,
+      "background": "track"
+    },
+    "feedback": {
+      "r6,r5,r4,r3,r2,r1,r0": "count-and-ordinal-race.front",
+      "r1,r0,r2,r3,r4,r5,r6": "count-and-ordinal-race.swap",
+      "r0,r1,r2,r3,r4,r6,r5": "count-and-ordinal-race.swap",
+      "r1,r2,r3,r4,r5,r6,r0": "count-and-ordinal-race.front"
+    }
+  },
+  {
+    "key": "b15",
+    "tier": 2,
+    "ids": [
+      "r0,r1,r2,r3,r4,r5,r6,r7",
+      "r7,r6,r5,r4,r3,r2,r1,r0",
+      "r1,r0,r2,r3,r4,r5,r6,r7",
+      "r0,r1,r2,r3,r4,r5,r7,r6",
+      "r1,r2,r3,r4,r5,r6,r7,r0"
+    ],
+    "correctIndex": 0,
+    "scene": {
+      "type": "slot-order",
+      "variant": "track",
+      "slots": [
+        {
+          "id": "s0",
+          "label": "count-and-ordinal-race.place.1"
+        },
+        {
+          "id": "s1",
+          "label": "count-and-ordinal-race.place.2"
+        },
+        {
+          "id": "s2",
+          "label": "count-and-ordinal-race.place.3"
+        },
+        {
+          "id": "s3",
+          "label": "count-and-ordinal-race.place.4"
+        },
+        {
+          "id": "s4",
+          "label": "count-and-ordinal-race.place.5"
+        },
+        {
+          "id": "s5",
+          "label": "count-and-ordinal-race.place.6"
+        },
+        {
+          "id": "s6",
+          "label": "count-and-ordinal-race.place.7"
+        },
+        {
+          "id": "s7",
+          "label": "count-and-ordinal-race.place.8"
+        }
+      ],
+      "cards": [
+        {
+          "id": "r0",
+          "glyph": "🐱"
+        },
+        {
+          "id": "r1",
+          "glyph": "🐶"
+        },
+        {
+          "id": "r2",
+          "glyph": "🐰"
+        },
+        {
+          "id": "r3",
+          "glyph": "🐻"
+        },
+        {
+          "id": "r4",
+          "glyph": "🐸"
+        },
+        {
+          "id": "r5",
+          "glyph": "🐢"
+        },
+        {
+          "id": "r6",
+          "glyph": "🐵"
+        },
+        {
+          "id": "r7",
+          "glyph": "🦊"
+        }
+      ],
+      "solution": [
+        "r0",
+        "r1",
+        "r2",
+        "r3",
+        "r4",
+        "r5",
+        "r6",
+        "r7"
+      ],
+      "hints": {
+        "wrong": "count-and-ordinal-race.front",
+        "swapped": "count-and-ordinal-race.swap",
+        "reversed": "count-and-ordinal-race.front"
+      },
+      "misses": {
+        "r7,r6,r5,r4,r3,r2,r1,r0": "count-and-ordinal-race.front",
+        "r1,r0,r2,r3,r4,r5,r6,r7": "count-and-ordinal-race.swap",
+        "r0,r1,r2,r3,r4,r5,r7,r6": "count-and-ordinal-race.swap",
+        "r1,r2,r3,r4,r5,r6,r7,r0": "count-and-ordinal-race.front"
+      },
+      "layoutSeed": 515568,
+      "background": "track"
+    },
+    "feedback": {
+      "r7,r6,r5,r4,r3,r2,r1,r0": "count-and-ordinal-race.front",
+      "r1,r0,r2,r3,r4,r5,r6,r7": "count-and-ordinal-race.swap",
+      "r0,r1,r2,r3,r4,r5,r7,r6": "count-and-ordinal-race.swap",
+      "r1,r2,r3,r4,r5,r6,r7,r0": "count-and-ordinal-race.front"
+    }
+  },
+  {
+    "key": "b16",
+    "tier": 2,
+    "ids": [
+      "r0,r1,r2,r3,r4,r5,r6,r7",
+      "r7,r6,r5,r4,r3,r2,r1,r0",
+      "r1,r0,r2,r3,r4,r5,r6,r7",
+      "r0,r1,r2,r3,r4,r5,r7,r6",
+      "r1,r2,r3,r4,r5,r6,r7,r0"
+    ],
+    "correctIndex": 0,
+    "scene": {
+      "type": "slot-order",
+      "variant": "track",
+      "slots": [
+        {
+          "id": "s0",
+          "label": "count-and-ordinal-race.place.1"
+        },
+        {
+          "id": "s1",
+          "label": "count-and-ordinal-race.place.2"
+        },
+        {
+          "id": "s2",
+          "label": "count-and-ordinal-race.place.3"
+        },
+        {
+          "id": "s3",
+          "label": "count-and-ordinal-race.place.4"
+        },
+        {
+          "id": "s4",
+          "label": "count-and-ordinal-race.place.5"
+        },
+        {
+          "id": "s5",
+          "label": "count-and-ordinal-race.place.6"
+        },
+        {
+          "id": "s6",
+          "label": "count-and-ordinal-race.place.7"
+        },
+        {
+          "id": "s7",
+          "label": "count-and-ordinal-race.place.8"
+        }
+      ],
+      "cards": [
+        {
+          "id": "r0",
+          "glyph": "🐻"
+        },
+        {
+          "id": "r1",
+          "glyph": "🐸"
+        },
+        {
+          "id": "r2",
+          "glyph": "🐢"
+        },
+        {
+          "id": "r3",
+          "glyph": "🐵"
+        },
+        {
+          "id": "r4",
+          "glyph": "🦊"
+        },
+        {
+          "id": "r5",
+          "glyph": "🐼"
+        },
+        {
+          "id": "r6",
+          "glyph": "🐯"
+        },
+        {
+          "id": "r7",
+          "glyph": "🐱"
+        }
+      ],
+      "solution": [
+        "r0",
+        "r1",
+        "r2",
+        "r3",
+        "r4",
+        "r5",
+        "r6",
+        "r7"
+      ],
+      "hints": {
+        "wrong": "count-and-ordinal-race.front",
+        "swapped": "count-and-ordinal-race.swap",
+        "reversed": "count-and-ordinal-race.front"
+      },
+      "misses": {
+        "r7,r6,r5,r4,r3,r2,r1,r0": "count-and-ordinal-race.front",
+        "r1,r0,r2,r3,r4,r5,r6,r7": "count-and-ordinal-race.swap",
+        "r0,r1,r2,r3,r4,r5,r7,r6": "count-and-ordinal-race.swap",
+        "r1,r2,r3,r4,r5,r6,r7,r0": "count-and-ordinal-race.front"
+      },
+      "layoutSeed": 515571,
+      "background": "track"
+    },
+    "feedback": {
+      "r7,r6,r5,r4,r3,r2,r1,r0": "count-and-ordinal-race.front",
+      "r1,r0,r2,r3,r4,r5,r6,r7": "count-and-ordinal-race.swap",
+      "r0,r1,r2,r3,r4,r5,r7,r6": "count-and-ordinal-race.swap",
+      "r1,r2,r3,r4,r5,r6,r7,r0": "count-and-ordinal-race.front"
+    }
+  },
+  {
+    "key": "b17",
+    "tier": 2,
+    "ids": [
+      "r0,r1,r2,r3,r4,r5,r6,r7",
+      "r7,r6,r5,r4,r3,r2,r1,r0",
+      "r1,r0,r2,r3,r4,r5,r6,r7",
+      "r0,r1,r2,r3,r4,r5,r7,r6",
+      "r1,r2,r3,r4,r5,r6,r7,r0"
+    ],
+    "correctIndex": 0,
+    "scene": {
+      "type": "slot-order",
+      "variant": "track",
+      "slots": [
+        {
+          "id": "s0",
+          "label": "count-and-ordinal-race.place.1"
+        },
+        {
+          "id": "s1",
+          "label": "count-and-ordinal-race.place.2"
+        },
+        {
+          "id": "s2",
+          "label": "count-and-ordinal-race.place.3"
+        },
+        {
+          "id": "s3",
+          "label": "count-and-ordinal-race.place.4"
+        },
+        {
+          "id": "s4",
+          "label": "count-and-ordinal-race.place.5"
+        },
+        {
+          "id": "s5",
+          "label": "count-and-ordinal-race.place.6"
+        },
+        {
+          "id": "s6",
+          "label": "count-and-ordinal-race.place.7"
+        },
+        {
+          "id": "s7",
+          "label": "count-and-ordinal-race.place.8"
+        }
+      ],
+      "cards": [
+        {
+          "id": "r0",
+          "glyph": "🐵"
+        },
+        {
+          "id": "r1",
+          "glyph": "🦊"
+        },
+        {
+          "id": "r2",
+          "glyph": "🐼"
+        },
+        {
+          "id": "r3",
+          "glyph": "🐯"
+        },
+        {
+          "id": "r4",
+          "glyph": "🐱"
+        },
+        {
+          "id": "r5",
+          "glyph": "🐶"
+        },
+        {
+          "id": "r6",
+          "glyph": "🐰"
+        },
+        {
+          "id": "r7",
+          "glyph": "🐻"
+        }
+      ],
+      "solution": [
+        "r0",
+        "r1",
+        "r2",
+        "r3",
+        "r4",
+        "r5",
+        "r6",
+        "r7"
+      ],
+      "hints": {
+        "wrong": "count-and-ordinal-race.front",
+        "swapped": "count-and-ordinal-race.swap",
+        "reversed": "count-and-ordinal-race.front"
+      },
+      "misses": {
+        "r7,r6,r5,r4,r3,r2,r1,r0": "count-and-ordinal-race.front",
+        "r1,r0,r2,r3,r4,r5,r6,r7": "count-and-ordinal-race.swap",
+        "r0,r1,r2,r3,r4,r5,r7,r6": "count-and-ordinal-race.swap",
+        "r1,r2,r3,r4,r5,r6,r7,r0": "count-and-ordinal-race.front"
+      },
+      "layoutSeed": 515574,
+      "background": "track"
+    },
+    "feedback": {
+      "r7,r6,r5,r4,r3,r2,r1,r0": "count-and-ordinal-race.front",
+      "r1,r0,r2,r3,r4,r5,r6,r7": "count-and-ordinal-race.swap",
+      "r0,r1,r2,r3,r4,r5,r7,r6": "count-and-ordinal-race.swap",
+      "r1,r2,r3,r4,r5,r6,r7,r0": "count-and-ordinal-race.front"
+    }
+  },
+  {
+    "key": "b18",
+    "tier": 2,
+    "ids": [
+      "r0,r1,r2,r3,r4,r5,r6,r7",
+      "r7,r6,r5,r4,r3,r2,r1,r0",
+      "r1,r0,r2,r3,r4,r5,r6,r7",
+      "r0,r1,r2,r3,r4,r5,r7,r6",
+      "r1,r2,r3,r4,r5,r6,r7,r0"
+    ],
+    "correctIndex": 0,
+    "scene": {
+      "type": "slot-order",
+      "variant": "track",
+      "slots": [
+        {
+          "id": "s0",
+          "label": "count-and-ordinal-race.word.1"
+        },
+        {
+          "id": "s1",
+          "label": "count-and-ordinal-race.word.2"
+        },
+        {
+          "id": "s2",
+          "label": "count-and-ordinal-race.word.3"
+        },
+        {
+          "id": "s3",
+          "label": "count-and-ordinal-race.word.4"
+        },
+        {
+          "id": "s4",
+          "label": "count-and-ordinal-race.word.5"
+        },
+        {
+          "id": "s5",
+          "label": "count-and-ordinal-race.word.6"
+        },
+        {
+          "id": "s6",
+          "label": "count-and-ordinal-race.word.7"
+        },
+        {
+          "id": "s7",
+          "label": "count-and-ordinal-race.word.8"
+        }
+      ],
+      "cards": [
+        {
+          "id": "r0",
+          "glyph": "🐱"
+        },
+        {
+          "id": "r1",
+          "glyph": "🐶"
+        },
+        {
+          "id": "r2",
+          "glyph": "🐰"
+        },
+        {
+          "id": "r3",
+          "glyph": "🐻"
+        },
+        {
+          "id": "r4",
+          "glyph": "🐸"
+        },
+        {
+          "id": "r5",
+          "glyph": "🐢"
+        },
+        {
+          "id": "r6",
+          "glyph": "🐵"
+        },
+        {
+          "id": "r7",
+          "glyph": "🦊"
+        }
+      ],
+      "solution": [
+        "r0",
+        "r1",
+        "r2",
+        "r3",
+        "r4",
+        "r5",
+        "r6",
+        "r7"
+      ],
+      "hints": {
+        "wrong": "count-and-ordinal-race.front",
+        "swapped": "count-and-ordinal-race.swap",
+        "reversed": "count-and-ordinal-race.front"
+      },
+      "misses": {
+        "r7,r6,r5,r4,r3,r2,r1,r0": "count-and-ordinal-race.front",
+        "r1,r0,r2,r3,r4,r5,r6,r7": "count-and-ordinal-race.swap",
+        "r0,r1,r2,r3,r4,r5,r7,r6": "count-and-ordinal-race.swap",
+        "r1,r2,r3,r4,r5,r6,r7,r0": "count-and-ordinal-race.front"
+      },
+      "layoutSeed": 516529,
+      "background": "track"
+    },
+    "feedback": {
+      "r7,r6,r5,r4,r3,r2,r1,r0": "count-and-ordinal-race.front",
+      "r1,r0,r2,r3,r4,r5,r6,r7": "count-and-ordinal-race.swap",
+      "r0,r1,r2,r3,r4,r5,r7,r6": "count-and-ordinal-race.swap",
+      "r1,r2,r3,r4,r5,r6,r7,r0": "count-and-ordinal-race.front"
+    }
+  },
+  {
+    "key": "b19",
+    "tier": 2,
+    "ids": [
+      "r0,r1,r2,r3,r4,r5,r6,r7",
+      "r7,r6,r5,r4,r3,r2,r1,r0",
+      "r1,r0,r2,r3,r4,r5,r6,r7",
+      "r0,r1,r2,r3,r4,r5,r7,r6",
+      "r1,r2,r3,r4,r5,r6,r7,r0"
+    ],
+    "correctIndex": 0,
+    "scene": {
+      "type": "slot-order",
+      "variant": "track",
+      "slots": [
+        {
+          "id": "s0",
+          "label": "count-and-ordinal-race.word.1"
+        },
+        {
+          "id": "s1",
+          "label": "count-and-ordinal-race.word.2"
+        },
+        {
+          "id": "s2",
+          "label": "count-and-ordinal-race.word.3"
+        },
+        {
+          "id": "s3",
+          "label": "count-and-ordinal-race.word.4"
+        },
+        {
+          "id": "s4",
+          "label": "count-and-ordinal-race.word.5"
+        },
+        {
+          "id": "s5",
+          "label": "count-and-ordinal-race.word.6"
+        },
+        {
+          "id": "s6",
+          "label": "count-and-ordinal-race.word.7"
+        },
+        {
+          "id": "s7",
+          "label": "count-and-ordinal-race.word.8"
+        }
+      ],
+      "cards": [
+        {
+          "id": "r0",
+          "glyph": "🐻"
+        },
+        {
+          "id": "r1",
+          "glyph": "🐸"
+        },
+        {
+          "id": "r2",
+          "glyph": "🐢"
+        },
+        {
+          "id": "r3",
+          "glyph": "🐵"
+        },
+        {
+          "id": "r4",
+          "glyph": "🦊"
+        },
+        {
+          "id": "r5",
+          "glyph": "🐼"
+        },
+        {
+          "id": "r6",
+          "glyph": "🐯"
+        },
+        {
+          "id": "r7",
+          "glyph": "🐱"
+        }
+      ],
+      "solution": [
+        "r0",
+        "r1",
+        "r2",
+        "r3",
+        "r4",
+        "r5",
+        "r6",
+        "r7"
+      ],
+      "hints": {
+        "wrong": "count-and-ordinal-race.front",
+        "swapped": "count-and-ordinal-race.swap",
+        "reversed": "count-and-ordinal-race.front"
+      },
+      "misses": {
+        "r7,r6,r5,r4,r3,r2,r1,r0": "count-and-ordinal-race.front",
+        "r1,r0,r2,r3,r4,r5,r6,r7": "count-and-ordinal-race.swap",
+        "r0,r1,r2,r3,r4,r5,r7,r6": "count-and-ordinal-race.swap",
+        "r1,r2,r3,r4,r5,r6,r7,r0": "count-and-ordinal-race.front"
+      },
+      "layoutSeed": 516532,
+      "background": "track"
+    },
+    "feedback": {
+      "r7,r6,r5,r4,r3,r2,r1,r0": "count-and-ordinal-race.front",
+      "r1,r0,r2,r3,r4,r5,r6,r7": "count-and-ordinal-race.swap",
+      "r0,r1,r2,r3,r4,r5,r7,r6": "count-and-ordinal-race.swap",
+      "r1,r2,r3,r4,r5,r6,r7,r0": "count-and-ordinal-race.front"
+    }
+  },
+  {
+    "key": "b20",
+    "tier": 2,
+    "ids": [
+      "r0,r1,r2,r3,r4,r5,r6,r7",
+      "r7,r6,r5,r4,r3,r2,r1,r0",
+      "r1,r0,r2,r3,r4,r5,r6,r7",
+      "r0,r1,r2,r3,r4,r5,r7,r6",
+      "r1,r2,r3,r4,r5,r6,r7,r0"
+    ],
+    "correctIndex": 0,
+    "scene": {
+      "type": "slot-order",
+      "variant": "track",
+      "slots": [
+        {
+          "id": "s0",
+          "label": "count-and-ordinal-race.word.1"
+        },
+        {
+          "id": "s1",
+          "label": "count-and-ordinal-race.word.2"
+        },
+        {
+          "id": "s2",
+          "label": "count-and-ordinal-race.word.3"
+        },
+        {
+          "id": "s3",
+          "label": "count-and-ordinal-race.word.4"
+        },
+        {
+          "id": "s4",
+          "label": "count-and-ordinal-race.word.5"
+        },
+        {
+          "id": "s5",
+          "label": "count-and-ordinal-race.word.6"
+        },
+        {
+          "id": "s6",
+          "label": "count-and-ordinal-race.word.7"
+        },
+        {
+          "id": "s7",
+          "label": "count-and-ordinal-race.word.8"
+        }
+      ],
+      "cards": [
+        {
+          "id": "r0",
+          "glyph": "🐵"
+        },
+        {
+          "id": "r1",
+          "glyph": "🦊"
+        },
+        {
+          "id": "r2",
+          "glyph": "🐼"
+        },
+        {
+          "id": "r3",
+          "glyph": "🐯"
+        },
+        {
+          "id": "r4",
+          "glyph": "🐱"
+        },
+        {
+          "id": "r5",
+          "glyph": "🐶"
+        },
+        {
+          "id": "r6",
+          "glyph": "🐰"
+        },
+        {
+          "id": "r7",
+          "glyph": "🐻"
+        }
+      ],
+      "solution": [
+        "r0",
+        "r1",
+        "r2",
+        "r3",
+        "r4",
+        "r5",
+        "r6",
+        "r7"
+      ],
+      "hints": {
+        "wrong": "count-and-ordinal-race.front",
+        "swapped": "count-and-ordinal-race.swap",
+        "reversed": "count-and-ordinal-race.front"
+      },
+      "misses": {
+        "r7,r6,r5,r4,r3,r2,r1,r0": "count-and-ordinal-race.front",
+        "r1,r0,r2,r3,r4,r5,r6,r7": "count-and-ordinal-race.swap",
+        "r0,r1,r2,r3,r4,r5,r7,r6": "count-and-ordinal-race.swap",
+        "r1,r2,r3,r4,r5,r6,r7,r0": "count-and-ordinal-race.front"
+      },
+      "layoutSeed": 516535,
+      "background": "track"
+    },
+    "feedback": {
+      "r7,r6,r5,r4,r3,r2,r1,r0": "count-and-ordinal-race.front",
+      "r1,r0,r2,r3,r4,r5,r6,r7": "count-and-ordinal-race.swap",
+      "r0,r1,r2,r3,r4,r5,r7,r6": "count-and-ordinal-race.swap",
+      "r1,r2,r3,r4,r5,r6,r7,r0": "count-and-ordinal-race.front"
+    }
+  },
+  {
+    "key": "b21",
+    "tier": 2,
+    "ids": [
+      "r0,r1,r2,r3,r4,r5,r6,r7,r8",
+      "r8,r7,r6,r5,r4,r3,r2,r1,r0",
+      "r1,r0,r2,r3,r4,r5,r6,r7,r8",
+      "r0,r1,r2,r3,r4,r5,r6,r8,r7",
+      "r1,r2,r3,r4,r5,r6,r7,r8,r0"
+    ],
+    "correctIndex": 0,
+    "scene": {
+      "type": "slot-order",
+      "variant": "track",
+      "slots": [
+        {
+          "id": "s0",
+          "label": "count-and-ordinal-race.word.1"
+        },
+        {
+          "id": "s1",
+          "label": "count-and-ordinal-race.word.2"
+        },
+        {
+          "id": "s2",
+          "label": "count-and-ordinal-race.word.3"
+        },
+        {
+          "id": "s3",
+          "label": "count-and-ordinal-race.word.4"
+        },
+        {
+          "id": "s4",
+          "label": "count-and-ordinal-race.word.5"
+        },
+        {
+          "id": "s5",
+          "label": "count-and-ordinal-race.word.6"
+        },
+        {
+          "id": "s6",
+          "label": "count-and-ordinal-race.word.7"
+        },
+        {
+          "id": "s7",
+          "label": "count-and-ordinal-race.word.8"
+        },
+        {
+          "id": "s8",
+          "label": "count-and-ordinal-race.word.9"
+        }
+      ],
+      "cards": [
+        {
+          "id": "r0",
+          "glyph": "🐱"
+        },
+        {
+          "id": "r1",
+          "glyph": "🐶"
+        },
+        {
+          "id": "r2",
+          "glyph": "🐰"
+        },
+        {
+          "id": "r3",
+          "glyph": "🐻"
+        },
+        {
+          "id": "r4",
+          "glyph": "🐸"
+        },
+        {
+          "id": "r5",
+          "glyph": "🐢"
+        },
+        {
+          "id": "r6",
+          "glyph": "🐵"
+        },
+        {
+          "id": "r7",
+          "glyph": "🦊"
+        },
+        {
+          "id": "r8",
+          "glyph": "🐼"
+        }
+      ],
+      "solution": [
+        "r0",
+        "r1",
+        "r2",
+        "r3",
+        "r4",
+        "r5",
+        "r6",
+        "r7",
+        "r8"
+      ],
+      "hints": {
+        "wrong": "count-and-ordinal-race.front",
+        "swapped": "count-and-ordinal-race.swap",
+        "reversed": "count-and-ordinal-race.front"
+      },
+      "misses": {
+        "r8,r7,r6,r5,r4,r3,r2,r1,r0": "count-and-ordinal-race.front",
+        "r1,r0,r2,r3,r4,r5,r6,r7,r8": "count-and-ordinal-race.swap",
+        "r0,r1,r2,r3,r4,r5,r6,r8,r7": "count-and-ordinal-race.swap",
+        "r1,r2,r3,r4,r5,r6,r7,r8,r0": "count-and-ordinal-race.front"
+      },
+      "layoutSeed": 516560,
+      "background": "track"
+    },
+    "feedback": {
+      "r8,r7,r6,r5,r4,r3,r2,r1,r0": "count-and-ordinal-race.front",
+      "r1,r0,r2,r3,r4,r5,r6,r7,r8": "count-and-ordinal-race.swap",
+      "r0,r1,r2,r3,r4,r5,r6,r8,r7": "count-and-ordinal-race.swap",
+      "r1,r2,r3,r4,r5,r6,r7,r8,r0": "count-and-ordinal-race.front"
+    }
+  },
+  {
+    "key": "b22",
+    "tier": 2,
+    "ids": [
+      "r0,r1,r2,r3,r4,r5,r6,r7,r8",
+      "r8,r7,r6,r5,r4,r3,r2,r1,r0",
+      "r1,r0,r2,r3,r4,r5,r6,r7,r8",
+      "r0,r1,r2,r3,r4,r5,r6,r8,r7",
+      "r1,r2,r3,r4,r5,r6,r7,r8,r0"
+    ],
+    "correctIndex": 0,
+    "scene": {
+      "type": "slot-order",
+      "variant": "track",
+      "slots": [
+        {
+          "id": "s0",
+          "label": "count-and-ordinal-race.word.1"
+        },
+        {
+          "id": "s1",
+          "label": "count-and-ordinal-race.word.2"
+        },
+        {
+          "id": "s2",
+          "label": "count-and-ordinal-race.word.3"
+        },
+        {
+          "id": "s3",
+          "label": "count-and-ordinal-race.word.4"
+        },
+        {
+          "id": "s4",
+          "label": "count-and-ordinal-race.word.5"
+        },
+        {
+          "id": "s5",
+          "label": "count-and-ordinal-race.word.6"
+        },
+        {
+          "id": "s6",
+          "label": "count-and-ordinal-race.word.7"
+        },
+        {
+          "id": "s7",
+          "label": "count-and-ordinal-race.word.8"
+        },
+        {
+          "id": "s8",
+          "label": "count-and-ordinal-race.word.9"
+        }
+      ],
+      "cards": [
+        {
+          "id": "r0",
+          "glyph": "🐻"
+        },
+        {
+          "id": "r1",
+          "glyph": "🐸"
+        },
+        {
+          "id": "r2",
+          "glyph": "🐢"
+        },
+        {
+          "id": "r3",
+          "glyph": "🐵"
+        },
+        {
+          "id": "r4",
+          "glyph": "🦊"
+        },
+        {
+          "id": "r5",
+          "glyph": "🐼"
+        },
+        {
+          "id": "r6",
+          "glyph": "🐯"
+        },
+        {
+          "id": "r7",
+          "glyph": "🐱"
+        },
+        {
+          "id": "r8",
+          "glyph": "🐶"
+        }
+      ],
+      "solution": [
+        "r0",
+        "r1",
+        "r2",
+        "r3",
+        "r4",
+        "r5",
+        "r6",
+        "r7",
+        "r8"
+      ],
+      "hints": {
+        "wrong": "count-and-ordinal-race.front",
+        "swapped": "count-and-ordinal-race.swap",
+        "reversed": "count-and-ordinal-race.front"
+      },
+      "misses": {
+        "r8,r7,r6,r5,r4,r3,r2,r1,r0": "count-and-ordinal-race.front",
+        "r1,r0,r2,r3,r4,r5,r6,r7,r8": "count-and-ordinal-race.swap",
+        "r0,r1,r2,r3,r4,r5,r6,r8,r7": "count-and-ordinal-race.swap",
+        "r1,r2,r3,r4,r5,r6,r7,r8,r0": "count-and-ordinal-race.front"
+      },
+      "layoutSeed": 516563,
+      "background": "track"
+    },
+    "feedback": {
+      "r8,r7,r6,r5,r4,r3,r2,r1,r0": "count-and-ordinal-race.front",
+      "r1,r0,r2,r3,r4,r5,r6,r7,r8": "count-and-ordinal-race.swap",
+      "r0,r1,r2,r3,r4,r5,r6,r8,r7": "count-and-ordinal-race.swap",
+      "r1,r2,r3,r4,r5,r6,r7,r8,r0": "count-and-ordinal-race.front"
+    }
+  },
+  {
+    "key": "b23",
+    "tier": 2,
+    "ids": [
+      "r0,r1,r2,r3,r4,r5,r6,r7,r8",
+      "r8,r7,r6,r5,r4,r3,r2,r1,r0",
+      "r1,r0,r2,r3,r4,r5,r6,r7,r8",
+      "r0,r1,r2,r3,r4,r5,r6,r8,r7",
+      "r1,r2,r3,r4,r5,r6,r7,r8,r0"
+    ],
+    "correctIndex": 0,
+    "scene": {
+      "type": "slot-order",
+      "variant": "track",
+      "slots": [
+        {
+          "id": "s0",
+          "label": "count-and-ordinal-race.word.1"
+        },
+        {
+          "id": "s1",
+          "label": "count-and-ordinal-race.word.2"
+        },
+        {
+          "id": "s2",
+          "label": "count-and-ordinal-race.word.3"
+        },
+        {
+          "id": "s3",
+          "label": "count-and-ordinal-race.word.4"
+        },
+        {
+          "id": "s4",
+          "label": "count-and-ordinal-race.word.5"
+        },
+        {
+          "id": "s5",
+          "label": "count-and-ordinal-race.word.6"
+        },
+        {
+          "id": "s6",
+          "label": "count-and-ordinal-race.word.7"
+        },
+        {
+          "id": "s7",
+          "label": "count-and-ordinal-race.word.8"
+        },
+        {
+          "id": "s8",
+          "label": "count-and-ordinal-race.word.9"
+        }
+      ],
+      "cards": [
+        {
+          "id": "r0",
+          "glyph": "🐵"
+        },
+        {
+          "id": "r1",
+          "glyph": "🦊"
+        },
+        {
+          "id": "r2",
+          "glyph": "🐼"
+        },
+        {
+          "id": "r3",
+          "glyph": "🐯"
+        },
+        {
+          "id": "r4",
+          "glyph": "🐱"
+        },
+        {
+          "id": "r5",
+          "glyph": "🐶"
+        },
+        {
+          "id": "r6",
+          "glyph": "🐰"
+        },
+        {
+          "id": "r7",
+          "glyph": "🐻"
+        },
+        {
+          "id": "r8",
+          "glyph": "🐸"
+        }
+      ],
+      "solution": [
+        "r0",
+        "r1",
+        "r2",
+        "r3",
+        "r4",
+        "r5",
+        "r6",
+        "r7",
+        "r8"
+      ],
+      "hints": {
+        "wrong": "count-and-ordinal-race.front",
+        "swapped": "count-and-ordinal-race.swap",
+        "reversed": "count-and-ordinal-race.front"
+      },
+      "misses": {
+        "r8,r7,r6,r5,r4,r3,r2,r1,r0": "count-and-ordinal-race.front",
+        "r1,r0,r2,r3,r4,r5,r6,r7,r8": "count-and-ordinal-race.swap",
+        "r0,r1,r2,r3,r4,r5,r6,r8,r7": "count-and-ordinal-race.swap",
+        "r1,r2,r3,r4,r5,r6,r7,r8,r0": "count-and-ordinal-race.front"
+      },
+      "layoutSeed": 516566,
+      "background": "track"
+    },
+    "feedback": {
+      "r8,r7,r6,r5,r4,r3,r2,r1,r0": "count-and-ordinal-race.front",
+      "r1,r0,r2,r3,r4,r5,r6,r7,r8": "count-and-ordinal-race.swap",
+      "r0,r1,r2,r3,r4,r5,r6,r8,r7": "count-and-ordinal-race.swap",
+      "r1,r2,r3,r4,r5,r6,r7,r8,r0": "count-and-ordinal-race.front"
+    }
+  },
+  {
+    "key": "b24",
+    "tier": 2,
+    "ids": [
+      "r0,r1,r2,r3,r4,r5,r6,r7,r8,r9",
+      "r9,r8,r7,r6,r5,r4,r3,r2,r1,r0",
+      "r1,r0,r2,r3,r4,r5,r6,r7,r8,r9",
+      "r0,r1,r2,r3,r4,r5,r6,r7,r9,r8",
+      "r1,r2,r3,r4,r5,r6,r7,r8,r9,r0"
+    ],
+    "correctIndex": 0,
+    "scene": {
+      "type": "slot-order",
+      "variant": "track",
+      "slots": [
+        {
+          "id": "s0",
+          "label": "count-and-ordinal-race.word.1"
+        },
+        {
+          "id": "s1",
+          "label": "count-and-ordinal-race.word.2"
+        },
+        {
+          "id": "s2",
+          "label": "count-and-ordinal-race.word.3"
+        },
+        {
+          "id": "s3",
+          "label": "count-and-ordinal-race.word.4"
+        },
+        {
+          "id": "s4",
+          "label": "count-and-ordinal-race.word.5"
+        },
+        {
+          "id": "s5",
+          "label": "count-and-ordinal-race.word.6"
+        },
+        {
+          "id": "s6",
+          "label": "count-and-ordinal-race.word.7"
+        },
+        {
+          "id": "s7",
+          "label": "count-and-ordinal-race.word.8"
+        },
+        {
+          "id": "s8",
+          "label": "count-and-ordinal-race.word.9"
+        },
+        {
+          "id": "s9",
+          "label": "count-and-ordinal-race.word.10"
+        }
+      ],
+      "cards": [
+        {
+          "id": "r0",
+          "glyph": "🐱"
+        },
+        {
+          "id": "r1",
+          "glyph": "🐶"
+        },
+        {
+          "id": "r2",
+          "glyph": "🐰"
+        },
+        {
+          "id": "r3",
+          "glyph": "🐻"
+        },
+        {
+          "id": "r4",
+          "glyph": "🐸"
+        },
+        {
+          "id": "r5",
+          "glyph": "🐢"
+        },
+        {
+          "id": "r6",
+          "glyph": "🐵"
+        },
+        {
+          "id": "r7",
+          "glyph": "🦊"
+        },
+        {
+          "id": "r8",
+          "glyph": "🐼"
+        },
+        {
+          "id": "r9",
+          "glyph": "🐯"
+        }
+      ],
+      "solution": [
+        "r0",
+        "r1",
+        "r2",
+        "r3",
+        "r4",
+        "r5",
+        "r6",
+        "r7",
+        "r8",
+        "r9"
+      ],
+      "hints": {
+        "wrong": "count-and-ordinal-race.front",
+        "swapped": "count-and-ordinal-race.swap",
+        "reversed": "count-and-ordinal-race.front"
+      },
+      "misses": {
+        "r9,r8,r7,r6,r5,r4,r3,r2,r1,r0": "count-and-ordinal-race.front",
+        "r1,r0,r2,r3,r4,r5,r6,r7,r8,r9": "count-and-ordinal-race.swap",
+        "r0,r1,r2,r3,r4,r5,r6,r7,r9,r8": "count-and-ordinal-race.swap",
+        "r1,r2,r3,r4,r5,r6,r7,r8,r9,r0": "count-and-ordinal-race.front"
+      },
+      "layoutSeed": 516591,
+      "background": "track"
+    },
+    "feedback": {
+      "r9,r8,r7,r6,r5,r4,r3,r2,r1,r0": "count-and-ordinal-race.front",
+      "r1,r0,r2,r3,r4,r5,r6,r7,r8,r9": "count-and-ordinal-race.swap",
+      "r0,r1,r2,r3,r4,r5,r6,r7,r9,r8": "count-and-ordinal-race.swap",
+      "r1,r2,r3,r4,r5,r6,r7,r8,r9,r0": "count-and-ordinal-race.front"
+    }
+  },
+  {
+    "key": "b25",
+    "tier": 2,
+    "ids": [
+      "r0,r1,r2,r3,r4,r5,r6,r7,r8,r9",
+      "r9,r8,r7,r6,r5,r4,r3,r2,r1,r0",
+      "r1,r0,r2,r3,r4,r5,r6,r7,r8,r9",
+      "r0,r1,r2,r3,r4,r5,r6,r7,r9,r8",
+      "r1,r2,r3,r4,r5,r6,r7,r8,r9,r0"
+    ],
+    "correctIndex": 0,
+    "scene": {
+      "type": "slot-order",
+      "variant": "track",
+      "slots": [
+        {
+          "id": "s0",
+          "label": "count-and-ordinal-race.word.1"
+        },
+        {
+          "id": "s1",
+          "label": "count-and-ordinal-race.word.2"
+        },
+        {
+          "id": "s2",
+          "label": "count-and-ordinal-race.word.3"
+        },
+        {
+          "id": "s3",
+          "label": "count-and-ordinal-race.word.4"
+        },
+        {
+          "id": "s4",
+          "label": "count-and-ordinal-race.word.5"
+        },
+        {
+          "id": "s5",
+          "label": "count-and-ordinal-race.word.6"
+        },
+        {
+          "id": "s6",
+          "label": "count-and-ordinal-race.word.7"
+        },
+        {
+          "id": "s7",
+          "label": "count-and-ordinal-race.word.8"
+        },
+        {
+          "id": "s8",
+          "label": "count-and-ordinal-race.word.9"
+        },
+        {
+          "id": "s9",
+          "label": "count-and-ordinal-race.word.10"
+        }
+      ],
+      "cards": [
+        {
+          "id": "r0",
+          "glyph": "🐻"
+        },
+        {
+          "id": "r1",
+          "glyph": "🐸"
+        },
+        {
+          "id": "r2",
+          "glyph": "🐢"
+        },
+        {
+          "id": "r3",
+          "glyph": "🐵"
+        },
+        {
+          "id": "r4",
+          "glyph": "🦊"
+        },
+        {
+          "id": "r5",
+          "glyph": "🐼"
+        },
+        {
+          "id": "r6",
+          "glyph": "🐯"
+        },
+        {
+          "id": "r7",
+          "glyph": "🐱"
+        },
+        {
+          "id": "r8",
+          "glyph": "🐶"
+        },
+        {
+          "id": "r9",
+          "glyph": "🐰"
+        }
+      ],
+      "solution": [
+        "r0",
+        "r1",
+        "r2",
+        "r3",
+        "r4",
+        "r5",
+        "r6",
+        "r7",
+        "r8",
+        "r9"
+      ],
+      "hints": {
+        "wrong": "count-and-ordinal-race.front",
+        "swapped": "count-and-ordinal-race.swap",
+        "reversed": "count-and-ordinal-race.front"
+      },
+      "misses": {
+        "r9,r8,r7,r6,r5,r4,r3,r2,r1,r0": "count-and-ordinal-race.front",
+        "r1,r0,r2,r3,r4,r5,r6,r7,r8,r9": "count-and-ordinal-race.swap",
+        "r0,r1,r2,r3,r4,r5,r6,r7,r9,r8": "count-and-ordinal-race.swap",
+        "r1,r2,r3,r4,r5,r6,r7,r8,r9,r0": "count-and-ordinal-race.front"
+      },
+      "layoutSeed": 516594,
+      "background": "track"
+    },
+    "feedback": {
+      "r9,r8,r7,r6,r5,r4,r3,r2,r1,r0": "count-and-ordinal-race.front",
+      "r1,r0,r2,r3,r4,r5,r6,r7,r8,r9": "count-and-ordinal-race.swap",
+      "r0,r1,r2,r3,r4,r5,r6,r7,r9,r8": "count-and-ordinal-race.swap",
+      "r1,r2,r3,r4,r5,r6,r7,r8,r9,r0": "count-and-ordinal-race.front"
+    }
+  },
+  {
+    "key": "b26",
+    "tier": 2,
+    "ids": [
+      "r0,r1,r2,r3,r4,r5,r6,r7,r8,r9",
+      "r9,r8,r7,r6,r5,r4,r3,r2,r1,r0",
+      "r1,r0,r2,r3,r4,r5,r6,r7,r8,r9",
+      "r0,r1,r2,r3,r4,r5,r6,r7,r9,r8",
+      "r1,r2,r3,r4,r5,r6,r7,r8,r9,r0"
+    ],
+    "correctIndex": 0,
+    "scene": {
+      "type": "slot-order",
+      "variant": "track",
+      "slots": [
+        {
+          "id": "s0",
+          "label": "count-and-ordinal-race.word.1"
+        },
+        {
+          "id": "s1",
+          "label": "count-and-ordinal-race.word.2"
+        },
+        {
+          "id": "s2",
+          "label": "count-and-ordinal-race.word.3"
+        },
+        {
+          "id": "s3",
+          "label": "count-and-ordinal-race.word.4"
+        },
+        {
+          "id": "s4",
+          "label": "count-and-ordinal-race.word.5"
+        },
+        {
+          "id": "s5",
+          "label": "count-and-ordinal-race.word.6"
+        },
+        {
+          "id": "s6",
+          "label": "count-and-ordinal-race.word.7"
+        },
+        {
+          "id": "s7",
+          "label": "count-and-ordinal-race.word.8"
+        },
+        {
+          "id": "s8",
+          "label": "count-and-ordinal-race.word.9"
+        },
+        {
+          "id": "s9",
+          "label": "count-and-ordinal-race.word.10"
+        }
+      ],
+      "cards": [
+        {
+          "id": "r0",
+          "glyph": "🐵"
+        },
+        {
+          "id": "r1",
+          "glyph": "🦊"
+        },
+        {
+          "id": "r2",
+          "glyph": "🐼"
+        },
+        {
+          "id": "r3",
+          "glyph": "🐯"
+        },
+        {
+          "id": "r4",
+          "glyph": "🐱"
+        },
+        {
+          "id": "r5",
+          "glyph": "🐶"
+        },
+        {
+          "id": "r6",
+          "glyph": "🐰"
+        },
+        {
+          "id": "r7",
+          "glyph": "🐻"
+        },
+        {
+          "id": "r8",
+          "glyph": "🐸"
+        },
+        {
+          "id": "r9",
+          "glyph": "🐢"
+        }
+      ],
+      "solution": [
+        "r0",
+        "r1",
+        "r2",
+        "r3",
+        "r4",
+        "r5",
+        "r6",
+        "r7",
+        "r8",
+        "r9"
+      ],
+      "hints": {
+        "wrong": "count-and-ordinal-race.front",
+        "swapped": "count-and-ordinal-race.swap",
+        "reversed": "count-and-ordinal-race.front"
+      },
+      "misses": {
+        "r9,r8,r7,r6,r5,r4,r3,r2,r1,r0": "count-and-ordinal-race.front",
+        "r1,r0,r2,r3,r4,r5,r6,r7,r8,r9": "count-and-ordinal-race.swap",
+        "r0,r1,r2,r3,r4,r5,r6,r7,r9,r8": "count-and-ordinal-race.swap",
+        "r1,r2,r3,r4,r5,r6,r7,r8,r9,r0": "count-and-ordinal-race.front"
+      },
+      "layoutSeed": 516597,
+      "background": "track"
+    },
+    "feedback": {
+      "r9,r8,r7,r6,r5,r4,r3,r2,r1,r0": "count-and-ordinal-race.front",
+      "r1,r0,r2,r3,r4,r5,r6,r7,r8,r9": "count-and-ordinal-race.swap",
+      "r0,r1,r2,r3,r4,r5,r6,r7,r9,r8": "count-and-ordinal-race.swap",
+      "r1,r2,r3,r4,r5,r6,r7,r8,r9,r0": "count-and-ordinal-race.front"
+    }
+  }
+]

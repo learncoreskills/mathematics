@@ -1,0 +1,16 @@
+{
+  "id": "fraction-balance-signs",
+  "version": "3.0.0",
+  "interfaceVersion": 1,
+  "format": "choice",
+  "grade": "G6",
+  "competencyIds": [
+    "math.fractions.adds-subtracts-fractions-different-denominators"
+  ],
+  "tiers": [
+    1,
+    2,
+    3
+  ],
+  "icon": "⚖️"
+}

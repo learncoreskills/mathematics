@@ -1,0 +1,15 @@
+{
+  "id": "map-square-finder",
+  "version": "2.0.0",
+  "interfaceVersion": 1,
+  "format": "choice",
+  "grade": "G3",
+  "competencyIds": [
+    "math.geometry.uses-grid-references-and-routes"
+  ],
+  "tiers": [
+    1,
+    2
+  ],
+  "icon": "🗺️"
+}

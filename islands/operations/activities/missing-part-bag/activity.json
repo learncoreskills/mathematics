@@ -1,0 +1,15 @@
+{
+  "id": "missing-part-bag",
+  "version": "2.0.0",
+  "interfaceVersion": 1,
+  "format": "choice",
+  "grade": "G1",
+  "competencyIds": [
+    "math.problem-solving.choose-addition-or-subtraction"
+  ],
+  "tiers": [
+    1,
+    2
+  ],
+  "icon": "🛍️"
+}

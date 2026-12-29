@@ -1,0 +1,682 @@
+{
+ "preschool-what-to-measure": {
+  "title": "Measure Which?",
+  "play": "A job card appears, like 'how much juice fits in the jug?', and the child taps the length, weight or capacity badge that the job needs.",
+  "key": "choose attribute needed for a job"
+ },
+ "size-word-match": {
+  "title": "Word Wagons",
+  "play": "Pictures sit on little wagons and the child drags big/small, long/short, heavy/light or full/empty word tags onto the picture each word describes.",
+  "key": "match size word to pictured object"
+ },
+ "size-word-sort": {
+  "title": "Gate Sorter",
+  "play": "Parcels roll toward a frame and the child tries each one in it, sending those that fit through to the small chute and the rest to the big chute.",
+  "key": "sort objects big or small by fit"
+ },
+ "build-a-longer": {
+  "title": "Longer Bridge",
+  "play": "A short plank spans a gap and the child snaps rods together to build a plank that is longer than it.",
+  "key": "build a rod longer than given one"
+ },
+ "line-up-the-ends": {
+  "title": "Start Line",
+  "play": "Two ribbons lie crooked and the child slides both to the start line, then taps the one that sticks out further.",
+  "key": "align starting ends, then pick longer"
+ },
+ "preschool-longer-or-shorter": {
+  "title": "Tram Platform",
+  "play": "Two trams are parked nose to nose at a station and a bubble asks for the longer or the shorter one, which the child taps.",
+  "key": "pick longer or shorter from aligned pair"
+ },
+ "balance-play": {
+  "title": "Seesaw Scales",
+  "play": "The child drops one thing on each pan of a seesaw balance, watches it tilt, and taps the heavier thing.",
+  "key": "place two objects on balance, name heavier"
+ },
+ "heavy-light-bins": {
+  "title": "Spring Pad Sort",
+  "play": "Each item drops onto a spring pad that squashes more for heavier things, and the child sends it to the heavy or light crate by comparing with a marked line.",
+  "key": "sort items heavy or light by spring squash"
+ },
+ "pour-and-see": {
+  "title": "Tip the Jug",
+  "play": "The child tilts a full cup into a jug and watches whether the jug has room left or overflows, then taps the one that holds more.",
+  "key": "pour one container into another to compare"
+ },
+ "preschool-holds-more": {
+  "title": "Who Needs the Bigger Cup?",
+  "play": "A tiny mouse and a huge elephant are thirsty and the child gives each the cup that holds the right amount.",
+  "key": "match container size to size of need"
+ },
+ "tool-match": {
+  "title": "Tool Pairs",
+  "play": "The child flips face-down cards to find each tool card and the attribute card it measures, like ruler and length.",
+  "key": "flip cards to pair tool with attribute"
+ },
+ "preschool-goes-in-the-middle": {
+  "title": "Fit in the Middle",
+  "play": "A shortest pole and a tallest pole stand apart, and the child drags in the one of three poles that fits between them.",
+  "key": "choose object between shortest and longest"
+ },
+ "preschool-order-objects": {
+  "title": "Parcel Parade",
+  "play": "The child compares five parcels two at a time on a balance, then lines them up from lightest to heaviest.",
+  "key": "order five objects by weight using balance"
+ },
+ "size-train": {
+  "title": "Wrong Carriage",
+  "play": "A train of carriages grows bigger along its length but one is out of place, and the child finds it and swaps it into the right spot.",
+  "key": "find carriage out of order, swap it"
+ },
+ "g1-compare-order-length": {
+  "title": "Ladder of Lengths",
+  "play": "The child drags three objects onto ladder rungs with their left ends against the wall, placing the longest on the top rung.",
+  "key": "order three lengths longest to shortest"
+ },
+ "syllabus-g1-orders-and-compares-lengths": {
+  "title": "Clue Lineup",
+  "play": "Clue cards like 'the crayon is longer than the rubber' appear and the child uses them to place three hidden objects in order.",
+  "key": "deduce length order from clue sentences"
+ },
+ "fit-through-the-door": {
+  "title": "Will It Fit?",
+  "play": "The child stretches a string across a table, carries it to the door gap, and taps whether the table will fit through.",
+  "key": "copy a length with string to test fit"
+ },
+ "string-stick-compare": {
+  "title": "Pick a Helper",
+  "play": "Two things stand far apart and the child picks the string, stick or ball that can help compare which is longer.",
+  "key": "choose a third object to compare lengths"
+ },
+ "g1-nonstandard-units": {
+  "title": "Count the Cubes",
+  "play": "Cubes are already laid along a pencil and the child counts them and taps the number that tells its length.",
+  "key": "count laid units to state length"
+ },
+ "lay-it-end-to-end": {
+  "title": "Cube Path",
+  "play": "The child drags identical cubes one by one along an object so they touch with no gaps or overlaps, then says how many it took.",
+  "key": "lay identical units end to end along object"
+ },
+ "gaps-and-overlaps-error-hunt": {
+  "title": "Mind the Gap",
+  "play": "A worker's row of units has a gap or an overlap, and the child taps the mistake and drags the unit to fix it.",
+  "key": "find gap or overlap in unit row"
+ },
+ "guess-the-clips": {
+  "title": "Clip Guess",
+  "play": "The child sets a flag for how many paper clips long an object looks, then lays clips along it to see how close they were.",
+  "key": "estimate unit count, then check by laying"
+ },
+ "syllabus-g1-length-in-cm": {
+  "title": "Big Unit, Small Unit",
+  "play": "The same ribbon is shown beside big blocks and tiny blocks and the child predicts which gives the larger count, then checks.",
+  "key": "predict which unit gives the larger count"
+ },
+ "g1-mass-balance": {
+  "title": "Finish the Sentence",
+  "play": "A balance picture is shown and the child drags word cards into 'The ___ is ___ than the ___' or 'balances'.",
+  "key": "complete comparison sentence from balance picture"
+ },
+ "syllabus-g1-compares-masses-on-a-balance": {
+  "title": "Mystery Parcel",
+  "play": "A covered parcel tips a balance against known objects and the child picks which candidate item could be inside.",
+  "key": "deduce which object matches a balance clue"
+ },
+ "cubes-to-balance": {
+  "title": "Add Cubes",
+  "play": "The child adds identical cubes to one pan one at a time until the pans sit level with the apple on the other.",
+  "key": "add identical cubes until pans balance"
+ },
+ "how-many-cubes-weigh": {
+  "title": "Cubes Say Heavier",
+  "play": "Two objects are each balanced by a stack of cubes and the child counts both stacks to tell which object is heavier.",
+  "key": "compare two objects by cubes balancing each"
+ },
+ "g1-capacity-pouring": {
+  "title": "Pour Showdown",
+  "play": "The child pours between three containers in turns, keeping the winner each time, to find the one that holds the most.",
+  "key": "pour between three containers to find most"
+ },
+ "syllabus-g1-compares-capacities": {
+  "title": "Tall or Wide?",
+  "play": "The same water is poured from a tall thin glass into a short wide dish and the child decides whether there is more, less or the same.",
+  "key": "judge whether poured amount stays same"
+ },
+ "full-half-empty-fill": {
+  "title": "Empty the Bottle",
+  "play": "Pictures of a bottle being used up are jumbled and the child drags them into order from full to half full to empty.",
+  "key": "order bottle states from full to empty"
+ },
+ "syllabus-g1-measurement-vocabulary": {
+  "title": "Fib or Fact",
+  "play": "A street scene shows a speech bubble like 'the bottle is half full' and the child taps fact or fib depending on the picture.",
+  "key": "judge if statement matches picture"
+ },
+ "cm-or-m-pick": {
+  "title": "Missing Unit",
+  "play": "A sign reads 'The lamp post is 4 __ tall' and the child taps the cm or m tile that makes sense.",
+  "key": "fill missing unit to make length sensible"
+ },
+ "syllabus-g2-measures-lengths-chooses-tool-and-unit": {
+  "title": "Foreman's Fix",
+  "play": "A builder has picked a tool and unit for a job, like a ruler in cm for a room, and the child spots the problem and swaps in the better ones.",
+  "key": "repair wrong tool or unit choice"
+ },
+ "which-tool-sort": {
+  "title": "Tool Bins",
+  "play": "Objects on a belt are dragged into the ruler, metre stick or tape measure bin depending on which suits them best.",
+  "key": "sort objects by best measuring tool"
+ },
+ "measure-the-trail": {
+  "title": "Tape Pull",
+  "play": "The child pulls a tape measure across a room or doorway, stops at the far wall, and reads off the length in metres.",
+  "key": "pull tape across room, read metres"
+ },
+ "ruler-snap-measure": {
+  "title": "Ruler Snap",
+  "play": "A pencil sits a little off the start of a ruler, so the child slides it to the zero mark and reads its length to the nearest cm.",
+  "key": "slide object to zero, read nearest cm"
+ },
+ "benchmark-body-lengths": {
+  "title": "Body Rulers",
+  "play": "The child stamps copies of a hand-span or an arm along an object, counts them, and uses that to estimate its length.",
+  "key": "estimate length using body-part benchmark copies"
+ },
+ "syllabus-g2-estimates-lengths-in-cm-and-m": {
+  "title": "Whose Guess Is Closer?",
+  "play": "Two characters each guess a length and the true length is revealed, and the child taps whose guess was nearer.",
+  "key": "judge which of two estimates is closer"
+ },
+ "longer-by-how-much": {
+  "title": "Stretch the Gap",
+  "play": "Two ribbon bars of different lengths are shown and the child stretches a gap bar to fill the extra length, then reads its value in cm.",
+  "key": "stretch a bar to show length difference"
+ },
+ "ribbon-cut-puzzle": {
+  "title": "Ribbon Cut",
+  "play": "A 45 cm ribbon must be cut so it is 18 cm longer than the piece that is left, and the child drags the scissors to the right mark.",
+  "key": "work backwards to cut shorter ribbon length"
+ },
+ "syllabus-g2-finds-how-much-longer-in-standard-units": {
+  "title": "Make It Longer By",
+  "play": "The child snaps measured pieces together to build two bars so that one is exactly the target number of cm longer than the other.",
+  "key": "build two lengths with given difference"
+ },
+ "difference-jump-line": {
+  "title": "Gap Hopper",
+  "play": "A frog on a number line starts at the shorter length and the child chooses hops to land on the longer one, then counts the total gap.",
+  "key": "hop between two marks to count gap"
+ },
+ "ruler-as-number-line": {
+  "title": "Flag the Ruler",
+  "play": "The child plants two flags on a ruler line at the lengths given, like 12 and 20 cm, and then reads how far apart they are.",
+  "key": "place lengths on ruler line, read gap"
+ },
+ "syllabus-g2-lengths-and-differences-on-number-line": {
+  "title": "Bridge Not at Zero",
+  "play": "A bridge sits on a number line starting at 6 and ending at 15, and the child works out its length without starting at zero.",
+  "key": "find length of segment not starting at zero"
+ },
+ "balance-the-bag": {
+  "title": "Weigh It Up",
+  "play": "The child drags labelled weights like 1 kg, 500 g and 200 g onto a pan until the balance matches the mass written on a bag.",
+  "key": "combine labelled weights to match given mass"
+ },
+ "kitchen-scale-reader": {
+  "title": "Kitchen Scale",
+  "play": "A bag sits on a dial scale with the pointer between marks and the child taps the nearest labelled mass.",
+  "key": "read dial pointer to nearest labelled mark"
+ },
+ "syllabus-g2-mass-and-capacity": {
+  "title": "Fill the Jug",
+  "play": "A recipe asks for an amount like 300 ml and the child pours from a tap into a jug and stops at the matching marked line.",
+  "key": "pour liquid to given ml mark"
+ },
+ "jug-fill-reader": {
+  "title": "Potion Orders",
+  "play": "Customers at the potion shop each order an amount in ml; the child reads the three jugs on the shelf and taps the jug whose level shows that amount.",
+  "key": "pick the jug showing a stated amount"
+ },
+ "pour-to-the-mark": {
+  "title": "Nearest Mark",
+  "play": "A jug of juice has its level between two labelled lines, and the child drags a pointer onto the labelled mark the juice is nearest to.",
+  "key": "choose nearer labelled mark to a level"
+ },
+ "syllabus-g2-metric-units-relationships": {
+  "title": "Fix the Market Signs",
+  "play": "Market stall signs have a wrong unit or a wrong link such as '1 kg = 100 g'; the child taps each wrong sign and swaps in the right unit or number.",
+  "key": "repair wrong unit or link on label"
+ },
+ "thousand-link-match": {
+  "title": "Catch the Crate",
+  "play": "A crate shows an amount such as 2 kg while labelled bags fall from the sky; the child slides a basket to catch the bag showing the same amount in grams.",
+  "key": "catch falling card equal in other unit"
+ },
+ "unit-sort-kitchen": {
+  "title": "Kitchen Shelves",
+  "play": "The child drags kitchen things like flour, a spoon of medicine and a pan of soup onto shelves marked g, kg, ml or l, choosing the unit that fits best.",
+  "key": "sort items by sensible measuring unit"
+ },
+ "hot-or-cold-sort": {
+  "title": "Hot and Cold Baskets",
+  "play": "Thermometers show different temperatures; the child reads each one and drops it into the hot basket or the cold basket.",
+  "key": "sort temperature readings into hot or cold"
+ },
+ "syllabus-g2-reads-temperature-in-celsius": {
+  "title": "Heat the Thermometer",
+  "play": "A weather sign shows a temperature such as 23 °C, and the child drags the red liquid up or down the thermometer until it reads that number.",
+  "key": "set thermometer liquid to stated temperature"
+ },
+ "thermometer-weather-report": {
+  "title": "Week Weather Order",
+  "play": "Each day card has a thermometer; the child reads them all and lines the cards up on the weather board from coldest to hottest.",
+  "key": "order temperature readings coldest to hottest"
+ },
+ "syllabus-g4-knows-metric-unit-relationships": {
+  "title": "Link Builder",
+  "play": "A sentence like '1 m = ☐ cm' has a gap; the child drags a number tile in and a stick splits into that many pieces to show whether it fits.",
+  "key": "fill missing number in unit link"
+ },
+ "unit-match-memory": {
+  "title": "True or False Stamp",
+  "play": "Unit-link signs ride a conveyor belt, and the child stamps the true ones green and the false ones red before they fall off the end.",
+  "key": "judge true or false unit link statements"
+ },
+ "measure-order-lineup": {
+  "title": "Ribbon Podium",
+  "play": "Ribbons are labelled with lengths in mixed m and cm, and the child drags them onto the podium from shortest to longest.",
+  "key": "order lengths written in mixed units"
+ },
+ "which-holds-more": {
+  "title": "Jug Showdown",
+  "play": "Two jugs are labelled in l and ml, and the child drags the greater-than, less-than or equals crocodile between them.",
+  "key": "compare two capacities in different units"
+ },
+ "ribbon-cut-lengths": {
+  "title": "Join the Ribbons",
+  "play": "The child slides two ribbon pieces end to end, such as 2 m 40 cm and 1 m 75 cm, and types the joined length in m and cm.",
+  "key": "add two m-and-cm lengths, regrouping"
+ },
+ "syllabus-g3-compares-adds-subtracts-metric-measures": {
+  "title": "Lift Load Limit",
+  "play": "A lift can carry 3 kg and already holds 1 kg 500 g, so the child works out the room left and picks the crate that still fits.",
+  "key": "subtract mass to find room remaining"
+ },
+ "syllabus-g3-converts-between-adjacent-metric-units": {
+  "title": "Bundle the Centimetres",
+  "play": "A heap of 350 cm cubes sits on screen, and the child drags each 100 into a metre bundle then reads the result as metres and centimetres.",
+  "key": "regroup small units into bigger units plus remainder"
+ },
+ "unit-converter-machine": {
+  "title": "Convert-o-Matic",
+  "play": "A machine takes in 2 kg and must send out 2,000 g, and the child picks the rule card (×10, ×100, ×1000 or ÷) that makes the output.",
+  "key": "choose multiply or divide rule for conversion"
+ },
+ "ruler-and-jug-reader": {
+  "title": "Which Scale Shows It?",
+  "play": "A thermometer in 2s, a ruler in 5 mm and a jug in 10s each have an arrow, and the child taps the one scale whose arrow shows the reading on the card.",
+  "key": "find which scale shows a stated reading"
+ },
+ "syllabus-g3-reads-scales-with-intervals": {
+  "title": "Snail Skip-Count",
+  "play": "A snail climbs from zero tick by tick, and the child taps each tick while counting on in 2s, 5s or 10s until it reaches the arrow, then names the reading.",
+  "key": "skip-count along ticks to read arrow"
+ },
+ "missing-labels-scale": {
+  "title": "Label the Ticks",
+  "play": "Only two marks on a scale are labelled, so the child works out the jump between ticks and drags number tiles onto the blank ticks.",
+  "key": "work out step, fill blank tick labels"
+ },
+ "syllabus-g4-reads-scale-with-unlabelled-divisions": {
+  "title": "Wonky Label Check",
+  "play": "A shop scale has one tick wrongly labelled; the child counts the divisions between the labelled marks, taps the wrong label and corrects it.",
+  "key": "find mislabelled tick on partly labelled scale"
+ },
+ "syllabus-g3-estimates-measures-with-benchmarks": {
+  "title": "Bottle Benchmark",
+  "play": "A 1 l bottle stands next to a big tank, and the child picks how many bottles would fill it, then watches bottles pour in to check.",
+  "key": "estimate capacity by counting a benchmark container"
+ },
+ "syllabus-g4-estimates-length-mass-volume": {
+  "title": "Pop the Silly Guesses",
+  "play": "Bubbles float up carrying estimates for a pictured object, like a desk at 120 cm or 12 m, and the child pops the unreasonable ones.",
+  "key": "pop unreasonable estimates for pictured object"
+ },
+ "fence-the-garden": {
+  "title": "Fence Builder",
+  "play": "The child drags labelled fence panels along the edges of a garden until it is closed, then taps the total fence length.",
+  "key": "lay panels round garden, total length"
+ },
+ "mystery-side": {
+  "title": "Rope Rectangle",
+  "play": "A 20 cm rope must fit exactly round a rectangle with one side 7 cm, and the child drags the other side longer or shorter until the rope is used up.",
+  "key": "stretch side until rectangle uses all rope"
+ },
+ "syllabus-g4-uses-perimeter-and-missing-sides": {
+  "title": "Method Cards",
+  "play": "Shuffled step cards like 'halve the perimeter' and 'take away the known side' are put by the child in the right order to reveal a missing side.",
+  "key": "order steps to find missing side"
+ },
+ "cover-the-floor": {
+  "title": "Cover the Mat",
+  "play": "The child drags square tiles over a mat shape until it is fully covered, then counts them to give the area in cm² or m².",
+  "key": "cover shape with unit squares, count"
+ },
+ "syllabus-g3-finds-area-by-counting-squares": {
+  "title": "Which Covers More?",
+  "play": "Two coloured shapes sit on a grid, and the child counts the squares in each and taps the shape that covers more.",
+  "key": "compare areas of two grid shapes"
+ },
+ "array-to-area": {
+  "title": "Row and Column Pull",
+  "play": "The child pulls a row handle and a column handle to grow an array of squares, then writes rows × columns to give the area.",
+  "key": "build array by rows and columns, write product"
+ },
+ "syllabus-g4-calculates-area-rectangle-compound": {
+  "title": "Hidden Tiles",
+  "play": "A curtain hides most of a tiled rectangle with just one row and one column showing, and the child works out the whole area.",
+  "key": "infer total area from one row and column"
+ },
+ "l-shape-split": {
+  "title": "Cutting Line",
+  "play": "The child draws a cutting line across an L-shaped garden to make two rectangles, then adds their areas.",
+  "key": "cut L-shape into two rectangles, add areas"
+ },
+ "tile-the-floor": {
+  "title": "Rug Puzzle",
+  "play": "The child fits given rectangular rugs into an L-shaped room with no gaps, then adds the rugs' areas for the floor total.",
+  "key": "fit rectangles into L-shape, add areas"
+ },
+ "length-ladder-converter": {
+  "title": "Slide the Digits",
+  "play": "A length like 450 cm sits on a place-value mat, and the child slides its digits across the decimal point to show it in metres.",
+  "key": "shift digits on place-value mat to convert"
+ },
+ "conversion-table-builder": {
+  "title": "Fill the Table",
+  "play": "A kg and g table has blank cells, and the child drags numbers in to complete it, spotting the rule that links every row.",
+  "key": "complete conversion table using repeated rule"
+ },
+ "kg-g-l-ml-matchup": {
+  "title": "Same Amount Families",
+  "play": "Cards like 2.4 kg, 2,400 g and 2 kg 400 g are dragged by the child into family piles so each pile holds equal amounts.",
+  "key": "group equal amounts written in different units"
+ },
+ "estimate-then-measure-lab": {
+  "title": "Lab Guess and Check",
+  "play": "The child picks a lab instrument for an object, slides a guess marker on its scale, then runs the measurement and earns stars for closeness.",
+  "key": "choose instrument, guess value, then check"
+ },
+ "scale-reader-dials": {
+  "title": "Dial Duel",
+  "play": "Two kitchen scale dials with different tick steps show pointers, and the child taps the one showing the heavier mass.",
+  "key": "compare readings from scales with different steps"
+ },
+ "recipe-and-ribbon-problems": {
+  "title": "Bakery Scale-Up",
+  "play": "A recipe card serves 4 and the bakery needs more, so the child multiplies each ingredient amount and drops the right quantities into the mixing bowl.",
+  "key": "scale recipe amounts by multiplying measures"
+ },
+ "syllabus-g4-solves-measurement-problems-four-operations": {
+  "title": "Ribbon Snips",
+  "play": "The child snips equal pieces from a long ribbon with scissors, then states how many pieces were cut and how much is left over.",
+  "key": "cut equal pieces from length, find leftover"
+ },
+ "area-formula-tiles": {
+  "title": "Why Multiply?",
+  "play": "Rows of tiles slide into a rectangle, and the child picks the rule card and the explanation card that say why the area is squares in a row × rows.",
+  "key": "choose area rule and reason for it"
+ },
+ "square-metres-floor-plan": {
+  "title": "Carpet Shop",
+  "play": "A room on a floor plan shows its length and width in metres, and the child works out its area and picks the carpet piece that covers it exactly.",
+  "key": "compute floor area to choose matching carpet"
+ },
+ "split-the-l-shape": {
+  "title": "Fill the Notch",
+  "play": "The child drags a ghost piece to complete an L-shape into a full rectangle, then subtracts the missing corner's area to find the L's area.",
+  "key": "complete rectangle then subtract missing corner"
+ },
+ "rectilinear-perimeter-trace": {
+  "title": "Hidden Sides Hike",
+  "play": "A hiker walks round an L-shaped park where some sides are unlabelled, and the child works out each hidden side and totals the walk.",
+  "key": "deduce hidden sides of L-shape, total perimeter"
+ },
+ "missing-side-detective": {
+  "title": "Rectangle Suspects",
+  "play": "Clue cards say a rectangle has area 40 cm² and is 8 cm long, or has a given perimeter, and the child picks the suspect rectangle that fits the clues.",
+  "key": "pick rectangle matching area or perimeter clue"
+ },
+ "fence-budget-puzzle": {
+  "title": "Cheapest Fence",
+  "play": "Three gardens have the same area but different shapes, and the child works out each fence length and taps the one that costs least.",
+  "key": "compare perimeters of equal-area rectangles"
+ },
+ "same-area-different-fence": {
+  "title": "Squares Shuffle",
+  "play": "The child rearranges 24 square tiles into different rectangles and records the fence length round each one to see how they differ.",
+  "key": "rearrange fixed squares, compare resulting perimeters"
+ },
+ "syllabus-g5-converts-metric-units-two-steps": {
+  "title": "Rewind the Converter",
+  "play": "The converter shows only the output, like 2,350 m, and the child works backwards to type the original amount in km.",
+  "key": "work backwards from converted amount to original"
+ },
+ "unit-ladder-climb": {
+  "title": "Two Rung Hop",
+  "play": "A climber hops down two rungs of the unit ladder from mm to m via cm, and the child sets the multiply or divide factor at each rung.",
+  "key": "chain two conversion steps along ladder"
+ },
+ "which-unit-matchmaker": {
+  "title": "Announcer's Unit",
+  "play": "A stadium announcer must state a measure such as 2,350 m, and the child picks the most convenient unit among km, m and cm and converts the number.",
+  "key": "choose most convenient unit for stated measure"
+ },
+ "foot-mile-pint-guess": {
+  "title": "Milestone Slide",
+  "play": "A traveller's sign shows a distance, length or amount in feet, miles or pints, and the child slides a marker along a metric number line to where it roughly lands.",
+  "key": "place imperial amount on metric scale roughly"
+ },
+ "pound-or-kilo-guess": {
+  "title": "Heavier Parcel",
+  "play": "Two parcels sit on a delivery cart, one labelled in pounds and one in kilograms, and the child taps the heavier one, then checks it on a balance.",
+  "key": "compare pounds with kilograms to find heavier"
+ },
+ "syllabus-g5-knows-imperial-metric-rough-equivalence": {
+  "title": "Dial the Rule",
+  "play": "Several paired imperial and metric measurements are shown, and the child turns a 'times about' dial until the rule makes every pair line up.",
+  "key": "tune rough conversion factor to fit pairs"
+ },
+ "pace-it-out-estimator": {
+  "title": "Pace It Out",
+  "play": "The child first sets their character's pace length against a ruler, then watches it step across a hidden room, counts the paces and enters the room's length in metres to see how close it is.",
+  "key": "multiply counted paces by pace length"
+ },
+ "base-and-height-hunt": {
+  "title": "Base and Height Hunt",
+  "play": "A tilted parallelogram shows several edge lengths, and the child drags the straight-up height line to the base and picks the two numbers that give the area.",
+  "key": "identify perpendicular height, ignore slanted side"
+ },
+ "shear-the-rectangle": {
+  "title": "Shear the Rectangle",
+  "play": "The child slides the top edge of a rectangle sideways to lean it into a parallelogram, then predicts what happens to the area before the grid confirms it.",
+  "key": "predict area unchanged when rectangle is sheared"
+ },
+ "half-a-rectangle-triangle": {
+  "title": "Half a Rectangle",
+  "play": "The child drags the corners of a frame until it exactly encloses a triangle, then cuts the rectangle in half to find the triangle's area.",
+  "key": "enclose triangle in rectangle, halve area"
+ },
+ "syllabus-g5-area-triangles-parallelograms": {
+  "title": "Triangle Meets Parallelogram",
+  "play": "Two plots, one triangle and one parallelogram, each show a base and a height, and the child works out both areas and taps the larger plot.",
+  "key": "compare triangle area with parallelogram area"
+ },
+ "l-shape-garden-planner": {
+  "title": "Garden Shopping List",
+  "play": "An L-shaped garden has some sides missing, and the child fills them in, then sets one slider for metres of fence and another for square metres of turf to order.",
+  "key": "find both perimeter and area of L-shape"
+ },
+ "same-area-different-perimeter": {
+  "title": "Notch the Plot",
+  "play": "The child cuts a notch from the corner of a rectangular plot and taps whether the area and the fence length go up, go down or stay the same.",
+  "key": "predict how corner notch changes area and perimeter"
+ },
+ "syllabus-g5-area-perimeter-compound-rectilinear": {
+  "title": "Builder's Blunder",
+  "play": "A builder's worked steps for a compound shape's area and perimeter are shown, and the child taps the step with the mistake and corrects its number.",
+  "key": "find error in compound shape working"
+ },
+ "compound-box-builder": {
+  "title": "Compound Box Builder",
+  "play": "The child sets the length, width and height of two boxes and joins them side by side, trying to make the joined solid hold exactly the target volume.",
+  "key": "choose two joined box sizes totalling target volume"
+ },
+ "stack-the-unit-cubes": {
+  "title": "Stack the Cubes",
+  "play": "The child drags unit cubes into a see-through box one layer at a time, counting the cubes in a layer and then the layers.",
+  "key": "fill box by layers, count cubes"
+ },
+ "syllabus-g5-calculates-volume-cuboid": {
+  "title": "Missing Edge Box",
+  "play": "A box has a stated volume and two known edges, and the child stretches the third edge until the box matches the volume.",
+  "key": "find missing edge from given volume"
+ },
+ "fill-the-tank-capacity": {
+  "title": "Fill the Tank",
+  "play": "A glass tank shows its length, width and height in cm, and the child sets the tap to the number of millilitres that fills it exactly to the brim.",
+  "key": "convert cuboid volume in cm³ to millilitres"
+ },
+ "string-around-it": {
+  "title": "String Around It",
+  "play": "The child labels the radius, diameter and circumference on a round tin, then wraps a string around it and lays the string along the diameter to count how many fit.",
+  "key": "name circle parts, count diameters in circumference"
+ },
+ "wheel-roll-pi": {
+  "title": "Wheel Roll",
+  "play": "A wheel with a marked point has a stated diameter, and the child drags a flag along the track to where the mark will touch down after one full turn.",
+  "key": "predict one-turn roll distance from diameter"
+ },
+ "circumference-estimate-check": {
+  "title": "Round and Check",
+  "play": "A circle shows its diameter, the child makes a quick estimate of the distance round it using a rough π, then a measuring string unrolls to show how close they were.",
+  "key": "estimate circumference with rough π, then check"
+ },
+ "fence-the-circle": {
+  "title": "Fence the Pond",
+  "play": "A round pond shows its radius or diameter, and the child chooses how many fence panels of a given length must be laid round it with none left short.",
+  "key": "work out panels needed to go round circle"
+ },
+ "circle-cut-and-unroll": {
+  "title": "Cut and Unroll",
+  "play": "The child slices a circle into sectors and slides them together into a bumpy rectangle, then reads off its width and height to build the area rule.",
+  "key": "rearrange sectors into rectangle, derive area rule"
+ },
+ "radius-or-diameter-hunt": {
+  "title": "Radius or Diameter Hunt",
+  "play": "Circles on a map are marked with either a radius or a diameter, and the child drags the correct area stamp onto each, avoiding stamps made with the wrong measure.",
+  "key": "match circle to area, avoiding radius-diameter slips"
+ },
+ "pizza-or-two": {
+  "title": "Pizza or Two",
+  "play": "One large pizza and two smaller ones are put on the pans of a pizza scale, and the child predicts which side has more pizza before the scale tips.",
+  "key": "compare one large circle with two smaller"
+ },
+ "which-circle-bigger": {
+  "title": "Double the Rug",
+  "play": "A round rug starts at a set radius, and the child drags the radius handle until the rug covers exactly double the original area.",
+  "key": "resize radius to double circle's area"
+ },
+ "layer-counter": {
+  "title": "Layer Counter",
+  "play": "One layer's base area is shown on a card, and the child taps once per layer up a height ruler, adding the card's value each time until the top, to get the volume.",
+  "key": "repeat base area once per layer height"
+ },
+ "prism-or-not-sort": {
+  "title": "Prism or Not",
+  "play": "The child slices each solid parallel to its end, sorts it into prism or not-prism bins, and names the cross-section shape for each prism.",
+  "key": "sort solids by constant cross-section, name it"
+ },
+ "prism-stack": {
+  "title": "Pull-Out Prism",
+  "play": "A flat shape is shown with its area, and the child pulls a handle to stretch it into a prism of a chosen length, then enters the volume.",
+  "key": "extrude cross-section to length, find volume"
+ },
+ "slice-the-prism": {
+  "title": "Slice the Prism",
+  "play": "The child drags a diagonal cut through a box to split it into two triangular prisms, then works out the volume of one of them.",
+  "key": "halve cuboid volume to get triangular prism"
+ },
+ "tent-volume": {
+  "title": "Tent Volume",
+  "play": "A tent has a triangular front with a base and height plus a length, and the child works out how much air it holds, then decides how many campers can sleep in it.",
+  "key": "triangle area times length, then divide by need"
+ },
+ "can-or-box": {
+  "title": "Can or Box",
+  "play": "A round can is packed snugly into a square box, and the child predicts which holds more and by how much, with the empty corners highlighted.",
+  "key": "compare cylinder volume with box around it"
+ },
+ "stack-of-coins": {
+  "title": "Fill the Coin Tube",
+  "play": "The child reads one coin's radius and thickness, works out its volume, then sets how many coins a tube of known volume can hold.",
+  "key": "divide tube volume by one coin's volume"
+ },
+ "dst-triangle-sort": {
+  "title": "Speed Triangle Sort",
+  "play": "Short journey clues appear, and the child drags each quantity into the right corner of a distance, speed and time triangle, then marks which one is unknown.",
+  "key": "place quantities in triangle, identify unknown"
+ },
+ "sprinter-vs-cyclist": {
+  "title": "Sprinter vs Cyclist",
+  "play": "A sprinter and a cyclist each cover a different distance in a different time, and the child works out both speeds and drags the faster racer onto the podium.",
+  "key": "compare speeds from different distances and times"
+ },
+ "speed-converter-race": {
+  "title": "Speed Camera Dial",
+  "play": "A runner zooms past at a speed in metres per second, and the child sets a roadside sign's dial to the same speed in kilometres per hour.",
+  "key": "convert speed between m/s and km/h"
+ },
+ "unit-chain-puzzle": {
+  "title": "Unit Chain Puzzle",
+  "play": "To find the mass of a metal block from its density and volume, the child orders fraction tiles into a chain so the units cancel and leave the wanted unit.",
+  "key": "order rate tiles so units cancel"
+ },
+ "preschool-heavy-or-light": {
+  "title": "Windy Rooftop",
+  "play": "A gust of wind blows across a Metrovia rooftop and pushes two objects, and the child taps the one that slid far away to show it is the lighter one (or the one that stayed put to show it is the heavier one).",
+  "key": "infer lighter object from how far wind pushes"
+ },
+ "preschool-measuring-tools": {
+  "title": "Zoom Detective",
+  "play": "A big magnifier shows a close-up of a tool's markings, such as a strip of ticks, a dial with a needle or a jug with lines, and the child taps which tool it belongs to.",
+  "key": "identify tool from its zoomed-in markings"
+ },
+ "guess-then-measure": {
+  "title": "Guess by Neighbour",
+  "play": "The child sees one street object with its length shown on a ruler, then stretches a guess bar for the next object parked beside it, and a ruler drops down to show how close the guess was.",
+  "key": "estimate next length using measured item as reference"
+ },
+ "syllabus-g3-measures-perimeter-rectangle-compound": {
+  "title": "Just Enough Labels",
+  "play": "A plot of land starts with every side labelled in cm, and the child taps away any labels that can be worked out from the others, keeping as few as possible, then types the total distance round the edge.",
+  "key": "choose fewest side labels needed to total perimeter"
+ },
+ "decimal-unit-converter": {
+  "title": "Decimal Odometer",
+  "play": "A road sign says something like 2 km 350 m, and the child spins the whole-number wheel and the three decimal wheels of a taxi odometer until it shows the same distance in kilometres.",
+  "key": "set decimal wheels for a mixed-unit measure"
+ },
+ "syllabus-g5-has-reliable-body-ruler": {
+  "title": "Steady Steps",
+  "play": "The child walks a hallway three times each using hand spans, strides and hops, watches the three counts for each appear, then picks the body ruler whose counts agree best and uses it to estimate a door.",
+  "key": "choose the body benchmark whose repeat counts agree"
+ },
+ "syllabus-g5-relates-millilitres-cubic-centimetres": {
+  "title": "Dunk the Block",
+  "play": "A jug holds water at a marked level, and the child drags the level line to where they think it will rise when a block of a stated cm³ is dunked in, then the block splashes in to check.",
+  "key": "predict water level after dunking solid of known cm³"
+ }
+}

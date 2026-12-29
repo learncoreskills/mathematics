@@ -1,0 +1,15 @@
+{
+  "id": "syllabus-g3-uses-compass-directions-quarter-half-turns",
+  "version": "2.0.0",
+  "interfaceVersion": 1,
+  "format": "choice",
+  "grade": "G3",
+  "competencyIds": [
+    "math.geometry.uses-compass-directions-quarter-half-turns"
+  ],
+  "tiers": [
+    1,
+    2
+  ],
+  "icon": "🧭"
+}

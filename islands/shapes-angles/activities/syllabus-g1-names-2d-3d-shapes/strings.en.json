@@ -1,0 +1,21 @@
+{
+  "label": "Tide Treasures: Flat or Solid?",
+  "ui.title.geo.shapecart": "Tide Treasures",
+  "q.shapecart": "{n} shapes float in. For each one, tap Flat or Solid. Then tap its name.",
+  "cart.flat": "Flat",
+  "cart.solid": "Solid",
+  "cart.kinds": "Flat or solid",
+  "cart.names": "Shape names",
+  "cart.shape": "Shape",
+  "cart.row": "Floating shapes",
+  "cart.pyramid": "Pyramid",
+  "reason.is-flat": "One of these is thin, like a drawing on paper. That makes it flat.",
+  "reason.is-solid": "One of these is thick. You could hold it, so it is a solid.",
+  "reason.solid-name": "Look at each solid again. Is it round? Does it have a point? Are its faces squares?",
+  "reason.round": "A circle is round, with no corners. The other flat shapes have corners.",
+  "reason.four-sides": "A square has 4 sides of the same length. These rectangles have 2 long sides and 2 short sides.",
+  "reason.count-sides": "Count the straight sides of each flat shape. Then say its name.",
+  "hint.1": "A flat shape is thin, like a drawing. A solid is thick, and you could hold it.",
+  "hint.2": "For a flat shape, count the straight sides. A circle has none.",
+  "hint.3": "For a solid, look for round parts, points and square faces."
+}

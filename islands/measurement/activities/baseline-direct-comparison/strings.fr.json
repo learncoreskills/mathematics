@@ -1,0 +1,18 @@
+{
+  "label": "Comparaison directe",
+  "prompt.length": "Lequel est le plus long ?",
+  "prompt.weight": "Lequel est le plus lourd ?",
+  "prompt.capacity": "Lequel contient le plus ?",
+  "length.0": "🐛 le ver",
+  "length.1": "🐍 le serpent",
+  "length.2": "✏️ le crayon",
+  "length.3": "🪱 la corde",
+  "weight.0": "🪶 la plume",
+  "weight.1": "📚 le livre",
+  "weight.2": "🐘 l'éléphant",
+  "weight.3": "🪨 le rocher",
+  "capacity.0": "☕ la tasse",
+  "capacity.1": "🪣 le seau",
+  "capacity.2": "🧴 la bouteille",
+  "capacity.3": "🛁 la baignoire"
+}

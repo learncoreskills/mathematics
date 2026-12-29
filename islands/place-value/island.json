@@ -1,0 +1,14 @@
+{
+  "id": "pv",
+  "order": 2,
+  "name": {
+    "en": "Blockopolis",
+    "fr": "Blockopolis"
+  },
+  "emblem": "🧱",
+  "colour": "#e8912d",
+  "quest": {
+    "group": "math-1",
+    "islander": "bilal"
+  }
+}

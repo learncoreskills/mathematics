@@ -1,0 +1,6 @@
+{
+  "label": "Square Numbers",
+  "recognize": "Is {n} a square number?",
+  "yes": "Yes",
+  "no": "No"
+}

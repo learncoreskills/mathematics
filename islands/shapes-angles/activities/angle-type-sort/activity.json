@@ -1,0 +1,15 @@
+{
+  "id": "angle-type-sort",
+  "version": "2.0.0",
+  "interfaceVersion": 1,
+  "format": "choice",
+  "grade": "G4",
+  "competencyIds": [
+    "math.geometry.names-acute-right-obtuse-straight-reflex-angles"
+  ],
+  "tiers": [
+    1,
+    2
+  ],
+  "icon": "📐"
+}

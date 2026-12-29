@@ -1,0 +1,10 @@
+{
+  "label": "Nombres ordinaux",
+  "numberToWord": "Quel est l'ordinal (la position) du nombre {n} ?",
+  "wordToNumber": "Quel nombre est le {ordinal} ?",
+  "ordinal": "{n}{suffix}",
+  "suffix.st": "er",
+  "suffix.nd": "e",
+  "suffix.rd": "e",
+  "suffix.th": "e"
+}

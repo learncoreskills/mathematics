@@ -1,0 +1,15 @@
+{
+  "id": "number-family-sort",
+  "version": "2.0.0",
+  "interfaceVersion": 1,
+  "format": "choice",
+  "grade": "G6",
+  "competencyIds": [
+    "math.number-sense.reads-orders-numbers-to-ten-million"
+  ],
+  "tiers": [
+    1,
+    2
+  ],
+  "icon": "🗂️"
+}

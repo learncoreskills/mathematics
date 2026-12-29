@@ -1,0 +1,23 @@
+{
+  "label": "La chanson de la semaine",
+  "ui.title.tim.weeksong": "Attrape la chanson de la semaine",
+  "q.wsStart": "Chante la semaine ! Le premier jour est {day}. Attrape le jour suivant.",
+  "q.wsRound": "Le premier jour est {day}. Chante tout le tour de la semaine.",
+  "q.wsHidden": "Continue après {day}. Les jours attrapés se cachent. Garde ta place !",
+  "ws.w.how": "Touche le jour qui vient après. Touche 🔊 pour l'écouter.",
+  "ws.w.first": "Premier jour :",
+  "ws.w.line": "Ta chanson",
+  "ws.w.gap": "Note vide",
+  "ws.w.hidden": "Jour caché",
+  "ws.w.sky": "Jours qui tombent",
+  "ws.w.hear": "Écouter",
+  "ws.w.caught": "Attrapé :",
+  "ws.w.lang": "fr-CA",
+  "reason.again": "Ce jour vient d'être chanté. Chante le jour qui vient après.",
+  "reason.back": "Ce jour est déjà passé dans la chanson. Continue vers l'avant.",
+  "reason.skip": "Un jour a été sauté. Dis les jours un par un.",
+  "hint.1": "Chante la semaine à partir du premier jour.",
+  "hint.2": "Dis le dernier jour attrapé. Quel jour vient juste après ?",
+  "hint.3": "Chante : lundi, mardi, mercredi, jeudi, vendredi, samedi, dimanche, puis encore lundi.",
+  "description": "Chante la semaine et mets les cartes des jours dans l’ordre."
+}

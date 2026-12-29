@@ -1,0 +1,15 @@
+{
+  "id": "bracket-bandit",
+  "version": "2.0.0",
+  "interfaceVersion": 1,
+  "format": "choice",
+  "grade": "G6",
+  "competencyIds": [
+    "math.mathematical-reasoning.applies-order-of-operations"
+  ],
+  "tiers": [
+    1,
+    2
+  ],
+  "icon": "🦹"
+}

@@ -1,0 +1,15 @@
+{
+  "id": "symmetric-completion",
+  "version": "2.0.0",
+  "interfaceVersion": 1,
+  "format": "choice",
+  "grade": "G4",
+  "competencyIds": [
+    "math.geometry.translates-reflects-shape-on-grid"
+  ],
+  "tiers": [
+    1,
+    2
+  ],
+  "icon": "🦋"
+}

@@ -1,0 +1,1889 @@
+[
+  {
+    "key": "b0",
+    "tier": 1,
+    "ids": [
+      "_,_,_,lander,_,_,_,_,_,_,_",
+      "_,_,lander,_,_,_,_,_,_,_,_",
+      "_,_,_,_,lander,_,_,_,_,_,_",
+      "_,_,_,_,_,_,_,_,lander,_,_",
+      "lander,_,_,_,_,_,_,_,_,_,_",
+      "_,_,_,_,_,_,_,_,_,_,lander"
+    ],
+    "correctIndex": 0,
+    "scene": {
+      "type": "slot-order",
+      "variant": "track",
+      "slots": [
+        {
+          "id": "s0",
+          "glyph": "0"
+        },
+        {
+          "id": "s1",
+          "glyph": "1"
+        },
+        {
+          "id": "s2",
+          "glyph": "2"
+        },
+        {
+          "id": "s3",
+          "glyph": "3"
+        },
+        {
+          "id": "s4",
+          "glyph": "4"
+        },
+        {
+          "id": "s5",
+          "glyph": "5"
+        },
+        {
+          "id": "s6",
+          "glyph": "6"
+        },
+        {
+          "id": "s7",
+          "glyph": "7"
+        },
+        {
+          "id": "s8",
+          "glyph": "8"
+        },
+        {
+          "id": "s9",
+          "glyph": "9"
+        },
+        {
+          "id": "s10",
+          "glyph": "10"
+        }
+      ],
+      "cards": [
+        {
+          "id": "lander",
+          "glyph": "🚀"
+        }
+      ],
+      "solution": [
+        "_",
+        "_",
+        "_",
+        "lander",
+        "_",
+        "_",
+        "_",
+        "_",
+        "_",
+        "_",
+        "_"
+      ],
+      "hints": {
+        "wrong": "number-line-lander.far"
+      },
+      "misses": {
+        "_,_,lander,_,_,_,_,_,_,_,_": "number-line-lander.near",
+        "_,_,_,_,lander,_,_,_,_,_,_": "number-line-lander.near",
+        "_,_,_,_,_,_,_,_,lander,_,_": "number-line-lander.far",
+        "lander,_,_,_,_,_,_,_,_,_,_": "number-line-lander.far",
+        "_,_,_,_,_,_,_,_,_,_,lander": "number-line-lander.far"
+      },
+      "layoutSeed": 514362,
+      "background": "track"
+    },
+    "feedback": {
+      "_,_,lander,_,_,_,_,_,_,_,_": "number-line-lander.near",
+      "_,_,_,_,lander,_,_,_,_,_,_": "number-line-lander.near",
+      "_,_,_,_,_,_,_,_,lander,_,_": "number-line-lander.far",
+      "lander,_,_,_,_,_,_,_,_,_,_": "number-line-lander.far",
+      "_,_,_,_,_,_,_,_,_,_,lander": "number-line-lander.far"
+    }
+  },
+  {
+    "key": "b1",
+    "tier": 1,
+    "ids": [
+      "_,_,_,_,_,_,_,lander,_,_,_",
+      "_,_,_,_,_,_,lander,_,_,_,_",
+      "_,_,_,_,_,_,_,_,lander,_,_",
+      "_,_,lander,_,_,_,_,_,_,_,_",
+      "lander,_,_,_,_,_,_,_,_,_,_",
+      "_,_,_,_,_,_,_,_,_,_,lander"
+    ],
+    "correctIndex": 0,
+    "scene": {
+      "type": "slot-order",
+      "variant": "track",
+      "slots": [
+        {
+          "id": "s0",
+          "glyph": "0"
+        },
+        {
+          "id": "s1",
+          "glyph": "1"
+        },
+        {
+          "id": "s2",
+          "glyph": "2"
+        },
+        {
+          "id": "s3",
+          "glyph": "3"
+        },
+        {
+          "id": "s4",
+          "glyph": "4"
+        },
+        {
+          "id": "s5",
+          "glyph": "5"
+        },
+        {
+          "id": "s6",
+          "glyph": "6"
+        },
+        {
+          "id": "s7",
+          "glyph": "7"
+        },
+        {
+          "id": "s8",
+          "glyph": "8"
+        },
+        {
+          "id": "s9",
+          "glyph": "9"
+        },
+        {
+          "id": "s10",
+          "glyph": "10"
+        }
+      ],
+      "cards": [
+        {
+          "id": "lander",
+          "glyph": "🚀"
+        }
+      ],
+      "solution": [
+        "_",
+        "_",
+        "_",
+        "_",
+        "_",
+        "_",
+        "_",
+        "lander",
+        "_",
+        "_",
+        "_"
+      ],
+      "hints": {
+        "wrong": "number-line-lander.far"
+      },
+      "misses": {
+        "_,_,_,_,_,_,lander,_,_,_,_": "number-line-lander.near",
+        "_,_,_,_,_,_,_,_,lander,_,_": "number-line-lander.near",
+        "_,_,lander,_,_,_,_,_,_,_,_": "number-line-lander.far",
+        "lander,_,_,_,_,_,_,_,_,_,_": "number-line-lander.far",
+        "_,_,_,_,_,_,_,_,_,_,lander": "number-line-lander.far"
+      },
+      "layoutSeed": 514366,
+      "background": "track"
+    },
+    "feedback": {
+      "_,_,_,_,_,_,lander,_,_,_,_": "number-line-lander.near",
+      "_,_,_,_,_,_,_,_,lander,_,_": "number-line-lander.near",
+      "_,_,lander,_,_,_,_,_,_,_,_": "number-line-lander.far",
+      "lander,_,_,_,_,_,_,_,_,_,_": "number-line-lander.far",
+      "_,_,_,_,_,_,_,_,_,_,lander": "number-line-lander.far"
+    }
+  },
+  {
+    "key": "b2",
+    "tier": 1,
+    "ids": [
+      "_,_,_,_,_,_,_,_,_,lander,_",
+      "_,_,_,_,_,_,_,_,lander,_,_",
+      "_,_,_,_,_,_,_,_,_,_,lander",
+      "_,_,_,_,lander,_,_,_,_,_,_",
+      "lander,_,_,_,_,_,_,_,_,_,_"
+    ],
+    "correctIndex": 0,
+    "scene": {
+      "type": "slot-order",
+      "variant": "track",
+      "slots": [
+        {
+          "id": "s0",
+          "glyph": "0"
+        },
+        {
+          "id": "s1",
+          "glyph": "1"
+        },
+        {
+          "id": "s2",
+          "glyph": "2"
+        },
+        {
+          "id": "s3",
+          "glyph": "3"
+        },
+        {
+          "id": "s4",
+          "glyph": "4"
+        },
+        {
+          "id": "s5",
+          "glyph": "5"
+        },
+        {
+          "id": "s6",
+          "glyph": "6"
+        },
+        {
+          "id": "s7",
+          "glyph": "7"
+        },
+        {
+          "id": "s8",
+          "glyph": "8"
+        },
+        {
+          "id": "s9",
+          "glyph": "9"
+        },
+        {
+          "id": "s10",
+          "glyph": "10"
+        }
+      ],
+      "cards": [
+        {
+          "id": "lander",
+          "glyph": "🚀"
+        }
+      ],
+      "solution": [
+        "_",
+        "_",
+        "_",
+        "_",
+        "_",
+        "_",
+        "_",
+        "_",
+        "_",
+        "lander",
+        "_"
+      ],
+      "hints": {
+        "wrong": "number-line-lander.far"
+      },
+      "misses": {
+        "_,_,_,_,_,_,_,_,lander,_,_": "number-line-lander.near",
+        "_,_,_,_,_,_,_,_,_,_,lander": "number-line-lander.near",
+        "_,_,_,_,lander,_,_,_,_,_,_": "number-line-lander.far",
+        "lander,_,_,_,_,_,_,_,_,_,_": "number-line-lander.far"
+      },
+      "layoutSeed": 514368,
+      "background": "track"
+    },
+    "feedback": {
+      "_,_,_,_,_,_,_,_,lander,_,_": "number-line-lander.near",
+      "_,_,_,_,_,_,_,_,_,_,lander": "number-line-lander.near",
+      "_,_,_,_,lander,_,_,_,_,_,_": "number-line-lander.far",
+      "lander,_,_,_,_,_,_,_,_,_,_": "number-line-lander.far"
+    }
+  },
+  {
+    "key": "b3",
+    "tier": 1,
+    "ids": [
+      "_,_,lander,_,_,_,_,_,_,_,_",
+      "_,lander,_,_,_,_,_,_,_,_,_",
+      "_,_,_,lander,_,_,_,_,_,_,_",
+      "_,_,_,_,_,_,_,lander,_,_,_",
+      "lander,_,_,_,_,_,_,_,_,_,_",
+      "_,_,_,_,_,_,_,_,_,_,lander"
+    ],
+    "correctIndex": 0,
+    "scene": {
+      "type": "slot-order",
+      "variant": "track",
+      "slots": [
+        {
+          "id": "s10",
+          "glyph": "10"
+        },
+        {
+          "id": "s11",
+          "glyph": "11"
+        },
+        {
+          "id": "s12",
+          "glyph": "12"
+        },
+        {
+          "id": "s13",
+          "glyph": "13"
+        },
+        {
+          "id": "s14",
+          "glyph": "14"
+        },
+        {
+          "id": "s15",
+          "glyph": "15"
+        },
+        {
+          "id": "s16",
+          "glyph": "16"
+        },
+        {
+          "id": "s17",
+          "glyph": "17"
+        },
+        {
+          "id": "s18",
+          "glyph": "18"
+        },
+        {
+          "id": "s19",
+          "glyph": "19"
+        },
+        {
+          "id": "s20",
+          "glyph": "20"
+        }
+      ],
+      "cards": [
+        {
+          "id": "lander",
+          "glyph": "🚀"
+        }
+      ],
+      "solution": [
+        "_",
+        "_",
+        "lander",
+        "_",
+        "_",
+        "_",
+        "_",
+        "_",
+        "_",
+        "_",
+        "_"
+      ],
+      "hints": {
+        "wrong": "number-line-lander.far"
+      },
+      "misses": {
+        "_,lander,_,_,_,_,_,_,_,_,_": "number-line-lander.near",
+        "_,_,_,lander,_,_,_,_,_,_,_": "number-line-lander.near",
+        "_,_,_,_,_,_,_,lander,_,_,_": "number-line-lander.far",
+        "lander,_,_,_,_,_,_,_,_,_,_": "number-line-lander.far",
+        "_,_,_,_,_,_,_,_,_,_,lander": "number-line-lander.far"
+      },
+      "layoutSeed": 514681,
+      "background": "track"
+    },
+    "feedback": {
+      "_,lander,_,_,_,_,_,_,_,_,_": "number-line-lander.near",
+      "_,_,_,lander,_,_,_,_,_,_,_": "number-line-lander.near",
+      "_,_,_,_,_,_,_,lander,_,_,_": "number-line-lander.far",
+      "lander,_,_,_,_,_,_,_,_,_,_": "number-line-lander.far",
+      "_,_,_,_,_,_,_,_,_,_,lander": "number-line-lander.far"
+    }
+  },
+  {
+    "key": "b4",
+    "tier": 1,
+    "ids": [
+      "_,_,_,_,_,_,lander,_,_,_,_",
+      "_,_,_,_,_,lander,_,_,_,_,_",
+      "_,_,_,_,_,_,_,lander,_,_,_",
+      "_,lander,_,_,_,_,_,_,_,_,_",
+      "lander,_,_,_,_,_,_,_,_,_,_",
+      "_,_,_,_,_,_,_,_,_,_,lander"
+    ],
+    "correctIndex": 0,
+    "scene": {
+      "type": "slot-order",
+      "variant": "track",
+      "slots": [
+        {
+          "id": "s10",
+          "glyph": "10"
+        },
+        {
+          "id": "s11",
+          "glyph": "11"
+        },
+        {
+          "id": "s12",
+          "glyph": "12"
+        },
+        {
+          "id": "s13",
+          "glyph": "13"
+        },
+        {
+          "id": "s14",
+          "glyph": "14"
+        },
+        {
+          "id": "s15",
+          "glyph": "15"
+        },
+        {
+          "id": "s16",
+          "glyph": "16"
+        },
+        {
+          "id": "s17",
+          "glyph": "17"
+        },
+        {
+          "id": "s18",
+          "glyph": "18"
+        },
+        {
+          "id": "s19",
+          "glyph": "19"
+        },
+        {
+          "id": "s20",
+          "glyph": "20"
+        }
+      ],
+      "cards": [
+        {
+          "id": "lander",
+          "glyph": "🚀"
+        }
+      ],
+      "solution": [
+        "_",
+        "_",
+        "_",
+        "_",
+        "_",
+        "_",
+        "lander",
+        "_",
+        "_",
+        "_",
+        "_"
+      ],
+      "hints": {
+        "wrong": "number-line-lander.far"
+      },
+      "misses": {
+        "_,_,_,_,_,lander,_,_,_,_,_": "number-line-lander.near",
+        "_,_,_,_,_,_,_,lander,_,_,_": "number-line-lander.near",
+        "_,lander,_,_,_,_,_,_,_,_,_": "number-line-lander.far",
+        "lander,_,_,_,_,_,_,_,_,_,_": "number-line-lander.far",
+        "_,_,_,_,_,_,_,_,_,_,lander": "number-line-lander.far"
+      },
+      "layoutSeed": 514685,
+      "background": "track"
+    },
+    "feedback": {
+      "_,_,_,_,_,lander,_,_,_,_,_": "number-line-lander.near",
+      "_,_,_,_,_,_,_,lander,_,_,_": "number-line-lander.near",
+      "_,lander,_,_,_,_,_,_,_,_,_": "number-line-lander.far",
+      "lander,_,_,_,_,_,_,_,_,_,_": "number-line-lander.far",
+      "_,_,_,_,_,_,_,_,_,_,lander": "number-line-lander.far"
+    }
+  },
+  {
+    "key": "b5",
+    "tier": 1,
+    "ids": [
+      "_,_,_,_,_,_,_,_,_,lander,_",
+      "_,_,_,_,_,_,_,_,lander,_,_",
+      "_,_,_,_,_,_,_,_,_,_,lander",
+      "_,_,_,_,lander,_,_,_,_,_,_",
+      "lander,_,_,_,_,_,_,_,_,_,_"
+    ],
+    "correctIndex": 0,
+    "scene": {
+      "type": "slot-order",
+      "variant": "track",
+      "slots": [
+        {
+          "id": "s10",
+          "glyph": "10"
+        },
+        {
+          "id": "s11",
+          "glyph": "11"
+        },
+        {
+          "id": "s12",
+          "glyph": "12"
+        },
+        {
+          "id": "s13",
+          "glyph": "13"
+        },
+        {
+          "id": "s14",
+          "glyph": "14"
+        },
+        {
+          "id": "s15",
+          "glyph": "15"
+        },
+        {
+          "id": "s16",
+          "glyph": "16"
+        },
+        {
+          "id": "s17",
+          "glyph": "17"
+        },
+        {
+          "id": "s18",
+          "glyph": "18"
+        },
+        {
+          "id": "s19",
+          "glyph": "19"
+        },
+        {
+          "id": "s20",
+          "glyph": "20"
+        }
+      ],
+      "cards": [
+        {
+          "id": "lander",
+          "glyph": "🚀"
+        }
+      ],
+      "solution": [
+        "_",
+        "_",
+        "_",
+        "_",
+        "_",
+        "_",
+        "_",
+        "_",
+        "_",
+        "lander",
+        "_"
+      ],
+      "hints": {
+        "wrong": "number-line-lander.far"
+      },
+      "misses": {
+        "_,_,_,_,_,_,_,_,lander,_,_": "number-line-lander.near",
+        "_,_,_,_,_,_,_,_,_,_,lander": "number-line-lander.near",
+        "_,_,_,_,lander,_,_,_,_,_,_": "number-line-lander.far",
+        "lander,_,_,_,_,_,_,_,_,_,_": "number-line-lander.far"
+      },
+      "layoutSeed": 514688,
+      "background": "track"
+    },
+    "feedback": {
+      "_,_,_,_,_,_,_,_,lander,_,_": "number-line-lander.near",
+      "_,_,_,_,_,_,_,_,_,_,lander": "number-line-lander.near",
+      "_,_,_,_,lander,_,_,_,_,_,_": "number-line-lander.far",
+      "lander,_,_,_,_,_,_,_,_,_,_": "number-line-lander.far"
+    }
+  },
+  {
+    "key": "b6",
+    "tier": 2,
+    "ids": [
+      "_,_,_,_,lander,_,_,_,_,_,_",
+      "_,_,_,lander,_,_,_,_,_,_,_",
+      "_,_,_,_,_,lander,_,_,_,_,_",
+      "lander,_,_,_,_,_,_,_,_,_,_",
+      "_,_,_,_,_,_,_,_,_,lander,_",
+      "_,_,_,_,_,_,_,_,_,_,lander"
+    ],
+    "correctIndex": 0,
+    "scene": {
+      "type": "slot-order",
+      "variant": "track",
+      "slots": [
+        {
+          "id": "s0",
+          "glyph": "0"
+        },
+        {
+          "id": "s1"
+        },
+        {
+          "id": "s2"
+        },
+        {
+          "id": "s3"
+        },
+        {
+          "id": "s4"
+        },
+        {
+          "id": "s5"
+        },
+        {
+          "id": "s6"
+        },
+        {
+          "id": "s7"
+        },
+        {
+          "id": "s8"
+        },
+        {
+          "id": "s9"
+        },
+        {
+          "id": "s10",
+          "glyph": "10"
+        }
+      ],
+      "cards": [
+        {
+          "id": "lander",
+          "glyph": "🚀"
+        }
+      ],
+      "solution": [
+        "_",
+        "_",
+        "_",
+        "_",
+        "lander",
+        "_",
+        "_",
+        "_",
+        "_",
+        "_",
+        "_"
+      ],
+      "hints": {
+        "wrong": "number-line-lander.far"
+      },
+      "misses": {
+        "_,_,_,lander,_,_,_,_,_,_,_": "number-line-lander.near",
+        "_,_,_,_,_,lander,_,_,_,_,_": "number-line-lander.near",
+        "lander,_,_,_,_,_,_,_,_,_,_": "number-line-lander.far",
+        "_,_,_,_,_,_,_,_,_,lander,_": "number-line-lander.far",
+        "_,_,_,_,_,_,_,_,_,_,lander": "number-line-lander.far"
+      },
+      "layoutSeed": 515324,
+      "background": "track"
+    },
+    "feedback": {
+      "_,_,_,lander,_,_,_,_,_,_,_": "number-line-lander.near",
+      "_,_,_,_,_,lander,_,_,_,_,_": "number-line-lander.near",
+      "lander,_,_,_,_,_,_,_,_,_,_": "number-line-lander.far",
+      "_,_,_,_,_,_,_,_,_,lander,_": "number-line-lander.far",
+      "_,_,_,_,_,_,_,_,_,_,lander": "number-line-lander.far"
+    }
+  },
+  {
+    "key": "b7",
+    "tier": 2,
+    "ids": [
+      "_,_,_,_,_,_,_,lander,_,_,_",
+      "_,_,_,_,_,_,lander,_,_,_,_",
+      "_,_,_,_,_,_,_,_,lander,_,_",
+      "_,_,_,_,_,_,_,_,_,_,lander",
+      "_,_,lander,_,_,_,_,_,_,_,_",
+      "lander,_,_,_,_,_,_,_,_,_,_"
+    ],
+    "correctIndex": 0,
+    "scene": {
+      "type": "slot-order",
+      "variant": "track",
+      "slots": [
+        {
+          "id": "s10",
+          "glyph": "10"
+        },
+        {
+          "id": "s11"
+        },
+        {
+          "id": "s12"
+        },
+        {
+          "id": "s13"
+        },
+        {
+          "id": "s14"
+        },
+        {
+          "id": "s15"
+        },
+        {
+          "id": "s16"
+        },
+        {
+          "id": "s17"
+        },
+        {
+          "id": "s18"
+        },
+        {
+          "id": "s19"
+        },
+        {
+          "id": "s20",
+          "glyph": "20"
+        }
+      ],
+      "cards": [
+        {
+          "id": "lander",
+          "glyph": "🚀"
+        }
+      ],
+      "solution": [
+        "_",
+        "_",
+        "_",
+        "_",
+        "_",
+        "_",
+        "_",
+        "lander",
+        "_",
+        "_",
+        "_"
+      ],
+      "hints": {
+        "wrong": "number-line-lander.far"
+      },
+      "misses": {
+        "_,_,_,_,_,_,lander,_,_,_,_": "number-line-lander.near",
+        "_,_,_,_,_,_,_,_,lander,_,_": "number-line-lander.near",
+        "_,_,_,_,_,_,_,_,_,_,lander": "number-line-lander.far",
+        "_,_,lander,_,_,_,_,_,_,_,_": "number-line-lander.far",
+        "lander,_,_,_,_,_,_,_,_,_,_": "number-line-lander.far"
+      },
+      "layoutSeed": 515647,
+      "background": "track"
+    },
+    "feedback": {
+      "_,_,_,_,_,_,lander,_,_,_,_": "number-line-lander.near",
+      "_,_,_,_,_,_,_,_,lander,_,_": "number-line-lander.near",
+      "_,_,_,_,_,_,_,_,_,_,lander": "number-line-lander.far",
+      "_,_,lander,_,_,_,_,_,_,_,_": "number-line-lander.far",
+      "lander,_,_,_,_,_,_,_,_,_,_": "number-line-lander.far"
+    }
+  },
+  {
+    "key": "b8",
+    "tier": 2,
+    "ids": [
+      "_,_,_,lander,_,_,_,_,_,_,_",
+      "_,_,lander,_,_,_,_,_,_,_,_",
+      "_,_,_,_,lander,_,_,_,_,_,_",
+      "lander,_,_,_,_,_,_,_,_,_,_",
+      "_,_,_,_,_,_,_,_,lander,_,_",
+      "_,_,_,_,_,_,_,_,_,_,lander"
+    ],
+    "correctIndex": 0,
+    "scene": {
+      "type": "slot-order",
+      "variant": "track",
+      "slots": [
+        {
+          "id": "s20",
+          "glyph": "20"
+        },
+        {
+          "id": "s21"
+        },
+        {
+          "id": "s22"
+        },
+        {
+          "id": "s23"
+        },
+        {
+          "id": "s24"
+        },
+        {
+          "id": "s25"
+        },
+        {
+          "id": "s26"
+        },
+        {
+          "id": "s27"
+        },
+        {
+          "id": "s28"
+        },
+        {
+          "id": "s29"
+        },
+        {
+          "id": "s30",
+          "glyph": "30"
+        }
+      ],
+      "cards": [
+        {
+          "id": "lander",
+          "glyph": "🚀"
+        }
+      ],
+      "solution": [
+        "_",
+        "_",
+        "_",
+        "lander",
+        "_",
+        "_",
+        "_",
+        "_",
+        "_",
+        "_",
+        "_"
+      ],
+      "hints": {
+        "wrong": "number-line-lander.far"
+      },
+      "misses": {
+        "_,_,lander,_,_,_,_,_,_,_,_": "number-line-lander.near",
+        "_,_,_,_,lander,_,_,_,_,_,_": "number-line-lander.near",
+        "lander,_,_,_,_,_,_,_,_,_,_": "number-line-lander.far",
+        "_,_,_,_,_,_,_,_,lander,_,_": "number-line-lander.far",
+        "_,_,_,_,_,_,_,_,_,_,lander": "number-line-lander.far"
+      },
+      "layoutSeed": 515963,
+      "background": "track"
+    },
+    "feedback": {
+      "_,_,lander,_,_,_,_,_,_,_,_": "number-line-lander.near",
+      "_,_,_,_,lander,_,_,_,_,_,_": "number-line-lander.near",
+      "lander,_,_,_,_,_,_,_,_,_,_": "number-line-lander.far",
+      "_,_,_,_,_,_,_,_,lander,_,_": "number-line-lander.far",
+      "_,_,_,_,_,_,_,_,_,_,lander": "number-line-lander.far"
+    }
+  },
+  {
+    "key": "b9",
+    "tier": 2,
+    "ids": [
+      "_,_,_,_,_,_,_,_,lander,_,_",
+      "_,_,_,_,_,_,_,lander,_,_,_",
+      "_,_,_,_,_,_,_,_,_,lander,_",
+      "_,_,_,_,_,_,_,_,_,_,lander",
+      "_,_,_,lander,_,_,_,_,_,_,_",
+      "lander,_,_,_,_,_,_,_,_,_,_"
+    ],
+    "correctIndex": 0,
+    "scene": {
+      "type": "slot-order",
+      "variant": "track",
+      "slots": [
+        {
+          "id": "s30",
+          "glyph": "30"
+        },
+        {
+          "id": "s31"
+        },
+        {
+          "id": "s32"
+        },
+        {
+          "id": "s33"
+        },
+        {
+          "id": "s34"
+        },
+        {
+          "id": "s35"
+        },
+        {
+          "id": "s36"
+        },
+        {
+          "id": "s37"
+        },
+        {
+          "id": "s38"
+        },
+        {
+          "id": "s39"
+        },
+        {
+          "id": "s40",
+          "glyph": "40"
+        }
+      ],
+      "cards": [
+        {
+          "id": "lander",
+          "glyph": "🚀"
+        }
+      ],
+      "solution": [
+        "_",
+        "_",
+        "_",
+        "_",
+        "_",
+        "_",
+        "_",
+        "_",
+        "lander",
+        "_",
+        "_"
+      ],
+      "hints": {
+        "wrong": "number-line-lander.far"
+      },
+      "misses": {
+        "_,_,_,_,_,_,_,lander,_,_,_": "number-line-lander.near",
+        "_,_,_,_,_,_,_,_,_,lander,_": "number-line-lander.near",
+        "_,_,_,_,_,_,_,_,_,_,lander": "number-line-lander.far",
+        "_,_,_,lander,_,_,_,_,_,_,_": "number-line-lander.far",
+        "lander,_,_,_,_,_,_,_,_,_,_": "number-line-lander.far"
+      },
+      "layoutSeed": 516288,
+      "background": "track"
+    },
+    "feedback": {
+      "_,_,_,_,_,_,_,lander,_,_,_": "number-line-lander.near",
+      "_,_,_,_,_,_,_,_,_,lander,_": "number-line-lander.near",
+      "_,_,_,_,_,_,_,_,_,_,lander": "number-line-lander.far",
+      "_,_,_,lander,_,_,_,_,_,_,_": "number-line-lander.far",
+      "lander,_,_,_,_,_,_,_,_,_,_": "number-line-lander.far"
+    }
+  },
+  {
+    "key": "b10",
+    "tier": 2,
+    "ids": [
+      "_,_,_,_,_,_,lander,_,_,_,_",
+      "_,_,_,_,_,lander,_,_,_,_,_",
+      "_,_,_,_,_,_,_,lander,_,_,_",
+      "_,_,_,_,_,_,_,_,_,_,lander",
+      "_,lander,_,_,_,_,_,_,_,_,_",
+      "lander,_,_,_,_,_,_,_,_,_,_"
+    ],
+    "correctIndex": 0,
+    "scene": {
+      "type": "slot-order",
+      "variant": "track",
+      "slots": [
+        {
+          "id": "s40",
+          "glyph": "40"
+        },
+        {
+          "id": "s41"
+        },
+        {
+          "id": "s42"
+        },
+        {
+          "id": "s43"
+        },
+        {
+          "id": "s44"
+        },
+        {
+          "id": "s45"
+        },
+        {
+          "id": "s46"
+        },
+        {
+          "id": "s47"
+        },
+        {
+          "id": "s48"
+        },
+        {
+          "id": "s49"
+        },
+        {
+          "id": "s50",
+          "glyph": "50"
+        }
+      ],
+      "cards": [
+        {
+          "id": "lander",
+          "glyph": "🚀"
+        }
+      ],
+      "solution": [
+        "_",
+        "_",
+        "_",
+        "_",
+        "_",
+        "_",
+        "lander",
+        "_",
+        "_",
+        "_",
+        "_"
+      ],
+      "hints": {
+        "wrong": "number-line-lander.far"
+      },
+      "misses": {
+        "_,_,_,_,_,lander,_,_,_,_,_": "number-line-lander.near",
+        "_,_,_,_,_,_,_,lander,_,_,_": "number-line-lander.near",
+        "_,_,_,_,_,_,_,_,_,_,lander": "number-line-lander.far",
+        "_,lander,_,_,_,_,_,_,_,_,_": "number-line-lander.far",
+        "lander,_,_,_,_,_,_,_,_,_,_": "number-line-lander.far"
+      },
+      "layoutSeed": 516606,
+      "background": "track"
+    },
+    "feedback": {
+      "_,_,_,_,_,lander,_,_,_,_,_": "number-line-lander.near",
+      "_,_,_,_,_,_,_,lander,_,_,_": "number-line-lander.near",
+      "_,_,_,_,_,_,_,_,_,_,lander": "number-line-lander.far",
+      "_,lander,_,_,_,_,_,_,_,_,_": "number-line-lander.far",
+      "lander,_,_,_,_,_,_,_,_,_,_": "number-line-lander.far"
+    }
+  },
+  {
+    "key": "b11",
+    "tier": 2,
+    "ids": [
+      "_,_,_,_,_,_,_,_,lander,_,_",
+      "_,_,_,_,_,_,_,lander,_,_,_",
+      "_,_,_,_,_,_,_,_,_,lander,_",
+      "_,_,_,_,_,_,_,_,_,_,lander",
+      "_,_,_,lander,_,_,_,_,_,_,_",
+      "lander,_,_,_,_,_,_,_,_,_,_"
+    ],
+    "correctIndex": 0,
+    "scene": {
+      "type": "slot-order",
+      "variant": "track",
+      "slots": [
+        {
+          "id": "s20",
+          "glyph": "20"
+        },
+        {
+          "id": "s21"
+        },
+        {
+          "id": "s22"
+        },
+        {
+          "id": "s23"
+        },
+        {
+          "id": "s24"
+        },
+        {
+          "id": "s25"
+        },
+        {
+          "id": "s26"
+        },
+        {
+          "id": "s27"
+        },
+        {
+          "id": "s28"
+        },
+        {
+          "id": "s29"
+        },
+        {
+          "id": "s30",
+          "glyph": "30"
+        }
+      ],
+      "cards": [
+        {
+          "id": "lander",
+          "glyph": "🚀"
+        }
+      ],
+      "solution": [
+        "_",
+        "_",
+        "_",
+        "_",
+        "_",
+        "_",
+        "_",
+        "_",
+        "lander",
+        "_",
+        "_"
+      ],
+      "hints": {
+        "wrong": "number-line-lander.far"
+      },
+      "misses": {
+        "_,_,_,_,_,_,_,lander,_,_,_": "number-line-lander.near",
+        "_,_,_,_,_,_,_,_,_,lander,_": "number-line-lander.near",
+        "_,_,_,_,_,_,_,_,_,_,lander": "number-line-lander.far",
+        "_,_,_,lander,_,_,_,_,_,_,_": "number-line-lander.far",
+        "lander,_,_,_,_,_,_,_,_,_,_": "number-line-lander.far"
+      },
+      "layoutSeed": 515968,
+      "background": "track"
+    },
+    "feedback": {
+      "_,_,_,_,_,_,_,lander,_,_,_": "number-line-lander.near",
+      "_,_,_,_,_,_,_,_,_,lander,_": "number-line-lander.near",
+      "_,_,_,_,_,_,_,_,_,_,lander": "number-line-lander.far",
+      "_,_,_,lander,_,_,_,_,_,_,_": "number-line-lander.far",
+      "lander,_,_,_,_,_,_,_,_,_,_": "number-line-lander.far"
+    }
+  },
+  {
+    "key": "b12",
+    "tier": 2,
+    "ids": [
+      "_,_,lander,_,_,_,_,_,_,_,_",
+      "_,lander,_,_,_,_,_,_,_,_,_",
+      "_,_,_,lander,_,_,_,_,_,_,_",
+      "lander,_,_,_,_,_,_,_,_,_,_",
+      "_,_,_,_,_,_,_,lander,_,_,_",
+      "_,_,_,_,_,_,_,_,_,_,lander"
+    ],
+    "correctIndex": 0,
+    "scene": {
+      "type": "slot-order",
+      "variant": "track",
+      "slots": [
+        {
+          "id": "s30",
+          "glyph": "30"
+        },
+        {
+          "id": "s31"
+        },
+        {
+          "id": "s32"
+        },
+        {
+          "id": "s33"
+        },
+        {
+          "id": "s34"
+        },
+        {
+          "id": "s35"
+        },
+        {
+          "id": "s36"
+        },
+        {
+          "id": "s37"
+        },
+        {
+          "id": "s38"
+        },
+        {
+          "id": "s39"
+        },
+        {
+          "id": "s40",
+          "glyph": "40"
+        }
+      ],
+      "cards": [
+        {
+          "id": "lander",
+          "glyph": "🚀"
+        }
+      ],
+      "solution": [
+        "_",
+        "_",
+        "lander",
+        "_",
+        "_",
+        "_",
+        "_",
+        "_",
+        "_",
+        "_",
+        "_"
+      ],
+      "hints": {
+        "wrong": "number-line-lander.far"
+      },
+      "misses": {
+        "_,lander,_,_,_,_,_,_,_,_,_": "number-line-lander.near",
+        "_,_,_,lander,_,_,_,_,_,_,_": "number-line-lander.near",
+        "lander,_,_,_,_,_,_,_,_,_,_": "number-line-lander.far",
+        "_,_,_,_,_,_,_,lander,_,_,_": "number-line-lander.far",
+        "_,_,_,_,_,_,_,_,_,_,lander": "number-line-lander.far"
+      },
+      "layoutSeed": 516282,
+      "background": "track"
+    },
+    "feedback": {
+      "_,lander,_,_,_,_,_,_,_,_,_": "number-line-lander.near",
+      "_,_,_,lander,_,_,_,_,_,_,_": "number-line-lander.near",
+      "lander,_,_,_,_,_,_,_,_,_,_": "number-line-lander.far",
+      "_,_,_,_,_,_,_,lander,_,_,_": "number-line-lander.far",
+      "_,_,_,_,_,_,_,_,_,_,lander": "number-line-lander.far"
+    }
+  },
+  {
+    "key": "b13",
+    "tier": 2,
+    "ids": [
+      "_,_,lander,_,_,_,_,_,_,_,_",
+      "_,lander,_,_,_,_,_,_,_,_,_",
+      "_,_,_,lander,_,_,_,_,_,_,_",
+      "_,_,_,_,_,lander,_,_,_,_,_",
+      "_,_,_,_,_,_,_,lander,_,_,_",
+      "lander,_,_,_,_,_,_,_,_,_,_",
+      "_,_,_,_,_,_,_,_,_,_,lander"
+    ],
+    "correctIndex": 0,
+    "scene": {
+      "type": "slot-order",
+      "variant": "track",
+      "slots": [
+        {
+          "id": "s45"
+        },
+        {
+          "id": "s46"
+        },
+        {
+          "id": "s47"
+        },
+        {
+          "id": "s48"
+        },
+        {
+          "id": "s49"
+        },
+        {
+          "id": "s50",
+          "glyph": "50"
+        },
+        {
+          "id": "s51"
+        },
+        {
+          "id": "s52"
+        },
+        {
+          "id": "s53"
+        },
+        {
+          "id": "s54"
+        },
+        {
+          "id": "s55"
+        }
+      ],
+      "cards": [
+        {
+          "id": "lander",
+          "glyph": "🚀"
+        }
+      ],
+      "solution": [
+        "_",
+        "_",
+        "lander",
+        "_",
+        "_",
+        "_",
+        "_",
+        "_",
+        "_",
+        "_",
+        "_"
+      ],
+      "hints": {
+        "wrong": "number-line-lander.far"
+      },
+      "misses": {
+        "_,lander,_,_,_,_,_,_,_,_,_": "number-line-lander.near",
+        "_,_,_,lander,_,_,_,_,_,_,_": "number-line-lander.near",
+        "_,_,_,_,_,lander,_,_,_,_,_": "number-line-lander.far",
+        "_,_,_,_,_,_,_,lander,_,_,_": "number-line-lander.far",
+        "lander,_,_,_,_,_,_,_,_,_,_": "number-line-lander.far",
+        "_,_,_,_,_,_,_,_,_,_,lander": "number-line-lander.far"
+      },
+      "layoutSeed": 517723,
+      "background": "track"
+    },
+    "feedback": {
+      "_,lander,_,_,_,_,_,_,_,_,_": "number-line-lander.near",
+      "_,_,_,lander,_,_,_,_,_,_,_": "number-line-lander.near",
+      "_,_,_,_,_,lander,_,_,_,_,_": "number-line-lander.far",
+      "_,_,_,_,_,_,_,lander,_,_,_": "number-line-lander.far",
+      "lander,_,_,_,_,_,_,_,_,_,_": "number-line-lander.far",
+      "_,_,_,_,_,_,_,_,_,_,lander": "number-line-lander.far"
+    }
+  },
+  {
+    "key": "b14",
+    "tier": 2,
+    "ids": [
+      "_,_,_,_,_,_,_,_,lander,_,_",
+      "_,_,_,_,_,_,_,lander,_,_,_",
+      "_,_,_,_,_,_,_,_,_,lander,_",
+      "_,_,_,_,_,lander,_,_,_,_,_",
+      "_,_,_,lander,_,_,_,_,_,_,_",
+      "lander,_,_,_,_,_,_,_,_,_,_",
+      "_,_,_,_,_,_,_,_,_,_,lander"
+    ],
+    "correctIndex": 0,
+    "scene": {
+      "type": "slot-order",
+      "variant": "track",
+      "slots": [
+        {
+          "id": "s45"
+        },
+        {
+          "id": "s46"
+        },
+        {
+          "id": "s47"
+        },
+        {
+          "id": "s48"
+        },
+        {
+          "id": "s49"
+        },
+        {
+          "id": "s50",
+          "glyph": "50"
+        },
+        {
+          "id": "s51"
+        },
+        {
+          "id": "s52"
+        },
+        {
+          "id": "s53"
+        },
+        {
+          "id": "s54"
+        },
+        {
+          "id": "s55"
+        }
+      ],
+      "cards": [
+        {
+          "id": "lander",
+          "glyph": "🚀"
+        }
+      ],
+      "solution": [
+        "_",
+        "_",
+        "_",
+        "_",
+        "_",
+        "_",
+        "_",
+        "_",
+        "lander",
+        "_",
+        "_"
+      ],
+      "hints": {
+        "wrong": "number-line-lander.far"
+      },
+      "misses": {
+        "_,_,_,_,_,_,_,lander,_,_,_": "number-line-lander.near",
+        "_,_,_,_,_,_,_,_,_,lander,_": "number-line-lander.near",
+        "_,_,_,_,_,lander,_,_,_,_,_": "number-line-lander.far",
+        "_,_,_,lander,_,_,_,_,_,_,_": "number-line-lander.far",
+        "lander,_,_,_,_,_,_,_,_,_,_": "number-line-lander.far",
+        "_,_,_,_,_,_,_,_,_,_,lander": "number-line-lander.far"
+      },
+      "layoutSeed": 517729,
+      "background": "track"
+    },
+    "feedback": {
+      "_,_,_,_,_,_,_,lander,_,_,_": "number-line-lander.near",
+      "_,_,_,_,_,_,_,_,_,lander,_": "number-line-lander.near",
+      "_,_,_,_,_,lander,_,_,_,_,_": "number-line-lander.far",
+      "_,_,_,lander,_,_,_,_,_,_,_": "number-line-lander.far",
+      "lander,_,_,_,_,_,_,_,_,_,_": "number-line-lander.far",
+      "_,_,_,_,_,_,_,_,_,_,lander": "number-line-lander.far"
+    }
+  },
+  {
+    "key": "b15",
+    "tier": 2,
+    "ids": [
+      "_,_,_,_,_,_,_,_,_,lander,_",
+      "_,_,_,_,_,_,_,_,lander,_,_",
+      "_,_,_,_,_,_,_,_,_,_,lander",
+      "_,_,_,_,_,lander,_,_,_,_,_",
+      "_,_,_,_,lander,_,_,_,_,_,_",
+      "lander,_,_,_,_,_,_,_,_,_,_"
+    ],
+    "correctIndex": 0,
+    "scene": {
+      "type": "slot-order",
+      "variant": "track",
+      "slots": [
+        {
+          "id": "s45"
+        },
+        {
+          "id": "s46"
+        },
+        {
+          "id": "s47"
+        },
+        {
+          "id": "s48"
+        },
+        {
+          "id": "s49"
+        },
+        {
+          "id": "s50",
+          "glyph": "50"
+        },
+        {
+          "id": "s51"
+        },
+        {
+          "id": "s52"
+        },
+        {
+          "id": "s53"
+        },
+        {
+          "id": "s54"
+        },
+        {
+          "id": "s55"
+        }
+      ],
+      "cards": [
+        {
+          "id": "lander",
+          "glyph": "🚀"
+        }
+      ],
+      "solution": [
+        "_",
+        "_",
+        "_",
+        "_",
+        "_",
+        "_",
+        "_",
+        "_",
+        "_",
+        "lander",
+        "_"
+      ],
+      "hints": {
+        "wrong": "number-line-lander.far"
+      },
+      "misses": {
+        "_,_,_,_,_,_,_,_,lander,_,_": "number-line-lander.near",
+        "_,_,_,_,_,_,_,_,_,_,lander": "number-line-lander.near",
+        "_,_,_,_,_,lander,_,_,_,_,_": "number-line-lander.far",
+        "_,_,_,_,lander,_,_,_,_,_,_": "number-line-lander.far",
+        "lander,_,_,_,_,_,_,_,_,_,_": "number-line-lander.far"
+      },
+      "layoutSeed": 517730,
+      "background": "track"
+    },
+    "feedback": {
+      "_,_,_,_,_,_,_,_,lander,_,_": "number-line-lander.near",
+      "_,_,_,_,_,_,_,_,_,_,lander": "number-line-lander.near",
+      "_,_,_,_,_,lander,_,_,_,_,_": "number-line-lander.far",
+      "_,_,_,_,lander,_,_,_,_,_,_": "number-line-lander.far",
+      "lander,_,_,_,_,_,_,_,_,_,_": "number-line-lander.far"
+    }
+  },
+  {
+    "key": "b16",
+    "tier": 2,
+    "ids": [
+      "_,_,_,_,lander,_,_,_,_,_,_",
+      "_,_,_,lander,_,_,_,_,_,_,_",
+      "_,_,_,_,_,lander,_,_,_,_,_",
+      "lander,_,_,_,_,_,_,_,_,_,_",
+      "_,_,_,_,_,_,_,_,_,lander,_",
+      "_,_,_,_,_,_,_,_,_,_,lander"
+    ],
+    "correctIndex": 0,
+    "scene": {
+      "type": "slot-order",
+      "variant": "track",
+      "slots": [
+        {
+          "id": "s0",
+          "glyph": "0"
+        },
+        {
+          "id": "s1"
+        },
+        {
+          "id": "s2"
+        },
+        {
+          "id": "s3"
+        },
+        {
+          "id": "s4"
+        },
+        {
+          "id": "s5"
+        },
+        {
+          "id": "s6"
+        },
+        {
+          "id": "s7"
+        },
+        {
+          "id": "s8"
+        },
+        {
+          "id": "s9"
+        },
+        {
+          "id": "s10"
+        }
+      ],
+      "cards": [
+        {
+          "id": "lander",
+          "glyph": "🚀"
+        }
+      ],
+      "solution": [
+        "_",
+        "_",
+        "_",
+        "_",
+        "lander",
+        "_",
+        "_",
+        "_",
+        "_",
+        "_",
+        "_"
+      ],
+      "hints": {
+        "wrong": "number-line-lander.far"
+      },
+      "misses": {
+        "_,_,_,lander,_,_,_,_,_,_,_": "number-line-lander.near",
+        "_,_,_,_,_,lander,_,_,_,_,_": "number-line-lander.near",
+        "lander,_,_,_,_,_,_,_,_,_,_": "number-line-lander.far",
+        "_,_,_,_,_,_,_,_,_,lander,_": "number-line-lander.far",
+        "_,_,_,_,_,_,_,_,_,_,lander": "number-line-lander.far"
+      },
+      "layoutSeed": 516285,
+      "background": "track"
+    },
+    "feedback": {
+      "_,_,_,lander,_,_,_,_,_,_,_": "number-line-lander.near",
+      "_,_,_,_,_,lander,_,_,_,_,_": "number-line-lander.near",
+      "lander,_,_,_,_,_,_,_,_,_,_": "number-line-lander.far",
+      "_,_,_,_,_,_,_,_,_,lander,_": "number-line-lander.far",
+      "_,_,_,_,_,_,_,_,_,_,lander": "number-line-lander.far"
+    }
+  },
+  {
+    "key": "b17",
+    "tier": 2,
+    "ids": [
+      "_,_,_,_,_,_,_,_,lander,_,_",
+      "_,_,_,_,_,_,_,lander,_,_,_",
+      "_,_,_,_,_,_,_,_,_,lander,_",
+      "lander,_,_,_,_,_,_,_,_,_,_",
+      "_,_,_,lander,_,_,_,_,_,_,_",
+      "_,_,_,_,_,_,_,_,_,_,lander"
+    ],
+    "correctIndex": 0,
+    "scene": {
+      "type": "slot-order",
+      "variant": "track",
+      "slots": [
+        {
+          "id": "s0",
+          "glyph": "0"
+        },
+        {
+          "id": "s1"
+        },
+        {
+          "id": "s2"
+        },
+        {
+          "id": "s3"
+        },
+        {
+          "id": "s4"
+        },
+        {
+          "id": "s5"
+        },
+        {
+          "id": "s6"
+        },
+        {
+          "id": "s7"
+        },
+        {
+          "id": "s8"
+        },
+        {
+          "id": "s9"
+        },
+        {
+          "id": "s10"
+        }
+      ],
+      "cards": [
+        {
+          "id": "lander",
+          "glyph": "🚀"
+        }
+      ],
+      "solution": [
+        "_",
+        "_",
+        "_",
+        "_",
+        "_",
+        "_",
+        "_",
+        "_",
+        "lander",
+        "_",
+        "_"
+      ],
+      "hints": {
+        "wrong": "number-line-lander.far"
+      },
+      "misses": {
+        "_,_,_,_,_,_,_,lander,_,_,_": "number-line-lander.near",
+        "_,_,_,_,_,_,_,_,_,lander,_": "number-line-lander.near",
+        "lander,_,_,_,_,_,_,_,_,_,_": "number-line-lander.far",
+        "_,_,_,lander,_,_,_,_,_,_,_": "number-line-lander.far",
+        "_,_,_,_,_,_,_,_,_,_,lander": "number-line-lander.far"
+      },
+      "layoutSeed": 516289,
+      "background": "track"
+    },
+    "feedback": {
+      "_,_,_,_,_,_,_,lander,_,_,_": "number-line-lander.near",
+      "_,_,_,_,_,_,_,_,_,lander,_": "number-line-lander.near",
+      "lander,_,_,_,_,_,_,_,_,_,_": "number-line-lander.far",
+      "_,_,_,lander,_,_,_,_,_,_,_": "number-line-lander.far",
+      "_,_,_,_,_,_,_,_,_,_,lander": "number-line-lander.far"
+    }
+  },
+  {
+    "key": "b18",
+    "tier": 2,
+    "ids": [
+      "_,_,_,lander,_,_,_,_,_,_,_",
+      "_,_,lander,_,_,_,_,_,_,_,_",
+      "_,_,_,_,lander,_,_,_,_,_,_",
+      "_,_,_,_,_,_,_,_,_,_,lander",
+      "_,_,_,_,_,_,_,_,lander,_,_",
+      "lander,_,_,_,_,_,_,_,_,_,_"
+    ],
+    "correctIndex": 0,
+    "scene": {
+      "type": "slot-order",
+      "variant": "track",
+      "slots": [
+        {
+          "id": "s90"
+        },
+        {
+          "id": "s91"
+        },
+        {
+          "id": "s92"
+        },
+        {
+          "id": "s93"
+        },
+        {
+          "id": "s94"
+        },
+        {
+          "id": "s95"
+        },
+        {
+          "id": "s96"
+        },
+        {
+          "id": "s97"
+        },
+        {
+          "id": "s98"
+        },
+        {
+          "id": "s99"
+        },
+        {
+          "id": "s100",
+          "glyph": "100"
+        }
+      ],
+      "cards": [
+        {
+          "id": "lander",
+          "glyph": "🚀"
+        }
+      ],
+      "solution": [
+        "_",
+        "_",
+        "_",
+        "lander",
+        "_",
+        "_",
+        "_",
+        "_",
+        "_",
+        "_",
+        "_"
+      ],
+      "hints": {
+        "wrong": "number-line-lander.far"
+      },
+      "misses": {
+        "_,_,lander,_,_,_,_,_,_,_,_": "number-line-lander.near",
+        "_,_,_,_,lander,_,_,_,_,_,_": "number-line-lander.near",
+        "_,_,_,_,_,_,_,_,_,_,lander": "number-line-lander.far",
+        "_,_,_,_,_,_,_,_,lander,_,_": "number-line-lander.far",
+        "lander,_,_,_,_,_,_,_,_,_,_": "number-line-lander.far"
+      },
+      "layoutSeed": 519164,
+      "background": "track"
+    },
+    "feedback": {
+      "_,_,lander,_,_,_,_,_,_,_,_": "number-line-lander.near",
+      "_,_,_,_,lander,_,_,_,_,_,_": "number-line-lander.near",
+      "_,_,_,_,_,_,_,_,_,_,lander": "number-line-lander.far",
+      "_,_,_,_,_,_,_,_,lander,_,_": "number-line-lander.far",
+      "lander,_,_,_,_,_,_,_,_,_,_": "number-line-lander.far"
+    }
+  },
+  {
+    "key": "b19",
+    "tier": 2,
+    "ids": [
+      "_,_,_,_,_,_,_,lander,_,_,_",
+      "_,_,_,_,_,_,lander,_,_,_,_",
+      "_,_,_,_,_,_,_,_,lander,_,_",
+      "_,_,_,_,_,_,_,_,_,_,lander",
+      "_,_,lander,_,_,_,_,_,_,_,_",
+      "lander,_,_,_,_,_,_,_,_,_,_"
+    ],
+    "correctIndex": 0,
+    "scene": {
+      "type": "slot-order",
+      "variant": "track",
+      "slots": [
+        {
+          "id": "s90"
+        },
+        {
+          "id": "s91"
+        },
+        {
+          "id": "s92"
+        },
+        {
+          "id": "s93"
+        },
+        {
+          "id": "s94"
+        },
+        {
+          "id": "s95"
+        },
+        {
+          "id": "s96"
+        },
+        {
+          "id": "s97"
+        },
+        {
+          "id": "s98"
+        },
+        {
+          "id": "s99"
+        },
+        {
+          "id": "s100",
+          "glyph": "100"
+        }
+      ],
+      "cards": [
+        {
+          "id": "lander",
+          "glyph": "🚀"
+        }
+      ],
+      "solution": [
+        "_",
+        "_",
+        "_",
+        "_",
+        "_",
+        "_",
+        "_",
+        "lander",
+        "_",
+        "_",
+        "_"
+      ],
+      "hints": {
+        "wrong": "number-line-lander.far"
+      },
+      "misses": {
+        "_,_,_,_,_,_,lander,_,_,_,_": "number-line-lander.near",
+        "_,_,_,_,_,_,_,_,lander,_,_": "number-line-lander.near",
+        "_,_,_,_,_,_,_,_,_,_,lander": "number-line-lander.far",
+        "_,_,lander,_,_,_,_,_,_,_,_": "number-line-lander.far",
+        "lander,_,_,_,_,_,_,_,_,_,_": "number-line-lander.far"
+      },
+      "layoutSeed": 519168,
+      "background": "track"
+    },
+    "feedback": {
+      "_,_,_,_,_,_,lander,_,_,_,_": "number-line-lander.near",
+      "_,_,_,_,_,_,_,_,lander,_,_": "number-line-lander.near",
+      "_,_,_,_,_,_,_,_,_,_,lander": "number-line-lander.far",
+      "_,_,lander,_,_,_,_,_,_,_,_": "number-line-lander.far",
+      "lander,_,_,_,_,_,_,_,_,_,_": "number-line-lander.far"
+    }
+  }
+]

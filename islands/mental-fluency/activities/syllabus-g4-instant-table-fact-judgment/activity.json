@@ -1,0 +1,15 @@
+{
+  "id": "syllabus-g4-instant-table-fact-judgment",
+  "version": "2.0.0",
+  "interfaceVersion": 1,
+  "format": "choice",
+  "grade": "G3",
+  "competencyIds": [
+    "math.mental-mathematics.instant-table-fact-recall"
+  ],
+  "tiers": [
+    1,
+    2
+  ],
+  "icon": "❓"
+}

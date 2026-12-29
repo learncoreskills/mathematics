@@ -1,0 +1,16 @@
+{
+  "id": "syllabus-g5-simplifies-fractions-lowest-terms",
+  "version": "2.0.0",
+  "interfaceVersion": 1,
+  "format": "choice",
+  "grade": "G4",
+  "competencyIds": [
+    "math.fractions.simplifies-fractions-lowest-terms"
+  ],
+  "tiers": [
+    1,
+    2,
+    3
+  ],
+  "icon": "✂️"
+}

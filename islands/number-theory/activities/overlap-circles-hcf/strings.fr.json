@@ -1,0 +1,4 @@
+{
+  "label": "Cercles communs : PGCD",
+  "description": "Mets les nombres premiers communs dans la zone commune de deux cercles et multiplie-les pour obtenir le PGCD."
+}

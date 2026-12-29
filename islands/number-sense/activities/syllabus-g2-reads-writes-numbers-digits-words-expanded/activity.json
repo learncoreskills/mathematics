@@ -1,0 +1,15 @@
+{
+  "id": "syllabus-g2-reads-writes-numbers-digits-words-expanded",
+  "version": "2.2.0",
+  "interfaceVersion": 1,
+  "format": "choice",
+  "grade": "G2",
+  "competencyIds": [
+    "math.number-sense.reads-writes-numbers-digits-words-expanded"
+  ],
+  "tiers": [
+    1,
+    2
+  ],
+  "icon": "🔤"
+}

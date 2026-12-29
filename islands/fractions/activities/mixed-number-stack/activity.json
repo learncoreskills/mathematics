@@ -1,0 +1,16 @@
+{
+  "id": "mixed-number-stack",
+  "version": "3.0.0",
+  "interfaceVersion": 1,
+  "format": "choice",
+  "grade": "G4",
+  "competencyIds": [
+    "math.fractions.converts-improper-fractions-mixed-numbers"
+  ],
+  "tiers": [
+    1,
+    2,
+    3
+  ],
+  "icon": "🥧"
+}

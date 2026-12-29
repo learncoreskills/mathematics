@@ -1,0 +1,16 @@
+{
+  "id": "curved-or-straight-sort",
+  "version": "3.0.0",
+  "interfaceVersion": 1,
+  "format": "choice",
+  "grade": "G1",
+  "competencyIds": [
+    "math.geometry.straight-and-curved-lines"
+  ],
+  "tiers": [
+    1,
+    2,
+    3
+  ],
+  "icon": "〰️"
+}

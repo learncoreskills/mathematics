@@ -1,0 +1,15 @@
+{
+  "id": "syllabus-g3-checks-subtraction-with-inverse-addition",
+  "version": "2.0.0",
+  "interfaceVersion": 1,
+  "format": "choice",
+  "grade": "G3",
+  "competencyIds": [
+    "math.mathematical-reasoning.checks-subtraction-with-inverse-addition"
+  ],
+  "tiers": [
+    1,
+    2
+  ],
+  "icon": "✅"
+}

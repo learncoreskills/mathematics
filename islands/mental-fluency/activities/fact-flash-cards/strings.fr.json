@@ -1,0 +1,23 @@
+{
+  "label": "Cartes éclair",
+  "ui.title.fl.zoomflash": "Cartes turbo",
+  "q.zoomFlash": "Réponds à chaque carte pour faire rouler la voiture. Prends ton temps !",
+  "zf.card": "Carte",
+  "zf.of": "sur",
+  "zf.plus": "plus",
+  "zf.minus": "moins",
+  "zf.answer": "Réponse",
+  "zf.pad": "Clavier des nombres",
+  "zf.peek": "Voir les points",
+  "zf.ready": "Toutes les cartes sont faites. Touche Go !",
+  "zf.laps": "Cartes répondues",
+  "zf.right": "juste",
+  "zf.again": "à revoir",
+  "reason.off-one": "Une carte est à 1 près. Recompte, un doigt pour chaque pas.",
+  "reason.wrong-sign": "Regarde le signe de chaque carte. + ajoute, − enlève.",
+  "reason.said-number": "Une réponse recopie un nombre de sa carte. Ajoute ou enlève, puis compte.",
+  "hint.1": "Cherche les cartes avec ✖. Lis le signe : + ou − ?",
+  "hint.2": "Pour +, pars du grand nombre et avance. Pour −, recule.",
+  "hint.3": "Utilise tes doigts. Montre le premier nombre, puis lève ou baisse des doigts.",
+  "description": "Glisse la bonne réponse sur la carte. Les cartes ratées reviennent plus tard."
+}

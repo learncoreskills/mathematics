@@ -1,0 +1,16 @@
+{
+  "id": "fraction-groups-builder",
+  "version": "3.0.0",
+  "interfaceVersion": 1,
+  "format": "choice",
+  "grade": "G4",
+  "competencyIds": [
+    "math.fractions.multiplies-fraction-by-whole-number"
+  ],
+  "tiers": [
+    1,
+    2,
+    3
+  ],
+  "icon": "👥"
+}

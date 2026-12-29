@@ -1,0 +1,4 @@
+{
+  "label": "Machine in Reverse",
+  "description": "Read the output of a machine and work back to the input by undoing each step."
+}

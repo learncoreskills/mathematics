@@ -1,0 +1,15 @@
+{
+  "id": "clock-jump-line",
+  "version": "2.0.0",
+  "interfaceVersion": 1,
+  "format": "choice",
+  "grade": "G3",
+  "competencyIds": [
+    "math.time.calculates-duration-within-hour"
+  ],
+  "tiers": [
+    1,
+    2
+  ],
+  "icon": "🦘"
+}

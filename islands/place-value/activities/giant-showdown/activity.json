@@ -1,0 +1,18 @@
+{
+  "id": "giant-showdown",
+  "version": "2.0.0",
+  "interfaceVersion": 1,
+  "format": "choice",
+  "grade": "G6",
+  "competencyIds": [
+    "math.place-value.standard-form.compare"
+  ],
+  "tiers": [
+    1,
+    2,
+    3,
+    4,
+    5
+  ],
+  "icon": "⚔️"
+}

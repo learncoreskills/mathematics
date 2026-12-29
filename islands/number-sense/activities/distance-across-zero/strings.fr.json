@@ -1,0 +1,4 @@
+{
+  "label": "Distance de part et d'autre de zéro",
+  "description": "Va d'un nombre jusqu'à zéro puis jusqu'à l'autre nombre, et lis la distance."
+}

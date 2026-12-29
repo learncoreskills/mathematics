@@ -1,0 +1,15 @@
+{
+  "id": "syllabus-g3-reads-bar-chart-pictogram-scale",
+  "version": "2.0.0",
+  "interfaceVersion": 1,
+  "format": "choice",
+  "grade": "G3",
+  "competencyIds": [
+    "math.data-graphs.reads-bar-chart-pictogram-scale"
+  ],
+  "tiers": [
+    1,
+    2
+  ],
+  "icon": "📊"
+}

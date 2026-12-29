@@ -1,0 +1,9 @@
+{
+  "label": "Dénombrement et quantités",
+  "digit.prompt": "{emoji} — quel est ce nombre ?",
+  "digit.caption": "Quel est ce nombre ?",
+  "compare.prompt": "{left}   contre   {right} — quel côté en a le plus ?",
+  "compare.caption": "Quel côté en a le plus ?",
+  "compare.left": "Groupe de gauche",
+  "compare.right": "Groupe de droite"
+}

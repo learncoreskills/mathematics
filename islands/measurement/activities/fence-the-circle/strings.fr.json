@@ -1,0 +1,4 @@
+{
+  "label": "Clôture le rond",
+  "description": "Calcule la bordure d'un bassin rond avec 3,14, puis son coût."
+}

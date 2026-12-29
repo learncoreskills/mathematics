@@ -1,0 +1,15 @@
+{
+  "id": "number-hop",
+  "version": "2.0.0",
+  "interfaceVersion": 1,
+  "format": "choice",
+  "grade": "G3",
+  "competencyIds": [
+    "math.place-value.adds-subtracts-1-10-100-1000"
+  ],
+  "tiers": [
+    1,
+    2
+  ],
+  "icon": "🐸"
+}

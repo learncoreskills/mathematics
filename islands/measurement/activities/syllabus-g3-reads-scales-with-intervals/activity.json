@@ -1,0 +1,15 @@
+{
+  "id": "syllabus-g3-reads-scales-with-intervals",
+  "version": "2.0.0",
+  "interfaceVersion": 1,
+  "format": "choice",
+  "grade": "G3",
+  "competencyIds": [
+    "math.measurement.reads-scales-with-intervals"
+  ],
+  "tiers": [
+    1,
+    2
+  ],
+  "icon": "⚖️"
+}

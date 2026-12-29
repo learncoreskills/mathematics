@@ -1,0 +1,337 @@
+{
+ "point-meaning-sort": {
+  "title": "Point Splitter",
+  "play": "Price tags and ribbon labels like $3.45 and 1.5 m slide in, and you snap each one at its point, then drag the left piece to the Whole Units basket and the right piece to the Little Parts basket.",
+  "key": "sort digits into whole and part by point"
+ },
+ "decimal-place-value-mat": {
+  "title": "Mat Builder",
+  "play": "Drag ones squares, tenths rods and hundredths dots onto a three-column mat and watch the number appear as 3.45 until it matches the target card.",
+  "key": "build a decimal from base-ten blocks"
+ },
+ "syllabus-g4-says-value-of-decimal-digits-to-hundredths": {
+  "title": "Digit Worth Tags",
+  "play": "Several numbers show a highlighted 4, and you drag value tags such as 4 ones, 4 tenths and 4 hundredths onto the number where that digit is worth exactly that.",
+  "key": "match digits to their place value labels"
+ },
+ "decimal-duel": {
+  "title": "Tenths-First Duel",
+  "play": "Two decimals stand in glowing place columns, and you tap column by column from the left until you reach the first difference, then crown the bigger number.",
+  "key": "compare two decimals column by column"
+ },
+ "syllabus-g4-compares-orders-decimals-to-two-places": {
+  "title": "Neighbour Swap",
+  "play": "A row of crates carries decimals, and you may only swap two neighbours at a time to get them from smallest to largest in as few swaps as you can.",
+  "key": "swap neighbours to order decimals ascending"
+ },
+ "decimal-number-line-jump": {
+  "title": "Lily Line Hop",
+  "play": "Lily pads labelled 2.7, 2.07 and 2.75 wait on the bank, and you drag each one to its spot on a pond line running from 2 to 3 so the frog can hop across in order.",
+  "key": "place decimals between two wholes on line"
+ },
+ "which-whole-snap": {
+  "title": "Which Whole Snap",
+  "play": "A steel ball rests between two whole-number magnets on a line, and you choose the magnet that is closer so the ball snaps to it.",
+  "key": "pick nearest whole for decimal on line"
+ },
+ "fraction-to-decimal-match": {
+  "title": "Fraction Meter",
+  "play": "A fraction such as 7/100 is shown beside an empty hundred grid, and the child shades that many squares and then picks the decimal on the meter that matches the shaded part.",
+  "key": "shade a hundred grid to show a fraction and read its decimal"
+ },
+ "syllabus-g4-tenths-hundredths-as-decimals-number-line": {
+  "title": "Dial the Decimal",
+  "play": "A fraction such as 3/10 or 7/100 shows on a sign, and you spin the digit wheels of an odometer to show the same amount as a decimal.",
+  "key": "spin digit wheels to write fraction as decimal"
+ },
+ "half-quarter-decimal-cards": {
+  "title": "Fold and Read",
+  "play": "Fold a square cloth in half and in half again, then tap the shaded part and pick the decimal card that names it, such as 0.5, 0.25 or 0.75.",
+  "key": "fold shape then name shaded part decimal"
+ },
+ "quarter-coin-decimals": {
+  "title": "Quarter Jar",
+  "play": "A price like $0.75 appears above a jar, and you drop in the right number of quarter coins until the jar total matches.",
+  "key": "choose quarter coins to make decimal amount"
+ },
+ "syllabus-g4-add-subtract-decimals-two-places": {
+  "title": "Plank Bridge",
+  "play": "A bridge gap needs a total length like 1.2, one plank is already placed, and you choose the missing plank from the pile so the bridge fits exactly.",
+  "key": "find missing decimal length to fill total"
+ },
+ "tenths-tape-measure": {
+  "title": "Tape Stretch",
+  "play": "Slide a marker along a tape marked in tenths, stretching it forward to add 0.4 then 0.3 or back to subtract 0.5, and read where it lands.",
+  "key": "slide marker adding and subtracting tenths"
+ },
+ "decimal-duel-cards": {
+  "title": "Digit Dealer",
+  "play": "Your opponent shows a decimal, and you place digit cards into your own slots to build a number that beats it.",
+  "key": "place digit cards to beat target decimal"
+ },
+ "decimal-between-hunt": {
+  "title": "Between Hunt",
+  "play": "A treasure chest sits between two flags such as 0.4 and 0.5, and you dial in any decimal that lies strictly between them to dig it up.",
+  "key": "invent a decimal between two others"
+ },
+ "round-the-price-tag": {
+  "title": "Tag Inspector",
+  "play": "A sloppy robot has rounded a shelf of price tags to whole dollars, and you tap the ones it got wrong, such as 6.5 left at 6, and fix them.",
+  "key": "spot wrongly rounded decimals in list"
+ },
+ "measure-sum-lab": {
+  "title": "Ribbon Cutter",
+  "play": "Cut a length like 1.85 m off a 3.4 m ribbon or join two pieces, then read off the length or price that results.",
+  "key": "cut or join decimal lengths, find result"
+ },
+ "hundred-grid-painter": {
+  "title": "Grid Slider",
+  "play": "A percent such as 25% is shown, and you drag a slider to paint that many squares of a hundred-grid and say how many out of 100.",
+  "key": "drag slider to shade percent of grid"
+ },
+ "syllabus-g4-understands-percentage-as-out-of-100": {
+  "title": "Percent Levers",
+  "play": "A big amount like 360 enters a machine with 50%, 10% and 1% levers, and you pull the right lever or combination to make the target amount come out.",
+  "key": "choose lever dividing amount for easy percent"
+ },
+ "syllabus-g5-understands-percent-out-of-100": {
+  "title": "Mosaic Tally",
+  "play": "A mosaic wall of exactly 100 tiles is split into a few colours, and you count each colour and write its percent on the label.",
+  "key": "count shaded squares to name percent"
+ },
+ "benchmark-percent-line": {
+  "title": "Odd Form Out",
+  "play": "Four cards show forms of an amount, and three of them such as 25%, 0.25 and 1/4 are equal, so you tap the one that does not belong.",
+  "key": "find odd one out among equal forms"
+ },
+ "percent-fraction-decimal-match": {
+  "title": "Amount Family",
+  "play": "A family card shows one amount such as 0.7, and you fill the empty slots for its fraction and percent from a pile of tiles.",
+  "key": "fill missing forms of one amount"
+ },
+ "fdp-card-match": {
+  "title": "Domino Chain",
+  "play": "Each domino has two forms of different amounts, and you lay them end to end so touching halves are equal, such as 1/8 beside 0.125 and 12.5% beside 1/8.",
+  "key": "chain dominoes by equal amount forms"
+ },
+ "fraction-to-decimal-machine": {
+  "title": "Divide Cranks",
+  "play": "Feed a fraction's top and bottom numbers into a crank machine, then turn the crank to divide and watch the decimal digits roll out and become a percent.",
+  "key": "divide numerator by denominator to get decimal"
+ },
+ "syllabus-g5-converts-fluently-fractions-decimals-percentages": {
+  "title": "Form Ferry",
+  "play": "A map has Fraction, Decimal and Percent islands joined by ferries labelled with operations, and you pick the right ferries to carry a value to the island you are told to reach.",
+  "key": "choose operation arrows to switch forms"
+ },
+ "closest-to-half-sorter": {
+  "title": "Half or Not",
+  "play": "Cards in mixed forms like 3/5, 0.48 and 50% slide by, and you flick each one into the Below Half, Exactly Half or Above Half gate.",
+  "key": "sort mixed forms by below equal above half"
+ },
+ "fdp-ranking-ladder": {
+  "title": "Ranking Ladder",
+  "play": "Climbers carry values like 3/5, 0.58 and 61%, and you place them on ladder rungs from smallest at the bottom to largest at the top.",
+  "key": "order mixed fractions decimals percents on ladder"
+ },
+ "percent-by-building-blocks": {
+  "title": "Percent Blocks",
+  "play": "A stack of 80 is cut into 10% blocks and half-size 5% blocks, and you pick and stack blocks to build 15% and read the total.",
+  "key": "build a percent from ten and five blocks"
+ },
+ "syllabus-g5-finds-any-percentage-of-quantity": {
+  "title": "Guess Then Gauge",
+  "play": "Before a gauge reveals the answer, you slide a guess marker to where you think a percent like 48% of 200 lands, then check against the exact reading.",
+  "key": "estimate percent of quantity then check"
+ },
+ "sale-sign-puzzle": {
+  "title": "Sale Sign Puzzle",
+  "play": "A shop sign has gaps for the original price, the percent off, the amount saved and the new price, and you fit the missing pieces so the sign adds up.",
+  "key": "fit missing piece in percent-change puzzle"
+ },
+ "syllabus-g5-calculates-percentage-increase-decrease": {
+  "title": "Grow or Shrink Garden",
+  "play": "A plant's height changes by a percent each week, and you type your prediction for the new height before pressing play to watch it grow or shrink.",
+  "key": "predict value after percent rise or fall"
+ },
+ "test-score-percent-cards": {
+  "title": "Score Showdown",
+  "play": "Two students' scores like 18 of 24 and 30 of 50 face off, and you turn each into a percent to crown the better result.",
+  "key": "compare two scores by converting to percent"
+ },
+ "what-percent-spinner": {
+  "title": "Wedge Winder",
+  "play": "Drag the handle of a pie wedge until it covers 12 of the 48 parts, then read the percent shown on the dial.",
+  "key": "drag pie wedge to match part of whole"
+ },
+ "percent-detective": {
+  "title": "Case Bar",
+  "play": "A clue says 45 is 30% of a hidden whole, and you cut a bar into tenths, fill in the known slices and work back to find the whole bar's value.",
+  "key": "work backwards from part and percent to whole"
+ },
+ "reverse-the-sale": {
+  "title": "Who Marked It Down?",
+  "play": "Three shopkeepers each claim a different original price for an item now on sale, and you run the discount on each claim to find whose number gives the sale price shown.",
+  "key": "test candidate wholes by applying the percent"
+ },
+ "ratio-simplify-race": {
+  "title": "Shrink Ray",
+  "play": "A ratio like 6:4 sits in two glass jars, and you fire the shrink ray to divide both sides by the same number until the ratio is as small as it can go, including three-part ratios.",
+  "key": "divide both ratio parts by common factor"
+ },
+ "ratio-tower-match": {
+  "title": "Twin Towers",
+  "play": "A tower of 6 red and 4 blue blocks stands on display, and you stack a different-sized tower with the same colour ratio and write it as a ratio.",
+  "key": "build matching tower with same ratio"
+ },
+ "share-the-prize-ratio": {
+  "title": "Share the Prize",
+  "play": "A pile of 20 coins is dealt out in rounds, 3 to the first bag and 1 to the second each time, until the pile is gone and you read each bag.",
+  "key": "deal items in ratio rounds"
+ },
+ "syllabus-g5-understands-ratio-shares-quantity": {
+  "title": "Share Splitter",
+  "play": "A bar shows a total, and you slide a divider along it to cut it in the ratio given so each side shows its share.",
+  "key": "slide divider to split total in ratio"
+ },
+ "recipe-ratio-mixer": {
+  "title": "Recipe Mixer",
+  "play": "A recipe serves 3, and you drag jars of each ingredient into the bowl to make the amounts needed for 7 servings.",
+  "key": "scale recipe amounts to new servings"
+ },
+ "syllabus-g5-solves-simple-scaling-problems": {
+  "title": "Missing Cells",
+  "play": "A table of quantities and costs has blank cells, such as 3 cost 12 and 7 cost ?, and you fill them in by finding the cost of one.",
+  "key": "fill missing cells in proportion table"
+ },
+ "speed-and-rate-race": {
+  "title": "Speed Race",
+  "play": "A car covers 150 km in 3 hours on a track, so you set its speedometer to the right rate and then place a flag where it will be after 5 hours.",
+  "key": "set speed from distance then predict distance"
+ },
+ "unit-rate-grocery": {
+  "title": "Grocery Rates",
+  "play": "Two packs of the same food sit on a shelf with different sizes and prices, and you work out the cost of one and tap the better buy.",
+  "key": "compare two deals by unit price"
+ },
+ "conversion-chain-builder": {
+  "title": "Conversion Chain",
+  "play": "To turn 72 km/h into metres per second, you snap together links such as ×1000 and ÷3600 into a chain and watch the number travel along it.",
+  "key": "snap conversion factors into a chain"
+ },
+ "unit-conversion-ratio-puzzle": {
+  "title": "Unit Seesaw",
+  "play": "A seesaw holds 250 cm on one side, and you choose the amount in kilometres that makes the other side balance perfectly.",
+  "key": "balance equal amounts in different units"
+ },
+ "multiplier-machine": {
+  "title": "Multiplier Machine",
+  "play": "A number goes into a machine and a target comes out, such as 40 turning into 52, and you set the multiplier dial, which can go above 1, until the percent change fits.",
+  "key": "choose multiplier for percent change"
+ },
+ "percent-to-multiplier-match": {
+  "title": "Stamp the Sign",
+  "play": "Multiplier stamps like ×0.85, ×1.2 and ×1.3 drop down, and the child drags each one under the shop sign that describes it, such as '15% off' or '130% of the price'.",
+  "key": "name the percent change from a multiplier"
+ },
+ "chain-the-change": {
+  "title": "Link the Changes",
+  "play": "The child snaps two change links from a tray, like ×1.1 and ×1.1 or ×1.5 and ×0.8, into a chain so a starting price grows or shrinks to land exactly on a target price.",
+  "key": "build two-step multiplier chain to hit target"
+ },
+ "why-not-back-to-start": {
+  "title": "Hill Ride Home",
+  "play": "A marker climbs 10% up a hill, and the child predicts whether a 10% drop lands above, at or below the start, then turns a dial to find the fall that really brings it back.",
+  "key": "tune a fall percent that undoes a rise"
+ },
+ "sale-detective": {
+  "title": "Case of the Wrong Working",
+  "play": "Three detectives show their working for finding a price before a 20% discount, and the child taps the one whose method is wrong and says why.",
+  "key": "spot faulty method for finding original after percent change"
+ },
+ "undo-the-percent": {
+  "title": "Run It Backwards",
+  "play": "A shop machine printed a final price of 48 after applying a ×0.8 gear, so the child picks the undoing gear, runs the conveyor in reverse and types the original price.",
+  "key": "choose inverse operation to recover original amount"
+ },
+ "estimate-then-error": {
+  "title": "Guess, Reveal, Measure Miss",
+  "play": "The child slides a marker to guess a hidden bar's length, the true length is revealed, and they type how big their miss is as a percent of the true value.",
+  "key": "estimate hidden amount then compute percent error"
+ },
+ "percent-error-dartboard": {
+  "title": "Error Bullseye",
+  "play": "A guess and a true value appear beside a dartboard whose rings are error bands like within 5%, 10% and 20%, and the child works out the error and throws the dart at the correct ring.",
+  "key": "place percent error into a tolerance band"
+ },
+ "which-mix-is-stronger": {
+  "title": "Taste-Test Showdown",
+  "play": "Two jugs show different squash-to-water mixes, and the child rewrites each as 1 to something and taps the jug that would taste stronger.",
+  "key": "compare two ratios by common one-part form"
+ },
+ "ratio-recipe-split": {
+  "title": "Three Potion Beakers",
+  "play": "A total in litres is poured into a 2 : 3 : 5 potion, and the child finds one part, converts to millilitres and fills three beakers to the marked levels.",
+  "key": "split total in three-part ratio with unit change"
+ },
+ "three-part-share": {
+  "title": "One Share Known",
+  "play": "Three friends split money in a 2 : 3 : 5 ratio but only one friend's pile is shown, and the child works out the other piles and the full total.",
+  "key": "use one known share to find the others"
+ },
+ "find-the-k": {
+  "title": "Tilt the Ray",
+  "play": "A point such as 3 books for 12 coins is plotted on a grid, and the child tilts a ray from the corner until it passes through the point, then reads off k and uses it to find another price.",
+  "key": "set line steepness through a plotted pair"
+ },
+ "proportion-table-fill": {
+  "title": "Rogue Row",
+  "play": "A conveyor of price tags pairs quantity and cost under one constant rule, and the child finds the one tag that breaks the rule and types its corrected cost.",
+  "key": "repair wrong pair in constant-ratio list"
+ },
+ "direct-or-inverse": {
+  "title": "Up Together or Opposite",
+  "play": "Situation cards such as more pizzas and more cost, or more taps and less filling time, are dragged into a 'rise together' bin or a 'one up, one down' bin.",
+  "key": "sort situations as direct or inverse"
+ },
+ "workers-and-days": {
+  "title": "Fixed Wall Builders",
+  "play": "A wall of 24 work-blocks is shaped as a rectangle, and the child changes the number of workers across and sees the days needed up, keeping the area, until 3 workers show the right days.",
+  "key": "keep product fixed, find missing partner value"
+ },
+ "add-or-multiply-sort": {
+  "title": "Plus or Times Machine",
+  "play": "A mystery machine turns 2 into 5, 4 into 7 and so on, and the child flips a switch to plus or times, tests it on more pairs and predicts the next output.",
+  "key": "decide add or times rule from pairs"
+ },
+ "recipe-scaler-trap": {
+  "title": "The Watery Lemonade",
+  "play": "A recipe for 2 was scaled to 5 by adding 3 to every ingredient and tastes wrong, and the child spots the trap and repairs each amount with the right scaling.",
+  "key": "repair recipe wrongly scaled by adding"
+ },
+ "syllabus-g3-reads-decimal-in-price-and-measurement": {
+  "title": "Point It Right",
+  "play": "A market stall shows goods with a price or length tag whose digits have no decimal point (like 345 beside 3 dollar notes and 45 cents of coins), and the child drags the point into the digits so the tag matches the pictured amount.",
+  "key": "insert missing point so digits match shown amount"
+ },
+ "syllabus-g4-rounds-decimals-to-nearest-whole-number": {
+  "title": "Round Lock",
+  "play": "A vault door shows a target whole number and a decimal with a missing tenths or hundredths digit, and the child spins the digit wheel to any digit that makes the decimal round to the target, trying the tricky halfway cases to open the lock.",
+  "key": "choose missing digit so decimal rounds to target"
+ },
+ "syllabus-g5-compares-orders-decimals-three-places": {
+  "title": "Photo Finish Fix",
+  "play": "A race results board lists runners' decimal times in a row where one runner was placed wrongly because someone compared by length of digits, and the child taps the misplaced runner and slides them to the right spot.",
+  "key": "find and move misplaced decimal in ordered list"
+ },
+ "decimal-number-line-pins": {
+  "title": "Zoom Lens Labels",
+  "play": "Three pins sit on a number line with no names, and the child zooms a lens from tenths to hundredths to thousandths to read each pin's position, then drags the matching decimal labels onto the pins.",
+  "key": "zoom in to match decimal labels to marked points"
+ },
+ "ratio-simplifier": {
+  "title": "Ratio Seesaw",
+  "play": "A seesaw is balanced with two piles in a ratio like 4 and 10, and the child shrinks the left pile to a single block and slides the right pile to the amount that keeps the seesaw level, reading off the 1 : n form.",
+  "key": "set second part when first part becomes one"
+ }
+}

@@ -1,0 +1,15 @@
+{
+  "id": "purse-total-puzzle",
+  "version": "2.0.0",
+  "interfaceVersion": 1,
+  "format": "choice",
+  "grade": "G1",
+  "competencyIds": [
+    "math.money.counts-coins-to-20"
+  ],
+  "tiers": [
+    1,
+    2
+  ],
+  "icon": "🧩"
+}

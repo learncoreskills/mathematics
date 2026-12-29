@@ -1,0 +1,15 @@
+{
+  "id": "act-it-out-stories",
+  "version": "2.0.0",
+  "interfaceVersion": 1,
+  "format": "choice",
+  "grade": "G1",
+  "competencyIds": [
+    "math.problem-solving.solves-one-step-word-problem"
+  ],
+  "tiers": [
+    1,
+    2
+  ],
+  "icon": "🎭"
+}

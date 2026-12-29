@@ -1,0 +1,15 @@
+{
+  "id": "scale-bar-builder",
+  "version": "2.0.0",
+  "interfaceVersion": 1,
+  "format": "choice",
+  "grade": "G3",
+  "competencyIds": [
+    "math.data.reads-bar-charts-and-double-bar-charts"
+  ],
+  "tiers": [
+    1,
+    2
+  ],
+  "icon": "📶"
+}

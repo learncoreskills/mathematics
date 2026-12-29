@@ -1,0 +1,15 @@
+{
+  "id": "roman-clock-tower",
+  "version": "2.0.0",
+  "interfaceVersion": 1,
+  "format": "choice",
+  "grade": "G4",
+  "competencyIds": [
+    "math.number-sense.reads-roman-numerals-to-1000"
+  ],
+  "tiers": [
+    1,
+    2
+  ],
+  "icon": "🏰"
+}

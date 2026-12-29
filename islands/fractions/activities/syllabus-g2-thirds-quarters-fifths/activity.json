@@ -1,0 +1,16 @@
+{
+  "id": "syllabus-g2-thirds-quarters-fifths",
+  "version": "3.0.0",
+  "interfaceVersion": 1,
+  "format": "choice",
+  "grade": "G1",
+  "competencyIds": [
+    "math.fractions.thirds-quarters-fifths"
+  ],
+  "tiers": [
+    1,
+    2,
+    3
+  ],
+  "icon": "🍰"
+}

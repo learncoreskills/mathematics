@@ -1,0 +1,17 @@
+{
+  "id": "preschool-flash-dots",
+  "version": "3.0.0",
+  "interfaceVersion": 1,
+  "format": "choice",
+  "grade": "K",
+  "competencyIds": [
+    "math.number-sense.preschool-subitizing"
+  ],
+  "tiers": [
+    1,
+    2,
+    3,
+    4
+  ],
+  "icon": "🎲"
+}

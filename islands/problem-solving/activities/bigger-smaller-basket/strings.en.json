@@ -1,0 +1,23 @@
+{
+  "label": "Bigger Smaller Basket",
+  "ui.title.psr.basketTags": "Basket Clues",
+  "q.basketTags": "Count the puzzle pieces. Give each basket a word: drag a card to it, or tap a card, then tap the basket.",
+  "tb.me": "My basket",
+  "tb.fox": "Fox's basket",
+  "tb.w.more": "more",
+  "tb.w.fewer": "fewer",
+  "tb.w.same": "same",
+  "tb.w.equal": "equal",
+  "tb.cards": "Word cards",
+  "tb.empty": "put a card here",
+  "tb.piece": "puzzle piece",
+  "tb.lang": "en-CA",
+  "hint.1": "Count the pieces in each basket.",
+  "hint.2": "Match them two by two, one from each basket. Are any left over?",
+  "hint.3": "Extra pieces mean more. All matched means both baskets get one word.",
+  "reason.swapped": "The basket with extra pieces has more. The other basket has fewer.",
+  "reason.one-each": "One basket has more, so the other has fewer. Use both words.",
+  "reason.not-equal": "Match the pieces two by two. One basket has extra pieces.",
+  "reason.missed-equal": "Match the pieces two by two. Every piece has a partner.",
+  "description": "Fill the empty basket so it has more, fewer or the same as the full one."
+}

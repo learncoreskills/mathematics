@@ -1,0 +1,16 @@
+{
+  "id": "syllabus-g1-estimates-up-to-50",
+  "version": "2.0.0",
+  "interfaceVersion": 1,
+  "format": "choice",
+  "grade": "G1",
+  "competencyIds": [
+    "math.number-sense.estimates-up-to-50"
+  ],
+  "tiers": [
+    1,
+    2,
+    3
+  ],
+  "icon": "🔍"
+}

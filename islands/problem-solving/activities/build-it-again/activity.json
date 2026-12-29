@@ -1,0 +1,16 @@
+{
+  "id": "build-it-again",
+  "version": "2.0.0",
+  "interfaceVersion": 1,
+  "format": "choice",
+  "grade": "K",
+  "competencyIds": [
+    "math.problem-solving.preschool-try-another-way"
+  ],
+  "tiers": [
+    1,
+    2,
+    3
+  ],
+  "icon": "🧱"
+}

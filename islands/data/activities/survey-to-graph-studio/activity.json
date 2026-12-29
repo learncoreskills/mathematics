@@ -1,0 +1,15 @@
+{
+  "id": "survey-to-graph-studio",
+  "version": "2.0.0",
+  "interfaceVersion": 1,
+  "format": "choice",
+  "grade": "G4",
+  "competencyIds": [
+    "math.data.poses-questions-collects-data-picks-graph"
+  ],
+  "tiers": [
+    1,
+    2
+  ],
+  "icon": "🎨"
+}

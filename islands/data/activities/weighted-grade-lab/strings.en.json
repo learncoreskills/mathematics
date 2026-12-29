@@ -1,0 +1,4 @@
+{
+  "label": "Weighted Grade Lab",
+  "description": "Count each score as many times as its weight and see how the mean moves."
+}

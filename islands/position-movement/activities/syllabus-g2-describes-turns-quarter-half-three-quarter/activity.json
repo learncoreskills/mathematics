@@ -1,0 +1,15 @@
+{
+  "id": "syllabus-g2-describes-turns-quarter-half-three-quarter",
+  "version": "2.0.0",
+  "interfaceVersion": 1,
+  "format": "choice",
+  "grade": "G2",
+  "competencyIds": [
+    "math.geometry.describes-turns-quarter-half-three-quarter"
+  ],
+  "tiers": [
+    1,
+    2
+  ],
+  "icon": "🔄"
+}

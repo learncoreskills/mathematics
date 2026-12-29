@@ -1,0 +1,19 @@
+{
+  "label": "Comprendre la valeur de position",
+  "digit-value": "Quelle est la valeur du chiffre des {place} dans {number} ?",
+  "compose.has": "Quel nombre a {parts} ?",
+  "compose.is": "Quel nombre est composé de {parts} ?",
+  "part": "{digit} {place}",
+  "and": "et",
+  "place.units": "unités",
+  "place.tens": "dizaines",
+  "place.hundreds": "centaines",
+  "place.thousands": "milliers",
+  "place.ten-thousands": "dizaines de milliers",
+  "place.hundred-thousands": "centaines de milliers",
+  "place.millions": "millions",
+  "place.ones": "unités",
+  "place.tenths": "dixièmes",
+  "place.hundredths": "centièmes",
+  "place.thousandths": "millièmes"
+}

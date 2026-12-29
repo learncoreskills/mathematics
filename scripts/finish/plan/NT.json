@@ -1,0 +1,362 @@
+{
+ "pair-up-partners": {
+  "title": "Dance Partners",
+  "play": "Up to 10 dancers stand at the edge of the floor, and the child drags them two by two onto linked dance spots, then taps whether a dancer is left without a partner.",
+  "key": "drag objects into pairs, spot leftover"
+ },
+ "preschool-pairs": {
+  "title": "Fix the Pairs",
+  "play": "Some creatures sit in pair-boxes with one box half empty or one creature standing alone, and the child taps plus or minus one creature until every creature has a partner.",
+  "key": "add or remove one to complete pairs"
+ },
+ "even-odd-sort": {
+  "title": "Pairs or Left Over?",
+  "play": "Number cards with dot pictures slide in, and the child drops each into the 'pairs up' door or the 'one left over' door.",
+  "key": "sort dot cards by pairs or leftover"
+ },
+ "left-over-sock": {
+  "title": "The Lonely Sock",
+  "play": "A number of socks tumbles into a washing machine, the child guesses 'all matched' or 'one lonely sock', and then the machine pairs them up to show whether the guess was right.",
+  "key": "predict leftover for a count, then check"
+ },
+ "hundred-square-patterns": {
+  "title": "Stripe Painter",
+  "play": "A hundred-square tapestry has some cells already painted in odd and even colours, and the child paints the blank cells to finish the stripes.",
+  "key": "complete odd-even stripes on hundred square"
+ },
+ "double-it-split": {
+  "title": "Split in Two",
+  "play": "A pile of gems shows an even number, and the child drags them into two equal heaps and the app writes the number sentence, like 14 = 7 + 7.",
+  "key": "split even number into two equal halves"
+ },
+ "syllabus-g2-odd-even-numbers-and-doubles": {
+  "title": "Double Machine",
+  "play": "A machine doubles whatever goes in and shows only the number that comes out, and the child sets the input dial to the number that was fed in.",
+  "key": "work backwards from a double to its half"
+ },
+ "frog-lands-on-multiples": {
+  "title": "Frog Hops",
+  "play": "The child picks a hop size and taps the lily pads where the frog will land before it hops, then the frog hops along to check.",
+  "key": "predict landing spots of equal hops"
+ },
+ "multiple-or-not-bingo": {
+  "title": "Multiple Bingo",
+  "play": "The caller names a times table and the child stamps every number on a bingo card that belongs to it, avoiding the ones that do not.",
+  "key": "mark card numbers in a called table"
+ },
+ "multiples-hundred-chart": {
+  "title": "Two Tables Overlap",
+  "play": "The child shades the multiples of two chosen numbers in two colours on a hundred chart and counts how many squares got both colours.",
+  "key": "shade two tables, count shared numbers"
+ },
+ "even-or-odd-product-predict": {
+  "title": "Product Prophecy",
+  "play": "A times sum is shown with its answer hidden under a cloth, and the child guesses 'even' or 'odd' and then lifts the cloth to see.",
+  "key": "predict if a product is even or odd"
+ },
+ "last-digit-clues": {
+  "title": "Mystery Number",
+  "play": "A hidden number comes with clues about its table and its last digit, and the child taps the one number on a grid that fits every clue.",
+  "key": "identify a number from table and digit clues"
+ },
+ "table-pattern-hunt": {
+  "title": "Pattern Rule Pick",
+  "play": "A strip of answers from one times table glows, and the child picks which rule card describes it, such as 'always ends in 0 or 5'.",
+  "key": "pick the rule describing a table's answers"
+ },
+ "multiple-hunt": {
+  "title": "Missing Rungs",
+  "play": "A ladder of the first multiples of 6 has some rungs missing, and the child types or drags in the missing numbers, then checks whether a marked treasure number sits on the ladder.",
+  "key": "fill missing rungs in a skip-count list"
+ },
+ "syllabus-g4-finds-factor-pairs-recognizes-multiples": {
+  "title": "Factor Spell Maker",
+  "play": "The child picks a number up to 100 to meet a spell's clues, like 'a multiple of 7 with exactly three factor pairs', and the app shows its factor pairs to check.",
+  "key": "invent a number meeting factor and multiple clues"
+ },
+ "factor-pair-rectangles": {
+  "title": "Tile Rectangles",
+  "play": "The child gets 12 or 24 tiles and drags them into every different rectangle they can make on a grid, and each new one adds its multiplication sentence to the list.",
+  "key": "build every rectangle from a tile count"
+ },
+ "factor-pair-sweep": {
+  "title": "Factor Pair Sweep",
+  "play": "A lantern sweeps through 1, 2, 3 and so on over a number up to 100, the child says yes or no at each step to collect the pairs, and calls stop when the pairs start repeating.",
+  "key": "test divisors in order, stop when pairs meet"
+ },
+ "factor-or-multiple-sorter": {
+  "title": "Factor or Multiple?",
+  "play": "A target number sits in the middle, and the child drags numbers to its 'factors' side or its 'multiples' side, or bins the ones that are neither.",
+  "key": "sort numbers into factors or multiples of target"
+ },
+ "which-word-fits": {
+  "title": "Fix the Sign",
+  "play": "Signposts say things like '6 is a multiple of 18', and the child spots the wrong ones and swaps in the right word, 'factor' or 'multiple'.",
+  "key": "fix the wrong word in a relationship sentence"
+ },
+ "factor-rainbow": {
+  "title": "Factor Rainbow",
+  "play": "Over a number line of 1 to 36 stand rainbow arches joining partner factors of 36, and the child fills in the missing partner at the end of each arch until the rainbow is complete.",
+  "key": "fill missing partner factors in nested arches"
+ },
+ "common-factor-venn-sort": {
+  "title": "Factor Venn",
+  "play": "Factor cards of 12 and 18 float around two overlapping circles, and the child drags each one to the circle it belongs to or to the overlap if it belongs to both.",
+  "key": "sort factors into two-circle overlap diagram"
+ },
+ "shared-factor-match": {
+  "title": "Double Lock Keys",
+  "play": "Two locked doors show different numbers, and the child tries keys on both doors and keeps only the keys that open both.",
+  "key": "test candidates against two numbers"
+ },
+ "sieve-sweep": {
+  "title": "Sieve Sweep",
+  "play": "On a hundred grid the child taps a prime and a sweeper wipes out all its multiples, and the child repeats until only primes remain.",
+  "key": "cross out multiples to reveal primes"
+ },
+ "syllabus-g4-decides-prime-or-composite-to-100": {
+  "title": "Prime Gate",
+  "play": "A number knocks at a gate, and the child either taps a divisor card that proves it can be split, or declares it prime if none fits.",
+  "key": "find a divisor proving composite, or none"
+ },
+ "divisible-sort-chutes": {
+  "title": "Divisibility Chutes",
+  "play": "Big numbers drop from the top, and the child steers each one into every chute it fits (÷2, ÷5, ÷10) or the 'none' chute.",
+  "key": "route big numbers into several divisor chutes"
+ },
+ "syllabus-g4-uses-divisibility-rules-2-5-10": {
+  "title": "Stamp Checker",
+  "play": "A robot has stamped numbers with ÷2, ÷5 and ÷10 labels, some wrongly, and the child taps each wrong stamp and corrects it.",
+  "key": "repair wrong divisibility labels on numbers"
+ },
+ "square-and-cube-builder": {
+  "title": "Square and Cube Builder",
+  "play": "The child sets a side length and builds a square from tiles or a cube from blocks, then reads off the total, like 3³ = 27.",
+  "key": "build a square or cube from a side length"
+ },
+ "square-number-spotter": {
+  "title": "Square Spotter",
+  "play": "A night sky of numbered stars twinkles, and the child taps only the ones that are square numbers, and each correct tap draws its square of tiles.",
+  "key": "find square numbers in a mixed field"
+ },
+ "cube-stack-counter": {
+  "title": "Cube Stack",
+  "play": "A stack of blocks is shown with its back and middle layers hidden, and the child works out the total from the size of one layer and the number of layers.",
+  "key": "count layers to find a cube's total"
+ },
+ "power-notation-match": {
+  "title": "Power Notation Match",
+  "play": "The child flips cards to match each power, like 2³, with its repeated multiplication, 2 × 2 × 2, and its value, 8.",
+  "key": "match power, repeated product and value"
+ },
+ "common-multiple-hopper": {
+  "title": "Two Hoppers",
+  "play": "Two hoppers leap along one number line, one by 4s and one by 6s, and the child taps each spot where both land together.",
+  "key": "find where two hop patterns land together"
+ },
+ "shared-multiple-grid": {
+  "title": "Balance the Scales",
+  "play": "Two scale pans hold stacks of 4s on one side and 6s on the other, and the child sets how many of each until the scales balance, aiming for the smallest balance.",
+  "key": "set two multipliers to make equal totals"
+ },
+ "syllabus-g5-finds-factors-common-multiples": {
+  "title": "Partner Number",
+  "play": "A number like 12 needs a partner, and the child picks a second number so the two share exactly the common factors shown on a spell card.",
+  "key": "invent a partner number with target shared factors"
+ },
+ "prime-sieve-race": {
+  "title": "Prime Patrol",
+  "play": "A stretch of numbers sits on a road, and the child checks each against the small primes 2, 3, 5 and 7 and collects every prime in the range before the timer runs out.",
+  "key": "find every prime in a range using small primes"
+ },
+ "factor-tree-builder": {
+  "title": "Factor Tree",
+  "play": "The child splits a number into two branches again and again until every leaf is a prime, then reads off the product.",
+  "key": "split a number into branches until all prime"
+ },
+ "prime-factor-fingerprint": {
+  "title": "Prime Fingerprint",
+  "play": "A locked box shows a fingerprint of prime tokens like 2, 2, 3 and 5, and the child multiplies them together to find the number that opens it.",
+  "key": "multiply prime tokens to recover the number"
+ },
+ "coprime-matchmaker": {
+  "title": "Co-prime Matchmaker",
+  "play": "Number characters wait to be matched, and the child pairs up those that share no factor except 1, and a stuck pair shows the shared factor.",
+  "key": "pair numbers that share no common factor"
+ },
+ "tile-the-floor-hcf": {
+  "title": "Tile the Floor",
+  "play": "A rectangular floor is shown, and the child slides a square tile size up and down to find the biggest tile that covers it exactly with no gaps or cuts.",
+  "key": "choose largest square tile covering floor exactly"
+ },
+ "lcm-lights-flash": {
+  "title": "Lights Flash",
+  "play": "One light flashes at a fixed rate, and the child dials the second light's rate so that both flash together for the first time on the target beat.",
+  "key": "choose flash rate to meet at a target beat"
+ },
+ "syllabus-g5-knows-divisibility-tests": {
+  "title": "Missing Digit",
+  "play": "A big number has one hidden digit, and the child picks the digit that makes it pass a divisibility test such as the 3 or 9 digit-sum test.",
+  "key": "choose a missing digit to pass a test"
+ },
+ "divisibility-detective": {
+  "title": "Divisibility Detective",
+  "play": "Each case file asks about 8 or 11, and the child chooses the right test tool, the last three digits or the alternating sum, and uses it to crack the case.",
+  "key": "choose between last-three-digits and alternating tests"
+ },
+ "explore-divisible-by-8-and-11": {
+  "title": "Seesaw Digits",
+  "play": "A number's digits sit on a seesaw in alternating plus and minus seats, and the child adds them up to see whether the total is 0 or a multiple of 11.",
+  "key": "alternately add and subtract digits to test"
+ },
+ "square-and-cube-flashmatch": {
+  "title": "Missing Power",
+  "play": "Power sentences like '? ² = 81' or '5 ? = 125' have a gap, and the child turns a dial to the base or power that makes them true.",
+  "key": "find missing base or power in equation"
+ },
+ "square-cube-staircase": {
+  "title": "Power Staircase",
+  "play": "Mixed power cards like 3³, 6² and 2³ sit in a pile, and the child drags them onto the steps of a staircase so the values climb from smallest to largest.",
+  "key": "order mixed square and cube powers by value"
+ },
+ "handshake-triangle-numbers": {
+  "title": "Handshake Party",
+  "play": "Guests arrive in groups of 2, 3, 4, 5 and the child taps pairs to draw a handshake line between each, then counts the lines and predicts how many more come when one more guest joins.",
+  "key": "connect every pair, count, predict next total"
+ },
+ "triangular-number-stairs": {
+  "title": "Flip the Stairs",
+  "play": "Dot staircases of 1, 3, 6, 10 sit side by side and the child flips one next to its neighbour to snap them into a square, then names the square made.",
+  "key": "join neighbouring triangles into a square"
+ },
+ "root-or-not-wall": {
+  "title": "Smash the False Roots",
+  "play": "A brick wall shows claims like √81 = 8, and the child presses a square-it button on each brick to test the claim, smashes the false ones and drops in the right root.",
+  "key": "check a claimed root by squaring it"
+ },
+ "square-garden": {
+  "title": "Stretch the Garden",
+  "play": "The child drags a garden corner along the diagonal so the square grows, and stops when the slab count shown matches the area on the sign, then reads the fence side.",
+  "key": "stretch a square to match given area"
+ },
+ "cube-stack-builder": {
+  "title": "Pack the Crate",
+  "play": "A pile of loose blocks arrives and the child turns three dials for length, width and height until they are equal and the blocks fill a cube crate with none left over.",
+  "key": "set three equal dials to pack blocks"
+ },
+ "root-match-up": {
+  "title": "Backwards Cube Machine",
+  "play": "A cubing machine drops out numbers like 64 and 343, and the child dials the input that went in to find it, then runs it forward to confirm.",
+  "key": "run a cube machine backwards from output"
+ },
+ "guess-and-square": {
+  "title": "Guess and Square",
+  "play": "The child types a one-decimal guess for √20, the game squares it and shows a too-low or too-high bar, and the child keeps refining until the square is close to 20.",
+  "key": "refine decimal guess by squaring and comparing"
+ },
+ "root-squeeze": {
+  "title": "Squeeze the Root",
+  "play": "On a number line marked with square numbers, the child slides two walls to the squares on either side of a number like 20, then drops a pointer for its root between the matching whole numbers.",
+  "key": "bracket a non-square between consecutive squares"
+ },
+ "prime-or-break": {
+  "title": "Break the Fake Factorisation",
+  "play": "A sign claims a number equals a product like 2² × 3 × 5², and the child expands the powers to test it, then turns the exponent dials to repair the claim.",
+  "key": "fix wrong exponent in claimed factorisation"
+ },
+ "gear-meet": {
+  "title": "Gear Builder",
+  "play": "Two gears show their prime teeth pegs, and the child builds the smallest new gear with enough peg slots to hold every peg from both, then spins all three to see them line up.",
+  "key": "build smallest number containing both prime sets"
+ },
+ "overlap-circles-lcm": {
+  "title": "Double-Count Doctor",
+  "play": "A finished Venn of two numbers' primes has shared primes counted twice, and the child removes the extra tokens and multiplies what is left to get the lowest common multiple.",
+  "key": "fix double-counted shared primes then multiply"
+ },
+ "perfect-power-test": {
+  "title": "Perfect Power Lab",
+  "play": "Big numbers roll in with their prime exponents showing, and the child slides each into a crate for perfect square, perfect cube, both or neither.",
+  "key": "decide square or cube from prime exponents"
+ },
+ "root-by-factors": {
+  "title": "Share the Prime Piles",
+  "play": "A big number appears as stacks of prime blocks, and the child splits each stack into two (or three) equal piles, then multiplies one pile to get its square (or cube) root.",
+  "key": "split prime stacks equally, multiply one share"
+ },
+ "euclid-rectangles": {
+  "title": "Cut the Squares",
+  "play": "The child slices the biggest possible squares off a rectangle again and again until nothing is left over, and the side of the last square is the shared factor.",
+  "key": "cut squares from rectangle, read last square"
+ },
+ "factor-count-predictor": {
+  "title": "Locker Count Predictor",
+  "play": "The child sets exponent dials for a number like 2³ × 3², predicts how many factors it has, then a grid of lockers lights up one per factor to check the guess.",
+  "key": "predict factor count from exponents, then check"
+ },
+ "clock-remainders": {
+  "title": "Week Wheel Spin",
+  "play": "A seven-day wheel starts on a chosen day and the child works out where a pointer lands after a huge number of days, winding it in full turns first and then hopping the leftover.",
+  "key": "find landing spot after many steps using remainder"
+ },
+ "nines-check-clock": {
+  "title": "Nines Check Clock",
+  "play": "A long sum is shown with a nine-point clock, and the child reduces each number to its digit root on the clock to see whether the answer's root matches, then taps the line that went wrong.",
+  "key": "check a calculation using digital roots"
+ },
+ "sieve-and-pattern-hunt": {
+  "title": "Pattern Family Hunt",
+  "play": "A grid lights up a hidden set of numbers, and the child names which family they belong to (triangular, square, Fibonacci or perfect) and lights up the next numbers in it.",
+  "key": "identify special number family and continue it"
+ },
+ "odd-even-pairing-trains": {
+  "title": "Link the Two Trains",
+  "play": "Two short trains, each already coupled in pairs, wait at a platform and the child sees whether each has a lonely last carriage, then taps 'none left' or 'one left' to predict the joined train before the coupler links them and the lonely carriages meet.",
+  "key": "predict leftover when two groups join"
+ },
+ "pair-up-party": {
+  "title": "Spot the Party Mix-Up",
+  "play": "A host has already linked party guests into dance partners with ribbons and announces 'everyone has a partner' or 'one is left over'; the child checks the picture, taps the guest or ribbon that proves the host wrong, and fixes the pairing.",
+  "key": "find the error in a claimed pairing"
+ },
+ "last-digit-sorter": {
+  "title": "Door Number Dials",
+  "play": "A house needs a door number that is odd or even as the street sign says, and the child spins the tens and ones dials of the number plate until it matches, discovering which dial decides.",
+  "key": "set ones digit to make target parity"
+ },
+ "multiple-hopper": {
+  "title": "Whose Table Is It?",
+  "play": "Several lanterns glow with numbers such as 18, 36 and 63, and the child turns a dial to pick the number whose multiples include every glowing lantern, then the matching table lights up to confirm.",
+  "key": "find base whose multiples include all shown"
+ },
+ "prime-or-composite-sorter": {
+  "title": "Prime Key Maker",
+  "play": "The child gets three digit cards, arranges two of them into a two-digit key number, and tests it to see if it is prime; they cut the vault open with as many different prime keys as they can find, while composite keys jam and show their factor pair.",
+  "key": "arrange digit cards to form a prime"
+ },
+ "hcf-lcm-word-puzzles": {
+  "title": "Double Chime Count",
+  "play": "Two bell towers ring at different gaps along a one-hour strip, and the child works out when they first ring together, then places a marker at every shared chime and counts how many fall inside the hour.",
+  "key": "count shared repeats within a time window"
+ },
+ "divisible-or-not-sorter": {
+  "title": "Shuffle the Digits",
+  "play": "The child drags four digit cards into different orders to make a number that passes a chosen test (like divisible by 4 or 5), while lights for the 3 and 9 tests stay unchanged so they see which tests care about order.",
+  "key": "rearrange digit cards to pass a test"
+ },
+ "factor-tree-forest": {
+  "title": "Tower the Primes",
+  "play": "A pile of loose prime tokens (like 2, 2, 2, 3, 3, 5) is scattered on the ground, and the child stacks equal primes into towers, sets a small power label on each tower, and writes the number in index form.",
+  "key": "group repeated primes into index powers"
+ },
+ "biggest-tile": {
+  "title": "Trim the Towers",
+  "play": "Two numbers stand as towers of prime blocks side by side, and for each prime the child trims the taller tower down to the shorter one, then multiplies the matching leftover blocks to read the highest common factor.",
+  "key": "trim exponents to the smaller, multiply for HCF"
+ },
+ "overlap-circles-hcf": {
+  "title": "HCF Number Forge",
+  "play": "A target highest common factor is shown, and the child picks prime cards for two forge moulds to build any two numbers that share exactly that factor, and a checker reveals what they actually share so the child can adjust.",
+  "key": "choose primes to build numbers with target HCF"
+ }
+}

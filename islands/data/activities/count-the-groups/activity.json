@@ -1,0 +1,16 @@
+{
+  "id": "count-the-groups",
+  "version": "3.0.0",
+  "interfaceVersion": 1,
+  "format": "choice",
+  "grade": "K",
+  "competencyIds": [
+    "math.mathematical-reasoning.preschool-sort-and-count"
+  ],
+  "tiers": [
+    1,
+    2,
+    3
+  ],
+  "icon": "🐔"
+}

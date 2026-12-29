@@ -1,0 +1,958 @@
+{
+  "G2-NS-1": {
+    "title": "Compter jusqu'à 1000 en passant les centaines",
+    "description": "Compte en avant et en arrière en passant une centaine (398, 399, 400, 401), à partir de n'importe quel nombre à 3 chiffres.",
+    "ideas": {
+      "hundreds-odometer-count": "compteur qui tourne : règle le cadran, puis compte jusqu'au nombre suivant",
+      "count-back-bridge-the-hundred": "jeu de l'ascenseur : descends les étages en disant chaque nombre à rebours"
+    }
+  },
+  "G2-NS-2": {
+    "title": "Lire et écrire les nombres à 3 chiffres",
+    "description": "Écrit 352 en lettres et sous la forme 300 + 50 + 2, et relit chaque écriture en chiffres.",
+    "ideas": {
+      "number-name-match": "jeu de paires : carte en chiffres, carte en lettres, carte en somme",
+      "number-dictation-cheque": "dictée de chèque : écris en lettres le nombre entendu"
+    }
+  },
+  "G2-NS-3": {
+    "title": "Comparer et ranger les nombres à 3 chiffres",
+    "description": "Range 407, 470, 74 et écrit 407 < 470 avec <, > et = en regardant d'abord les centaines.",
+    "ideas": {
+      "crocodile-mouth-compare": "nourris le crocodile affamé avec le plus grand nombre",
+      "digit-card-biggest-number": "forme le plus grand ou le plus petit nombre avec trois cartes chiffres tirées"
+    }
+  },
+  "G2-NS-10": {
+    "title": "Nombres pairs et impairs",
+    "description": "Décide que 17 est impair et 18 est pair en formant des paires ou avec le dernier chiffre, et écrit un nombre pair comme un double (18 = 9 + 9).",
+    "ideas": {
+      "odd-even-pairing-party": "forme des paires de danseurs : y a-t-il quelqu'un sans partenaire ?",
+      "last-digit-odd-even-sort": "trie les nombres en pairs et impairs grâce au dernier chiffre"
+    }
+  },
+  "G2-NS-4": {
+    "title": "Placer un nombre sur une droite 0–500–1000",
+    "description": "Place 640 à peu près au bon endroit sur une droite graduée 0, 500 et 1000 et lit un nombre sur un point marqué.",
+    "ideas": {
+      "number-line-darts": "lance une fléchette là où va le nombre, le plus proche gagne",
+      "mystery-point-on-line": "lis le nombre caché grâce aux repères"
+    }
+  },
+  "G2-NS-5": {
+    "title": "Compter de 2 en 2, 5 en 5, 10 en 10 et 3 en 3",
+    "description": "Compte en avant et en arrière à partir de 36 de 2 en 2, à partir de 7 de 5 en 5, et de 3 en 3 depuis n'importe quel nombre.",
+    "ideas": {
+      "skip-count-rhythm-track": "jeu musical : tape le rythme de chaque suite et complète le trou dans la piste",
+      "skip-count-stepping-stones": "fais sauter une grenouille de pierre en pierre, même en arrière"
+    }
+  },
+  "G2-NS-6": {
+    "title": "Compter de 4 en 4 et de 8 en 8",
+    "description": "Compte de 4 en 4 à partir de 36 (36, 40, 44…) et de 8 en 8 (8, 16, 24…), en avant et en arrière (découverte).",
+    "ideas": {
+      "four-and-eight-train": "les wagons du train portent 4 ou 8 passagers, dis le total à chaque arrêt",
+      "double-the-double-count": "compte de 2 en 2, 4 en 4, 8 en 8 côte à côte pour voir les doubles"
+    }
+  },
+  "G2-NS-7": {
+    "title": "Compter de 50 en 50 et de 100 en 100",
+    "description": "Compte 150, 200, 250… et 340, 440, 540… à partir de n'importe quel nombre à 3 chiffres.",
+    "ideas": {
+      "hundred-hop-rocket": "la fusée monte de 100 en 100, complète les étapes manquantes",
+      "fifty-coin-count": "compte des piles de pièces de 50 jusqu'à un total"
+    }
+  },
+  "G2-NS-8": {
+    "title": "Découvrir les nombres jusqu'à 10 000",
+    "description": "Lit un nombre à 4 chiffres construit avec des blocs (2 milliers, 4 centaines → 2400) et sait que dix centaines font un millier.",
+    "ideas": {
+      "meet-ten-thousand": "jeu d'exploration : empile dix blocs de 1000 et lis les nombres à 4 chiffres que tu construis",
+      "big-number-slide-reader": "glisse de 999 à 1000 et dis ce qui change"
+    }
+  },
+  "G2-NS-9": {
+    "title": "Chiffres romains I–XII sur les cadrans (local)",
+    "description": "Lit un cadran à chiffres romains et dit que IX vaut 9 et VII vaut 7.",
+    "ideas": {
+      "roman-clock-faces": "associe les cadrans à chiffres romains à l'heure (local, sans validation)",
+      "roman-numeral-builder": "construis I–XII avec des tuiles I, V et X"
+    }
+  },
+  "G2-PV-1": {
+    "title": "Dix dizaines font une centaine ; nombres à 3 chiffres",
+    "description": "Échange 10 dizaines contre 1 centaine et construit 245 avec des blocs.",
+    "ideas": {
+      "block-builder-trade-mat": "construis le nombre demandé en échangeant dix contre un sur le tapis",
+      "bundle-the-hundred": "regroupe des bâtonnets en dizaines et en centaines"
+    }
+  },
+  "G2-PV-2": {
+    "title": "Valeur de chaque chiffre d'un nombre à 3 chiffres",
+    "description": "Dit que le 7 de 372 vaut 70 et que le 3 vaut 300.",
+    "ideas": {
+      "place-value-mystery-number": "énigme : des cartes indices (« mon chiffre des dizaines est le double de celui des unités ») permettent de trouver un nombre caché",
+      "digit-spotlight": "touche le chiffre qui vaut la valeur demandée"
+    }
+  },
+  "G2-PV-3": {
+    "title": "Le zéro garde une place vide",
+    "description": "Distingue 305 de 35 et de 350, et écrit « 3 centaines, 0 dizaine, 5 unités ».",
+    "ideas": {
+      "zero-keeper-game": "garde la colonne vide ou perds le nombre",
+      "swap-the-zero": "que devient 305 quand on déplace le zéro ?"
+    }
+  },
+  "G2-PV-4": {
+    "title": "Décomposer un nombre à 2 chiffres de plusieurs façons",
+    "description": "Décompose un nombre à 2 chiffres en dizaines et unités de façon inhabituelle. Exemple : 43, c'est 3 dizaines et 13 unités.",
+    "ideas": {
+      "regroup-shuffle": "puzzle : changer une dizaine en unités sans changer le nombre"
+    }
+  },
+  "G2-PV-5": {
+    "title": "Décomposer un nombre de plusieurs façons",
+    "description": "Montre 352 comme 34 dizaines + 12 unités et comme 2 centaines + 15 dizaines + 2 unités, avec des blocs.",
+    "ideas": {
+      "many-ways-to-build": "tapis de blocs : construis le même nombre avec différents tas de dizaines et d'unités",
+      "partition-swap-puzzle": "échange une centaine ou une dizaine pour obtenir la décomposition demandée"
+    }
+  },
+  "G2-PV-6": {
+    "title": "Ajouter ou retirer 10 de tête",
+    "description": "Sait que 472 + 10 = 482 et 305 − 10 = 295, et remarque que seul le chiffre des dizaines change (sauf en passant une centaine).",
+    "ideas": {
+      "ten-more-ten-less-lift": "l'ascenseur s'arrête à l'étage des dizaines, monte ou descends",
+      "hundred-chart-ten-moves": "une case plus bas dans le tableau de 100 fait +10"
+    }
+  },
+  "G2-PV-7": {
+    "title": "Ajouter ou retirer 100 de tête",
+    "description": "Sait que 472 + 100 = 572 et 905 − 100 = 805, seul le chiffre des centaines change.",
+    "ideas": {
+      "syllabus-g2-adds-subtracts-100": "ajoute ou retire 100 de tête : seul le chiffre des centaines change",
+      "hundred-tower-builder": "ajoute ou retire une tour de cent et lis le total",
+      "odometer-100-more": "le compteur monte ou descend de cent"
+    }
+  },
+  "G2-OP-1": {
+    "title": "Additions de base jusqu'à 20",
+    "description": "Retrouve tout de suite 8 + 7 = 15, 9 + 6 = 15 et toutes les décompositions jusqu'à 20.",
+    "ideas": {
+      "bond-bubble-pop": "éclate la paire qui fait le total demandé",
+      "fact-flash-race": "bats ton propre record sur des calculs variés"
+    }
+  },
+  "G2-OP-2": {
+    "title": "Soustractions de base jusqu'à 20 et familles de calculs",
+    "description": "Retrouve 15 − 9 = 6 et écrit la famille 6 + 9 = 15, 9 + 6 = 15, 15 − 6 = 9, 15 − 9 = 6.",
+    "ideas": {
+      "fact-family-houses": "place les nombres dans la maison de la famille pour la compléter",
+      "subtraction-lighthouse": "le faisceau du phare descend selon les calculs pour atteindre la réponse"
+    }
+  },
+  "G2-OP-3": {
+    "title": "L'addition change d'ordre, pas la soustraction ; l'inverse",
+    "description": "Sait que 5 + 3 = 3 + 5 mais que 5 − 3 ≠ 3 − 5, et vérifie 52 − 17 = 35 avec 35 + 17.",
+    "ideas": {
+      "g2-check-subtraction-with-addition": "chasse à l'erreur : une soustraction est « vérifiée » par la mauvaise addition, repère-la"
+    }
+  },
+  "G2-OP-4": {
+    "title": "Additionner des nombres à 2 chiffres avec retenue",
+    "description": "Calcule 47 + 38 par écrit, avec une retenue d'une dizaine.",
+    "ideas": {
+      "column-carry-machine": "dépose les unités dans la machine, elle fait un paquet de dix",
+      "sum-bridge-puzzle": "choisis deux nombres qui font le total, d'abord sans retenue, puis avec"
+    }
+  },
+  "G2-OP-5": {
+    "title": "Soustraire à 2 chiffres avec échange, puis calcul aisé",
+    "description": "Calcule 64 − 37 en ouvrant une dizaine, puis mélange + et − jusqu'à 100 sans hésiter.",
+    "ideas": {
+      "trade-a-ten-subtraction": "tapis de blocs : échange une dizaine, puis enlève"
+    }
+  },
+  "G2-OP-6": {
+    "title": "Additionner jusqu'à quatre nombres à 2 chiffres",
+    "description": "Calcule 23 + 41 + 18 + 7 en regroupant les dizaines et les unités.",
+    "ideas": {
+      "g2-add-four-2digit": "casse-tête en colonnes : choisis quatre nombres pour atteindre le total demandé",
+      "shopping-list-total": "additionne quatre prix sur un ticket de caisse"
+    }
+  },
+  "G2-OP-7": {
+    "title": "Additionner et soustraire à 3 chiffres avec des blocs",
+    "description": "Montre 356 + 278 avec des blocs, échange 10 dizaines contre une centaine, et le dessine.",
+    "ideas": {
+      "g2-add-within-1000-models": "construis : échange 10 dizaines contre une centaine sur le tapis de blocs",
+      "draw-the-blocks-subtract": "dessine les blocs et barre-les pour soustraire"
+    }
+  },
+  "G2-OP-8": {
+    "title": "Colonnes à 3 chiffres : addition, soustraction, zéro",
+    "description": "Écrit 356 + 278 et 403 − 168 en colonnes, avec échange à travers le zéro.",
+    "ideas": {
+      "zero-trouble-columns": "répare l'opération en colonnes 403 − 168 qui est cassée",
+      "column-and-blocks-link": "associe chaque étape de la colonne au geste avec les blocs"
+    }
+  },
+  "G2-OP-16": {
+    "title": "Groupes égaux et tableaux : addition répétée et ×",
+    "description": "Écrit 4 groupes de 3 comme 3 + 3 + 3 + 3 et comme 4 × 3, et lit un tableau de 4 par 3 comme 4 × 3.",
+    "ideas": {
+      "equal-groups-to-times": "regroupe les jetons, écris l'addition répétée, puis la multiplication",
+      "array-to-sentence": "construis un tableau, lis-le comme une addition répétée et une multiplication"
+    }
+  },
+  "G2-OP-9": {
+    "title": "Tables de 2, 5 et 10 et divisions associées",
+    "description": "Retrouve 6 × 5 = 30 et 30 ÷ 5 = 6, 7 × 2 et 70 ÷ 10 tout de suite.",
+    "ideas": {
+      "table-tennis-2-5-10": "échange de balles de ping-pong : renvoie le produit",
+      "division-from-the-table": "complète le calcul inverse de chaque produit"
+    }
+  },
+  "G2-OP-10": {
+    "title": "Tables de 3 et 4",
+    "description": "Retrouve 3 × 7 = 21, 4 × 6 = 24 et leurs divisions associées.",
+    "ideas": {
+      "three-and-four-array-builder": "construis des tableaux rangée par rangée et lis le calcul",
+      "double-for-four": "trouve ×4 en doublant ×2"
+    }
+  },
+  "G2-OP-11": {
+    "title": "Découvrir les tables de 6, 7, 8 et 9",
+    "description": "Explore 6 × 7 avec des tableaux et la régularité des 9 (9 × 4 = 36 : les chiffres font 9). Sans validation."
+  },
+  "G2-OP-12": {
+    "title": "×0, ×1 et changer l'ordre des facteurs",
+    "description": "Sait que 7 × 0 = 0, 7 × 1 = 7 et que 3 × 5 = 5 × 3 mais 12 ÷ 3 ≠ 3 ÷ 12. Partie de G3.MD.4 : seulement ×0, ×1 et l'ordre des facteurs ; pas d'associativité ni de distributivité (découverte).",
+    "ideas": {
+      "turn-the-array": "fais pivoter un tableau et vois le même produit",
+      "zero-and-one-magic-doors": "des portes qui renvoient le nombre ou le font disparaître"
+    }
+  },
+  "G2-OP-13": {
+    "title": "Multiplier par des dizaines, 2 chiffres × 1 chiffre",
+    "description": "Calcule 4 × 30 à partir de 4 × 3, puis 23 × 4 avec une grille (20 × 4 + 3 × 4).",
+    "ideas": {
+      "grid-method-tiles": "remplis la grille d'aire avec les produits partiels"
+    }
+  },
+  "G2-OP-14": {
+    "title": "Partager, grouper et penser multiplication",
+    "description": "Distingue « 12 partagé entre 3 » de « 12 en groupes de 3 », écrit ÷, résout 32 ÷ 8 en cherchant 8 × ? = 32.",
+    "ideas": {
+      "share-or-group-sort": "trie les histoires en partage et en groupement"
+    }
+  },
+  "G2-OP-15": {
+    "title": "Restes et division à 2 chiffres par 1 chiffre",
+    "description": "Dit ce qui reste dans 14 ÷ 4 = 3 reste 2 et partage 72 en 3 groupes égaux avec des blocs.",
+    "ideas": {
+      "share-the-leftovers": "distribue des blocs à des amis et nomme le reste"
+    }
+  },
+  "G2-FL-1": {
+    "title": "Passer la dizaine en ajoutant un nombre à 1 chiffre",
+    "description": "Ajoute 8 à 47 par 47 + 3 = 50, puis + 5 = 55.",
+    "ideas": {
+      "bridge-the-ten-hops": "saute jusqu'à la dizaine suivante, puis ajoute le reste",
+      "plus-nine-shortcut": "+9 comme +10 −1"
+    }
+  },
+  "G2-FL-2": {
+    "title": "Soustraire un nombre à 1 chiffre en passant une dizaine",
+    "description": "Calcule 52 − 6 par 52 − 2 = 50, puis − 4 = 46.",
+    "ideas": {
+      "back-through-ten-frog": "la grenouille recule jusqu'à la dizaine, puis continue",
+      "minus-nine-minus-eight": "−9 comme −10 +1"
+    }
+  },
+  "G2-FL-3": {
+    "title": "Ajouter et enlever des dizaines de tête",
+    "description": "Calcule 46 + 30 = 76 et 90 − 40 = 50 de tête.",
+    "ideas": {
+      "tens-jump-line": "saute de dizaine en dizaine sur une droite numérique",
+      "tens-bonds-to-100": "paires de dizaines qui font 100"
+    }
+  },
+  "G2-FL-11": {
+    "title": "Faits dérivés : agrandir un calcul connu",
+    "description": "Utilise 3 + 7 = 10 pour savoir 30 + 70 = 100, et 8 − 5 = 3 pour savoir 80 − 50 = 30.",
+    "ideas": {
+      "fact-grows-tens": "un calcul connu, puis le même en dizaines : tape la réponse",
+      "derived-fact-match": "associe chaque calcul en dizaines au petit calcul dont il vient"
+    }
+  },
+  "G2-FL-4": {
+    "title": "Calcul mental : centaines, dizaines et unités",
+    "description": "Calcule 472 + 300 = 772, 472 + 20 = 492, 472 + 5 = 477 sans écrire.",
+    "ideas": {
+      "mental-hundreds-hop": "jeu de sauts sur la droite : atteins la cible en un minimum de sauts de 100, 10 et 1",
+      "which-digit-changes": "choisis le chiffre qui change",
+      "mental-mix-challenge": "défi mixte : pas de 100, de 10 et de 1 contre la montre"
+    }
+  },
+  "G2-FL-5": {
+    "title": "Doubles jusqu'à 50",
+    "description": "Double 17 en 34 et 25 en 50 en doublant les dizaines et les unités.",
+    "ideas": {
+      "double-trouble-mirror": "le miroir double les tuiles que tu poses",
+      "near-doubles-detective": "détective des quasi-doubles : 17 + 18 comme double de 17 + 1"
+    }
+  },
+  "G2-FL-6": {
+    "title": "Moitiés des nombres pairs jusqu'à 100",
+    "description": "Prend la moitié de 86 : 43, en coupant en deux les dizaines et les unités.",
+    "ideas": {
+      "half-it-hunt": "chasse aux moitiés : trouve la moitié de chaque nombre et son partenaire",
+      "halving-machine": "la machine coupe en deux, l'enfant retrouve le nombre de départ"
+    }
+  },
+  "G2-FL-7": {
+    "title": "Arrondir à la dizaine la plus proche sur une droite",
+    "description": "Dit que 38 est plus proche de 40 que de 30, et que 35 s'arrondit vers le haut.",
+    "ideas": {
+      "round-to-ten-hop": "quelle dizaine est la plus proche ? Fais sauter la grenouille sur le nénuphar le plus proche",
+      "round-or-not-sort": "trie les nombres selon leur dizaine la plus proche",
+      "midpoint-five-rule": "trouve où la droite bascule"
+    }
+  },
+  "G2-FL-8": {
+    "title": "Estimer une somme ou une différence en arrondissant",
+    "description": "Dit que 38 + 53 vaut environ 90 et 83 − 41 environ 40.",
+    "ideas": {
+      "estimate-then-add": "choisis une estimation raisonnable avant la somme exacte",
+      "about-how-many-receipt": "estime le total d'un panier de courses"
+    }
+  },
+  "G2-FL-9": {
+    "title": "Estimer un produit simple en arrondissant",
+    "description": "Dit que 4 × 19 vaut environ 80 grâce à 4 × 20 (découverte).",
+    "ideas": {
+      "round-then-times": "arrondis un facteur puis multiplie",
+      "product-magnitude-check": "vérifie l'ordre de grandeur : quelle réponse est absurde ?"
+    }
+  },
+  "G2-FL-10": {
+    "title": "Vérifier par estimation et par l'opération inverse",
+    "description": "Vérifie 63 + 29 = 92 par estimation (60 + 30) et par 92 − 29.",
+    "ideas": {
+      "answer-detective": "détective des réponses : trouve la mauvaise réponse dans une liste",
+      "check-it-two-ways": "confirme chaque réponse de deux façons : estimation et opération inverse"
+    }
+  },
+  "G2-NT-1": {
+    "title": "Les multiples comme comptage par sauts",
+    "description": "Colorie les multiples de 3, 4, 5 et 8 sur un tableau de 100, sait que 24 est dans les tables de 3 et de 4, et compte les nombres communs à deux tables (découverte).",
+    "ideas": {
+      "multiples-hundred-chart": "casse-tête de coloriage : colorie les multiples de deux nombres, compte et lis ce qui est partagé",
+      "multiple-or-not-bingo": "loto : 28 est-il un multiple de 4 ?",
+      "frog-lands-on-multiples": "la grenouille saute par pas réguliers : quels nombres touche-t-elle ?"
+    }
+  },
+  "G2-NT-2": {
+    "title": "Régularités dans les tables",
+    "description": "Remarque que les multiples de 5 finissent par 0 ou 5, que pair × n'importe quel nombre est pair, et que les multiples de 10 finissent par 0 (découverte).",
+    "ideas": {
+      "table-pattern-hunt": "jeu de détective : trouve et teste une régularité dans un tableau de multiplication",
+      "even-or-odd-product-predict": "devine si un produit est pair avant de le calculer",
+      "last-digit-clues": "devine la table grâce aux derniers chiffres"
+    }
+  },
+  "G2-FR-1": {
+    "title": "Fractions unitaires : 1/b d'un tout",
+    "description": "Nomme 1/4 comme une part sur 4 parts égales et 1/6 comme une sur 6, avec les dénominateurs 2, 3, 4, 6, 8, 10 ; sait que des parts égales de touts identiques peuvent avoir des formes différentes.",
+    "ideas": {
+      "equal-or-not-split": "cette forme est-elle partagée en parts égales ? (des parts égales peuvent être différentes)",
+      "pizza-slice-names": "nomme une part de chaque pizza"
+    }
+  },
+  "G2-FR-2": {
+    "title": "Fractions a/b",
+    "description": "Montre 3/4 comme 3 parts sur 4 parts égales (3 morceaux de 1/4).",
+    "ideas": {
+      "colour-the-fraction": "colorie a/b d'une bande",
+      "fraction-bar-match": "associe l'image à la fraction"
+    }
+  },
+  "G2-FR-3": {
+    "title": "Fractions sur la droite de 0 à 1",
+    "description": "Place 3/4 et 3/8 sur une droite de 0 à 1 coupée en parts égales.",
+    "ideas": {
+      "fraction-ruler-slider": "fais glisser le repère jusqu'à la fraction",
+      "which-fraction-is-this": "lis la fraction à un point marqué"
+    }
+  },
+  "G2-FR-4": {
+    "title": "Fractions plus grandes que 1 et nombres entiers en fractions",
+    "description": "Sait que 4/4 = 1, 3 = 3/1 et situe 5/4 juste après 1.",
+    "ideas": {
+      "whole-as-fraction-sort": "associe 4/4, 8/8 et 1",
+      "fraction-train-past-one": "le train des fractions : compte les quarts au-delà d'un entier"
+    }
+  },
+  "G2-FR-11": {
+    "title": "Compter par demis et par quarts",
+    "description": "Compte ¼, ½, ¾, 1, 1¼… et ½, 1, 1½, 2… sur une droite numérique, en avant et en arrière.",
+    "ideas": {
+      "quarter-step-line-hop": "fais sauter une grenouille de quart en quart sur une droite et dis chaque arrêt",
+      "half-step-staircase": "monte l'escalier de demi en demi, complète les marches manquantes"
+    }
+  },
+  "G2-FR-5": {
+    "title": "Fractions égales avec des modèles",
+    "description": "Montre par pliage que 2/4 = 1/2 et 3/6 = 1/2. Avec des modèles, sans règle.",
+    "ideas": {
+      "fold-and-match-halves": "plie du papier pour trouver la même quantité",
+      "fraction-wall-twins": "trouve les bandes de même longueur sur un mur de fractions"
+    }
+  },
+  "G2-FR-6": {
+    "title": "Comparer des fractions de même dénominateur",
+    "description": "Dit que 3/8 < 5/8 et explique « plus de huitièmes ».",
+    "ideas": {
+      "bigger-slice-battle": "choisis la plus grosse part",
+      "fraction-order-train": "range des fractions de même dénominateur"
+    }
+  },
+  "G2-FR-7": {
+    "title": "Comparer des fractions de même numérateur",
+    "description": "Dit que 1/3 > 1/5 et explique « des parts plus petites ».",
+    "ideas": {
+      "which-pizza-more": "quelle pizza en a le plus ? Même nombre de parts, tailles différentes",
+      "justify-the-bigger": "choisis le gagnant et explique pourquoi"
+    }
+  },
+  "G2-FR-8": {
+    "title": "Compter en dixièmes",
+    "description": "Compte par pas de 0,1 comme 1/10, 2/10, 3/10… jusqu'à 10/10 et sait que les dixièmes viennent d'un partage en 10.",
+    "ideas": {
+      "tenths-strip-count": "colorie une bande un dixième à la fois",
+      "tenth-hop-line": "saute le long d'une droite de 0 à 1 de dixième en dixième"
+    }
+  },
+  "G2-FR-9": {
+    "title": "Additionner des fractions de même dénominateur (modèles)",
+    "description": "Montre 2/7 + 3/7 = 5/7 avec des bandes et dit « les septièmes ne changent pas » ; enlève 2/7 à 5/7 pour trouver 3/7.",
+    "ideas": {
+      "fraction-strip-join": "joins des bandes pour additionner",
+      "take-away-slices": "enlève des parts à un entier : « 5/7 moins 2/7 il reste 3/7 »"
+    }
+  },
+  "G2-FR-10": {
+    "title": "Trouver 1/4 et 3/4 de 20, et des fractions de 6 et 12",
+    "description": "Trouve 1/4 de 20 = 5 en partageant en 4 groupes et 3/4 = 15 ; trouve 1/3 de 6 = 2, 1/4 de 12 = 3 et 3/4 de 12 = 9 avec des objets.",
+    "ideas": {
+      "share-in-four-groups": "distribue 20 jetons en 4 groupes, compte les groupes",
+      "fraction-of-a-set-shop": "boutique : trouve 1/4 ou 3/4 d'un panier, ou 1/3 d'un ensemble de 6 ou 12"
+    }
+  },
+  "G2-ALG-1": {
+    "title": "Nombre manquant dans + et −",
+    "description": "Trouve ? dans ? − 7 = 15 (22) et 8 + ? = 17 avec l'opération inverse.",
+    "ideas": {
+      "hidden-weight-scale": "énigme : une balance à deux plateaux avec un poids caché à deviner",
+      "missing-number-fix-it": "répare l'égalité avec le nombre manquant"
+    }
+  },
+  "G2-ALG-2": {
+    "title": "Nombre manquant dans ×",
+    "description": "Trouve 4 × ? = 20 (5) et ? × 3 = 12.",
+    "ideas": {
+      "hidden-array-rows": "un tableau avec une rangée cachée : combien ?",
+      "times-mystery-box": "la boîte cache un facteur"
+    }
+  },
+  "G2-ALG-3": {
+    "title": "Continuer des suites de 2 en 2, 3 en 3, 5 en 5, 10 en 10",
+    "description": "Continue 7, 12, 17… et dit la règle « ajoute 5 ».",
+    "ideas": {
+      "sequence-train": "fais glisser les nombres des prochains wagons",
+      "step-rule-match": "associe chaque suite à sa règle"
+    }
+  },
+  "G2-ALG-4": {
+    "title": "Suites de 100 en 100 et à rebours",
+    "description": "Continue 850, 750, 650… et 500, 400…",
+    "ideas": {
+      "hundred-stairs-sequence": "escalier de centaine en centaine, vers le haut et vers le bas",
+      "count-down-code": "la suite à rebours ouvre un cadenas"
+    }
+  },
+  "G2-ALG-5": {
+    "title": "Trouver le terme manquant ou intrus",
+    "description": "Repère que 3, 6, 9, 13, 15 est faux à 13 et énonce la règle.",
+    "ideas": {
+      "sequence-rule-detective": "trouve le terme intrus et la règle",
+      "fill-the-gap-sequence": "remplis les termes cachés"
+    }
+  },
+  "G2-ALG-6": {
+    "title": "Comparer des expressions sans calculer",
+    "description": "Décide si 8 + 5 est plus grand que 7 + 6 (égaux à 13 : 8 + 5 = 7 + 6) en déplaçant une unité, sans additionner les deux.",
+    "ideas": {
+      "balance-scale-reasoning": "vois la balance pencher avant de calculer",
+      "greater-lesser-equal-flip": "choisis <, > ou ="
+    }
+  },
+  "G2-ALG-7": {
+    "title": "Rendre les deux côtés égaux",
+    "description": "Complète 9 + 4 = 7 + ? et 12 − 5 = ? + 3.",
+    "ideas": {
+      "equal-sides-scale": "ajoute le poids manquant pour équilibrer",
+      "make-it-balance-cards": "choisis des cartes pour rendre égal"
+    }
+  },
+  "G2-MEA-1": {
+    "title": "Choisir l'outil et l'unité pour mesurer une longueur",
+    "description": "Choisit une règle pour un crayon en cm et un mètre ruban pour une pièce en m.",
+    "ideas": {
+      "which-tool-sort": "trie les objets : règle, mètre ou ruban",
+      "cm-or-m-pick": "choisis l'unité : cm ou m"
+    }
+  },
+  "G2-MEA-2": {
+    "title": "Mesurer au centimètre près",
+    "description": "Place un crayon à 0 et lit 14 cm ; avec un mètre ou un ruban mesure une pièce ou une porte en m.",
+    "ideas": {
+      "ruler-snap-measure": "règle aimantée : lis la longueur",
+      "measure-the-trail": "mesure des objets le long d'un parcours, avec un niveau mètre (pièce ou porte en m)"
+    }
+  },
+  "G2-MEA-3": {
+    "title": "Estimer des longueurs et vérifier",
+    "description": "Devine 30 cm pour un livre, puis mesure.",
+    "ideas": {
+      "guess-then-measure": "devine puis mesure : la meilleure estimation marque des points",
+      "benchmark-body-lengths": "utilise ta main ou ton pas comme repère"
+    }
+  },
+  "G2-MEA-4": {
+    "title": "De combien est-ce plus long ?",
+    "description": "Trouve qu'un ruban de 45 cm est plus long de 18 cm qu'un ruban de 27 cm.",
+    "ideas": {
+      "longer-by-how-much": "compare deux barres et soustrais",
+      "ribbon-cut-puzzle": "coupe un ruban pour obtenir la différence demandée"
+    }
+  },
+  "G2-MEA-5": {
+    "title": "Longueurs et différences sur une droite numérique",
+    "description": "Montre 12 cm et 20 cm sur une droite et l'écart de 8 cm.",
+    "ideas": {
+      "ruler-as-number-line": "saute sur la règle pour trouver l'écart",
+      "difference-jump-line": "saute d'une longueur à l'autre"
+    }
+  },
+  "G2-MEA-6": {
+    "title": "Lire des balances en kg et en g",
+    "description": "Lit une balance à la graduation la plus proche : 2 kg, 500 g.",
+    "ideas": {
+      "kitchen-scale-reader": "lis le cadran, à la graduation la plus proche",
+      "balance-the-bag": "pèse avec des poids marqués"
+    }
+  },
+  "G2-MEA-7": {
+    "title": "Lire des mesures en l et en ml",
+    "description": "Lit un pichet à la graduation la plus proche : 300 ml, 2 l.",
+    "ideas": {
+      "jug-fill-reader": "remplis le pichet jusqu'à un trait",
+      "pour-to-the-mark": "verse jusqu'au nombre de ml demandé"
+    }
+  },
+  "G2-MEA-8": {
+    "title": "Choisir l'unité adaptée et les liens métriques",
+    "description": "Choisit kg pour la farine, ml pour une cuillère de sirop, et sait que 1 kg = 1000 g, 1 l = 1000 ml.",
+    "ideas": {
+      "unit-sort-kitchen": "trie les objets de cuisine : kg, g, l, ml",
+      "thousand-link-match": "associe 1 kg à 1000 g"
+    }
+  },
+  "G2-MEA-9": {
+    "title": "Lire un thermomètre en degrés Celsius",
+    "description": "Lit 23 °C et dit s'il fait chaud ou froid.",
+    "ideas": {
+      "thermometer-weather-report": "règle le thermomètre pour chaque jour",
+      "hot-or-cold-sort": "associe chaque température à une activité"
+    }
+  },
+  "G2-TIM-1": {
+    "title": "Lire l'heure au quart d'heure",
+    "description": "Lit « pile », « et demie », « et quart » et « moins le quart ».",
+    "ideas": {
+      "quarter-clock-match": "associe l'horloge à son écriture en mots",
+      "set-the-clock-quarter": "place les aiguilles sur une heure"
+    }
+  },
+  "G2-TIM-2": {
+    "title": "Lire l'heure aux 5 minutes",
+    "description": "Lit 3 h 25 et 4 h 50 en comptant de 5 en 5 autour du cadran.",
+    "ideas": {
+      "count-fives-clock": "compte de 5 en 5 autour du cadran",
+      "read-the-minute-hand": "quelle minute indique la grande aiguille ?"
+    }
+  },
+  "G2-TIM-3": {
+    "title": "Écrire l'heure et matin/après-midi",
+    "description": "Écrit 4 h 35 de l'après-midi et dit que le petit-déjeuner est le matin.",
+    "ideas": {
+      "digital-analogue-match": "associe l'heure numérique et l'horloge à aiguilles",
+      "am-or-pm-day-sort": "trie les moments de la journée : matin ou après-midi"
+    }
+  },
+  "G2-TIM-4": {
+    "title": "Unités de temps : minutes, heures, jours, semaines, mois",
+    "description": "Sait que 1 h = 60 min, 1 jour = 24 h, 1 semaine = 7 jours, 1 an = 12 mois.",
+    "ideas": {
+      "time-unit-ladder": "range les unités de la plus petite à la plus grande",
+      "how-many-in-a-year": "complète le lien entre les unités"
+    }
+  },
+  "G2-TIM-5": {
+    "title": "Nombre de jours de chaque mois",
+    "description": "Connaît la comptine des mois de 30 jours et sait que février est le plus court.",
+    "ideas": {
+      "days-in-each-month": "jeu de tri avec les jointures des poings et le calendrier",
+      "month-length-rhyme": "complète la comptine"
+    }
+  },
+  "G2-TIM-6": {
+    "title": "Durée en heures entières",
+    "description": "Dit que de 3 h à 5 h il y a 2 heures.",
+    "ideas": {
+      "how-long-timeline": "fais glisser le début et la fin sur la frise du jour pour voir la durée",
+      "hour-hop-line": "saute d'heure en heure"
+    }
+  },
+  "G2-TIM-7": {
+    "title": "Durée en demi-heures",
+    "description": "Calcule que de 3 h à 5 h 30 il y a 2 heures et demie.",
+    "ideas": {
+      "half-hour-train-trip": "voyage en train de la gare de départ à la gare d'arrivée",
+      "lesson-timetable-gap": "combien de temps entre deux cours ?"
+    }
+  },
+  "G2-MON-1": {
+    "title": "Symboles de monnaie et écriture des montants (local)",
+    "description": "Écrit 45 c ou 45 p et un prix avec le bon symbole.",
+    "ideas": {
+      "symbol-price-tags": "mets le bon symbole sur chaque étiquette",
+      "write-the-amount": "tape le montant formé par les pièces"
+    }
+  },
+  "G2-MON-2": {
+    "title": "Faire un montant avec des pièces différentes",
+    "description": "Fait 50 avec 20 + 20 + 10 ou 25 + 25.",
+    "ideas": {
+      "coin-combinations-same-amount": "trouve toutes les façons de payer un prix",
+      "coin-purse-fill": "remplis le porte-monnaie avec le montant exact"
+    }
+  },
+  "G2-MON-3": {
+    "title": "Le moins de pièces possible",
+    "description": "Paie 65 avec 50 + 10 + 5.",
+    "ideas": {
+      "fewest-coin-challenge": "paie avec le moins de pièces possible pour marquer des points",
+      "greedy-coin-hint": "commence par la plus grosse pièce qui convient"
+    }
+  },
+  "G2-MON-4": {
+    "title": "Totaux d'achats jusqu'à 100",
+    "description": "Calcule le total de 45 + 30 pour deux articles.",
+    "ideas": {
+      "money-coin-shop-scene": "jeu de la marchande avec une caisse et la monnaie rendue",
+      "basket-total-builder": "dépose des articles et vois le total"
+    }
+  },
+  "G2-MON-5": {
+    "title": "Rendre la monnaie jusqu'à 100",
+    "description": "Calcule 100 − 65 = 35 en comptant à partir du prix.",
+    "ideas": {
+      "count-up-change-till": "compte à partir du prix jusqu'au montant donné",
+      "exact-change-bag": "rends la monnaie exacte"
+    }
+  },
+  "G2-GEO-1": {
+    "title": "Côtés et sommets des polygones",
+    "description": "Nomme triangle, quadrilatère, pentagone, hexagone, octogone à partir de 3, 4, 5, 6, 8 côtés et sommets.",
+    "ideas": {
+      "polygon-name-match": "associe le nombre de côtés au nom",
+      "vertex-tap-count": "touche chaque sommet pour les compter"
+    }
+  },
+  "G2-GEO-2": {
+    "title": "Comparer les propriétés de figures planes",
+    "description": "Dit qu'un carré et un rectangle ont tous deux 4 côtés et 4 angles droits.",
+    "ideas": {
+      "shape-twins": "trouve deux figures qui partagent une propriété",
+      "mystery-shape-clues": "devine la figure grâce aux indices sur les côtés et les angles"
+    }
+  },
+  "G2-GEO-3": {
+    "title": "Faces, arêtes et sommets des solides",
+    "description": "Compte 6 faces, 12 arêtes, 8 sommets sur un cube et nomme les faces carrées.",
+    "ideas": {
+      "solid-sticker-count": "colle une gommette sur chaque face, arête et sommet",
+      "faces-of-the-solid": "nomme les faces planes d'une pyramide"
+    }
+  },
+  "G2-GEO-4": {
+    "title": "Trier des figures selon leurs propriétés",
+    "description": "Trie des figures planes en « a un angle droit » et « a 5 côtés », puis des solides (faces planes, surface courbe, peut rouler).",
+    "ideas": {
+      "sort-shapes-by-properties": "jeu de tri façon diagramme de Venn",
+      "odd-one-out-shape": "repère la figure qui ne suit pas la règle, avec un niveau de solides (cube, cylindre, sphère, cône)"
+    }
+  },
+  "G2-GEO-5": {
+    "title": "Dessiner des figures avec des propriétés données",
+    "description": "Dessine une figure à 5 côtés sur une grille de points avec une règle.",
+    "ideas": {
+      "draw-on-dot-grid": "défi : dessine d'après des cartes consignes",
+      "shape-recipe-draw": "dessine une figure à 4 côtés et 1 angle droit"
+    }
+  },
+  "G2-GEO-6": {
+    "title": "Axe de symétrie par pliage",
+    "description": "Trouve le pli vertical qui fait coïncider les deux moitiés.",
+    "ideas": {
+      "fold-and-mirror-butterfly": "plie et colorie : fais un papillon symétrique, puis trouve la moitié manquante",
+      "symmetric-or-not": "trie les figures : symétriques ou non"
+    }
+  },
+  "G2-GEO-7": {
+    "title": "Angles droits",
+    "description": "Repère les angles droits avec une équerre en papier.",
+    "ideas": {
+      "corner-checker": "teste les coins avec le gabarit",
+      "right-angle-room-hunt": "cherche les angles droits autour de toi"
+    }
+  },
+  "G2-GEO-8": {
+    "title": "Tracer et mesurer un segment",
+    "description": "Trace un segment de 7 cm et mesure un segment donné.",
+    "ideas": {
+      "draw-segment-ruler": "trace à la bonne longueur avec une règle aimantée",
+      "measure-the-segment-trail": "mesure un chemin fait de segments"
+    }
+  },
+  "G2-GEO-9": {
+    "title": "Trois points sont-ils alignés ?",
+    "description": "Pose une règle pour vérifier si A, B, C sont alignés.",
+    "ideas": {
+      "ruler-line-up": "place la règle pour tester les points",
+      "connect-the-straight-dots": "choisis les points qui sont alignés"
+    }
+  },
+  "G2-GEO-10": {
+    "title": "Rangées et colonnes de carreaux",
+    "description": "Partage un rectangle de 3 par 4 en 12 carrés égaux.",
+    "ideas": {
+      "tile-the-rectangle": "pave le rectangle et compte",
+      "rows-times-columns-link": "relie 3 rangées de 4 au nombre de carreaux"
+    }
+  },
+  "G2-POS-1": {
+    "title": "Quarts de tour et demi-tours",
+    "description": "Fait tourner un robot d'un quart de tour ou d'un demi-tour.",
+    "ideas": {
+      "robot-turn-trainer": "tourne le robot pour qu'il regarde l'étoile",
+      "clock-hand-turns": "de combien l'aiguille a-t-elle tourné ?"
+    }
+  },
+  "G2-POS-2": {
+    "title": "Trois quarts de tour, dans le sens des aiguilles ou non",
+    "description": "Dit « trois quarts de tour dans le sens inverse des aiguilles d'une montre ».",
+    "ideas": {
+      "clockwise-or-not-sort": "trie les rotations selon leur sens",
+      "spinner-turn-code": "tourne la roue comme demandé"
+    }
+  },
+  "G2-POS-3": {
+    "title": "Lire une case sur une grille",
+    "description": "Trouve la case B4.",
+    "ideas": {
+      "treasure-grid-find": "trouve le trésor en B4",
+      "name-the-cell": "nomme la case où se trouve l'étoile"
+    }
+  },
+  "G2-POS-4": {
+    "title": "Placer et nommer des positions sur une grille",
+    "description": "Met le drapeau en D2 et donne la référence de n'importe quel objet.",
+    "ideas": {
+      "grid-battle-places": "place les pièces d'après leur référence",
+      "map-landmark-refs": "marque des lieux sur une carte avec leur référence"
+    }
+  },
+  "G2-POS-5": {
+    "title": "Écrire des déplacements pour atteindre une cible",
+    "description": "Écrit « droite 3, haut 2 » pour amener un pion à une cible.",
+    "ideas": {
+      "grid-token-route": "labyrinthe : programme le robot",
+      "shortest-route-challenge": "atteins la cible en un minimum de déplacements"
+    }
+  },
+  "G2-POS-6": {
+    "title": "Parcours avec virages, et corriger un parcours",
+    "description": "Combine « avance de 3, tourne à droite, avance de 2 » et trouve l'étape fautive.",
+    "ideas": {
+      "route-debug-robot": "repère l'étape fausse",
+      "turn-and-move-maze": "labyrinthe qui demande des virages et des déplacements"
+    }
+  },
+  "G2-DAT-1": {
+    "title": "Recueillir des données avec des bâtons de comptage",
+    "description": "Compte avec des bâtons par cinq et trouve le total.",
+    "ideas": {
+      "tally-the-playground": "compte ce que tu vois dans la cour",
+      "tally-gate-count": "compte avec des bâtons par cinq jusqu'à un total"
+    }
+  },
+  "G2-DAT-2": {
+    "title": "Dessiner des graphiques en images",
+    "description": "Dessine un graphique en images où 1 symbole vaut 1, 2, 5 ou 10 et choisit la légende.",
+    "ideas": {
+      "pictogram-key-builder": "choisis une légende (y compris 1 symbole = 1) puis dessine",
+      "half-symbol-read": "lis un demi-symbole"
+    }
+  },
+  "G2-DAT-3": {
+    "title": "Diagrammes en blocs et en barres, jusqu'à 4 catégories",
+    "description": "Construit un diagramme en barres à 4 barres sur une échelle graduée.",
+    "ideas": {
+      "block-to-bar-switch": "transforme un diagramme en blocs en diagramme en barres",
+      "label-the-bars": "ajoute le titre, les étiquettes et l'échelle"
+    }
+  },
+  "G2-DAT-4": {
+    "title": "Lire des tableaux simples",
+    "description": "Lit un tableau de votes et trouve le total.",
+    "ideas": {
+      "table-to-graph-match": "associe un tableau à son graphique",
+      "fill-the-survey-table": "complète le tableau à partir des bâtons de comptage"
+    }
+  },
+  "G2-DAT-5": {
+    "title": "Total, différence et « combien de plus »",
+    "description": "Lit que les chats ont 6 votes de plus que les poissons.",
+    "ideas": {
+      "graph-question-quest": "réponds à des questions à partir d'un graphique",
+      "how-many-more-bars": "compare la hauteur des barres"
+    }
+  },
+  "G2-DAT-6": {
+    "title": "Placer des mesures sur un diagramme en points",
+    "description": "Note les longueurs de 8 crayons en points sur une droite graduée en unités entières.",
+    "ideas": {
+      "pencil-length-plot": "mesure et dépose les points",
+      "read-the-dot-plot": "quelle longueur revient le plus souvent ?"
+    }
+  },
+  "G2-DAT-7": {
+    "title": "Faire une enquête et la représenter",
+    "description": "Interroge ses camarades, compte avec des bâtons et dessine son propre graphique.",
+    "ideas": {
+      "build-graph-from-data": "construis un graphique à partir d'une enquête menée en classe",
+      "survey-question-picker": "choisis une question avec quelques réponses claires"
+    }
+  },
+  "G2-PRB-1": {
+    "title": "Certain et impossible",
+    "description": "Dit que « le soleil se lève » est certain et qu'« un chat peut voler » est impossible.",
+    "ideas": {
+      "certain-or-impossible-sort": "trie les événements",
+      "bag-of-same-colour": "tire dans un sac d'une seule couleur"
+    }
+  },
+  "G2-PRB-2": {
+    "title": "Probable et peu probable",
+    "description": "Dit que tirer du rouge dans un sac de 8 rouges et 2 bleus est probable.",
+    "ideas": {
+      "likely-bag-guess": "prédis le tirage, puis tire",
+      "chance-word-line": "place les événements sur la droite du hasard"
+    }
+  },
+  "G2-PRB-3": {
+    "title": "Lister les résultats possibles d'une pièce ou d'un dé",
+    "description": "Liste pile, face et 1–6 comme résultats possibles.",
+    "ideas": {
+      "coin-and-dice-outcomes": "jeu d'expérience : prédis, lance, puis compte les résultats",
+      "all-the-outcomes-list": "liste tous les résultats possibles",
+      "spinner-outcomes-match": "associe une roue à ses résultats"
+    }
+  },
+  "G2-PSR-1": {
+    "title": "Problèmes à une étape avec + et −, et la phrase mathématique",
+    "description": "Résout « Sam a 28 autocollants et en reçoit 15 de plus » et écrit 28 + 15 = 43.",
+    "ideas": {
+      "story-to-number-sentence": "associe l'histoire à son calcul",
+      "choose-the-operation": "choisis + ou −"
+    }
+  },
+  "G2-PSR-2": {
+    "title": "Problèmes à une étape avec × et ÷",
+    "description": "Résout « 4 sacs de 5 pommes » et « 20 partagé entre 4 ».",
+    "ideas": {
+      "equal-groups-stories": "joue l'histoire",
+      "times-or-divide-pick": "choisis × ou ÷"
+    }
+  },
+  "G2-PSR-3": {
+    "title": "Problèmes à deux étapes avec + et − jusqu'à 100",
+    "description": "Résout « 35 + 20 puis en donner 18 ».",
+    "ideas": {
+      "two-step-shop-story": "deux achats et la monnaie rendue",
+      "step-by-step-split": "marque l'étape 1 et l'étape 2"
+    }
+  },
+  "G2-PSR-4": {
+    "title": "Schéma en barres parties-tout",
+    "description": "Dessine une barre avec les parties 18 et ? dans 45.",
+    "ideas": {
+      "bar-model-builder": "glisse les parties dans une barre",
+      "which-bar-fits": "choisis la barre qui va avec l'histoire"
+    }
+  },
+  "G2-PSR-5": {
+    "title": "Schéma en barres de comparaison",
+    "description": "Dessine deux barres pour montrer 12 de plus que 25.",
+    "ideas": {
+      "compare-bars-story": "dessine deux barres pour l'écart",
+      "difference-bracket": "marque la différence"
+    }
+  },
+  "G2-PSR-6": {
+    "title": "Trouver toutes les combinaisons",
+    "description": "Trouve les 6 tenues possibles avec 2 hauts et 3 pantalons.",
+    "ideas": {
+      "outfit-maker": "mélange et assortis les tenues",
+      "ice-cream-scoop-combos": "tous les cornets à deux boules"
+    }
+  },
+  "G2-PSR-7": {
+    "title": "Listes organisées",
+    "description": "Liste les tenues : haut A avec chaque pantalon, puis haut B, pour n'en oublier aucune.",
+    "ideas": {
+      "list-it-in-order": "remplis un tableau organisé",
+      "missing-combo-finder": "laquelle manque ?"
+    }
+  },
+  "G2-PSR-8": {
+    "title": "Tester une affirmation générale",
+    "description": "Teste « impair + impair est toujours pair » avec cinq exemples.",
+    "ideas": {
+      "always-sometimes-never-sort": "trie les affirmations : toujours, parfois, jamais",
+      "find-a-counter-example": "essaie de trouver un contre-exemple"
+    }
+  },
+  "G2-PSR-9": {
+    "title": "Vérifier une réponse par l'inverse et par estimation",
+    "description": "Vérifie 72 − 38 = 34 avec 34 + 38 et par environ 70 − 40.",
+    "ideas": {
+      "answer-checker-two-ways": "confirme chaque réponse de deux façons",
+      "spot-the-wrong-answer": "trouve la réponse qui échoue aux deux vérifications"
+    }
+  }
+}

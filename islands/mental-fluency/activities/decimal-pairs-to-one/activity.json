@@ -1,0 +1,15 @@
+{
+  "id": "decimal-pairs-to-one",
+  "version": "2.0.0",
+  "interfaceVersion": 1,
+  "format": "choice",
+  "grade": "G5",
+  "competencyIds": [
+    "math.mental-math.calculates-simple-decimals-mentally"
+  ],
+  "tiers": [
+    1,
+    2
+  ],
+  "icon": "🤝"
+}

@@ -1,0 +1,15 @@
+{
+  "id": "syllabus-g5-converts-fluently-fractions-decimals-percentages",
+  "version": "2.0.0",
+  "interfaceVersion": 1,
+  "format": "choice",
+  "grade": "G5",
+  "competencyIds": [
+    "math.percentages.converts-fluently-fractions-decimals-percentages"
+  ],
+  "tiers": [
+    1,
+    2
+  ],
+  "icon": "🔀"
+}

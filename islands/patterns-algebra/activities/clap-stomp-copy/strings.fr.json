@@ -1,0 +1,16 @@
+{
+  "label": "Copie mains et pieds",
+  "ui.title.alg.echo": "L'écho du rythme",
+  "q.echo": "Copie le rythme ! Joue les {n} prochains sons.",
+  "echo.lane": "Le rythme",
+  "echo.pads": "Les pads",
+  "echo.spot": "son vide",
+  "echo.listen": "Écouter",
+  "reason.other-pad": "Le rythme n'a que deux sons. Retrouve les deux dans le rythme.",
+  "reason.wrong-start": "Regarde le dernier son. C'est au tour de l'autre.",
+  "reason.same-twice": "Les deux sons jouent chacun leur tour. Jamais deux fois le même d'affilée.",
+  "hint.1": "Appuie sur Écouter. Dis chaque son à voix haute.",
+  "hint.2": "Deux sons jouent chacun leur tour, encore et encore. Lesquels ?",
+  "hint.3": "Montre le dernier son. Joue l'autre. Continue chacun son tour.",
+  "description": "Copie le rythme mains et pieds en touchant les deux gros boutons dans l’ordre."
+}

@@ -1,0 +1,80 @@
+{
+  "K-NS-1": {
+    "meaning": "Dire les mots-nombres dans l'ordre jusqu'à trente est le premier pas vers le dénombrement, et c'est d'abord une habileté de mémoire avant d'être une habileté mathématique. L'enfant apprend une suite fixe de mots, un peu comme les couplets d'une chanson, et doit les dire l'un après l'autre sans en oublier. Trente est un objectif utile en maternelle parce que la suite change de visage en chemin : de un à neuf, ce sont des mots tous nouveaux; de dix à dix-neuf, ils suivent leur propre schéma irrégulier; à partir de vingt, le schéma devient régulier, avec un mot de dizaine suivi d'un mot d'unité. Quand l'enfant peut dire la suite avec aisance, toutes les habiletés de comptage qui suivent ont un appui. Cette compétence ne demande pas encore de compter des objets : elle demande seulement les mots, dans le bon ordre, sans en sauter.",
+    "examples": [
+      "Comptez les marches en les montant et laissez votre enfant dire les nombres à voix haute avec vous, puis sans vous, jusqu'à trente, même s'il y a moins de marches : continuez simplement sur le palier.",
+      "Chantez ou scandez une comptine numérique au moment du bain en vous arrêtant avant un nombre pour que votre enfant le donne : « ... dix-huit, dix-neuf, ... » et laissez-le compléter par vingt.",
+      "Jouez à « arrête et repars » : comptez ensemble, arrêtez-vous à un nombre au hasard, puis demandez quel nombre vient ensuite et poursuivez à partir de là."
+    ],
+    "commonMistakes": [
+      "Sauter un nombre entre onze et dix-neuf, par exemple passer de treize à quinze. Ces nombres sont irréguliers : ils demandent plus de répétitions que les autres et sont souvent les premiers à glisser.",
+      "Passer de vingt-neuf à quarante ou répéter deux fois le même mot de dizaine. Le passage d'une dizaine à la suivante est le moment le plus délicat; exercez-le seul : vingt-huit, vingt-neuf, trente.",
+      "Réciter à toute vitesse sans pause. La vitesse peut cacher des trous; encouragez un rythme posé où chaque mot s'entend."
+    ]
+  },
+  "K-NS-2": {
+    "meaning": "Toucher chaque objet une seule fois et savoir que le dernier nombre dit indique combien il y en a, c'est le cœur du vrai dénombrement. Cela réunit deux idées. La première est la correspondance terme à terme : chaque objet reçoit exactement un mot-nombre, si bien qu'aucun n'est oublié et qu'aucun n'est compté deux fois. La seconde est l'idée cardinale : le dernier nombre prononcé ne nomme pas seulement le dernier objet, il nomme tout le groupe. Quand l'enfant dit un, deux, trois, puis répond trois à la question combien, il a compris que compter sert à connaître une quantité. Beaucoup d'enfants savent réciter les mots-nombres bien avant de saisir cela, d'où l'intérêt d'observer de près comment votre enfant compte, et pas seulement jusqu'où.",
+    "examples": [
+      "Alignez cinq petites voitures et laissez votre enfant les compter en touchant chacune une fois et en la déplaçant de côté une fois comptée, puis demandez combien il y a de voitures sans qu'il recompte.",
+      "Mettez des raisins dans une assiette et comptez-les ensemble en les pointant lentement. Quand le dernier est compté, dites le total et demandez à votre enfant de répéter combien il y en avait.",
+      "Éparpillez une poignée de boutons sur la table, une disposition plus difficile qu'une rangée, et voyez si votre enfant trouve un moyen de suivre, par exemple déplacer chaque bouton dans un bol en le comptant."
+    ],
+    "commonMistakes": [
+      "Compter plus vite que l'on pointe, si bien que les mots et les objets ne correspondent plus. Ralentissez et laissez l'enfant déplacer chaque objet, ce qui montre clairement lesquels sont comptés.",
+      "Répondre à « combien? » en nommant le dernier objet au lieu du total, ou en recommençant à compter. Posez la question à chaque fois après le comptage et dites la réponse ensemble : un, deux, trois, donc il y en a trois.",
+      "Compter deux fois un même objet dans un groupe éparpillé. Les placer dans une pile à part à mesure qu'on les compte règle le problème et crée une bonne habitude."
+    ]
+  },
+  "K-NS-4": {
+    "meaning": "Savoir que le nombre reste le même quand les objets bougent s'appelle la conservation du nombre, et c'est l'une des idées les plus importantes des premières mathématiques. Un groupe de huit objets est un groupe de huit, qu'il soit en rangée bien serrée, en tas lâche ou en cercle. Les plus jeunes se laissent souvent tromper par l'apparence : une longue rangée étalée semble avoir plus d'objets qu'un petit paquet serré, même si on les a comptés égaux un instant plus tôt. Comprendre que le nombre ne change pas quand la disposition change montre que l'enfant voit la quantité comme une propriété du groupe lui-même et non de son aspect. C'est une étape qui se construit avec l'expérience, et elle rend fiables toutes les comparaisons et tous les calculs qui suivront.",
+    "examples": [
+      "Comptez huit jetons en rangée serrée avec votre enfant, puis étalez-les sur la table et demandez s'il y en a encore huit, ou plus, ou moins. Recomptez pour vérifier.",
+      "Disposez les mêmes huit objets en cercle, puis en tas, puis sur deux lignes, et demandez à votre enfant de dire le nombre chaque fois, avant et après avoir compté.",
+      "Jouez à déplacer des objets en cachette pendant que votre enfant ferme les yeux, puis demandez si vous avez ajouté ou retiré quelque chose ou seulement déplacé, et comment il le sait."
+    ],
+    "commonMistakes": [
+      "Croire qu'une rangée plus longue contient plus d'objets. Ne corrigez pas simplement : laissez l'enfant compter les deux rangées et découvrir le résultat, puis recommencez avec d'autres quantités.",
+      "Recompter chaque fois que quelque chose bouge. Ce n'est pas une erreur, c'est même une bonne vérification, mais le but est que l'enfant fasse confiance au fait que rien n'a changé quand rien n'a été ajouté ni retiré.",
+      "Hésiter quand les objets sont très espacés. Commencez avec de petits groupes, puis augmentez peu à peu le nombre et l'espace entre les objets."
+    ]
+  },
+  "K-NS-7": {
+    "meaning": "Donner ou retirer exactement un certain nombre d'objets, c'est le dénombrement mis en action. Au lieu de compter un groupe déjà là, l'enfant doit former un groupe de la bonne taille à partir d'un tas plus grand. Il doit garder en tête le nombre visé pendant qu'il compte, remarquer quand il l'a atteint et s'arrêter. C'est une habileté plus difficile que de compter une collection, car s'arrêter au bon moment exige de l'attention et de la mémoire. C'est aussi ce qui permet à l'enfant de faire des gestes utiles du quotidien : mettre quatre cuillères sur la table, tendre trois biscuits, distribuer le bon nombre d'autocollants. Elle se relie plus tard directement à l'addition et à la soustraction, puisqu'additionner, c'est donner de plus, et soustraire, c'est en retirer.",
+    "examples": [
+      "Demandez à votre enfant de donner six os au chien à partir d'un bol d'os en jouet ou de pâtes sèches, puis d'en retirer deux et de dire combien il en reste.",
+      "À table, demandez d'aller chercher exactement quatre fourchettes ou trois serviettes, pour que le dénombrement ait un but réel et un résultat visible.",
+      "Jouez au magasin : vous demandez cinq pommes dans un panier de fruits et votre enfant les compte, puis échangez les rôles pour voir s'il vérifie votre travail."
+    ],
+    "commonMistakes": [
+      "Prendre une poignée au hasard et la tendre sans compter. C'est deviner; invitez doucement l'enfant à compter en déplaçant les objets un par un.",
+      "Compter jusqu'au bon nombre sans s'arrêter et prendre tout le tas. Dites le nombre visé à voix haute avant de commencer, puis encore une fois en l'atteignant.",
+      "Oublier le nombre visé en cours de route. Gardez d'abord des nombres petits, dites-les clairement et faites répéter la demande à l'enfant avant de commencer."
+    ]
+  },
+  "K-NS-10": {
+    "meaning": "Compter à partir d'un nombre quelconque et à rebours depuis vingt, c'est le moment où l'enfant découvre qu'on n'a pas toujours besoin de commencer à un. Compter en avant, c'est partir d'un nombre comme sept et continuer, huit, neuf, dix, sans revenir au début. Compter à rebours, c'est dire les nombres dans l'ordre inverse, de vingt jusqu'à zéro, comme le décompte d'une fusée. Ces deux habiletés montrent que la suite des nombres est une droite où l'on peut entrer à n'importe quel endroit et circuler dans les deux sens. Compter en avant est ce qui deviendra plus tard l'addition : l'enfant qui sait partir de sept et compter trois de plus additionne déjà sans le savoir. Compter à rebours est la forme première de la soustraction.",
+    "examples": [
+      "Cachez quelques jouets dans un sac, dites à votre enfant qu'il y en a cinq et laissez-le en voir tomber deux autres. Demandez-lui combien il y en a maintenant en partant de cinq : six, sept.",
+      "Faites un décompte en famille avant un moment excitant, un jeu ou un départ, en partant de dix jusqu'à zéro, puis laissez votre enfant choisir le nombre de départ la fois suivante.",
+      "Posez des cartes numérotées ou des papillons adhésifs en rangée sur le plancher et sautez de l'une à l'autre en partant de la carte que vous montrez, vers l'avant ou vers l'arrière."
+    ],
+    "commonMistakes": [
+      "Repartir de un à chaque fois. L'enfant qui recompte depuis le début n'a pas encore compris que le premier nombre contient déjà tous les précédents. Dites le nombre de départ à voix haute et bien fort.",
+      "Compter le nombre de départ deux fois : sept, sept, huit. Posez un doigt ou un jeton sur le nombre de départ pour qu'il soit clairement le point de départ et non le premier pas.",
+      "Perdre l'ordre à rebours, surtout autour des nombres de dix à dix-neuf. Compter à rebours est plus difficile que compter en avant et demande plus de temps; de courts moments fréquents valent bien mieux qu'un long exercice."
+    ]
+  },
+  "K-NS-16": {
+    "meaning": "Compter de dix en dix, de deux en deux et de cinq en cinq est une première approche du comptage par bonds. L'enfant dit dix, vingt, trente et ainsi de suite jusqu'à cent, et se joint au comptage par deux et par cinq le long d'une piste, sans qu'on exige de lui une exactitude parfaite. À cet âge, la récitation est un rythme et une régularité, pas encore un calcul. Elle compte parce qu'elle montre que les nombres forment des familles régulières : les dizaines se terminent par zéro, les multiples de cinq par cinq ou zéro, et les nombres pairs sont un sur deux. Ces régularités sont la base des tables de multiplication, du dénombrement de pièces de monnaie et de la valeur de position. Le comptage par deux et par cinq n'est qu'une introduction à ce niveau : le but est le plaisir et la familiarité, pas un contrôle.",
+    "examples": [
+      "Frappez des mains ou des pieds sur chaque dizaine en comptant ensemble jusqu'à cent, en chuchotant les autres nombres ou en les laissant silencieux, pour que les dizaines ressortent comme les temps forts d'une chanson.",
+      "Comptez les souliers de deux en deux en les rangeant : deux, quatre, six, huit, une paire à la fois, et voyez comme c'est plus rapide que de compter chaque soulier.",
+      "Comptez les doigts des deux mains de cinq en cinq, puis les doigts et les orteils de la famille de cinq en cinq et de dix en dix, en riant de voir les nombres grossir."
+    ],
+    "commonMistakes": [
+      "Attendre trop tôt de l'exactitude. Compter par deux et par cinq est présenté ici, non maîtrisé; l'enfant qui perd parfois le fil est simplement encore en train de bâtir la régularité.",
+      "Confondre les mots de dizaine, par exemple dire vingt, trente, cinquante. Les mots de dizaine se ressemblent; dites-les lentement ensemble en insistant sur le premier son.",
+      "Réciter sans aucun lien avec la quantité. Associez la récitation à de vrais objets, comme des groupes de deux chaussettes ou de cinq jetons, pour que les nombres aient un sens."
+    ]
+  }
+}

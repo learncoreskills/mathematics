@@ -1,0 +1,16 @@
+{
+  "id": "tenth-hop-line",
+  "version": "3.0.0",
+  "interfaceVersion": 1,
+  "format": "choice",
+  "grade": "G2",
+  "competencyIds": [
+    "math.fractions.counts-in-tenths"
+  ],
+  "tiers": [
+    1,
+    2,
+    3
+  ],
+  "icon": "🐸"
+}

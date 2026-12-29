@@ -1,0 +1,417 @@
+{
+ "find-the-toy": {
+  "title": "Toy Spotter",
+  "play": "A voice says where a toy is, like 'the duck is under the table', and the child taps the matching toy in a busy beach-hut room.",
+  "key": "tap object matching in/on/under/next-to clue"
+ },
+ "preschool-where-is-the-ball": {
+  "title": "Ball Drop",
+  "play": "The child hears 'put the ball on the crate' and drags the ball to the right spot among a chest, a shelf and a crate.",
+  "key": "drag object to spot named by position word"
+ },
+ "teddy-room-tidy": {
+  "title": "Word Baskets",
+  "play": "Toys sit in different places in Teddy's room, and the child drags each toy's tag into the basket labelled in, on, under or next to.",
+  "key": "sort items by their position word"
+ },
+ "copy-my-layout": {
+  "title": "Copy the Shelf",
+  "play": "A model shelf shows coloured blocks in certain slots, and the child drags blocks onto an empty shelf so it looks the same.",
+  "key": "copy block positions onto empty layout"
+ },
+ "move-like-me": {
+  "title": "Move Match",
+  "play": "A seal swims up, down, towards or away from a rock, and the child taps the movement word card that matches what it did.",
+  "key": "name a shown movement with its word"
+ },
+ "preschool-robot-says": {
+  "title": "Beacon Walk",
+  "play": "A voice says 'walk towards the lighthouse' or 'walk away from it', and the child drags the little explorer along the shore to obey.",
+  "key": "move figure towards or away from target"
+ },
+ "robot-dance-moves": {
+  "title": "Dance Maker",
+  "play": "A ghost robot shows a dance, and the child lines up word cards (up, down, forwards, backwards) in order, then presses play to see if the robot dances the same.",
+  "key": "order movement word cards to copy a dance"
+ },
+ "preschool-routes": {
+  "title": "Stepping Stones",
+  "play": "A voice calls 'forward 3, turn' one step at a time, and the child hops a character across the stones, tapping each stone as it is called.",
+  "key": "follow spoken steps along a path"
+ },
+ "robot-grid-moves": {
+  "title": "Where Will It Stop?",
+  "play": "A strip of arrow cards like 'forward 3, turn' appears, and the child taps the square where the robot will end up before it runs.",
+  "key": "predict end square of a short route"
+ },
+ "tell-the-robot": {
+  "title": "Drive the Robot",
+  "play": "The child steers a robot to the goal by pressing forward and turn buttons, and each press is written into a note for a friend to read.",
+  "key": "steer step by step to a goal, recording steps"
+ },
+ "treasure-map-route": {
+  "title": "Missing Map Step",
+  "play": "A friend's route to the treasure has one gap, and the child picks the step card that fills it so the route reaches the chest.",
+  "key": "fill the missing step in a route"
+ },
+ "left-right-simon": {
+  "title": "Simon Says Hands",
+  "play": "Simon says 'raise your left hand' and the child taps the matching hand on their own explorer, but only when Simon says it.",
+  "key": "obey left or right command on own body"
+ },
+ "syllabus-g1-left-and-right": {
+  "title": "Left Side, Right Side",
+  "play": "An explorer faces up the screen with objects scattered around, and the child drags each one to the pile on the explorer's left or right.",
+  "key": "sort objects to left or right of me"
+ },
+ "syllabus-g1-describes-route": {
+  "title": "Tell the Walk",
+  "play": "The child watches a replay of a walk along the shore and fills the blanks in a sentence like '__ steps forward, __ steps back'.",
+  "key": "describe a replayed walk as step counts"
+ },
+ "syllabus-g2-describes-turns-quarter-half-three-quarter": {
+  "title": "Turn Match",
+  "play": "Picture cards show a lighthouse beam before and after turning, and the child pairs each with its name card: quarter, half, three-quarter or whole turn.",
+  "key": "match turn picture to its fraction name"
+ },
+ "turn-the-puppet": {
+  "title": "Turn the Puppet",
+  "play": "The child is told 'quarter turn right' or 'half turn' and drags a handle to spin a sailor puppet exactly that far.",
+  "key": "turn figure by named fraction and side"
+ },
+ "floor-robot-obstacle-course": {
+  "title": "Block Course",
+  "play": "The child is given a tray of step and turn blocks and puts them in the right order so the robot rolls round the rocks to the flag.",
+  "key": "order given step and turn blocks to goal"
+ },
+ "g1-route-robot-grid": {
+  "title": "Which Program?",
+  "play": "Three block programs are shown for a robot on a grid, and the child picks the one that will get the robot to the flag, then watches it run.",
+  "key": "choose the program that reaches the goal"
+ },
+ "classroom-plan-hunt": {
+  "title": "Plan Detective",
+  "play": "Looking down at a classroom plan, the child hears 'the bin is by the door' and taps the spot on the plan where the bin must be.",
+  "key": "tap plan spot matching a nearness clue"
+ },
+ "clock-hand-turns": {
+  "title": "Clock Hand Flip",
+  "play": "A clock hand points to a number, and the child drags it to where it lands after a quarter turn or half turn.",
+  "key": "turn a clock hand by quarter or half"
+ },
+ "robot-turn-trainer": {
+  "title": "Face the Treasure",
+  "play": "A robot faces one way with treasure on another side, and the child picks the quarter or half turn that makes it face the treasure.",
+  "key": "choose the turn needed to face a target"
+ },
+ "clockwise-or-not-sort": {
+  "title": "Spin Sorter",
+  "play": "Spinning ship wheels fly across the screen, and the child drags each into the clockwise or anticlockwise bin.",
+  "key": "sort spins by clockwise or anticlockwise"
+ },
+ "spinner-turn-code": {
+  "title": "Spinner Code",
+  "play": "A spinner turns on screen, and the child writes its code by picking an amount and a direction, such as 'three-quarter turn anticlockwise'.",
+  "key": "write turn code from amount and direction"
+ },
+ "name-the-cell": {
+  "title": "Grid Tap",
+  "play": "A reference like B4 appears, and the child taps that cell on a treasure-island grid.",
+  "key": "tap the cell named by letter and number"
+ },
+ "syllabus-g2-describes-grid-position": {
+  "title": "Name That Square",
+  "play": "An object glows on a grid, and the child builds its reference by choosing a letter tile and a number tile.",
+  "key": "write letter-number reference of a marked object"
+ },
+ "grid-battle-places": {
+  "title": "Fleet Placement",
+  "play": "The child sets out a fleet by dragging each ship to the reference it is given, such as flag on D2.",
+  "key": "place pieces at given letter-number references"
+ },
+ "map-landmark-refs": {
+  "title": "Map Mix-up",
+  "play": "A map lists the grid reference of each landmark, and the child taps the one where the letter and number have been swapped.",
+  "key": "spot the swapped letter-number reference"
+ },
+ "grid-token-route": {
+  "title": "Two Dials Route",
+  "play": "The child turns a 'right' dial and an 'up' dial to the right counts and the token slides across the grid to the target.",
+  "key": "set right and up counts to reach target"
+ },
+ "shortest-route-challenge": {
+  "title": "Shortest Way",
+  "play": "Two move lists for the same journey are shown and run, and the child picks the one with fewer steps that still reaches the target.",
+  "key": "compare two routes by total steps"
+ },
+ "route-debug-robot": {
+  "title": "Route Debug",
+  "play": "A robot runs a route with turns and ends in the wrong place, and the child taps the faulty step card and fixes it.",
+  "key": "find and fix the faulty step in a route"
+ },
+ "turn-and-move-maze": {
+  "title": "Junction Turner",
+  "play": "A robot walks a corridor by itself, and the child taps turn left or right at the correct junction following the written route 'forward 3, turn right, forward 2'.",
+  "key": "turn at the right junction from written route"
+ },
+ "compass-rose-run": {
+  "title": "Compass Cards",
+  "play": "A character hops across a map, and the child picks the card, like 'go east 3', that matches the move shown.",
+  "key": "match a shown move to a compass direction card"
+ },
+ "syllabus-g3-uses-compass-directions-quarter-half-turns": {
+  "title": "Face the Compass",
+  "play": "An explorer faces a compass point and is told 'quarter turn clockwise', and the child drags the explorer's gaze to the direction it now faces.",
+  "key": "find facing direction after a turn"
+ },
+ "syllabus-g4-uses-compass-points-and-turns": {
+  "title": "Steer the Ship",
+  "play": "The child swings a ship's helm to one of eight compass points, like north-east, to sail between buoys.",
+  "key": "steer using eight compass points"
+ },
+ "robot-turn-commands": {
+  "title": "Right Angle Stack",
+  "play": "The child is given a named turn such as half turn and stacks the right number of right-angle pieces to build it.",
+  "key": "stack right angles to equal a named turn"
+ },
+ "syllabus-g3-relates-turns-to-right-angles": {
+  "title": "Same Way Round?",
+  "play": "Two turn sequences are shown, such as two quarter turns and one half turn, and the child decides whether the robot ends up facing the same way.",
+  "key": "decide if two turn sequences end the same"
+ },
+ "map-square-finder": {
+  "title": "Ruler Crossing",
+  "play": "The child slides a column band and a row band until they cross at a reference like C4, then names the landmark that appears.",
+  "key": "slide two bands to a grid reference"
+ },
+ "syllabus-g3-uses-grid-references-and-routes": {
+  "title": "Follow the Route",
+  "play": "A written route such as 'north 2, turn right, east 3' starts from a marked square, and the child follows it on the map and names the reference of the finishing square.",
+  "key": "follow written route, name end square reference"
+ },
+ "route-describer": {
+  "title": "Plan Your Passage",
+  "play": "Two towns sit on a map with rocks between them, and the child invents a route by dragging direction, number and turn tiles, then watches a traveller follow it.",
+  "key": "compose own route avoiding map obstacles"
+ },
+ "across-then-up-hop": {
+  "title": "Frog Hop Pairs",
+  "play": "A pair like (3, 5) appears, and the child hops a frog 3 across the bank and then 5 up to land on the lily pad.",
+  "key": "hop across then up to a pair"
+ },
+ "syllabus-g4-plots-reads-coordinates-first-quadrant": {
+  "title": "Join the Dots",
+  "play": "A list of corner points is given, and the child plots each one in order, joins them up and names the shape that appears.",
+  "key": "plot listed corners in order and join"
+ },
+ "treasure-point-plot": {
+  "title": "Fourth Corner",
+  "play": "Three corners of a treasure rectangle are already plotted, and the child plots the missing corner and joins them to complete the shape.",
+  "key": "plot the missing corner to complete a rectangle"
+ },
+ "treasure-map-coordinates": {
+  "title": "Ranger Radio",
+  "play": "A hiker's marker sits on a park map, and the child radios the position by putting number tiles into the 'across' and 'up' slots.",
+  "key": "read a map position as across-up pair"
+ },
+ "mystery-polygon-points": {
+  "title": "Untangle the Trail",
+  "play": "Joining the corner list in its given order makes a tangled bow-tie, so the child drags the coordinate cards into a new order until the outline closes into a proper polygon.",
+  "key": "reorder vertex list so outline does not cross"
+ },
+ "compass-rose-navigator": {
+  "title": "Finish the Rose",
+  "play": "A compass rose has only north, east, south and west labelled, and the child drags the in-between names onto the empty spokes.",
+  "key": "name directions halfway between compass points"
+ },
+ "clock-turn-match": {
+  "title": "Hand Twist Pairs",
+  "play": "Turn cards such as '270° clockwise from 12' are paired with the clock faces showing where the hand ends up.",
+  "key": "match degree turn to resulting hand position"
+ },
+ "robot-turn-routes": {
+  "title": "Where Did I Start?",
+  "play": "A lantern robot stops facing a shown direction after a turn in degrees, and the child taps the compass direction it must have started facing.",
+  "key": "work backwards from turn to starting direction"
+ },
+ "slide-the-shape": {
+  "title": "Name the Slide",
+  "play": "A triangle sits on the grid with a ghost copy elsewhere, and the child picks the move card that describes the slide between them.",
+  "key": "choose move card describing shape's slide"
+ },
+ "syllabus-g4-translates-reflects-shape-on-grid": {
+  "title": "Slide Then Flip",
+  "play": "The child is given a two-step instruction, a slide followed by a mirror flip, and drags the shape to where it finally lands.",
+  "key": "apply a slide then a reflection"
+ },
+ "mirror-point-hop": {
+  "title": "Hop Over the Mirror",
+  "play": "A frog sits on a point beside a vertical mirror line, and the child drags it to land on its mirror twin on the other side.",
+  "key": "place point at reflection across vertical line"
+ },
+ "syllabus-g4-reflects-point-in-mirror-line-on-grid": {
+  "title": "Spot the Bad Twin",
+  "play": "A map-maker has listed mirror images of several points, and the child taps the one reflected wrongly and fixes its coordinates.",
+  "key": "find the wrongly reflected point"
+ },
+ "mirror-grid-shapes": {
+  "title": "Finish the Other Half",
+  "play": "Half of a symmetrical emblem is drawn beside a mirror line, and the child places each missing corner to complete the reflected half.",
+  "key": "build mirror image by placing reflected vertices"
+ },
+ "mirror-line-mystery": {
+  "title": "Where Is the Mirror?",
+  "play": "A shape and its reflection are both shown, and the child slides a mirror line across the grid until it sits exactly between them.",
+  "key": "position mirror line between shape and image"
+ },
+ "syllabus-g5-uses-first-quadrant-coordinates-real-world": {
+  "title": "Design Your Own Reach",
+  "play": "The child drops landmarks onto a blank park map wherever they like, then writes each landmark's coordinate pair on its sign.",
+  "key": "place items, then record their coordinate pairs"
+ },
+ "four-quadrant-battleship": {
+  "title": "Fleet Finder",
+  "play": "Hidden ships sit on a grid with negative and positive axes, and the child calls out coordinate pairs to find and sink them.",
+  "key": "guess coordinate pairs to locate hidden targets"
+ },
+ "syllabus-g5-plots-coordinates-all-four-quadrants": {
+  "title": "Quadrant Sorting Docks",
+  "play": "Plotted points drift in, and the child drops each into the correct quadrant bin and reads its coordinates aloud.",
+  "key": "sort plotted points by quadrant sign pattern"
+ },
+ "mirror-point-hunt": {
+  "title": "Find the Original",
+  "play": "A mirror line and a reflected point are shown, and the child places a marker where the original point must have been.",
+  "key": "work backwards from image to original point"
+ },
+ "map-distance-measurer": {
+  "title": "Trail Ruler",
+  "play": "The child lays a bendy ruler along a winding trail between two towns, reads the length in cm, and picks the real distance using the map scale.",
+  "key": "measure path on map, convert with scale"
+ },
+ "syllabus-g5-uses-scale-on-plan-or-map": {
+  "title": "Mark the Milestone",
+  "play": "A real distance such as 650 m is announced, and the child places a marker that far along the map road using the scale bar.",
+  "key": "place point at real distance using scale"
+ },
+ "scale-a-room-plan": {
+  "title": "Pull the Walls",
+  "play": "A room's real size is given, and the child drags the plan's walls to the right lengths in cm for the chosen scale.",
+  "key": "resize plan to match real size at scale"
+ },
+ "scale-ratio-match": {
+  "title": "Which Scale Links Them?",
+  "play": "Each plan drawing with a real-world measurement is paired with the scale card that connects the two.",
+  "key": "match plan and real lengths to their scale"
+ },
+ "describe-the-move-coordinates": {
+  "title": "New Corner Table",
+  "play": "A slide such as '3 right, 2 up' is given, and the child fills in a table of each corner's new coordinates, then watches the shape slide to check.",
+  "key": "write new vertex coordinates after given slide"
+ },
+ "syllabus-g5-translates-reflects-shapes-on-grid": {
+  "title": "Slide, Flip or Neither?",
+  "play": "Pairs of shapes appear, and the child sorts each pair under slide, flip or neither depending on how one maps onto the other.",
+  "key": "classify transformation linking two shapes"
+ },
+ "mirror-line-grid-reflector": {
+  "title": "Fold and Check",
+  "play": "A mirror line like x = 3 is shown, the child types where they think each corner's image lands, then presses fold to see if they were right.",
+  "key": "predict reflected coordinates in given line, then check"
+ },
+ "reflect-in-axes-coordinates": {
+  "title": "Which Rule Flipped It?",
+  "play": "A point jumps to a new place across an axis, and the child picks the coordinate rule, such as (x, y) to (−x, y), that explains the jump.",
+  "key": "choose coordinate rule matching an axis reflection"
+ },
+ "syllabus-g5-rotates-shape-about-point": {
+  "title": "Describe the Spin",
+  "play": "A shape and its turned copy are shown, and the child completes the description by choosing the turn centre, the angle and the direction.",
+  "key": "identify centre, angle and direction of rotation"
+ },
+ "turn-it-90-explorer": {
+  "title": "Where Will the Flag Point?",
+  "play": "A flag is fixed on a shape beside a pivot, and the child taps where its tip will land after a quarter or half turn, then spins the shape to check.",
+  "key": "predict marked point after turn about pivot"
+ },
+ "enlarge-from-centre": {
+  "title": "Stretch the Beacon",
+  "play": "The child counts out from the centre to each corner and drags the corner to two or three times that distance to build the enlarged shape.",
+  "key": "build enlargement placing vertices at multiplied distances"
+ },
+ "ray-and-measure": {
+  "title": "Catch the Slipped Corner",
+  "play": "An enlargement is drawn with rays running from the centre through every corner, and the child finds the one corner that is not the right distance out and fixes it.",
+  "key": "find the faulty vertex in an enlargement"
+ },
+ "shrink-ray": {
+  "title": "Dial the Shrinker",
+  "play": "The child turns a dial through whole and fractional factors, such as ½ or 2.5, until the shape from its centre exactly fits a target frame.",
+  "key": "dial fractional scale factor to fit target"
+ },
+ "similar-or-not": {
+  "title": "Twin Check Harbour",
+  "play": "Pairs of shapes with measured sides arrive, and the child sorts each pair into similar or not similar by checking whether the side ratios match.",
+  "key": "sort shape pairs by consistent side ratio"
+ },
+ "square-count-grow": {
+  "title": "Tile the Big Version",
+  "play": "A small shape is enlarged by a chosen factor, and the child lays unit tiles to fill the bigger version and compares the tile counts.",
+  "key": "build enlarged shape with tiles, compare area counts"
+ },
+ "behind-or-in-front": {
+  "title": "Stage Swap",
+  "play": "A toy and a scenery tree stand on a little stage, and the child taps layer buttons to send the toy in front of, behind, or between scenery pieces until the stage matches a small photo.",
+  "key": "set depth order to match picture"
+ },
+ "hide-the-teddy": {
+  "title": "Whisper the Clue",
+  "play": "Teddy is already hidden near some scenery, and the child builds a clue from a position-word tile and landmark tiles, then a seeker puppet walks where the clue says to see if it finds Teddy.",
+  "key": "compose position clue for hidden object"
+ },
+ "preschool-copy-build": {
+  "title": "Tower Twin",
+  "play": "A coloured block tower stands on the left, and the child picks blocks from a bin and stacks them one at a time, bottom to top, on the right until the twin matches.",
+  "key": "stack blocks in order to copy tower"
+ },
+ "follow-my-steps": {
+  "title": "Walk Home Again",
+  "play": "An explorer's walk of forward and backward step cards along a straight trail is replayed, and the child sets a return card for each one, with the opposite direction and the same count, to bring the explorer back to the start.",
+  "key": "reverse a forward-back walk to return"
+ },
+ "syllabus-g1-locates-objects-on-a-plan": {
+  "title": "Plan Judge",
+  "play": "A top-down room plan sits beside speech bubbles like \"the bin is by the door\", and the child flicks each bubble into a True or False basket after checking the plan.",
+  "key": "sort statements true or false against plan"
+ },
+ "treasure-grid-find": {
+  "title": "Missing Labels",
+  "play": "A sea map shows chests with notes like \"chest at C2\" but some column letters and row numbers are missing from the edges, and the child drags the missing labels onto the edges so every note matches its chest.",
+  "key": "fill missing axis labels so references match"
+ },
+ "syllabus-g2-writes-moves-to-reach-grid-target": {
+  "title": "One Big Hop",
+  "play": "A token's trail is a long list of small hops like right 1, up 2, right 2, and the child squeezes them into one \"right _, up _\" message, then the token flies it to check it lands on the same target.",
+  "key": "combine several moves into one equal move"
+ },
+ "connect-the-vertices": {
+  "title": "Shape Forecast",
+  "play": "A list of corner coordinates appears with no grid drawn, and the child picks which shape it will make, then plots the points one by one on the grid to see if the forecast was right.",
+  "key": "predict polygon from vertex list, then plot"
+ },
+ "complete-the-rectangle": {
+  "title": "Corner Wheels",
+  "play": "Three rectangle corners are shown only as number pairs, and the child spins two wheels for the x and y of the fourth, then a hidden map grid draws the shape to show whether it closes.",
+  "key": "dial missing rectangle corner from three coordinates"
+ },
+ "slide-to-target-grid": {
+  "title": "Rewind the Slide",
+  "play": "A shape has already slid onto a glowing target by a move shown on a signpost, and the child drags a ghost shape back to where it started and enters the undoing move.",
+  "key": "work backwards to place shape before slide"
+ },
+ "photocopier-puzzle": {
+  "title": "Times k Bins",
+  "play": "A map is enlarged by a chosen factor k, and the child sorts measurement cards such as edge, perimeter, tile count and area into a \"times k\" bin or a \"times k × k\" bin, then checks them on the enlarged map.",
+  "key": "sort measures by scaling factor k or k squared"
+ }
+}

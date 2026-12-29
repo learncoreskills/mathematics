@@ -1,0 +1,15 @@
+{
+  "id": "twenty-euro-basket",
+  "version": "2.0.0",
+  "interfaceVersion": 1,
+  "format": "choice",
+  "grade": "G5",
+  "competencyIds": [
+    "math.money.stays-within-budget-after-discount"
+  ],
+  "tiers": [
+    1,
+    2
+  ],
+  "icon": "🧺"
+}

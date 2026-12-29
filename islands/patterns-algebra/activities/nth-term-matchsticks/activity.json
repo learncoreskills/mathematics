@@ -1,0 +1,15 @@
+{
+  "id": "nth-term-matchsticks",
+  "version": "2.0.0",
+  "interfaceVersion": 1,
+  "format": "choice",
+  "grade": "G6",
+  "competencyIds": [
+    "math.mathematical-reasoning.expresses-general-rule-for-sequence"
+  ],
+  "tiers": [
+    1,
+    2
+  ],
+  "icon": "🪵"
+}

@@ -1,0 +1,15 @@
+{
+  "id": "syllabus-g5-calculates-simple-decimals-mentally",
+  "version": "2.0.0",
+  "interfaceVersion": 1,
+  "format": "choice",
+  "grade": "G5",
+  "competencyIds": [
+    "math.mental-math.calculates-simple-decimals-mentally"
+  ],
+  "tiers": [
+    1,
+    2
+  ],
+  "icon": "🧠"
+}

@@ -1,0 +1,21 @@
+{
+  "label": "Coin Swap Shop",
+  "description": "Swap a pile of money for one coin or note worth the same.",
+  "ui.title.mon.coinSwap": "Coin Swap Shop",
+  "q.coinSwap": "Swap the whole pile for one coin or note worth the same.",
+  "cs.pile": "The customer's pile",
+  "cs.shelf": "Coins and notes you can give",
+  "cs.out": "Swap tray",
+  "cs.empty": "empty",
+  "cs.coinPiece": "Coin",
+  "cs.notePiece": "Note",
+  "cs.put": "In the tray",
+  "cs.back": "Back on the shelf",
+  "reason.count": "That is the number of things in the pile. Add what each one is worth.",
+  "reason.one": "That is what one thing is worth. Add the whole pile.",
+  "reason.less": "The pile is worth more. Add every piece of money.",
+  "reason.more": "The pile is worth less. Add the values again.",
+  "hint.1": "Tap each coin or note as you add it.",
+  "hint.2": "Start with the biggest number. Then count on.",
+  "hint.3": "For a 5, count on five more. For a 2, count on two more."
+}
