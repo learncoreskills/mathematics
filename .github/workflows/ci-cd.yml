@@ -6,9 +6,10 @@ on:
   pull_request:
     branches: [main]
 
+# Pull requests get read access only; no secret is given to a pull request from a fork.
 permissions:
   contents: read
-  actions: write
+  actions: read
 
 concurrency:
   group: ${{ github.workflow }}-${{ github.ref }}-${{ github.event_name }}
@@ -70,6 +71,9 @@ jobs:
     name: Deploy the site
     needs: quality
     if: github.ref == 'refs/heads/main' && github.event_name == 'push'
+    permissions:
+      contents: read
+      actions: write
     runs-on: ubuntu-latest
     steps:
       - name: Start app's build and deploy

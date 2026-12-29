@@ -74,8 +74,8 @@ export interface CatalogueData {
 function entryToLink(entry: CatalogueEntry): SyllabusActivityLink {
   const link: SyllabusActivityLink = { slug: entry.activity, role: entry.role, status: entry.status ?? "built" };
   if (link.status === "built") {
-    const key = ACTIVITY_IDS[entry.activity];
-    if (key !== undefined) link.exerciseKey = key;
+    // the same fallback as resolve.ts, so a new activity needs no entry in ACTIVITY_IDS
+    link.exerciseKey = ACTIVITY_IDS[entry.activity] ?? entry.activity;
   } else {
     link.idea = entry.idea ?? { en: "", fr: "" };
   }
