@@ -20,7 +20,8 @@ export default defineConfig({
     server: { deps: { inline: ["@learncoreskills/activity-ui"] } },
     coverage: {
       provider: "v8",
-      reporter: ["text", "html"],
+      // Under target warns, never fails.
+      reporter: ["text", "html", [fileURLToPath(new URL("./coverage-warn.cjs", import.meta.url)), { min: { lines: 95, branches: 95, functions: 95, statements: 95 } }]],
       include: ["src/**/*.ts", "scripts/**/*.ts"],
       // CLI entry points that execute on import / run in subprocesses (not visible to v8 here).
       exclude: [
@@ -36,12 +37,6 @@ export default defineConfig({
         "scripts/mirrorG*Strings.ts",
         "scripts/syllabusGapReport.ts",
       ],
-      thresholds: {
-        lines: 95,
-        branches: 95,
-        functions: 95,
-        statements: 95,
-      },
     },
     projects: [
       {

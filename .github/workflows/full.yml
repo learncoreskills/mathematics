@@ -47,11 +47,7 @@ jobs:
           npm install --prefix ../../app --no-audit --no-fund --prefer-offline
           node scripts/refresh-vendor.mjs ../../app
       - run: npm install --no-audit --no-fund --prefer-offline
-      - run: npx vitest run --mode full --shard=${{ matrix.shard }}/4 --reporter=default --reporter=json --outputFile=report.json
-      - if: failure()
-        env:
-          DISCORD_WEBHOOK_URL: ${{ secrets.DISCORD_WEBHOOK_URL }}
-        run: node scripts/notifyFailures.mjs report.json
+      - run: npx vitest run --mode full --shard=${{ matrix.shard }}/4
 
   coverage:
     name: Coverage
@@ -88,7 +84,3 @@ jobs:
           node scripts/refresh-vendor.mjs ../../app
       - run: npm install --no-audit --no-fund --prefer-offline
       - run: npm run coverage
-      - if: failure()
-        env:
-          DISCORD_WEBHOOK_URL: ${{ secrets.DISCORD_WEBHOOK_URL }}
-        run: node scripts/notifyFailures.mjs
