@@ -122,7 +122,7 @@ describe("standalone games", () => {
   it("are exercises with a page, their titles and a tier, at their place in the catalogue", () => {
     const game = only();
     expect(game).toMatchObject({ key: GAME, label: "Station Master", pluginId: GAME, competency: { id: "math.time.five-minutes-quarter-hour" } });
-    expect(game.game).toEqual({ src: `${GAMES_BASE_URL}/${GAME}/game.html`, tier: 3, questionCount: 20, estimatedMinutes: 6, labels: { en: "Station Master", fr: "Chef de gare" } });
+    expect(game.game).toEqual({ src: `${GAMES_BASE_URL}/${GAME}/game.html`, tier: 3, questionCount: 10, estimatedMinutes: 6, labels: { en: "Station Master", fr: "Chef de gare" } });
     const all = resolveExercises(found, allCompetencies, new Map(), order).map((e) => e.pluginId);
     expect(all.indexOf(GAME)).toBe(all.filter((id) => (order.indexOf(id) + 1 || Infinity) < order.indexOf(GAME) + 1).length);
   });

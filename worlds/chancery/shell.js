@@ -4,7 +4,7 @@
 // eslint-disable-next-line @typescript-eslint/no-unused-vars -- the game page that copies this frame calls Fair
 var Fair = (function () {
   "use strict";
-  var V = 1, TOTAL = 5, TRIES = 3;
+  var V = 1, TOTAL = 10, TRIES = 3;
   var COMMON = {
     en: { start: "Play", check: "Check", next: "Next", replay: "Play again", done: "The fair is lit!", score: "{correct} of {total} right first time", paused: "Paused", round: "Round {n} of {total}", more: "Finish your work first, then press Check.", yes: "Yes! Dédé juggles for you.", again: "Not yet. Look, then try again.", reveal: "Here is one that works. Let's go on.", listen: "Read aloud", red: "red", blue: "blue", green: "green", yellow: "yellow", purple: "purple" },
     fr: { start: "Jouer", check: "Vérifier", next: "Suite", replay: "Rejouer", done: "La fête est illuminée !", score: "{correct} sur {total} réussis du premier coup", paused: "Pause", round: "Manche {n} sur {total}", more: "Termine d'abord, puis appuie sur Vérifier.", yes: "Oui ! Dédé jongle pour toi.", again: "Pas encore. Regarde, puis réessaie.", reveal: "En voici un qui marche. On continue.", listen: "Lire à voix haute", red: "rouge", blue: "bleu", green: "vert", yellow: "jaune", purple: "violet" }
@@ -123,9 +123,46 @@ var Fair = (function () {
 
   function speak(text) { if (window.speechSynthesis && window.SpeechSynthesisUtterance) { window.speechSynthesis.cancel(); var u = new window.SpeechSynthesisUtterance(text); u.lang = st.lang; window.speechSynthesis.speak(u); } }
 
+  // The night fair behind the opening and closing screens: turning wheel, swaying lanterns, twinkling stars.
+  function fairScene(pose) {
+    var s = svg("svg", { viewBox: "0 0 400 300", class: "scene", "aria-hidden": "true" });
+    function o(tag, a, to) { return svg(tag, a, to || s); }
+    function later(node, i) { node.style.animationDelay = (-i * 0.37).toFixed(2) + "s"; return node; }
+    [[24, 40], [70, 18], [118, 58], [160, 14], [236, 26], [290, 62], [338, 16], [378, 50], [46, 96], [356, 108], [202, 48], [268, 12]].forEach(function (p, i) {
+      later(o("path", { class: "star", d: "M" + p[0] + " " + (p[1] - 6) + "l2 4 4 2-4 2-2 4-2-4-4-2 4-2z", fill: "var(--glow)" }), i);
+    });
+    o("circle", { cx: 52, cy: 56, r: 22, fill: "var(--paper)" }); o("circle", { cx: 62, cy: 50, r: 19, fill: "var(--bg-top)" });
+    o("path", { d: "M300 262l30-110 30 110", fill: "none", stroke: "var(--wood)", "stroke-width": 7, "stroke-linejoin": "round" });
+    var wheel = o("g", { class: "turn" });
+    o("circle", { cx: 330, cy: 152, r: 62, fill: "none", stroke: "var(--soft)", "stroke-width": 4 }, wheel);
+    ["red", "yellow", "blue", "green", "purple", "hot"].forEach(function (c, i) {
+      var a = (i / 6) * 2 * Math.PI, x = 330 + 62 * Math.cos(a), y = 152 + 62 * Math.sin(a);
+      o("path", { d: "M330 152L" + x.toFixed(1) + " " + y.toFixed(1), stroke: "var(--soft)", "stroke-width": 2 }, wheel);
+      o("circle", { cx: x.toFixed(1), cy: y.toFixed(1), r: 11, fill: "var(--" + c + ")", stroke: "var(--ink)", "stroke-width": 2 }, wheel);
+    });
+    o("circle", { cx: 330, cy: 152, r: 8, fill: "var(--accent)", stroke: "var(--ink)", "stroke-width": 2 });
+    // The stall on the left, with its striped awning.
+    o("rect", { x: 22, y: 186, width: 88, height: 76, fill: "var(--wood)", stroke: "var(--ink)", "stroke-width": 2 });
+    o("rect", { x: 34, y: 204, width: 64, height: 34, rx: 6, fill: "var(--night)" });
+    ["★", "●", "■"].forEach(function (m, i) { var tx = o("text", { x: 46 + i * 20, y: 227, "text-anchor": "middle", "font-size": 16, fill: "var(--glow)" }); tx.textContent = m; });
+    for (var i = 0; i < 6; i++) o("path", { d: "M" + (14 + i * 17.3) + " 190q8.6 16 17.3 0L" + (66 + (i - 2.5) * 6) + " 154z", fill: i % 2 ? "var(--paper)" : "var(--red)", stroke: "var(--ink)", "stroke-width": 1.5 });
+    o("path", { d: "M0 108Q100 156 200 112T400 104", fill: "none", stroke: "var(--ink)", "stroke-width": 2 });
+    [[30, 122], [88, 134], [146, 130], [204, 112], [262, 98], [318, 96], [372, 102]].forEach(function (p, i) {
+      var g = later(o("g", { class: "lamp" }), i);
+      o("circle", { cx: p[0], cy: p[1] + 16, r: 18, fill: "var(--glow)", opacity: 0.22 }, g);
+      o("ellipse", { cx: p[0], cy: p[1] + 16, rx: 10, ry: 13, fill: i % 2 ? "var(--accent)" : "var(--hot)", stroke: "var(--ink)", "stroke-width": 2 }, g);
+      o("path", { d: "M" + p[0] + " " + p[1] + "v4M" + (p[0] - 5) + " " + (p[1] + 4) + "h10M" + (p[0] - 4) + " " + (p[1] + 30) + "h8", stroke: "var(--ink)", "stroke-width": 2 }, g);
+    });
+    o("path", { d: "M0 262Q200 228 400 262V300H0z", fill: "var(--ground)" });
+    var hop = o("g", { class: "hop" }), frog = dede(pose || "happy");
+    frog.setAttribute("x", 115); frog.setAttribute("y", 108); frog.setAttribute("width", 170); frog.setAttribute("height", 156);
+    hop.appendChild(frog);
+    return s;
+  }
+
   function centre(title, text, action, onclick, pose) {
-    var c = el("div", "center"); app.textContent = "";
-    add(c, dede(pose), el("h1", "", title), el("p", "", text), btn("primary", action, onclick)); add(app, c);
+    var c = el("div", "center"); app.textContent = ""; document.body.classList.add("intro");
+    add(c, fairScene(pose), el("h1", "sign", title), el("p", "panel", text), btn("primary play", "▶ " + action, onclick)); add(app, c);
   }
 
   function firstTry() { return items.filter(function (i) { return i.correct && i.attempts === 1; }).length; }
@@ -142,7 +179,7 @@ var Fair = (function () {
 
   function show() {
     var r = nextRound(), tries = 0, asked = clock(), over = false;
-    app.textContent = "";
+    app.textContent = ""; document.body.classList.remove("intro");
     var lights = el("div", "lights"); lights.setAttribute("aria-label", t("round", { n: at + 1, total: TOTAL }));
     for (var i = 0; i < TOTAL; i++) add(lights, el("span", i < at ? "on" : "", "🏮"));
     var goal = el("div", "goal panel"), words = el("p", "", r.goal), listen = btn("", "🔊", function () { speak(r.goal); });

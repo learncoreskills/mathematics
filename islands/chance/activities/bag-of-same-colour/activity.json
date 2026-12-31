@@ -1,6 +1,6 @@
 {
   "id": "bag-of-same-colour",
-  "version": "3.0.1",
+  "version": "3.1.0",
   "interfaceVersion": 1,
   "format": "game",
   "grade": "G2",
@@ -14,9 +14,9 @@
   ],
   "icon": "🛍️",
   "defaults": {
-    "questionCount": 5
+    "questionCount": 10
   },
-  "estimatedMinutes": 4,
+  "estimatedMinutes": 7,
   "game": {
     "protocol": 1,
     "world": "chancery",

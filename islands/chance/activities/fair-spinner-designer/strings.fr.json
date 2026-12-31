@@ -11,5 +11,6 @@
   "solve": "Coupe en {c} et donne {k} à chaque joueur.",
   "left": "Il reste {k} parts à distribuer.",
   "why": "{c} parts pour {p} joueurs : chacun doit en avoir autant. L’assiette en pointillés en a moins.",
-  "description": "Découpe la roue pour que chaque joueur ait la même chance."
+  "description": "Découpe la roue pour que chaque joueur ait la même chance.",
+  "goalTwo": "{p} joueurs : partage toutes les parts équitablement. Chaque joueur reçoit au moins 2 parts."
 }

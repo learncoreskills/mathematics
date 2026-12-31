@@ -29,8 +29,29 @@ button[aria-pressed="true"]{background:var(--glow);box-shadow:0 0 0 4px var(--ho
 .foot{display:flex;gap:10px;align-items:flex-end}
 .dede{width:110px;flex:none}
 .say{flex:1;min-height:3em;display:flex;align-items:center}
-.center{text-align:center;display:flex;flex-direction:column;gap:14px;align-items:center;padding-top:20px;color:var(--paper)}
-.center .dede{width:180px}
+body.intro{background:linear-gradient(var(--bg-top),var(--bg-mid) 65%,var(--ground))}
+.center{min-height:calc(100vh - 30px);justify-content:center;text-align:center;display:flex;flex-direction:column;gap:12px;align-items:center}
+.center .scene{width:100%;max-width:520px;max-height:48vh;overflow:visible}
+.center .scene .dede{width:170px;height:156px}
+.center .sign{background:var(--wood);color:var(--paper);border:var(--line) solid var(--ink);border-radius:var(--radius);padding:8px 22px;box-shadow:0 6px 0 var(--ink),inset 0 0 0 3px var(--accent)}
+.center p{color:var(--ink);max-width:460px}
+.play{font-size:1.6rem;padding:10px 44px;border-radius:999px;box-shadow:0 6px 0 var(--ink)}
+.scene .turn,.scene .lamp,.scene .hop,.scene .star{transform-box:fill-box}
+.scene .turn,.scene .star{transform-origin:center}
+.scene .lamp{transform-origin:top center}
+.scene .hop{transform-origin:bottom center}
+@keyframes turn{to{transform:rotate(360deg)}}
+@keyframes sway{0%,100%{transform:rotate(7deg)}50%{transform:rotate(-7deg)}}
+@keyframes twinkle{50%{opacity:.25;transform:scale(.6)}}
+@keyframes hop{0%,70%,100%{transform:translateY(0)}80%{transform:translateY(-16px) scale(.97,1.04)}90%{transform:translateY(0) scale(1.05,.94)}}
+@keyframes pulse{50%{transform:scale(1.07)}}
+@keyframes rise{from{opacity:0;transform:translateY(18px)}}
+body:not(.rm) .scene .turn{animation:turn 16s linear infinite}
+body:not(.rm) .scene .lamp{animation:sway 2.6s ease-in-out infinite}
+body:not(.rm) .scene .star{animation:twinkle 2.2s ease-in-out infinite}
+body:not(.rm) .scene .hop{animation:hop 2.4s ease-in-out infinite}
+body:not(.rm) .center .sign,body:not(.rm) .center p{animation:rise .5s ease-out both}
+body:not(.rm) .play{animation:pulse 1.5s ease-in-out infinite}
 .overlay{position:fixed;inset:0;background:var(--veil);color:var(--paper);display:flex;align-items:center;justify-content:center;font-size:2rem;font-weight:700}
 svg.wheel{width:220px;height:220px;max-width:100%}
 svg.wheel path{stroke:var(--ink);stroke-width:2;cursor:pointer}

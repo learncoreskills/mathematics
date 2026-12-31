@@ -1,6 +1,6 @@
 {
   "id": "chronia-station-clock-g2",
-  "version": "0.1.0",
+  "version": "0.2.0",
   "interfaceVersion": 1,
   "format": "game",
   "grade": "G2",
@@ -14,7 +14,7 @@
   ],
   "icon": "🚂",
   "defaults": {
-    "questionCount": 20
+    "questionCount": 10
   },
   "estimatedMinutes": 6,
   "game": {
