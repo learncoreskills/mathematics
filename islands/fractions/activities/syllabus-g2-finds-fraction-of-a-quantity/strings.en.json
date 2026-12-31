@@ -1,3 +1,13 @@
 {
-  "label": "Fractions of Amounts"
+  "label": "Find the Whole",
+  "intro": "Miettou has only a part of the pile. Find the whole pile!",
+  "goal": "The tray is {f} of the pile. Build the whole pile.",
+  "goalType": "The tray is {f} of the pile. How many cubes in the whole pile?",
+  "this": "This is {f} of my pile.",
+  "table": "the pile you build",
+  "add": "add one more tray",
+  "take": "take one back",
+  "solution": "The whole pile has {n} cubes.",
+  "parts": "The whole pile is {n} equal parts of {m}.",
+  "description": "Miettou has only a part of the pile. Find the whole pile!"
 }

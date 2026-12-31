@@ -1,3 +1,13 @@
 {
-  "label": "Fractions de quantités"
+  "label": "Retrouve le tout",
+  "intro": "Miettou n'a qu'une partie du tas. Retrouve le tas entier !",
+  "goal": "Le plateau est {f} du tas. Construis le tas entier.",
+  "goalType": "Le plateau est {f} du tas. Combien de cubes dans le tas entier ?",
+  "this": "Voici {f} de mon tas.",
+  "table": "le tas que tu construis",
+  "add": "ajouter un plateau",
+  "take": "en reprendre un",
+  "solution": "Le tas entier a {n} cubes.",
+  "parts": "Le tas entier, c'est {n} parts égales de {m}.",
+  "description": "Miettou n'a qu'une partie du tas. Retrouve le tas entier !"
 }
