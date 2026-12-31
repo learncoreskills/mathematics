@@ -1,0 +1,136 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Fair Cake Check</title>
+<style id="world-theme" data-world="fractopia" data-variant="k"></style>
+</head>
+<body>
+<main id="app"></main>
+<script id="world-shell"></script>
+<script type="application/json" id="strings">{}</script>
+<script>
+(function () {
+  "use strict";
+  // Fair Cake Check: lay one cake piece on another, then say "same" or "one bigger".
+  // Motion (reducedMotion) is handled by the shared frame.
+  var F = Fair;
+  var SIZE = { strip: [44, 62, 82, 98], corner: [54, 70, 82, 98], slant: [42, 54, 72, 90], wedge: [40, 58, 90, 102] };
+  var GAP = [[0.36, 17], [0.25, 12], [0.18, 9]];
+  function points(shape, size, h) {
+    if (shape === "strip") return [[0, 0], [size, 0], [size, h], [0, h]];
+    if (shape === "corner") return [[0, 0], [size, 0], [0, h]];
+    if (shape === "slant") return [[0, 0], [size + 28, 0], [size, h], [0, h]];
+    var out = [[0, 0]];
+    for (var i = 0; i <= 12; i++) { var a = ((size * i) / 12) * Math.PI / 180; out.push([h * Math.cos(a), h * Math.sin(a)]); }
+    return out;
+  }
+  function turn(p, rot) {
+    var q = (rot / 90) % 4;
+    return p.map(function (v) { return q === 1 ? [-v[1], v[0]] : q === 2 ? [-v[0], -v[1]] : q === 3 ? [v[1], -v[0]] : v; });
+  }
+  // Draws pieces with their anchor corners together, centred in the picture.
+  function picture(list, width) {
+    var all = [].concat.apply([], list.map(function (l) { return l.p; }));
+    var xs = all.map(function (v) { return v[0]; }), ys = all.map(function (v) { return v[1]; });
+    var cx = (Math.min.apply(null, xs) + Math.max.apply(null, xs)) / 2, cy = (Math.min.apply(null, ys) + Math.max.apply(null, ys)) / 2;
+    var s = F.svg("svg", { viewBox: "-66 -66 132 132", "aria-hidden": "true" });
+    s.style.width = width + "px";
+    list.forEach(function (l) {
+      F.svg("path", { d: "M" + l.p.map(function (v) { return (v[0] - cx).toFixed(1) + " " + (v[1] - cy).toFixed(1); }).join("L") + "Z", fill: l.fill, "fill-opacity": l.opacity || 1, stroke: "var(--ink)", "stroke-width": 3, "stroke-linejoin": "round", "stroke-dasharray": l.dash ? "7 5" : "none" }, s);
+    });
+    return s;
+  }
+  function plates(fair) {
+    var s = F.svg("svg", { viewBox: "0 0 90 46", "aria-hidden": "true" });
+    s.style.width = "90px";
+    [[22, 18], [68, fair ? 18 : 9]].forEach(function (p) { F.svg("circle", { cx: p[0], cy: 23, r: p[1], fill: "var(--miettou)", stroke: "var(--ink)", "stroke-width": 3 }, s); });
+    return s;
+  }
+  F.play({
+    competency: "math.mathematical-reasoning.preschool-fair-shares",
+    make: function (tier, round) {
+      var level = Math.min(tier, round < 3 ? 1 : round < 7 ? 2 : 3), count = level === 3 ? 3 : 2;
+      var shape = F.pick(["strip", "corner", "slant", "wedge"]), r = SIZE[shape];
+      var base = F.int(r[0], r[1]), h = F.int(r[2], r[3]);
+      var fair = F.int(0, 1) === 0, big = fair ? -1 : F.int(0, count - 1);
+      var extra = Math.max(GAP[level - 1][1], Math.round(base * GAP[level - 1][0]));
+      var turns = shape === "strip" ? [0, 90] : [0, 90, 180, 270];
+      var sizes = [], rots = [];
+      for (var i = 0; i < count; i++) { sizes.push(i === big ? base + extra : base); rots.push(level === 3 ? F.pick(turns) : 0); }
+      if (level === 2) rots[1] = F.pick(turns.slice(1));
+      if (level === 3 && rots[0] === rots[1] && rots[1] === rots[2]) rots[2] = turns[(turns.indexOf(rots[0]) + 1) % turns.length];
+      var want = fair ? "fair" : "unfair";
+      var choice, board, held = null, on = [], shown, now = rots.slice();
+      function piece(i, rot, fill, more) { var o = { p: turn(points(shape, sizes[i], h), rot), fill: fill }; for (var k in more) o[k] = more[k]; return o; }
+      var fills = ["var(--miettou)", "var(--soft)", "var(--glow)"];
+      var row, spin;
+      function draw() {
+        row.textContent = "";
+        for (var i = 0; i < count; i++) (function (i) {
+          var under = on[i], list = [], moved = on.indexOf(i) >= 0;
+          if (under === undefined) under = [];
+          var b = F.btn("", undefined, function () {
+            if (held === null) held = i;
+            else if (held === i) held = null;
+            else {
+              // Lay the held piece (and nothing under it) on this one.
+              for (var k in on) on[k] = on[k].filter(function (x) { return x !== held; });
+              on[i] = (on[i] || []).concat(held); held = null;
+            }
+            draw();
+          });
+          list.push(piece(i, now[i], fills[i]));
+          under.forEach(function (j) { list.push(piece(j, now[j], fills[j], { opacity: 0.6, dash: true })); });
+          if (moved) list = [{ p: points(shape, 4, 4), fill: "none", dash: true }];
+          F.add(b, picture(list, count === 3 ? 88 : 130));
+          b.style.padding = "2px";
+          b.setAttribute("aria-pressed", held === i ? "true" : "false");
+          b.setAttribute("aria-label", F.t("piece") + " " + (i + 1));
+          F.add(row, b);
+        })(i);
+        if (spin) spin.disabled = held === null;
+      }
+      return {
+        id: shape + ":" + sizes.join(",") + ":" + h + ":" + rots.join(","),
+        goal: F.t("goal"),
+        example: want,
+        solution: F.t(fair ? "same" : "bigger"),
+        praise: F.t(fair ? "yesSame" : "yesBigger"),
+        show: function (b) {
+          board = b; row = F.el("div", "row");
+          F.add(b, row);
+          if (level > 1) {
+            spin = F.btn("", "↻", function () {
+              if (held === null) return;
+              now[held] = turns[(turns.indexOf(now[held]) + 1) % turns.length]; draw();
+            });
+            spin.style.fontSize = "1.8rem"; spin.setAttribute("aria-label", F.t("turn")); F.add(b, spin);
+          }
+          var apart = F.btn("", "↺", function () { on = []; held = null; draw(); });
+          apart.setAttribute("aria-label", F.t("apart")); F.add(b, apart);
+          choice = F.choice([{ id: "fair", pic: plates(true) }, { id: "unfair", pic: plates(false) }]);
+          choice.node.children[0].setAttribute("aria-label", F.t("fair"));
+          choice.node.children[1].setAttribute("aria-label", F.t("unfair"));
+          F.add(b, choice.node);
+          draw();
+        },
+        answer: function () { return choice.value(); },
+        judge: function (v) { return v === want; },
+        explain: function () {
+          if (shown) shown.remove();
+          // Corner on corner, biggest underneath: what sticks out shows.
+          var order = sizes.map(function (_, i) { return i; }).sort(function (a, b) { return sizes[b] - sizes[a]; });
+          shown = picture(order.map(function (i, k) { return piece(i, 0, k === 0 && !fair ? "var(--hot)" : "var(--miettou)"); }), 130);
+          shown.classList.add("sway");
+          F.add(board, shown);
+          return F.t(fair ? "same" : "bigger");
+        }
+      };
+    }
+  });
+})();
+</script>
+</body>
+</html>

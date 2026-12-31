@@ -1,0 +1,115 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Fill the Pizza Box</title>
+<style id="world-theme" data-world="fractopia" data-variant="k"></style>
+</head>
+<body>
+<main id="app"></main>
+<script id="world-shell"></script>
+<script type="application/json" id="strings">{}</script>
+<script>
+(function () {
+  "use strict";
+  // Fill the Pizza Box: equal slices for 2 or 4 friends, then pick what one slice is. Sizes are in sixtieths.
+  // Motion (reducedMotion) is handled by the shared frame.
+  var F = Fair, WHOLE = 60;
+  var SIZES = [[30, 15], [30, 20, 15, 10], [30, 20, 15, 12, 10]];
+  var TOPPINGS = ["🍅", "🍄", "🫒", "🌽", "🧀", "🥦", "🌶️", "🍍"];
+  function slice(pan, from, units) {
+    if (pan) { var x0 = -120 + from * 4, x1 = x0 + units * 4; return [[x0, -50], [x1, -50], [x1, 50], [x0, 50]]; }
+    var out = units === WHOLE ? [] : [[0, 0]];
+    for (var i = 0; i <= units; i++) { var a = (((from + i) * 6 - 90) * Math.PI) / 180; out.push([90 * Math.cos(a), 90 * Math.sin(a)]); }
+    return out;
+  }
+  function d(p) { return "M" + p.map(function (v) { return v[0].toFixed(1) + " " + v[1].toFixed(1); }).join("L") + "Z"; }
+  function faces(n) { return F.el("span", "", new Array(n + 1).join("🙂")); }
+  F.play({
+    competency: "math.mathematical-reasoning.preschool-fair-shares",
+    make: function (tier, round) {
+      var level = Math.min(tier, round < 3 ? 1 : round < 7 ? 2 : 3), pan = level === 3;
+      var friends = F.int(1, 3) === 1 ? 2 : 4, sizes = F.shuffle(SIZES[level - 1]), topping = F.pick(TOPPINGS);
+      var crust = F.pick(["wood", "miettou-dark", "hot", "night"]);
+      var name = friends === 2 ? "h" : "q", size = WHOLE / friends;
+      var want = new Array(friends + 1).join("x").split("").map(function () { return size; }).join("+") + "=" + name;
+      var box = [], svg, choice, board, shown;
+      function used() { return box.reduce(function (a, b) { return a + b; }, 0); }
+      function piece(s, p, fill, extra) {
+        var a = { d: d(p), fill: fill, stroke: "var(--ink)", "stroke-width": 3, "stroke-linejoin": "round" };
+        for (var k in extra) a[k] = extra[k];
+        return F.svg("path", a, s);
+      }
+      function top(s, p, units) {
+        var c = [0, 0];
+        if (pan) p.forEach(function (v) { c[0] += v[0] / p.length; c[1] += v[1] / p.length; });
+        else { var mid = p[p.length - 1 - Math.floor(units / 2)]; c = [mid[0] * 0.6, mid[1] * 0.6]; }
+        F.svg("text", { x: c[0], y: c[1] + 7, "text-anchor": "middle", "font-size": 20 }, s).textContent = topping;
+      }
+      function draw() {
+        svg.textContent = "";
+        piece(svg, slice(pan, 0, WHOLE), "var(--paper)", { stroke: "var(--" + crust + ")", "stroke-width": 9 });
+        var from = 0;
+        box.forEach(function (units, i) {
+          var p = slice(pan, from, units); from += units;
+          var el = piece(svg, p, "var(--glow)"); top(svg, p, units);
+          el.style.cursor = "pointer"; el.onclick = function () { box.splice(i, 1); draw(); };
+        });
+      }
+      return {
+        id: friends + topping + sizes.join(",") + level,
+        goal: F.t("goal", { n: friends }),
+        example: want,
+        solution: F.t(friends === 2 ? "halves" : "quarters"),
+        praise: F.t(friends === 2 ? "halves" : "quarters"),
+        show: function (b) {
+          board = b;
+          var who = F.el("div", "big", new Array(friends + 1).join("🙂"));
+          who.setAttribute("aria-label", F.t("friends") + " " + friends); who.style.fontSize = "1.7rem";
+          svg = F.svg("svg", { viewBox: pan ? "-128 -58 256 116" : "-98 -98 196 196", role: "img", "aria-label": F.t("box") });
+          svg.style.width = pan ? "260px" : "150px";
+          var table = F.el("div", "row");
+          sizes.forEach(function (units) {
+            var add = F.btn("", undefined, function () { if (used() + units <= WHOLE) { box.push(units); draw(); } });
+            var p = slice(pan, 0, units), xs = p.map(function (v) { return v[0]; }), ys = p.map(function (v) { return v[1]; });
+            var x = Math.min.apply(null, xs), y = Math.min.apply(null, ys), w = Math.max.apply(null, xs) - x, h = Math.max.apply(null, ys) - y;
+            // Every loose slice is drawn at the same scale, so sizes can be compared.
+            var s = F.svg("svg", { viewBox: (x - 5) + " " + (y - 5) + " " + (w + 10) + " " + (h + 10), "aria-hidden": "true" });
+            s.style.width = (w + 10) * 0.45 + "px"; s.style.height = (h + 10) * 0.45 + "px";
+            piece(s, p, "var(--glow)"); top(s, p, units);
+            F.add(add, s); add.style.padding = "2px 4px"; add.setAttribute("aria-label", F.t("slice") + " " + units + "/60");
+            F.add(table, add);
+          });
+          var back = F.btn("", "↩", function () { box.pop(); draw(); }); back.setAttribute("aria-label", F.t("out")); F.add(table, back);
+          choice = F.choice([{ id: "h", pic: faces(2) }, { id: "q", pic: faces(4) }]);
+          choice.node.children[0].setAttribute("aria-label", F.t("half"));
+          choice.node.children[1].setAttribute("aria-label", F.t("quarter"));
+          F.add(b, who, svg, table, choice.node);
+          draw();
+        },
+        answer: function () { return box.length && choice.value() ? box.slice().sort(function (a, b) { return b - a; }).join("+") + "=" + choice.value() : null; },
+        judge: function (v) { return v === want; },
+        explain: function () {
+          if (shown) shown.remove();
+          shown = null;
+          if (used() < WHOLE) { piece(svg, slice(pan, used(), WHOLE - used()), "none", { stroke: "var(--hot)", "stroke-width": 6, "stroke-dasharray": "10 8" }); return F.t("gap"); }
+          if (box.some(function (u) { return u !== box[0]; })) {
+            shown = F.svg("svg", { viewBox: svg.getAttribute("viewBox"), "aria-hidden": "true" }); shown.style.width = "130px";
+            box.slice().sort(function (a, b) { return b - a; }).forEach(function (u, i) { piece(shown, slice(pan, 0, u), i ? "var(--glow)" : "var(--hot)", { "fill-opacity": 0.75 }); });
+            F.add(board, shown);
+            return F.t("uneven");
+          }
+          return F.t(box.length === friends ? "count" : box.length > friends ? "many" : "few");
+        },
+        celebrate: function (ok) {
+          if (!ok) { box = []; while (box.length < friends) box.push(size); draw(); }
+          svg.classList.add("hop");
+        }
+      };
+    }
+  });
+})();
+</script>
+</body>
+</html>

@@ -1,0 +1,92 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>The Missing Plate</title>
+<style id="world-theme" data-world="fractopia" data-variant="k"></style>
+</head>
+<body>
+<main id="app"></main>
+<script id="world-shell"></script>
+<script type="application/json" id="strings">{}</script>
+<script>
+(function () {
+  "use strict";
+  // The Missing Plate: the rabbit has half of the snacks; give Miettou the other half.
+  // Motion (reducedMotion) is handled by the shared frame.
+  var F = Fair;
+  var SNACKS = ["🍪", "🍓", "🥨", "🍎", "🧁"];
+  var HALVES = [[1, 2, 3, 4], [2, 3, 4, 5], [2, 3, 4, 5, 6]];
+  F.play({
+    competency: "math.mathematical-reasoning.preschool-fair-shares",
+    make: function (tier, round) {
+      var level = Math.min(tier, round < 3 ? 1 : round < 7 ? 2 : 3);
+      var half = F.pick(HALVES[level - 1]), total = half * 2, snack = F.pick(SNACKS);
+      var tilt = Array.from({ length: 12 }, function () { return F.int(-30, 30); });
+      var put = 0, first, second, board, shown;
+      function thing(i) { var s = F.el("span", "", snack); s.style.cssText = "font-size:1.6rem;display:inline-block;line-height:1.2"; if (level === 2) s.style.transform = "rotate(" + tilt[i] + "deg)"; return s; }
+      function plate() {
+        var p = F.el("div");
+        p.style.cssText = "border:var(--line) solid var(--ink);border-radius:50px;background:var(--soft);padding:6px;width:100%;min-height:96px;display:grid;justify-items:center;align-content:center;gap:2px";
+        p.style.gridTemplateColumns = "repeat(" + (level === 1 ? 4 : 5) + ",1fr)";
+        return p;
+      }
+      function draw() {
+        second.textContent = "";
+        for (var i = 0; i < put; i++) {
+          var b = F.btn("", undefined, function () { put--; draw(); });
+          b.style.cssText = "min-width:0;min-height:40px;padding:0;border:0;background:none";
+          b.setAttribute("aria-label", F.t("takeBack")); F.add(b, thing(i)); F.add(second, b);
+        }
+      }
+      function guest(face, node, label) { var row = F.el("div", "row"), who = F.el("span", "big", face); row.style.cssText = "flex-wrap:nowrap;width:100%"; row.setAttribute("aria-label", label); F.add(row, who, node); return row; }
+      return {
+        id: half + snack + level,
+        goal: F.t(level === 3 ? "goalLid" : "goal", { total: total }),
+        example: String(half),
+        solution: F.t("halfis", { total: total, n: half }),
+        praise: F.t("halfis", { total: total, n: half }),
+        show: function (b) {
+          board = b;
+          if (level === 3) {
+            // All the snacks, as dots.
+            var dots = F.el("div", "chip", new Array(total + 1).join("●"));
+            dots.style.cssText = "letter-spacing:3px;font-size:1.3rem"; dots.setAttribute("aria-label", F.t("inAll", { total: total }));
+            F.add(b, dots);
+          }
+          first = plate();
+          if (level === 3) { var lid = F.el("span", "", "🫕"); lid.style.cssText = "font-size:3.4rem;grid-column:1/-1"; lid.setAttribute("aria-label", F.t("lid")); F.add(first, lid); }
+          else for (var i = 0; i < half; i++) F.add(first, thing(i));
+          second = plate();
+          var basket = F.btn("", "🧺 +" + " " + snack, function () { if (put < 10) { put++; draw(); } });
+          basket.style.fontSize = "1.7rem"; basket.setAttribute("aria-label", F.t("add"));
+          F.add(b, guest("🐰", first, F.t("rabbit")), guest("🐭", second, F.t("mouse")), basket);
+          draw();
+        },
+        answer: function () { return put ? String(put) : null; },
+        judge: function (v) { return Number(v) === half; },
+        explain: function () {
+          if (shown) shown.remove();
+          // Snacks in pairs, one from each plate; the odd ones hop.
+          shown = F.el("div", "row"); shown.style.gap = "4px";
+          for (var i = 0; i < Math.max(half, put); i++) {
+            var pair = F.el("div"); pair.style.cssText = "display:flex;flex-direction:column;width:28px;align-items:center";
+            [half, put].forEach(function (n) { var s = thing(i); s.style.fontSize = "1.3rem"; if (i >= n) s.style.visibility = "hidden"; else if (i >= Math.min(half, put)) s.className = "hop"; F.add(pair, s); });
+            F.add(shown, pair);
+          }
+          F.add(board, shown);
+          return F.t(put === total ? "all" : "uneven");
+        },
+        celebrate: function (ok) {
+          if (!ok) { put = half; draw(); }
+          if (level === 3) { first.textContent = ""; for (var i = 0; i < half; i++) F.add(first, thing(i)); }
+          first.classList.add("hop"); second.classList.add("hop");
+        }
+      };
+    }
+  });
+})();
+</script>
+</body>
+</html>

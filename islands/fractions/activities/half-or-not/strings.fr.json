@@ -1,18 +1,8 @@
 {
   "label": "Moitié ou pas ?",
-  "ui.title.half-baskets": "Les paniers des moitiés",
-  "q.halfBaskets": "La partie rose est-elle la moitié du biscuit ? Mets chaque biscuit dans un panier.",
-  "ui.half": "Une moitié",
-  "ui.notHalf": "Pas une moitié",
-  "ui.biscuit": "Biscuit",
-  "ui.takeBack": "Reprendre",
-  "ui.choose": "Choisis un panier.",
-  "ui.allSorted": "Tout est rangé ! Appuie sur le bouton.",
-  "reason.uneven": "Dans « Une moitié », un biscuit a une grande part et une petite part. Les moitiés sont de la même taille.",
-  "reason.parts": "Dans « Une moitié », un biscuit a plus de 2 parts. Pour des moitiés, on coupe en 2 parts égales.",
-  "reason.missed": "Un biscuit doit changer de panier : ses 2 parts ont la même taille. Sa partie rose est une moitié.",
-  "hint.1": "Regarde la coupe. Les parts ont-elles la même taille ?",
-  "hint.2": "Compte les parts. Pour des moitiés, il faut 2 parts égales.",
-  "hint.3": "Imagine que tu prends une part et que tu la tournes. Va-t-elle juste sur l’autre ?",
-  "description": "Trie les formes : celles coupées en deux parties égales sont des moitiés, les autres non."
+  "intro": "Mets chaque biscuit dans un panier : une moitié, ou pas.",
+  "description": "Trie les formes : celles coupées en deux parties égales sont des moitiés, les autres non.",
+  "goal": "La partie rose est-elle une moitié ? Oui dans le panier coché, non dans le panier à croix.",
+  "biscuit": "Biscuit",
+  "tip": "Une moitié, c'est 1 part sur 2 parts de même taille."
 }

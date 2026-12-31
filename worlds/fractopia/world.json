@@ -1,0 +1,60 @@
+{
+  "id": "fractopia",
+  "name": {
+    "en": "Fractopia",
+    "fr": "Fractopia"
+  },
+  "subjectArea": "fractions",
+  "mood": "A cosy bakery country of fair shares, growing with the child.",
+  "mascot": "🐭",
+  "props": [
+    "🍞",
+    "🍕",
+    "🎂",
+    "🧱",
+    "🔪"
+  ],
+  "voice": "Miettou and friends are waiting for equal shares. Cosy and kind. Celebrate trying.",
+  "rules": [
+    "Use only the theme tokens (var(--...)) for colour; never write a colour literal.",
+    "Every colour also carries a shape, so colour alone never matters.",
+    "Cutting, folding and laying pieces side by side are the maths."
+  ],
+  "variants": {
+    "k": {
+      "--bg-top": "#ffd9c2",
+      "--bg-mid": "#fff0e6",
+      "--ground": "#d8a86e"
+    },
+    "g1": {
+      "--bg-top": "#ffe1a6",
+      "--bg-mid": "#fff4d9",
+      "--ground": "#cf9a5c"
+    },
+    "g2": {
+      "--bg-top": "#ffc9a8",
+      "--bg-mid": "#ffe9dc",
+      "--ground": "#c48a58"
+    },
+    "g3": {
+      "--bg-top": "#f3b48c",
+      "--bg-mid": "#fce0cf",
+      "--ground": "#a9714f"
+    },
+    "g4": {
+      "--bg-top": "#e9c4d6",
+      "--bg-mid": "#f9e9f0",
+      "--ground": "#b08464"
+    },
+    "g5": {
+      "--bg-top": "#c6c2ec",
+      "--bg-mid": "#ebe9fa",
+      "--ground": "#9c8270"
+    },
+    "g6": {
+      "--bg-top": "#7f8fc8",
+      "--bg-mid": "#cdd4ee",
+      "--ground": "#6f6470"
+    }
+  }
+}

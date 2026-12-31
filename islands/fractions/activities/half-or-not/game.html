@@ -1,0 +1,152 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Half or Not?</title>
+<style id="world-theme" data-world="fractopia" data-variant="k"></style>
+</head>
+<body>
+<main id="app"></main>
+<script id="world-shell"></script>
+<script type="application/json" id="strings">{}</script>
+<script>
+(function () {
+  "use strict";
+  // Half Baskets: put each iced biscuit in the "a half" basket or the "not a half" basket.
+  // Motion (reducedMotion) is handled by the shared frame.
+  var F = Fair, C = 50;
+  var OUT = {
+    circle: Array.from({ length: 72 }, function (_, i) { return [C + 44 * Math.cos((i * Math.PI) / 36), C + 44 * Math.sin((i * Math.PI) / 36)]; }),
+    square: [[10, 10], [90, 10], [90, 90], [10, 90]],
+    rectangle: [[6, 22], [94, 22], [94, 78], [6, 78]],
+    triangle: [[50, 8], [92, 86], [8, 86]],
+    diamond: [[50, 6], [90, 50], [50, 94], [10, 50]]
+  };
+  function area(p) { return Math.abs(p.reduce(function (s, v, i) { var w = p[(i + 1) % p.length]; return s + v[0] * w[1] - w[0] * v[1]; }, 0)) / 2; }
+  function clip(poly, angle, offset, s) {
+    var a = (angle * Math.PI) / 180, out = [];
+    function dist(p) { return s * (-Math.sin(a) * (p[0] - C) + Math.cos(a) * (p[1] - C) - offset); }
+    poly.forEach(function (p, i) {
+      var q = poly[(i + 1) % poly.length], dp = dist(p), dq = dist(q);
+      if (dp <= 1e-9) out.push(p);
+      if ((dp < -1e-9 && dq > 1e-9) || (dp > 1e-9 && dq < -1e-9)) { var t = dp / (dp - dq); out.push([p[0] + t * (q[0] - p[0]), p[1] + t * (q[1] - p[1])]); }
+    });
+    return out;
+  }
+  function cut(poly, angle, offset) { return [clip(poly, angle, offset || 0, 1), clip(poly, angle, offset || 0, -1)]; }
+  function offsetFor(poly, angle, share) {
+    var lo = -80, hi = 80;
+    for (var i = 0; i < 40; i++) { var mid = (lo + hi) / 2; if (area(clip(poly, angle, mid, 1)) < share * area(poly)) lo = mid; else hi = mid; }
+    return lo;
+  }
+  function step(name, shift) {
+    var o = OUT[name], x0 = o[0][0], y0 = o[0][1], x1 = o[2][0], y1 = o[2][1], a = (x1 - x0) * 0.17, m = C + shift * (x1 - x0);
+    var zig = [[m + a, y0], [m + a, C], [m - a, C], [m - a, y1]];
+    return [[[x0, y0]].concat(zig, [[x0, y1]]), [[x1, y0]].concat(zig, [[x1, y1]])];
+  }
+  function cross(poly) { return [].concat.apply([], cut(poly, 0).map(function (p) { return cut(p, 90); })); }
+  function many(name, count) {
+    var poly = OUT[name];
+    if (name === "circle") {
+      var per = poly.length / count;
+      return Array.from({ length: count }, function (_, i) { return [[C, C]].concat(Array.from({ length: per + 1 }, function (__, k) { return poly[(i * per + k) % poly.length]; })); });
+    }
+    if (name === "diamond" || (count === 4 && F.int(0, 1))) return cross(poly);
+    var angle = F.pick([0, 90]), rest = poly, out = [];
+    for (var k = count; k > 1; k--) { var at = offsetFor(rest, angle, 1 / k); out.push(clip(rest, angle, at, 1)); rest = clip(rest, angle, at, -1); }
+    return out.concat([rest]);
+  }
+  var LEVELS = [
+    { count: 4, shapes: ["circle", "square", "rectangle"], share: 22, parts: [4], turns: [0] },
+    { count: 5, shapes: ["circle", "square", "rectangle", "triangle", "diamond"], share: 30, parts: [3, 4], turns: [0] },
+    { count: 6, shapes: ["circle", "square", "rectangle", "triangle", "diamond"], share: 37, parts: [3, 4], turns: [-25, -15, 0, 15, 25] }
+  ];
+  function biscuit(level, kind) {
+    var L = LEVELS[level - 1], pieces, name, key;
+    if (kind === "parts") {
+      var count = F.pick(L.parts);
+      name = F.pick(L.shapes.filter(function (s) { return s !== "triangle" && (count === 4 || s !== "diamond"); }));
+      pieces = many(name, count); key = name + count;
+    } else if (level === 3 && F.int(0, 9) < 3) {
+      name = F.pick(["square", "rectangle"]);
+      var shift = kind === "half" ? 0 : F.pick([-1, 1]) * (0.5 - L.share / 100);
+      pieces = step(name, shift); key = "z" + name + shift.toFixed(2);
+    } else {
+      name = F.pick(L.shapes);
+      var poly = OUT[name], diag = (Math.atan(56 / 88) * 180) / Math.PI;
+      var angles = name === "triangle" ? (kind === "uneven" ? [0, 90] : [90]) : level === 1 || name === "diamond" ? [0, 90] : name === "rectangle" ? (level === 3 ? [0, 90, diag, -diag] : [0, 90]) : [0, 90, 45, 135];
+      var angle = F.pick(angles), share = kind === "half" ? 50 : name === "triangle" && angle === 0 && level === 3 ? 25 : F.pick([L.share, 100 - L.share]);
+      // A level cut across the middle of a triangle looks fair and is not.
+      if (kind === "half" || (name === "triangle" && angle === 0 && level < 3)) pieces = cut(poly, angle);
+      else pieces = cut(poly, angle, offsetFor(poly, angle, share / 100));
+      key = name + Math.round(angle) + "s" + share;
+    }
+    var turn = F.pick(L.turns), a = (turn * Math.PI) / 180;
+    var shaded = F.int(0, pieces.length - 1);
+    return { kind: kind, name: name, key: key + "t" + turn + "p" + shaded, turn: turn, flat: pieces, shaded: shaded,
+      pieces: pieces.map(function (p) { return p.map(function (v) { var dx = v[0] - C, dy = v[1] - C; return [C + dx * Math.cos(a) - dy * Math.sin(a), C + dx * Math.sin(a) + dy * Math.cos(a)]; }); }) };
+  }
+  function d(p) { return "M" + p.map(function (v) { return v[0].toFixed(1) + " " + v[1].toFixed(1); }).join("L") + "Z"; }
+  function frame(size) { var s = F.svg("svg", { viewBox: "-8 -8 116 116", "aria-hidden": "true" }); s.style.width = size + "px"; s.style.height = size + "px"; return s; }
+  function draw(b, size) {
+    var s = frame(size);
+    b.pieces.forEach(function (p, i) {
+      F.svg("path", { d: d(p), fill: i === b.shaded ? "var(--miettou-ear)" : "var(--soft)", stroke: "var(--ink)", "stroke-width": 3, "stroke-linejoin": "round" }, s);
+      if (i !== b.shaded) return;
+      // Sprinkles on the iced part, so colour is not the only clue.
+      var c = [0, 0]; p.forEach(function (v) { c[0] += v[0] / p.length; c[1] += v[1] / p.length; });
+      [[-6, -3], [6, -1], [0, 7]].forEach(function (o) { F.svg("circle", { cx: c[0] + o[0], cy: c[1] + o[1], r: 3, fill: "var(--hot)" }, s); });
+    });
+    return s;
+  }
+  // Lays the two parts on each other, or pulls many parts apart.
+  function proof(b) {
+    var s = frame(96);
+    function part(p, fill, dash, move) { F.svg("path", { d: d(p), fill: fill, "fill-opacity": dash ? 0.5 : 1, stroke: "var(--ink)", "stroke-width": 3, "stroke-dasharray": dash ? "6 4" : "none", transform: move || "" }, s); }
+    if (b.flat.length === 2) {
+      part(b.flat[0], "var(--soft)");
+      part(b.flat[1], "var(--hot)", true, b.name === "triangle" ? "matrix(-1 0 0 1 100 0)" : "rotate(180 50 50)");
+    } else b.flat.forEach(function (p) {
+      var c = [0, 0]; p.forEach(function (v) { c[0] += v[0] / p.length; c[1] += v[1] / p.length; });
+      part(p, "var(--soft)", false, "translate(" + ((c[0] - C) * 0.3).toFixed(1) + " " + ((c[1] - C) * 0.3).toFixed(1) + ")");
+    });
+    return s;
+  }
+  F.play({
+    competency: "math.mathematical-reasoning.preschool-fair-shares",
+    make: function (tier, round) {
+      var level = Math.min(tier, round < 3 ? 1 : round < 7 ? 2 : 3), count = LEVELS[level - 1].count, halves = F.int(1, count - 1);
+      var kinds = [];
+      for (var i = 0; i < count; i++) kinds.push(i < halves ? "half" : i === halves || F.int(0, 1) ? "uneven" : "parts");
+      var items = F.shuffle(kinds).map(function (k) { return biscuit(level, k); });
+      var want = items.map(function (b) { return b.kind === "half" ? "y" : "n"; }).join("");
+      var sorter, board, shown;
+      function value() { var v = sorter.value(); return v === null ? null : v.split(",").map(function (x) { return x.split(":")[1]; }).join(""); }
+      return {
+        id: items.map(function (b) { return b.key; }).join("|"),
+        goal: F.t("goal"),
+        example: want,
+        solution: F.t("tip"),
+        show: function (b) {
+          board = b;
+          sorter = F.sorter(items.map(function (x, i) { return { id: "b" + i, pic: draw(x, 52), label: F.t("biscuit") + " " + (i + 1) }; }), [{ id: "y", label: "◐ ✓" }, { id: "n", label: "◐ ✗" }]);
+          sorter.node.style.gap = "6px";
+          F.add(b, sorter.node);
+        },
+        answer: value,
+        judge: function (v) { return v === want; },
+        explain: function (v) {
+          if (shown) shown.remove();
+          shown = F.el("div", "row");
+          items.filter(function (_, i) { return v[i] !== want[i]; }).slice(0, 3).forEach(function (x) { F.add(shown, proof(x)); });
+          F.add(board, shown);
+          return F.t("tip");
+        }
+      };
+    }
+  });
+})();
+</script>
+</body>
+</html>

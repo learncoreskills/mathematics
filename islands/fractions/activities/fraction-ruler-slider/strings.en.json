@@ -1,3 +1,11 @@
 {
-  "label": "Fraction Ruler"
+  "label": "Slide to the Spot",
+  "intro": "Slide the marker to the right place on the bread ruler.",
+  "description": "Slide the marker to the right place on the bread ruler.",
+  "goal": "Move the marker to {f}.",
+  "steps": "{f} is {n} steps of {u} from 0.",
+  "same": "{f} is at the same place as {g}.",
+  "atzero": "The marker is still at 0. Slide it to {f}.",
+  "you": "Your marker is at {g}. Find {f}.",
+  "youSame": "Your marker is at {g}, the same place as {s}. Find {f}."
 }

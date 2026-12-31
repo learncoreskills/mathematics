@@ -1,8 +1,8 @@
 {
   "id": "pizza-quarters",
-  "version": "4.0.0",
+  "version": "5.0.0",
   "interfaceVersion": 1,
-  "format": "choice",
+  "format": "game",
   "grade": "K",
   "competencyIds": [
     "math.mathematical-reasoning.preschool-fair-shares"
@@ -12,5 +12,18 @@
     2,
     3
   ],
-  "icon": "🍕"
+  "icon": "🍕",
+  "defaults": {
+    "questionCount": 10
+  },
+  "estimatedMinutes": 7,
+  "game": {
+    "protocol": 1,
+    "world": "fractopia",
+    "variant": "k",
+    "languages": [
+      "en",
+      "fr"
+    ]
+  }
 }

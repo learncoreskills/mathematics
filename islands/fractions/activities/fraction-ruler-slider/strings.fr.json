@@ -1,3 +1,11 @@
 {
-  "label": "La règle des fractions"
+  "label": "Glisse au bon endroit",
+  "intro": "Glisse le repère au bon endroit sur la règle de pain.",
+  "description": "Glisse le repère au bon endroit sur la règle de pain.",
+  "goal": "Place le repère sur {f}.",
+  "steps": "{f}, c'est {n} pas de {u} depuis 0.",
+  "same": "{f} est au même endroit que {g}.",
+  "atzero": "Le repère est encore sur 0. Glisse-le jusqu'à {f}.",
+  "you": "Ton repère est sur {g}. Trouve {f}.",
+  "youSame": "Ton repère est sur {g}, au même endroit que {s}. Trouve {f}."
 }
