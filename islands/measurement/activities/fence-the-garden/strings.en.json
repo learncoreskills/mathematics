@@ -1,3 +1,10 @@
 {
-  "label": "Fence the Garden"
+  "label": "Fence Builder",
+  "intro": "Fence Mètro's garden with panels.",
+  "goal": "Tap a side, fill it with panels. Then type the length of the whole fence.",
+  "undo": "Remove last panel",
+  "side": "side",
+  "hint": "Each side must be filled exactly: no gap, nothing sticking out. Then add all the sides.",
+  "sol": "The fence is {p} long.",
+  "description": "Fence Mètro's garden with panels."
 }

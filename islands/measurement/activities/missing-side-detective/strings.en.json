@@ -1,3 +1,16 @@
 {
-  "label": "Missing Side"
+  "label": "Rectangle Suspects",
+  "intro": "Find the one rectangle that fits the clues.",
+  "description": "Find the one rectangle that fits the clues.",
+  "goal": "Which suspect has {c}?",
+  "area": "an area of {q}",
+  "per": "a way round of {q}",
+  "and": "{a} and {b}",
+  "sideIs": "side {q}",
+  "aIs": "area {q}",
+  "pIs": "round {q}",
+  "suspect": "Suspect {n}",
+  "hint": "Find the hidden side first: area ÷ side, or half the way round minus the side.",
+  "sol": "Suspect {n}: {a} by {b}.",
+  "shows": "Suspect {n}: {a} × {b}, area {s}, way round {p}."
 }

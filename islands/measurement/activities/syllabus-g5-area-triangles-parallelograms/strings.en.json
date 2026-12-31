@@ -1,3 +1,11 @@
 {
-  "label": "Area of Triangles and Parallelograms"
+  "label": "Triangle Meets Parallelogram",
+  "intro": "Work out both plots. Which one covers more?",
+  "description": "Work out both plots. Which one covers more?",
+  "goal": "Type both areas, then tap the larger plot or “same”.",
+  "T": "triangle",
+  "P": "parallelogram",
+  "same": "same",
+  "hint": "Two copies of the triangle make a parallelogram: the triangle is half of base × height.",
+  "sol": "Triangle {t}, parallelogram {p}."
 }

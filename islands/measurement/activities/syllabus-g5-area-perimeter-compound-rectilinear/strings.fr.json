@@ -1,3 +1,15 @@
 {
-  "label": "Aire et périmètre de figures composées"
+  "label": "L'erreur du maçon",
+  "intro": "Une ligne du calcul du maçon est fausse. Trouve-la et corrige-la.",
+  "description": "Une ligne du calcul du maçon est fausse. Trouve-la et corrige-la.",
+  "goal": "Touche la première ligne fausse, puis tape le bon nombre.",
+  "top": "côté du haut",
+  "right": "côté droit",
+  "part": "partie gauche",
+  "area": "aire",
+  "two": "bas + gauche",
+  "per": "périmètre",
+  "hint": "Ligne {n} : vérifie-la sur la figure.",
+  "again": "Bonne ligne. Refais son calcul.",
+  "sol": "La ligne {n} devrait donner {v}."
 }

@@ -1,3 +1,22 @@
 {
-  "label": "Benchmark Body Lengths"
+  "label": "Body Rulers",
+  "intro": "Measure with your hand and your stride.",
+  "description": "Measure with your hand and your stride.",
+  "goal": "One {ruler} is {n}. Stamp it along the {thing}. How long is it?",
+  "goal3": "Choose a good body ruler, stamp it, then say how long the {thing} is.",
+  "span": "hand span",
+  "small": "small hand",
+  "big": "big hand",
+  "stride": "stride",
+  "thumb": "thumb",
+  "rope": "rope",
+  "plank": "plank",
+  "net": "net",
+  "oar": "oar",
+  "mat": "mat",
+  "pipe": "pipe",
+  "stamp": "Stamp",
+  "erase": "Start again",
+  "hint": "Count the stamps, then add {n} for each one.",
+  "sol": "It is about {n} long."
 }

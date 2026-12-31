@@ -1,4 +1,10 @@
 {
-  "label": "Prism Stack",
-  "description": "Fill one layer, then stack the layers to read the volume of a cuboid."
+  "label": "Pull-Out Prism",
+  "intro": "Pull the flat shape into a beam with Mètro and find its volume.",
+  "description": "Pull the flat shape into a beam with Mètro and find its volume.",
+  "goalA": "The end face is {a}. Pull the beam to {l} long. What is its volume?",
+  "goalW": "Find the area of the end face, pull the beam to {l} long, then give its volume.",
+  "pull": "Length",
+  "hint": "Volume = area of the face × length. The face is {a}.",
+  "sol": "{a} × {l} = {v}."
 }

@@ -1,3 +1,20 @@
 {
-  "label": "Estimating Length"
+  "label": "Whose Guess Is Closer?",
+  "intro": "Three deckhands guess a length. Who is closest?",
+  "description": "Three deckhands guess a length. Who is closest?",
+  "goal": "Look at the {thing}. Whose guess is closest?",
+  "pencil": "pencil",
+  "spoon": "spoon",
+  "fish": "fish",
+  "shoe": "shoe",
+  "carrot": "carrot",
+  "book": "book",
+  "door": "door",
+  "car": "car",
+  "boat": "boat",
+  "bus": "bus",
+  "table": "table",
+  "whale": "whale",
+  "hint": "Count how many times the small mark fits.",
+  "sol": "It is {n}: {who} was closest."
 }

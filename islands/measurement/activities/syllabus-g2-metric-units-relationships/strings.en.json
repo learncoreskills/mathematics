@@ -1,3 +1,9 @@
 {
-  "label": "Metric Units & Relationships"
+  "label": "Fix the Market Signs",
+  "intro": "Some stall signs are wrong. Repaint them.",
+  "description": "Some stall signs are wrong. Repaint them.",
+  "goal": "Is each sign right? Tap ✔, or the right number.",
+  "right": "Sign is right",
+  "hint": "Remember: 1 m = 100 cm, 1 cm = 10 mm, 1 kg = 1000 g, 1 l = 1000 ml, 1 km = 1000 m.",
+  "sol": "Each big unit holds 10, 100 or 1000 small ones."
 }

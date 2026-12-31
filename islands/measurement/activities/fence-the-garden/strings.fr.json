@@ -1,3 +1,10 @@
 {
-  "label": "Clôturer le jardin"
+  "label": "Le constructeur de clôtures",
+  "intro": "Clôture le jardin de Mètro avec des panneaux.",
+  "goal": "Touche un côté, remplis-le de panneaux. Puis écris la longueur de toute la clôture.",
+  "undo": "Enlever le dernier panneau",
+  "side": "côté",
+  "hint": "Chaque côté doit être rempli exactement : sans trou, sans dépasser. Puis additionne tous les côtés.",
+  "sol": "La clôture mesure {p}.",
+  "description": "Clôture le jardin de Mètro avec des panneaux."
 }

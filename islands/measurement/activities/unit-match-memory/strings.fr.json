@@ -1,3 +1,10 @@
 {
-  "label": "Mémoire des unités"
+  "label": "Tampon vrai ou faux",
+  "intro": "Tamponne chaque panneau d'unités : vrai ou faux.",
+  "goal": "Tamponne chaque panneau : vrai ✔ ou faux ✘.",
+  "yesB": "vrai",
+  "noB": "faux",
+  "hint": "Construis chaque panneau avec les petites unités.",
+  "sol": "Les panneaux faux n'ont pas le bon nombre de petites unités.",
+  "description": "Tamponne chaque panneau d'unités : vrai ou faux."
 }

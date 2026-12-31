@@ -1,3 +1,8 @@
 {
-  "label": "Missing Labels Scale"
+  "label": "Label the Ticks",
+  "intro": "Put the lost numbers back on Mètro's depth post.",
+  "goal": "Put a number on each lettered mark.",
+  "hint": "All jumps are equal. {p} jumps go from {a} to {b}.",
+  "sol": "Each jump is {j}: {v}.",
+  "description": "Put the lost numbers back on Mètro's depth post."
 }

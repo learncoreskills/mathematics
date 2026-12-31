@@ -1,4 +1,10 @@
 {
-  "label": "Wheel Roll Pi",
-  "description": "Roll a wheel one turn and divide the distance by its diameter to discover pi."
+  "label": "Wheel Roll",
+  "intro": "Plant the flag where the paint dot will land, then roll the wheel.",
+  "description": "Plant the flag where the paint dot will land, then roll the wheel.",
+  "goalD": "The wheel's diameter is {x}. Where does the paint dot land after 1 turn? (π = 3.14)",
+  "goalR": "The wheel's radius is {x}. Where does the paint dot land after 1 turn? (π = 3.14)",
+  "goalT": "The wheel's diameter is {x}. Where does the paint dot land after {n} turns? (π = 3.14)",
+  "hint": "One turn is 3 diameters and a bit.",
+  "sol": "{n} turn(s): 3.14 × {d} × {n} = {x}."
 }

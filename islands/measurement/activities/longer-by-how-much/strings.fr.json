@@ -1,3 +1,10 @@
 {
-  "label": "De combien plus long ?"
+  "label": "Étire la différence",
+  "intro": "De combien un ruban est-il plus long ? Étire Mètro sur la partie en plus.",
+  "description": "De combien un ruban est-il plus long ? Étire Mètro sur la partie en plus.",
+  "goal": "De combien le grand ruban est-il plus long ?",
+  "stretch": "Étirer",
+  "shrink": "Raccourcir",
+  "hint": "Le petit ruban plus la différence doit arriver au bout du grand.",
+  "sol": "Il est plus long de {n}."
 }

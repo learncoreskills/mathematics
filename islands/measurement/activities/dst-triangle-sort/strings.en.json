@@ -1,4 +1,20 @@
 {
-  "label": "DST Triangle Sort",
-  "description": "Sort each story under the formula that finds its unknown: speed, distance or time."
+  "label": "Speed Triangle Sort",
+  "intro": "Help the harbour master sort each ferry journey.",
+  "description": "Help the harbour master sort each ferry journey.",
+  "goal": "Put each number in its corner, ? on what we want, then pick × or ÷.",
+  "gd1": "A ferry goes at {s} for {t}. How far does it go?",
+  "gs1": "A ferry goes {d} in {t}. What is its speed?",
+  "gt1": "A ferry goes {d} at {s}. How long does it take?",
+  "gd2": "For {t} the captain holds {s}. What length is the crossing?",
+  "gs2": "After {t} on the water, the boat has covered {d}. How fast was it going?",
+  "gt2": "At a steady {s}, a boat must cover {d}. When will it arrive (how long)?",
+  "gate": "Leaving from gate {g}. ",
+  "dist": "Distance",
+  "speed": "Speed",
+  "time": "Time",
+  "none": "Not needed",
+  "gateCard": "gate {g}",
+  "hint": "Distance on top: × gives distance, ÷ gives speed or time.",
+  "sol": "Distance = speed × time."
 }

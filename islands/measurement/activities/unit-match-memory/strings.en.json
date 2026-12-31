@@ -1,3 +1,10 @@
 {
-  "label": "Unit Match Memory"
+  "label": "True or False Stamp",
+  "intro": "Stamp each unit sign true or false for Mètro.",
+  "goal": "Stamp each sign: true ✔ or false ✘.",
+  "yesB": "true",
+  "noB": "false",
+  "hint": "Build each sign from the small units.",
+  "sol": "The signs that are false have the wrong number of small units.",
+  "description": "Stamp each unit sign true or false for Mètro."
 }

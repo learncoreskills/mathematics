@@ -1,3 +1,12 @@
 {
-  "label": "Même aire, nouvelle clôture"
+  "label": "Le mélange des carreaux",
+  "intro": "Déplace les carreaux pour trouver la bonne clôture.",
+  "description": "Déplace les carreaux pour trouver la bonne clôture.",
+  "same": "Fais un rectangle de {a} carreaux avec une clôture de {p}.",
+  "long": "Fais un rectangle de {a} carreaux avec la clôture la plus longue.",
+  "short": "Fais un rectangle de {a} carreaux avec la clôture la plus courte.",
+  "row": "Carreaux par rangée",
+  "hint": "Remplis chaque rangée pour faire un rectangle, puis fais le tour : 2 × (longueur + largeur).",
+  "fence": "Sa clôture mesure {p}.",
+  "sol": "{w} sur {h} : clôture de {p}."
 }

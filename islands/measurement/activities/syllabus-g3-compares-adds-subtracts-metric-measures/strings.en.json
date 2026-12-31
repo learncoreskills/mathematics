@@ -1,3 +1,12 @@
 {
-  "label": "Adding & Comparing Measures"
+  "label": "Lift Load Limit",
+  "intro": "Load Mètro's lift without going over its limit.",
+  "goalOne": "Tap the heaviest crate that still fits in the lift.",
+  "goalTwo": "Tap the two crates that make the heaviest load that still fits.",
+  "limit": "Limit: {w}",
+  "load": "In the lift: {w}",
+  "hint": "Add the crate to the load, then compare with the limit. 1 kg is 1,000 g.",
+  "total": "That makes {w}.",
+  "sol": "The best choice is {w}.",
+  "description": "Load Mètro's lift without going over its limit."
 }

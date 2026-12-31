@@ -1,3 +1,11 @@
 {
-  "label": "Partager la forme en L"
+  "label": "Remplis le coin",
+  "intro": "Remplis le coin manquant, puis trouve l'aire du L.",
+  "description": "Remplis le coin manquant, puis trouve l'aire du L.",
+  "goal": "Ajuste le coin. Puis donne l'aire du grand rectangle, du coin et du L.",
+  "big": "Grand",
+  "corner": "Coin",
+  "l": "L",
+  "hint": "Le coin est ce que le grand rectangle a en plus du L : L = grand − coin.",
+  "sol": "Grand {b}, coin {c}, L {l} carrés."
 }

@@ -1,3 +1,11 @@
 {
-  "label": "Couper le ruban"
+  "label": "Les rubans réunis",
+  "intro": "Réunis ou coupe les rubans de Mètro et donne la nouvelle longueur.",
+  "goalAdd": "Réunis les deux rubans. Quelle est la longueur du tout ?",
+  "goalSub": "Coupe {b} du ruban de {a}. Quelle longueur reste-t-il ?",
+  "join": "Mettre bout à bout",
+  "hintAdd": "Ajoute d'abord les centimètres. 100 cm font 1 m.",
+  "hintSub": "Retire en centimètres. 1 m, c'est 100 cm.",
+  "sol": "C'est {w}.",
+  "description": "Réunis ou coupe les rubans de Mètro et donne la nouvelle longueur."
 }

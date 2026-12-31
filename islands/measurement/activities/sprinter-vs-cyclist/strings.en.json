@@ -1,4 +1,11 @@
 {
   "label": "Sprinter vs Cyclist",
-  "description": "Work out each racer's speed in the same unit and drag the sign to name the winner."
+  "intro": "Time the quay race and give the medal to the faster one.",
+  "description": "Time the quay race and give the medal to the faster one.",
+  "goal": "The sprinter runs {a} in {t1}. The cyclist rides {b} in {t2}. Type both speeds in m/s, then pick the winner.",
+  "sp": "Sprinter",
+  "cy": "Cyclist",
+  "tie": "Tie",
+  "hint": "Speed = distance ÷ time: how far in 1 second?",
+  "sol": "Sprinter {a}, cyclist {b}."
 }

@@ -1,3 +1,10 @@
 {
-  "label": "Conversion Table Builder"
+  "label": "Fill the Table",
+  "intro": "Chalk the missing numbers into the table.",
+  "description": "Chalk the missing numbers into the table.",
+  "goal": "Fill the blanks, then pick the rule from {a} to {b}.",
+  "blank": "empty box {n}",
+  "hint": "1 {a} = {f} {b}. Check every row.",
+  "sol": "From {a} to {b}: × {f}.",
+  "rule": "Rule"
 }

@@ -1,3 +1,8 @@
 {
-  "label": "Kitchen Scale"
+  "label": "Kitchen Scale",
+  "intro": "Read the needle and find the nearest mark.",
+  "description": "Read the needle and find the nearest mark.",
+  "goal": "The needle shows about how much?",
+  "hint": "Which numbered mark is the needle closest to?",
+  "sol": "It is about {n}."
 }

@@ -1,3 +1,12 @@
 {
-  "label": "Partager la forme en L"
+  "label": "La ligne de coupe",
+  "intro": "Coupe le jardin en L de Mètro en deux rectangles pour trouver son aire.",
+  "goal": "Choisis une coupe. Écris l'aire de chaque partie, puis le total.",
+  "cutH": "Coupe horizontale",
+  "cutV": "Coupe verticale",
+  "part": "partie",
+  "total": "total",
+  "hint": "Chaque partie est un rectangle : multiplie ses deux côtés. Calcule les côtés sans étiquette.",
+  "sol": "L'aire totale est de {t}.",
+  "description": "Coupe le jardin en L de Mètro en deux rectangles pour trouver son aire."
 }

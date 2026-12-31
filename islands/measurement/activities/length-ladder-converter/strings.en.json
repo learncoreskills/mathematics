@@ -1,3 +1,17 @@
 {
-  "label": "Length Ladder"
+  "label": "Slide the Digits",
+  "intro": "Slide the digits to change the unit.",
+  "description": "Slide the digits to change the unit.",
+  "goal": "Slide the digits to write {q} in {u}.",
+  "left": "Slide left",
+  "right": "Slide right",
+  "hint": "1 {big} = {f} {small}. Each slide makes the number ten times bigger or smaller.",
+  "sol": "{q} = {a}.",
+  "th": "Th",
+  "h": "H",
+  "t": "T",
+  "o": "O",
+  "td": "t",
+  "hd": "h",
+  "thd": "th"
 }

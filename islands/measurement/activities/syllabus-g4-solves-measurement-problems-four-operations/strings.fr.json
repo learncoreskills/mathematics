@@ -1,3 +1,15 @@
 {
-  "label": "Problèmes de mesure"
+  "label": "Coupe le ruban",
+  "intro": "Coupe le ruban en morceaux égaux.",
+  "description": "Coupe le ruban en morceaux égaux.",
+  "goal": "Le ruban mesure {l}. Coupe des morceaux de {p}. Combien de morceaux, et combien reste-t-il ?",
+  "goalJ": "Ruban de {l}, morceaux de {p}. Combien de morceaux, quel reste, et quelle longueur font {k} morceaux mis bout à bout ?",
+  "snip": "Couper",
+  "undo": "Annuler",
+  "short": "Le reste est trop court pour un autre morceau.",
+  "pieces": "Morceaux",
+  "left": "Reste (cm)",
+  "joined": "Bout à bout (cm)",
+  "hint": "Enlève un morceau à la fois jusqu'à ce qu'aucun autre ne tienne. Calcule en cm.",
+  "sol": "{n} morceaux, il reste {r}."
 }

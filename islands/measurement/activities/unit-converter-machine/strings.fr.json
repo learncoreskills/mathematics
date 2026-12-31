@@ -1,3 +1,10 @@
 {
-  "label": "Unit converter machine"
+  "label": "La machine à convertir",
+  "intro": "Règle le levier de la machine à convertir de Mètro.",
+  "goalLever": "Règle le levier pour que la machine change {w} en {to}.",
+  "goalBoth": "Change {w} en {to} : règle le levier, puis écris ce qui sort.",
+  "hintDown": "Il faut plus de petites unités : multiplie. 1 {big}, c'est {f} {small}.",
+  "hintUp": "Il faut moins de grandes unités : divise. 1 {big}, c'est {f} {small}.",
+  "sol": "Le levier est {l} et il sort {o}.",
+  "description": "Règle le levier de la machine à convertir de Mètro."
 }

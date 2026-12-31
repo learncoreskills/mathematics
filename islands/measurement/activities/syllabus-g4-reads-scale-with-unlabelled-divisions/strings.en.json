@@ -1,3 +1,10 @@
 {
-  "label": "Reading Unlabelled Scales"
+  "label": "Wonky Label Check",
+  "intro": "One label on the scale is wrong. Fix it.",
+  "description": "One label on the scale is wrong. Fix it.",
+  "goal": "Tap the wrong label, then type the right number.",
+  "right": "Right number",
+  "label2": "label {q}",
+  "hint": "Good labels go up in equal jumps. Find the jump that is different.",
+  "sol": "The wrong label should read {q}."
 }

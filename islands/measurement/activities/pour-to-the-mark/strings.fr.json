@@ -1,3 +1,8 @@
 {
-  "label": "Verser jusqu'au repère"
+  "label": "La marque la plus proche",
+  "intro": "Trouve la marque la plus proche du jus.",
+  "description": "Trouve la marque la plus proche du jus.",
+  "goal": "Place la flèche sur la marque la plus proche du jus.",
+  "hint": "Regarde l'espace au-dessus et au-dessous du jus. Lequel est le plus petit ?",
+  "sol": "La marque la plus proche est {n}."
 }

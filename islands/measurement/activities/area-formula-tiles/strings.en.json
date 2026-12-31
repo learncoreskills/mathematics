@@ -1,3 +1,16 @@
 {
-  "label": "Area Tiles"
+  "label": "Why Multiply?",
+  "intro": "Find the rule for the floor, and say why.",
+  "description": "Find the rule for the floor, and say why.",
+  "goal": "A floor {a} by {b}. Pick the rule, the reason and the area in squares.",
+  "slide": "Slide a row in",
+  "mul": "rows × tiles in a row",
+  "add": "rows + tiles in a row",
+  "per": "2 × (rows + tiles)",
+  "rows": "every row has the same number",
+  "edge": "count the tiles round the edge",
+  "ends": "put two sides end to end",
+  "area": "Area",
+  "hint": "Slide the rows in and count: each row adds the same number of tiles.",
+  "sol": "{a} rows of {b} = {s} squares."
 }

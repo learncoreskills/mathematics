@@ -1,3 +1,11 @@
 {
-  "label": "Plan de sol"
+  "label": "Le magasin de tapis",
+  "intro": "Choisis le tapis qui couvre le plancher.",
+  "description": "Choisis le tapis qui couvre le plancher.",
+  "goal": "Quel tapis couvre exactement ce plancher ?",
+  "goal2": "Quel tapis couvre exactement les deux pièces ?",
+  "hint": "Aire = longueur × largeur, en mètres. Compte les mètres carrés, pas le tour.",
+  "short": "Ce tapis est trop petit.",
+  "big": "Ce tapis est trop grand et monte sur le mur.",
+  "sol": "Le plancher mesure {a}."
 }

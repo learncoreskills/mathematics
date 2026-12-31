@@ -1,3 +1,23 @@
 {
-  "label": "Deviner la longueur"
+  "label": "Estime avec le voisin",
+  "intro": "Sers-toi d'une longueur connue pour en estimer une autre.",
+  "description": "Sers-toi d'une longueur connue pour en estimer une autre.",
+  "goal": "Ceci mesure {n} ({a}). Et ceci ({b}) ? Estime.",
+  "pencil": "crayon",
+  "spoon": "cuillère",
+  "key": "clé",
+  "fish": "poisson",
+  "carrot": "carotte",
+  "shoe": "chaussure",
+  "car": "auto",
+  "bench": "banc",
+  "boat": "bateau",
+  "bus": "autobus",
+  "cart": "charrette",
+  "crate": "caisse",
+  "less": "Plus court",
+  "longer": "Plus long",
+  "guess": "Mon estimation : {n}",
+  "hint": "Combien de fois le premier entre-t-il dedans ?",
+  "sol": "La longueur est de {n}."
 }

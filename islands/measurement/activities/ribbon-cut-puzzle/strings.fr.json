@@ -1,3 +1,11 @@
 {
-  "label": "Puzzle du ruban coupé"
+  "label": "Coupe le ruban",
+  "intro": "Coupe le ruban en deux morceaux pour les amis de Mètro.",
+  "description": "Coupe le ruban en deux morceaux pour les amis de Mètro.",
+  "goal": "Le ruban mesure {l}. Coupe-le pour qu'un morceau ait {d} de plus que l'autre.",
+  "goal3": "Le ruban mesure {l}. Coupe-le pour que le petit morceau ait {d} de moins que le grand.",
+  "left": "Ciseaux vers la gauche",
+  "right": "Ciseaux vers la droite",
+  "hint": "Enlève la différence, partage le reste en deux, puis redonne la différence à un morceau.",
+  "sol": "Les morceaux mesurent {a} et {b}."
 }

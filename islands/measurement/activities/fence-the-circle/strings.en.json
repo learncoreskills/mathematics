@@ -1,4 +1,14 @@
 {
-  "label": "Fence the Circle",
-  "description": "Work out the edging for a round pond with 3.14, then its cost."
+  "label": "Fence the Pond",
+  "intro": "Fence the round pond so the ducks stay safe.",
+  "description": "Fence the round pond so the ducks stay safe.",
+  "goalR": "Pond radius {x}. Panels are {p} long. How many panels close the fence? (π = 3.14)",
+  "goalD": "Pond diameter {x}. Panels are {p} long. How many panels close the fence? (π = 3.14)",
+  "goalC": "Pond radius {x}, panels {p} long, {m} each. How many panels, and what do they cost? (π = 3.14)",
+  "panels": "Panels",
+  "cost": "Cost",
+  "gap": "Too few: there is a gap for the ducks.",
+  "spare": "Too many: spare panels pile up.",
+  "hint": "Find the way round, divide by one panel, round up.",
+  "sol": "3.14 × {d} ÷ {p} rounds up to {n} panels."
 }

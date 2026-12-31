@@ -1,4 +1,18 @@
 {
-  "label": "Découpe et déroule le disque",
-  "description": "Découpe un disque en parts, dispose-les en rectangle et trouve l'aire."
+  "label": "Découpe et déroule",
+  "intro": "Découpe la voile ronde en parts et déroule-la pour trouver son aire.",
+  "description": "Découpe la voile ronde en parts et déroule-la pour trouver son aire.",
+  "goal1": "Rayon {r}, moitié du tour {h}. Choisis la largeur et la hauteur du rectangle, puis tape l'aire.",
+  "goalR": "Rayon {r}. Choisis la largeur et la hauteur du rectangle, puis tape l'aire (π = 3,14).",
+  "goalD": "Diamètre {d}. Choisis la largeur et la hauteur du rectangle, puis tape l'aire (π = 3,14).",
+  "cut": "{n} parts",
+  "width": "Largeur",
+  "height": "Hauteur",
+  "r": "rayon",
+  "half": "demi-tour",
+  "full": "tour entier",
+  "d": "diamètre",
+  "area": "Aire en cm²",
+  "hint": "Les parts se placent tête-bêche : la largeur est la moitié du tour, la hauteur est le rayon.",
+  "sol": "Demi-tour × rayon = {a}."
 }

@@ -1,4 +1,11 @@
 {
-  "label": "Livre ou kilo ?",
-  "description": "Devine lequel est le plus grand, avec des équivalents approchés comme 1 lb ≈ 450 g et 1 mille ≈ 1,6 km."
+  "label": "Le plus lourd",
+  "intro": "Les livres et les kilos partagent le chariot de Mètro. Lequel est le plus grand ?",
+  "description": "Les livres et les kilos partagent le chariot de Mètro. Lequel est le plus grand ?",
+  "goal": "Dans chaque paire, touche le plus lourd, le plus long ou le plus grand.",
+  "lb": "lb",
+  "mi": "mi",
+  "pt": "chopines",
+  "hint": "Pense : 1 lb ≈ un demi-kilo, 1 mille ≈ 1,6 km, 1 chopine ≈ un demi-litre.",
+  "sol": "{a}"
 }

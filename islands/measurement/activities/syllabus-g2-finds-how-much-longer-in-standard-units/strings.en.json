@@ -1,3 +1,12 @@
 {
-  "label": "How Much Longer?"
+  "label": "Make It Longer By",
+  "intro": "Build a bar from pieces for Mètro.",
+  "description": "Build a bar from pieces for Mètro.",
+  "goal": "The first bar is {b}. Build one that is {d} longer.",
+  "goalShort": "The first bar is {b}. Build one that is {d} shorter.",
+  "first": "First bar",
+  "yours": "Your bar",
+  "remove": "Remove",
+  "hint": "Find the new length first, then make it with pieces.",
+  "sol": "Your bar must be {n}."
 }

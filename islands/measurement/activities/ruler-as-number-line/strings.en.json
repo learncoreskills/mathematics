@@ -1,3 +1,11 @@
 {
-  "label": "Ruler Number Line"
+  "label": "Flag the Ruler",
+  "intro": "Plant flags on the long ruler and find the space between them.",
+  "description": "Plant flags on the long ruler and find the space between them.",
+  "goal": "Put a flag at {a} and one at {b}. How far apart are they?",
+  "goalOn": "The red flag is at {a}. Put the blue flag {d} further along.",
+  "goalBack": "The red flag is at {a}. Put the blue flag {d} back, towards 0.",
+  "hint": "Count the space from one flag to the other.",
+  "sol": "The flags are {d} apart.",
+  "solPos": "The blue flag goes at {n}."
 }

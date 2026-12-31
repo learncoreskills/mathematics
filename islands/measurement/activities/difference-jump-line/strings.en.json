@@ -1,3 +1,9 @@
 {
-  "label": "Difference Jump Line"
+  "label": "Gap Hopper",
+  "intro": "Hop the frog to the post and find the gap.",
+  "description": "Hop the frog to the post and find the gap.",
+  "goal": "Hop from {a} to {b}. How big is the gap?",
+  "hop": "Hop",
+  "hint": "Add up all your hops from the frog to the post.",
+  "sol": "The gap is {n}."
 }

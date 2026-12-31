@@ -1,3 +1,10 @@
 {
-  "label": "Mesurer le périmètre"
+  "label": "Juste les bonnes étiquettes",
+  "intro": "Garde seulement les étiquettes utiles pour trouver le tour.",
+  "goal": "Enlève les étiquettes inutiles (garde-en le moins possible), puis écris le périmètre.",
+  "spare": "Tu gardes encore une étiquette inutile.",
+  "lost": "Il manque maintenant une longueur utile.",
+  "add": "Les étiquettes sont bonnes. Additionne tous les côtés du tour.",
+  "sol": "Garde {a} et {b}. Le périmètre est {p}.",
+  "description": "Garde seulement les étiquettes utiles pour trouver le tour."
 }

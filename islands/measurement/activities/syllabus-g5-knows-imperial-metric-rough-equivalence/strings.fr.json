@@ -1,3 +1,18 @@
 {
-  "label": "Unités impériales et métriques"
+  "label": "Le cadran de la règle",
+  "intro": "Tourne le cadran pour aligner les anciennes unités et les unités métriques.",
+  "description": "Tourne le cadran pour aligner les anciennes unités et les unités métriques.",
+  "goal": "1 {u} vaut environ combien de {m} ? Tourne le cadran pour toutes les paires.",
+  "apply": "Règle le cadran sur les paires, puis trouve {a} en {m}.",
+  "dial": "fois environ",
+  "in": "pouce",
+  "ft": "pied",
+  "yd": "verge",
+  "mi": "mille",
+  "lb": "livre",
+  "oz": "once",
+  "pt": "chopine",
+  "num": "Le cadran est bon. Vérifie maintenant ton nombre.",
+  "hint": "La paire du bout ne s'aligne pas : {a} × {f} donne {b}.",
+  "sol": "1 {u} ≈ {f}."
 }

@@ -1,4 +1,12 @@
 {
-  "label": "Remplis le réservoir",
-  "description": "Trouve le volume d'un réservoir en cm³ et change-le en litres."
+  "label": "Remplis l'aquarium",
+  "intro": "Règle le robinet sur la bonne quantité pour l'aquarium de Mètro.",
+  "description": "Règle le robinet sur la bonne quantité pour l'aquarium de Mètro.",
+  "goal": "Combien de ml faut-il pour remplir l'aquarium ?",
+  "goalL": "Combien de litres faut-il pour remplir l'aquarium ?",
+  "goalPart": "Combien de ml faut-il pour remplir l'aquarium jusqu'à {h} ?",
+  "low": "Le niveau d'eau est trop bas.",
+  "over": "L'aquarium déborde !",
+  "rule": "1 cm³ contient 1 ml.",
+  "sol": "{a} × {b} × {c} = {v} cm³ = {m}."
 }

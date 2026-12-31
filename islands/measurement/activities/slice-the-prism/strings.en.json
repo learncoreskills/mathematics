@@ -1,4 +1,13 @@
 {
   "label": "Slice the Prism",
-  "description": "Slide a triangle along a prism: area of the triangle times the length gives the volume."
+  "intro": "Cut the box of cheese in half with Mètro's wire.",
+  "description": "Cut the box of cheese in half with Mètro's wire.",
+  "goalBox": "The box is {b} × {h} × {l}. Pick a diagonal cut, then type the volume of one half.",
+  "goalPrism": "This triangular prism has a base of {b}, a height of {h} and a length of {l}. What is its volume?",
+  "goalEdge": "Half the box has a volume of {v}. Two edges are {b} and {h}. How long is the third edge (cm)?",
+  "front": "Cut the front",
+  "top": "Cut the top",
+  "side": "Cut the side",
+  "hint": "Two halves stack back into the box: each is half of it.",
+  "sol": "{b} × {h} × {l} ÷ 2 = {v}."
 }

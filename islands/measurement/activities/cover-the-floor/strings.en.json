@@ -1,3 +1,9 @@
 {
-  "label": "Cover the Floor"
+  "label": "Cover the Mat",
+  "intro": "Lay square tiles on Mètro's mat and find its area.",
+  "goal": "Lay the tiles. What is the area of the mat?",
+  "goalHalf": "What is the area? Two half squares make one square.",
+  "hint": "Count row by row. Each tile is 1 {u}.",
+  "sol": "The area is {a}.",
+  "description": "Lay square tiles on Mètro's mat and find its area."
 }

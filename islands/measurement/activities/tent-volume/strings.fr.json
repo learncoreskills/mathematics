@@ -1,4 +1,12 @@
 {
   "label": "Le volume de la tente",
-  "description": "Trouve l'air contenu dans une tente à bout triangulaire, et la part de chaque campeur."
+  "intro": "Monte la tente avec Mètro et compte qui peut y dormir.",
+  "description": "Monte la tente avec Mètro et compte qui peut y dormir.",
+  "goalV": "L'avant de la tente est un triangle de {b} de large et {h} de haut. La tente mesure {l} de long. Combien d'air contient-elle (m³) ?",
+  "goalN": "Triangle avant : {b} de large, {h} de haut. Longueur {l}. Chaque campeur a besoin de {need}. Donne le volume d'air et le nombre de campeurs.",
+  "air": "Air (m³)",
+  "camp": "Campeurs",
+  "slope": "pente {x}",
+  "hint": "L'aire du triangle est la moitié de largeur × hauteur, puis × longueur. Seuls des campeurs entiers comptent.",
+  "sol": "{b} × {h} × {l} ÷ 2 = {v}."
 }

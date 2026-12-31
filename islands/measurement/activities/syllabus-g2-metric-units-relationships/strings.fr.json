@@ -1,3 +1,9 @@
 {
-  "label": "Unités métriques et leurs liens"
+  "label": "Répare les panneaux du marché",
+  "intro": "Certains panneaux sont faux. Repeins-les.",
+  "description": "Certains panneaux sont faux. Repeins-les.",
+  "goal": "Chaque panneau est-il juste ? Touche ✔, ou le bon nombre.",
+  "right": "Panneau juste",
+  "hint": "Rappel : 1 m = 100 cm, 1 cm = 10 mm, 1 kg = 1 000 g, 1 l = 1 000 ml, 1 km = 1 000 m.",
+  "sol": "Chaque grande unité contient 10, 100 ou 1 000 petites."
 }

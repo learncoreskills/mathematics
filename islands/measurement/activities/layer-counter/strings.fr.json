@@ -1,4 +1,11 @@
 {
-  "label": "Compte les couches",
-  "description": "Compte combien de couches font un volume total, puis vérifie en les empilant de nouveau."
+  "label": "Couche par couche",
+  "intro": "Monte les couches dans le phare et trouve le volume.",
+  "description": "Monte les couches dans le phare et trouve le volume.",
+  "goalV": "Chaque couche mesure {a} × {b} cm et 1 cm d'épaisseur. La colonne a {h} de haut. Quel volume la remplit ?",
+  "goalH": "Chaque couche mesure {a} × {b} cm et 1 cm d'épaisseur. Le volume est {v}. Quelle est la hauteur de la pile (cm) ?",
+  "add": "Ajouter une couche",
+  "remove": "En enlever une",
+  "hint": "Chaque couche contient {x}. Additionne les couches.",
+  "sol": "{x} × {h} = {v}."
 }

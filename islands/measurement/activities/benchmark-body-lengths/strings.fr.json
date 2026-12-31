@@ -1,3 +1,22 @@
 {
-  "label": "Longueurs de référence du corps"
+  "label": "Les règles du corps",
+  "intro": "Mesure avec ta main et tes pas.",
+  "description": "Mesure avec ta main et tes pas.",
+  "goal": "Une unité « {ruler} » mesure {n}. Reporte-la le long de l'objet ({thing}). Quelle longueur ?",
+  "goal3": "Choisis une bonne unité, reporte-la, puis dis la longueur ({thing}).",
+  "span": "empan",
+  "small": "petite main",
+  "big": "grande main",
+  "stride": "pas",
+  "thumb": "pouce",
+  "rope": "corde",
+  "plank": "planche",
+  "net": "filet",
+  "oar": "rame",
+  "mat": "tapis",
+  "pipe": "tuyau",
+  "stamp": "Reporter",
+  "erase": "Recommencer",
+  "hint": "Compte les marques, puis ajoute {n} à chaque fois.",
+  "sol": "La longueur est d'environ {n}."
 }

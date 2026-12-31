@@ -1,4 +1,11 @@
 {
   "label": "Half a Rectangle",
-  "description": "Copy a triangle to make a rectangle, then halve it to find the triangle's area."
+  "intro": "Frame the sail, cut it out, and find its area.",
+  "description": "Frame the sail, cut it out, and find its area.",
+  "goal": "Make the frame fit the sail, cut, then type the sail's area.",
+  "wide": "wide",
+  "high": "high",
+  "cut": "Cut",
+  "hint": "The frame must touch the sail: the sail is half of that rectangle.",
+  "sol": "Half of {w} × {h} is {a}."
 }

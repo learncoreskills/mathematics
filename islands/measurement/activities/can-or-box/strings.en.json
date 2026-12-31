@@ -1,4 +1,14 @@
 {
   "label": "Can or Box",
-  "description": "Work out the volume of a can and of a box and drag the sign to see which holds more."
+  "intro": "Pack the can in the box and measure the space left.",
+  "description": "Pack the can in the box and measure the space left.",
+  "goal1": "The box holds {box}. The can fits snugly: radius {r}, height {h}. Type the can's volume and the space in the corners (π = 3.14).",
+  "goal2": "A can (radius {r}, height {h}) fits snugly in a square box. Type box, can and corner space (π = 3.14).",
+  "goal3": "Box: square {s} by {s}, height {H}. Can: radius {r}, height {h}. Type box volume, can volume and the difference (π = 3.14).",
+  "box": "Box",
+  "can": "Can",
+  "gap": "Space",
+  "diff": "Difference",
+  "hint": "Box = side × side × height. Can = 3.14 × r × r × height.",
+  "sol": "Box {a}, can {b}, difference {c}."
 }

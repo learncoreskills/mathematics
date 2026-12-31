@@ -1,3 +1,14 @@
 {
-  "label": "Foot Mile Pint Guess"
+  "label": "Milestone Slide",
+  "intro": "Slide Mètro's marker to about the same size in metric units.",
+  "description": "Slide Mètro's marker to about the same size in metric units.",
+  "goal": "{a} is about how many {m}? Slide the marker.",
+  "ft": "feet",
+  "mi": "miles",
+  "pt": "pints",
+  "hint": "1 {u} is about {f}. Stack {n} of them.",
+  "oneft": "foot",
+  "onemi": "mile",
+  "onept": "pint",
+  "sol": "{a} ≈ {b}."
 }

@@ -1,4 +1,9 @@
 {
-  "label": "Quelle unité ?",
-  "description": "Trie des objets réels sous l'unité qui leur convient : mm, cm, m, km, g, kg ou tonnes."
+  "label": "L'unité de l'annonceur",
+  "intro": "Aide Mètro à annoncer chaque mesure avec l'unité la plus pratique.",
+  "description": "Aide Mètro à annoncer chaque mesure avec l'unité la plus pratique.",
+  "goal": "Annonce {a} avec l'unité la plus pratique : un nombre de 1 à moins de 1 000.",
+  "silly": "Cela fait {a}. Mètro est à bout de souffle !",
+  "num": "Bonne unité. Vérifie le nombre : chaque pas vaut 1 000.",
+  "sol": "{a} = {b}."
 }

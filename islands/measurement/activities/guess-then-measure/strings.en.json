@@ -1,3 +1,23 @@
 {
-  "label": "Guess the Length"
+  "label": "Guess by Neighbour",
+  "intro": "Use one length you know to guess another.",
+  "description": "Use one length you know to guess another.",
+  "goal": "The {a} is {n}. How long is the {b}? Make your guess.",
+  "pencil": "pencil",
+  "spoon": "spoon",
+  "key": "key",
+  "fish": "fish",
+  "carrot": "carrot",
+  "shoe": "shoe",
+  "car": "car",
+  "bench": "bench",
+  "boat": "boat",
+  "bus": "bus",
+  "cart": "cart",
+  "crate": "crate",
+  "less": "Shorter",
+  "longer": "Longer",
+  "guess": "My guess: {n}",
+  "hint": "How many of the first one would fit?",
+  "sol": "It is {n} long."
 }

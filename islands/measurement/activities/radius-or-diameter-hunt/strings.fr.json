@@ -1,4 +1,8 @@
 {
-  "label": "Chasse au rayon ou au diamètre",
-  "description": "Trie les calculs d'aire de disque d'élèves : juste, diamètre pris pour le rayon, ou doublé au lieu du carré."
+  "label": "Rayon ou diamètre ?",
+  "intro": "Tamponne chaque cercle de la carte du port avec son aire.",
+  "description": "Tamponne chaque cercle de la carte du port avec son aire.",
+  "goal": "Donne à chaque cercle le tampon de son aire (π = 3,14). Attention : r ou d !",
+  "hint": "L'aire utilise le rayon : il est maintenant tracé sur chaque cercle.",
+  "sol": "Aire = 3,14 × rayon × rayon."
 }

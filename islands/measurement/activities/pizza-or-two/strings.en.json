@@ -1,4 +1,13 @@
 {
   "label": "Pizza or Two",
-  "description": "Work out pizza areas and drag the sign to see who gets more."
+  "intro": "One big pizza or two small ones: which gives more?",
+  "description": "One big pizza or two small ones: which gives more?",
+  "goal1": "One pizza of {D} across, or two of {d} across: which side has more pizza?",
+  "goal2": "One pizza of {D} or two of {d} (diameters): which has more? Type both areas (π = 3.14).",
+  "one": "The big one",
+  "two": "The two small ones",
+  "a1": "Big",
+  "a2": "Both small",
+  "hint": "Area = 3.14 × radius × radius. Count both small pizzas.",
+  "sol": "Big: {a}. Two small: {b}."
 }

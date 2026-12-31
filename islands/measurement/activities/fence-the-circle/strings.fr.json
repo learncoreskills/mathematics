@@ -1,4 +1,14 @@
 {
-  "label": "Clôture le rond",
-  "description": "Calcule la bordure d'un bassin rond avec 3,14, puis son coût."
+  "label": "La clôture de l'étang",
+  "intro": "Clôture l'étang rond pour protéger les canards.",
+  "description": "Clôture l'étang rond pour protéger les canards.",
+  "goalR": "Rayon de l'étang : {x}. Un panneau mesure {p}. Combien de panneaux pour fermer la clôture ? (π = 3,14)",
+  "goalD": "Diamètre de l'étang : {x}. Un panneau mesure {p}. Combien de panneaux pour fermer la clôture ? (π = 3,14)",
+  "goalC": "Rayon {x}, panneaux de {p} à {m} chacun. Combien de panneaux, et quel prix ? (π = 3,14)",
+  "panels": "Panneaux",
+  "cost": "Prix",
+  "gap": "Pas assez : il reste un passage pour les canards.",
+  "spare": "Trop : des panneaux restent en tas.",
+  "hint": "Calcule le tour, divise par un panneau, arrondis au-dessus.",
+  "sol": "3,14 × {d} ÷ {p} arrondi au-dessus donne {n} panneaux."
 }

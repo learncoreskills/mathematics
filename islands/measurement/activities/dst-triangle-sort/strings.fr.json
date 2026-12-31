@@ -1,4 +1,20 @@
 {
-  "label": "Le triangle d, v, t",
-  "description": "Trie chaque histoire sous la formule qui trouve son inconnue : vitesse, distance ou durée."
+  "label": "Le triangle des vitesses",
+  "intro": "Aide le chef du port à ranger chaque traversée.",
+  "description": "Aide le chef du port à ranger chaque traversée.",
+  "goal": "Place chaque nombre dans son coin, ? sur ce qu'on cherche, puis choisis × ou ÷.",
+  "gd1": "Un bac avance à {s} pendant {t}. Quelle distance parcourt-il ?",
+  "gs1": "Un bac parcourt {d} en {t}. Quelle est sa vitesse ?",
+  "gt1": "Un bac parcourt {d} à {s}. Combien de temps met-il ?",
+  "gd2": "Pendant {t}, le capitaine garde {s}. Quelle est la longueur de la traversée ?",
+  "gs2": "Après {t} sur l'eau, le bateau a parcouru {d}. À quelle vitesse allait-il ?",
+  "gt2": "À {s} constants, un bateau doit parcourir {d}. Combien de temps lui faut-il ?",
+  "gate": "Départ à la porte {g}. ",
+  "dist": "Distance",
+  "speed": "Vitesse",
+  "time": "Temps",
+  "none": "Inutile",
+  "gateCard": "porte {g}",
+  "hint": "La distance est en haut : × donne la distance, ÷ donne la vitesse ou le temps.",
+  "sol": "Distance = vitesse × temps."
 }

@@ -1,3 +1,8 @@
 {
-  "label": "Pour to the Mark"
+  "label": "Nearest Mark",
+  "intro": "Find the mark closest to the juice.",
+  "description": "Find the mark closest to the juice.",
+  "goal": "Move the arrow to the mark nearest the juice.",
+  "hint": "Look at the space above and below the juice. Which is smaller?",
+  "sol": "The nearest mark is {n}."
 }

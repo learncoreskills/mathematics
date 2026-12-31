@@ -1,3 +1,10 @@
 {
-  "label": "Volume d'un pavé droit"
+  "label": "La caisse au côté manquant",
+  "intro": "On connaît le volume de la caisse. Étire le côté manquant.",
+  "description": "On connaît le volume de la caisse. Étire le côté manquant.",
+  "goal": "La caisse contient {v}. Quelle est la longueur du côté manquant ?",
+  "base": "base {b}",
+  "less": "Il reste du vide : {a}, c'est moins que {v}.",
+  "more": "La caisse déborde : {a}, c'est plus que {v}.",
+  "sol": "Le côté mesure {e} : {a} × {e} = {v}."
 }

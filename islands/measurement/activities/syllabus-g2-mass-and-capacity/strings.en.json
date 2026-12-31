@@ -1,3 +1,10 @@
 {
-  "label": "Measuring Mass & Capacity"
+  "label": "Fill the Jug",
+  "intro": "Follow Mètro's recipe: pour just the right amount.",
+  "description": "Follow Mètro's recipe: pour just the right amount.",
+  "goal": "The recipe needs {n} of water. Fill the jug.",
+  "goalFlour": "The recipe needs {n} of flour. Fill the scale.",
+  "drain": "Empty it",
+  "hint": "Read the numbers on the lines, then count the small lines.",
+  "sol": "Stop at {n}."
 }

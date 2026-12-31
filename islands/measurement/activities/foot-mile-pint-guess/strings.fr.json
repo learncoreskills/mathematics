@@ -1,3 +1,14 @@
 {
-  "label": "Devine : pied, mille, pinte"
+  "label": "La borne qui glisse",
+  "intro": "Glisse le repère de Mètro vers la même grandeur, à peu près, en unités métriques.",
+  "description": "Glisse le repère de Mètro vers la même grandeur, à peu près, en unités métriques.",
+  "goal": "{a}, c'est environ combien de {m} ? Glisse le repère.",
+  "ft": "pieds",
+  "mi": "milles",
+  "pt": "chopines",
+  "hint": "1 {u} vaut environ {f}. Empiles-en {n}.",
+  "oneft": "pied",
+  "onemi": "mille",
+  "onept": "chopine",
+  "sol": "{a} ≈ {b}."
 }

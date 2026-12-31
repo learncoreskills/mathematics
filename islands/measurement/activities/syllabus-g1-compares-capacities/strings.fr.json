@@ -1,3 +1,21 @@
 {
-  "label": "Plein, à moitié plein, vide"
+  "label": "Haut ou large ?",
+  "intro": "Regarde l'eau changer de récipient et dis s'il y en a plus, moins ou autant.",
+  "goal": "Regarde Mètro verser. Dans le dernier récipient, y a-t-il plus, moins ou autant d'eau qu'au début ?",
+  "more": "plus",
+  "less": "moins",
+  "same": "autant",
+  "glass": "grand verre",
+  "dish": "plat large",
+  "jug": "cruche",
+  "bowl": "bol",
+  "vase": "vase",
+  "tray": "plateau",
+  "again": "regarder encore",
+  "hintSame": "Rien n'a été renversé ni ajouté : changer de forme ne change pas la quantité.",
+  "hintLess": "De l'eau a été renversée : il y en a moins.",
+  "hintMore": "Une tasse d'eau a été ajoutée : il y en a plus.",
+  "hintNet": "Regarde chaque versement : ce qui est renversé et ce qui est ajouté.",
+  "sol": "Seuls renverser ou ajouter changent la quantité.",
+  "description": "Regarde l'eau changer de récipient et dis s'il y en a plus, moins ou autant."
 }

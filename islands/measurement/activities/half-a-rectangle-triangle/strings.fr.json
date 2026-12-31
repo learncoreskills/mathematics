@@ -1,4 +1,11 @@
 {
   "label": "La moitié d'un rectangle",
-  "description": "Copie un triangle pour faire un rectangle, puis prends la moitié pour trouver l'aire du triangle."
+  "intro": "Encadre la voile, découpe-la et trouve son aire.",
+  "description": "Encadre la voile, découpe-la et trouve son aire.",
+  "goal": "Ajuste le cadre à la voile, découpe, puis tape l'aire de la voile.",
+  "wide": "largeur",
+  "high": "hauteur",
+  "cut": "Découper",
+  "hint": "Le cadre doit toucher la voile : la voile est la moitié de ce rectangle.",
+  "sol": "La moitié de {w} × {h}, c'est {a}."
 }

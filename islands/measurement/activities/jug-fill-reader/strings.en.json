@@ -1,3 +1,9 @@
 {
-  "label": "Jug Reader"
+  "label": "Potion Orders",
+  "intro": "Serve the jug with the right amount of potion.",
+  "description": "Serve the jug with the right amount of potion.",
+  "goal": "Order: {n}. Which jug has it?",
+  "jug": "Jug {n}",
+  "hint": "Each jug has its own numbers. Read its lines.",
+  "sol": "It is jug {n}."
 }

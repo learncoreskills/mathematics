@@ -1,3 +1,11 @@
 {
-  "label": "La règle comme droite numérique"
+  "label": "Les drapeaux de la règle",
+  "intro": "Plante des drapeaux sur la grande règle et trouve l'espace entre eux.",
+  "description": "Plante des drapeaux sur la grande règle et trouve l'espace entre eux.",
+  "goal": "Mets un drapeau à {a} et un à {b}. Quelle distance les sépare ?",
+  "goalOn": "Le drapeau rouge est à {a}. Mets le bleu {d} plus loin.",
+  "goalBack": "Le drapeau rouge est à {a}. Mets le bleu {d} en arrière, vers 0.",
+  "hint": "Compte l'espace d'un drapeau à l'autre.",
+  "sol": "Les drapeaux sont séparés de {d}.",
+  "solPos": "Le drapeau bleu va à {n}."
 }

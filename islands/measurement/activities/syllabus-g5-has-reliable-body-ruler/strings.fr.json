@@ -1,3 +1,16 @@
 {
-  "label": "Estimer avec son corps comme règle"
+  "label": "Des pas réguliers",
+  "intro": "Quelle mesure du corps donne toujours le même compte ? Sers-t'en pour mesurer.",
+  "description": "Quelle mesure du corps donne toujours le même compte ? Sers-t'en pour mesurer.",
+  "goal": "Choisis la mesure la plus régulière. Puis, quelle est la longueur ({thing}), en mètres ?",
+  "door": "portail",
+  "hall": "couloir",
+  "boat": "bateau",
+  "span": "empans",
+  "stride": "grands pas",
+  "hop": "sauts",
+  "trial": "essai",
+  "hint": "Les {r} changent tout le temps : {p}. Lesquels restent pareils ?",
+  "num": "Bonne mesure. Maintenant : compte × taille.",
+  "sol": "{c} {r} de {s} font {a}."
 }

@@ -1,3 +1,10 @@
 {
-  "label": "Lire une échelle non graduée"
+  "label": "L'étiquette de travers",
+  "intro": "Une étiquette de la balance est fausse. Corrige-la.",
+  "description": "Une étiquette de la balance est fausse. Corrige-la.",
+  "goal": "Touche l'étiquette fausse, puis écris le bon nombre.",
+  "right": "Bon nombre",
+  "label2": "étiquette {q}",
+  "hint": "Les bonnes étiquettes montent par bonds égaux. Trouve le bond différent.",
+  "sol": "L'étiquette fausse devrait indiquer {q}."
 }

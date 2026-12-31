@@ -1,4 +1,14 @@
 {
-  "label": "Which Circle Bigger",
-  "description": "Scale a circle's radius and predict how many times bigger or smaller its area gets."
+  "label": "Grow the Rug",
+  "intro": "Pull the fringe until the rug covers the floor Mètro asks for.",
+  "description": "Pull the fringe until the rug covers the floor Mètro asks for.",
+  "goal": "The rug's radius is {r}. Make a rug that covers {k} the area. What radius?",
+  "k4": "4 times",
+  "k9": "9 times",
+  "k16": "16 times",
+  "kq": "a quarter of",
+  "goalT": "The rug's radius is {r}. Which rug covers about twice the area?",
+  "radius": "Radius (cm)",
+  "hint": "Area grows with radius × radius. Count the copies of the old rug.",
+  "sol": "The radius is {x}."
 }

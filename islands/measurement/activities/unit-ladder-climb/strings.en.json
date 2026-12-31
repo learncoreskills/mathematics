@@ -1,4 +1,11 @@
 {
-  "label": "Unit Ladder",
-  "description": "Climb the ladder of metric units, filling the factor of every rung."
+  "label": "Two Rung Hop",
+  "intro": "Climb the warehouse ladder: choose × or ÷ at each rung.",
+  "description": "Climb the warehouse ladder: choose × or ÷ at each rung.",
+  "goal": "Take {a} up the ladder to {u}.",
+  "times": "× or ÷",
+  "rung": "{a} → {b}",
+  "hint": "Your rungs give {x}. Smaller units need a bigger number.",
+  "num": "Now type the result.",
+  "sol": "{a} = {b}."
 }

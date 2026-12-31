@@ -1,3 +1,9 @@
 {
-  "label": "Convertir des unités de mesure en deux étapes"
+  "label": "Le convertisseur à l'envers",
+  "intro": "Le convertisseur de Mètro montre seulement ce qui sort. Trouve ce qui est entré !",
+  "description": "Le convertisseur de Mètro montre seulement ce qui sort. Trouve ce qui est entré !",
+  "goal": "Il est sorti {out}. Combien de {u} sont entrés ?",
+  "went": "Entrée : ? {u}",
+  "hint": "Fais-le à l'endroit : {a} donne {r}, pas {out}.",
+  "sol": "Il est entré {a}."
 }

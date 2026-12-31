@@ -1,3 +1,9 @@
 {
-  "label": "Associer les unités"
+  "label": "Les familles de quantités",
+  "intro": "Empile les caisses qui contiennent la même quantité.",
+  "description": "Empile les caisses qui contiennent la même quantité.",
+  "goal": "Range chaque carte dans la pile qui a la même quantité.",
+  "like": "Comme {q}",
+  "hint": "1 kg = 1 000 g et 1 l = 1 000 ml. Change chaque carte en {u}.",
+  "sol": "Chaque pile contient une seule quantité."
 }

@@ -1,3 +1,9 @@
 {
-  "label": "Which Holds More?"
+  "label": "Jug Showdown",
+  "intro": "Which jug holds more? Feed Mètro's crocodile.",
+  "goal": "Put <, > or = between each pair of jugs.",
+  "pair": "pair",
+  "hint": "1 l is 1,000 ml. Compare in millilitres.",
+  "sol": "The signs are {s}.",
+  "description": "Which jug holds more? Feed Mètro's crocodile."
 }

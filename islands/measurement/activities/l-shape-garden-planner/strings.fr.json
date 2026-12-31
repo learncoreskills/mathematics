@@ -1,4 +1,13 @@
 {
-  "label": "Jardin en L",
-  "description": "Planifie un jardin en L : trouve son aire, la longueur de sa clôture et le coût."
+  "label": "La liste du jardin",
+  "intro": "Prépare le jardin en L de Mètro : une clôture autour, du gazon dessus.",
+  "description": "Prépare le jardin en L de Mètro : une clôture autour, du gazon dessus.",
+  "goal": "Trouve les deux côtés manquants, les mètres de clôture et les m² de gazon.",
+  "goalGate": "Le portail de {g} n'a pas de clôture. Trouve les côtés manquants, la clôture et le gazon.",
+  "fence": "clôture",
+  "turf": "gazon",
+  "sides": "Un côté manquant = le grand côté moins l'autre petit côté.",
+  "short": "La clôture fait tout le tour (moins le portail).",
+  "mud": "Le gazon couvre l'intérieur : découpe le L en deux rectangles.",
+  "sol": "Côtés {a} et {b}, clôture {f}, gazon {t}."
 }

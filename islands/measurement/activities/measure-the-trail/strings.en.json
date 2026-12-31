@@ -1,3 +1,12 @@
 {
-  "label": "Measure the Trail"
+  "label": "Tape Pull",
+  "intro": "Pull Mètro's tape to the wall and find the length.",
+  "description": "Pull Mètro's tape to the wall and find the length.",
+  "goal": "Pull the tape to the wall. How long is the room?",
+  "goal2": "Two walls in a row. How long are they together?",
+  "goal3": "The tape does not start at 0. How long is the room?",
+  "wall": "wall",
+  "hook": "hook",
+  "hint": "Count the metres from the hook's start to the wall.",
+  "sol": "It is {n} long."
 }

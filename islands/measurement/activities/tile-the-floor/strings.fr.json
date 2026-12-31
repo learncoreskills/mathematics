@@ -1,3 +1,16 @@
 {
-  "label": "Carreler le sol"
+  "label": "Le puzzle de tapis",
+  "intro": "Couvre la pièce de Mètro avec des tapis, puis trouve son aire.",
+  "goal": "Couvre exactement le sol avec les tapis (déplace-les et tourne-les). Puis écris l'aire du sol.",
+  "rug": "tapis",
+  "turn": "Tourner",
+  "off": "Retirer",
+  "left": "Gauche",
+  "right": "Droite",
+  "up": "Haut",
+  "down": "Bas",
+  "gap": "Il reste un trou, ou un tapis en chevauche un autre ou dépasse.",
+  "count": "Le sol est couvert. Additionne encore les aires des tapis.",
+  "sol": "L'aire du sol est de {a}.",
+  "description": "Couvre la pièce de Mètro avec des tapis, puis trouve son aire."
 }

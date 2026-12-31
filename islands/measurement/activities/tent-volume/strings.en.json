@@ -1,4 +1,12 @@
 {
   "label": "Tent Volume",
-  "description": "Find the air inside a tent whose end is a triangle, and each camper's share."
+  "intro": "Pitch the tent with Mètro and count who can sleep inside.",
+  "description": "Pitch the tent with Mètro and count who can sleep inside.",
+  "goalV": "The tent front is a triangle {b} wide and {h} high. The tent is {l} long. How much air is inside (m³)?",
+  "goalN": "Front triangle: {b} wide, {h} high. Length {l}. Each camper needs {need}. Give the air volume and how many can sleep.",
+  "air": "Air (m³)",
+  "camp": "Campers",
+  "slope": "slope {x}",
+  "hint": "Triangle area is half of width × height, then × length. Only whole campers fit.",
+  "sol": "{b} × {h} × {l} ÷ 2 = {v}."
 }

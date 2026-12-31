@@ -1,3 +1,10 @@
 {
-  "label": "Metric Conversions"
+  "label": "Link Builder",
+  "intro": "Cut Mètro's stick into smaller units.",
+  "description": "Cut Mètro's stick into smaller units.",
+  "goal": "Fill the box: {s}",
+  "goal2": "Fill both boxes: {s}",
+  "hint": "Remember: 1 {a} = {f} {b}.",
+  "sol": "The link is {s}.",
+  "tiles": "Box {n}"
 }

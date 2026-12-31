@@ -1,4 +1,13 @@
 {
-  "label": "Pile de pièces",
-  "description": "Empile des disques pour construire un cylindre : l'aire de la base fois le nombre de pièces donne le volume."
+  "label": "La tube à jetons",
+  "intro": "Empile les jetons dans le tube avec Mètro jusqu'à le remplir.",
+  "description": "Empile les jetons dans le tube avec Mètro jusqu'à le remplir.",
+  "goal1": "Un jeton a un rayon de {r} et {t} d'épaisseur. Quel est son volume (π = 3,14) ?",
+  "goal2": "Un jeton : rayon {r}, épaisseur {t}. Le tube contient {v}. Tape le volume d'un jeton et combien il en faut (π = 3,14).",
+  "goal3": "Un jeton : rayon {r}, épaisseur {t}. Le tube contient {v}. Tape le volume d'un jeton et la hauteur de la pile en cm (π = 3,14).",
+  "one": "Un jeton",
+  "n": "Jetons",
+  "h": "Hauteur",
+  "hint": "Jeton = 3,14 × r × r × épaisseur. Puis partage le tube par un jeton.",
+  "sol": "Jeton {a}. {n} jetons remplissent le tube, sur {h}."
 }

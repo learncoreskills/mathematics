@@ -1,3 +1,11 @@
 {
-  "label": "Lengths on a Number Line"
+  "label": "Bridge Not at Zero",
+  "intro": "Read lengths on a line that does not start at 0.",
+  "description": "Read lengths on a line that does not start at 0.",
+  "goal": "How long is the bridge?",
+  "goalSum": "How long are the two bridges together?",
+  "goalDiff": "How much longer is one bridge than the other?",
+  "arch": "Count one step",
+  "hint": "Count the steps from the start to the end of the bridge, not from 0.",
+  "sol": "The answer is {n}."
 }

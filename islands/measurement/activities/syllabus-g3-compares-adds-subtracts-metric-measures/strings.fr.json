@@ -1,3 +1,12 @@
 {
-  "label": "Ajouter et comparer des mesures"
+  "label": "La charge du monte-charge",
+  "intro": "Charge le monte-charge de Mètro sans dépasser la limite.",
+  "goalOne": "Touche la caisse la plus lourde qui peut encore monter.",
+  "goalTwo": "Touche les deux caisses qui font la charge la plus lourde sans dépasser.",
+  "limit": "Limite : {w}",
+  "load": "Déjà dedans : {w}",
+  "hint": "Ajoute la caisse à la charge, puis compare avec la limite. 1 kg, c'est 1 000 g.",
+  "total": "Cela fait {w}.",
+  "sol": "Le meilleur choix est {w}.",
+  "description": "Charge le monte-charge de Mètro sans dépasser la limite."
 }

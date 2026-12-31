@@ -1,3 +1,14 @@
 {
-  "label": "Bulletin météo"
+  "label": "La météo de la semaine",
+  "intro": "Classe les jours avec les thermomètres de Mètro.",
+  "description": "Classe les jours avec les thermomètres de Mètro.",
+  "goal": "Place les jours du plus froid au plus chaud.",
+  "goalHot": "Place les jours du plus chaud au plus froid.",
+  "mon": "Lun",
+  "tue": "Mar",
+  "wed": "Mer",
+  "thu": "Jeu",
+  "fri": "Ven",
+  "hint": "Compare la hauteur du rouge : {a} et {b}.",
+  "sol": "L'ordre est {n}."
 }

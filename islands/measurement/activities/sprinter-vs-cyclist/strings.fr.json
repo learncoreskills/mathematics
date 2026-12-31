@@ -1,4 +1,11 @@
 {
-  "label": "Sprinter contre cycliste",
-  "description": "Calcule la vitesse de chaque coureur dans la même unité et glisse le signe pour nommer le gagnant."
+  "label": "Coureur ou cycliste",
+  "intro": "Chronomètre la course du quai et donne la médaille au plus rapide.",
+  "description": "Chronomètre la course du quai et donne la médaille au plus rapide.",
+  "goal": "Le coureur fait {a} en {t1}. Le cycliste fait {b} en {t2}. Tape les deux vitesses en m/s, puis choisis le gagnant.",
+  "sp": "Coureur",
+  "cy": "Cycliste",
+  "tie": "Égalité",
+  "hint": "Vitesse = distance ÷ temps : quelle distance en 1 seconde ?",
+  "sol": "Coureur {a}, cycliste {b}."
 }

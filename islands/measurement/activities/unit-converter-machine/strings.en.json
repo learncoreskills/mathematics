@@ -1,3 +1,10 @@
 {
-  "label": "Unit Converter Machine"
+  "label": "Convert-o-Matic",
+  "intro": "Set the lever on Mètro's converting machine.",
+  "goalLever": "Set the lever so the machine turns {w} into {to}.",
+  "goalBoth": "Turn {w} into {to}: set the lever, then type what comes out.",
+  "hintDown": "Small units are more of them: multiply. 1 {big} is {f} {small}.",
+  "hintUp": "Big units are fewer of them: divide. 1 {big} is {f} {small}.",
+  "sol": "The lever is {l} and {o} comes out.",
+  "description": "Set the lever on Mètro's converting machine."
 }

@@ -1,3 +1,10 @@
 {
-  "label": "Thousand Link Match"
+  "label": "Catch the Crate",
+  "intro": "Find the bag with the same amount as the crate.",
+  "description": "Find the bag with the same amount as the crate.",
+  "goal": "Tap the bag with the same amount.",
+  "goal2": "Two crates. Find the matching bag for each.",
+  "crate": "Crate {n}",
+  "hint": "1 kg = 1000 g, 1 l = 1000 ml, 1 m = 100 cm.",
+  "sol": "The match is {n}."
 }

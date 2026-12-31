@@ -1,3 +1,9 @@
 {
-  "label": "Tracer le périmètre"
+  "label": "La randonnée des côtés cachés",
+  "intro": "Mètro fait le tour du parc.",
+  "description": "Mètro fait le tour du parc.",
+  "goal": "Trouve les côtés A et B (en mètres), puis tout le tour.",
+  "walk": "Tour",
+  "hint": "Les côtés dans le même sens s'additionnent pour égaler le côté opposé. Puis ajoute chaque côté une fois.",
+  "sol": "A = {a}, B = {b}, tour = {p}."
 }

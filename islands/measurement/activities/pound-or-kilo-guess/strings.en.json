@@ -1,4 +1,11 @@
 {
-  "label": "Pound or Kilo?",
-  "description": "Guess which is bigger, using rough equivalents like 1 lb ≈ 450 g and 1 mile ≈ 1.6 km."
+  "label": "Heavier Parcel",
+  "intro": "Pounds and kilograms share Mètro's cart. Which is bigger?",
+  "description": "Pounds and kilograms share Mètro's cart. Which is bigger?",
+  "goal": "In each pair, tap the heavier, longer or bigger one.",
+  "lb": "lb",
+  "mi": "mi",
+  "pt": "pt",
+  "hint": "Think: 1 lb ≈ half a kilo, 1 mile ≈ 1.6 km, 1 pint ≈ half a litre.",
+  "sol": "{a}"
 }

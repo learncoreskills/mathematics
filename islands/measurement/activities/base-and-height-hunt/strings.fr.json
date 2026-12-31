@@ -1,4 +1,8 @@
 {
-  "label": "Base et hauteur",
-  "description": "Trie les côtés de parallélogrammes en base, hauteur et côté penché."
+  "label": "La chasse à la base et à la hauteur",
+  "intro": "Trouve les deux longueurs qui donnent l'aire d'un terrain penché.",
+  "description": "Trouve les deux longueurs qui donnent l'aire d'un terrain penché.",
+  "goal": "Touche la base et sa hauteur, puis tape l'aire.",
+  "hint": "La hauteur est en pointillé : elle touche sa base à angle droit. Un côté penché n'est pas une hauteur.",
+  "sol": "{b} × {h} = {a}."
 }

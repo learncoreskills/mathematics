@@ -1,3 +1,11 @@
 {
-  "label": "Ribbon Cut Puzzle"
+  "label": "Ribbon Cut",
+  "intro": "Cut the ribbon into two pieces for Mètro's friends.",
+  "description": "Cut the ribbon into two pieces for Mètro's friends.",
+  "goal": "The ribbon is {l}. Cut it so one piece is {d} longer than the other.",
+  "goal3": "The ribbon is {l}. Cut it so the short piece is {d} shorter than the long one.",
+  "left": "Move the scissors left",
+  "right": "Move the scissors right",
+  "hint": "Take the difference away, share the rest in two, then give the difference back to one piece.",
+  "sol": "The pieces are {a} and {b}."
 }

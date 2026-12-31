@@ -1,3 +1,9 @@
 {
-  "label": "Area by Counting Squares"
+  "label": "Which Covers More?",
+  "intro": "Count the squares to see which shape is bigger. Long can fool you!",
+  "goal": "Which shape covers more squares? Tap squares to keep count.",
+  "same": "Same",
+  "hint": "Count the squares of each shape, not how long it is.",
+  "sol": "● has {a} squares, ■ has {b}.",
+  "description": "Count the squares to see which shape is bigger. Long can fool you!"
 }

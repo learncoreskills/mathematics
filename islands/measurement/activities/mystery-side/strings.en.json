@@ -1,3 +1,11 @@
 {
-  "label": "Mystery Side"
+  "label": "Rope Rectangle",
+  "intro": "Stretch Mètro's rope to find the missing side.",
+  "goal": "The rope is {p} long and one side is {a}. How long is the other side?",
+  "goalSquare": "The rope is {p} long and makes a square. How long is one side?",
+  "longer": "Stretch",
+  "shorter": "Shrink",
+  "hint": "With a side of {s}, the rope round would be {t}. You have {p}.",
+  "sol": "The side is {s}.",
+  "description": "Stretch Mètro's rope to find the missing side."
 }

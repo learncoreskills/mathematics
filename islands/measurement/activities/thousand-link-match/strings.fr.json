@@ -1,3 +1,10 @@
 {
-  "label": "Associer les mille"
+  "label": "Attrape la caisse",
+  "intro": "Trouve le sac qui a la même quantité que la caisse.",
+  "description": "Trouve le sac qui a la même quantité que la caisse.",
+  "goal": "Touche le sac qui contient la même quantité.",
+  "goal2": "Deux caisses. Trouve le bon sac pour chacune.",
+  "crate": "Caisse {n}",
+  "hint": "1 kg = 1 000 g, 1 l = 1 000 ml, 1 m = 100 cm.",
+  "sol": "La bonne réponse est {n}."
 }

@@ -1,3 +1,20 @@
 {
-  "label": "Estimer une longueur"
+  "label": "Qui est le plus proche ?",
+  "intro": "Trois matelots devinent une longueur. Qui est le plus proche ?",
+  "description": "Trois matelots devinent une longueur. Qui est le plus proche ?",
+  "goal": "Regarde bien ({thing}). Quelle estimation est la plus proche ?",
+  "pencil": "crayon",
+  "spoon": "cuillère",
+  "fish": "poisson",
+  "shoe": "chaussure",
+  "carrot": "carotte",
+  "book": "livre",
+  "door": "porte",
+  "car": "auto",
+  "boat": "bateau",
+  "bus": "autobus",
+  "table": "table",
+  "whale": "baleine",
+  "hint": "Compte combien de fois la petite marque entre dedans.",
+  "sol": "La longueur est de {n} : {who} était le plus proche."
 }

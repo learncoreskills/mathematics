@@ -1,3 +1,14 @@
 {
-  "label": "Hot or Cold Sort"
+  "label": "Hot and Cold Baskets",
+  "intro": "Sort the thermometers into the two baskets.",
+  "description": "Sort the thermometers into the two baskets.",
+  "goal": "Read each thermometer. Cold or hot?",
+  "goalLine": "Read each one. Colder than {n}, or {n} and warmer?",
+  "cold": "❄️ cold",
+  "hot": "☀️ hot",
+  "under": "❄️ colder than {n}",
+  "over": "☀️ {n} or warmer",
+  "thermo": "thermometer {n}",
+  "hint": "Read this one again: it shows {n}.",
+  "sol": "Read each number, then compare."
 }

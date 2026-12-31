@@ -1,4 +1,13 @@
 {
-  "label": "L-Shaped Garden",
-  "description": "Plan an L-shaped garden: find its area, its fence length and the cost."
+  "label": "Garden Shopping List",
+  "intro": "Plan Mètro's L-shaped garden: fence around it, turf on it.",
+  "description": "Plan Mètro's L-shaped garden: fence around it, turf on it.",
+  "goal": "Find the two missing sides, the metres of fence and the m² of turf.",
+  "goalGate": "A {g} gate needs no fence. Find the missing sides, fence and turf.",
+  "fence": "fence",
+  "turf": "turf",
+  "sides": "A missing side = the long side minus the other small side.",
+  "short": "Fence goes all the way round (minus any gate).",
+  "mud": "Turf covers the inside: cut the L into two rectangles.",
+  "sol": "Sides {a} and {b}, fence {f}, turf {t}."
 }

@@ -1,3 +1,9 @@
 {
-  "label": "Aire en comptant les carreaux"
+  "label": "Lequel couvre le plus ?",
+  "intro": "Compte les carrés pour voir quelle forme est la plus grande. Attention aux formes longues !",
+  "goal": "Quelle forme couvre le plus de carrés ? Touche les carrés pour compter.",
+  "same": "Pareil",
+  "hint": "Compte les carrés de chaque forme, pas sa longueur.",
+  "sol": "● a {a} carrés, ■ en a {b}.",
+  "description": "Compte les carrés pour voir quelle forme est la plus grande. Attention aux formes longues !"
 }

@@ -1,3 +1,10 @@
 {
-  "label": "Mesurer masse et capacité"
+  "label": "Remplis le pichet",
+  "intro": "Suis la recette de Mètro : verse juste la bonne quantité.",
+  "description": "Suis la recette de Mètro : verse juste la bonne quantité.",
+  "goal": "La recette demande {n} d'eau. Remplis le pichet.",
+  "goalFlour": "La recette demande {n} de farine. Remplis la balance.",
+  "drain": "Vider",
+  "hint": "Lis les nombres sur les traits, puis compte les petits traits.",
+  "sol": "Arrête-toi à {n}."
 }

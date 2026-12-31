@@ -1,4 +1,8 @@
 {
-  "label": "Convertisseur d'unités",
-  "description": "Convertis des longueurs, des masses et des volumes décimaux en déplaçant la virgule."
+  "label": "Le compteur décimal",
+  "intro": "Tourne les roues de Mètro pour écrire la distance avec un seul nombre décimal.",
+  "description": "Tourne les roues de Mètro pour écrire la distance avec un seul nombre décimal.",
+  "goal": "Le panneau indique {a}. Règle les roues en {u}.",
+  "hint": "{v} {u}, c'est {a}. Le panneau indique {b}.",
+  "sol": "{a} = {v}."
 }

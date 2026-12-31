@@ -1,4 +1,13 @@
 {
-  "label": "Stack of Coins",
-  "description": "Stack circles to build a cylinder: base area times the number of coins is the volume."
+  "label": "Fill the Coin Tube",
+  "intro": "Drop tokens in the tube with Mètro until it is full.",
+  "description": "Drop tokens in the tube with Mètro until it is full.",
+  "goal1": "A token has radius {r} and is {t} thick. What is its volume (π = 3.14)?",
+  "goal2": "A token: radius {r}, thickness {t}. The tube holds {v}. Type one token's volume and how many fit (π = 3.14).",
+  "goal3": "A token: radius {r}, thickness {t}. The tube holds {v}. Type one token's volume and the stack's height in cm (π = 3.14).",
+  "one": "One token",
+  "n": "Tokens",
+  "h": "Height",
+  "hint": "Token = 3.14 × r × r × thickness. Then share the tube by one token.",
+  "sol": "Token {a}. {n} tokens fill the tube, {h} high."
 }

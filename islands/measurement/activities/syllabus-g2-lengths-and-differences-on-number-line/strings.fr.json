@@ -1,3 +1,11 @@
 {
-  "label": "Longueurs sur une droite numérique"
+  "label": "Le pont qui ne part pas de zéro",
+  "intro": "Lis des longueurs sur une droite qui ne part pas de 0.",
+  "description": "Lis des longueurs sur une droite qui ne part pas de 0.",
+  "goal": "Quelle est la longueur du pont ?",
+  "goalSum": "Quelle longueur font les deux ponts ensemble ?",
+  "goalDiff": "De combien un pont est-il plus long que l'autre ?",
+  "arch": "Compter un pas",
+  "hint": "Compte les pas du début à la fin du pont, pas à partir de 0.",
+  "sol": "La réponse est {n}."
 }

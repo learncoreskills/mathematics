@@ -1,3 +1,17 @@
 {
-  "label": "Perimeter and Missing Sides"
+  "label": "Method Cards",
+  "intro": "Put the steps in order to find the missing side.",
+  "description": "Put the steps in order to find the missing side.",
+  "goal": "The way round is {p}. One side is {w}. Peg the steps in order and find the other side.",
+  "goalA": "Way round {p}, one side {w}. Peg the steps, find the other side, then the area in m².",
+  "halve": "halve the way round or what is left",
+  "sub": "take away the side you know (or its double)",
+  "double": "double the side you know",
+  "add": "add the side you know",
+  "line": "Your steps:",
+  "none": "tap cards in order",
+  "side": "Side",
+  "area": "Area",
+  "hint": "Two sides are the known one and two are the missing one. Do your steps and see if they give the side.",
+  "sol": "The other side is {s}."
 }

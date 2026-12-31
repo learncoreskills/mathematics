@@ -1,3 +1,11 @@
 {
-  "label": "Ribbon Cut Lengths"
+  "label": "Join the Ribbons",
+  "intro": "Join or cut Mètro's ribbons and say the new length.",
+  "goalAdd": "Join the two ribbons. How long is the streamer?",
+  "goalSub": "Cut {b} off the {a} ribbon. How long is left?",
+  "join": "Slide them together",
+  "hintAdd": "Add the centimetres first. 100 cm makes 1 m.",
+  "hintSub": "Take away in centimetres. 1 m is 100 cm.",
+  "sol": "It is {w}.",
+  "description": "Join or cut Mètro's ribbons and say the new length."
 }

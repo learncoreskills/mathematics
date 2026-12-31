@@ -1,4 +1,13 @@
 {
-  "label": "Longer or Shorter?",
-  "description": "Look at two things and pick the longer one, or the shorter one."
+  "label": "Tram Platform",
+  "intro": "Mètro is the station master. Which tram does the job need?",
+  "description": "Mètro is the station master. Which tram does the job need?",
+  "listen": "Listen",
+  "goal.long": "A long queue! Tap the longer tram.",
+  "goal.short": "A short shed! Tap the shorter tram.",
+  "goal.longest": "A very long queue! Tap the longest tram.",
+  "goal.shortest": "A tiny shed! Tap the shortest tram.",
+  "tram": "{c} tram",
+  "hint": "Look: they all start at the same post. Which one goes further, which one stops first?",
+  "sol": "That is the right tram."
 }

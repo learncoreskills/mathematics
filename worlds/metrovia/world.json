@@ -1,0 +1,60 @@
+{
+  "id": "metrovia",
+  "name": {
+    "en": "Metrovia",
+    "fr": "Metrovia"
+  },
+  "subjectArea": "measurement",
+  "mood": "A busy harbour workshop of rulers, scales, jugs, ropes and crates, growing with the child.",
+  "mascot": "📏",
+  "props": [
+    "📏",
+    "⚖️",
+    "🫗",
+    "🪢",
+    "📦"
+  ],
+  "voice": "Mètro the ruler-bug has a job that needs the right size. Busy and cheerful. Celebrate trying.",
+  "rules": [
+    "Use only the theme tokens (var(--...)) for colour; never write a colour literal.",
+    "Every colour also carries a shape, so colour alone never matters.",
+    "Stretching, pouring and balancing are the maths."
+  ],
+  "variants": {
+    "k": {
+      "--bg-top": "#a9dcff",
+      "--bg-mid": "#e6f5ff",
+      "--ground": "#d9b27a"
+    },
+    "g1": {
+      "--bg-top": "#9fd8ee",
+      "--bg-mid": "#def3fa",
+      "--ground": "#b98a5e"
+    },
+    "g2": {
+      "--bg-top": "#ffcf94",
+      "--bg-mid": "#ffecd2",
+      "--ground": "#c4a070"
+    },
+    "g3": {
+      "--bg-top": "#b8e0b0",
+      "--bg-mid": "#e8f6e3",
+      "--ground": "#c9a46a"
+    },
+    "g4": {
+      "--bg-top": "#c9c2f0",
+      "--bg-mid": "#eeebff",
+      "--ground": "#a97c5c"
+    },
+    "g5": {
+      "--bg-top": "#f5b7a6",
+      "--bg-mid": "#fde3da",
+      "--ground": "#9a8a78"
+    },
+    "g6": {
+      "--bg-top": "#8fa9dc",
+      "--bg-mid": "#d5e0f6",
+      "--ground": "#7f8798"
+    }
+  }
+}

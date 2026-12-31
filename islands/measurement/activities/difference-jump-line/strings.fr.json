@@ -1,3 +1,9 @@
 {
-  "label": "Sauts de différence"
+  "label": "La grenouille sauteuse",
+  "intro": "Fais sauter la grenouille jusqu'au poteau et trouve l'écart.",
+  "description": "Fais sauter la grenouille jusqu'au poteau et trouve l'écart.",
+  "goal": "Saute de {a} à {b}. Quel est l'écart ?",
+  "hop": "Saut",
+  "hint": "Additionne tous les sauts, de la grenouille au poteau.",
+  "sol": "L'écart est de {n}."
 }

@@ -1,4 +1,10 @@
 {
-  "label": "Roule la roue",
-  "description": "Fais rouler une roue d'un tour et divise la distance par son diamètre pour découvrir pi."
+  "label": "La roue qui roule",
+  "intro": "Plante le drapeau là où le point de peinture arrivera, puis fais rouler la roue.",
+  "description": "Plante le drapeau là où le point de peinture arrivera, puis fais rouler la roue.",
+  "goalD": "Le diamètre de la roue est {x}. Où arrive le point après 1 tour ? (π = 3,14)",
+  "goalR": "Le rayon de la roue est {x}. Où arrive le point après 1 tour ? (π = 3,14)",
+  "goalT": "Le diamètre de la roue est {x}. Où arrive le point après {n} tours ? (π = 3,14)",
+  "hint": "Un tour fait 3 diamètres et un peu.",
+  "sol": "{n} tour(s) : 3,14 × {d} × {n} = {x}."
 }

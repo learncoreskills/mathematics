@@ -1,3 +1,10 @@
 {
-  "label": "Construire le tableau de conversion"
+  "label": "Remplis le tableau",
+  "intro": "Écris à la craie les nombres qui manquent.",
+  "description": "Écris à la craie les nombres qui manquent.",
+  "goal": "Remplis les cases, puis choisis la règle pour passer de {a} à {b}.",
+  "blank": "case vide {n}",
+  "hint": "1 {a} = {f} {b}. Vérifie chaque ligne.",
+  "sol": "De {a} à {b} : × {f}.",
+  "rule": "Règle"
 }

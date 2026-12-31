@@ -1,3 +1,11 @@
 {
-  "label": "La clôture et le budget"
+  "label": "La clôture la moins chère",
+  "intro": "Quel jardin coûte le moins à clôturer ?",
+  "description": "Quel jardin coûte le moins à clôturer ?",
+  "goal": "Chaque jardin a {a}. La clôture coûte {m} le mètre. Écris chaque longueur et touche la moins chère.",
+  "goalC": "Chaque jardin a {a}. La clôture coûte {m} le mètre. Écris chaque longueur, touche la moins chère et écris son prix.",
+  "garden": "Jardin {n}",
+  "cost": "Prix",
+  "hint": "Clôture = 2 × (longueur + largeur). La plus courte coûte le moins.",
+  "sol": "Le jardin {n} a la clôture la plus courte, {p}."
 }

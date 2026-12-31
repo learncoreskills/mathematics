@@ -1,4 +1,13 @@
 {
-  "label": "Plus long ou plus court ?",
-  "description": "Regarde deux objets et choisis le plus long, ou le plus court."
+  "label": "Le quai des trams",
+  "intro": "Mètro est chef de gare. Quel tram faut-il ?",
+  "description": "Mètro est chef de gare. Quel tram faut-il ?",
+  "listen": "Écouter",
+  "goal.long": "Une longue file ! Touche le tram le plus long.",
+  "goal.short": "Un petit garage ! Touche le tram le plus court.",
+  "goal.longest": "Une très longue file ! Touche le tram le plus long de tous.",
+  "goal.shortest": "Un tout petit garage ! Touche le tram le plus court de tous.",
+  "tram": "tram {c}",
+  "hint": "Regarde : ils partent tous du même poteau. Lequel va le plus loin, lequel s'arrête le premier ?",
+  "sol": "Voilà le bon tram."
 }

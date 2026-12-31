@@ -1,3 +1,9 @@
 {
-  "label": "Trace the Perimeter"
+  "label": "Hidden Sides Hike",
+  "intro": "Mètro hikes the edge of the park.",
+  "description": "Mètro hikes the edge of the park.",
+  "goal": "Find sides A and B (metres), then the whole walk round.",
+  "walk": "Walk",
+  "hint": "Sides facing the same way add up to the opposite side. Then add every side once.",
+  "sol": "A = {a}, B = {b}, walk = {p}."
 }

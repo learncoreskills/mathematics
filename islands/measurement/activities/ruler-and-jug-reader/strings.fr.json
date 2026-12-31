@@ -1,3 +1,11 @@
 {
-  "label": "La règle et le pichet"
+  "label": "Quelle graduation le montre ?",
+  "intro": "Lis trois graduations et trouve le nombre de Mètro.",
+  "goal": "La carte de Mètro dit {v}. Touche l'instrument qui le montre.",
+  "thermo": "Thermomètre",
+  "ruler": "Règle",
+  "jug": "Cruche",
+  "hint": "Compte les sauts : cet instrument ne montre pas {v}. Regarde ce que vaut un saut sur chacun.",
+  "sol": "C'est : {s}.",
+  "description": "Lis trois graduations et trouve le nombre de Mètro."
 }

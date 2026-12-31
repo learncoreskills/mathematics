@@ -1,3 +1,14 @@
 {
-  "label": "Construire la boîte composée"
+  "label": "La double caisse",
+  "intro": "Soude deux caisses pour obtenir le volume commandé.",
+  "description": "Soude deux caisses pour obtenir le volume commandé.",
+  "goal": "La commande est de {v}. Construis la deuxième caisse.",
+  "goalBoth": "La commande est de {v}. Les deux caisses ont la même profondeur et la même hauteur.",
+  "goalRead": "Quel est le volume de cette pile en escalier ?",
+  "a": "long",
+  "b": "large",
+  "c": "haut",
+  "hint": "La caisse 1 fait {p}, la caisse 2 fait {q} : ensemble {s}.",
+  "two": "Découpe la pile en deux caisses et additionne leurs volumes.",
+  "sol": "{p} + {q} = {s}."
 }

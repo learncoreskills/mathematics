@@ -1,4 +1,11 @@
 {
   "label": "Shear the Rectangle",
-  "description": "Slide a slice of a parallelogram to make a rectangle, then find its area."
+  "intro": "Mètro pushes and pulls a frame. What happens to its area?",
+  "description": "Mètro pushes and pulls a frame. What happens to its area?",
+  "goal": "The dashed rectangle becomes the yellow shape. Bigger, smaller or the same area? Type the new area.",
+  "up": "bigger",
+  "down": "smaller",
+  "same": "same",
+  "hint": "Cut the triangle and move it across: a {b} by {h} rectangle. Before: {a}.",
+  "sol": "New area: {b} × {h} = {a}."
 }

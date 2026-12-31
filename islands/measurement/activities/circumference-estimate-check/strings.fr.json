@@ -1,4 +1,12 @@
 {
-  "label": "Estime puis vérifie",
-  "description": "Estime une circonférence avec 3, puis vérifie-la avec 3,14."
+  "label": "Estimer puis vérifier",
+  "intro": "Estime le tour de la bouée, puis calcule-le exactement.",
+  "description": "Estime le tour de la bouée, puis calcule-le exactement.",
+  "goalD": "Diamètre {x}. Touche l'estimation rapide (×3), puis tape la circonférence (π = 3,14).",
+  "goalR": "Rayon {x}. Touche l'estimation rapide (×3), puis tape la circonférence (π = 3,14).",
+  "goalF": "Le tour mesure {x}. Touche l'estimation rapide (÷3), puis tape le diamètre (π = 3,14).",
+  "about": "environ {x}",
+  "hint": "Le tour de la bouée fait environ 3 diamètres et un peu.",
+  "solC": "3,14 × {d} = {c}.",
+  "solD": "{c} ÷ 3,14 = {d}."
 }

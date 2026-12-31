@@ -1,3 +1,11 @@
 {
-  "label": "Fence Budget"
+  "label": "Cheapest Fence",
+  "intro": "Which garden is cheapest to fence?",
+  "description": "Which garden is cheapest to fence?",
+  "goal": "All gardens are {a}. Fence costs {m} per metre. Type each fence length and tap the cheapest.",
+  "goalC": "All gardens are {a}. Fence costs {m} per metre. Type each fence, tap the cheapest and type its cost.",
+  "garden": "Garden {n}",
+  "cost": "Cost",
+  "hint": "Fence = 2 × (length + width). The shortest fence costs the least.",
+  "sol": "Garden {n} has the shortest fence, {p}."
 }

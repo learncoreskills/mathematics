@@ -1,3 +1,16 @@
 {
-  "label": "Area formula tiles"
+  "label": "Pourquoi multiplier ?",
+  "intro": "Trouve la règle du plancher et dis pourquoi.",
+  "description": "Trouve la règle du plancher et dis pourquoi.",
+  "goal": "Un plancher de {a} sur {b}. Choisis la règle, la raison et l'aire en carrés.",
+  "slide": "Glisser une rangée",
+  "mul": "rangées × carreaux par rangée",
+  "add": "rangées + carreaux par rangée",
+  "per": "2 × (rangées + carreaux)",
+  "rows": "chaque rangée a le même nombre",
+  "edge": "on compte les carreaux du tour",
+  "ends": "on met deux côtés bout à bout",
+  "area": "Aire",
+  "hint": "Glisse les rangées et compte : chaque rangée ajoute le même nombre de carreaux.",
+  "sol": "{a} rangées de {b} = {s} carrés."
 }

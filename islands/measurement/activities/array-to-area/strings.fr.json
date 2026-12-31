@@ -1,3 +1,12 @@
 {
-  "label": "De la matrice à l'aire"
+  "label": "Rangées et colonnes",
+  "intro": "Tire rangées et colonnes pour préparer le plateau de carreaux de Mètro.",
+  "goalSides": "Fais un plateau de {a} sur {b}. Puis écris rangées × colonnes = aire.",
+  "goalArea": "Fais un plateau d'aire {s} avec {a} rangées. Puis écris rangées × colonnes = aire.",
+  "rows": "rangées",
+  "cols": "colonnes",
+  "area": "aire",
+  "hint": "Compte les rangées, puis compte par bonds d'une rangée.",
+  "sol": "{a} × {b} = {s}.",
+  "description": "Tire rangées et colonnes pour préparer le plateau de carreaux de Mètro."
 }

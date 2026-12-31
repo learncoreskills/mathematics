@@ -1,4 +1,12 @@
 {
   "label": "Pace It Out",
-  "description": "Estimate a length from the length of your own pace or hand span."
+  "intro": "Mètro crosses the dark room. Count the paces and find the length.",
+  "description": "Mètro crosses the dark room. Count the paces and find the length.",
+  "goal": "Read one pace on the ruler. Count the paces. How long is the room?",
+  "goalTen": "10 paces make {a}. Count the paces. How long is one pace, and the room?",
+  "walk": "Walk again",
+  "pace": "pace (cm)",
+  "room": "room (m)",
+  "hint": "The paces are laid as tiles. Count them, then paces × pace length. 100 cm = 1 m.",
+  "sol": "{n} paces of {p} make {a}."
 }

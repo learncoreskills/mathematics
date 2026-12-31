@@ -1,4 +1,21 @@
 {
   "label": "La ficelle autour",
-  "description": "Nomme le rayon, le diamètre et la circonférence, puis trouve le diamètre à partir de la longueur d'une ficelle."
+  "intro": "Nomme les parties du cercle et entoure la boîte avec la ficelle de Mètro.",
+  "description": "Nomme les parties du cercle et entoure la boîte avec la ficelle de Mètro.",
+  "r": "rayon",
+  "d": "diamètre",
+  "c": "circonférence",
+  "goalTag": "Nomme chaque partie marquée. Puis : environ combien de diamètres pour faire le tour ?",
+  "goalDef": "Quelle partie est {def} ? Et combien de diamètres environ pour faire le tour ?",
+  "defr": "un segment du centre au bord",
+  "defd": "un segment d'un bord à l'autre passant par le centre",
+  "defc": "tout le tour du bord",
+  "lay": "Poser un diamètre de plus",
+  "two": "environ 2",
+  "three": "3 et un peu",
+  "four": "environ 4",
+  "six": "environ 6",
+  "x": "autre segment",
+  "hint": "Pose des diamètres le long de la ficelle : combien en faut-il ?",
+  "sol": "Le tour mesure 3 diamètres et un peu."
 }

@@ -1,3 +1,10 @@
 {
-  "label": "Conversions métriques"
+  "label": "Le fabricant de liens",
+  "intro": "Coupe le bâton de Mètro en unités plus petites.",
+  "description": "Coupe le bâton de Mètro en unités plus petites.",
+  "goal": "Complète la case : {s}",
+  "goal2": "Complète les deux cases : {s}",
+  "hint": "Rappel : 1 {a} = {f} {b}.",
+  "sol": "Le lien est {s}.",
+  "tiles": "Case {n}"
 }

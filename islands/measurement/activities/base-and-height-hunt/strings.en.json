@@ -1,4 +1,8 @@
 {
-  "label": "Base and Height",
-  "description": "Sort the sides of parallelograms into base, height and slanted side."
+  "label": "Base and Height Hunt",
+  "intro": "Find the two lengths that give the area of a tilted plot.",
+  "description": "Find the two lengths that give the area of a tilted plot.",
+  "goal": "Tap the base and its height, then type the area.",
+  "hint": "The height is dashed: it meets its base at a right angle. A slant side is not a height.",
+  "sol": "{b} × {h} = {a}."
 }

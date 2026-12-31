@@ -1,3 +1,10 @@
 {
-  "label": "Reading a Thermometer"
+  "label": "Heat the Thermometer",
+  "intro": "Set the thermometer to match the weather sign.",
+  "description": "Set the thermometer to match the weather sign.",
+  "goal": "Set the thermometer to {n}.",
+  "warmer": "Make it {d} degrees warmer than the dashed mark.",
+  "colder": "Make it {d} degrees colder than the dashed mark.",
+  "hint": "Find the numbers on the side, then count one line for each degree.",
+  "sol": "It should show {n}."
 }

@@ -1,3 +1,14 @@
 {
-  "label": "Weather Report"
+  "label": "Week Weather Order",
+  "intro": "Put the days in order with Mètro's thermometers.",
+  "description": "Put the days in order with Mètro's thermometers.",
+  "goal": "Put the days from coldest to hottest.",
+  "goalHot": "Put the days from hottest to coldest.",
+  "mon": "Mon",
+  "tue": "Tue",
+  "wed": "Wed",
+  "thu": "Thu",
+  "fri": "Fri",
+  "hint": "Compare how high the red goes: {a} and {b}.",
+  "sol": "The order is {n}."
 }

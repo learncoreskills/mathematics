@@ -1,4 +1,12 @@
 {
   "label": "Fill the Tank",
-  "description": "Find a tank's volume in cm³ and turn it into litres."
+  "intro": "Set the tap to just the right amount for Mètro's fish tank.",
+  "description": "Set the tap to just the right amount for Mètro's fish tank.",
+  "goal": "How many ml fill the tank?",
+  "goalL": "How many litres fill the tank?",
+  "goalPart": "How many ml fill the tank up to {h}?",
+  "low": "The water is too low.",
+  "over": "The tank overflows!",
+  "rule": "1 cm³ holds 1 ml.",
+  "sol": "{a} × {b} × {c} = {v} cm³ = {m}."
 }

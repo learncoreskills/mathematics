@@ -1,4 +1,11 @@
 {
   "label": "Empile les cubes",
-  "description": "Remplis une boîte de cubes unités couche par couche pour trouver son volume."
+  "intro": "Remplis la boîte vitrée de Mètro avec des cubes et trouve son volume.",
+  "description": "Remplis la boîte vitrée de Mètro avec des cubes et trouve son volume.",
+  "goal": "Combien de cubes dans une couche, et dans toute la boîte ?",
+  "row": "+ rangée",
+  "layer": "+ couche",
+  "back": "Enlever",
+  "hint": "Une couche, c'est {a} rangées de {b}. Puis compte les couches : {c}.",
+  "sol": "{l} par couche × {c} couches = {v} cubes."
 }

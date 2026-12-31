@@ -1,3 +1,10 @@
 {
-  "label": "Lire une échelle graduée"
+  "label": "L'escargot compteur",
+  "intro": "Aide l'escargot à lire les marques du poteau de Mètro.",
+  "goal": "Quel nombre est à la flèche ?",
+  "up": "Monter",
+  "down": "Descendre",
+  "hint": "Cherche la valeur d'un saut : 5 sauts vont de {a} à {b}.",
+  "sol": "La flèche est à {v}.",
+  "description": "Aide l'escargot à lire les marques du poteau de Mètro."
 }

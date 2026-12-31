@@ -1,3 +1,11 @@
 {
-  "label": "Millilitres and Cubic Centimetres"
+  "label": "Dunk the Block",
+  "intro": "Predict how high the water rises when Mètro dunks a block.",
+  "description": "Predict how high the water rises when Mètro dunks a block.",
+  "goal": "The jug holds {w}. Move the arrow to the level after dunking the {b} block.",
+  "goalEdge": "The jug holds {w}. Move the arrow to the level after dunking a block {e}.",
+  "goalFind": "The water went from {w} to {v}. What is the block's volume?",
+  "gap": "The line and the water are {g} apart. 1 cm³ pushes up 1 ml.",
+  "rule": "The rise in ml is the volume in cm³.",
+  "sol": "{w} + {b} = {v}."
 }

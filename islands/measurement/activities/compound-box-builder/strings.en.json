@@ -1,3 +1,14 @@
 {
-  "label": "Compound Box Builder"
+  "label": "Compound Box Builder",
+  "intro": "Weld two boxes together to make the ordered volume.",
+  "description": "Weld two boxes together to make the ordered volume.",
+  "goal": "The order is {v}. Build the second box.",
+  "goalBoth": "The order is {v}. Both boxes share the same depth and height.",
+  "goalRead": "How much space does this stepped stack take?",
+  "a": "long",
+  "b": "deep",
+  "c": "high",
+  "hint": "Box 1 is {p}, box 2 is {q}: together {s}.",
+  "two": "Cut the stack into two boxes and add their volumes.",
+  "sol": "{p} + {q} = {s}."
 }

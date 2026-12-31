@@ -1,4 +1,13 @@
 {
-  "label": "Le train le plus long",
-  "description": "Compte les blocs le long de chaque train et touche le plus long."
+  "label": "Le pont plus long",
+  "intro": "Mètro attend pour traverser. Pose les barres bout à bout pour faire le chemin.",
+  "description": "Mètro attend pour traverser. Pose les barres bout à bout pour faire le chemin.",
+  "listen": "Écouter",
+  "goal.longer": "Fais un chemin plus long que la planche. Touche les barres.",
+  "goal.between": "Fais un chemin plus long que la planche, mais plus court que le poteau. Touche les barres.",
+  "goal.under": "Fais un chemin plus court que la planche, mais plus long que le petit poteau. Touche les barres.",
+  "rod": "barre {n}",
+  "hint.short": "Regarde, les bouts à gauche alignés : c'est trop court.",
+  "hint.long": "Regarde, les bouts à gauche alignés : c'est trop long.",
+  "sol": "Voici un chemin qui marche."
 }

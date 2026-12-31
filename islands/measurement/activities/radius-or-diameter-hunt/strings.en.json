@@ -1,4 +1,8 @@
 {
   "label": "Radius or Diameter Hunt",
-  "description": "Sort pupils' circle-area working into right, used the diameter, or doubled instead of squared."
+  "intro": "Stamp each circle on the harbour map with its area.",
+  "description": "Stamp each circle on the harbour map with its area.",
+  "goal": "Give each circle its area stamp (π = 3.14). Watch for r and d!",
+  "hint": "The area uses the radius: it is drawn on each circle now.",
+  "sol": "Area = 3.14 × radius × radius."
 }

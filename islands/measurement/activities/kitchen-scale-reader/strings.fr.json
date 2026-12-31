@@ -1,3 +1,8 @@
 {
-  "label": "La balance de cuisine"
+  "label": "La balance de cuisine",
+  "intro": "Lis l'aiguille et trouve la marque la plus proche.",
+  "description": "Lis l'aiguille et trouve la marque la plus proche.",
+  "goal": "Environ combien montre l'aiguille ?",
+  "hint": "De quelle marque numérotée l'aiguille est-elle la plus proche ?",
+  "sol": "C'est environ {n}."
 }

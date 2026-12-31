@@ -1,4 +1,9 @@
 {
-  "label": "Which Unit?",
-  "description": "Sort real objects under the unit that fits them: mm, cm, m, km, g, kg or tonnes."
+  "label": "Announcer's Unit",
+  "intro": "Help Mètro announce each measure in the handiest unit.",
+  "description": "Help Mètro announce each measure in the handiest unit.",
+  "goal": "Say {a} in the handiest unit, with a number from 1 to under 1,000.",
+  "silly": "That makes {a}. Mètro runs out of breath!",
+  "num": "Good unit. Check the number: each step is 1,000.",
+  "sol": "{a} = {b}."
 }

@@ -1,4 +1,13 @@
 {
-  "label": "Une pizza ou deux ?",
-  "description": "Calcule des aires de pizzas et glisse le signe pour voir qui en a le plus."
+  "label": "Une pizza ou deux",
+  "intro": "Une grande pizza ou deux petites : où y en a-t-il le plus ?",
+  "description": "Une grande pizza ou deux petites : où y en a-t-il le plus ?",
+  "goal1": "Une pizza de {D} de diamètre, ou deux de {d} : de quel côté y a-t-il le plus de pizza ?",
+  "goal2": "Une pizza de {D} ou deux de {d} (diamètres) : où y en a-t-il le plus ? Tape les deux aires (π = 3,14).",
+  "one": "La grande",
+  "two": "Les deux petites",
+  "a1": "Grande",
+  "a2": "Les 2 petites",
+  "hint": "Aire = 3,14 × rayon × rayon. Compte les deux petites pizzas.",
+  "sol": "Grande : {a}. Deux petites : {b}."
 }

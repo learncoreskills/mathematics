@@ -1,3 +1,9 @@
 {
-  "label": "Aire des rectangles et figures composées"
+  "label": "Les carreaux cachés",
+  "intro": "Un rideau cache le plancher. Trouve son aire entière.",
+  "description": "Un rideau cache le plancher. Trouve son aire entière.",
+  "goal": "Combien de carreaux y a-t-il sur tout le plancher, même cachés ?",
+  "area": "Carreaux",
+  "hint": "La colonne montre le nombre de rangées. Chaque rangée est aussi longue que celle du haut.",
+  "sol": "Il y a {s} carreaux."
 }

@@ -1,3 +1,12 @@
 {
-  "label": "Mesurer le chemin"
+  "label": "Le ruban à dérouler",
+  "intro": "Déroule le ruban de Mètro jusqu'au mur et trouve la longueur.",
+  "description": "Déroule le ruban de Mètro jusqu'au mur et trouve la longueur.",
+  "goal": "Déroule le ruban jusqu'au mur. Quelle est la longueur ?",
+  "goal2": "Deux murs bout à bout. Quelle longueur au total ?",
+  "goal3": "Le ruban ne part pas de 0. Quelle est la longueur ?",
+  "wall": "mur",
+  "hook": "crochet",
+  "hint": "Compte les mètres du départ jusqu'au mur.",
+  "sol": "La longueur est de {n}."
 }

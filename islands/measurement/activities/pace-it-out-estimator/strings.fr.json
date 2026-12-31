@@ -1,4 +1,12 @@
 {
-  "label": "Mesure en pas",
-  "description": "Estime une longueur à partir de la longueur de ton propre pas ou de ta main."
+  "label": "Compte les pas",
+  "intro": "Mètro traverse la pièce sombre. Compte les pas et trouve la longueur.",
+  "description": "Mètro traverse la pièce sombre. Compte les pas et trouve la longueur.",
+  "goal": "Lis un pas sur la règle. Compte les pas. Quelle est la longueur de la pièce ?",
+  "goalTen": "10 pas font {a}. Compte les pas. Quelle est la longueur d'un pas, puis de la pièce ?",
+  "walk": "Refaire marcher",
+  "pace": "pas (cm)",
+  "room": "pièce (m)",
+  "hint": "Les pas sont posés comme des dalles. Compte-les, puis nombre de pas × longueur d'un pas. 100 cm = 1 m.",
+  "sol": "{n} pas de {p} font {a}."
 }

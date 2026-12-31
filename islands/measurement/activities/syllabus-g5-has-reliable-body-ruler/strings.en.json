@@ -1,3 +1,16 @@
 {
-  "label": "Body-Ruler Estimation"
+  "label": "Steady Steps",
+  "intro": "Which body ruler counts the same every time? Use it to measure.",
+  "description": "Which body ruler counts the same every time? Use it to measure.",
+  "goal": "Pick the steadiest body ruler. Then how long is the {thing}, in metres?",
+  "door": "gate",
+  "hall": "hallway",
+  "boat": "boat",
+  "span": "hand spans",
+  "stride": "strides",
+  "hop": "hops",
+  "trial": "try",
+  "hint": "{r} counts jump around: {p}. Which one stays the same?",
+  "num": "Good ruler. Now count × size.",
+  "sol": "{c} {r} of {s} make {a}."
 }

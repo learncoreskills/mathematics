@@ -1,3 +1,14 @@
 {
-  "label": "Chaud ou froid"
+  "label": "Les paniers chaud et froid",
+  "intro": "Trie les thermomètres dans les deux paniers.",
+  "description": "Trie les thermomètres dans les deux paniers.",
+  "goal": "Lis chaque thermomètre. Froid ou chaud ?",
+  "goalLine": "Lis chacun. Plus froid que {n}, ou {n} et plus chaud ?",
+  "cold": "❄️ froid",
+  "hot": "☀️ chaud",
+  "under": "❄️ plus froid que {n}",
+  "over": "☀️ {n} ou plus chaud",
+  "thermo": "thermomètre {n}",
+  "hint": "Relis celui-ci : il indique {n}.",
+  "sol": "Lis chaque nombre, puis compare."
 }

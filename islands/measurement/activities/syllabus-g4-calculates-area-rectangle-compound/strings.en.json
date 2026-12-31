@@ -1,3 +1,9 @@
 {
-  "label": "Area of Rectangles & Compound Shapes"
+  "label": "Hidden Tiles",
+  "intro": "A curtain hides the floor. Find its whole area.",
+  "description": "A curtain hides the floor. Find its whole area.",
+  "goal": "How many tiles are on the whole floor, hidden ones too?",
+  "area": "Tiles",
+  "hint": "The column shows how many rows there are. Each row is as long as the top row.",
+  "sol": "There are {s} tiles."
 }

@@ -1,4 +1,14 @@
 {
-  "label": "Conserve ou boîte ?",
-  "description": "Calcule le volume d'une conserve et d'une boîte et glisse le signe pour voir laquelle contient le plus."
+  "label": "Boîte ronde ou carrée",
+  "intro": "Range la boîte ronde dans la caisse et mesure la place qui reste.",
+  "description": "Range la boîte ronde dans la caisse et mesure la place qui reste.",
+  "goal1": "La caisse contient {box}. La boîte ronde s'y ajuste : rayon {r}, hauteur {h}. Tape son volume et la place dans les coins (π = 3,14).",
+  "goal2": "Une boîte ronde (rayon {r}, hauteur {h}) s'ajuste dans une caisse carrée. Tape la caisse, la boîte et la place dans les coins (π = 3,14).",
+  "goal3": "Caisse : carré de {s} sur {s}, hauteur {H}. Boîte ronde : rayon {r}, hauteur {h}. Tape le volume de la caisse, de la boîte et la différence (π = 3,14).",
+  "box": "Caisse",
+  "can": "Boîte",
+  "gap": "Place",
+  "diff": "Différence",
+  "hint": "Caisse = côté × côté × hauteur. Boîte ronde = 3,14 × r × r × hauteur.",
+  "sol": "Caisse {a}, boîte {b}, différence {c}."
 }

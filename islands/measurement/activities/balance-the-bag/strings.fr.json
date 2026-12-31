@@ -1,3 +1,10 @@
 {
-  "label": "Équilibrer le sac"
+  "label": "La bonne pesée",
+  "intro": "Équilibre le sac avec des poids en laiton.",
+  "description": "Équilibre le sac avec des poids en laiton.",
+  "goal": "Le sac pèse {n}. Pose des poids pour l'équilibrer.",
+  "sack": "sac",
+  "remove": "Enlever",
+  "hint": "Regarde quel côté descend : ajoute ou enlève.",
+  "sol": "Il faut {n} de poids."
 }

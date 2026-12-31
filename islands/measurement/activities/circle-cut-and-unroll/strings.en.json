@@ -1,4 +1,18 @@
 {
-  "label": "Circle Cut and Unroll",
-  "description": "Cut a circle into wedges, lay them out as a rectangle and find the area."
+  "label": "Cut and Unroll",
+  "intro": "Cut the round sail into slices and unroll it to find its area.",
+  "description": "Cut the round sail into slices and unroll it to find its area.",
+  "goal1": "Radius {r}, half the way round {h}. Pick the rectangle's width and height, then type the area.",
+  "goalR": "Radius {r}. Pick the rectangle's width and height, then type the area (π = 3.14).",
+  "goalD": "Diameter {d}. Pick the rectangle's width and height, then type the area (π = 3.14).",
+  "cut": "{n} slices",
+  "width": "Width",
+  "height": "Height",
+  "r": "radius",
+  "half": "half round",
+  "full": "full round",
+  "d": "diameter",
+  "area": "Area in cm²",
+  "hint": "The slices sit head to tail: the width is half the way round, the height is the radius.",
+  "sol": "Half round × radius = {a}."
 }

@@ -1,3 +1,16 @@
 {
-  "label": "Ruler Snap"
+  "label": "Ruler Snap",
+  "intro": "Line things up on Mètro's ruler and find how long they are.",
+  "description": "Line things up on Mètro's ruler and find how long they are.",
+  "pencil": "pencil",
+  "shell": "shell",
+  "key": "key",
+  "goalSnap": "Slide the {thing} to 0. How long is it?",
+  "goalNear": "Slide the {thing} to 0. How long is it, to the nearest cm?",
+  "goalStuck": "The {thing} is stuck. How long is it?",
+  "hintSnap": "Put the start on 0, then look where the end is.",
+  "hintNear": "Look at the end: which centimetre mark is closest?",
+  "hintStuck": "Start at {a}, end at {b}. Count the spaces in between.",
+  "sol": "It is {n} cm long.",
+  "solNear": "It is about {n} cm long."
 }

@@ -1,4 +1,9 @@
 {
-  "label": "La course des vitesses",
-  "description": "Associe les vitesses en km/h, m/s et mph qui sont les mêmes."
+  "label": "Le radar",
+  "intro": "Tu es le radar : règle le cadran sur la vitesse du coureur.",
+  "description": "Tu es le radar : règle le cadran sur la vitesse du coureur.",
+  "goalK": "Le coureur va à {x}. Règle le cadran en km/h.",
+  "goalM": "Le panneau indique {x}. Règle le cadran en m/s.",
+  "hint": "Une heure dure 3 600 secondes et 1 km fait 1 000 m : × 3,6 pour passer de m/s à km/h.",
+  "sol": "{a} = {b}."
 }

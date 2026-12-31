@@ -1,3 +1,14 @@
 {
-  "label": "Recipe and Ribbon"
+  "label": "Bakery Scale-Up",
+  "intro": "Scale the recipe for Mètro's big order.",
+  "description": "Scale the recipe for Mètro's big order.",
+  "goal": "The recipe is for 4. Scoop enough for {n}.",
+  "flour": "flour",
+  "sugar": "sugar",
+  "milk": "milk",
+  "undo": "Take back",
+  "empty": "empty bowl",
+  "add": "scoop {q}",
+  "hint": "{n} is {f} times 4. Make each ingredient {f} times as much.",
+  "sol": "Each amount × {f}."
 }

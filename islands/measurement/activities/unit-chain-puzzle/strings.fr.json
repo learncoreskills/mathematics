@@ -1,4 +1,10 @@
 {
-  "label": "La chaîne d'unités",
-  "description": "Construis une chaîne de fractions d'unités qui élimine les anciennes unités et donne les nouvelles."
+  "label": "La chaîne des unités",
+  "intro": "Forge la chaîne : relie les tuiles pour que les unités se simplifient.",
+  "description": "Forge la chaîne : relie les tuiles pour que les unités se simplifient.",
+  "goalMass": "Le métal a une masse volumique de {d}. Le bloc fait {v}. Choisis les tuiles pour qu'il ne reste que des g, puis tape la masse.",
+  "goalVol": "Le métal a une masse volumique de {d}. Le bloc pèse {m}. Choisis les tuiles pour qu'il ne reste que des cm³, puis tape le volume.",
+  "goalSpeed": "Transforme {s} en m/min. Choisis trois tuiles, puis tape la valeur.",
+  "hint": "Une unité en haut s'annule avec la même en bas. L'unité qui reste doit être celle qu'on veut.",
+  "sol": "{x}."
 }

@@ -1,4 +1,10 @@
 {
-  "label": "Pile de prisme",
-  "description": "Remplis une couche, puis empile les couches pour lire le volume d'un pavé."
+  "label": "Le prisme étiré",
+  "intro": "Étire la forme plate en poutre avec Mètro et trouve son volume.",
+  "description": "Étire la forme plate en poutre avec Mètro et trouve son volume.",
+  "goalA": "La face du bout a une aire de {a}. Étire la poutre jusqu'à {l}. Quel est son volume ?",
+  "goalW": "Calcule l'aire de la face du bout, étire la poutre jusqu'à {l}, puis donne son volume.",
+  "pull": "Longueur",
+  "hint": "Volume = aire de la face × longueur. La face mesure {a}.",
+  "sol": "{a} × {l} = {v}."
 }

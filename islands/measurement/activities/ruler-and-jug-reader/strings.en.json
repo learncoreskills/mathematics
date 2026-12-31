@@ -1,3 +1,11 @@
 {
-  "label": "Ruler and Jug Reader"
+  "label": "Which Scale Shows It?",
+  "intro": "Read three scales and find Mètro's number.",
+  "goal": "Mètro's card says {v}. Tap the scale that shows it.",
+  "thermo": "Thermometer",
+  "ruler": "Ruler",
+  "jug": "Jug",
+  "hint": "Count the jumps: that scale does not show {v}. Look at what one jump is worth on each one.",
+  "sol": "It is the {s}.",
+  "description": "Read three scales and find Mètro's number."
 }

@@ -1,4 +1,8 @@
 {
-  "label": "Unit Converter",
-  "description": "Convert decimal lengths, masses and volumes by moving the decimal point."
+  "label": "Decimal Odometer",
+  "intro": "Spin Mètro's wheels to write the distance as one decimal number.",
+  "description": "Spin Mètro's wheels to write the distance as one decimal number.",
+  "goal": "The sign says {a}. Set the wheels in {u}.",
+  "hint": "{v} {u} is {a}. The sign says {b}.",
+  "sol": "{a} = {v}."
 }

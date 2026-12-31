@@ -1,3 +1,9 @@
 {
-  "label": "Lire le remplissage du pichet"
+  "label": "Les commandes de potions",
+  "intro": "Sers le pichet qui contient la bonne quantité de potion.",
+  "description": "Sers le pichet qui contient la bonne quantité de potion.",
+  "goal": "Commande : {n}. Quel pichet la contient ?",
+  "jug": "Pichet {n}",
+  "hint": "Chaque pichet a ses propres nombres. Lis bien ses traits.",
+  "sol": "C'est le pichet {n}."
 }

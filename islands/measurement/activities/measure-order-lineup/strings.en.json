@@ -1,3 +1,10 @@
 {
-  "label": "Measure Order Lineup"
+  "label": "Ribbon Podium",
+  "intro": "Put Mètro's ribbons in order of length.",
+  "goalUp": "Tap the ribbons from shortest to longest.",
+  "goalDown": "Tap the ribbons from longest to shortest.",
+  "undo": "Take back the last ribbon",
+  "hint": "Turn every label into centimetres: 1 m is 100 cm.",
+  "sol": "The order is {o}.",
+  "description": "Put Mètro's ribbons in order of length."
 }

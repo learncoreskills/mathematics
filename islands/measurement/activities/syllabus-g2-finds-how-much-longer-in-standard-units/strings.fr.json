@@ -1,3 +1,12 @@
 {
-  "label": "De combien plus long ?"
+  "label": "Allonge-le de…",
+  "intro": "Construis une barre avec des pièces pour Mètro.",
+  "description": "Construis une barre avec des pièces pour Mètro.",
+  "goal": "La première barre mesure {b}. Construis-en une qui a {d} de plus.",
+  "goalShort": "La première barre mesure {b}. Construis-en une qui a {d} de moins.",
+  "first": "Première barre",
+  "yours": "Ta barre",
+  "remove": "Enlever",
+  "hint": "Trouve d'abord la nouvelle longueur, puis fais-la avec des pièces.",
+  "sol": "Ta barre doit mesurer {n}."
 }

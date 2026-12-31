@@ -1,3 +1,15 @@
 {
-  "label": "Area and Perimeter of Compound Shapes"
+  "label": "Builder's Blunder",
+  "intro": "One line of the builder's work is wrong. Find it and fix it.",
+  "description": "One line of the builder's work is wrong. Find it and fix it.",
+  "goal": "Tap the first wrong line, then type its correct number.",
+  "top": "top side",
+  "right": "right side",
+  "part": "left part",
+  "area": "area",
+  "two": "bottom + left",
+  "per": "perimeter",
+  "hint": "Line {n}: check it on the shape.",
+  "again": "Right line. Work out its number again.",
+  "sol": "Line {n} should give {v}."
 }

@@ -1,3 +1,11 @@
 {
-  "label": "Mystery side"
+  "label": "Le rectangle de corde",
+  "intro": "Tends la corde de Mètro pour trouver le côté manquant.",
+  "goal": "La corde mesure {p} et un côté mesure {a}. Combien mesure l'autre côté ?",
+  "goalSquare": "La corde mesure {p} et forme un carré. Combien mesure un côté ?",
+  "longer": "Étirer",
+  "shorter": "Raccourcir",
+  "hint": "Avec un côté de {s}, le tour ferait {t}. Tu as {p}.",
+  "sol": "Le côté mesure {s}.",
+  "description": "Tends la corde de Mètro pour trouver le côté manquant."
 }

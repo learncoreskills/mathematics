@@ -1,3 +1,11 @@
 {
-  "label": "Millilitres et centimètres cubes"
+  "label": "Plonge le bloc",
+  "intro": "Prévois jusqu'où monte l'eau quand Mètro plonge un bloc.",
+  "description": "Prévois jusqu'où monte l'eau quand Mètro plonge un bloc.",
+  "goal": "Le pichet contient {w}. Place la flèche au niveau atteint avec le bloc de {b}.",
+  "goalEdge": "Le pichet contient {w}. Place la flèche au niveau atteint avec un bloc de {e}.",
+  "goalFind": "L'eau est passée de {w} à {v}. Quel est le volume du bloc ?",
+  "gap": "Il y a {g} entre la flèche et l'eau. 1 cm³ fait monter de 1 ml.",
+  "rule": "La montée en ml donne le volume en cm³.",
+  "sol": "{w} + {b} = {v}."
 }

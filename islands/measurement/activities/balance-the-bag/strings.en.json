@@ -1,3 +1,10 @@
 {
-  "label": "Balance the Bag"
+  "label": "Weigh It Up",
+  "intro": "Balance the sack with brass weights.",
+  "description": "Balance the sack with brass weights.",
+  "goal": "The sack weighs {n}. Put weights to balance it.",
+  "sack": "sack",
+  "remove": "Remove",
+  "hint": "Watch which side goes down: add or take away.",
+  "sol": "You need {n} of weights."
 }

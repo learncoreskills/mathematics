@@ -1,3 +1,16 @@
 {
-  "label": "Tile the Floor"
+  "label": "Rug Puzzle",
+  "intro": "Cover Mètro's room with rugs, then find its area.",
+  "goal": "Cover the floor exactly with rugs (move and turn them). Then type the floor area.",
+  "rug": "rug",
+  "turn": "Turn",
+  "off": "Take off",
+  "left": "Left",
+  "right": "Right",
+  "up": "Up",
+  "down": "Down",
+  "gap": "There is a bare patch, or a rug overlaps or sticks out.",
+  "count": "The floor is covered. Now add the rug areas again.",
+  "sol": "The floor area is {a}.",
+  "description": "Cover Mètro's room with rugs, then find its area."
 }

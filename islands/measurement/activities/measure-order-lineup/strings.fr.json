@@ -1,3 +1,10 @@
 {
-  "label": "Ranger par mesure"
+  "label": "Le podium des rubans",
+  "intro": "Range les rubans de Mètro selon leur longueur.",
+  "goalUp": "Range les rubans du plus court au plus long.",
+  "goalDown": "Range les rubans du plus long au plus court.",
+  "undo": "Reprendre le dernier ruban",
+  "hint": "Mets toutes les étiquettes en centimètres : 1 m, c'est 100 cm.",
+  "sol": "L'ordre est {o}.",
+  "description": "Range les rubans de Mètro selon leur longueur."
 }

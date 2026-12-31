@@ -1,3 +1,17 @@
 {
-  "label": "Périmètre et côtés manquants"
+  "label": "Les cartes de méthode",
+  "intro": "Mets les étapes en ordre pour trouver le côté manquant.",
+  "description": "Mets les étapes en ordre pour trouver le côté manquant.",
+  "goal": "Le tour mesure {p}. Un côté mesure {w}. Accroche les étapes en ordre et trouve l'autre côté.",
+  "goalA": "Tour de {p}, un côté de {w}. Accroche les étapes, trouve l'autre côté, puis l'aire en m².",
+  "halve": "prendre la moitié (du tour ou du reste)",
+  "sub": "enlever le côté connu (ou son double)",
+  "double": "doubler le côté connu",
+  "add": "ajouter le côté connu",
+  "line": "Tes étapes :",
+  "none": "touche les cartes dans l'ordre",
+  "side": "Côté",
+  "area": "Aire",
+  "hint": "Deux côtés sont le côté connu et deux sont le côté manquant. Fais tes étapes et vérifie.",
+  "sol": "L'autre côté mesure {s}."
 }

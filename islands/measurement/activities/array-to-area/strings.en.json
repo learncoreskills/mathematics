@@ -1,3 +1,12 @@
 {
-  "label": "Array to Area"
+  "label": "Row and Column Pull",
+  "intro": "Pull rows and columns to bake Mètro's tray of tiles.",
+  "goalSides": "Make a tray of {a} by {b}. Then type rows × columns = area.",
+  "goalArea": "Make a tray with area {s} and {a} rows. Then type rows × columns = area.",
+  "rows": "rows",
+  "cols": "columns",
+  "area": "area",
+  "hint": "Count the rows, then count in jumps of one row.",
+  "sol": "{a} × {b} = {s}.",
+  "description": "Pull rows and columns to bake Mètro's tray of tiles."
 }

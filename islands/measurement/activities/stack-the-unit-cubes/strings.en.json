@@ -1,4 +1,11 @@
 {
   "label": "Stack the Cubes",
-  "description": "Fill a box with unit cubes layer by layer to find its volume."
+  "intro": "Fill Mètro's glass box with unit cubes and find its volume.",
+  "description": "Fill Mètro's glass box with unit cubes and find its volume.",
+  "goal": "How many cubes in one layer, and in the whole box?",
+  "row": "+ row",
+  "layer": "+ layer",
+  "back": "Take out",
+  "hint": "One layer is {a} rows of {b}. Then count the layers: {c}.",
+  "sol": "{l} per layer × {c} layers = {v} cubes."
 }

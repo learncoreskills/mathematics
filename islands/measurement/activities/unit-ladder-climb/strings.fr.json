@@ -1,4 +1,11 @@
 {
-  "label": "L'échelle des unités",
-  "description": "Monte l'échelle des unités métriques en remplissant le facteur de chaque barreau."
+  "label": "Deux barreaux à la fois",
+  "intro": "Grimpe à l'échelle de l'entrepôt : choisis × ou ÷ à chaque barreau.",
+  "description": "Grimpe à l'échelle de l'entrepôt : choisis × ou ÷ à chaque barreau.",
+  "goal": "Fais passer {a} à l'échelle jusqu'aux {u}.",
+  "times": "× ou ÷",
+  "rung": "{a} → {b}",
+  "hint": "Tes barreaux donnent {x}. Avec des unités plus petites, le nombre est plus grand.",
+  "num": "Maintenant, tape le résultat.",
+  "sol": "{a} = {b}."
 }

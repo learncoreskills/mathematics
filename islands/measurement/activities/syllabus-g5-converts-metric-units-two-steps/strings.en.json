@@ -1,3 +1,9 @@
 {
-  "label": "Converting Metric Units (Two Steps)"
+  "label": "Rewind the Converter",
+  "intro": "Mètro's converter only shows what comes out. Find what went in!",
+  "description": "Mètro's converter only shows what comes out. Find what went in!",
+  "goal": "It came out as {out}. How many {u} went in?",
+  "went": "Went in: ? {u}",
+  "hint": "Run it forwards: {a} gives {r}, not {out}.",
+  "sol": "{a} went in."
 }

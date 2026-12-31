@@ -1,3 +1,12 @@
 {
-  "label": "L-Shape Split"
+  "label": "Cutting Line",
+  "intro": "Cut Mètro's L garden into two rectangles to find its area.",
+  "goal": "Choose a cut. Type the area of each part, then the total.",
+  "cutH": "Cut across",
+  "cutV": "Cut down",
+  "part": "part",
+  "total": "total",
+  "hint": "Each part is a rectangle: multiply its two sides. Work out any side that has no label.",
+  "sol": "The total area is {t}.",
+  "description": "Cut Mètro's L garden into two rectangles to find its area."
 }

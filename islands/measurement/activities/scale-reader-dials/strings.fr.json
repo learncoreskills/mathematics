@@ -1,3 +1,13 @@
 {
-  "label": "Lire la balance à cadran"
+  "label": "Le duel des cadrans",
+  "intro": "Lis les deux cadrans. Quel colis est le plus lourd ?",
+  "description": "Lis les deux cadrans. Quel colis est le plus lourd ?",
+  "goal": "Quel cadran montre le colis le plus lourd ?",
+  "goalD": "Lequel est le plus lourd, et de combien de grammes ?",
+  "a": "Gauche",
+  "b": "Droite",
+  "same": "Pareil",
+  "diff": "Écart",
+  "hint": "Compte les traits entre deux nombres pour savoir ce que vaut un trait.",
+  "sol": "À gauche {a}, à droite {b}."
 }

@@ -1,3 +1,9 @@
 {
-  "label": "Couvrir le sol"
+  "label": "Couvre le tapis",
+  "intro": "Pose des carreaux sur le tapis de Mètro et trouve son aire.",
+  "goal": "Pose les carreaux. Quelle est l'aire du tapis ?",
+  "goalHalf": "Quelle est l'aire ? Deux demi-carreaux font un carré.",
+  "hint": "Compte rangée par rangée. Chaque carreau fait 1 {u}.",
+  "sol": "L'aire est de {a}.",
+  "description": "Pose des carreaux sur le tapis de Mètro et trouve son aire."
 }

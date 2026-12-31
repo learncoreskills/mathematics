@@ -1,3 +1,10 @@
 {
-  "label": "Volume of a Cuboid"
+  "label": "Missing Edge Box",
+  "intro": "The crate's volume is known. Stretch the missing edge.",
+  "description": "The crate's volume is known. Stretch the missing edge.",
+  "goal": "The crate holds {v}. How long is the missing edge?",
+  "base": "base {b}",
+  "less": "The layers leave space: {a} is less than {v}.",
+  "more": "The crate overflows: {a} is more than {v}.",
+  "sol": "The edge is {e}: {a} × {e} = {v}."
 }

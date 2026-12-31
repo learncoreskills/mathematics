@@ -1,3 +1,15 @@
 {
-  "label": "Même aire, périmètre différent"
+  "label": "Découpe le terrain",
+  "intro": "Mètro scie le terrain. Qu'est-ce qui change : l'aire, la clôture ?",
+  "description": "Mètro scie le terrain. Qu'est-ce qui change : l'aire, la clôture ?",
+  "goal": "Le morceau en pointillé est {w}. Que deviennent l'aire et la clôture ?",
+  "off": "enlevé",
+  "on": "ajouté",
+  "area": "Aire",
+  "fence": "Clôture",
+  "up": "augmente",
+  "down": "diminue",
+  "same": "pareil",
+  "hint": "Fais glisser les nouveaux bouts de clôture et compare-les avec ceux qu'ils remplacent.",
+  "sol": "Aire : {a}. Clôture : {f} ({p} avant, {q} après)."
 }

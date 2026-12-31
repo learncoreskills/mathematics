@@ -1,3 +1,11 @@
 {
-  "label": "Aire des triangles et des parallélogrammes"
+  "label": "Triangle et parallélogramme",
+  "intro": "Calcule les deux terrains. Lequel est le plus grand ?",
+  "description": "Calcule les deux terrains. Lequel est le plus grand ?",
+  "goal": "Tape les deux aires, puis touche le plus grand terrain ou « pareil ».",
+  "T": "triangle",
+  "P": "parallélogramme",
+  "same": "pareil",
+  "hint": "Deux copies du triangle font un parallélogramme : le triangle vaut la moitié de base × hauteur.",
+  "sol": "Triangle : {t}. Parallélogramme : {p}."
 }

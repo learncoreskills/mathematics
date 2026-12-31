@@ -1,3 +1,21 @@
 {
-  "label": "Full, Half Full, Empty"
+  "label": "Tall or Wide?",
+  "intro": "Watch the water move and say if there is more, less or the same.",
+  "goal": "Watch Mètro pour. In the last container, is there more, less or the same amount of water as at the start?",
+  "more": "more",
+  "less": "less",
+  "same": "the same amount",
+  "glass": "tall glass",
+  "dish": "wide dish",
+  "jug": "jug",
+  "bowl": "bowl",
+  "vase": "vase",
+  "tray": "tray",
+  "again": "watch again",
+  "hintSame": "Nothing was spilled or added: a new shape does not change the amount.",
+  "hintLess": "Some water was spilled: there is less.",
+  "hintMore": "A cup of water was added: there is more.",
+  "hintNet": "Look at each pour: count what was spilled and what was added.",
+  "sol": "Only spilling or adding changes the amount.",
+  "description": "Watch the water move and say if there is more, less or the same."
 }

@@ -1,3 +1,18 @@
 {
-  "label": "Imperial & Metric Units"
+  "label": "Dial the Rule",
+  "intro": "Turn the dial until the old units and the metric units line up.",
+  "description": "Turn the dial until the old units and the metric units line up.",
+  "goal": "1 {u} is about how many {m}? Turn the dial to fit all the pairs.",
+  "apply": "Turn the dial to fit the pairs, then find {a} in {m}.",
+  "dial": "times about",
+  "in": "inch",
+  "ft": "foot",
+  "yd": "yard",
+  "mi": "mile",
+  "lb": "pound",
+  "oz": "ounce",
+  "pt": "pint",
+  "num": "The dial is right. Now check your own number.",
+  "hint": "The far pair does not line up: {a} × {f} is {b}.",
+  "sol": "1 {u} ≈ {f}."
 }

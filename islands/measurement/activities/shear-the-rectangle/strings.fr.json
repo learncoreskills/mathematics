@@ -1,4 +1,11 @@
 {
-  "label": "Du parallélogramme au rectangle",
-  "description": "Glisse une tranche d'un parallélogramme pour faire un rectangle, puis trouve son aire."
+  "label": "Pousse le rectangle",
+  "intro": "Mètro pousse et tire un cadre. Que devient son aire ?",
+  "description": "Mètro pousse et tire un cadre. Que devient son aire ?",
+  "goal": "Le rectangle en pointillé devient la forme jaune. Aire plus grande, plus petite ou pareille ? Tape la nouvelle aire.",
+  "up": "plus grande",
+  "down": "plus petite",
+  "same": "pareille",
+  "hint": "Coupe le triangle et déplace-le : un rectangle de {b} sur {h}. Avant : {a}.",
+  "sol": "Nouvelle aire : {b} × {h} = {a}."
 }

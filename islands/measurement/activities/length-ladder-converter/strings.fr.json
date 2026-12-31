@@ -1,3 +1,17 @@
 {
-  "label": "L'échelle des longueurs"
+  "label": "Fais glisser les chiffres",
+  "intro": "Fais glisser les chiffres pour changer d'unité.",
+  "description": "Fais glisser les chiffres pour changer d'unité.",
+  "goal": "Fais glisser les chiffres pour écrire {q} en {u}.",
+  "left": "Vers la gauche",
+  "right": "Vers la droite",
+  "hint": "1 {big} = {f} {small}. Chaque glissement rend le nombre dix fois plus grand ou plus petit.",
+  "sol": "{q} = {a}.",
+  "th": "UM",
+  "h": "C",
+  "t": "D",
+  "o": "U",
+  "td": "d",
+  "hd": "c",
+  "thd": "m"
 }

@@ -1,3 +1,10 @@
 {
-  "label": "Measuring Perimeter"
+  "label": "Just Enough Labels",
+  "intro": "Keep only the labels Mètro needs to find the way round.",
+  "goal": "Take away every label you do not need (keep the fewest), then type the perimeter.",
+  "spare": "You still keep a label you do not need.",
+  "lost": "A length you need is missing now.",
+  "add": "The labels are fine. Add every side of the way round.",
+  "sol": "Keep {a} and {b}. The perimeter is {p}.",
+  "description": "Keep only the labels Mètro needs to find the way round."
 }

@@ -1,3 +1,10 @@
 {
-  "label": "Lire un thermomètre"
+  "label": "Chauffe le thermomètre",
+  "intro": "Règle le thermomètre selon le panneau météo.",
+  "description": "Règle le thermomètre selon le panneau météo.",
+  "goal": "Règle le thermomètre à {n}.",
+  "warmer": "Mets {d} degrés de plus que la marque en pointillés.",
+  "colder": "Mets {d} degrés de moins que la marque en pointillés.",
+  "hint": "Trouve les nombres sur le côté, puis compte un trait par degré.",
+  "sol": "Il doit indiquer {n}."
 }

@@ -1,4 +1,21 @@
 {
   "label": "String Around It",
-  "description": "Name the radius, diameter and circumference, then use a string's length to find the diameter."
+  "intro": "Name the parts of the circle and wrap the string with Mètro.",
+  "description": "Name the parts of the circle and wrap the string with Mètro.",
+  "r": "radius",
+  "d": "diameter",
+  "c": "circumference",
+  "goalTag": "Name each marked part. Then: about how many diameters go round?",
+  "goalDef": "Which part is {def}? And about how many diameters go round?",
+  "defr": "a line from the centre to the edge",
+  "defd": "a line from edge to edge through the centre",
+  "defc": "the whole way round the edge",
+  "lay": "Lay one more diameter",
+  "two": "about 2",
+  "three": "3 and a bit",
+  "four": "about 4",
+  "six": "about 6",
+  "x": "other line",
+  "hint": "Lay diameters along the string: how many fit?",
+  "sol": "The way round is 3 diameters and a bit."
 }

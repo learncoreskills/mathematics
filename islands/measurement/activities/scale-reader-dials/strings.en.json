@@ -1,3 +1,13 @@
 {
-  "label": "Scale Reader"
+  "label": "Dial Duel",
+  "intro": "Read both dials. Which parcel is heavier?",
+  "description": "Read both dials. Which parcel is heavier?",
+  "goal": "Which dial shows the heavier parcel?",
+  "goalD": "Which is heavier, and by how many grams?",
+  "a": "Left",
+  "b": "Right",
+  "same": "Same",
+  "diff": "Difference",
+  "hint": "Count the ticks between two numbers to know what one tick is worth.",
+  "sol": "Left {a}, right {b}."
 }

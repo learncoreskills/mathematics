@@ -1,3 +1,10 @@
 {
-  "label": "Converting Metric Units"
+  "label": "Bundle the Centimetres",
+  "intro": "Pack Mètro's heap into big unit crates.",
+  "goal": "Pack {w} into crates of 1 {big}. How many {big}, and how many {small} are left?",
+  "pack": "Pack a crate",
+  "unpack": "Unpack",
+  "hint": "1 {big} is {f} {small}. Make full crates, then count what is left.",
+  "sol": "It is {a} {big} and {b} {small}.",
+  "description": "Pack Mètro's heap into big unit crates."
 }

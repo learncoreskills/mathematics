@@ -1,3 +1,15 @@
 {
-  "label": "Measurement Problems"
+  "label": "Ribbon Snips",
+  "intro": "Snip the ribbon into equal pieces.",
+  "description": "Snip the ribbon into equal pieces.",
+  "goal": "The ribbon is {l}. Cut pieces of {p}. How many pieces, and how much is left?",
+  "goalJ": "Ribbon {l}, pieces of {p}. How many pieces, how much is left, and how long are {k} pieces joined?",
+  "snip": "Snip",
+  "undo": "Undo",
+  "short": "What is left is too short for another piece.",
+  "pieces": "Pieces",
+  "left": "Left (cm)",
+  "joined": "Joined (cm)",
+  "hint": "Take away one piece at a time until no other piece fits. Work in cm.",
+  "sol": "{n} pieces, {r} left."
 }

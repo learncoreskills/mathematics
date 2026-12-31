@@ -1,4 +1,11 @@
 {
   "label": "Layer Counter",
-  "description": "Count how many layers make a total volume, then check by stacking them back up."
+  "intro": "Carry layers up the lighthouse and find the volume.",
+  "description": "Carry layers up the lighthouse and find the volume.",
+  "goalV": "Each layer is {a} × {b} cm and 1 cm thick. The shaft is {h} high. What volume fills it?",
+  "goalH": "Each layer is {a} × {b} cm and 1 cm thick. The volume is {v}. How high is the stack (cm)?",
+  "add": "Add a layer",
+  "remove": "Take one off",
+  "hint": "Each layer holds {x}. Add the layers.",
+  "sol": "{x} × {h} = {v}."
 }

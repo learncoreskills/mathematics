@@ -1,3 +1,10 @@
 {
-  "label": "How Much Longer?"
+  "label": "Stretch the Gap",
+  "intro": "How much longer is one ribbon? Stretch Mètro over the extra part.",
+  "description": "How much longer is one ribbon? Stretch Mètro over the extra part.",
+  "goal": "How much longer is the long ribbon?",
+  "stretch": "Stretch",
+  "shrink": "Shrink",
+  "hint": "Short ribbon plus the difference must reach the long one.",
+  "sol": "It is {n} longer."
 }

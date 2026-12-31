@@ -1,3 +1,15 @@
 {
-  "label": "Same Area Different Perimeter"
+  "label": "Notch the Plot",
+  "intro": "Mètro saws the plot. What changes: the area, the fence?",
+  "description": "Mètro saws the plot. What changes: the area, the fence?",
+  "goal": "The striped piece is {w}. What happens to the area and to the fence?",
+  "off": "cut off",
+  "on": "added",
+  "area": "Area",
+  "fence": "Fence",
+  "up": "up",
+  "down": "down",
+  "same": "same",
+  "hint": "Slide the new fence pieces out and compare them with the old ones they replace.",
+  "sol": "Area {a}, fence {f}: {p} before, {q} after."
 }

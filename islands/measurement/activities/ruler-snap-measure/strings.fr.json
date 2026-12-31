@@ -1,3 +1,16 @@
 {
-  "label": "Mesure à la règle en un clin d'œil"
+  "label": "La règle magique",
+  "intro": "Place les objets sur la règle de Mètro et trouve leur longueur.",
+  "description": "Place les objets sur la règle de Mètro et trouve leur longueur.",
+  "pencil": "crayon",
+  "shell": "coquillage",
+  "key": "clé",
+  "goalSnap": "Glisse l'objet ({thing}) sur le 0. Quelle est sa longueur ?",
+  "goalNear": "Glisse l'objet ({thing}) sur le 0. Quelle longueur, au centimètre près ?",
+  "goalStuck": "L'objet ({thing}) est coincé. Quelle est sa longueur ?",
+  "hintSnap": "Mets le début sur le 0, puis regarde où est la fin.",
+  "hintNear": "Regarde la fin : quelle marque des centimètres est la plus proche ?",
+  "hintStuck": "Il commence à {a} et finit à {b}. Compte les espaces entre les deux.",
+  "sol": "La longueur est de {n} cm.",
+  "solNear": "La longueur est d'environ {n} cm."
 }

@@ -1,3 +1,11 @@
 {
-  "label": "Split the L"
+  "label": "Fill the Notch",
+  "intro": "Fill the missing corner, then find the L's area.",
+  "description": "Fill the missing corner, then find the L's area.",
+  "goal": "Size the corner piece. Then give the big rectangle, the corner and the L areas.",
+  "big": "Big",
+  "corner": "Corner",
+  "l": "L",
+  "hint": "The corner is what the big rectangle has that the L does not: L = big − corner.",
+  "sol": "Big {b}, corner {c}, L {l} squares."
 }

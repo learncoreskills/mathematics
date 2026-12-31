@@ -1,4 +1,14 @@
 {
-  "label": "Quel cercle est le plus grand ?",
-  "description": "Change le rayon d'un cercle et prédis combien de fois son aire devient plus grande ou plus petite."
+  "label": "Agrandis le tapis",
+  "intro": "Tire sur les franges jusqu'à ce que le tapis couvre ce que Mètro demande.",
+  "description": "Tire sur les franges jusqu'à ce que le tapis couvre ce que Mètro demande.",
+  "goal": "Le rayon du tapis est {r}. Fais un tapis qui couvre {k} l'aire. Quel rayon ?",
+  "k4": "4 fois",
+  "k9": "9 fois",
+  "k16": "16 fois",
+  "kq": "le quart de",
+  "goalT": "Le rayon du tapis est {r}. Quel tapis couvre environ deux fois l'aire ?",
+  "radius": "Rayon (cm)",
+  "hint": "L'aire grandit avec rayon × rayon. Compte les copies de l'ancien tapis.",
+  "sol": "Le rayon est {x}."
 }

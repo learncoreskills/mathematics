@@ -1,4 +1,13 @@
 {
   "label": "Tranche le prisme",
-  "description": "Fais glisser un triangle le long d'un prisme : l'aire du triangle fois la longueur donne le volume."
+  "intro": "Coupe la boîte de fromage en deux avec le fil de Mètro.",
+  "description": "Coupe la boîte de fromage en deux avec le fil de Mètro.",
+  "goalBox": "La boîte mesure {b} × {h} × {l}. Choisis une coupe en diagonale, puis tape le volume d'une moitié.",
+  "goalPrism": "Ce prisme triangulaire a une base de {b}, une hauteur de {h} et une longueur de {l}. Quel est son volume ?",
+  "goalEdge": "La moitié de la boîte a un volume de {v}. Deux arêtes mesurent {b} et {h}. Combien mesure la troisième (cm) ?",
+  "front": "Couper devant",
+  "top": "Couper dessus",
+  "side": "Couper le côté",
+  "hint": "Les deux moitiés reforment la boîte : chacune en vaut la moitié.",
+  "sol": "{b} × {h} × {l} ÷ 2 = {v}."
 }

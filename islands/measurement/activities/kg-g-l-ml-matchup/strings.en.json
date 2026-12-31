@@ -1,3 +1,9 @@
 {
-  "label": "Units Match-Up"
+  "label": "Same Amount Families",
+  "intro": "Stack the crates that hold the same amount.",
+  "description": "Stack the crates that hold the same amount.",
+  "goal": "Sort each card into the pile with the same amount.",
+  "like": "Same as {q}",
+  "hint": "1 kg = 1000 g and 1 l = 1000 ml. Turn every card into {u}.",
+  "sol": "Every pile holds one amount."
 }

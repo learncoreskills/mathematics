@@ -1,4 +1,13 @@
 {
-  "label": "Build a Longer",
-  "description": "Count the blocks along each train and tap the longer one."
+  "label": "Longer Bridge",
+  "intro": "Mètro waits to cross. Lay rods end to end to make the path.",
+  "description": "Mètro waits to cross. Lay rods end to end to make the path.",
+  "listen": "Listen",
+  "goal.longer": "Build a path longer than the plank. Tap the rods.",
+  "goal.between": "Build a path longer than the plank, but shorter than the post. Tap the rods.",
+  "goal.under": "Build a path shorter than the plank, but longer than the little post. Tap the rods.",
+  "rod": "rod {n}",
+  "hint.short": "Look, left ends lined up: it is too short.",
+  "hint.long": "Look, left ends lined up: it is too long.",
+  "sol": "Here is a path that works."
 }

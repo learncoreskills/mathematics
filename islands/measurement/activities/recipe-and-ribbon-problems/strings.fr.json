@@ -1,3 +1,14 @@
 {
-  "label": "Recette et ruban"
+  "label": "La boulangerie en grand",
+  "intro": "Agrandis la recette pour la grosse commande.",
+  "description": "Agrandis la recette pour la grosse commande.",
+  "goal": "La recette est pour 4. Verse assez pour {n}.",
+  "flour": "farine",
+  "sugar": "sucre",
+  "milk": "lait",
+  "undo": "Retirer",
+  "empty": "bol vide",
+  "add": "mesure de {q}",
+  "hint": "{n}, c'est {f} fois 4. Prends {f} fois plus de chaque ingrédient.",
+  "sol": "Chaque quantité × {f}."
 }

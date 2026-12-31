@@ -1,3 +1,12 @@
 {
-  "label": "Same Area, New Fence"
+  "label": "Squares Shuffle",
+  "intro": "Move the tiles to find the right fence.",
+  "description": "Move the tiles to find the right fence.",
+  "same": "Make a rectangle of {a} tiles with a fence of {p}.",
+  "long": "Make a rectangle of {a} tiles with the longest fence.",
+  "short": "Make a rectangle of {a} tiles with the shortest fence.",
+  "row": "Tiles in a row",
+  "hint": "Fill every row to make a rectangle, then walk round it: 2 × (length + width).",
+  "fence": "Its fence is {p}.",
+  "sol": "{w} by {h}: fence {p}."
 }

@@ -1,3 +1,10 @@
 {
-  "label": "Convertir les unités métriques"
+  "label": "Les paquets de centimètres",
+  "intro": "Range le tas de Mètro dans des caisses de grandes unités.",
+  "goal": "Range {w} dans des caisses de 1 {big}. Combien de {big}, et combien de {small} en plus ?",
+  "pack": "Remplir une caisse",
+  "unpack": "Vider",
+  "hint": "1 {big}, c'est {f} {small}. Fais des caisses pleines, puis compte le reste.",
+  "sol": "C'est {a} {big} et {b} {small}.",
+  "description": "Range le tas de Mètro dans des caisses de grandes unités."
 }

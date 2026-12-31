@@ -1,4 +1,12 @@
 {
-  "label": "Circumference Estimate Check",
-  "description": "Estimate a circumference with 3, then check it with 3.14."
+  "label": "Round and Check",
+  "intro": "Guess the way round the life ring, then work it out exactly.",
+  "description": "Guess the way round the life ring, then work it out exactly.",
+  "goalD": "Diameter {x}. Tap the quick estimate (×3), then type the circumference (π = 3.14).",
+  "goalR": "Radius {x}. Tap the quick estimate (×3), then type the circumference (π = 3.14).",
+  "goalF": "The way round is {x}. Tap the quick estimate (÷3), then type the diameter (π = 3.14).",
+  "about": "about {x}",
+  "hint": "Go about 3 diameters and a bit round the ring.",
+  "solC": "3.14 × {d} = {c}.",
+  "solD": "{c} ÷ 3.14 = {d}."
 }

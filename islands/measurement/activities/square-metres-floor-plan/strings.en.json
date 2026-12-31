@@ -1,3 +1,11 @@
 {
-  "label": "Floor Plan"
+  "label": "Carpet Shop",
+  "intro": "Pick the carpet that fits the floor.",
+  "description": "Pick the carpet that fits the floor.",
+  "goal": "Which carpet covers this floor exactly?",
+  "goal2": "Which carpet covers both rooms exactly?",
+  "hint": "Area = length × width, in metres. Count the square metres, not the way round.",
+  "short": "This carpet is too small.",
+  "big": "This carpet is too big and climbs the wall.",
+  "sol": "The floor is {a}."
 }

@@ -1,3 +1,8 @@
 {
-  "label": "Les étiquettes manquantes"
+  "label": "Les repères manquants",
+  "intro": "Remets les nombres perdus sur la jauge de Mètro.",
+  "goal": "Place un nombre sur chaque repère avec une lettre.",
+  "hint": "Tous les sauts sont égaux. {p} sauts vont de {a} à {b}.",
+  "sol": "Chaque saut vaut {j} : {v}.",
+  "description": "Remets les nombres perdus sur la jauge de Mètro."
 }

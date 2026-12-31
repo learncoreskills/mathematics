@@ -1,3 +1,9 @@
 {
-  "label": "Which holds more"
+  "label": "Le duel des cruches",
+  "intro": "Quelle cruche contient le plus ? Nourris le crocodile de Mètro.",
+  "goal": "Place <, > ou = entre chaque paire de cruches.",
+  "pair": "paire",
+  "hint": "1 l, c'est 1 000 ml. Compare en millilitres.",
+  "sol": "Les signes sont {s}.",
+  "description": "Quelle cruche contient le plus ? Nourris le crocodile de Mètro."
 }

@@ -1,3 +1,16 @@
 {
-  "label": "L'enquêteur du côté manquant"
+  "label": "Les rectangles suspects",
+  "intro": "Trouve le seul rectangle qui correspond aux indices.",
+  "description": "Trouve le seul rectangle qui correspond aux indices.",
+  "goal": "Quel suspect a {c} ?",
+  "area": "une aire de {q}",
+  "per": "un tour de {q}",
+  "and": "{a} et {b}",
+  "sideIs": "côté {q}",
+  "aIs": "aire {q}",
+  "pIs": "tour {q}",
+  "suspect": "Suspect {n}",
+  "hint": "Trouve d'abord le côté caché : aire ÷ côté, ou la moitié du tour moins le côté.",
+  "sol": "Suspect {n} : {a} sur {b}.",
+  "shows": "Suspect {n} : {a} × {b}, aire {s}, tour {p}."
 }

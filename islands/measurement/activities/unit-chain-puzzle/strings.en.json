@@ -1,4 +1,10 @@
 {
   "label": "Unit Chain Puzzle",
-  "description": "Build a chain of unit fractions that cancels the old units and gives the new ones."
+  "intro": "Forge the unit chain: link the tiles so units cancel.",
+  "description": "Forge the unit chain: link the tiles so units cancel.",
+  "goalMass": "The metal has a density of {d}. The block is {v}. Pick the tiles so only g stays, then type the mass.",
+  "goalVol": "The metal has a density of {d}. The block weighs {m}. Pick the tiles so only cm³ stays, then type the volume.",
+  "goalSpeed": "Change {s} into m/min. Pick three tiles, then type the value.",
+  "hint": "A unit on top cancels the same unit underneath. The loose unit must be the one we want.",
+  "sol": "{x}."
 }

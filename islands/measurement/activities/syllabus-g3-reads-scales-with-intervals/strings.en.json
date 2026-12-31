@@ -1,3 +1,10 @@
 {
-  "label": "Reading Scales"
+  "label": "Snail Skip-Count",
+  "intro": "Help the snail read the marks on Mètro's post.",
+  "goal": "What number is at the arrow?",
+  "up": "Snail up",
+  "down": "Snail down",
+  "hint": "Find what one jump is worth: 5 jumps go from {a} to {b}.",
+  "sol": "The arrow is at {v}.",
+  "description": "Help the snail read the marks on Mètro's post."
 }
