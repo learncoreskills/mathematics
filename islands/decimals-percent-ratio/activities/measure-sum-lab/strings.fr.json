@@ -1,3 +1,18 @@
 {
-  "label": "Laboratoire des sommes de mesures"
+  "label": "Le coupeur de rubans",
+  "intro": "Coupe et attache des rubans pour fermer les pots de Loupiot.",
+  "goal": "Dessine le travail, puis tape la réponse.",
+  "cut": "Un ruban mesure {a}. Loupiot en coupe {b}. Quelle longueur reste-t-il ?",
+  "join": "Loupiot attache des rubans de {a} et {b}. Quelle est la longueur du nouveau ruban ?",
+  "join3": "Loupiot attache des rubans de {a}, {b} et {c}. Quelle est la longueur du nouveau ruban ?",
+  "buy": "Un ruban coûte {a}, un autre {b}. Combien pour les deux ?",
+  "buy3": "Trois rubans coûtent {a}, {b} et {c}. Combien en tout ?",
+  "cheaper": "Un ruban coûte {a}, un autre {b}. De combien le premier est-il plus cher ?",
+  "change": "Loupiot paie avec {a} un ruban qui coûte {b}. Combien lui rend-on ?",
+  "doCut": "Couper",
+  "doJoin": "Attacher",
+  "lined": "virgules alignées",
+  "works": "La réponse est {n}.",
+  "why": "Aligne les virgules, complète avec des zéros, puis calcule à partir de la droite.",
+  "description": "Coupe et attache des rubans pour fermer les pots de Loupiot."
 }

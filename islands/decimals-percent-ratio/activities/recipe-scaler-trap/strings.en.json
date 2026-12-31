@@ -1,4 +1,11 @@
 {
-  "label": "Recipe Scaler Trap",
-  "description": "Fix a recipe a pupil scaled by adding, using one multiplying factor instead."
+  "label": "The Watery Lemonade",
+  "description": "Someone added instead of multiplying. Fix the recipe.",
+  "intro": "Someone added instead of multiplying. Fix the recipe.",
+  "goal": "{a} jugs: {recipe}. Make {b} jugs. The amounts below were made by adding {d}: fix them.",
+  "goalLess": "{a} jugs: {recipe}. Make {b} jugs. The amounts below were made by taking {d} away: fix them.",
+  "lemons": "🍋 lemons",
+  "sugar": "🥄 sugar",
+  "water": "💧 water",
+  "why": "One jug needs {one}. Then copy that {b} times."
 }

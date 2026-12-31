@@ -1,3 +1,18 @@
 {
-  "label": "Measure Sum Lab"
+  "label": "Ribbon Cutter",
+  "intro": "Cut and join ribbons to tie Loupiot's lids.",
+  "goal": "Draw the job, then type the answer.",
+  "cut": "A ribbon is {a}. Loupiot cuts off {b}. How long is what is left?",
+  "join": "Loupiot joins ribbons of {a} and {b}. How long is the new ribbon?",
+  "join3": "Loupiot joins ribbons of {a}, {b} and {c}. How long is the new ribbon?",
+  "buy": "One ribbon costs {a}, another {b}. How much for both?",
+  "buy3": "Three ribbons cost {a}, {b} and {c}. How much in all?",
+  "cheaper": "One ribbon costs {a}, another {b}. How much more is the first?",
+  "change": "Loupiot pays with {a} for a ribbon that costs {b}. How much change?",
+  "doCut": "Cut",
+  "doJoin": "Join",
+  "lined": "points lined up",
+  "works": "The answer is {n}.",
+  "why": "Line up the decimal points, fill with zeros, then work from the right.",
+  "description": "Cut and join ribbons to tie Loupiot's lids."
 }

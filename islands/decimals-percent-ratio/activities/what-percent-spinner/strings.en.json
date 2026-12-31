@@ -1,4 +1,15 @@
 {
-  "label": "What Percent?",
-  "description": "Turn a part and a whole into a fraction, then into a percent."
+  "label": "Wedge Winder",
+  "intro": "Wind the wedge over Loupiot's slices, then say what percent of the pie it is.",
+  "description": "Wind the wedge over Loupiot's slices, then say what percent of the pie it is.",
+  "goal": "Loupiot orders {n} of the {total} slices. Wind the wedge, then type that percent.",
+  "goalRest": "Loupiot orders {n} of the {total} slices. Wind the wedge, then type the percent NOT eaten.",
+  "type": "Percent:",
+  "pie": "A pie cut in {n} equal slices",
+  "wind": "Wind {n} more",
+  "unwind": "Unwind {n}",
+  "chunks": "{g} equal chunks of {each}. The order fills {k}.",
+  "count": "Count the wedge: it must cover {n} slices.",
+  "hint": "Count the chunks in the order.",
+  "hintRest": "Count the chunks that are left."
 }

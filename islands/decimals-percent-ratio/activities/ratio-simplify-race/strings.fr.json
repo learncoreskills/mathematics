@@ -1,4 +1,12 @@
 {
-  "label": "Simplifie le rapport",
-  "description": "Divise chaque terme d'un rapport par le même nombre pour atteindre sa forme la plus simple."
+  "label": "Le rayon rétrécisseur",
+  "intro": "Rétrécis les bocaux avec le rayon jusqu'à ce que le rapport ne puisse plus diminuer.",
+  "description": "Rétrécis les bocaux avec le rayon jusqu'à ce que le rapport ne puisse plus diminuer.",
+  "goal": "Réduis {ratio} à sa forme la plus simple. Choisis un nombre, tire, puis vérifie.",
+  "by": "Diviser par",
+  "fire": "Tirer",
+  "undo": "Annuler",
+  "fizzle": "Pschitt ! {n} ne divise pas tous les bocaux.",
+  "more": "Pas fini : on peut encore diviser chaque bocal par {n}.",
+  "wrong": "Annule et réessaie."
 }

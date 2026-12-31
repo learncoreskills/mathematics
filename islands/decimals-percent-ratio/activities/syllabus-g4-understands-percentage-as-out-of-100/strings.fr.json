@@ -1,3 +1,10 @@
 {
-  "label": "Pourcentage : sur 100"
+  "label": "Les leviers des pourcents",
+  "intro": "Tire les leviers pour que le pressoir donne juste la bonne part.",
+  "goal": "Le pressoir contient {a} mL. Loupiot en veut {p}. Règle les leviers.",
+  "works": "Tire 50 % : {f}, 10 % : {t}, 1 % : {o}.",
+  "cup": "{a} mL = 100 tasses de {one} mL",
+  "cups": "{c} tasses = {ml} mL, tiré {n}",
+  "why": "Tes leviers donnent {got}. Loupiot veut {p}.",
+  "description": "Tire les leviers pour que le pressoir donne juste la bonne part."
 }

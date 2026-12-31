@@ -1,0 +1,45 @@
+{
+  "id": "proportia",
+  "name": {
+    "en": "Proportia",
+    "fr": "Proportia"
+  },
+  "subjectArea": "ratio",
+  "mood": "A warm market kitchen where recipes grow and shrink, growing with the child.",
+  "mascot": "🍲",
+  "props": [
+    "🥣",
+    "🥄",
+    "🫙",
+    "🏷️",
+    "⚖️"
+  ],
+  "voice": "Loupiot the soup cook has an order to serve. Warm and curious. Celebrate trying.",
+  "rules": [
+    "Use only the theme tokens (var(--...)) for colour; never write a colour literal.",
+    "Every colour also carries a shape, so colour alone never matters.",
+    "Pouring, scaling and splitting are the maths."
+  ],
+  "variants": {
+    "g3": {
+      "--bg-top": "#ffd9a0",
+      "--bg-mid": "#fff0d6",
+      "--ground": "#c9975a"
+    },
+    "g4": {
+      "--bg-top": "#a8e0d2",
+      "--bg-mid": "#e3f7f1",
+      "--ground": "#b98a5e"
+    },
+    "g5": {
+      "--bg-top": "#f7b7a0",
+      "--bg-mid": "#fde5da",
+      "--ground": "#a97c5c"
+    },
+    "g6": {
+      "--bg-top": "#9bb4e0",
+      "--bg-mid": "#dce6f8",
+      "--ground": "#8a7a6a"
+    }
+  }
+}

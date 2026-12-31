@@ -1,3 +1,13 @@
 {
-  "label": "Decimal between hunt"
+  "label": "La chasse entre deux bouées",
+  "intro": "Lance ton hameçon entre les deux bouées.",
+  "goal": "Tape un nombre entre les bouées.",
+  "any": "Tape un nombre entre {a} et {b}.",
+  "big": "Tape le plus grand nombre à 3 décimales situé entre {a} et {b}.",
+  "between": "Bouées {a} et {b}",
+  "yours": "le tien : {n}",
+  "works": "{n} convient.",
+  "why": "Ajoute des zéros aux deux bouées. Il y a beaucoup de nombres entre les deux.",
+  "whyBig": "Va juste sous la deuxième bouée : un millième de moins.",
+  "description": "Lance ton hameçon entre les deux bouées."
 }

@@ -1,3 +1,13 @@
 {
-  "label": "Hundred Grid Slider"
+  "label": "Grid Slider",
+  "intro": "Paint the dumplings Loupiot wants to steam.",
+  "goal": "Paint the tray, then type the number.",
+  "paint": "Steam {p} of the tray. Paint it, then type how many out of 100.",
+  "leave": "Leave {p} of the tray unpainted. Paint the rest, then type how many out of 100 you painted.",
+  "out": "__ out of 100 painted",
+  "works": "Paint {n} out of 100.",
+  "count": "You painted {r} rows of ten and {s} singles: {n} out of 100.",
+  "why": "A percent is how many out of 100.",
+  "whyLeave": "The whole tray is 100 out of 100. Take away the part to leave.",
+  "description": "Paint the dumplings Loupiot wants to steam."
 }

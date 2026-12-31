@@ -1,3 +1,18 @@
 {
-  "label": "Duel de décimaux"
+  "label": "Le distributeur de chiffres",
+  "intro": "Pose tes cartes chiffres pour gagner le ruban.",
+  "goal": "Pose tes cartes.",
+  "beat": "Forme un nombre plus grand que {n}.",
+  "just": "Dépasse {n} d'aussi peu que possible.",
+  "under": "Reste sous {n}, le plus près possible.",
+  "his": "Loupiot",
+  "yours": "Toi",
+  "slot": "Case {n}",
+  "works": "{n} convient.",
+  "why": "Compare rang par rang, à partir de la gauche. Le chiffre entouré est la première différence.",
+  "u": "unités",
+  "t": "dixièmes",
+  "h": "centièmes",
+  "th": "millièmes",
+  "description": "Pose tes cartes chiffres pour gagner le ruban."
 }

@@ -1,4 +1,17 @@
 {
-  "label": "Associe pourcentage et multiplicateur",
-  "description": "Associe chaque variation comme +40 % ou −15 % au nombre par lequel on multiplie."
+  "label": "Tamponne l'enseigne",
+  "description": "Donne à chaque enseigne son tampon multiplicateur.",
+  "intro": "Donne à chaque enseigne son tampon multiplicateur.",
+  "goal": "Touche un tampon, puis l'enseigne qui veut dire la même chose.",
+  "off": "{p} de remise",
+  "more": "{p} en plus",
+  "of": "{p} du prix",
+  "pays": "Tu paies {p}",
+  "double": "Le double du prix",
+  "fifth": "Un cinquième en plus",
+  "quarter": "Un quart de remise",
+  "stamps": "Tampons",
+  "sign": "Enseigne",
+  "gives": "Enseigne : {a}. Ton tampon : {b}.",
+  "why": "Essaie chaque enseigne sur un prix de 100."
 }

@@ -1,3 +1,10 @@
 {
-  "label": "Decimal Number Line Jump"
+  "label": "Lily Line Hop",
+  "intro": "Help the frog hop: put each lily pad at its place on the pond line.",
+  "goal": "Put all three lily pads on the line from {a} to {b}. Tap a pad, move the marker, then Place.",
+  "place": "Place",
+  "pad": "Lily pad {n}",
+  "lens": "Magnifier",
+  "why": "First count the tenth posts, then count the little hundredths.",
+  "description": "Help the frog hop: put each lily pad at its place on the pond line."
 }

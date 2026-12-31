@@ -1,3 +1,12 @@
 {
-  "label": "Quarter coin decimals"
+  "label": "Le bocal à pièces",
+  "intro": "Mets des pièces dans le bocal pour payer le prix. Touche une pièce pour la mettre ou l'enlever.",
+  "goal": "Mets exactement {price} dans le bocal.",
+  "goalN": "Mets exactement {price} dans le bocal, avec exactement {n} pièces.",
+  "goalOne": "Mets exactement {price} dans le bocal, avec exactement 1 pièce.",
+  "add": "Mettre {coin}",
+  "take": "Enlever {coin}",
+  "jar": "Bocal",
+  "why": "Quatre pièces de 0,25 $ font un dollar. Tu as mis {total}.",
+  "description": "Mets des pièces dans le bocal pour payer le prix. Touche une pièce pour la mettre ou l'enlever."
 }

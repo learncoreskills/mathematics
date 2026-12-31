@@ -1,4 +1,14 @@
 {
-  "label": "Course de vitesses",
-  "description": "Trouve une vitesse à partir d'une distance et d'un temps, puis prévois une nouvelle distance."
+  "label": "La course de vitesse",
+  "intro": "Trouve la vitesse de la charrette à soupe, puis calcule jusqu'où ou combien de temps elle roule.",
+  "description": "Trouve la vitesse de la charrette à soupe, puis calcule jusqu'où ou combien de temps elle roule.",
+  "cartDist": "La charrette fait {d} km en {t} h. Règle sa vitesse, puis la distance parcourue en {t2} h.",
+  "cartTime": "La charrette fait {d} km en {t} h. Règle sa vitesse, puis le temps qu'il lui faut pour {far} km.",
+  "walkDist": "Loupiot marche {d} m en {t} min. Règle sa vitesse, puis la distance en {t2} min.",
+  "walkTime": "Loupiot marche {d} m en {t} min. Règle sa vitesse, puis le temps pour {far} m.",
+  "speed": "Vitesse",
+  "dist": "Distance",
+  "time": "Durée",
+  "one": "{d} {u} ÷ {t}",
+  "hint": "Découpe le trajet en morceaux de 1 {h} : trouve d'abord un morceau."
 }

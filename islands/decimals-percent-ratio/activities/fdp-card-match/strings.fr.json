@@ -1,3 +1,8 @@
 {
-  "label": "Associer les cartes fraction, décimal, pourcentage"
+  "label": "La chaîne de dominos",
+  "intro": "Relie les dominos de recettes : les deux côtés qui se touchent valent la même quantité.",
+  "description": "Enchaîne des dominos de fractions, de décimaux et de pourcentages.",
+  "goal": "Pose tous les dominos. Les côtés qui se touchent sont égaux. ↻ en retourne un.",
+  "turn": "Retourner ce domino",
+  "all": "Utilise tous les dominos pour finir la chaîne."
 }

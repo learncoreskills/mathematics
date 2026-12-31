@@ -1,3 +1,12 @@
 {
-  "label": "Decimal Pins"
+  "label": "Zoom Lens Labels",
+  "intro": "Zoom in on the ribbon and give every pin its name.",
+  "goal": "Zoom to read the pins. Tap a tag, then tap its pin.",
+  "in": "Zoom in",
+  "out": "Zoom out",
+  "pin": "{c} pin",
+  "lens": "Ribbon from {a} to {b}",
+  "order": "From left to right: {list}.",
+  "why": "Look in the lens: each small tick is one tenth of the piece you see.",
+  "description": "Zoom in on the ribbon and give every pin its name."
 }

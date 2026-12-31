@@ -1,3 +1,12 @@
 {
-  "label": "Épingles décimales"
+  "label": "La loupe aux étiquettes",
+  "intro": "Zoome sur le ruban et donne son nom à chaque épingle.",
+  "goal": "Zoome pour lire les épingles. Touche une étiquette, puis son épingle.",
+  "in": "Zoom avant",
+  "out": "Zoom arrière",
+  "pin": "Épingle {c}",
+  "lens": "Ruban de {a} à {b}",
+  "order": "De gauche à droite : {list}.",
+  "why": "Regarde dans la loupe : chaque petit trait vaut un dixième du morceau que tu vois.",
+  "description": "Zoome sur le ruban et donne son nom à chaque épingle."
 }

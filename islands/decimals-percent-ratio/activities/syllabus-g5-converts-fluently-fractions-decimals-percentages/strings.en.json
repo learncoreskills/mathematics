@@ -1,3 +1,21 @@
 {
-  "label": "Fractions, Decimals & Percentages"
+  "label": "Form Ferry",
+  "intro": "Carry a value between the Fraction, Decimal and Percent islands without changing its amount.",
+  "description": "Choose the steps that turn fractions, decimals and percents into each other.",
+  "goal": "Ferry {x} to the {g} island, then type what lands.",
+  "form_f": "Fraction",
+  "form_d": "Decimal",
+  "form_p": "Percent",
+  "div": "Top ÷ bottom",
+  "x100": "× 100",
+  "d100": "÷ 100",
+  "over": "Write over 100",
+  "x10": "× 10",
+  "swap": "Swap top and bottom",
+  "top": "Top",
+  "bottom": "Bottom",
+  "lands": "Lands:",
+  "check_f": "You need a fraction worth the same amount.",
+  "check_d": "You need a decimal worth the same amount.",
+  "check_p": "You need a percent worth the same amount."
 }

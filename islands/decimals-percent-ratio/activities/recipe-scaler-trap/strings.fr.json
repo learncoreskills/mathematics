@@ -1,4 +1,11 @@
 {
-  "label": "Le piège de la recette",
-  "description": "Corrige une recette qu'un élève a agrandie en ajoutant, avec un seul facteur multiplicatif."
+  "label": "La limonade trop pâle",
+  "description": "Quelqu'un a ajouté au lieu de multiplier. Répare la recette.",
+  "intro": "Quelqu'un a ajouté au lieu de multiplier. Répare la recette.",
+  "goal": "{a} carafes : {recipe}. Fais {b} carafes. Les quantités ci-dessous viennent d'un ajout de {d} : répare-les.",
+  "goalLess": "{a} carafes : {recipe}. Fais {b} carafes. Les quantités ci-dessous viennent d'un retrait de {d} : répare-les.",
+  "lemons": "🍋 citrons",
+  "sugar": "🥄 sucre",
+  "water": "💧 eau",
+  "why": "Une carafe demande {one}. Puis recopie {b} fois."
 }

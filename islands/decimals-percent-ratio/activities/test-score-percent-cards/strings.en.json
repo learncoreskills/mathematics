@@ -1,4 +1,12 @@
 {
-  "label": "Score Cards",
-  "description": "Match test scores like 18 out of 24 to their percent."
+  "label": "Score Showdown",
+  "intro": "Two cooks were tasted. Turn each score into a percent, then crown the better cook.",
+  "description": "Compare test scores like 18 out of 24 as percents.",
+  "goal": "Type each score as a percent, then give the crown.",
+  "of": "{a} of {b}",
+  "tie": "Tie",
+  "win_a": "A wins",
+  "win_b": "B wins",
+  "win_eq": "a tie",
+  "rule": "Both bars are the same length: cut each into 100."
 }

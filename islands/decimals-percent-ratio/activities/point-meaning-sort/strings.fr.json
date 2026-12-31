@@ -1,3 +1,10 @@
 {
-  "label": "Trier le sens du point"
+  "label": "La découpe à la virgule",
+  "intro": "Coupe chaque étiquette à la virgule, puis range les morceaux.",
+  "description": "Coupe des étiquettes de prix et de mesures à la virgule et sépare les unités entières des parties.",
+  "goal": "Touche la virgule de chaque étiquette pour la couper. Puis touche un morceau et son panier.",
+  "whole": "■ Unités entières",
+  "part": "▲ Parties",
+  "cut": "Couper {tag} à la virgule",
+  "why": "À gauche de la virgule : les unités entières. À droite : les parties."
 }

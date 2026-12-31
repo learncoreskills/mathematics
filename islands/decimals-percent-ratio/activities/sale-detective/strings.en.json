@@ -1,4 +1,17 @@
 {
-  "label": "Sale Detective",
-  "description": "Match sale signs to the price before the change by working backwards."
+  "label": "Case of the Wrong Working",
+  "description": "One cook got the old price wrong. Catch the mistake.",
+  "intro": "One cook got the old price wrong. Catch the mistake.",
+  "goalOff": "A pot costs {now} after {p} off. Tap the wrong slate, then the reason.",
+  "goalMore": "A pot costs {now} after a {p} rise. Tap the wrong slate, then the reason.",
+  "off": "{now} after {p} off",
+  "more": "{now} after a {p} rise",
+  "pct": "Took the percent of the new price",
+  "dollar": "Added or took dollars, not percent",
+  "againOff": "Discounted again",
+  "againMore": "Raised it again",
+  "cook": "Cook {n}: {work}",
+  "run": "That working gives {v}. After the change: {end}, not {now}.",
+  "fine": "That slate is right: {v} gives back {now}.",
+  "reason": "Right slate. Now think again about why it is wrong."
 }

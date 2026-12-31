@@ -1,4 +1,9 @@
 {
-  "label": "Ratio Recipe Split",
-  "description": "Match each ingredient of a recipe to its amount from a three-part ratio."
+  "label": "Three Potion Beakers",
+  "description": "Find one part, then pour each beaker its share.",
+  "intro": "Find one part, then pour each beaker its share.",
+  "goal": "Share {total} of potion in the ratio {ratio}. Type one part, then fill the beakers.",
+  "part": "One part: ? mL",
+  "marks": "Small mark = 100 mL, long mark = 500 mL.",
+  "why": "{total} = {ml} mL. Cut it into {sum} equal parts: each part is {part} mL."
 }

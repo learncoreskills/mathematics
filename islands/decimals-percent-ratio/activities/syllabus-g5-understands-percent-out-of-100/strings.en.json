@@ -1,3 +1,11 @@
 {
-  "label": "Percent Means Out of 100"
+  "label": "Mosaic Tally",
+  "intro": "Loupiot tiled the wall and forgot the recipe. Find each percent.",
+  "goal": "The wall has 100 tiles. Tap a label and type its percent. Tap tiles to tick them off.",
+  "wall": "Wall of 100 tiles",
+  "not": "not {c}",
+  "works": "{list}.",
+  "why": "Here are the {c} tiles in rows of ten: {n} out of 100.",
+  "whyNot": "There are {n} {c} tiles. All the others are the rest of 100.",
+  "description": "Loupiot tiled the wall and forgot the recipe. Find each percent."
 }

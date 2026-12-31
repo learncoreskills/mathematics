@@ -1,7 +1,6 @@
 import { readFileSync } from "node:fs";
 import { describe, expect, it } from "vitest";
 
-import abSort from "../../islands/decimals-percent-ratio/activities/add-or-multiply-sort/index.js";
 import carry from "../../islands/operations/activities/column-carry-machine/index.js";
 import crate from "../../islands/operations/activities/carry-the-crate/index.js";
 import crateManifest from "../../islands/operations/activities/carry-the-crate/activity.json";
@@ -35,7 +34,7 @@ describe("a game with neither hook", () => {
   const baseline = JSON.parse(readFileSync(new URL("./feedback.baseline.json", import.meta.url), "utf8")) as Record<string, unknown>;
 
   it("presents byte-equal to the output recorded before the change", () => {
-    for (const [name, activity] of [["column-carry-machine", carry], ["add-or-multiply-sort", abSort]] as const) {
+    for (const [name, activity] of [["column-carry-machine", carry]] as const) {
       for (const lang of ["en", "fr"] as const) {
         for (const seed of [1, 7, 42]) {
           const shown = activity.toPresentation!(activity.generateQuestion(1, seed), lang);

@@ -1,4 +1,15 @@
 {
-  "label": "Percent Detective",
-  "description": "A clue gives a part and its percent: find one block, then deduce the whole."
+  "label": "Case Bar",
+  "intro": "Detective Loupiot has a clue: a part of the pot and its percent. Find the whole.",
+  "description": "A clue gives a part and its percent: find one slice, then deduce the whole.",
+  "goal": "🕵 {a} is {p} of the pot. Fill the slices, then type one slice and the whole.",
+  "slices": "Slices of {s}",
+  "filled": "{n} slices of {s} filled",
+  "less": "Fill one slice fewer",
+  "more": "Fill one more slice",
+  "slice": "1 slice:",
+  "whole": "Whole:",
+  "share": "Share {a} over {k} slices: each slice of {s} is {v}.",
+  "copy": "The whole bar is {t} of those slices.",
+  "solution": "A slice of {s} is {v}, so the whole is {w}."
 }

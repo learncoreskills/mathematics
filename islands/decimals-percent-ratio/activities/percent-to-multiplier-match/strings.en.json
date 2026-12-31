@@ -1,4 +1,17 @@
 {
-  "label": "Percent to Multiplier Match",
-  "description": "Match each change like +40% or −15% to the number you multiply by."
+  "label": "Stamp the Sign",
+  "description": "Give each shop sign its multiplier stamp.",
+  "intro": "Give each shop sign its multiplier stamp.",
+  "goal": "Tap a stamp, then tap the sign that means the same.",
+  "off": "{p} off",
+  "more": "{p} more",
+  "of": "{p} of the price",
+  "pays": "You pay {p}",
+  "double": "Double the price",
+  "fifth": "A fifth more",
+  "quarter": "A quarter off",
+  "stamps": "Stamps",
+  "sign": "Sign",
+  "gives": "Sign: {a}. Your stamp: {b}.",
+  "why": "Try each sign on a price of 100."
 }

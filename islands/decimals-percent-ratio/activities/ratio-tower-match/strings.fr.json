@@ -1,4 +1,18 @@
 {
-  "label": "Tours de rapports",
-  "description": "Associe des tours de blocs colorés à leurs cartes de rapport a:b ou a:b:c."
+  "label": "Les tours jumelles",
+  "intro": "Construis une tour jumelle avec le même mélange dans une autre taille, puis écris son rapport.",
+  "description": "Construis une tour jumelle avec le même mélange dans une autre taille, puis écris son rapport.",
+  "goal1": "Construis une tour deux fois plus grande. Puis règle la carte du rapport {order}.",
+  "goal2": "Construis une tour plus petite avec le même mélange. Puis règle la carte du rapport {order}.",
+  "goal3": "Construis le même mélange dans une autre taille. Puis règle la carte du rapport {order}.",
+  "display": "La tour exposée",
+  "yours": "Ta tour",
+  "less": "Un bocal {color} de moins",
+  "more": "Un bocal {color} de plus",
+  "cardMore": "Carte : {color} plus un",
+  "cardLess": "Carte : {color} moins un",
+  "groups": "La tour exposée compte {n} groupe(s) égaux :",
+  "why1": "Deux fois plus grande : chaque couleur deux fois. Carte dans l'ordre demandé.",
+  "why2": "Garde le même mélange avec moins de bocaux. Carte dans l'ordre demandé.",
+  "why3": "Les mêmes groupes, en un autre nombre. Carte dans l'ordre demandé."
 }

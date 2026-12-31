@@ -1,3 +1,11 @@
 {
-  "label": "Problèmes de proportionnalité"
+  "label": "Les cases manquantes",
+  "intro": "Complète à la craie le tableau des prix de Loupiot. Tous les bocaux coûtent le même prix.",
+  "description": "Complète à la craie le tableau des prix de Loupiot. Tous les bocaux coûtent le même prix.",
+  "goal": "Tous les bocaux coûtent le même prix. Touche chaque case vide et tape le nombre.",
+  "legend": "En haut : les bocaux. En bas : le prix.",
+  "jars": "Nombre de bocaux",
+  "cost": "Prix de {n} bocaux",
+  "each": "1 bocal coûte {p}.",
+  "hint": "Partage d'abord le prix connu entre les {n} bocaux."
 }

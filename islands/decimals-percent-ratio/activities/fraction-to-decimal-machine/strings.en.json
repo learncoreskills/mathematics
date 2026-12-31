@@ -1,4 +1,15 @@
 {
-  "label": "Fraction Machine",
-  "description": "Divide the top by the bottom of a fraction and watch the decimal and the percent appear."
+  "label": "Divide Cranks",
+  "intro": "Grind the fraction: top ÷ bottom, one digit at a time. Then give the percent.",
+  "description": "Divide the top by the bottom of a fraction, then write it as a percent.",
+  "goal": "Grind {f}: choose each digit and turn the crank. Then type the percent.",
+  "digit": "Digit",
+  "crank": "⚙ Turn",
+  "now": "How many {b}s in {c}?",
+  "done": "Nothing left over!",
+  "big": "Too much: {d} × {b} = {p}, more than {c}.",
+  "small": "Too little: {d} × {b} = {p}, so {r} is left. That is {b} or more.",
+  "percent": "As a percent (%):",
+  "hundred": "A percent is out of 100: take {d} × 100.",
+  "finish": "Keep turning until nothing is left over."
 }

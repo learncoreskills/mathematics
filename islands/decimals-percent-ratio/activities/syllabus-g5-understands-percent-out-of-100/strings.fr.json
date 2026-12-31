@@ -1,3 +1,11 @@
 {
-  "label": "Le pourcentage : sur 100"
+  "label": "La mosaïque",
+  "intro": "Loupiot a carrelé le mur et oublié la recette. Trouve chaque pourcentage.",
+  "goal": "Le mur a 100 carreaux. Touche une étiquette et tape son pourcentage. Touche les carreaux pour les cocher.",
+  "wall": "Mur de 100 carreaux",
+  "not": "pas {c}",
+  "works": "{list}.",
+  "why": "Voici les carreaux {c} en rangées de dix : {n} sur 100.",
+  "whyNot": "Il y a {n} carreaux {c}. Tous les autres font le reste de 100.",
+  "description": "Loupiot a carrelé le mur et oublié la recette. Trouve chaque pourcentage."
 }

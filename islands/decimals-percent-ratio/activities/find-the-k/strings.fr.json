@@ -1,4 +1,13 @@
 {
-  "label": "Trouve le k",
-  "description": "Trouve la constante k d'une machine mystère, puis prévois sa prochaine réponse."
+  "label": "Le rayon penché",
+  "description": "Fais passer la ficelle par le point, puis trouve le prix d'un livre.",
+  "intro": "Fais passer la ficelle par le point, puis trouve le prix d'un livre.",
+  "goal": "{x} livres coûtent {y} pièces. Vise le point, tape k, puis le prix de {nx} livres.",
+  "goalBack": "{x} livres coûtent {y} pièces. Vise le point, tape k. Combien de livres pour {c} pièces ?",
+  "k": "k = ?",
+  "price": "Pièces : ?",
+  "books": "Livres : ?",
+  "bookAxis": "livres",
+  "coinAxis": "pièces",
+  "why": "Pour 1 livre, le rayon est à k = {y} ÷ {x} pièces. Pièces = k × livres."
 }

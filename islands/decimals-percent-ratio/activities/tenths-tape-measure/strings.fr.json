@@ -1,3 +1,11 @@
 {
-  "label": "Tenths tape measure"
+  "label": "Le ruban s'étire",
+  "intro": "Allonge ou raccourcis les cordons du tablier de Loupiot sur le ruban.",
+  "goal": "Le cordon est à {s}. Saute de {jumps}. Où arrive-t-il ? Déplace le repère ou tape la réponse.",
+  "then": " puis ",
+  "goalFar": "Quelle distance y a-t-il de {a} à {b} ? Tape la réponse.",
+  "why": "Chaque petit pas est un dixième. Dix dixièmes font 1.",
+  "big": "Pas de {n}",
+  "start": "Départ",
+  "description": "Allonge ou raccourcis les cordons du tablier de Loupiot sur le ruban."
 }

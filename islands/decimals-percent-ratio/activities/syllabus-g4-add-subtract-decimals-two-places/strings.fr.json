@@ -1,3 +1,14 @@
 {
-  "label": "Additionner et soustraire des décimaux"
+  "label": "Le pont de planches",
+  "intro": "Pose les bonnes planches pour que Loupiot traverse le ruisseau.",
+  "goal": "Touche les planches pour les poser.",
+  "one": "Le trou mesure {gap}. Une planche de {laid} est posée. Touche la planche qui comble le reste.",
+  "two": "Le trou mesure {gap}. Une planche de {laid} est posée. Touche deux planches qui comblent le reste.",
+  "saw": "La planche de {laid} est trop longue pour le trou de {gap}. Touche la planche aussi longue que le bout à scier.",
+  "gap": "trou {n}",
+  "laid": "planche {n}",
+  "works": "Il faut {list}.",
+  "short": "Pas tout à fait : il manque {n}.",
+  "long": "Pas tout à fait : il y a {n} en trop.",
+  "description": "Pose les bonnes planches pour que Loupiot traverse le ruisseau."
 }

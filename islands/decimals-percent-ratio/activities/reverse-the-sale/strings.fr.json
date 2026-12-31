@@ -1,4 +1,13 @@
 {
-  "label": "Remonte le prix",
-  "description": "À partir du prix soldé et de la remise, retrouve le prix de départ."
+  "label": "Qui a baissé le prix ?",
+  "intro": "Une marmite est en solde. Trois marchands annoncent un ancien prix. Trouve celui qui dit vrai.",
+  "description": "À partir du prix soldé et de la remise, retrouve le prix d'origine.",
+  "goal": "Elle coûte {now} après {p} de remise. Choisis un marchand, tape la remise sur son prix, puis Vérifier.",
+  "discount": "{p} de l'ancien prix choisi :",
+  "run": "Essayer",
+  "need": "Choisis un marchand et tape la remise.",
+  "pick": "Touche le marchand que tu crois.",
+  "rightone": "Ce marchand arrive à {now}. Tape maintenant exactement {p} de son prix.",
+  "miss": "Ce n'est pas {now}.",
+  "solution": "{old} − {p} ({off}) = {now}."
 }

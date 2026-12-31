@@ -1,3 +1,20 @@
 {
-  "label": "Valeur des chiffres décimaux"
+  "label": "Les étiquettes des chiffres",
+  "intro": "Un chiffre, plusieurs places, plusieurs valeurs. Étiquette chaque bocal !",
+  "goal": "Regarde le chiffre {d} marqué. Touche une étiquette, puis son bocal.",
+  "tens1": "{d} dizaine",
+  "tens": "{d} dizaines",
+  "ones1": "{d} unité",
+  "ones": "{d} unités",
+  "tenths1": "{d} dixième",
+  "tenths": "{d} dixièmes",
+  "hundredths1": "{d} centième",
+  "hundredths": "{d} centièmes",
+  "hTens": "Dizaines",
+  "hOnes": "Unités",
+  "hTenths": "Dixièmes",
+  "hHund": "Centièmes",
+  "jar": "Bocal {n} : {num}",
+  "why": "La place du chiffre dit ce qu'il vaut.",
+  "description": "Un chiffre, plusieurs places, plusieurs valeurs. Étiquette chaque bocal !"
 }

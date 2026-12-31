@@ -1,4 +1,12 @@
 {
-  "label": "Simplify the Ratio",
-  "description": "Divide every part of a ratio by the same number to reach its simplest form."
+  "label": "Shrink Ray",
+  "intro": "Shrink the jars with the ray until the ratio cannot get any smaller.",
+  "description": "Shrink the jars with the ray until the ratio cannot get any smaller.",
+  "goal": "Shrink {ratio} to its simplest form. Pick a number, fire, then check.",
+  "by": "Divide by",
+  "fire": "Fire",
+  "undo": "Undo",
+  "fizzle": "Fizzle! {n} does not divide every jar.",
+  "more": "Not finished: every jar can still be divided by {n}.",
+  "wrong": "Undo and try again."
 }

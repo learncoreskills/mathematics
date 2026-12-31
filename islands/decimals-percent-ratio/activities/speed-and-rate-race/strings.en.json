@@ -1,4 +1,14 @@
 {
   "label": "Speed Race",
-  "description": "Find a speed from a distance and a time, then predict a new distance."
+  "intro": "Find the soup cart's speed, then work out how far or how long it travels.",
+  "description": "Find the soup cart's speed, then work out how far or how long it travels.",
+  "cartDist": "The cart drives {d} km in {t} h. Set its speed, then how far it gets in {t2} h.",
+  "cartTime": "The cart drives {d} km in {t} h. Set its speed, then how long it needs for {far} km.",
+  "walkDist": "Loupiot walks {d} m in {t} min. Set the speed, then how far in {t2} min.",
+  "walkTime": "Loupiot walks {d} m in {t} min. Set the speed, then how long for {far} m.",
+  "speed": "Speed",
+  "dist": "Distance",
+  "time": "Time",
+  "one": "{d} {u} ÷ {t}",
+  "hint": "Cut the trip into stretches of 1 {h}: first find one stretch."
 }

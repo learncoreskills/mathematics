@@ -1,3 +1,20 @@
 {
-  "label": "Percentage Increase & Decrease"
+  "label": "Grow or Shrink Garden",
+  "intro": "Loupiot's herbs grow and shrink with the weather. Work out their new height.",
+  "description": "Increase or decrease a plant's height by a percent.",
+  "goal_new_up": "The herb is {h} tall and grows by {p}. How tall now?",
+  "goal_new_down": "The herb is {h} tall and shrinks by {p}. How tall now?",
+  "goal_by_up": "The herb is {h} tall and grows by {p}. By how many cm does it grow?",
+  "goal_by_down": "The herb is {h} tall and shrinks by {p}. By how many cm does it shrink?",
+  "goal_pct_up": "The herb was {h} tall and is now {a}. By what percent did it grow?",
+  "goal_pct_down": "The herb was {h} tall and is now {a}. By what percent did it shrink?",
+  "unit_new": "New height (cm):",
+  "unit_by": "Change (cm):",
+  "unit_pct": "Percent (%):",
+  "now": "Height: {h}",
+  "cardpct": "Now {a}",
+  "plant": "Herb pot, {h} tall",
+  "parts": "Cut {h} into {k} parts: each is {one}, which is {s}. The change is {p}.",
+  "addit": "Grows: add the coloured parts.",
+  "takeit": "Shrinks: take the coloured parts away."
 }

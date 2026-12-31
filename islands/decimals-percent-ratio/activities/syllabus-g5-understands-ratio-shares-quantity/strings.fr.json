@@ -1,3 +1,14 @@
 {
-  "label": "Rapports et partage"
+  "label": "Le couteau partageur",
+  "intro": "Coupe la miche de Loupiot pour que deux tables reçoivent leur juste part.",
+  "description": "Coupe la miche de Loupiot pour que deux tables reçoivent leur juste part.",
+  "goal": "Coupe la miche de {n} {u} dans le rapport {a} : {b}. La première assiette est à gauche.",
+  "goal3": "Partage la miche de {n} {u} dans le rapport {a} : {b}. Tape les deux parts.",
+  "loaf": "Une miche de {n} {u}",
+  "shares": "parts : {n}",
+  "left": "Couteau vers la gauche de {n} {u}",
+  "right": "Couteau vers la droite de {n} {u}",
+  "keys": "◀ ▶ déplacent de 1 {u}. ⏪ ⏩ déplacent de {big} {u}.",
+  "pieces": "{n} morceaux égaux : {a} pour une assiette, {b} pour l'autre.",
+  "hint": "Trouve d'abord un morceau : {n} ÷ {p}."
 }

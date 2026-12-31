@@ -1,4 +1,10 @@
 {
-  "label": "Complète le tableau",
-  "description": "Trouve k avec une colonne et complète un tableau de proportionnalité."
+  "label": "L'étiquette rebelle",
+  "description": "Une étiquette ne suit pas la règle. Répare-la.",
+  "intro": "Une étiquette ne suit pas la règle. Répare-la.",
+  "goal": "Chaque pot doit coûter le même prix. Touche la mauvaise étiquette et tape son bon prix.",
+  "jars": "🫙 {n}",
+  "cost": "Bon prix : ?",
+  "each": "{v} l'un",
+  "why": "Divise le prix par la quantité sur chaque étiquette. Tout doit donner {k}."
 }

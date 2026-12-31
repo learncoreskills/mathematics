@@ -1,3 +1,14 @@
 {
-  "label": "Adding & Subtracting Decimals"
+  "label": "Plank Bridge",
+  "intro": "Lay the right planks so Loupiot can cross the stream.",
+  "goal": "Tap planks to lay them.",
+  "one": "The gap is {gap}. A plank of {laid} is laid. Tap the plank that fills the rest.",
+  "two": "The gap is {gap}. A plank of {laid} is laid. Tap two planks that fill the rest.",
+  "saw": "The plank of {laid} is too long for the {gap} gap. Tap the plank as long as the piece to saw off.",
+  "gap": "gap {n}",
+  "laid": "plank {n}",
+  "works": "It takes {list}.",
+  "short": "Not right: you are {n} short.",
+  "long": "Not right: that is {n} too much.",
+  "description": "Lay the right planks so Loupiot can cross the stream."
 }

@@ -1,3 +1,10 @@
 {
-  "label": "Fraction to Decimal"
+  "label": "Fraction Meter",
+  "intro": "Fill Loupiot's tray, then set the meter.",
+  "goal": "Loupiot wants {n}/{d} of the tray. Fill it, then tap the same amount on the meter.",
+  "row": "row",
+  "square": "square",
+  "meter": "Meter",
+  "why": "{s} squares out of 100: {r} full rows (tenths) and {u} squares (hundredths) = {v}.",
+  "description": "Fill Loupiot's tray, then set the meter."
 }

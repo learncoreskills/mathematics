@@ -1,4 +1,12 @@
 {
-  "label": "Ajouter ou multiplier",
-  "description": "Trie des règles montrées par deux exemples : ajouter le même nombre ou multiplier par lui."
+  "label": "La machine plus ou fois",
+  "description": "La machine ajoute-t-elle ou multiplie-t-elle ? Teste-la !",
+  "intro": "La machine ajoute-t-elle ou multiplie-t-elle ? Teste-la !",
+  "goal": "Teste la machine. Règle sa loi, puis tape ce qui sort quand {x} entre.",
+  "feed": "Donne un nombre à tester :",
+  "plus": "+ ajoute",
+  "times": "× multiplie",
+  "out": "{x} entre. Sortie : ?",
+  "why": "Ta règle est {rule}. Avec {x} elle donne {got}, mais la machine a donné {real}.",
+  "rule": "Bonne règle, revois ton calcul pour {x}."
 }

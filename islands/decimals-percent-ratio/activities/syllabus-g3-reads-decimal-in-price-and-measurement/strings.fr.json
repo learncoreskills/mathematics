@@ -1,3 +1,11 @@
 {
-  "label": "Lire les décimaux dans les prix et les mesures"
+  "label": "La virgule au bon endroit",
+  "intro": "La craie de Loupiot a perdu ses virgules. Remets-les !",
+  "goal": "L'étiquette a perdu sa virgule. Regarde l'image et touche l'endroit de la virgule.",
+  "gap": "Virgule à la place {n}",
+  "addZero": "+ 0 devant",
+  "dropZero": "− 0",
+  "you": "Ton étiquette montre :",
+  "why": "À gauche de la virgule : les unités entières. À droite : les parties d'une unité.",
+  "description": "La craie de Loupiot a perdu ses virgules. Remets-les !"
 }

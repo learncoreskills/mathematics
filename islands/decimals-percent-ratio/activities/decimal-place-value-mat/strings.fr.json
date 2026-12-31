@@ -1,3 +1,18 @@
 {
-  "label": "Tapis de numération décimale"
+  "label": "Le tapis des blocs",
+  "intro": "Construis la commande de Loupiot avec des carrés, des barres et des points.",
+  "goal": "Loupiot commande {card}. Construis-le sur le tapis.",
+  "ones": "■ Unités",
+  "tenths": "▮ Dixièmes",
+  "hundredths": "● Centièmes",
+  "nOnes1": "{n} unité",
+  "nOnes": "{n} unités",
+  "nTenths1": "{n} dixième",
+  "nTenths": "{n} dixièmes",
+  "nHund1": "{n} centième",
+  "nHund": "{n} centièmes",
+  "and": " et ",
+  "yours": "Ton tapis",
+  "why": "Dix barres font un carré. Dix points font une barre.",
+  "description": "Construis la commande de Loupiot avec des carrés, des barres et des points."
 }

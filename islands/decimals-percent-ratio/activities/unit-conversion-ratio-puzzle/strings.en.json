@@ -1,4 +1,10 @@
 {
-  "label": "Unit Chains",
-  "description": "Convert lengths, masses, times and speeds one unit at a time."
+  "label": "Unit Seesaw",
+  "intro": "Put the matching amount on the empty pan to level the balance.",
+  "description": "Put the matching amount on the empty pan to level the balance.",
+  "goal": "{from} is how many {unit}? Type it to level the pans.",
+  "heavy": "Too much.",
+  "light": "Too little.",
+  "down": "Small units are many: × {n}.",
+  "up": "Big units are few: ÷ {n}."
 }

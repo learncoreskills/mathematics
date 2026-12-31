@@ -1,3 +1,16 @@
 {
-  "label": "Decimal duel"
+  "label": "Le duel des dixièmes",
+  "intro": "Deux recettes de soupe. Trouve où elles diffèrent, puis couronne la gagnante.",
+  "goalBig": "Touche la première colonne, depuis la gauche, où elles diffèrent. Puis couronne la PLUS GRANDE mesure.",
+  "goalSmall": "Touche la première colonne, depuis la gauche, où elles diffèrent. Puis couronne la PLUS PETITE mesure.",
+  "ones": "Unités",
+  "tenths": "Dixièmes",
+  "hundredths": "Centièmes",
+  "none": "Aucune colonne différente",
+  "a": "Soupe A",
+  "b": "Soupe B",
+  "crown": "👑 {name}",
+  "same": "= Même quantité",
+  "why": "Compare depuis la gauche. La première colonne différente décide. Une place vide vaut 0.",
+  "description": "Deux recettes de soupe. Trouve où elles diffèrent, puis couronne la gagnante."
 }

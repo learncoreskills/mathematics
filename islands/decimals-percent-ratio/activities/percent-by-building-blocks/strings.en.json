@@ -1,4 +1,13 @@
 {
   "label": "Percent Blocks",
-  "description": "Build any percent of an amount from 10%, 5% and 1% blocks."
+  "intro": "Loupiot orders part of the noodles. Build it with blocks, then say how many bundles that is.",
+  "description": "Build any percent of an amount from 10%, 5% and 1% blocks.",
+  "goal": "Put {p} of {n} noodle bundles on the plate, then type how many bundles.",
+  "stack": "🍜 Whole stack: {n} bundles",
+  "plate": "Plate",
+  "holds": "Bundles on the plate:",
+  "ten": "Cut {n} into ten: 10% = {t}.",
+  "empty": "The plate is empty.",
+  "order": "The blocks must add up to {p}.",
+  "solution": "{p} of {n} = {t}."
 }

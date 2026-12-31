@@ -1,4 +1,11 @@
 {
-  "label": "Sale Signs",
-  "description": "Match shop signs like 25% off or 10% more to the new price."
+  "label": "Sale Sign Puzzle",
+  "intro": "Loupiot's chalk smudged the sale sign. Work out the two missing numbers.",
+  "description": "Complete a sale sign: old price, percent off, money saved and new price.",
+  "goal": "Two slots are smudged. Tap each one and type its number.",
+  "was": "Was",
+  "off": "Off",
+  "save": "You save",
+  "now": "Now",
+  "rule": "You save + now = was. You save is the percent off of the old price."
 }

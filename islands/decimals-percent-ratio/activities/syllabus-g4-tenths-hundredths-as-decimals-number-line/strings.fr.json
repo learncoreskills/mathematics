@@ -1,3 +1,12 @@
 {
-  "label": "Dixièmes et centièmes en décimaux"
+  "label": "La balance à décimales",
+  "intro": "Loupiot lit le panneau. Affiche-le sur la balance de cuisine.",
+  "goal": "Affiche {n}/{d} sur la balance, en écriture décimale.",
+  "ones": "Unités",
+  "tenths": "Dixièmes",
+  "hundredths": "Centièmes",
+  "yours": "▼ toi",
+  "sign": "▲ panneau",
+  "why": "{n}/{d}, c'est {v}. Les dixièmes sont juste après la virgule, les centièmes une place plus loin.",
+  "description": "Loupiot lit le panneau. Affiche-le sur la balance de cuisine."
 }

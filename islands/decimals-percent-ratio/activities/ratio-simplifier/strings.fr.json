@@ -1,4 +1,8 @@
 {
-  "label": "Simplificateur de rapports",
-  "description": "Écris un rapport a : b sous la forme 1 : n en divisant les deux termes par le premier nombre."
+  "label": "La balançoire des rapports",
+  "description": "Réduis la pile de gauche à 1 et garde la balançoire droite.",
+  "intro": "Réduis la pile de gauche à 1 et garde la balançoire droite.",
+  "goal": "{a} blocs loin équilibrent {b} blocs près du milieu. Réduis la gauche à 1. Que mettre à droite ?",
+  "shrink": "Réduire la gauche à 1",
+  "why": "Partage les {b} blocs de droite entre les {a} blocs de gauche : chacun en reçoit {n}."
 }

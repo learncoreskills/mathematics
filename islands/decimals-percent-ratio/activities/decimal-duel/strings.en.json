@@ -1,3 +1,16 @@
 {
-  "label": "Decimal Duel"
+  "label": "Tenths-First Duel",
+  "intro": "Two soup recipes. Find where they differ, then crown the winner.",
+  "goalBig": "Tap the first column, from the left, where they differ. Then crown the BIGGER measure.",
+  "goalSmall": "Tap the first column, from the left, where they differ. Then crown the SMALLER measure.",
+  "ones": "Ones",
+  "tenths": "Tenths",
+  "hundredths": "Hundredths",
+  "none": "No column differs",
+  "a": "Soup A",
+  "b": "Soup B",
+  "crown": "👑 {name}",
+  "same": "= Same amount",
+  "why": "Compare from the left. The first column that differs decides. An empty place counts as 0.",
+  "description": "Two soup recipes. Find where they differ, then crown the winner."
 }

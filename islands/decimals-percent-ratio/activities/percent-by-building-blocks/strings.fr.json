@@ -1,4 +1,13 @@
 {
   "label": "Blocs de pourcentage",
-  "description": "Construis n'importe quel pourcentage d'une quantité avec des blocs de 10 %, 5 % et 1 %."
+  "intro": "Loupiot commande une partie des nouilles. Construis-la avec des blocs, puis dis combien de nids cela fait.",
+  "description": "Construis n'importe quel pourcentage avec des blocs de 10 %, 5 % et 1 %.",
+  "goal": "Mets {p} des {n} nids de nouilles sur l'assiette, puis tape combien de nids.",
+  "stack": "🍜 La pile entière : {n} nids",
+  "plate": "Assiette",
+  "holds": "Nids sur l'assiette :",
+  "ten": "Coupe {n} en dix : 10 % = {t}.",
+  "empty": "L'assiette est vide.",
+  "order": "Les blocs doivent faire {p} en tout.",
+  "solution": "{p} de {n} = {t}."
 }

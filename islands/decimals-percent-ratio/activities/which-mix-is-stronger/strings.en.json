@@ -1,4 +1,14 @@
 {
-  "label": "Which Mix Is Stronger?",
-  "description": "Put juice and water mixes in order of strength by comparing them as 1 : n."
+  "label": "Taste-Test Showdown",
+  "description": "Which jug tastes stronger of squash?",
+  "intro": "Which jug tastes stronger of squash?",
+  "goal": "Squash : water. Write each jug as 1 : n, then tap the stronger one.",
+  "jugA": "Jug A",
+  "jugB": "Jug B",
+  "fieldA": "A = 1 : ?",
+  "fieldB": "B = 1 : ?",
+  "a": "A is stronger",
+  "b": "B is stronger",
+  "eq": "Same taste",
+  "why": "For 1 part of squash: A has {a} of water, B has {b}. Less water tastes stronger."
 }

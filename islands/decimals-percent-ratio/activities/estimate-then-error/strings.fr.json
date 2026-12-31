@@ -1,4 +1,19 @@
 {
-  "label": "Estime puis mesure l'erreur",
-  "description": "Trie des estimations en proches et éloignées selon leur erreur en pourcentage."
+  "label": "Devine, découvre, mesure l'écart",
+  "description": "Devine d'abord. Puis calcule ton écart en pourcentage.",
+  "intro": "Devine d'abord. Puis calcule ton écart en pourcentage.",
+  "goal": "Devine : {thing}. Bloque, puis tape ton écart en pourcentage de la vraie quantité.",
+  "beans": "les haricots du bocal",
+  "peas": "les petits pois de la marmite",
+  "nuts": "les noix du sac",
+  "rice": "les grammes de riz",
+  "honey": "les grammes de miel",
+  "loaf": "les grammes de pain",
+  "rope": "les centimètres de corde",
+  "jug": "les centilitres de la cruche",
+  "lock": "Bloquer ma réponse",
+  "guess": "Mon essai : {v}",
+  "truth": "Vrai : {v}. Essai : {g}.",
+  "miss": "Écart : ? %",
+  "why": "La différence est de {d}. Coupe la vraie quantité ({v}) en 100 : la différence en fait {p}."
 }

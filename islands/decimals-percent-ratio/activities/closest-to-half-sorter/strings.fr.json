@@ -1,4 +1,10 @@
 {
   "label": "Un demi ou non",
-  "description": "Trie des fractions, des décimaux et des pourcentages selon leur place par rapport à un demi."
+  "intro": "Mets chaque ingrédient dans la bonne marmite : moins d'un demi, juste un demi, ou plus d'un demi.",
+  "description": "Trie fractions, décimaux et pourcentages en les comparant à un demi.",
+  "goal": "Touche une carte, puis sa marmite.",
+  "below": "▼ Moins d'un demi",
+  "half": "● Un demi",
+  "above": "▲ Plus d'un demi",
+  "halfstrip": "Un demi"
 }

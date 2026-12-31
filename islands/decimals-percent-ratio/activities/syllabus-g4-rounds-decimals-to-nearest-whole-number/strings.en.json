@@ -1,3 +1,15 @@
 {
-  "label": "Rounding Decimals"
+  "label": "Round Lock",
+  "intro": "Loupiot locked the flour in. Find the digit that opens the lock.",
+  "goal": "Turn the wheel.",
+  "any": "Find a digit so the number rounds to {n}.",
+  "small": "Find the SMALLEST digit so the number rounds to {n}.",
+  "big": "Find the BIGGEST digit so the number rounds to {n}.",
+  "ones": "Find the missing digit so the number rounds to {n}.",
+  "target": "rounds to {n}",
+  "higher": "Digit up",
+  "lower": "Digit down",
+  "works": "{n} opens the lock.",
+  "why": "{n} rounds to {w}. Halfway goes up.",
+  "description": "Loupiot locked the flour in. Find the digit that opens the lock."
 }

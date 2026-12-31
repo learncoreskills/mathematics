@@ -1,4 +1,10 @@
 {
-  "label": "Partage en trois parts",
-  "description": "Partage une quantité selon un rapport à trois parts et vérifie que le total revient."
+  "label": "Une part connue",
+  "description": "Une bourse montre son argent. Trouve les autres.",
+  "intro": "Une bourse montre son argent. Trouve les autres.",
+  "goal": "Ana, Ben et Chi partagent les pourboires selon le rapport {ratio}. Trouve l'argent caché.",
+  "goalDiff": "Rapport {ratio}. {high} reçoit {d} de plus que {low}. Trouve chaque bourse et le total.",
+  "total": "Total",
+  "why": "{name} a {n} parts = {v}, donc une part vaut {part}.",
+  "whyDiff": "L'écart est de {n} parts = {d}, donc une part vaut {part}."
 }

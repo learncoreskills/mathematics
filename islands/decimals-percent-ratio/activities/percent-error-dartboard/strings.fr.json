@@ -1,4 +1,14 @@
 {
-  "label": "La cible de l'erreur",
-  "description": "Trouve de combien une estimation se trompe, en pourcentage de la vraie valeur."
+  "label": "Dans le mille",
+  "description": "De combien l'essai s'est-il trompé ? Vise le bon anneau.",
+  "intro": "De combien l'essai s'est-il trompé ? Vise le bon anneau.",
+  "goal": "Tape l'erreur en pourcentage de la vraie valeur, puis touche son anneau.",
+  "guess": "Essai : {v}",
+  "truth": "Vrai : {v}",
+  "error": "Erreur : ? %",
+  "r5": "● jusqu'à {p}",
+  "r10": "≡ jusqu'à {p}",
+  "r20": "▦ jusqu'à {p}",
+  "out": "○ plus de {p}",
+  "why": "Différence : {a} − {b} = {d}. Divise par la vraie valeur : {d} ÷ {v} × 100 = {p}."
 }

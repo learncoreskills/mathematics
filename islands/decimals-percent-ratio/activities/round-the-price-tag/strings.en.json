@@ -1,3 +1,11 @@
 {
-  "label": "Round the Tag"
+  "label": "Tag Inspector",
+  "intro": "A robot stuck whole-dollar stickers on the tags. Fix the wrong ones.",
+  "goal": "Each sticker should be the price rounded to the nearest dollar. Fix the wrong stickers, leave the right ones.",
+  "less": "Lower the sticker for {p}",
+  "more1": "Raise the sticker for {p}",
+  "stickers": "Stickers from top to bottom: {list}.",
+  "halfway": "halfway",
+  "why": "Look at the thick tag. Before halfway, round down. Halfway or after, round up.",
+  "description": "A robot stuck whole-dollar stickers on the tags. Fix the wrong ones."
 }

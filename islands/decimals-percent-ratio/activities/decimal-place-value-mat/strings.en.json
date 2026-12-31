@@ -1,3 +1,18 @@
 {
-  "label": "Decimal Place-Value Mat"
+  "label": "Mat Builder",
+  "intro": "Build Loupiot's order with squares, rods and dots.",
+  "goal": "Loupiot orders {card}. Build it on the mat.",
+  "ones": "■ Ones",
+  "tenths": "▮ Tenths",
+  "hundredths": "● Hundredths",
+  "nOnes1": "{n} one",
+  "nOnes": "{n} ones",
+  "nTenths1": "{n} tenth",
+  "nTenths": "{n} tenths",
+  "nHund1": "{n} hundredth",
+  "nHund": "{n} hundredths",
+  "and": " and ",
+  "yours": "Your mat",
+  "why": "Ten rods make one square. Ten dots make one rod.",
+  "description": "Build Loupiot's order with squares, rods and dots."
 }

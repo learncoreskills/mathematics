@@ -1,3 +1,14 @@
 {
-  "label": "Any Percentage of a Quantity"
+  "label": "Guess Then Gauge",
+  "intro": "Loupiot measures by eye. Move the ladle to your best guess of the amount.",
+  "description": "Estimate a percent of an amount on a soup pot, then see the exact gauge.",
+  "goal": "By eye: fill to {p} of {n} ml, then press Check.",
+  "half": "half",
+  "level": "Ladle mark, about {n} per cent of the pot height",
+  "up": "A little up",
+  "up2": "A lot up",
+  "down": "A little down",
+  "down2": "A lot down",
+  "exact": "Exactly: {p} of {n} ml is {x} ml.",
+  "steps": "Build it: 10% = {t} ml and 50% = {h} ml. How many make {p}?"
 }

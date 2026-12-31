@@ -1,3 +1,8 @@
 {
-  "label": "FDP Card Match"
+  "label": "Domino Chain",
+  "intro": "Join the recipe dominoes: the two sides that touch must be the same amount.",
+  "description": "Chain dominoes of fractions, decimals and percents.",
+  "goal": "Add all the dominoes. Touching sides are equal. ↻ turns one over.",
+  "turn": "Turn this domino",
+  "all": "Use every domino to finish the chain."
 }

@@ -1,3 +1,15 @@
 {
-  "label": "Arrondir des décimaux"
+  "label": "La serrure à arrondir",
+  "intro": "Loupiot a enfermé la farine. Trouve le chiffre qui ouvre la serrure.",
+  "goal": "Tourne la molette.",
+  "any": "Trouve un chiffre pour que le nombre s'arrondisse à {n}.",
+  "small": "Trouve le PLUS PETIT chiffre pour que le nombre s'arrondisse à {n}.",
+  "big": "Trouve le PLUS GRAND chiffre pour que le nombre s'arrondisse à {n}.",
+  "ones": "Trouve le chiffre manquant pour que le nombre s'arrondisse à {n}.",
+  "target": "s'arrondit à {n}",
+  "higher": "Chiffre plus grand",
+  "lower": "Chiffre plus petit",
+  "works": "{n} ouvre la serrure.",
+  "why": "{n} s'arrondit à {w}. Au milieu, on monte.",
+  "description": "Loupiot a enfermé la farine. Trouve le chiffre qui ouvre la serrure."
 }

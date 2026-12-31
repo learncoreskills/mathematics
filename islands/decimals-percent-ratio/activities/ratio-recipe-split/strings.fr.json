@@ -1,4 +1,9 @@
 {
-  "label": "La recette partagée",
-  "description": "Associe chaque ingrédient d'une recette à sa quantité grâce à un rapport à trois parts."
+  "label": "Les trois potions",
+  "description": "Trouve une part, puis verse à chaque bécher la sienne.",
+  "intro": "Trouve une part, puis verse à chaque bécher la sienne.",
+  "goal": "Partage {total} de potion selon le rapport {ratio}. Tape une part, puis remplis les béchers.",
+  "part": "Une part : ? mL",
+  "marks": "Petit trait = 100 mL, grand trait = 500 mL.",
+  "why": "{total} = {ml} mL. Coupe en {sum} parts égales : chaque part fait {part} mL."
 }

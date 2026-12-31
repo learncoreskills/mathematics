@@ -1,4 +1,12 @@
 {
-  "label": "Cartes de notes",
-  "description": "Associe des notes comme 18 sur 24 à leur pourcentage."
+  "label": "Le duel des notes",
+  "intro": "Deux cuisiniers ont été goûtés. Change chaque note en pourcentage, puis couronne le meilleur.",
+  "description": "Compare des notes comme 18 sur 24 en pourcentages.",
+  "goal": "Tape chaque note en pourcentage, puis donne la couronne.",
+  "of": "{a} sur {b}",
+  "tie": "Égalité",
+  "win_a": "A gagne",
+  "win_b": "B gagne",
+  "win_eq": "égalité",
+  "rule": "Les deux barres ont la même longueur : coupe chacune en 100."
 }

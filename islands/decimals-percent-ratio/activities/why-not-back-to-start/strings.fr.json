@@ -1,4 +1,16 @@
 {
-  "label": "Pourquoi pas le départ ?",
-  "description": "Monte d'un pourcentage, redescends du même, et découvre que tu ne reviens pas au départ."
+  "label": "La côte du retour",
+  "description": "La charrette revient-elle à sa porte ?",
+  "intro": "La charrette revient-elle à sa porte ?",
+  "goalPredict": "Le prix fait {a}, puis {b}. Où arrive-t-il ?",
+  "goalHome": "Le prix a fait {a}. Quelle baisse le ramène au départ ?",
+  "goalUp": "Le prix a fait {a}. Quelle hausse le ramène au départ ?",
+  "above": "▲ Au-dessus",
+  "at": "● Au départ",
+  "below": "▼ En dessous",
+  "home": "porte",
+  "fall": "Baisse",
+  "rise": "Hausse",
+  "leg": "{p} de {base} → {end}",
+  "why": "Prends un prix de 100. La deuxième étape est un pourcentage du nouveau prix."
 }

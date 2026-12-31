@@ -1,4 +1,13 @@
 {
-  "label": "Ouvriers et jours",
-  "description": "Plus d'ouvriers, moins de jours : garde le produit et trouve la nouvelle durée."
+  "label": "Les maçons du four",
+  "description": "Le mur du four garde la même taille. Change l'équipe, trouve les jours.",
+  "intro": "Le mur du four garde la même taille. Change l'équipe, trouve les jours.",
+  "goal": "{w1} ouvriers montent le mur en {d1} jours. Combien de jours pour {w2} ouvriers ?",
+  "goalDays": "{w1} ouvriers montent un mur en {d1} jours. Tape les jours qu'il faut à {w2} ouvriers.",
+  "goalWho": "{w1} ouvriers montent un mur en {d1} jours. Combien d'ouvriers pour finir en {d2} jours ?",
+  "start": "Départ : {w} ouvriers × {d} jours",
+  "yours": "Ton mur : {w} ouvriers, les rangées sont des jours",
+  "days": "Jours : ?",
+  "workers": "Ouvriers : ?",
+  "why": "Le mur vaut {w1} × {d1} = {total} journées de travail. {total} ÷ {known} = {answer}."
 }

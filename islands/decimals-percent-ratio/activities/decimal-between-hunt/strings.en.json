@@ -1,3 +1,13 @@
 {
-  "label": "Between Hunt"
+  "label": "Between Hunt",
+  "intro": "Drop your hook between the two buoys.",
+  "goal": "Type a number between the buoys.",
+  "any": "Type a number between {a} and {b}.",
+  "big": "Type the biggest number with 3 decimal places that is between {a} and {b}.",
+  "between": "Buoys {a} and {b}",
+  "yours": "yours: {n}",
+  "works": "{n} works.",
+  "why": "Add zeros to both buoys. There are many numbers in between.",
+  "whyBig": "Go just under the second buoy: one thousandth less.",
+  "description": "Drop your hook between the two buoys."
 }

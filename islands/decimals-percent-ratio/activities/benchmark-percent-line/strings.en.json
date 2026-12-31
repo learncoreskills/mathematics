@@ -1,3 +1,11 @@
 {
-  "label": "Benchmark Percent Line"
+  "label": "Odd Form Out",
+  "intro": "Three jar labels name the same amount of broth. One does not.",
+  "goal": "Tap the odd jar. Then fill the big jar to show how much it says.",
+  "fill": "The odd jar, out of 100:",
+  "jar": "Filled to {n} out of 100",
+  "works": "The odd one is {f}: {p}.",
+  "side": "The four labels poured side by side",
+  "why": "Each label is poured into a jar. Find the level that is different.",
+  "description": "Three jar labels name the same amount of broth. One does not."
 }

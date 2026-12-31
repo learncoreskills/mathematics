@@ -1,4 +1,10 @@
 {
-  "label": "Chaînes d'unités",
-  "description": "Convertis des longueurs, des masses, des durées et des vitesses une unité à la fois."
+  "label": "La balance des unités",
+  "intro": "Pose la quantité qui convient sur le plateau vide pour équilibrer la balance.",
+  "description": "Pose la quantité qui convient sur le plateau vide pour équilibrer la balance.",
+  "goal": "{from}, combien cela fait-il en {unit} ? Tape-le pour équilibrer les plateaux.",
+  "heavy": "C'est trop.",
+  "light": "Ce n'est pas assez.",
+  "down": "Il faut beaucoup de petites unités : × {n}.",
+  "up": "Il faut peu de grandes unités : ÷ {n}."
 }

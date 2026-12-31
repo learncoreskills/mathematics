@@ -1,4 +1,9 @@
 {
-  "label": "Chaîne de conversions",
-  "description": "Associe chaque conversion à la chaîne de facteurs qui la réalise."
+  "label": "La chaîne des conversions",
+  "intro": "Enfile les maillons qui changent une unité en une autre, puis tape le résultat.",
+  "description": "Enfile les maillons qui changent une unité en une autre, puis tape le résultat.",
+  "goal": "Change {from} en {unit}. Ajoute des maillons, puis tape le résultat.",
+  "empty": "Touche un maillon pour l'ajouter ici.",
+  "remove": "Enlever {link}",
+  "hint": "Vérifie chaque maillon : comment passe-t-on de {from} à {unit} ?"
 }

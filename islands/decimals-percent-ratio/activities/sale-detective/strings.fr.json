@@ -1,4 +1,17 @@
 {
-  "label": "Détective des soldes",
-  "description": "Associe des panneaux de soldes au prix d'avant la variation en remontant le temps."
+  "label": "Le mauvais calcul",
+  "description": "Un cuisinier s'est trompé sur l'ancien prix. Trouve l'erreur.",
+  "intro": "Un cuisinier s'est trompé sur l'ancien prix. Trouve l'erreur.",
+  "goalOff": "Une marmite coûte {now} après {p} de remise. Touche l'ardoise fausse, puis la raison.",
+  "goalMore": "Une marmite coûte {now} après {p} de hausse. Touche l'ardoise fausse, puis la raison.",
+  "off": "{now} après {p} de remise",
+  "more": "{now} après {p} de hausse",
+  "pct": "Pourcentage pris sur le nouveau prix",
+  "dollar": "Des dollars au lieu d'un pourcentage",
+  "againOff": "Une deuxième remise",
+  "againMore": "Une deuxième hausse",
+  "cook": "Chef {n} : {work}",
+  "run": "Ce calcul donne {v}. Après le changement : {end}, pas {now}.",
+  "fine": "Cette ardoise est juste : {v} redonne {now}.",
+  "reason": "Bonne ardoise. Cherche encore pourquoi elle est fausse."
 }

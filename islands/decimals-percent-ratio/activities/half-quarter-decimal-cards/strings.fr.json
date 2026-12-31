@@ -1,3 +1,9 @@
 {
-  "label": "Cartes moitiés et quarts"
+  "label": "Plie et lis",
+  "intro": "De la soupe sur les nappes ! Quelle quantité de nappe est tachée ?",
+  "goal": "Quelle quantité est tachée ? Plie pour voir les plis, puis touche la carte décimale.",
+  "fold": "Plier",
+  "stained": "partie tachée",
+  "why": "Chaque quart taché vaut 0,25. Chaque nappe entière vaut 1.",
+  "description": "De la soupe sur les nappes ! Quelle quantité de nappe est tachée ?"
 }

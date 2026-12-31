@@ -1,4 +1,19 @@
 {
-  "label": "Estimate Then Error",
-  "description": "Sort guesses into close and far by their percent error."
+  "label": "Guess, Reveal, Measure Miss",
+  "description": "Guess first. Then find your miss as a percent.",
+  "intro": "Guess first. Then find your miss as a percent.",
+  "goal": "Guess the {thing}, lock it, then type your miss as a percent of the true amount.",
+  "beans": "beans in the jar",
+  "peas": "peas in the pot",
+  "nuts": "nuts in the sack",
+  "rice": "grams of rice",
+  "honey": "grams of honey",
+  "loaf": "grams of bread",
+  "rope": "centimetres of rope",
+  "jug": "centilitres in the jug",
+  "lock": "Lock my guess",
+  "guess": "My guess: {v}",
+  "truth": "True: {v}. Guess: {g}.",
+  "miss": "Miss: ? %",
+  "why": "The gap is {d}. Cut the true amount ({v}) into 100: the gap is {p} of it."
 }

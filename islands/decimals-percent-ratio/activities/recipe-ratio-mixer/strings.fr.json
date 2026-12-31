@@ -1,4 +1,15 @@
 {
   "label": "Le mélangeur de recettes",
-  "description": "Agrandis ou réduis une recette du même facteur pour qu'elle garde son goût."
+  "intro": "Agrandis ou réduis la recette de Loupiot pour que la soupe garde le même goût.",
+  "description": "Agrandis ou réduis la recette de Loupiot pour que la soupe garde le même goût.",
+  "goal": "La recette est pour {a} bols. Remplis la marmite pour le nombre de bols demandé : {b}.",
+  "card": "Pour {a} bols :",
+  "scoop": "Chaque bocal dans la marmite vaut 5 g.",
+  "carrots": "carottes",
+  "onions": "oignons",
+  "potatoes": "pommes de terre",
+  "tomatoes": "tomates",
+  "leeks": "poireaux",
+  "line": "{all} ÷ {a} = {one} pour 1 bol, puis × {b}",
+  "why": "Trouve la part d'un bol, puis recopie-la pour chaque bol ({b})."
 }

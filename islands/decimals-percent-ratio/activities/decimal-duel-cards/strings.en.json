@@ -1,3 +1,18 @@
 {
-  "label": "Decimal Duel"
+  "label": "Digit Dealer",
+  "intro": "Place your digit cards to win the ribbon.",
+  "goal": "Place your cards.",
+  "beat": "Build a number bigger than {n}.",
+  "just": "Beat {n} by as little as you can.",
+  "under": "Get under {n}, as close as you can.",
+  "his": "Loupiot",
+  "yours": "You",
+  "slot": "Place {n}",
+  "works": "{n} works.",
+  "why": "Compare place by place, from the left. The ringed digit is the first difference.",
+  "u": "ones",
+  "t": "tenths",
+  "h": "hund.",
+  "th": "thou.",
+  "description": "Place your digit cards to win the ribbon."
 }

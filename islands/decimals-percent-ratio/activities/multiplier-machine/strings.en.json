@@ -1,4 +1,10 @@
 {
   "label": "Multiplier Machine",
-  "description": "Turn a percent change into its multiplier, then run a number through the machine."
+  "description": "Turn the oven dial: find the number to multiply by.",
+  "intro": "Turn the oven dial: find the number to multiply by.",
+  "goal": "{base} buns go in. Loupiot needs {target} to come out. Set the multiplier.",
+  "in": "in",
+  "want": "wanted",
+  "out": "yours",
+  "why": "100% is {base}, 10% is {ten}, 5% is {five}. Your oven makes {got}, the order is {target}."
 }

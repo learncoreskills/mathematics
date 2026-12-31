@@ -1,4 +1,13 @@
 {
-  "label": "Find the K",
-  "description": "Find the constant k of a mystery machine, then predict its next answer."
+  "label": "Tilt the Ray",
+  "description": "Aim the string through the point, then find the price of one book.",
+  "intro": "Aim the string through the point, then find the price of one book.",
+  "goal": "{x} books cost {y} coins. Tilt the ray to the point, type k, then the price of {nx} books.",
+  "goalBack": "{x} books cost {y} coins. Tilt the ray to the point, type k. How many books for {c} coins?",
+  "k": "k = ?",
+  "price": "Coins: ?",
+  "books": "Books: ?",
+  "bookAxis": "books",
+  "coinAxis": "coins",
+  "why": "At 1 book the ray is at k = {y} ÷ {x} coins. Coins = k × books."
 }

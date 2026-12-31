@@ -1,3 +1,11 @@
 {
-  "label": "Tenths Tape Measure"
+  "label": "Tape Stretch",
+  "intro": "Make Loupiot's apron strings longer or shorter on the tape.",
+  "goal": "The string is at {s}. Jump {jumps}. Where does it land? Move the marker or type it.",
+  "then": " then ",
+  "goalFar": "How far is it from {a} to {b}? Type the answer.",
+  "why": "Each little step is one tenth. Ten tenths make 1.",
+  "big": "{n} step",
+  "start": "Start",
+  "description": "Make Loupiot's apron strings longer or shorter on the tape."
 }

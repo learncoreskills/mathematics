@@ -1,4 +1,10 @@
 {
   "label": "Half or Not",
-  "description": "Sort fractions, decimals and percents by how they compare with one half."
+  "intro": "Put each ingredient in the right pot: below half, exactly half, or above half.",
+  "description": "Sort fractions, decimals and percents by how they compare with one half.",
+  "goal": "Tap a card, then its pot.",
+  "below": "▼ Below half",
+  "half": "● Half",
+  "above": "▲ Above half",
+  "halfstrip": "Half"
 }

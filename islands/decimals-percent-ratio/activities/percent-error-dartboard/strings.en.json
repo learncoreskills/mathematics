@@ -1,4 +1,14 @@
 {
-  "label": "Percent Error Dartboard",
-  "description": "Find how far off a guess is, as a percent of the true value."
+  "label": "Error Bullseye",
+  "description": "How far off was the guess? Hit the right ring.",
+  "intro": "How far off was the guess? Hit the right ring.",
+  "goal": "Type the error as a percent of the true value, then tap its ring.",
+  "guess": "Guess: {v}",
+  "truth": "True: {v}",
+  "error": "Error: ? %",
+  "r5": "● up to {p}",
+  "r10": "≡ up to {p}",
+  "r20": "▦ up to {p}",
+  "out": "○ over {p}",
+  "why": "Difference: {a} − {b} = {d}. Divide by the true value: {d} ÷ {v} × 100 = {p}."
 }

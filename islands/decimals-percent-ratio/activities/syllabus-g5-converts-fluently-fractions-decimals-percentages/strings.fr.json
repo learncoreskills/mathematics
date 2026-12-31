@@ -1,3 +1,21 @@
 {
-  "label": "Fractions, décimaux et pourcentages"
+  "label": "Le bac des écritures",
+  "intro": "Transporte une valeur entre les îlots Fraction, Décimal et Pourcentage sans changer sa quantité.",
+  "description": "Choisis les étapes qui transforment fractions, décimaux et pourcentages.",
+  "goal": "Mène {x} sur l'îlot {g}, puis tape ce qui arrive.",
+  "form_f": "Fraction",
+  "form_d": "Décimal",
+  "form_p": "Pourcentage",
+  "div": "Haut ÷ bas",
+  "x100": "× 100",
+  "d100": "÷ 100",
+  "over": "Écrire sur 100",
+  "x10": "× 10",
+  "swap": "Échanger haut et bas",
+  "top": "Haut",
+  "bottom": "Bas",
+  "lands": "Arrive :",
+  "check_f": "Il faut une fraction qui vaut la même quantité.",
+  "check_d": "Il faut un décimal qui vaut la même quantité.",
+  "check_p": "Il faut un pourcentage qui vaut la même quantité."
 }

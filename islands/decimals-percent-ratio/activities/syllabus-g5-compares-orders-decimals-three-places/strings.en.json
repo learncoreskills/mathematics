@@ -1,3 +1,12 @@
 {
-  "label": "Ordering Decimals"
+  "label": "Photo Finish Fix",
+  "intro": "One soup carrier is in the wrong place. Fix the race board.",
+  "goalFast": "Fastest on top (smallest time). Tap the runner who is out of place, then tap its right spot.",
+  "goalLong": "Longest jump time on top (biggest). Tap the runner who is out of place, then tap its right spot.",
+  "headFast": "Smallest time on top",
+  "headLong": "Biggest time on top",
+  "order": "The order is {list}.",
+  "padded": "Time with zeros added",
+  "why": "Add zeros so every time has 3 places, then compare place by place.",
+  "description": "One soup carrier is in the wrong place. Fix the race board."
 }

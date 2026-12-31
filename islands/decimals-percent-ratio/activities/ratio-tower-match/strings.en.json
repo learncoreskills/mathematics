@@ -1,4 +1,18 @@
 {
-  "label": "Ratio Towers",
-  "description": "Match towers of coloured blocks to their a:b or a:b:c ratio cards."
+  "label": "Twin Towers",
+  "intro": "Build a twin tower with the same mix in another size, then write its ratio.",
+  "description": "Build a twin tower with the same mix in another size, then write its ratio.",
+  "goal1": "Build a tower twice as big. Then set the ratio card {order}.",
+  "goal2": "Build a smaller tower with the same mix. Then set the ratio card {order}.",
+  "goal3": "Build the same mix in another size. Then set the ratio card {order}.",
+  "display": "On display",
+  "yours": "Your tower",
+  "less": "One {color} jar less",
+  "more": "One {color} jar more",
+  "cardMore": "Card: {color} plus one",
+  "cardLess": "Card: {color} minus one",
+  "groups": "The tower on display is {n} equal group(s):",
+  "why1": "Twice as big: every colour twice. Card in the asked order.",
+  "why2": "Keep one group or fewer jars in the same mix. Card in the asked order.",
+  "why3": "Same groups, another number of them. Card in the asked order."
 }

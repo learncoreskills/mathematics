@@ -1,4 +1,15 @@
 {
-  "label": "Détective des pourcentages",
-  "description": "Un indice donne une partie et son pourcentage : trouve un bloc, puis déduis le tout."
+  "label": "La barre de l'enquête",
+  "intro": "L'inspecteur Loupiot a un indice : une partie de la marmite et son pourcentage. Trouve le tout.",
+  "description": "Un indice donne une partie et son pourcentage : trouve une tranche, puis le tout.",
+  "goal": "🕵 {a}, c'est {p} de la marmite. Remplis les tranches, puis tape une tranche et le tout.",
+  "slices": "Tranches de {s}",
+  "filled": "{n} tranches de {s} remplies",
+  "less": "Remplir une tranche de moins",
+  "more": "Remplir une tranche de plus",
+  "slice": "1 tranche :",
+  "whole": "Le tout :",
+  "share": "Partage {a} en {k} tranches : chaque tranche de {s} vaut {v}.",
+  "copy": "La barre entière fait {t} de ces tranches.",
+  "solution": "Une tranche de {s} vaut {v}, donc le tout est {w}."
 }

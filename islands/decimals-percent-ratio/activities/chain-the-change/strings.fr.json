@@ -1,4 +1,9 @@
 {
-  "label": "Enchaîne les variations",
-  "description": "Enchaîne deux variations en un seul multiplicateur en multipliant leurs multiplicateurs."
+  "label": "La chaîne des changements",
+  "description": "Attache deux changements de prix pour arriver au but.",
+  "intro": "Attache deux changements de prix pour arriver au but.",
+  "goal": "Le prix est de {start}. Attache deux maillons pour obtenir {target}.",
+  "empty": "maillon",
+  "step": "{a} → {b}",
+  "why": "Chaque maillon multiplie le prix que tu as déjà."
 }

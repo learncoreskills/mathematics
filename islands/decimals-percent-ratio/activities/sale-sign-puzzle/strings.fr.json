@@ -1,4 +1,11 @@
 {
-  "label": "Panneaux de soldes",
-  "description": "Associe des panneaux comme 25 % de remise ou 10 % de plus au nouveau prix."
+  "label": "L'énigme du panneau des soldes",
+  "intro": "La craie de Loupiot s'est effacée sur le panneau des soldes. Trouve les deux nombres manquants.",
+  "description": "Complète un panneau de soldes : ancien prix, remise, économie et nouveau prix.",
+  "goal": "Deux cases sont effacées. Touche chacune et tape son nombre.",
+  "was": "Avant",
+  "off": "Remise",
+  "save": "Économie",
+  "now": "Maintenant",
+  "rule": "Économie + maintenant = avant. L'économie, c'est la remise sur l'ancien prix."
 }

@@ -1,3 +1,11 @@
 {
-  "label": "Arrondir l'étiquette"
+  "label": "L'inspection des étiquettes",
+  "intro": "Un robot a collé des prix ronds sur les étiquettes. Corrige les erreurs.",
+  "goal": "Chaque autocollant doit montrer le prix arrondi au dollar près. Corrige les mauvais, garde les bons.",
+  "less": "Baisser l'autocollant pour {p}",
+  "more1": "Monter l'autocollant pour {p}",
+  "stickers": "Autocollants de haut en bas : {list}.",
+  "halfway": "le milieu",
+  "why": "Regarde l'étiquette encadrée. Avant le milieu, arrondis en bas. Au milieu ou après, arrondis en haut.",
+  "description": "Un robot a collé des prix ronds sur les étiquettes. Corrige les erreurs."
 }

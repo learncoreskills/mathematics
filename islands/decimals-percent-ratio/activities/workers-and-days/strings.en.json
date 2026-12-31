@@ -1,4 +1,13 @@
 {
-  "label": "Workers and Days",
-  "description": "More workers, fewer days: keep the product the same and find the new time."
+  "label": "Fixed Wall Builders",
+  "description": "The oven wall stays the same size. Change the crew, find the days.",
+  "intro": "The oven wall stays the same size. Change the crew, find the days.",
+  "goal": "{w1} workers build the wall in {d1} days. How many days for {w2} workers?",
+  "goalDays": "{w1} workers build a wall in {d1} days. Type the days {w2} workers need.",
+  "goalWho": "{w1} workers build a wall in {d1} days. How many workers to finish in {d2} days?",
+  "start": "Start: {w} workers × {d} days",
+  "yours": "Your wall: {w} workers, rows are days",
+  "days": "Days: ?",
+  "workers": "Workers: ?",
+  "why": "The wall is {w1} × {d1} = {total} days of work. {total} ÷ {known} = {answer}."
 }

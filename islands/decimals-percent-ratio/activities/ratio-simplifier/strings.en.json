@@ -1,4 +1,8 @@
 {
-  "label": "Ratio Simplifier",
-  "description": "Write a ratio a : b as 1 : n by dividing both sides by the first number."
+  "label": "Ratio Seesaw",
+  "description": "Shrink the left pile to 1 and keep the seesaw level.",
+  "intro": "Shrink the left pile to 1 and keep the seesaw level.",
+  "goal": "{a} blocks far out balance {b} blocks near the middle. Shrink left to 1. What goes right?",
+  "shrink": "Shrink left to 1",
+  "why": "Share the {b} right blocks among the {a} left blocks: each one gets {n}."
 }

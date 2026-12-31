@@ -1,3 +1,10 @@
 {
-  "label": "Fraction ou décimal"
+  "label": "Le cadran des fractions",
+  "intro": "Remplis le plateau de Loupiot, puis règle le cadran.",
+  "goal": "Loupiot veut {n}/{d} du plateau. Remplis-le, puis touche la même quantité sur le cadran.",
+  "row": "rangée",
+  "square": "case",
+  "meter": "Cadran",
+  "why": "{s} cases sur 100 : {r} rangées entières (dixièmes) et {u} cases (centièmes) = {v}.",
+  "description": "Remplis le plateau de Loupiot, puis règle le cadran."
 }

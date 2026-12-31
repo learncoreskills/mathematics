@@ -1,3 +1,15 @@
 {
-  "label": "Comparer les décimaux"
+  "label": "L'échange des voisins",
+  "intro": "Échange les caisses voisines jusqu'à ce que la charrette soit rangée.",
+  "goalUp": "Échange des voisines pour ranger les caisses de la plus petite à la plus grande.",
+  "goalDown": "Échange des voisines pour ranger les caisses de la PLUS GRANDE à la plus petite.",
+  "swap": "Échanger les caisses {a} et {b}",
+  "swaps": "Échanges : {n}",
+  "bonus": "Parfait ! Le moins d'échanges possible. Des bulles en plus pour Loupiot ! 🫧",
+  "hNum": "Nombre",
+  "hOnes": "Unités",
+  "hTenths": "Dixièmes",
+  "hHund": "Centièmes",
+  "why": "Compare {a} et {b} colonne par colonne, depuis la gauche.",
+  "description": "Échange les caisses voisines jusqu'à ce que la charrette soit rangée."
 }

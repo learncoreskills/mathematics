@@ -1,4 +1,15 @@
 {
-  "label": "Partage du prix",
-  "description": "Partage un prix selon un rapport, puis vérifie que les parts redonnent le total."
+  "label": "Partage le prix",
+  "intro": "Distribue les pièces de la fête de la soupe dans deux sacs, quelques-unes à la fois, selon le bon rapport.",
+  "description": "Distribue les pièces de la fête de la soupe dans deux sacs, quelques-unes à la fois, selon le bon rapport.",
+  "goal": "Partage {n} pièces dans le rapport {a} : {b}. Distribue-les toutes, puis tape chaque total.",
+  "goal3": "Partage {n} pièces dans le rapport {a} : {b}. Combien de tours ? Que reçoit chaque sac ?",
+  "deal": "Un tour",
+  "deal2": "Deux tours",
+  "back": "Reprendre",
+  "rounds": "Tours",
+  "bag": "Total du sac marqué {n}",
+  "rows": "Chaque tour donne {a} + {b} :",
+  "why": "{n} ÷ {s} = {k} tours, donc les sacs contiennent {x} et {y}.",
+  "hint": "Compte les tours : chacun donne {a} à un sac et {b} à l'autre."
 }

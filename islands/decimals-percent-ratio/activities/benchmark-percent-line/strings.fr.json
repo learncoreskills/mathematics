@@ -1,3 +1,11 @@
 {
-  "label": "La ligne des pourcentages de repère"
+  "label": "L'intrus des bocaux",
+  "intro": "Trois étiquettes disent la même quantité de bouillon. Une seule est différente.",
+  "goal": "Touche le bocal intrus. Puis remplis le grand bocal pour montrer sa quantité.",
+  "fill": "Le bocal intrus, sur 100 :",
+  "jar": "Rempli à {n} sur 100",
+  "works": "L'intrus est {f} : {p}.",
+  "side": "Les quatre étiquettes versées côte à côte",
+  "why": "Chaque étiquette est versée dans un bocal. Trouve le niveau différent.",
+  "description": "Trois étiquettes disent la même quantité de bouillon. Une seule est différente."
 }

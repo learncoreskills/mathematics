@@ -1,3 +1,20 @@
 {
-  "label": "Decimal Digit Values"
+  "label": "Digit Worth Tags",
+  "intro": "One digit, different places, different worth. Tag each jar!",
+  "goal": "Look at the marked digit {d}. Tap a tag, then tap its jar.",
+  "tens1": "{d} ten",
+  "tens": "{d} tens",
+  "ones1": "{d} one",
+  "ones": "{d} ones",
+  "tenths1": "{d} tenth",
+  "tenths": "{d} tenths",
+  "hundredths1": "{d} hundredth",
+  "hundredths": "{d} hundredths",
+  "hTens": "Tens",
+  "hOnes": "Ones",
+  "hTenths": "Tenths",
+  "hHund": "Hundredths",
+  "jar": "Jar {n}: {num}",
+  "why": "The place of the digit tells what it is worth.",
+  "description": "One digit, different places, different worth. Tag each jar!"
 }

@@ -1,3 +1,10 @@
 {
-  "label": "Point Meaning Sort"
+  "label": "Point Splitter",
+  "intro": "Cut each tag at its point, then sort the pieces.",
+  "description": "Cut price and measure tags at the point and sort whole units from parts.",
+  "goal": "Tap the point of each tag to cut it. Then tap a piece and its basket.",
+  "whole": "■ Whole units",
+  "part": "▲ Parts",
+  "cut": "Cut {tag} at the point",
+  "why": "Left of the point: whole units. Right of the point: parts."
 }

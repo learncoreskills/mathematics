@@ -1,4 +1,15 @@
 {
   "label": "Recipe Mixer",
-  "description": "Scale a recipe up or down by the same factor so it keeps its taste."
+  "intro": "Scale Loupiot's recipe up or down so the soup tastes the same.",
+  "description": "Scale Loupiot's recipe up or down so the soup tastes the same.",
+  "goal": "The recipe feeds {a} bowls. Fill the pot for {b} bowls.",
+  "card": "For {a} bowls:",
+  "scoop": "Each jar in the pot is 5 g.",
+  "carrots": "carrots",
+  "onions": "onions",
+  "potatoes": "potatoes",
+  "tomatoes": "tomatoes",
+  "leeks": "leeks",
+  "line": "{all} ÷ {a} = {one} for 1 bowl, then × {b}",
+  "why": "Find 1 bowl, then copy it for {b} bowls."
 }

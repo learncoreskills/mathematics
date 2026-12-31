@@ -1,4 +1,10 @@
 {
-  "label": "Proportion Table Fill",
-  "description": "Find k from one column and complete a proportion table."
+  "label": "Rogue Row",
+  "description": "One price tag does not follow the rule. Fix it.",
+  "intro": "One price tag does not follow the rule. Fix it.",
+  "goal": "Every jar should cost the same. Tap the wrong tag and type its right cost.",
+  "jars": "🫙 {n}",
+  "cost": "Right cost: ?",
+  "each": "{v} each",
+  "why": "Divide cost by quantity on every tag. All should give {k}."
 }

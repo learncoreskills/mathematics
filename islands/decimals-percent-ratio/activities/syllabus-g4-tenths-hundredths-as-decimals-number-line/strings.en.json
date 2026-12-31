@@ -1,3 +1,12 @@
 {
-  "label": "Tenths & Hundredths as Decimals"
+  "label": "Dial the Decimal",
+  "intro": "Loupiot reads the sign. Dial it on the kitchen scale.",
+  "goal": "Dial {n}/{d} on the scale as a decimal.",
+  "ones": "Ones",
+  "tenths": "Tenths",
+  "hundredths": "Hundredths",
+  "yours": "▼ yours",
+  "sign": "▲ sign",
+  "why": "{n}/{d} is {v}. Tenths go just after the point, hundredths one place further.",
+  "description": "Loupiot reads the sign. Dial it on the kitchen scale."
 }

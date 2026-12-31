@@ -1,4 +1,15 @@
 {
-  "label": "Prix à l'unité",
-  "description": "Trouve le prix d'un article, puis utilise-le pour fixer le prix de n'importe quelle quantité."
+  "label": "Les prix au kilo",
+  "intro": "Compare deux paquets sur l'étagère : trouve le prix de la même quantité dans chacun, puis choisis le meilleur achat.",
+  "description": "Compare deux paquets sur l'étagère : trouve le prix de la même quantité dans chacun, puis choisis le meilleur achat.",
+  "goal": "Deux paquets ({food}). Tape le prix de {per} dans chacun, puis choisis le meilleur achat.",
+  "rice": "riz",
+  "apples": "pommes",
+  "carrots": "carottes",
+  "lentils": "lentilles",
+  "cheese": "fromage",
+  "best_a": "● A est mieux",
+  "best_b": "■ B est mieux",
+  "best_eq": "Même prix",
+  "hint": "Coupe chaque paquet en tranches de {per} et partage son prix."
 }

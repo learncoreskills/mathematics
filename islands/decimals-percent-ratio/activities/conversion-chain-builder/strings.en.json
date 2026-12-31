@@ -1,4 +1,9 @@
 {
   "label": "Conversion Chain",
-  "description": "Match each conversion to the chain of factors that does it."
+  "intro": "Thread the factor links that change one unit into another, then type the result.",
+  "description": "Thread the factor links that change one unit into another, then type the result.",
+  "goal": "Change {from} into {unit}. Add links, then type the result.",
+  "empty": "Tap a link to add it here.",
+  "remove": "Take off {link}",
+  "hint": "Check each link: how does {from} become {unit}?"
 }

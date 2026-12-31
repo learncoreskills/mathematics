@@ -1,3 +1,15 @@
 {
-  "label": "Comparing Decimals"
+  "label": "Neighbour Swap",
+  "intro": "Swap crates side by side until the cart is in order.",
+  "goalUp": "Swap neighbours until the crates go from smallest to largest.",
+  "goalDown": "Swap neighbours until the crates go from LARGEST to smallest.",
+  "swap": "Swap crates {a} and {b}",
+  "swaps": "Swaps: {n}",
+  "bonus": "Perfect! Fewest swaps possible. Extra bubbles for Loupiot! 🫧",
+  "hNum": "Number",
+  "hOnes": "Ones",
+  "hTenths": "Tenths",
+  "hHund": "Hundredths",
+  "why": "Compare {a} and {b} column by column, from the left.",
+  "description": "Swap crates side by side until the cart is in order."
 }

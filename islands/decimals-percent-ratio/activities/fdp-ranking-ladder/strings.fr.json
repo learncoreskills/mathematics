@@ -1,4 +1,7 @@
 {
   "label": "L'échelle des classements",
-  "description": "Monte une échelle en rangeant des fractions, des décimaux et des pourcentages dans l'ordre."
+  "intro": "Place les grimpeurs sur l'échelle : le plus petit en bas, le plus grand en haut.",
+  "description": "Monte à l'échelle en rangeant fractions, décimaux et pourcentages.",
+  "goal": "Touche un grimpeur, puis un barreau. Le plus petit en bas (barreau 1).",
+  "rung": "Barreau {n}"
 }

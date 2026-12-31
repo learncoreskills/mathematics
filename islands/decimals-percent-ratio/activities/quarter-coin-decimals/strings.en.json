@@ -1,3 +1,12 @@
 {
-  "label": "Quarter Coin Decimals"
+  "label": "Quarter Jar",
+  "intro": "Drop coins in the jar to pay the price. Tap a coin to put it in or take it out.",
+  "goal": "Put exactly {price} in the jar.",
+  "goalN": "Put exactly {price} in the jar, using exactly {n} coins.",
+  "goalOne": "Put exactly {price} in the jar, using exactly 1 coin.",
+  "add": "Put in {coin}",
+  "take": "Take out {coin}",
+  "jar": "Jar",
+  "why": "Four quarters make one dollar. You put {total}.",
+  "description": "Drop coins in the jar to pay the price. Tap a coin to put it in or take it out."
 }

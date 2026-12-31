@@ -1,3 +1,10 @@
 {
-  "label": "Sauts sur la droite des décimaux"
+  "label": "Le saut des nénuphars",
+  "intro": "Aide la grenouille : place chaque nénuphar au bon endroit sur la ligne de l'étang.",
+  "goal": "Place les trois nénuphars sur la ligne de {a} à {b}. Touche un nénuphar, déplace le repère, puis Pose.",
+  "place": "Pose",
+  "pad": "Nénuphar {n}",
+  "lens": "Loupe",
+  "why": "Compte d'abord les poteaux des dixièmes, puis les petits centièmes.",
+  "description": "Aide la grenouille : place chaque nénuphar au bon endroit sur la ligne de l'étang."
 }

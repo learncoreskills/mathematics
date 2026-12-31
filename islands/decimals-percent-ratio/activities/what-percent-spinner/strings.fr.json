@@ -1,4 +1,15 @@
 {
-  "label": "Quel pourcentage ?",
-  "description": "Transforme une partie et un tout en fraction, puis en pourcentage."
+  "label": "La part qui tourne",
+  "intro": "Enroule la part sur les tranches de Loupiot, puis trouve quel pourcentage de la tarte cela fait.",
+  "description": "Enroule la part sur les tranches de Loupiot, puis trouve quel pourcentage de la tarte cela fait.",
+  "goal": "Loupiot commande {n} tranches sur {total}. Enroule la part, puis tape ce pourcentage.",
+  "goalRest": "Loupiot commande {n} tranches sur {total}. Enroule la part, puis tape le pourcentage NON mangé.",
+  "type": "Pourcentage :",
+  "pie": "Une tarte coupée en {n} tranches égales",
+  "wind": "Enrouler {n} de plus",
+  "unwind": "Dérouler {n}",
+  "chunks": "{g} morceaux égaux de {each}. La commande en remplit {k}.",
+  "count": "Compte les tranches : la part doit en couvrir {n}.",
+  "hint": "Compte les morceaux de la commande.",
+  "hintRest": "Compte les morceaux qui restent."
 }

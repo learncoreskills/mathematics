@@ -1,3 +1,11 @@
 {
-  "label": "Scaling Problems"
+  "label": "Missing Cells",
+  "intro": "Chalk in the blanks of Loupiot's price board. Every jar costs the same.",
+  "description": "Chalk in the blanks of Loupiot's price board. Every jar costs the same.",
+  "goal": "Every jar costs the same. Tap each blank and type the number.",
+  "legend": "Top row: jars. Bottom row: price.",
+  "jars": "Number of jars",
+  "cost": "Price of {n} jars",
+  "each": "1 jar costs {p}.",
+  "hint": "Split the known price into {n} single jars first."
 }

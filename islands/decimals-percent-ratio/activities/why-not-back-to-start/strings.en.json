@@ -1,4 +1,16 @@
 {
-  "label": "Why Not Back to Start?",
-  "description": "Go up a percent, then down the same percent, and discover you do not land back at the start."
+  "label": "Hill Ride Home",
+  "description": "Does the cart end up back at its door?",
+  "intro": "Does the cart end up back at its door?",
+  "goalPredict": "The price goes {a}, then {b}. Where does it end up?",
+  "goalHome": "The price went {a}. Which fall brings it back to the start?",
+  "goalUp": "The price went {a}. Which rise brings it back to the start?",
+  "above": "▲ Above start",
+  "at": "● At start",
+  "below": "▼ Below start",
+  "home": "door",
+  "fall": "Fall",
+  "rise": "Rise",
+  "leg": "{p} of {base} → {end}",
+  "why": "Take a price of 100. The second step is a percent of the new price."
 }

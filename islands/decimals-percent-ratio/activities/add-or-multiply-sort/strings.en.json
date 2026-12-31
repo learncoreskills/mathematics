@@ -1,4 +1,12 @@
 {
-  "label": "Add or Multiply Sort",
-  "description": "Sort rules shown by two examples into adding the same number or multiplying by it."
+  "label": "Plus or Times Machine",
+  "description": "Does the machine add, or multiply? Test it!",
+  "intro": "Does the machine add, or multiply? Test it!",
+  "goal": "Test the machine. Set its rule, then type what comes out when {x} goes in.",
+  "feed": "Feed a test number:",
+  "plus": "+ adds",
+  "times": "× multiplies",
+  "out": "{x} goes in. Out: ?",
+  "why": "Your rule is {rule}. With {x} it makes {got}, but the machine made {real}.",
+  "rule": "Right rule, check your sum for {x}."
 }

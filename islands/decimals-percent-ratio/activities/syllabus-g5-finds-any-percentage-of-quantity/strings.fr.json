@@ -1,3 +1,14 @@
 {
-  "label": "Un pourcentage quelconque d'une quantité"
+  "label": "Devine puis jauge",
+  "intro": "Loupiot mesure à l'œil. Place la louche à ta meilleure estimation.",
+  "description": "Estime un pourcentage d'une quantité sur une marmite, puis découvre la jauge exacte.",
+  "goal": "À l'œil : remplis jusqu'à {p} de {n} ml, puis appuie sur Vérifier.",
+  "half": "moitié",
+  "level": "Repère de la louche, environ {n} pour cent de la hauteur",
+  "up": "Un peu plus haut",
+  "up2": "Beaucoup plus haut",
+  "down": "Un peu plus bas",
+  "down2": "Beaucoup plus bas",
+  "exact": "Exactement : {p} de {n} ml font {x} ml.",
+  "steps": "Construis-le : 10 % = {t} ml et 50 % = {h} ml. Combien pour faire {p} ?"
 }

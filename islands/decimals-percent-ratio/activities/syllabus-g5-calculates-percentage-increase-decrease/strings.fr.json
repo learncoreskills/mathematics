@@ -1,3 +1,20 @@
 {
-  "label": "Augmentation et diminution en pourcentage"
+  "label": "Le jardin qui pousse ou rétrécit",
+  "intro": "Les herbes de Loupiot poussent et rétrécissent selon la météo. Trouve leur nouvelle hauteur.",
+  "description": "Augmente ou diminue la hauteur d'une plante d'un pourcentage.",
+  "goal_new_up": "La plante mesure {h} et grandit de {p}. Quelle est sa hauteur ?",
+  "goal_new_down": "La plante mesure {h} et rétrécit de {p}. Quelle est sa hauteur ?",
+  "goal_by_up": "La plante mesure {h} et grandit de {p}. De combien de cm grandit-elle ?",
+  "goal_by_down": "La plante mesure {h} et rétrécit de {p}. De combien de cm rétrécit-elle ?",
+  "goal_pct_up": "La plante mesurait {h} et mesure maintenant {a}. De quel pourcentage a-t-elle grandi ?",
+  "goal_pct_down": "La plante mesurait {h} et mesure maintenant {a}. De quel pourcentage a-t-elle rétréci ?",
+  "unit_new": "Nouvelle hauteur (cm) :",
+  "unit_by": "Changement (cm) :",
+  "unit_pct": "Pourcentage (%) :",
+  "now": "Hauteur : {h}",
+  "cardpct": "Maintenant {a}",
+  "plant": "Pot d'herbes, {h} de haut",
+  "parts": "Coupe {h} en {k} parts : chacune fait {one}, soit {s}. Le changement est de {p}.",
+  "addit": "Elle grandit : ajoute les parts colorées.",
+  "takeit": "Elle rétrécit : enlève les parts colorées."
 }

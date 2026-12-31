@@ -1,4 +1,10 @@
 {
-  "label": "La machine à multiplicateurs",
-  "description": "Transforme une variation en pourcentage en multiplicateur, puis fais passer un nombre dans la machine."
+  "label": "Le four à multiplier",
+  "description": "Tourne la molette du four : trouve le nombre par lequel multiplier.",
+  "intro": "Tourne la molette du four : trouve le nombre par lequel multiplier.",
+  "goal": "{base} petits pains entrent. Loupiot en veut {target} à la sortie. Règle le multiplicateur.",
+  "in": "entrée",
+  "want": "voulu",
+  "out": "le tien",
+  "why": "100 % c'est {base}, 10 % c'est {ten}, 5 % c'est {five}. Ton four en fait {got}, la commande est de {target}."
 }

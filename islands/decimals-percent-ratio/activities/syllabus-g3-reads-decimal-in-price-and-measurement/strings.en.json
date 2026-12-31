@@ -1,3 +1,11 @@
 {
-  "label": "Reading Decimals in Prices & Measurements"
+  "label": "Point It Right",
+  "intro": "Loupiot's chalk lost its points. Put each one back!",
+  "goal": "The tag lost its point. Look at the picture and tap where the point goes.",
+  "gap": "Point at place {n}",
+  "addZero": "+ 0 in front",
+  "dropZero": "− 0",
+  "you": "Your tag says:",
+  "why": "Left of the point: whole units. Right of the point: parts of one unit.",
+  "description": "Loupiot's chalk lost its points. Put each one back!"
 }

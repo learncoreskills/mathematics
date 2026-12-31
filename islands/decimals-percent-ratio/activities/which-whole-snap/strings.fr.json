@@ -1,3 +1,10 @@
 {
-  "label": "Which whole snap"
+  "label": "Vers quel entier ?",
+  "intro": "Loupiot lance la boule de louche. Quel aimant l'attrape ?",
+  "goal": "La boule est à {v}. Touche le nombre entier le plus proche.",
+  "halfway": "Pile au milieu, on monte.",
+  "magnet": "🧲 {n}",
+  "why": "De {a} à {v}, nombre de dixièmes : {l}. De {v} à {b}, nombre de dixièmes : {r}.",
+  "half": "{v} est pile au milieu, donc on monte à {b}.",
+  "description": "Loupiot lance la boule de louche. Quel aimant l'attrape ?"
 }

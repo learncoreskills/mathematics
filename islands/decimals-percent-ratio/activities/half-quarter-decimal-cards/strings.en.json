@@ -1,3 +1,9 @@
 {
-  "label": "Half and Quarter Cards"
+  "label": "Fold and Read",
+  "intro": "Soup on the tablecloths! How much cloth is stained?",
+  "goal": "How much is stained? Fold to see the creases, then tap the decimal card.",
+  "fold": "Fold",
+  "stained": "stained part",
+  "why": "Each stained quarter is 0.25. Each full cloth is 1.",
+  "description": "Soup on the tablecloths! How much cloth is stained?"
 }

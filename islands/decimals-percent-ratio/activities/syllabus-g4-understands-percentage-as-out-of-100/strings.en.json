@@ -1,3 +1,10 @@
 {
-  "label": "Percentage as Out of 100"
+  "label": "Percent Levers",
+  "intro": "Pull the levers so the soup press gives just the right part.",
+  "goal": "The press holds {a} mL. Loupiot needs {p} of it. Set the pulls.",
+  "works": "Pull 50 %: {f}, 10 %: {t}, 1 %: {o}.",
+  "cup": "{a} mL = 100 cups of {one} mL",
+  "cups": "{c} cups = {ml} mL, pulled {n}",
+  "why": "Your pulls make {got}. Loupiot needs {p}.",
+  "description": "Pull the levers so the soup press gives just the right part."
 }

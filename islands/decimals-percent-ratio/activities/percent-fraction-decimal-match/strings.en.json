@@ -1,3 +1,12 @@
 {
-  "label": "Same Amount"
+  "label": "Amount Family",
+  "intro": "Bring the family of one amount back together.",
+  "goal": "Put the tiles worth the same as {n} into the frames.",
+  "frac": "fraction",
+  "dec": "decimal",
+  "pct": "percent",
+  "n100": "out of 100",
+  "works": "One family: {list}.",
+  "why": "Each hundred square shows one tile. Find the one that is filled differently.",
+  "description": "Bring the family of one amount back together."
 }

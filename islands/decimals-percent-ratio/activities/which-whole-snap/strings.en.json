@@ -1,3 +1,10 @@
 {
-  "label": "Which Whole Snap"
+  "label": "Which Whole Snap",
+  "intro": "Loupiot flicks the ladle ball. Which magnet catches it?",
+  "goal": "The ball is at {v}. Tap the whole number that is closer.",
+  "halfway": "Exactly halfway jumps up.",
+  "magnet": "🧲 {n}",
+  "why": "From {a} to {v}, count tenths: {l}. From {v} to {b}, count tenths: {r}.",
+  "half": "{v} is exactly halfway, so it jumps up to {b}.",
+  "description": "Loupiot flicks the ladle ball. Which magnet catches it?"
 }

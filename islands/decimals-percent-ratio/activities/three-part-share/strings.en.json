@@ -1,4 +1,10 @@
 {
-  "label": "Three-Part Share",
-  "description": "Share a quantity in a three-part ratio and check the shares add back up."
+  "label": "One Share Known",
+  "description": "One purse shows its money. Find the others.",
+  "intro": "One purse shows its money. Find the others.",
+  "goal": "Ana, Ben and Chi share tips in the ratio {ratio}. Find the hidden money.",
+  "goalDiff": "Ratio {ratio}. {high} gets {d} more than {low}. Find every purse and the total.",
+  "total": "Total",
+  "why": "{name} has {n} parts = {v}, so one part is {part}.",
+  "whyDiff": "The gap is {n} parts = {d}, so one part is {part}."
 }

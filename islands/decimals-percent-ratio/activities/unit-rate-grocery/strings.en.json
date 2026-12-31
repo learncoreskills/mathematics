@@ -1,4 +1,15 @@
 {
   "label": "Grocery Rates",
-  "description": "Find the cost of one item, then use it to price any amount."
+  "intro": "Compare two packs on the shelf: find the price of the same amount in each, then pick the better buy.",
+  "description": "Compare two packs on the shelf: find the price of the same amount in each, then pick the better buy.",
+  "goal": "Two packs of {food}. Type the price of {per} in each, then pick the better buy.",
+  "rice": "rice",
+  "apples": "apples",
+  "carrots": "carrots",
+  "lentils": "lentils",
+  "cheese": "cheese",
+  "best_a": "● A is better",
+  "best_b": "■ B is better",
+  "best_eq": "Same price",
+  "hint": "Cut each pack into {per} slices and share its price."
 }

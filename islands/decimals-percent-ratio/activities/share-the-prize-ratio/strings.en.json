@@ -1,4 +1,15 @@
 {
   "label": "Share the Prize",
-  "description": "Split a prize in a ratio, then check the shares add back up."
+  "intro": "Deal the soup-fair coins into two bags, a few at a time, in the right ratio.",
+  "description": "Deal the soup-fair coins into two bags, a few at a time, in the right ratio.",
+  "goal": "Share {n} coins in the ratio {a} : {b}. Deal them all, then type each total.",
+  "goal3": "Share {n} coins in the ratio {a} : {b}. How many rounds? What does each bag get?",
+  "deal": "Deal one round",
+  "deal2": "Deal two rounds",
+  "back": "Take back",
+  "rounds": "Rounds",
+  "bag": "Total of the bag marked {n}",
+  "rows": "Each round is {a} + {b}:",
+  "why": "{n} ÷ {s} = {k} rounds, so the bags hold {x} and {y}.",
+  "hint": "Count the rounds: each gives {a} to one bag and {b} to the other."
 }

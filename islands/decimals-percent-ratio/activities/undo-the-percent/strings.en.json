@@ -1,4 +1,12 @@
 {
-  "label": "Undo the Percent",
-  "description": "Know the value after a percent change and divide by the multiplier to find the original."
+  "label": "Run It Backwards",
+  "description": "Pick the gear that undoes the change and find the start price.",
+  "intro": "Pick the gear that undoes the change and find the start price.",
+  "goal": "The machine made {now}. What price went in?",
+  "goal2": "Two gears made {now}. Fit two undo gears and find the price that went in.",
+  "gears": "Undo gears",
+  "slot": "gear",
+  "price": "Start price: ?",
+  "why": "Your price {old} goes forward through the machine and gives {got}, not {now}.",
+  "gear": "The undo gear must bring the price back: divide by the number the machine multiplied by."
 }

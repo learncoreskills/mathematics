@@ -1,4 +1,15 @@
 {
-  "label": "La machine à fractions",
-  "description": "Divise le haut par le bas d'une fraction et regarde apparaître le décimal et le pourcentage."
+  "label": "Le moulin à diviser",
+  "intro": "Mouds la fraction : le haut ÷ le bas, un chiffre à la fois. Puis donne le pourcentage.",
+  "description": "Divise le haut d'une fraction par le bas, puis écris-la en pourcentage.",
+  "goal": "Mouds {f} : choisis chaque chiffre et tourne la manivelle. Puis tape le pourcentage.",
+  "digit": "Chiffre",
+  "crank": "⚙ Tourner",
+  "now": "Combien de fois {b} dans {c} ?",
+  "done": "Il ne reste rien !",
+  "big": "Trop : {d} × {b} = {p}, plus que {c}.",
+  "small": "Pas assez : {d} × {b} = {p}, il reste {r}. C'est {b} ou plus.",
+  "percent": "En pourcentage (%) :",
+  "hundred": "Un pourcentage est sur 100 : fais {d} × 100.",
+  "finish": "Tourne jusqu'à ce qu'il ne reste rien."
 }

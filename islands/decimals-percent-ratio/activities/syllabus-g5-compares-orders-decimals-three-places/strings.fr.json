@@ -1,3 +1,12 @@
 {
-  "label": "Ranger les nombres décimaux"
+  "label": "La photo d'arrivée",
+  "intro": "Un porteur de soupe est mal classé. Répare le tableau de course.",
+  "goalFast": "Le plus rapide en haut (plus petit temps). Touche le coureur mal placé, puis sa bonne place.",
+  "goalLong": "Le plus long temps en haut (le plus grand). Touche le coureur mal placé, puis sa bonne place.",
+  "headFast": "Plus petit temps en haut",
+  "headLong": "Plus grand temps en haut",
+  "order": "L'ordre est {list}.",
+  "padded": "Temps avec des zéros",
+  "why": "Ajoute des zéros pour que chaque temps ait 3 chiffres après la virgule, puis compare rang par rang.",
+  "description": "Un porteur de soupe est mal classé. Répare le tableau de course."
 }

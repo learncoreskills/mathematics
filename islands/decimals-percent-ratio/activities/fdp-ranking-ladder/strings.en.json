@@ -1,4 +1,7 @@
 {
   "label": "Ranking Ladder",
-  "description": "Climb a ladder by putting fractions, decimals and percents in order."
+  "intro": "Put the climbers on the ladder: the smallest at the bottom, the biggest at the top.",
+  "description": "Climb a ladder by putting fractions, decimals and percents in order.",
+  "goal": "Tap a climber, then a rung. Smallest at the bottom (rung 1).",
+  "rung": "Rung {n}"
 }

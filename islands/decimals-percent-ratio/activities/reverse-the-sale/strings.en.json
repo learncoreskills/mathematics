@@ -1,4 +1,13 @@
 {
-  "label": "Reverse the Sale",
-  "description": "From the sale price and the discount, work back to the original price."
+  "label": "Who Marked It Down?",
+  "intro": "A pot is on sale. Three shopkeepers claim an old price. Find the honest one.",
+  "description": "From the sale price and the discount, work back to the original price.",
+  "goal": "It costs {now} after {p} off. Pick a keeper, type the discount on that price, then Check.",
+  "discount": "{p} of the chosen old price:",
+  "run": "Run it",
+  "need": "Pick a keeper and type the discount.",
+  "pick": "Tap the keeper you believe.",
+  "rightone": "This keeper gets {now}. Now type exactly {p} of that price.",
+  "miss": "That is not {now}.",
+  "solution": "{old} − {p} ({off}) = {now}."
 }

@@ -1,3 +1,13 @@
 {
-  "label": "Curseur sur la grille de cent"
+  "label": "Le plateau de raviolis",
+  "intro": "Peins les raviolis que Loupiot veut cuire à la vapeur.",
+  "goal": "Peins le plateau, puis tape le nombre.",
+  "paint": "Cuis {p} du plateau. Peins-les, puis tape combien sur 100.",
+  "leave": "Laisse {p} du plateau sans peinture. Peins le reste, puis tape combien sur 100 sont peints.",
+  "out": "__ sur 100 peints",
+  "works": "Peins-en {n} sur 100.",
+  "count": "Tu as peint {r} rangées de dix et {s} seuls : {n} sur 100.",
+  "why": "Un pourcentage, c'est combien sur 100.",
+  "whyLeave": "Le plateau entier, c'est 100 sur 100. Enlève la partie à laisser.",
+  "description": "Peins les raviolis que Loupiot veut cuire à la vapeur."
 }

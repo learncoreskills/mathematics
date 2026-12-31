@@ -1,4 +1,14 @@
 {
-  "label": "Quel mélange est le plus fort ?",
-  "description": "Range des mélanges de jus et d'eau par force en les comparant sous la forme 1 : n."
+  "label": "Le grand test du goût",
+  "description": "Quelle cruche a le plus le goût du sirop ?",
+  "intro": "Quelle cruche a le plus le goût du sirop ?",
+  "goal": "Sirop : eau. Écris chaque cruche sous la forme 1 : n, puis touche la plus forte.",
+  "jugA": "Cruche A",
+  "jugB": "Cruche B",
+  "fieldA": "A = 1 : ?",
+  "fieldB": "B = 1 : ?",
+  "a": "A est plus forte",
+  "b": "B est plus forte",
+  "eq": "Même goût",
+  "why": "Pour 1 part de sirop : A a {a} d'eau, B en a {b}. Moins d'eau, goût plus fort."
 }

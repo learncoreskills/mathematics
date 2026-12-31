@@ -1,3 +1,14 @@
 {
-  "label": "Ratio & Sharing"
+  "label": "Share Splitter",
+  "intro": "Cut Loupiot's loaf so two tables get their fair shares.",
+  "description": "Cut Loupiot's loaf so two tables get their fair shares.",
+  "goal": "Cut the {n} {u} loaf in the ratio {a} : {b}. The first plate is on the left.",
+  "goal3": "Share the {n} {u} loaf in the ratio {a} : {b}. Type both shares.",
+  "loaf": "A loaf of {n} {u}",
+  "shares": "shares: {n}",
+  "left": "Knife left by {n} {u}",
+  "right": "Knife right by {n} {u}",
+  "keys": "◀ ▶ move 1 {u}. ⏪ ⏩ move {big} {u}.",
+  "pieces": "{n} equal pieces: {a} for one plate, {b} for the other.",
+  "hint": "First find one piece: {n} ÷ {p}."
 }
