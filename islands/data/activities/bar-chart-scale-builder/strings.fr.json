@@ -1,3 +1,14 @@
 {
-  "label": "Construire l'échelle du diagramme"
+  "label": "Entre les lignes",
+  "intro": "Lis le tableau des marées. Les barres s'arrêtent entre les nombres !",
+  "goal": "Monte le drapeau au sommet de la barre {bar}. Puis choisis sa valeur.",
+  "up": "monter le drapeau",
+  "down": "baisser le drapeau",
+  "up5": "monter de cinq",
+  "value": "Sa valeur",
+  "why": "Compte les petits carreaux à partir du nombre en dessous. Chacun vaut {s}.",
+  "flag": "Mets d'abord le drapeau juste au sommet de la barre {bar}.",
+  "solution": "La barre {bar} montre {v}.",
+  "names": "A,B,C,D",
+  "description": "Lis le tableau des marées. Les barres s'arrêtent entre les nombres !"
 }

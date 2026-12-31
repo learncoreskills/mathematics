@@ -1,4 +1,13 @@
 {
-  "label": "Estimer avec la droite",
-  "description": "Utilise une droite d'ajustement pour trouver une valeur manquante ou prévoir la suivante."
+  "label": "Lis sur la droite",
+  "description": "Sers-toi de la droite à travers les points pour estimer une valeur.",
+  "intro": "Glisse le repère jusqu’à la valeur, puis lis l’autre axe.",
+  "goalx": "{x} = {v}. Environ quelle valeur pour « {y} » ?",
+  "goaly": "{y} = {v}. Environ quelle valeur pour « {x} » ?",
+  "less": "Reculer le repère",
+  "more": "Avancer le repère",
+  "unsafe": "Trop loin",
+  "names": "eau (L),taille (cm);heures,pages;semaines,pièces;âge,coquillages",
+  "why": "Va de {from} tout droit jusqu’à la droite, puis tout droit jusqu’à l’autre axe.",
+  "whyfar": "{from} est bien au-delà de tous les points. La droite ne peut rien promettre là-bas."
 }

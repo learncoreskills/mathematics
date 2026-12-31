@@ -1,4 +1,10 @@
 {
-  "label": "Construis une tarte",
-  "description": "Additionne les secteurs jusque-là pour trouver où va chaque séparateur d'une tarte."
+  "label": "Le partage de la tarte",
+  "intro": "Barbu tient le séparateur. Partage la tarte géante selon la recette.",
+  "goal": "Choisis un séparateur, puis déplace-le pour que chaque part suive la recette.",
+  "div": "Séparateur {n}",
+  "names": "pomme,prune,mûre,poire",
+  "why": "Compte les traits : tes parts en ont {s}.",
+  "solution": "Les parts sont {s}.",
+  "description": "Barbu tient le séparateur. Partage la tarte géante selon la recette."
 }

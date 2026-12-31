@@ -1,4 +1,13 @@
 {
-  "label": "Best Fit Line",
-  "description": "Paint a line of best fit through scattered dots, with points on both sides."
+  "label": "Line Up the Cloud",
+  "description": "Move both ends of the ruler so the line follows the dots.",
+  "intro": "Barbu holds one end of the glowing ruler. Lay it through the star cloud.",
+  "goal": "Raise or lower each end until the line follows the stars.",
+  "goalodd": "One star is astray: ignore it. Line up the others.",
+  "up": "{side} end up",
+  "down": "{side} end down",
+  "leftside": "left",
+  "rightside": "right",
+  "why": "{above} stars above your line, {below} below. Balance them and follow the slope.",
+  "solution": "The dashed line follows the cloud."
 }

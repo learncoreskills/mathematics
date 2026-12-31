@@ -1,3 +1,12 @@
 {
-  "label": "Tally Charts & Bar Charts"
+  "label": "Tally to Bar",
+  "intro": "Read Barbu's chalk tallies and raise the bars to match.",
+  "goal": "Raise each bar to match its tally.",
+  "down": "lower",
+  "up": "raise",
+  "cats": "Cats,Dogs,Fish,Birds,Frogs,Bees,Ants,Pigs",
+  "why": "Look at the blotted bar. Count its tally in fives.",
+  "count": "{name}: {fives} fives and {ones} more make {n}.",
+  "solution": "Each bar now matches its tally.",
+  "description": "Read Barbu's chalk tallies and raise the bars to match."
 }

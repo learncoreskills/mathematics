@@ -1,4 +1,10 @@
 {
   "label": "Égalise les tours",
-  "description": "Partage des tours de blocs également pour trouver la moyenne."
+  "intro": "Barbu déplace des pièces jusqu'à ce que toutes les tours soient égales.",
+  "goal": "Égalise les tours de pièces : touche une tour, puis une autre. Puis donne la hauteur.",
+  "level": "Hauteur égale",
+  "tower": "tour",
+  "why": "Partage toutes les pièces pour que les sommets soient égaux. Les pièces colorées dépassent.",
+  "solution": "À égalité, chaque tour a {m} pièces.",
+  "description": "Barbu déplace des pièces jusqu'à ce que toutes les tours soient égales."
 }

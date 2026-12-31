@@ -1,3 +1,13 @@
 {
-  "label": "Two-Way Tables"
+  "label": "Totals Puzzle",
+  "intro": "Barbu blotted some boxes of the seed table. Work them out from the totals.",
+  "goal": "Fill every ink blot. Tap a blot, then type the number.",
+  "rows": "Red Class,Blue Class,Owl Class,Fox Class",
+  "cols": "Peas,Beans,Corn,Kale,Leek",
+  "total": "Total",
+  "blot": "blot {n}",
+  "erase": "erase",
+  "why": "Add the marked line: {sum} should make {t}.",
+  "solution": "The table adds up.",
+  "description": "Barbu blotted some boxes of the seed table. Work them out from the totals."
 }

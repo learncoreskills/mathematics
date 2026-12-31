@@ -1,3 +1,15 @@
 {
-  "label": "Median, Mode and Range"
+  "label": "Name the Number",
+  "intro": "Barbu mixed up the name tags. Give each tag its number.",
+  "goal": "Tap a name tag, then its number.",
+  "median": "median",
+  "mode": "mode",
+  "range": "range",
+  "mean": "mean",
+  "why_median": "Median: in order {s}, take the middle one.",
+  "why_mode": "Mode: in order {s}, find the value that comes most.",
+  "why_range": "Range: in order {s}, take the last minus the first.",
+  "why_mean": "Mean: add them all, then divide by {n}.",
+  "solution": "{s}.",
+  "description": "Barbu mixed up the name tags. Give each tag its number."
 }

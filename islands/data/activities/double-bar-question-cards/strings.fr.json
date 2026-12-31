@@ -1,3 +1,19 @@
 {
-  "label": "Cartes de questions sur les barres doubles"
+  "label": "Le faiseur de questions",
+  "intro": "Barbu a gardé la réponse et perdu la question. Reconstruis-la !",
+  "goal": "La réponse est {n}. Fais une question qui donne {n}.",
+  "ui_more": "Termine d'abord ta question, puis appuie sur Vérifier.",
+  "qmore": "Combien de plus",
+  "qfewer": "Combien de moins",
+  "qall": "Combien en tout",
+  "than": "que",
+  "and": "et",
+  "am": "matin",
+  "pm": "soir",
+  "things": "Crabes,Poissons,Coquillages,Étoiles,Bateaux,Mouettes",
+  "gives": "Ta question donne {x}, pas {n}.",
+  "notmore": "Le premier n'est pas plus grand. Regarde les deux barres.",
+  "same": "Choisis deux barres différentes.",
+  "solution": "Par exemple : {q}",
+  "description": "Barbu a gardé la réponse et perdu la question. Reconstruis-la !"
 }

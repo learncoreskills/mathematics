@@ -1,3 +1,12 @@
 {
-  "label": "Puzzles de différences sur le diagramme en points"
+  "label": "Étire l'écart",
+  "intro": "Barbu tient l'autre bout de la corde. Étire l'écart pour qu'il soit juste !",
+  "goallong": "Déplace le point libre, le PLUS LONG, jusqu'à ce que le plus long moins le plus court fasse exactement {g} m.",
+  "goalshort": "Déplace le point libre, le PLUS COURT, jusqu'à ce que le plus long moins le plus court fasse exactement {g} m.",
+  "left": "raccourcir",
+  "right": "allonger",
+  "loose": "Point libre",
+  "why": "Compte les sauts d'un quart entre la corde la plus courte et la plus longue.",
+  "solution": "La corde libre mesure {v} m.",
+  "description": "Barbu tient l'autre bout de la corde. Étire l'écart pour qu'il soit juste !"
 }

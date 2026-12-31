@@ -1,3 +1,13 @@
 {
-  "label": "Mode & Range"
+  "label": "Build My Data Set",
+  "intro": "Barbu holds a target. Put down number cards that fit it.",
+  "goal": "Fill every place so the set matches the target.",
+  "want": "Mode {m}, range {r}",
+  "med": "median {d}",
+  "empty": "empty place",
+  "full": "Fill every place first.",
+  "why": "Your set has mode {m}, range {r} and median {d}.",
+  "none": "none",
+  "solution": "One set that works is {s}.",
+  "description": "Barbu holds a target. Put down number cards that fit it."
 }

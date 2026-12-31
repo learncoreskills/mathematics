@@ -1,4 +1,10 @@
 {
-  "label": "Build a Pie",
-  "description": "Add the sectors so far to find where each divider of a pie goes."
+  "label": "Pie Divider Setter",
+  "intro": "Barbu holds the divider. Cut the giant pie to match the recipe.",
+  "goal": "Choose a divider, then move it until each slice matches the recipe.",
+  "div": "Divider {n}",
+  "names": "apple,plum,berry,pear",
+  "why": "Count the ticks: your slices have {s}.",
+  "solution": "The slices are {s}.",
+  "description": "Barbu holds the divider. Cut the giant pie to match the recipe."
 }

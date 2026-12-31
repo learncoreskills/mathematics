@@ -1,3 +1,13 @@
 {
-  "label": "Scale Bar Builder"
+  "label": "Bar Height Setter",
+  "intro": "Grow Barbu's bean poles to the height on each tag.",
+  "goal": "Set every bean pole to the number on its tag.",
+  "beans": "Pea,Bean,Vine,Hop,Squash,Melon",
+  "tag": "{name}: {n}",
+  "more": "taller",
+  "less": "shorter",
+  "why": "Count the lines by {k}: {list}.",
+  "at": "{name} is at {n}",
+  "solution": "Every pole reaches its tag.",
+  "description": "Grow Barbu's bean poles to the height on each tag."
 }

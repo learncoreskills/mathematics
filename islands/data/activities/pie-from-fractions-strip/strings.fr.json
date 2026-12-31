@@ -1,4 +1,14 @@
 {
-  "label": "Plie la bande",
-  "description": "Plie une bande de carrés en tarte et donne à chaque secteur ses carrés."
+  "label": "La bande qui fait la tarte",
+  "intro": "Barbu enroule une bande de 20 cases pour faire une tarte.",
+  "goal": "Coupe la bande après chaque groupe, dans l'ordre du tableau. Enroule-la, puis nomme chaque part.",
+  "goal3": "40 réponses sur 20 cases. Coupe après chaque groupe, enroule, puis donne chaque pourcentage.",
+  "head": "Choix,Nombre,Part",
+  "names": "cerf-volant,ballon,livre,tambour,bateau",
+  "curl": "Enrouler",
+  "square": "couper après la case {n}",
+  "whycut": "Recompte : chaque morceau doit avoir la longueur de sa ligne.",
+  "whyname": "Les coupes sont bonnes. Chaque part, c'est son nombre sur le total.",
+  "solution": "Les parts sont {s}.",
+  "description": "Barbu enroule une bande de 20 cases pour faire une tarte."
 }

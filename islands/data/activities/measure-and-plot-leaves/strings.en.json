@@ -1,3 +1,14 @@
 {
-  "label": "Measure and Plot Leaves"
+  "label": "Fold-a-Strip Leaves",
+  "intro": "Fold Barbu's paper strip to measure the leaves, then plot them.",
+  "goal": "Measure each leaf. Fold the last unit if you need to, then move its cross on the line.",
+  "halves": "Fold in halves",
+  "quarters": "Fold in quarters",
+  "leaf": "Leaf {n}",
+  "left": "move cross left",
+  "right": "move cross right",
+  "cm": "cm",
+  "why": "Count the folds after the last whole number, up to the leaf tip.",
+  "solution": "The leaves measure {list} cm.",
+  "description": "Fold Barbu's paper strip to measure the leaves, then plot them."
 }

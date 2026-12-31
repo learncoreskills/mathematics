@@ -1,4 +1,15 @@
 {
-  "label": "Fair Average or Not",
-  "description": "Decide when a simple mean is fair and when a weighted mean is needed."
+  "label": "Fair or Unfair Stamp",
+  "description": "Work out a weighted average and stamp the report fair or unfair.",
+  "intro": "Barbu inks both stamps. Check each report: some scores weigh more.",
+  "goal": "Type the weighted average, then stamp the report.",
+  "report": "Report: average = {v}",
+  "times": "counts {n} times",
+  "percent": "weighs {n}%",
+  "answer": "Weighted average",
+  "erase": "Erase",
+  "fair": "FAIR",
+  "unfair": "UNFAIR",
+  "why": "Copy each score as often as it weighs: {sum} = {total}. Then share by {n}.",
+  "whystamp": "The average is right. Is it the same as the report?"
 }

@@ -1,3 +1,16 @@
 {
-  "label": "Trend Match"
+  "label": "Shape the Story",
+  "intro": "Barbu acts the weather. Draw a line that tells the same story!",
+  "goal": "Move the points up or down so the line tells the story.",
+  "up": "point {n} up",
+  "down": "point {n} down",
+  "topics": "the temperature,the tide,the wind,the rain barrel,the kite,the crowd",
+  "rose": "{t} went up.",
+  "fell": "{t} went down.",
+  "flat": "{t} stayed the same.",
+  "slow": "{t} went up a little.",
+  "fast": "Then {t} went up even more than before.",
+  "why": "Sentence {n} and the orange part do not agree.",
+  "solution": "This line now tells the story.",
+  "description": "Barbu acts the weather. Draw a line that tells the same story!"
 }

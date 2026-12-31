@@ -1,3 +1,15 @@
 {
-  "label": "Line Plots with Fractions"
+  "label": "Quarter Span",
+  "intro": "Plot the pencil lengths, then find the span.",
+  "goal": "Add one cross per length. Mark longest and shortest. Type the quarter steps between them.",
+  "add": "Add ✕",
+  "long": "Longest",
+  "short": "Shortest",
+  "undo": "Undo",
+  "col": "column {v}",
+  "steps": "quarter steps",
+  "erase": "erase",
+  "why": "Check each length has one cross, then count the hops: {list}.",
+  "solution": "{n} quarter steps.",
+  "description": "Plot the pencil lengths, then find the span."
 }

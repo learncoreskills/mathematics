@@ -1,4 +1,10 @@
 {
-  "label": "Le piège de la valeur extrême",
-  "description": "Ajoute une valeur extrême à une série et vois de combien la moyenne bouge."
+  "label": "Qui tire la moyenne ?",
+  "intro": "Des poids sont sur une balançoire. Le pivot est la moyenne. Barbu est au bout.",
+  "goal": "Touche la valeur qui, si on l'enlève, déplace le plus la moyenne.",
+  "goal3": "Touche la valeur qui tire le plus la moyenne, puis donne la nouvelle moyenne sans elle.",
+  "newmean": "Nouvelle moyenne",
+  "why": "La moyenne est {m}. {v} en est à {d}. La valeur la plus éloignée tire le plus fort.",
+  "solution": "Enlève {v} : la moyenne passe à {m}.",
+  "description": "Des poids sont sur une balançoire. Le pivot est la moyenne. Barbu est au bout."
 }

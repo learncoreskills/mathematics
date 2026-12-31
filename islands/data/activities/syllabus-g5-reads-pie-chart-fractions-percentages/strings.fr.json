@@ -1,3 +1,10 @@
 {
-  "label": "Lire un diagramme circulaire"
+  "label": "Devine la part",
+  "intro": "Barbu tient une grille transparente. Devine la taille de la part à motif.",
+  "goal": "Quel pourcentage de la tarte est à motif ? Règle-le, puis vérifie.",
+  "goal3": "Quel pourcentage de la tarte font les parts à motif ensemble ?",
+  "guess": "Mon estimation",
+  "why": "Chaque case de la grille vaut 5 %. Compte les cases sur le motif.",
+  "solution": "La part faisait {v} %.",
+  "description": "Barbu tient une grille transparente. Devine la taille de la part à motif."
 }

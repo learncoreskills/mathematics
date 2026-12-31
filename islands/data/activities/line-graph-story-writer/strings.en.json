@@ -1,3 +1,19 @@
 {
-  "label": "Line Graph Story Writer"
+  "label": "Tell the Line's Tale",
+  "intro": "Barbu is waiting. Tell what the line does!",
+  "goal": "Tap words to make a true story about {topic}.",
+  "topics": "the temperature,the tide,the kite's height,the harbour crowd,the wind speed,the boat's distance",
+  "ui_more": "Finish your story first, then press Check.",
+  "first": "First (A) it",
+  "then": "Then (B) it",
+  "later": "Next (C) it",
+  "fast": "It changed fastest in part",
+  "rose": "rose",
+  "fell": "fell",
+  "flat": "stayed the same",
+  "roselot": "rose a lot",
+  "felllot": "fell a lot",
+  "why": "Follow the orange part of the line. Is your word true there?",
+  "solution": "The line's story is now filled in.",
+  "description": "Barbu is waiting. Tell what the line does!"
 }

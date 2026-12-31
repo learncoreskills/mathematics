@@ -1,4 +1,9 @@
 {
-  "label": "Cartes mode et étendue",
-  "description": "Lis une série de données et glisse le mode, le plus grand, le plus petit et l'étendue à leur place."
+  "label": "Les piles de cartes",
+  "intro": "Empile les cartes de Barbu, puis trouve le mode et l'étendue.",
+  "goal": "Touche les cartes pour les empiler. Touche la plus haute pile (le mode), puis règle l'étendue.",
+  "range": "Étendue",
+  "why": "Le mode est la plus haute pile : elle contient {m}. L'étendue va de {a} à {b}.",
+  "solution": "Le mode était {m} et l'étendue {r}.",
+  "description": "Empile les cartes de Barbu, puis trouve le mode et l'étendue."
 }

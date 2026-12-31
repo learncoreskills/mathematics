@@ -1,3 +1,15 @@
 {
-  "label": "Le mur des autocollants du sondage"
+  "label": "Le mur des autocollants",
+  "intro": "Barbu fait entrer les visiteurs. Nomme les colonnes du mur.",
+  "goal": "Nomme chaque colonne : chaque autocollant doit avoir une seule place. Touche une colonne, puis une étiquette.",
+  "words": "pomme,poire,banane,raisin,cerise,prune,orange,melon",
+  "other": "autre",
+  "fruit": "fruit",
+  "empty": "?",
+  "column": "colonne {n}",
+  "homeless": "Des autocollants n'ont pas de place. Ils attendent.",
+  "twice": "Un autocollant est réclamé par deux colonnes.",
+  "vacant": "Une colonne reste vide.",
+  "solution": "Colonnes : {list}.",
+  "description": "Barbu fait entrer les visiteurs. Nomme les colonnes du mur."
 }

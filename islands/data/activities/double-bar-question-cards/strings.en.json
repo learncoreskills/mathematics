@@ -1,3 +1,19 @@
 {
-  "label": "Double Bar Question Cards"
+  "label": "Question Maker",
+  "intro": "Barbu kept the answer and lost the question. Build it again!",
+  "goal": "The answer is {n}. Make a question that gives {n}.",
+  "ui_more": "Finish your question first, then press Check.",
+  "qmore": "How many more",
+  "qfewer": "How many fewer",
+  "qall": "How many altogether",
+  "than": "than",
+  "and": "and",
+  "am": "AM",
+  "pm": "PM",
+  "things": "Crabs,Fish,Shells,Stars,Boats,Gulls",
+  "gives": "Your question gives {x}, not {n}.",
+  "notmore": "The first one is not bigger. Look at the two bars.",
+  "same": "Pick two different bars.",
+  "solution": "For example: {q}",
+  "description": "Barbu kept the answer and lost the question. Build it again!"
 }

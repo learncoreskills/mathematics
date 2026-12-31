@@ -1,3 +1,16 @@
 {
-  "label": "Question sharpener"
+  "label": "Aiguise la question",
+  "intro": "Barbu porte le porte-voix. Arrange la question sur la voile !",
+  "goal": "On veut savoir {aim}. Vise 3 à 6 groupes de réponses.",
+  "like": "Aimes-tu",
+  "which": "Que préfères-tu :",
+  "tell": "Parle-nous de",
+  "people": "{n} personnes ont répondu",
+  "few": "Seulement {n} groupes : cette question n'en dit pas assez.",
+  "many": "{n} réponses différentes : bien trop ouvert pour un graphique.",
+  "off": "De beaux groupes, mais on ne cherche pas cela : {aim}.",
+  "solution": "Demande : {q}",
+  "yesno": "Oui,Non",
+  "topics": "quel fruit vendre~les fruits de l'étal~les pommes~toute la nourriture~les couleurs~Pomme,Poire,Prune,Figue|quel animal nourrir au club~les quatre animaux du club~les chats~tous les animaux~les jours de la semaine~Chat,Chien,Poisson,Poule|à quoi jouer à la récréation~ces quatre jeux~les échecs~tout ce que tu fais~les saisons~Chat perché,Échecs,Balle,Corde|quel bateau peindre~les quatre bateaux du port~le bateau rouge~tout ce qui flotte~les fruits~Mouette,Phoque,Crabe,Orque|quelle glace commander~les parfums de glace~la glace à la menthe~toutes les sucreries~les jours d'école~Menthe,Citron,Fraise,Cacao|quel jour faire la fête~le vendredi et le week-end~le dimanche~n'importe quel jour~les couleurs~Vendredi,Samedi,Dimanche|quelle chanson chanter~nos quatre chansons~la chanson du bateau~tous les sons~les sports~Bateau,Pluie,Mouette,Étoile|quel sport ajouter~ces quatre sports~le football~tout ce qui bouge~les parfums de glace~Nage,Course,Voile,Surf|quel arbre planter~les quatre jeunes arbres~le chêne~toutes les plantes~les jeux~Chêne,Pin,Palmier,Tilleul|quelle soupe cuisiner~les trois soupes~la soupe de poisson~tous les repas~les bateaux~Poisson,Poireau,Haricot|quelle couleur pour le drapeau~les couleurs du drapeau~le rouge~tout ce que tu vois~les animaux~Rouge,Bleu,Vert,Or|quelle sortie faire~ces quatre sorties~le zoo~tous les lieux du monde~les soupes~Zoo,Plage,Fort,Grotte",
+  "description": "Barbu porte le porte-voix. Arrange la question sur la voile !"
 }

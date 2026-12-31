@@ -1,3 +1,15 @@
 {
-  "label": "Lire le symbole de moitié"
+  "label": "Le tampon à moitié",
+  "intro": "Tamponne la page d'images de Barbu. Une demi-étoile vaut la moitié.",
+  "goal": "Tamponne des étoiles et des demi-étoiles pour chaque nombre.",
+  "goalRead": "Tamponne les lignes, puis lis la dernière.",
+  "key": "1 ★ = {k}",
+  "whole": "étoile entière",
+  "half": "demi-étoile",
+  "remove": "enlever la dernière étoile",
+  "readAsk": "Combien ?",
+  "cats": "Pommes,Poires,Prunes,Kiwis,Citrons,Figues,Limes,Dattes",
+  "why": "Chaque étoile montre ce qu'elle compte. D'abord des étoiles entières, puis une seule moitié au plus.",
+  "solution": "Chaque ligne montre maintenant son nombre.",
+  "description": "Tamponne la page d'images de Barbu. Une demi-étoile vaut la moitié."
 }

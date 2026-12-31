@@ -1,4 +1,25 @@
 {
-  "label": "Mêmes données, deux graphiques",
-  "description": "Transforme les barres d'un diagramme en barres en pourcentages d'un diagramme circulaire."
+  "label": "Est-ce que ça rentre ?",
+  "intro": "Barbu garde un cadre de graphique. Seules certaines données y rentrent sans tromper.",
+  "goalpie": "Touche toutes les séries qui vont vraiment dans un camembert.",
+  "goalline": "Touche toutes les séries qui vont vraiment dans un graphique en courbe.",
+  "pie": "Camembert",
+  "line": "Courbe",
+  "p0": "Un seul fruit préféré chacun (%);pomme;poire;figue",
+  "p1": "Comment une classe va à l'école (%);pied;bus;vélo",
+  "p2": "Dépenses du club (%);balles;filets;goûters",
+  "p3": "Un animal chacun, part de la classe (%);chat;chien;poisson",
+  "t0": "Température chaque jour;lun.;mar.;mer.",
+  "t1": "Taille d'une plante chaque semaine;s1;s2;s3",
+  "t2": "Poids d'un chiot chaque mois;janv.;févr.;mars",
+  "t3": "Eau d'un réservoir chaque heure;1 h;2 h;3 h",
+  "o0": "Fruits aimés, plusieurs choix (%);pomme;poire;figue",
+  "o1": "Sports pratiqués, parfois plusieurs (%);judo;golf;nage",
+  "o2": "Animaux à la maison, parfois deux (%);chat;chien;poisson",
+  "whypie_t": "Des jours ne sont pas les parts d'un tout : un camembert ne montre pas l'évolution.",
+  "whypie_o": "Le total fait {s} % : les parts dépassent le camembert entier.",
+  "whyline": "Une courbe entre ces groupes ne veut rien dire : il n'y a pas d'entre-deux.",
+  "miss": "Une série qui convient attend encore.",
+  "solution": "Celles qui vont : {s}.",
+  "description": "Barbu garde un cadre de graphique. Seules certaines données y rentrent sans tromper."
 }

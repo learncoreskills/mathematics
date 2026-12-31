@@ -1,3 +1,15 @@
 {
-  "label": "Choisir un graphique"
+  "label": "Demande, coche, montre",
+  "intro": "Barbu arrête chaque villageois. Coche les réponses, puis montre-les !",
+  "goal": "Coche chaque réponse : touche sa colonne. Puis touche le graphique qui dit vrai.",
+  "topics": "Quel fruit aimes-tu ?~pommes,poires,prunes,figues|Quel animal as-tu ?~chats,chiens,poissons,poules|Comment viens-tu au port ?~bateau,vélo,bus,pied|À quoi joues-tu ?~chat perché,échecs,balle,corde|Quelle glace choisis-tu ?~menthe,citron,fraise,cacao",
+  "bubbles": "Moi : @ !|@, s'il te plaît.|Pour moi, c'est @.|J'adore : @ !|Note-moi : @.",
+  "left": "encore {n}",
+  "redo": "Recocher",
+  "graph": "Graphique {n}",
+  "tallywrong": "Une colonne ne correspond pas aux réponses. Recommence à cocher.",
+  "graphwrong": "Compare le graphique à tes traits. Compte chaque colonne.",
+  "linewrong": "Une ligne entre des groupes séparés ne montre rien : il n'y a rien entre eux.",
+  "solution": "Le vrai graphique a les mêmes nombres que les traits.",
+  "description": "Barbu arrête chaque villageois. Coche les réponses, puis montre-les !"
 }

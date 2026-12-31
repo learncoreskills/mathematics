@@ -1,3 +1,15 @@
 {
-  "label": "Lire les diagrammes en barres"
+  "label": "L'enclos des filles ou des garçons",
+  "intro": "Barbu rassemble les cartes des activités. Lis les barres doubles.",
+  "goal": "{act} : plus de garçons ou de filles, et combien de plus ? Touche l'activité, l'enclos, puis règle le nombre.",
+  "acts": "Échecs,Tambour,Cerf-volant,Natation,Peinture,Football,Danse,Cuisine",
+  "boys": "Garçons",
+  "girls": "Filles",
+  "same": "Pareil",
+  "more": "Combien de plus",
+  "up": "plus",
+  "down": "moins",
+  "why": "Regarde {act} : le trait pointillé reporte la barre la plus courte. Compte l'écart.",
+  "solution": "Écart : {d}.",
+  "description": "Barbu rassemble les cartes des activités. Lis les barres doubles."
 }

@@ -1,3 +1,15 @@
 {
-  "label": "Survey Sticker Wall"
+  "label": "Sticker Wall Columns",
+  "intro": "Barbu lets the visitors in. Give the wall its column names.",
+  "goal": "Name every column so that each sticker has exactly one home. Tap a column, then a label.",
+  "words": "apple,pear,banana,grape,cherry,plum,orange,melon",
+  "other": "other",
+  "fruit": "fruit",
+  "empty": "?",
+  "column": "column {n}",
+  "homeless": "Some stickers have no home. They wait.",
+  "twice": "A sticker is claimed by two columns.",
+  "vacant": "A column stays empty.",
+  "solution": "Columns: {list}.",
+  "description": "Barbu lets the visitors in. Give the wall its column names."
 }

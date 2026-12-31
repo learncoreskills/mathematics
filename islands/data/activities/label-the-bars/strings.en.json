@@ -1,3 +1,19 @@
 {
-  "label": "Label the Bars"
+  "label": "Name the Bars",
+  "intro": "Barbu blew the labels off. Use the clues to put them back.",
+  "goal": "Read the clues. Tap a label, then tap its empty place.",
+  "pets": "🐱 Cats,🐶 Dogs,🐟 Fish,🐰 Rabbits",
+  "fruit": "🍎 Apples,🍐 Pears,🥝 Kiwis,🍋 Lemons",
+  "titlePets": "Our pets",
+  "titleFruit": "Our fruit",
+  "most": "Most chose {name}.",
+  "fewest": "Fewest chose {name}.",
+  "value": "{name}: {n}",
+  "titlePlace": "title",
+  "scalePlace": "scale number",
+  "namePlace": "bar name",
+  "why": "Look at the blotted clue. Something on the page does not agree with it.",
+  "whyMore": "Fill every empty place.",
+  "solution": "Every label now agrees with the clues.",
+  "description": "Barbu blew the labels off. Use the clues to put them back."
 }

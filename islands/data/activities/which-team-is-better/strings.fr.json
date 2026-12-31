@@ -1,4 +1,18 @@
 {
-  "label": "Quelle équipe est meilleure",
-  "description": "Calcule la moyenne et l'étendue de deux équipes, puis appuie ton affirmation."
+  "label": "Prouve ton choix",
+  "description": "Choisis la bonne preuve, calcule-la, puis choisis une équipe.",
+  "intro": "Barbu est le juge. Choisis la preuve, remplis-la, puis touche une équipe.",
+  "claim_avg": "Quelle équipe marque le plus en moyenne ?",
+  "claim_steady": "Quelle équipe est la plus régulière (moins dispersée) ?",
+  "claim_both": "Quelle équipe a la meilleure moyenne ET est la plus régulière ?",
+  "goal": "{claim}",
+  "mean": "Moyenne",
+  "range": "Étendue",
+  "both": "Les deux",
+  "comets": "Comètes",
+  "moons": "Lunes",
+  "slot": "{what}, {team}",
+  "why_ev": "Cette preuve ne répond pas à la question. De quoi parle-t-elle ?",
+  "why_val": "Vérifie les nombres. Moyenne : ajoute puis partage en 4. Étendue : plus grand moins plus petit.",
+  "why_team": "Tes nombres sont justes. Relis-les pour choisir l’équipe."
 }

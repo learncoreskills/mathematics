@@ -1,3 +1,15 @@
 {
-  "label": "Reading Line Graphs"
+  "label": "Which Line Is Which",
+  "intro": "Barbu holds the name tags. Read the clues and name the lines.",
+  "goal": "Tap a tag, then a line. Then give the gap between the lines on {d}.",
+  "goal3": "Tap a tag, then a line. Then tap the day when the gap is biggest.",
+  "names": "Apples,Pears,Plums,Figs,Limes",
+  "days": "Mon,Tue,Wed,Thu,Fri",
+  "clue": "{n}: {v} on {d}.",
+  "line": "Line {l}",
+  "gap": "Gap",
+  "whyname": "A clue does not match. Look at the value on that day for each line.",
+  "whygap": "The names are right. The gap is the higher value minus the lower one.",
+  "solution": "Line A: {a}. Line B: {b}. {g}.",
+  "description": "Barbu holds the name tags. Read the clues and name the lines."
 }

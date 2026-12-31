@@ -1,3 +1,16 @@
 {
-  "label": "Two-Step Chart Quest"
+  "label": "Merge and Compare",
+  "intro": "Barbu glues two flower bars. Compare them with the third.",
+  "goalMore": "How many more are {a} and {b} together than {c}?",
+  "goalFewer": "How many fewer are {c} than {a} and {b} together?",
+  "flowers": "daisies,roses,tulips,poppies,lilies,irises",
+  "how": "Tap the two bars to glue, then the third bar, then the difference.",
+  "reset": "Take apart",
+  "total": "{a} + {b} glued = ?",
+  "totalDone": "{a} + {b} glued = {n}",
+  "vs": "against {c}",
+  "whyMerge": "Check which two bars to glue: the question names them.",
+  "whyGap": "Glued, they make {s}. Count the gap from {c} up to {s}.",
+  "solution": "{s} is {d} more than {c}.",
+  "description": "Barbu glues two flower bars. Compare them with the third."
 }

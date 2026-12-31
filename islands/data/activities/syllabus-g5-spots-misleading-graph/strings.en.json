@@ -1,3 +1,19 @@
 {
-  "label": "Spotting Misleading Graphs"
+  "label": "Graph Doctor",
+  "intro": "Barbu wears a stethoscope. Find what makes each graph poorly.",
+  "goal": "Tap every part that misleads, then Check. If all is healthy, say so.",
+  "axis": "Where the axis starts",
+  "steps": "The steps on the axis",
+  "width": "The bar widths",
+  "unit": "The labels and unit",
+  "title": "What the title claims",
+  "none": "Nothing is wrong",
+  "topics": "Juice sold,Books lent,Cans recycled,Tickets sold,Trees planted,Kites made",
+  "units": "cups,books,cans,tickets,trees,kites",
+  "days": "Mon,Tue,Wed",
+  "fair": "{t}: {d} by day",
+  "boast": "{t} doubled on {d}!",
+  "why": "A dashed part is still sick. A faded part is healthy.",
+  "solution": "Misleading: {s}.",
+  "description": "Barbu wears a stethoscope. Find what makes each graph poorly."
 }

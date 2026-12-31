@@ -1,3 +1,12 @@
 {
-  "label": "Diagrammes en barres et pictogrammes"
+  "label": "Le compte des fleurs",
+  "intro": "Compte les fleurs de la pancarte du jardin. Chacune vaut plus que un !",
+  "goal": "Combien de {thing} sur la pancarte ? Touche les fleurs pour compter, puis tape le total.",
+  "things": "graines,bulbes,plantes,pots,abeilles",
+  "key": "1 fleur = {k}",
+  "flower": "fleur {n}",
+  "erase": "effacer",
+  "why": "Regarde le compte : chaque fleur ajoute {k}, une demi-fleur ajoute {h}.",
+  "solution": "Le total est {n}.",
+  "description": "Compte les fleurs de la pancarte du jardin. Chacune vaut plus que un !"
 }

@@ -1,3 +1,14 @@
 {
-  "label": "Build the Graph"
+  "label": "Slip Sorter Graph",
+  "intro": "Barbu dropped the survey slips. Sort them and build the graph.",
+  "goalPets": "Favourite pet: sort the slips into piles, then raise each bar.",
+  "goalFruit": "Favourite fruit: sort the slips into piles, then raise each bar.",
+  "goalSport": "Favourite sport: sort the slips into piles, then raise each bar.",
+  "slip": "slip {s}",
+  "pile": "pile {s}: {n} slips",
+  "down": "lower",
+  "up": "raise",
+  "why": "The slips are fanned out beside the blotted bar. Count every slip of that kind.",
+  "solution": "Each bar shows how many slips.",
+  "description": "Barbu dropped the survey slips. Sort them and build the graph."
 }

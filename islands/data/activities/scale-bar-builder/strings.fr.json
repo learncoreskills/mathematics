@@ -1,3 +1,13 @@
 {
-  "label": "Construire l'échelle graphique"
+  "label": "La hauteur des barres",
+  "intro": "Fais pousser les tiges de Barbu jusqu'à la hauteur de chaque étiquette.",
+  "goal": "Règle chaque tige sur le nombre de son étiquette.",
+  "beans": "Pois,Haricot,Liane,Houblon,Courge,Melon",
+  "tag": "{name} : {n}",
+  "more": "plus haut",
+  "less": "plus bas",
+  "why": "Compte les lignes par {k} : {list}.",
+  "at": "{name} est à {n}",
+  "solution": "Chaque tige atteint son étiquette.",
+  "description": "Fais pousser les tiges de Barbu jusqu'à la hauteur de chaque étiquette."
 }

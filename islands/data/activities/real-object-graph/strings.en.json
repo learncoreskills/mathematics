@@ -1,4 +1,18 @@
 {
-  "label": "Cube Graph",
-  "description": "Stack the cubes into one column per colour and see which column is tallest."
+  "label": "Cube Towers",
+  "intro": "Stack a cube for each voice. Then compare the towers.",
+  "goal": "Add a cube for each friend. Then: how many left over?",
+  "hear": "Hear it again",
+  "howMany": "How many are left over?",
+  "tower": "Add a cube for",
+  "cube": "Cube",
+  "apple": "apple",
+  "banana": "banana",
+  "pear": "pear",
+  "strawberry": "strawberry",
+  "orange": "orange",
+  "whyVoices": "Listen again. One cube for each voice, on its own fruit.",
+  "whySpare": "Count the glowing cubes. They have no partner.",
+  "solution": "The cubes with no partner are the ones left over.",
+  "description": "Stack a cube for each voice. Then compare the towers."
 }

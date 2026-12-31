@@ -1,3 +1,12 @@
 {
-  "label": "Graphiques linéaires et tendances"
+  "label": "La pente la plus raide",
+  "intro": "Barbu randonne sur la courbe des températures. Trouve le passage le plus raide !",
+  "goal": "Touche le passage le plus raide. Puis touche de combien de degrés il change.",
+  "goaldrop": "Touche la plus grande descente. Puis touche de combien de degrés elle baisse.",
+  "degrees": "Degrés de changement",
+  "stretch": "Passage",
+  "why": "Compare de combien chaque passage monte ou descend.",
+  "count": "C'est le bon passage. Compte les degrés d'un point à l'autre.",
+  "solution": "Le passage {s} change de {d} degrés.",
+  "description": "Barbu randonne sur la courbe des températures. Trouve le passage le plus raide !"
 }

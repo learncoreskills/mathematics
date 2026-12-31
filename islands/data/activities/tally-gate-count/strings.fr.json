@@ -1,3 +1,14 @@
 {
-  "label": "Compter au portique"
+  "label": "Compter au portique",
+  "intro": "Barbu ouvre le portique. Fais un trait pour chaque animal qui passe.",
+  "goal": "Touche le tableau de chaque animal au portique.",
+  "goalTotal": "Touche le tableau de chaque animal, puis dis combien sont passés en tout.",
+  "undo": "Annuler",
+  "waiting": "En attente : {n}",
+  "through": "Tout le monde est passé !",
+  "totalAsk": "En tout :",
+  "why": "Regarde qui est passé, aligné sous chaque tableau. Annule des traits pour corriger.",
+  "whyTotal": "Additionne tous les tableaux pour trouver le total.",
+  "solution": "Chaque tableau correspond aux animaux passés.",
+  "description": "Barbu ouvre le portique. Fais un trait pour chaque animal qui passe."
 }

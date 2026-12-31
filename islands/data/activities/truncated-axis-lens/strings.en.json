@@ -1,4 +1,16 @@
 {
-  "label": "Graph Lens",
-  "description": "Sort graphs and surveys into the honest ones and the misleading ones."
+  "label": "Pull Down to Zero",
+  "intro": "An advert's axis starts high. Barbu pulls it down to zero.",
+  "goal": "Pull the axis down to zero. How many more {u} did {a} sell than {b}?",
+  "goal3": "First say what the advert wants you to think. Pull the axis to zero, then give the true difference.",
+  "pull": "Pull down",
+  "push": "Push up",
+  "much": "{a} sells far more",
+  "same": "They sell the same",
+  "less": "{a} sells less",
+  "names": "Zip,Fizz,Pop,Sun,Moon,Star,Kiwi,Lark",
+  "units": "drinks,kites,cakes,games",
+  "why": "Stack the short bar against the tall one, from zero.",
+  "solution": "The true difference is {d}.",
+  "description": "An advert's axis starts high. Barbu pulls it down to zero."
 }

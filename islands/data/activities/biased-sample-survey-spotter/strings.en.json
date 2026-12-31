@@ -1,3 +1,22 @@
 {
-  "label": "Biased Sample Survey Spotter"
+  "label": "Where Should We Ask?",
+  "intro": "Barbu is the surveyor. Pick the spot with a mixed, fair crowd.",
+  "goal": "Where should Barbu ask to get a fair answer for the whole town?",
+  "missing": "At {p}, who is left out?",
+  "t0": "What is the town's favourite sport?;market square;football pitch;football fans;swimming pool;swimmers;people who do not play football",
+  "t1": "Which pet do townspeople like most?;bus station;dog park;dog owners;cat café;cat lovers;people without a dog",
+  "t2": "Should the town build a new library?;shopping street;library;book readers;video game shop;gamers;people who do not use the library",
+  "t3": "What is the favourite way to travel to work?;post office;bus stop;bus riders;car park;drivers;people who do not take the bus",
+  "t4": "Which food should the town fair sell?;town hall steps;pizza shop;pizza fans;fish stall;fish buyers;people who do not eat pizza",
+  "t5": "What music should play at the festival?;main park;rock concert;rock fans;dance class;dancers;people who do not like rock",
+  "t6": "Do people want longer pool hours?;supermarket;swimming pool;swimmers;ski shop;skiers;people who do not swim",
+  "t7": "How much screen time do children get?;school gate, all classes;gaming club;gamers;chess club;chess players;children who do not play video games",
+  "t8": "Should a street be closed to cars?;train station hall;petrol station;drivers;bike shop;cyclists;people who do not drive",
+  "t9": "What time should the market open?;main crossroads;bakery at dawn;early risers;night cinema;night owls;people who get up late",
+  "t10": "Which tree should be planted?;health centre;garden club;gardeners;skate park;skaters;people who do not garden",
+  "t11": "Is the playground good enough?;town square;playground;families with small children;sports bar;adults watching sport;people without small children",
+  "whyspot": "At {p} you mostly find {c}, so one kind of answer wins.",
+  "whywho": "Right spot. Think about who never goes to that place.",
+  "solution": "Ask at {p}: all sorts of people pass there.",
+  "description": "Barbu is the surveyor. Pick the spot with a mixed, fair crowd."
 }

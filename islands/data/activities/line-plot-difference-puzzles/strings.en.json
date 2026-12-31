@@ -1,3 +1,12 @@
 {
-  "label": "Line Plot Difference Puzzles"
+  "label": "Stretch the Range",
+  "intro": "Barbu holds the other end of the rope. Stretch the gap to fit!",
+  "goallong": "Move the loose LONGEST dot until longest minus shortest is exactly {g} m.",
+  "goalshort": "Move the loose SHORTEST dot until longest minus shortest is exactly {g} m.",
+  "left": "move shorter",
+  "right": "move longer",
+  "loose": "Loose dot",
+  "why": "Count the quarter hops between the shortest and the longest rope.",
+  "solution": "The loose rope is {v} m long.",
+  "description": "Barbu holds the other end of the rope. Stretch the gap to fit!"
 }

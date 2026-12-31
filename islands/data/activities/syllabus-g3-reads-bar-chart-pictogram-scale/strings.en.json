@@ -1,3 +1,12 @@
 {
-  "label": "Bar Charts & Pictograms"
+  "label": "Symbol Skip Count",
+  "intro": "Count the flowers on the garden sign. Each one is worth more than one!",
+  "goal": "How many {thing} are on the sign? Tap the flowers to count, then type the total.",
+  "things": "seeds,bulbs,plants,pots,bees",
+  "key": "1 flower = {k}",
+  "flower": "flower {n}",
+  "erase": "erase",
+  "why": "Watch the count: each flower adds {k}, a half flower adds {h}.",
+  "solution": "The total is {n}.",
+  "description": "Count the flowers on the garden sign. Each one is worth more than one!"
 }

@@ -1,3 +1,10 @@
 {
-  "label": "Reading Pie Charts"
+  "label": "Guess the Slice",
+  "intro": "Barbu holds a see-through grid. Guess how big the patterned slice is.",
+  "goal": "What percent of the pie is patterned? Set it, then Check.",
+  "goal3": "What percent of the pie do the patterned slices make together?",
+  "guess": "My guess",
+  "why": "Each grid piece is 5 %. Count the pieces on the pattern.",
+  "solution": "The slice was {v} %.",
+  "description": "Barbu holds a see-through grid. Guess how big the patterned slice is."
 }

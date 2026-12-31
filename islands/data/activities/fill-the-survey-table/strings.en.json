@@ -1,3 +1,20 @@
 {
-  "label": "Survey Table"
+  "label": "Total Cart",
+  "intro": "Load Barbu's cart with the right numbers from the vote table.",
+  "goalTwo": "How many votes for {a} and {b} together?",
+  "goalRow": "How many votes for {a} in both classes?",
+  "goalCol": "How many votes in class {c} in all?",
+  "goalExcept": "How many votes in class {c}, for everything except {a}?",
+  "goalExceptOne": "How many votes for everything except {a}?",
+  "votes": "Votes",
+  "class": "Class {c}",
+  "cats": "Cats,Dogs,Fish,Frogs,Bees,Ants,Owls,Pigs",
+  "total": "Total:",
+  "cart": "Cart",
+  "empty": "empty",
+  "whyExtra": "A blotted number was not asked about. Read the question again.",
+  "whyMissing": "A number is still missing from the cart.",
+  "whySum": "The cart is right. Add it again: {sum}.",
+  "solution": "The total is {n}.",
+  "description": "Load Barbu's cart with the right numbers from the vote table."
 }

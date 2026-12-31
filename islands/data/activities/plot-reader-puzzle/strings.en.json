@@ -1,3 +1,11 @@
 {
-  "label": "Plot Reader Puzzle"
+  "label": "Fraction Flags",
+  "intro": "Barbu's worms are on the line plot. Plant the right flag on each cross.",
+  "goal": "Each cross is a worm. Tap a flag, then the cross it belongs to. One flag is spare.",
+  "flag": "flag {v}",
+  "cross": "cross {n}",
+  "why": "Each step between whole numbers is one quarter. Count them.",
+  "quarters": "From {w}: {list}",
+  "solution": "Every flag stands in its place.",
+  "description": "Barbu's worms are on the line plot. Plant the right flag on each cross."
 }

@@ -1,3 +1,14 @@
 {
-  "label": "Le chercheur d'écarts"
+  "label": "Les bonds jusqu'au compte",
+  "intro": "Aide la grenouille à sauter du petit nombre au grand. Barbu compte.",
+  "goalMore": "Combien de {a} de plus que de {b} ? Saute pour trouver, puis tape le nombre.",
+  "goalFewer": "Combien de {b} de moins que de {a} ? Saute pour trouver, puis tape le nombre.",
+  "things": "marguerites,champignons,glands,coccinelles,cailloux,baies",
+  "jump": "sauter {n}",
+  "back": "recommencer",
+  "erase": "effacer",
+  "splash": "Plouf ! Ce bond va trop loin.",
+  "why": "Additionne les bonds : {a} te mène de {small} à {now}. Le but est {big}.",
+  "solution": "L'écart est {d}.",
+  "description": "Aide la grenouille à sauter du petit nombre au grand. Barbu compte."
 }

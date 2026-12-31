@@ -1,3 +1,11 @@
 {
-  "label": "Graph Question Quest"
+  "label": "Gap Hunt",
+  "intro": "Barbu points at the signpost. Find two stalls that are that far apart.",
+  "goal": "Tap the two bars whose difference is {n}.",
+  "cats": "Figs,Plums,Pears,Kiwis,Dates,Limes,Nuts,Yams",
+  "why": "The gap between your bars is {got}, not {n}. Count the squares.",
+  "solution": "{a} and {b} are {n} apart.",
+  "gapYours": "Your gap: {n}",
+  "gapSign": "Signpost: {n}",
+  "description": "Barbu points at the signpost. Find two stalls that are that far apart."
 }

@@ -1,3 +1,22 @@
 {
-  "label": "Repérer un sondage biaisé"
+  "label": "Où poser la question ?",
+  "intro": "Barbu fait une enquête. Choisis l'endroit où la foule est variée.",
+  "goal": "Où Barbu doit-il demander pour avoir une réponse juste pour toute la ville ?",
+  "missing": "À cet endroit ({p}), qui manque ?",
+  "t0": "Quel est le sport préféré de la ville ?;place du marché;stade de foot;des fans de foot;piscine;des nageurs;ceux qui ne jouent pas au foot",
+  "t1": "Quel animal les habitants préfèrent-ils ?;gare routière;parc à chiens;des maîtres de chien;café des chats;des amis des chats;ceux qui n'ont pas de chien",
+  "t2": "Faut-il construire une nouvelle bibliothèque ?;rue commerçante;bibliothèque;des lecteurs;boutique de jeux;des joueurs;ceux qui ne vont pas à la bibliothèque",
+  "t3": "Comment préfère-t-on aller au travail ?;bureau de poste;arrêt de bus;des passagers du bus;parking;des conducteurs;ceux qui ne prennent pas le bus",
+  "t4": "Que vendre à la fête de la ville ?;marches de la mairie;pizzeria;des fans de pizza;étal du poissonnier;des acheteurs de poisson;ceux qui ne mangent pas de pizza",
+  "t5": "Quelle musique pour le festival ?;grand parc;concert de rock;des fans de rock;cours de danse;des danseurs;ceux qui n'aiment pas le rock",
+  "t6": "Veut-on des horaires de piscine plus longs ?;supermarché;piscine;des nageurs;magasin de ski;des skieurs;ceux qui ne nagent pas",
+  "t7": "Combien de temps d'écran ont les enfants ?;portail, toutes les classes;club de jeux vidéo;des joueurs;club d'échecs;des joueurs d'échecs;les enfants qui ne jouent pas aux jeux vidéo",
+  "t8": "Faut-il fermer une rue aux voitures ?;hall de la gare;station-service;des conducteurs;magasin de vélos;des cyclistes;ceux qui ne conduisent pas",
+  "t9": "À quelle heure ouvrir le marché ?;grand carrefour;boulangerie à l'aube;des lève-tôt;cinéma de nuit;des couche-tard;ceux qui se lèvent tard",
+  "t10": "Quel arbre planter ?;centre de santé;club de jardinage;des jardiniers;skatepark;des skateurs;ceux qui ne jardinent pas",
+  "t11": "L'aire de jeux est-elle bien ?;place de la ville;aire de jeux;des familles avec de petits enfants;bar des sports;des adultes devant le sport;ceux qui n'ont pas de petits enfants",
+  "whyspot": "À cet endroit ({p}), on trouve surtout {c} : une seule réponse l'emporte.",
+  "whywho": "Bon endroit. Pense à ceux qui ne vont jamais là.",
+  "solution": "Demande à cet endroit : {p}. Toutes sortes de gens y passent.",
+  "description": "Barbu fait une enquête. Choisis l'endroit où la foule est variée."
 }

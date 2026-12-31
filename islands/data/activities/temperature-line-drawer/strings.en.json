@@ -1,3 +1,14 @@
 {
-  "label": "Line Graph Drawer"
+  "label": "Dot to Dot Weather",
+  "intro": "Barbu reads the thermometer. You draw the weather line!",
+  "goal": "Dot each hour. Then run the flag halfway between {a} h and {b} h: about how warm?",
+  "hour": "Hour",
+  "temp": "°C",
+  "left": "flag earlier",
+  "right": "flag later",
+  "dots": "Follow the dashed line from the table to your dot.",
+  "flag": "Run the flag halfway between {a} h and {b} h.",
+  "warm": "Look where the line passes under the flag.",
+  "solution": "At the flag it was about {w} degrees.",
+  "description": "Barbu reads the thermometer. You draw the weather line!"
 }

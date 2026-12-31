@@ -1,3 +1,13 @@
 {
-  "label": "Associer tableau et graphique"
+  "label": "Les graphiques jumeaux",
+  "intro": "Barbu a dessiné trois graphiques d'un seul tableau. Un seul est juste.",
+  "goal": "Choisis le graphique du tableau. Puis touche une barre fausse dans un autre.",
+  "votes": "Votes",
+  "cats": "🐱 Chats,🐶 Chiens,🐟 Poissons,🐸 Grenouilles,🐝 Abeilles,🐜 Fourmis,🦉 Hiboux,🐷 Cochons",
+  "pick": "Graphique {g}",
+  "bar": "graphique {g}, {name} : {n}",
+  "why": "Pose le tableau sur ton graphique : la barre tachée n'est pas pareille.",
+  "whyBar": "Ton graphique est juste. La barre touchée suit le tableau : trouves-en une fausse.",
+  "solution": "Le graphique {g} correspond au tableau.",
+  "description": "Barbu a dessiné trois graphiques d'un seul tableau. Un seul est juste."
 }

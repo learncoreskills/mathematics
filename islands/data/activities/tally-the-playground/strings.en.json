@@ -1,3 +1,14 @@
 {
-  "label": "Tally the Playground"
+  "label": "Playground Tally Boards",
+  "intro": "Count the children at each game. Barbu keeps the boards.",
+  "goal": "Tap each child, then add one mark to that board for each.",
+  "swing": "Swings",
+  "slide": "Slide",
+  "spin": "Roundabout",
+  "child": "Child",
+  "add": "add a mark",
+  "take": "take away a mark",
+  "why": "Barbu numbers the children. The last number must match the number of marks.",
+  "solution": "Each board has one mark for each child.",
+  "description": "Count the children at each game. Barbu keeps the boards."
 }

@@ -1,3 +1,20 @@
 {
-  "label": "Two-Way Table"
+  "label": "Clue Grid Fill",
+  "intro": "Barbu pinned the clues. Fill the harbour office table!",
+  "goal": "Fill the table from the clues. Then pin the box for {c} and {s}.",
+  "classes": "Otters,Seals",
+  "sports": "Swim,Row,Sail",
+  "total": "Total",
+  "ui_more": "Finish the table and pin your box first.",
+  "exact": "{c}, {s}: {n}",
+  "over": "{c}, {s}: {n} more than {c2}, {s2}",
+  "under": "{c}, {s}: {n} fewer than {c2}, {s2}",
+  "pin": "📌 Answer box",
+  "plus": "add",
+  "minus": "take away",
+  "broken": "Check the underlined clue.",
+  "totalbad": "A total does not match. Add the row or column again.",
+  "wrongbox": "The table is right. Now pin the box the question asks about.",
+  "solution": "The answer is {n}.",
+  "description": "Barbu pinned the clues. Fill the harbour office table!"
 }

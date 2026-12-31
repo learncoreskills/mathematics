@@ -1,4 +1,15 @@
 {
-  "label": "Correlation Sort",
-  "description": "Sort graphs of points into positive, negative, no correlation, or with an outlier."
+  "label": "Cloud Sorting Hut",
+  "description": "Sort each dot cloud: rising, falling or no pattern.",
+  "intro": "Catch each star cloud and put it in the right bin.",
+  "goal": "Which way does the cloud go? Tap a bin.",
+  "goalodd": "Tap the odd star, then the bin for the others.",
+  "rise": "Rising",
+  "fall": "Falling",
+  "none": "No pattern",
+  "dot": "Star {n}",
+  "why_rise": "Read left to right: the band of dots goes up.",
+  "why_fall": "Read left to right: the band of dots goes down.",
+  "why_none": "The dots fill the sky: left to right they go neither up nor down.",
+  "why_odd": "One star sits far from all the others. Tap it."
 }

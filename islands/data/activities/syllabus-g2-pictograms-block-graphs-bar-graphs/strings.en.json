@@ -1,3 +1,15 @@
 {
-  "label": "Pictograms & Bar Graphs"
+  "label": "Chart Workshop",
+  "intro": "Feed Barbu's data cards to the right press and print the chart.",
+  "goal": "Pick the press that can print these numbers exactly, then build the chart.",
+  "pic": "Picture press: ★ = {k}, whole stars, 8 at most",
+  "bars": "Bar press: up to 12",
+  "cats": "Cats,Dogs,Fish,Frogs,Bees,Ants,Owls,Pigs",
+  "down": "fewer",
+  "up": "more",
+  "jam": "The picture press jams on {n}: it is not made of whole {k}s.",
+  "short": "The bar press stops at 12. It cannot print {n}.",
+  "why": "Look at the blotted rows and match them to the cards.",
+  "solution": "The chart matches the data cards.",
+  "description": "Feed Barbu's data cards to the right press and print the chart."
 }

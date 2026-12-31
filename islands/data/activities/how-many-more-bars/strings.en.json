@@ -1,3 +1,14 @@
 {
-  "label": "Graph Questions"
+  "label": "Bar Gap Guess",
+  "intro": "Barbu has a folded ruler. Guess the gap between two bars, then watch him check.",
+  "goalMore": "How many more in {a} than in {b}?",
+  "goalFewer": "How many fewer in {b} than in {a}?",
+  "cats": "Cats,Dogs,Fish,Birds,Frogs,Bees,Ants,Pigs",
+  "ruler": "Gap",
+  "down": "shorter",
+  "up": "longer",
+  "why": "The ruler starts at the top of the shorter bar. Count each square up to the taller bar: one square is {s}.",
+  "praise": "Yes! The ruler and your marker meet.",
+  "solution": "The gap is {n}.",
+  "description": "Barbu has a folded ruler. Guess the gap between two bars, then watch him check."
 }

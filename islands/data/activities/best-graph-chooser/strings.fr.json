@@ -1,4 +1,24 @@
 {
-  "label": "Le bon graphique",
-  "description": "Trie des questions sous le graphique qui y répond le mieux : barres, ligne ou cercle."
+  "label": "Un graphique pour chaque lecteur",
+  "intro": "Barbu fabrique un robot qui lit ton graphique. Donne à chaque lecteur le bon graphique.",
+  "goal": "Touche un lecteur, puis tamponne le graphique qui répond le mieux à sa question.",
+  "bar": "Barres",
+  "line": "Courbe",
+  "pie": "Camembert",
+  "days": "lun.,mar.,mer.,jeu.",
+  "times": "Taille de la plante (cm),Visiteurs,Eau utilisée (litres),Coquillages trouvés",
+  "cats": "Fruit préféré,Animaux,Trajet vers l'école,Sport préféré",
+  "items": "pomme,poire,figue,kiwi;chat,chien,poisson,oiseau;à pied,bus,vélo,auto;judo,golf,nage,course",
+  "qline0": "Comment ça monte et descend d'un jour à l'autre ?",
+  "qline1": "Je veux suivre l'évolution au fil des jours.",
+  "qbar0": "Je veux comparer les quantités côte à côte, une tour pour chacune.",
+  "qbar1": "Combien de plus dans le plus grand que dans le plus petit ? Des tours à mesurer.",
+  "qpie0": "Quelle fraction du total représente chacun ?",
+  "qpie1": "Je veux voir chaque part du tout, comme des tranches.",
+  "botbar": "Le robot voit des tours, mais cela ne répond pas à la question.",
+  "botline": "Le robot voit une courbe qui relie, mais cela ne répond pas à la question.",
+  "botpie": "Le robot voit des tranches, mais cela ne répond pas à la question.",
+  "botok": "Le robot arrive à lire !",
+  "solution": "{s}.",
+  "description": "Barbu fabrique un robot qui lit ton graphique. Donne à chaque lecteur le bon graphique."
 }

@@ -1,3 +1,22 @@
 {
-  "label": "L'atelier des sondages et graphiques"
+  "label": "L'atelier des graphiques",
+  "intro": "Barbu a peint un graphique de travers. Répare-le à l'atelier !",
+  "goal": "Touche ce qui ne va pas. Puis change pour un meilleur type de graphique.",
+  "time": "{what} pendant la semaine",
+  "votes": "Votes : {what}",
+  "times": "La température,La marée,La pluie,Le vent,La taille du haricot",
+  "days": "Lun,Mar,Mer,Jeu,Ven",
+  "things": "fruit préféré~Pomme,Poire,Prune,Figue|animal préféré~Chat,Chien,Poisson,Poule|jeu préféré~Loup,Dames,Balle,Corde|bateau préféré~Mouette,Phoque,Crabe,Orque",
+  "joined": "Des groupes séparés sont reliés par une ligne",
+  "order": "Les jours sont dans le désordre",
+  "pie": "Un camembert ne montre pas un changement dans le temps",
+  "bar": "▮ Barres",
+  "line": "〜 Courbe",
+  "piet": "◔ Camembert",
+  "whybar": "Les barres brouillent l'histoire : la courbe doit aller jour après jour.",
+  "whyline": "Une ligne dit qu'il y a quelque chose entre deux groupes. Il n'y a rien.",
+  "whypie": "Un camembert montre les parts d'un tout. Les jours et leur ordre se perdent.",
+  "whywrong": "Regarde encore : qu'est-ce qui rend ce graphique difficile à lire ?",
+  "solution": "Le graphique dit maintenant la vérité.",
+  "description": "Barbu a peint un graphique de travers. Répare-le à l'atelier !"
 }

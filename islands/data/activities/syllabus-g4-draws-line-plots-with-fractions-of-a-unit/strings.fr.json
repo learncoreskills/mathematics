@@ -1,3 +1,15 @@
 {
-  "label": "Diagrammes en points avec fractions"
+  "label": "L'écart en quarts",
+  "intro": "Place les longueurs des crayons, puis trouve l'écart.",
+  "goal": "Une croix par longueur. Marque la plus longue et la plus courte. Tape les quarts entre elles.",
+  "add": "Croix ✕",
+  "long": "Plus long",
+  "short": "Plus court",
+  "undo": "Annuler",
+  "col": "colonne {v}",
+  "steps": "quarts",
+  "erase": "effacer",
+  "why": "Vérifie qu'il y a une croix par longueur, puis compte les bonds : {list}.",
+  "solution": "{n} quarts.",
+  "description": "Place les longueurs des crayons, puis trouve l'écart."
 }

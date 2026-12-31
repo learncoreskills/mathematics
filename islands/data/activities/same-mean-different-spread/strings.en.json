@@ -1,4 +1,13 @@
 {
-  "label": "Same Mean, Different Spread",
-  "description": "Build a data set with the same mean as another but a different range."
+  "label": "Twin Averages",
+  "description": "Give Team B the same mean as Team A but a wider range.",
+  "intro": "Barbu coaches Team B. Change its arrows: same mean, different spread.",
+  "goalleast": "Team B: same mean as A, range at least {t}.",
+  "goalexact": "Move 2 arrows. Same mean as A, range exactly {t}.",
+  "teama": "Team A: mean {m}, range {r}",
+  "teamb": "Team B",
+  "up": "Arrow {n} up",
+  "down": "Arrow {n} down",
+  "why_mean": "B adds up to {sum}. For a mean of {m} it must add up to {want}.",
+  "why_range": "Highest minus lowest in B is {r}. You need {t}."
 }

@@ -1,3 +1,11 @@
 {
-  "label": "Pencil Line Plot"
+  "label": "Pencil Dots",
+  "intro": "Measure Barbu's pencils and add one dot for each to the number line.",
+  "goal": "Tap a pencil to measure it, then tap its length on the line.",
+  "pencil": "pencil {p}",
+  "number": "{n} cm, {d} dots",
+  "cm": "cm",
+  "why": "Pencil {p} starts at {s} and its tip is at {e}: it is {n} cm long.",
+  "solution": "Each pencil has its dot.",
+  "description": "Measure Barbu's pencils and add one dot for each to the number line."
 }

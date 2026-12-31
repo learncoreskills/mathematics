@@ -1,3 +1,12 @@
 {
-  "label": "Lire la valeur des symboles"
+  "label": "Combien vaut une fleur",
+  "intro": "Barbu a renversé de l'encre sur la légende. Trouve ce que vaut une fleur.",
+  "goal": "La ligne donne le total. Tourne la molette jusqu'à la bonne valeur d'une fleur.",
+  "key": "1 fleur = {v}",
+  "total": "Total : {n}",
+  "less": "diminuer la valeur",
+  "more": "augmenter la valeur",
+  "why": "Avec {v} par fleur, la ligne compte {n}, pas le total.",
+  "solution": "Une fleur vaut {v}.",
+  "description": "Barbu a renversé de l'encre sur la légende. Trouve ce que vaut une fleur."
 }

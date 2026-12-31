@@ -1,3 +1,14 @@
 {
-  "label": "Construire le graphique"
+  "label": "Le tri des bulletins",
+  "intro": "Barbu a fait tomber les bulletins du sondage. Trie-les et construis le graphique.",
+  "goalPets": "Animal préféré : trie les bulletins en piles, puis monte les barres.",
+  "goalFruit": "Fruit préféré : trie les bulletins en piles, puis monte les barres.",
+  "goalSport": "Sport préféré : trie les bulletins en piles, puis monte les barres.",
+  "slip": "bulletin {s}",
+  "pile": "pile {s} : {n} bulletins",
+  "down": "baisser",
+  "up": "monter",
+  "why": "Les bulletins s'étalent près de la barre tachée. Compte chaque bulletin de cette sorte.",
+  "solution": "Chaque barre montre le nombre de bulletins.",
+  "description": "Barbu a fait tomber les bulletins du sondage. Trie-les et construis le graphique."
 }

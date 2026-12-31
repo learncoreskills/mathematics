@@ -1,3 +1,20 @@
 {
-  "label": "Remplir le tableau à double entrée"
+  "label": "La grille aux indices",
+  "intro": "Barbu a épinglé les indices. Remplis le tableau du bureau du port !",
+  "goal": "Remplis le tableau avec les indices. Puis épingle la case {c} et {s}.",
+  "classes": "Loutres,Phoques",
+  "sports": "Nage,Rame,Voile",
+  "total": "Total",
+  "ui_more": "Remplis d'abord le tableau et épingle ta case.",
+  "exact": "{c}, {s} : {n}",
+  "over": "{c}, {s} : {n} de plus que {c2}, {s2}",
+  "under": "{c}, {s} : {n} de moins que {c2}, {s2}",
+  "pin": "📌 Réponse",
+  "plus": "ajouter",
+  "minus": "enlever",
+  "broken": "Vérifie l'indice souligné.",
+  "totalbad": "Un total ne va pas. Additionne encore la ligne ou la colonne.",
+  "wrongbox": "Le tableau est juste. Épingle la case demandée par la question.",
+  "solution": "La réponse est {n}.",
+  "description": "Barbu a épinglé les indices. Remplis le tableau du bureau du port !"
 }

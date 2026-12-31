@@ -1,3 +1,13 @@
 {
-  "label": "Associer le type de graphique"
+  "label": "Le bon bateau",
+  "intro": "Barbu sort les cartes en barque. Envoie chacune dans le bon bateau !",
+  "goal": "Bateau à barres ou bateau à courbe ? Range chaque histoire.",
+  "barboat": "▮ Barres",
+  "lineboat": "〜 Courbe",
+  "bar": "Animaux : chats, chiens, poissons|Sports préférés de 30 élèves|Coquillages de Léa, Tom et Zoé|Livres lus par les classes 4, 5 et 6|Buts des équipes 1, 2 et 3|Bateaux de 3 ports aujourd'hui|Tailles de 4 enfants différents|Votes pour 3 glaces|Poissons pêchés par 4 bateaux",
+  "line": "Taille d'un haricot chaque semaine|Température à chaque heure|Niveau de la marée chaque heure|Poids d'un chiot chaque mois|Eau d'une cuve chaque minute|Ta taille à chaque anniversaire|Longueur d'une ombre dans la journée|Hauteur d'une bougie toutes les 10 minutes",
+  "barwhy": "Ce sont des groupes séparés : il n'y a rien entre eux.",
+  "linewhy": "Ça change avec le temps : une courbe montre les hausses et les baisses.",
+  "solution": "Les groupes vont au bateau à barres. Les changements dans le temps vont au bateau à courbe.",
+  "description": "Barbu sort les cartes en barque. Envoie chacune dans le bon bateau !"
 }

@@ -1,4 +1,25 @@
 {
-  "label": "Same Data, Two Graphs",
-  "description": "Turn the bars of a bar chart into the percents of a pie chart."
+  "label": "Will It Fit the Pie?",
+  "intro": "Barbu guards a graph frame. Only some data fits it truthfully.",
+  "goalpie": "Tap every data set that fits a pie chart truthfully.",
+  "goalline": "Tap every data set that fits a line graph truthfully.",
+  "pie": "Pie chart",
+  "line": "Line graph",
+  "p0": "One favourite fruit each (%);apple;pear;fig",
+  "p1": "How one class gets to school (%);walk;bus;bike",
+  "p2": "How the club money is spent (%);balls;nets;snacks",
+  "p3": "One pet each, share of the class (%);cat;dog;fish",
+  "t0": "Temperature each day;Mon;Tue;Wed",
+  "t1": "Height of a plant each week;w1;w2;w3",
+  "t2": "A puppy's weight each month;Jan;Feb;Mar",
+  "t3": "Water in a tank each hour;1 h;2 h;3 h",
+  "o0": "Fruits liked, many choices each (%);apple;pear;fig",
+  "o1": "Sports played, some play several (%);judo;golf;swim",
+  "o2": "Pets at home, some have two (%);cat;dog;fish",
+  "whypie_t": "Days are not parts of one whole: a pie cannot show change.",
+  "whypie_o": "These add up to {s} %: the slices go past the whole pie.",
+  "whyline": "A line between these groups means nothing: there is no in-between.",
+  "miss": "One data set that fits is still waiting.",
+  "solution": "These fit: {s}.",
+  "description": "Barbu guards a graph frame. Only some data fits it truthfully."
 }

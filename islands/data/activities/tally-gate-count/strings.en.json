@@ -1,3 +1,14 @@
 {
-  "label": "Tally Gate Count"
+  "label": "Tally Gate Count",
+  "intro": "Barbu opens the gate. Make one tally mark for each creature that passes.",
+  "goal": "Tap the board of each creature at the gate.",
+  "goalTotal": "Tap the board of each creature, then say how many passed in all.",
+  "undo": "Take back",
+  "waiting": "Waiting: {n}",
+  "through": "Everyone is through!",
+  "totalAsk": "In all:",
+  "why": "Look at who passed, lined up under each board. Take back marks to fix yours.",
+  "whyTotal": "Add up all the boards to get the total.",
+  "solution": "Each board matches the creatures that passed.",
+  "description": "Barbu opens the gate. Make one tally mark for each creature that passes."
 }

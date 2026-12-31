@@ -1,3 +1,15 @@
 {
-  "label": "Diagramme en points à la règle"
+  "label": "Taille les crayons",
+  "intro": "Barbu tourne la manivelle. Place les crayons après la taille !",
+  "goalall": "Taille TOUS les crayons de {k} cm. Déplace les points, puis touche l'écart entre le plus long et le plus court.",
+  "goallong": "Taille seulement le PLUS LONG crayon de {k} cm. Déplace son point, puis touche le plus long moins le plus court.",
+  "goalshort": "Taille seulement le PLUS COURT crayon de {k} cm. Déplace son point, puis touche le plus long moins le plus court.",
+  "gap": "Plus long − plus court (cm)",
+  "left": "raccourcir",
+  "right": "allonger",
+  "pencil": "Crayon",
+  "why": "Compare l'ancien crayon et le nouveau, quart par quart.",
+  "gapwhy": "Les points sont justes. Mesure maintenant du point le plus court au plus long.",
+  "solution": "Le nouvel écart est de {g} cm.",
+  "description": "Barbu tourne la manivelle. Place les crayons après la taille !"
 }

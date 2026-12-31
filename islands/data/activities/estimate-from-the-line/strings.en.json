@@ -1,4 +1,13 @@
 {
-  "label": "Estimate From the Line",
-  "description": "Use a line of best fit to find the missing value or to predict the next one."
+  "label": "Read It Off the Line",
+  "description": "Use the line through the dots to estimate a value.",
+  "intro": "Slide the guide to the value, then read the other axis.",
+  "goalx": "{x} = {v}. About what {y}?",
+  "goaly": "{y} = {v}. About what {x}?",
+  "less": "Guide back",
+  "more": "Guide forward",
+  "unsafe": "Too far",
+  "names": "water (L),height (cm);hours,pages;weeks,coins;age,shells",
+  "why": "Go from {from} straight to the line, then straight across to the other axis.",
+  "whyfar": "{from} is far beyond all the dots. The line cannot promise anything there."
 }

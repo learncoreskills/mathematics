@@ -1,3 +1,12 @@
 {
-  "label": "Des blocs aux barres"
+  "label": "Des cubes aux barres",
+  "intro": "Transforme les tours de cubes de Barbu en barres lisses.",
+  "goal": "Monte chaque barre à la hauteur de sa tour de cubes.",
+  "bar": "Barre",
+  "lower": "baisser",
+  "raise": "monter",
+  "cats": "Grenouilles,Escargots,Oiseaux,Poissons,Chats,Chiens,Abeilles,Fourmis",
+  "why": "La barre tachée ne va pas. Compte les cubes de cette tour.",
+  "solution": "Les barres sont maintenant aussi hautes que les tours.",
+  "description": "Transforme des tours de cubes en barres de même hauteur."
 }

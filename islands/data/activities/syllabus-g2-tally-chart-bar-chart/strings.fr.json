@@ -1,3 +1,12 @@
 {
-  "label": "Tableaux de pointage et diagrammes en barres"
+  "label": "Du pointage aux barres",
+  "intro": "Lis le pointage à la craie de Barbu et monte les barres.",
+  "goal": "Monte chaque barre comme son pointage.",
+  "down": "baisser",
+  "up": "monter",
+  "cats": "Chats,Chiens,Rats,Paons,Ours,Loups,Lions,Cerfs",
+  "why": "Regarde la barre tachée. Compte son pointage par cinq.",
+  "count": "{name} : {fives} paquets de cinq et encore {ones}, cela fait {n}.",
+  "solution": "Chaque barre suit maintenant son pointage.",
+  "description": "Lis le pointage à la craie de Barbu et monte les barres."
 }

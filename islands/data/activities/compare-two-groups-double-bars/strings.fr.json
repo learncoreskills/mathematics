@@ -1,3 +1,14 @@
 {
-  "label": "Comparer deux groupes"
+  "label": "La chasse au grand écart",
+  "intro": "Aide Barbu à repérer le club du port qui change le plus.",
+  "goalwide": "Touche le club qui a le plus grand écart. Puis règle la taille de l'écart.",
+  "goalsmall": "Touche le club qui a le plus petit écart. Puis règle la taille de l'écart.",
+  "striped": "Matin",
+  "dotted": "Soir",
+  "gap": "Écart",
+  "why": "Regarde chaque écart, pas la hauteur des barres.",
+  "count": "C'est le bon club. Recompte son écart sur l'échelle.",
+  "solution": "Club {c} : l'écart est {d}.",
+  "names": "Voile,Nage,Rame,Pêche,Surf",
+  "description": "Aide Barbu à repérer le club du port qui change le plus."
 }

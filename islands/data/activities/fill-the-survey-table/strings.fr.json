@@ -1,3 +1,20 @@
 {
-  "label": "Le tableau du sondage"
+  "label": "Le chariot du total",
+  "intro": "Charge le chariot de Barbu avec les bons nombres du tableau des votes.",
+  "goalTwo": "Combien de votes pour {a} et {b} ensemble ?",
+  "goalRow": "Combien de votes pour {a} dans les deux classes ?",
+  "goalCol": "Combien de votes en tout dans la classe {c} ?",
+  "goalExcept": "Dans la classe {c}, combien de votes pour tout sauf {a} ?",
+  "goalExceptOne": "Combien de votes pour tout sauf {a} ?",
+  "votes": "Votes",
+  "class": "Classe {c}",
+  "cats": "Chats,Chiens,Rats,Paons,Ours,Loups,Lions,Cerfs",
+  "total": "Total :",
+  "cart": "Chariot",
+  "empty": "vide",
+  "whyExtra": "Un nombre taché n'était pas demandé. Relis la question.",
+  "whyMissing": "Il manque encore un nombre dans le chariot.",
+  "whySum": "Le chariot est juste. Additionne encore : {sum}.",
+  "solution": "Le total est {n}.",
+  "description": "Charge le chariot de Barbu avec les bons nombres du tableau des votes."
 }

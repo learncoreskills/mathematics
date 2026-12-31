@@ -1,4 +1,14 @@
 {
-  "label": "Fold the Strip",
-  "description": "Fold a strip of squares into a pie and give each sector its squares."
+  "label": "Curl the Count Strip",
+  "intro": "Barbu curls a strip of 20 squares into a pie.",
+  "goal": "Cut the strip after each group, in table order. Curl it, then name each slice.",
+  "goal3": "40 answers on 20 squares. Cut after each group, curl, then give each percent.",
+  "head": "Choice,Count,Slice",
+  "names": "kite,ball,book,drum,boat",
+  "curl": "Curl",
+  "square": "cut after square {n}",
+  "whycut": "Count again: each piece must be as long as its row.",
+  "whyname": "The cuts are good. Now each slice is its count out of the total.",
+  "solution": "The slices are {s}.",
+  "description": "Barbu curls a strip of 20 squares into a pie."
 }

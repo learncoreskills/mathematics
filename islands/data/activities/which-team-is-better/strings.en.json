@@ -1,4 +1,18 @@
 {
-  "label": "Which Team Is Better",
-  "description": "Work out the mean and range of two teams, then back up your claim."
+  "label": "Back Up Your Pick",
+  "description": "Choose the right evidence, work it out, then pick a team.",
+  "intro": "Barbu is the judge. Pick the proof, fill it in, then tap a team.",
+  "claim_avg": "Which team scores more on average?",
+  "claim_steady": "Which team is steadier (less spread out)?",
+  "claim_both": "Which team has a higher average AND is steadier?",
+  "goal": "{claim}",
+  "mean": "Mean",
+  "range": "Range",
+  "both": "Both",
+  "comets": "Comets",
+  "moons": "Moons",
+  "slot": "{what}, {team}",
+  "why_ev": "That proof does not answer this question. What does the question ask about?",
+  "why_val": "Check the numbers. Mean: add, then share by 4. Range: biggest minus smallest.",
+  "why_team": "Your numbers are right. Read them again to choose the team."
 }

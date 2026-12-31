@@ -1,4 +1,20 @@
 {
-  "label": "Construire un nuage",
-  "description": "Choisis quelle variable va en horizontal et laquelle en vertical, puis lis un point du tableau."
+  "label": "Règle les axes",
+  "description": "Choisis des graduations qui contiennent toutes les données, puis place chaque paire.",
+  "intro": "Prépare la carte du ciel de Barbu pour que rien ne sorte de la page.",
+  "goal": "Règle les deux axes, puis place chaque carte.",
+  "axes": "Axes",
+  "points": "Points",
+  "from": "de",
+  "to": "à",
+  "by": "pas",
+  "put": "Pose ici",
+  "hours": "heures,points",
+  "age": "âge,taille",
+  "height": "taille (cm),saut (cm)",
+  "water": "eau (L),pousse (cm)",
+  "outside": "Une carte ne tient pas dans la page. Allonge ou déplace un axe.",
+  "marks": "Utilise de 4 à 12 pas sur chaque axe pour bien lire.",
+  "missing": "Place d’abord toutes les cartes.",
+  "wrong": "Un point taché ne correspond pas à sa carte."
 }

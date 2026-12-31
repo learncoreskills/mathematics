@@ -1,3 +1,15 @@
 {
-  "label": "Line Plots"
+  "label": "Cutoff Flag",
+  "intro": "Move Barbu's flag along the bean plot, then count the beans past it.",
+  "gMore": "How many beans are longer than {a} cm? Put the flag on {a}, then count.",
+  "gLeast": "How many beans are at least {a} cm long? Put the flag on {a}, then count.",
+  "gBetween": "How many beans are longer than {a} cm but shorter than {b} cm? Put a flag on each, then count.",
+  "flag": "Flag {n}",
+  "left": "left",
+  "right": "right",
+  "beans": "beans",
+  "more": "Count the lit crosses. A cross on the flag does not count.",
+  "least": "Count the lit crosses. A cross on the flag counts too.",
+  "solution": "{n} beans.",
+  "description": "Move Barbu's flag along the bean plot, then count the beans past it."
 }

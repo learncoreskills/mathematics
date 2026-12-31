@@ -1,3 +1,15 @@
 {
-  "label": "Draw the Pictogram"
+  "label": "Pack and Picture",
+  "intro": "Pack Barbu's fruit, then draw the picture graph.",
+  "goal": "One picture means {k}. Make each row show its fruit. Tap a picture to remove it.",
+  "apples": "apples",
+  "pears": "pears",
+  "count": "{n} {thing}",
+  "fill": "Fill a crate of {thing}",
+  "whole": "Stamp {thing}",
+  "half": "Half {thing}",
+  "remove": "remove picture",
+  "why": "Each picture opens into {k}, a half into {h}. Your row shows {got} {thing}, not {n}.",
+  "solution": "The pictures now match the fruit.",
+  "description": "Pack Barbu's fruit, then draw the picture graph."
 }

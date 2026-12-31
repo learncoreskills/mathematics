@@ -1,3 +1,14 @@
 {
-  "label": "Plus, moins et total"
+  "label": "Choisis la phrase",
+  "intro": "Écris le calcul. Barbu le fait jouer sur le graphique.",
+  "goal": "Construis le calcul qui répond à la question, lance-le, puis touche la réponse.",
+  "names": "Ana,Bilal,Chloé,David,Emma,Félix,Gaël,Hana",
+  "qMore": "{a} a cueilli combien de fleurs de plus que {b} ?",
+  "qBoth": "Combien de fleurs {a} et {b} ont-ils cueillies ensemble ?",
+  "qThree": "Combien de fleurs {a}, {b} et {c} ont-ils cueillies en tout ?",
+  "run": "Lancer",
+  "wipe": "Effacer",
+  "why": "Ton calcul donne {v}. Vérifie les barres demandées par la question.",
+  "solution": "{s}",
+  "description": "Écris le calcul. Barbu le fait jouer sur le graphique."
 }

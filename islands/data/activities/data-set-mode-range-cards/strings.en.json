@@ -1,4 +1,9 @@
 {
-  "label": "Mode and Range Cards",
-  "description": "Read a data set and drag the mode, the biggest, the smallest and the range into place."
+  "label": "Stack the Number Cards",
+  "intro": "Stack Barbu's number cards, then find the mode and the range.",
+  "goal": "Tap the cards into piles. Tap the tallest pile (the mode), then set the range.",
+  "range": "Range",
+  "why": "The mode is the tallest pile: it holds {m}. The range goes from {a} to {b}.",
+  "solution": "The mode was {m} and the range was {r}.",
+  "description": "Stack Barbu's number cards, then find the mode and the range."
 }

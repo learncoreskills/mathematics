@@ -1,3 +1,12 @@
 {
-  "label": "Line Graphs & Trends"
+  "label": "Steepest Slope Trek",
+  "intro": "Barbu hikes along the temperature line. Find the steepest part!",
+  "goal": "Tap the steepest stretch. Then tap how many degrees it changes.",
+  "goaldrop": "Tap the biggest drop. Then tap how many degrees it falls.",
+  "degrees": "Degrees of change",
+  "stretch": "Stretch",
+  "why": "Compare how far each stretch goes up or down.",
+  "count": "Right stretch. Count the degrees from one dot to the next.",
+  "solution": "Stretch {s} changes by {d} degrees.",
+  "description": "Barbu hikes along the temperature line. Find the steepest part!"
 }

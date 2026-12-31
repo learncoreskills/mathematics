@@ -1,3 +1,14 @@
 {
-  "label": "Two Groups"
+  "label": "Widest Gap Hunt",
+  "intro": "Help Barbu spy which harbour club changed the most.",
+  "goalwide": "Tap the club with the biggest gap. Then set how big the gap is.",
+  "goalsmall": "Tap the club with the smallest gap. Then set how big the gap is.",
+  "striped": "Morning",
+  "dotted": "Evening",
+  "gap": "Gap",
+  "why": "Look at each gap, not at how tall the bars are.",
+  "count": "That is the right club. Count its gap on the scale again.",
+  "solution": "Club {c}: the gap is {d}.",
+  "names": "Sail,Swim,Row,Fish,Kite",
+  "description": "Help Barbu spy which harbour club changed the most."
 }

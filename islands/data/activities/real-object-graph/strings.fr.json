@@ -1,4 +1,18 @@
 {
-  "label": "Graphique de cubes",
-  "description": "Empile les cubes en une colonne par couleur et vois quelle colonne est la plus haute."
+  "label": "Les tours de cubes",
+  "intro": "Pose un cube pour chaque voix. Puis compare les tours.",
+  "goal": "Un cube pour chaque ami. Puis : combien en trop ?",
+  "hear": "Réécouter",
+  "howMany": "Combien sont en trop ?",
+  "tower": "Ajouter un cube pour",
+  "cube": "Cube",
+  "apple": "pomme",
+  "banana": "banane",
+  "pear": "poire",
+  "strawberry": "fraise",
+  "orange": "orange",
+  "whyVoices": "Écoute encore. Un cube pour chaque voix, sur son fruit.",
+  "whySpare": "Compte les cubes qui brillent. Ils n’ont pas de partenaire.",
+  "solution": "Les cubes sans partenaire sont en trop.",
+  "description": "Pose un cube pour chaque voix. Puis compare les tours."
 }

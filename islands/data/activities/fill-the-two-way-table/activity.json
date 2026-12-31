@@ -1,15 +1,29 @@
 {
   "id": "fill-the-two-way-table",
-  "version": "2.0.0",
+  "version": "3.0.0",
   "interfaceVersion": 1,
-  "format": "choice",
+  "format": "game",
   "grade": "G4",
   "competencyIds": [
     "math.data.reads-two-way-tables-and-timetables"
   ],
   "tiers": [
     1,
-    2
+    2,
+    3
   ],
-  "icon": "🔢"
+  "icon": "🔢",
+  "defaults": {
+    "questionCount": 10
+  },
+  "estimatedMinutes": 7,
+  "game": {
+    "protocol": 1,
+    "world": "chartlands",
+    "variant": "g4",
+    "languages": [
+      "en",
+      "fr"
+    ]
+  }
 }

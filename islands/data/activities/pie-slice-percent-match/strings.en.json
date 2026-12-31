@@ -1,4 +1,9 @@
 {
-  "label": "Pie Slices",
-  "description": "Match pie slices given as fractions to their percentages."
+  "label": "Slice Matcher",
+  "intro": "Barbu cut the pies. Give each slice its fraction and its percent.",
+  "goal": "Tap a tag, then a slice. Each slice needs a fraction and a percent.",
+  "slice": "Slice {l}",
+  "why": "The plate has 100 ticks. Count the ticks in each slice.",
+  "solution": "{s}.",
+  "description": "Barbu cut the pies. Give each slice its fraction and its percent."
 }

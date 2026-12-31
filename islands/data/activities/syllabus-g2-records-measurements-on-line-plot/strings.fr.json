@@ -1,3 +1,11 @@
 {
-  "label": "Diagrammes en points"
+  "label": "Le point détective",
+  "intro": "Barbu a éternué en plaçant les points. Un point est mal placé.",
+  "goal": "Touche le point mal placé, puis le nombre où il doit aller.",
+  "pencils": "Crayon {p} : {n} cm",
+  "column": "{n} cm, {d} points",
+  "move": "Le mettre à",
+  "why": "Chaque point montre la lettre de son crayon. Lis chaque crayon sur sa règle et trouve la lettre mal placée.",
+  "solution": "Le crayon {p} mesure {n} cm.",
+  "description": "Barbu a éternué en plaçant les points. Un point est mal placé."
 }

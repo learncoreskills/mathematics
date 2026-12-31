@@ -1,3 +1,13 @@
 {
-  "label": "Mode et étendue"
+  "label": "Fabrique ma série",
+  "intro": "Barbu tient un objectif. Pose des cartes qui le respectent.",
+  "goal": "Remplis toutes les places pour atteindre l'objectif.",
+  "want": "Mode {m}, étendue {r}",
+  "med": "médiane {d}",
+  "empty": "place vide",
+  "full": "Remplis d'abord toutes les places.",
+  "why": "Ta série a le mode {m}, l'étendue {r} et la médiane {d}.",
+  "none": "aucun",
+  "solution": "Une série qui marche : {s}.",
+  "description": "Barbu tient un objectif. Pose des cartes qui le respectent."
 }

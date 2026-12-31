@@ -1,3 +1,15 @@
 {
-  "label": "Médiane, mode et étendue"
+  "label": "Le bon nom pour chaque nombre",
+  "intro": "Barbu a mélangé les étiquettes. Donne son nombre à chaque étiquette.",
+  "goal": "Touche une étiquette, puis son nombre.",
+  "median": "médiane",
+  "mode": "mode",
+  "range": "étendue",
+  "mean": "moyenne",
+  "why_median": "Médiane : dans l'ordre {s}, prends le nombre du milieu.",
+  "why_mode": "Mode : dans l'ordre {s}, cherche la valeur la plus fréquente.",
+  "why_range": "Étendue : dans l'ordre {s}, le dernier moins le premier.",
+  "why_mean": "Moyenne : additionne tout, puis divise par {n}.",
+  "solution": "{s}.",
+  "description": "Barbu a mélangé les étiquettes. Donne son nombre à chaque étiquette."
 }

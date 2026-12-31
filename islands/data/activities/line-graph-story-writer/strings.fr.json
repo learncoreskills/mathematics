@@ -1,3 +1,19 @@
 {
-  "label": "Raconter une histoire avec un graphique linéaire"
+  "label": "L'histoire de la courbe",
+  "intro": "Barbu attend. Raconte ce que fait la courbe !",
+  "goal": "Touche des mots pour raconter une histoire vraie sur {topic}.",
+  "topics": "la température,la marée,la hauteur du cerf-volant,la foule du port,la vitesse du vent,la distance du bateau",
+  "ui_more": "Termine d'abord ton histoire, puis appuie sur Vérifier.",
+  "first": "D'abord (A) la courbe",
+  "then": "Puis (B) elle",
+  "later": "Ensuite (C) elle",
+  "fast": "Elle change le plus vite dans la partie",
+  "rose": "monte",
+  "fell": "descend",
+  "flat": "reste stable",
+  "roselot": "monte beaucoup",
+  "felllot": "descend beaucoup",
+  "why": "Suis la partie orange de la courbe. Ton mot est-il vrai là ?",
+  "solution": "L'histoire de la courbe est complétée.",
+  "description": "Barbu attend. Raconte ce que fait la courbe !"
 }

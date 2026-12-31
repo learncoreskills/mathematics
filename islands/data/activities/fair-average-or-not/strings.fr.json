@@ -1,4 +1,15 @@
 {
-  "label": "Moyenne juste ou non",
-  "description": "Décide quand une moyenne simple est juste et quand il faut une moyenne pondérée."
+  "label": "Le tampon juste ou faux",
+  "description": "Calcule une moyenne pondérée et tamponne le rapport : juste ou faux.",
+  "intro": "Barbu encre les deux tampons. Vérifie chaque rapport : certaines notes pèsent plus.",
+  "goal": "Tape la moyenne pondérée, puis tamponne le rapport.",
+  "report": "Rapport : moyenne = {v}",
+  "times": "compte {n} fois",
+  "percent": "pèse {n} %",
+  "answer": "Moyenne pondérée",
+  "erase": "Effacer",
+  "fair": "JUSTE",
+  "unfair": "FAUX",
+  "why": "Copie chaque note autant de fois qu’elle pèse : {sum} = {total}. Puis partage en {n}.",
+  "whystamp": "La moyenne est juste. Est-ce la même que dans le rapport ?"
 }

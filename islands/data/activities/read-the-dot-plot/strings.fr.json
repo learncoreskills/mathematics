@@ -1,3 +1,14 @@
 {
-  "label": "Lire le diagramme en points"
+  "label": "La trousse du diagramme",
+  "intro": "Barbu a perdu les crayons. Remplis la trousse selon le diagramme en points.",
+  "goal": "Range un crayon dans la trousse pour chaque point.",
+  "goalCount": "Un crayon par point dans la trousse. Puis : combien mesurent {n} cm ?",
+  "pencil": "crayon de {n} cm",
+  "slot": "place {n} cm, {c} crayons",
+  "plot": "{n} cm : {d} points",
+  "many": "Combien ?",
+  "why": "Associe chaque point à un crayon de cette longueur. Les places tachées ne vont pas.",
+  "whyCount": "La trousse est juste. Compte les points au-dessus de {n}.",
+  "solution": "Un crayon pour chaque point.",
+  "description": "Barbu a perdu les crayons. Remplis la trousse selon le diagramme en points."
 }

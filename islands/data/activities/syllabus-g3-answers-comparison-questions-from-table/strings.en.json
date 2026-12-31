@@ -1,3 +1,13 @@
 {
-  "label": "Comparing Data in Tables"
+  "label": "Rank the Table",
+  "intro": "Barbu has rosettes for the seed clubs. Rank them on the podium.",
+  "goalMost": "Put the clubs on the podium, most seeds first. Tap a club, then a step.",
+  "goalFewest": "Put the clubs on the podium, fewest seeds first. Tap a club, then a step.",
+  "clubs": "Daisy,Clover,Poppy,Tulip,Fern,Iris,Lily,Moss",
+  "club": "Club",
+  "seeds": "Seeds",
+  "step": "step {n}",
+  "why": "Compare {a} and {b}: hundreds first, then tens, then ones.",
+  "solution": "Order: {list}.",
+  "description": "Barbu has rosettes for the seed clubs. Rank them on the podium."
 }

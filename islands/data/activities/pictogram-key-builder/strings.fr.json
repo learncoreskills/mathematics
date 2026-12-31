@@ -1,3 +1,13 @@
 {
-  "label": "Construire la légende du pictogramme"
+  "label": "Le cadran de la légende",
+  "intro": "La page de Barbu a débordé. Choisis la valeur d'une étoile.",
+  "goal": "Tourne le cadran pour que chaque ligne tienne avec des étoiles entières.",
+  "goalHalf": "Choisis la plus petite légende qui convient. Les demi-étoiles sont permises.",
+  "dial": "Une étoile =",
+  "cats": "Chats,Chiens,Rats,Paons,Ours,Loups,Lions,Cerfs",
+  "over": "{name} déborde du panneau : il faut plus de 8 étoiles.",
+  "broken": "{name} : on ne peut pas faire {n} avec des étoiles de {k}.",
+  "smaller": "Une plus petite légende convient aussi. Essaie-la.",
+  "solution": "Chaque ligne tient maintenant sur le panneau.",
+  "description": "La page de Barbu a débordé. Choisis la valeur d'une étoile."
 }

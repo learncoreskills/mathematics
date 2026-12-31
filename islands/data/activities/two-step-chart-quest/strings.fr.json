@@ -1,3 +1,16 @@
 {
-  "label": "Le graphique en deux étapes"
+  "label": "Coller et comparer",
+  "intro": "Barbu colle deux barres de fleurs. Compare-les avec la troisième.",
+  "goalMore": "Les {a} et les {b} ensemble : combien de fleurs de plus que les {c} ?",
+  "goalFewer": "Les {c} : combien de fleurs de moins que les {a} et les {b} ensemble ?",
+  "flowers": "marguerites,roses,tulipes,coquelicots,lys,iris",
+  "how": "Touche les deux barres à coller, puis la troisième, puis l'écart.",
+  "reset": "Décoller",
+  "total": "{a} + {b} collées = ?",
+  "totalDone": "{a} + {b} collées = {n}",
+  "vs": "face à {c}",
+  "whyMerge": "Vérifie les deux barres à coller : la question les nomme.",
+  "whyGap": "Collées, elles font {s}. Compte l'écart entre {c} et {s}.",
+  "solution": "{s}, c'est {d} de plus que {c}.",
+  "description": "Barbu colle deux barres de fleurs. Compare-les avec la troisième."
 }

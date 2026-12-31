@@ -1,4 +1,20 @@
 {
-  "label": "Scatter Builder",
-  "description": "Choose which variable goes across and which goes up, then read a point from the table."
+  "label": "Set the Axes",
+  "description": "Choose scales that hold all the data, then plot each pair.",
+  "intro": "Set up Barbu's star chart so nothing falls off the page.",
+  "goal": "Set both axes, then place every card.",
+  "axes": "Axes",
+  "points": "Points",
+  "from": "from",
+  "to": "to",
+  "by": "step",
+  "put": "Put it here",
+  "hours": "hours,points",
+  "age": "age,size",
+  "height": "height (cm),jump (cm)",
+  "water": "water (L),growth (cm)",
+  "outside": "A card does not fit on the page. Stretch or move an axis.",
+  "marks": "Use 4 to 12 steps on each axis so it is easy to read.",
+  "missing": "Place every card first.",
+  "wrong": "A blotted point does not match its card."
 }

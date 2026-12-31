@@ -1,3 +1,14 @@
 {
-  "label": "Mesurer et tracer les feuilles"
+  "label": "Feuilles à la bandelette",
+  "intro": "Plie la bandelette de Barbu pour mesurer les feuilles, puis place-les sur la ligne.",
+  "goal": "Mesure chaque feuille. Plie la dernière unité si besoin, puis déplace sa croix sur la ligne.",
+  "halves": "Plier en deux",
+  "quarters": "Plier en quatre",
+  "leaf": "Feuille {n}",
+  "left": "croix à gauche",
+  "right": "croix à droite",
+  "cm": "cm",
+  "why": "Compte les plis après le dernier entier, jusqu'à la pointe de la feuille.",
+  "solution": "Les feuilles mesurent {list} cm.",
+  "description": "Plie la bandelette de Barbu pour mesurer les feuilles, puis place-les sur la ligne."
 }

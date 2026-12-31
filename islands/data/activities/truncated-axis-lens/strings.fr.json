@@ -1,4 +1,16 @@
 {
-  "label": "La loupe des graphiques",
-  "description": "Trie des graphiques et des sondages en honnêtes et en trompeurs."
+  "label": "Tire jusqu'à zéro",
+  "intro": "L'axe d'une publicité commence haut. Barbu le tire jusqu'à zéro.",
+  "goal": "Tire l'axe jusqu'à zéro. Combien de {u} de plus {a} a-t-il vendu que {b} ?",
+  "goal3": "Dis d'abord ce que la pub veut te faire croire. Tire l'axe à zéro, puis donne la vraie différence.",
+  "pull": "Tirer vers le bas",
+  "push": "Remonter",
+  "much": "{a} vend beaucoup plus",
+  "same": "Ils vendent pareil",
+  "less": "{a} vend moins",
+  "names": "Zip,Fizz,Pop,Sol,Luna,Astre,Kiwi,Lili",
+  "units": "boissons,cerfs-volants,gâteaux,jeux",
+  "why": "Compare la petite barre à la grande, à partir de zéro.",
+  "solution": "La vraie différence est {d}.",
+  "description": "L'axe d'une publicité commence haut. Barbu le tire jusqu'à zéro."
 }

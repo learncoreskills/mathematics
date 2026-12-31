@@ -1,3 +1,13 @@
 {
-  "label": "Pictogram Key"
+  "label": "Key Dial",
+  "intro": "Barbu's page ran off the edge. Choose what one star is worth.",
+  "goal": "Turn the key dial so every row fits with whole stars.",
+  "goalHalf": "Choose the smallest key that fits. Half stars are allowed.",
+  "dial": "One star =",
+  "cats": "Cats,Dogs,Fish,Frogs,Bees,Ants,Owls,Pigs",
+  "over": "{name} runs off the board: it needs more than 8 stars.",
+  "broken": "{name}: {n} cannot be made of stars worth {k}.",
+  "smaller": "A smaller key also fits. Try it.",
+  "solution": "Every row now fits on the board.",
+  "description": "Barbu's page ran off the edge. Choose what one star is worth."
 }

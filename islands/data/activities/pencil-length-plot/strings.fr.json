@@ -1,3 +1,11 @@
 {
-  "label": "Pencil length plot"
+  "label": "Les points des crayons",
+  "intro": "Mesure les crayons de Barbu et place un point pour chacun sur la droite.",
+  "goal": "Touche un crayon pour le mesurer, puis sa longueur sur la droite.",
+  "pencil": "crayon {p}",
+  "number": "{n} cm, {d} points",
+  "cm": "cm",
+  "why": "Le crayon {p} commence à {s} et sa pointe est à {e} : il mesure {n} cm.",
+  "solution": "Chaque crayon a son point.",
+  "description": "Mesure les crayons de Barbu et place un point pour chacun sur la droite."
 }

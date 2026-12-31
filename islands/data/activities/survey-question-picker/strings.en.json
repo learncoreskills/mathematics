@@ -1,3 +1,22 @@
 {
-  "label": "Survey Question Picker"
+  "label": "Ask the Right Question",
+  "intro": "Barbu tries questions on passers-by. Pick the one that answers our goal.",
+  "goal": "We want to know {g}. Tap the questions, keep the best one, then press Check.",
+  "hint": "Tap a question to hear the answers.",
+  "near": "Those answers sort well, but they tell us about something else.",
+  "wide": "Those answers scatter: every one is different, so they cannot be tallied.",
+  "solution": "The best question was: {q}",
+  "q0": "the class's favourite snack|What is your favourite snack?|apple,cheese,apple,crackers,apple,cheese|What did you eat for breakfast?|toast,cereal,toast,egg,cereal,toast|Tell me about food.|I like soup,Gran bakes,my dog begs,too hot,yum,I spilled it",
+  "q1": "which pet the class likes best|Which pet do you like best?|cat,dog,dog,fish,cat,dog|Do you have a pet at home?|yes,no,yes,yes,no,no|What do you think of animals?|whales are big,I saw a fox,fur tickles,bees buzz,no idea,my aunt has hens",
+  "q2": "what game to play at break|Which game do you want at break?|tag,skipping,tag,ball,tag,ball|Which game do you play at home?|cards,chess,cards,video game,chess,cards|How was your break?|fine,cold,I fell,too short,I found a leaf,loud",
+  "q3": "which fruit to buy for the class|Which fruit would you like?|pear,banana,banana,grapes,pear,banana|Which fruit do you dislike?|plum,kiwi,plum,lemon,plum,kiwi|What can you say about fruit?|it grows,juicy,my mum cuts it,round,sticky,I drew one",
+  "q4": "how children get to school|How do you come to school?|walk,bus,walk,bike,walk,bus|How do you go on holiday?|car,train,plane,car,car,plane|What is on your way to school?|a red door,a dog,puddles,a shop,pigeons,my friend",
+  "q5": "which book to read aloud|Which kind of story shall we read?|animal,space,animal,fairy,animal,space|Where do you like to read?|bed,sofa,bed,garden,sofa,bed|What do you think about books?|heavy,I lost one,nice smell,too long,pictures,Dad reads",
+  "q6": "which colour to paint the class banner|Which colour should the banner be?|blue,green,blue,red,blue,green|Which colour are your shoes?|black,white,black,brown,white,black|What do you like about colours?|rainbows,paint is messy,my cat is grey,sunsets,I mix them,shiny things",
+  "q7": "which sport to play on sports day|Which sport do you want on sports day?|relay,football,relay,jumping,relay,football|Which sport do you watch on TV?|tennis,football,tennis,skiing,tennis,football|What happens when you run?|I puff,my lace opens,wind,I laugh,sore legs,I win",
+  "q8": "which drink to serve at the party|Which drink would you like at the party?|water,juice,juice,milk,water,juice|What do you drink at night?|water,milk,milk,water,water,milk|Tell me about parties.|balloons,cake,loud music,my cousin cried,games,late bed",
+  "q9": "which instrument the class wants to try|Which instrument would you like to try?|drum,flute,drum,guitar,drum,flute|Which instrument is the loudest?|drum,trumpet,drum,drum,trumpet,drum|What do you think of music?|Mum sings,I dance,too loud,it is nice,radio,my brother hums",
+  "q10": "which season children like best|Which season do you like best?|summer,winter,summer,spring,summer,winter|In which season were you born?|spring,autumn,winter,spring,autumn,spring|What is the weather like?|grey,a bit wet,I forgot my hat,windy,warm later,who knows",
+  "q11": "what to plant in the class garden|What would you like us to plant?|carrot,sunflower,carrot,strawberry,carrot,sunflower|What do you have at home in pots?|cactus,herbs,cactus,nothing,herbs,cactus|What do you know about gardens?|worms,mud,Grandpa digs,snails,a gnome,it rains",
+  "description": "Barbu tries questions on passers-by. Pick the one that answers our goal."
 }

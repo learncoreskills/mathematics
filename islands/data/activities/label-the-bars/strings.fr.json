@@ -1,3 +1,19 @@
 {
-  "label": "Nommer les barres"
+  "label": "Nomme les barres",
+  "intro": "Barbu a soufflé les étiquettes. Remets-les avec les indices.",
+  "goal": "Lis les indices. Touche une étiquette, puis sa place vide.",
+  "pets": "🐱 Chats,🐶 Chiens,🐟 Poissons,🐰 Lapins",
+  "fruit": "🍎 Pommes,🍐 Poires,🥝 Kiwis,🍋 Citrons",
+  "titlePets": "Nos animaux",
+  "titleFruit": "Nos fruits",
+  "most": "Le plus : {name}.",
+  "fewest": "Le moins : {name}.",
+  "value": "{name} : {n}",
+  "titlePlace": "titre",
+  "scalePlace": "nombre de l'échelle",
+  "namePlace": "nom de barre",
+  "why": "Regarde l'indice taché. Quelque chose sur la page ne va pas avec.",
+  "whyMore": "Remplis toutes les places vides.",
+  "solution": "Chaque étiquette va maintenant avec les indices.",
+  "description": "Barbu a soufflé les étiquettes. Remets-les avec les indices."
 }

@@ -1,3 +1,22 @@
 {
-  "label": "Choisir la question du sondage"
+  "label": "La bonne question",
+  "intro": "Barbu essaie des questions sur les passants. Choisis celle qui répond à notre but.",
+  "goal": "Nous cherchons : {g}. Touche les questions, garde la meilleure, puis Vérifier.",
+  "hint": "Touche une question pour entendre les réponses.",
+  "near": "Ces réponses se rangent bien, mais elles parlent d'autre chose.",
+  "wide": "Ces réponses partent dans tous les sens : on ne peut pas les pointer.",
+  "solution": "La meilleure question : {q}",
+  "q0": "le goûter préféré de la classe|Quel est ton goûter préféré ?|pomme,fromage,pomme,biscuit,pomme,fromage|Qu'as-tu mangé ce matin ?|tartine,céréales,tartine,œuf,céréales,tartine|Parle-moi de la nourriture.|j'aime la soupe,mamie cuisine,mon chien mendie,trop chaud,miam,j'ai renversé",
+  "q1": "l'animal préféré de la classe|Quel animal préfères-tu ?|chat,chien,chien,poisson,chat,chien|As-tu un animal chez toi ?|oui,non,oui,oui,non,non|Que penses-tu des animaux ?|les baleines sont grosses,j'ai vu un renard,ça chatouille,les abeilles,aucune idée,tata a des poules",
+  "q2": "le jeu à faire à la récréation|Quel jeu veux-tu à la récréation ?|chat perché,corde,chat perché,ballon,chat perché,ballon|À quoi joues-tu à la maison ?|cartes,échecs,cartes,console,échecs,cartes|Comment était la récréation ?|bien,froide,je suis tombé,trop courte,une feuille,bruyante",
+  "q3": "le fruit à acheter pour la classe|Quel fruit voudrais-tu ?|poire,banane,banane,raisin,poire,banane|Quel fruit n'aimes-tu pas ?|prune,kiwi,prune,citron,prune,kiwi|Que peux-tu dire sur les fruits ?|ça pousse,juteux,maman les coupe,rond,collant,j'en ai dessiné",
+  "q4": "comment les enfants viennent à l'école|Comment viens-tu à l'école ?|à pied,bus,à pied,vélo,à pied,bus|Comment pars-tu en vacances ?|voiture,train,avion,voiture,voiture,avion|Que vois-tu sur le chemin ?|une porte rouge,un chien,des flaques,une boutique,des pigeons,mon ami",
+  "q5": "quel livre lire à voix haute|Quelle sorte d'histoire veux-tu ?|animaux,espace,animaux,fées,animaux,espace|Où aimes-tu lire ?|lit,canapé,lit,jardin,canapé,lit|Que penses-tu des livres ?|lourds,j'en ai perdu un,ça sent bon,trop long,les images,papa lit",
+  "q6": "la couleur de la banderole de la classe|De quelle couleur veux-tu la banderole ?|bleu,vert,bleu,rouge,bleu,vert|De quelle couleur sont tes chaussures ?|noir,blanc,noir,marron,blanc,noir|Qu'aimes-tu dans les couleurs ?|les arcs-en-ciel,ça tache,mon chat est gris,le soir,les mélanges,ce qui brille",
+  "q7": "le sport du jour de la fête sportive|Quel sport veux-tu pour la fête ?|relais,football,relais,saut,relais,football|Quel sport regardes-tu à la télé ?|tennis,football,tennis,ski,tennis,football|Que se passe-t-il quand tu cours ?|je souffle,mon lacet,le vent,je ris,mal aux jambes,je gagne",
+  "q8": "la boisson à servir à la fête|Quelle boisson veux-tu à la fête ?|eau,jus,jus,lait,eau,jus|Que bois-tu le soir ?|eau,lait,lait,eau,eau,lait|Parle-moi des fêtes.|des ballons,un gâteau,la musique,mon cousin pleurait,des jeux,se coucher tard",
+  "q9": "l'instrument que la classe veut essayer|Quel instrument veux-tu essayer ?|tambour,flûte,tambour,guitare,tambour,flûte|Quel instrument est le plus fort ?|tambour,trompette,tambour,tambour,trompette,tambour|Que penses-tu de la musique ?|maman chante,je danse,trop fort,c'est joli,la radio,mon frère fredonne",
+  "q10": "la saison préférée des enfants|Quelle saison préfères-tu ?|été,hiver,été,printemps,été,hiver|En quelle saison es-tu né ?|printemps,automne,hiver,printemps,automne,printemps|Quel temps fait-il ?|gris,un peu mouillé,j'ai oublié mon bonnet,du vent,chaud plus tard,qui sait",
+  "q11": "quoi planter dans le jardin de la classe|Que voudrais-tu qu'on plante ?|carotte,tournesol,carotte,fraise,carotte,tournesol|Qu'as-tu en pot chez toi ?|cactus,herbes,cactus,rien,herbes,cactus|Que sais-tu des jardins ?|les vers,la boue,papi bêche,les escargots,un nain,il pleut",
+  "description": "Barbu essaie des questions sur les passants. Choisis celle qui répond à notre but."
 }

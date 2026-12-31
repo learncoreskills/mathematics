@@ -1,3 +1,15 @@
 {
-  "label": "Ruler Line Plot"
+  "label": "Sharpen Every Pencil",
+  "intro": "Barbu turns the handle. Plot the pencils after sharpening!",
+  "goalall": "Sharpen EVERY pencil by {k} cm. Move the dots, then tap the longest minus shortest.",
+  "goallong": "Sharpen only the LONGEST pencil by {k} cm. Move its dot, then tap the longest minus shortest.",
+  "goalshort": "Sharpen only the SHORTEST pencil by {k} cm. Move its dot, then tap the longest minus shortest.",
+  "gap": "Longest − shortest (cm)",
+  "left": "shorter",
+  "right": "longer",
+  "pencil": "Pencil",
+  "why": "Compare the old pencil with the new one, quarter by quarter.",
+  "gapwhy": "The dots are right. Now measure from the shortest dot to the longest.",
+  "solution": "The new gap is {g} cm.",
+  "description": "Barbu turns the handle. Plot the pencils after sharpening!"
 }

@@ -1,4 +1,12 @@
 {
-  "label": "La file de la médiane",
-  "description": "Range des valeurs dans l'ordre et trouve celle du milieu."
+  "label": "Le milieu de la file",
+  "intro": "Des nombres font la queue à la fontaine. Barbu porte le drapeau du milieu.",
+  "goal": "Range-les du plus petit au plus grand. Puis touche celui du milieu.",
+  "goal2": "Range-les du plus petit au plus grand. Touche les deux du milieu, puis donne le nombre à mi-chemin.",
+  "again": "Refaire la file",
+  "half": "Mi-chemin",
+  "whyorder": "La file n'est pas encore rangée. Le plus petit passe en premier.",
+  "why": "Fais partir un de chaque bout, encore et encore, jusqu'à ce qu'il reste le milieu.",
+  "solution": "Dans l'ordre : {s}. La médiane est {m}.",
+  "description": "Des nombres font la queue à la fontaine. Barbu porte le drapeau du milieu."
 }

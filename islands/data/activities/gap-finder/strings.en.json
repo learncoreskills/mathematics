@@ -1,3 +1,14 @@
 {
-  "label": "Gap Finder"
+  "label": "Count-Up Hops",
+  "intro": "Help the frog hop from the small number to the big one. Barbu counts.",
+  "goalMore": "How many more {a} than {b}? Hop to find out, then type it.",
+  "goalFewer": "How many fewer {b} than {a}? Hop to find out, then type it.",
+  "things": "daisies,mushrooms,acorns,ladybirds,pebbles,berries",
+  "jump": "jump {n}",
+  "back": "start again",
+  "erase": "erase",
+  "splash": "Splash! That jump goes too far.",
+  "why": "Add the hops: {a} takes you from {small} to {now}. The goal is {big}.",
+  "solution": "The gap is {d}.",
+  "description": "Help the frog hop from the small number to the big one. Barbu counts."
 }

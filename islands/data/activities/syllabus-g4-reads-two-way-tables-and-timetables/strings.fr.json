@@ -1,3 +1,13 @@
 {
-  "label": "Tableaux à double entrée"
+  "label": "Le casse-tête des totaux",
+  "intro": "Barbu a taché des cases du tableau des graines. Trouve-les grâce aux totaux.",
+  "goal": "Remplis chaque tache d'encre. Touche une tache, puis tape le nombre.",
+  "rows": "Classe Rouge,Classe Bleue,Classe Hibou,Classe Renard",
+  "cols": "Pois,Fèves,Maïs,Chou,Poireau",
+  "total": "Total",
+  "blot": "tache {n}",
+  "erase": "effacer",
+  "why": "Additionne la ligne marquée : {sum} doit faire {t}.",
+  "solution": "Le tableau tombe juste.",
+  "description": "Barbu a taché des cases du tableau des graines. Trouve-les grâce aux totaux."
 }

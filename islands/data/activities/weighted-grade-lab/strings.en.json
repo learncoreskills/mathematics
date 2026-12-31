@@ -1,4 +1,16 @@
 {
-  "label": "Weighted Grade Lab",
-  "description": "Count each score as many times as its weight and see how the mean moves."
+  "label": "Weight Slider Lab",
+  "description": "Change how much each score counts to reach a target grade.",
+  "intro": "Barbu reads the grade meter. Move the weights: they always make 100%.",
+  "goal": "Set the weights so the grade is exactly {t}.",
+  "goalleast": "Set the weights so the grade is at least {t}.",
+  "quiz": "Quiz",
+  "test": "Test",
+  "project": "Project",
+  "score": "score {n}",
+  "more": "{what}: more weight",
+  "less": "{what}: less weight",
+  "target": "target {t}",
+  "pullup": "Your weights give {g}: too high. Give more weight to a lower score.",
+  "pulldown": "Your weights give {g}: too low. Give more weight to a higher score."
 }

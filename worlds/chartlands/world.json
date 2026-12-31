@@ -1,0 +1,60 @@
+{
+  "id": "chartlands",
+  "name": {
+    "en": "Chartlands",
+    "fr": "Chartlands"
+  },
+  "subjectArea": "data",
+  "mood": "Sunny survey towns where everything gets written in a big notebook, growing with the child.",
+  "mascot": "🐙",
+  "props": [
+    "📊",
+    "📓",
+    "🖋️",
+    "🗺️",
+    "🔵"
+  ],
+  "voice": "Barbu the ink octopus brings a messy page and puts it right with you. Curious and calm. Celebrate trying.",
+  "rules": [
+    "Use only the theme tokens (var(--...)) for colour; never write a colour literal.",
+    "Every colour also carries a shape, so colour alone never matters.",
+    "The action on the chart is the maths."
+  ],
+  "variants": {
+    "k": {
+      "--bg-top": "#9fd0ff",
+      "--bg-mid": "#e4f3ff",
+      "--ground": "#9ed67f"
+    },
+    "g1": {
+      "--bg-top": "#a8c8ff",
+      "--bg-mid": "#e8efff",
+      "--ground": "#e3c27f"
+    },
+    "g2": {
+      "--bg-top": "#8fc4ff",
+      "--bg-mid": "#d8ecff",
+      "--ground": "#8fcb78"
+    },
+    "g3": {
+      "--bg-top": "#ffc48a",
+      "--bg-mid": "#ffe8cf",
+      "--ground": "#c9a46a"
+    },
+    "g4": {
+      "--bg-top": "#9ad8d0",
+      "--bg-mid": "#e0f6f2",
+      "--ground": "#7fb890"
+    },
+    "g5": {
+      "--bg-top": "#c0b0f0",
+      "--bg-mid": "#ece6ff",
+      "--ground": "#8aa87a"
+    },
+    "g6": {
+      "--bg-top": "#8aa8e8",
+      "--bg-mid": "#d4defa",
+      "--ground": "#8a93a8"
+    }
+  }
+}

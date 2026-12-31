@@ -1,3 +1,11 @@
 {
-  "label": "Line Plots"
+  "label": "Dot Detective Fix",
+  "intro": "Barbu sneezed while plotting. One dot is in the wrong place.",
+  "goal": "Tap the wrong dot, then tap the number where it belongs.",
+  "pencils": "Pencil {p}: {n} cm",
+  "column": "{n} cm, {d} dots",
+  "move": "Move it to",
+  "why": "Each dot now shows its pencil's letter. Read each pencil on its ruler and find the letter that is out of place.",
+  "solution": "Pencil {p} is {n} cm long.",
+  "description": "Barbu sneezed while plotting. One dot is in the wrong place."
 }

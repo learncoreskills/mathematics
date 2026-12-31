@@ -1,3 +1,15 @@
 {
-  "label": "Reading Bar Charts"
+  "label": "Boys or Girls Pens",
+  "intro": "Barbu herds the activity cards. Read the double bars.",
+  "goal": "{act}: did more boys or more girls choose it, and how many more? Tap the activity, the pen, then set the number.",
+  "acts": "Chess,Drums,Kites,Swimming,Painting,Football,Dancing,Baking",
+  "boys": "Boys",
+  "girls": "Girls",
+  "same": "Same",
+  "more": "How many more",
+  "up": "more",
+  "down": "fewer",
+  "why": "Look at {act}: the dashed line carries the shorter top across. Count the gap.",
+  "solution": "Gap: {d}.",
+  "description": "Barbu herds the activity cards. Read the double bars."
 }

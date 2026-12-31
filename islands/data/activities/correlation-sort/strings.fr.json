@@ -1,4 +1,15 @@
 {
-  "label": "Trier les corrélations",
-  "description": "Trie des nuages de points en corrélation positive, négative, nulle, ou avec une valeur aberrante."
+  "label": "La cabane à trier les nuages",
+  "description": "Trie chaque nuage de points : il monte, il descend ou pas de tendance.",
+  "intro": "Attrape chaque nuage d’étoiles et mets-le dans le bon bac.",
+  "goal": "Dans quel sens va le nuage ? Touche un bac.",
+  "goalodd": "Touche l’étoile à part, puis le bac des autres.",
+  "rise": "Il monte",
+  "fall": "Il descend",
+  "none": "Pas de tendance",
+  "dot": "Étoile {n}",
+  "why_rise": "De gauche à droite, la bande de points monte.",
+  "why_fall": "De gauche à droite, la bande de points descend.",
+  "why_none": "Les points remplissent le ciel : ils ne montent ni ne descendent.",
+  "why_odd": "Une étoile est loin de toutes les autres. Touche-la."
 }

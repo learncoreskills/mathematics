@@ -1,4 +1,13 @@
 {
-  "label": "Droite d'ajustement",
-  "description": "Colorie une droite d'ajustement à travers des points dispersés, avec des points de chaque côté."
+  "label": "Aligne le nuage",
+  "description": "Déplace les deux bouts de la règle pour que la ligne suive les points.",
+  "intro": "Barbu tient un bout de la règle lumineuse. Pose-la à travers le nuage d’étoiles.",
+  "goal": "Monte ou baisse chaque bout pour que la ligne suive les étoiles.",
+  "goalodd": "Une étoile est perdue : ignore-la. Aligne les autres.",
+  "up": "Monter le bout {side}",
+  "down": "Baisser le bout {side}",
+  "leftside": "gauche",
+  "rightside": "droit",
+  "why": "{above} étoiles au-dessus de ta ligne, {below} au-dessous. Équilibre-les et suis la pente.",
+  "solution": "La ligne en pointillés suit le nuage."
 }

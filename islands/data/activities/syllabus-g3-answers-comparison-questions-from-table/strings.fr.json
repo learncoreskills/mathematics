@@ -1,3 +1,13 @@
 {
-  "label": "Comparer des données dans un tableau"
+  "label": "Le classement du tableau",
+  "intro": "Barbu a des rosettes pour les clubs de graines. Classe-les sur le podium.",
+  "goalMost": "Place les clubs sur le podium, le plus de graines en premier. Touche un club, puis une marche.",
+  "goalFewest": "Place les clubs sur le podium, le moins de graines en premier. Touche un club, puis une marche.",
+  "clubs": "Marguerite,Trèfle,Coquelicot,Tulipe,Fougère,Iris,Lys,Mousse",
+  "club": "Club",
+  "seeds": "Graines",
+  "step": "marche {n}",
+  "why": "Compare {a} et {b} : les centaines, puis les dizaines, puis les unités.",
+  "solution": "Ordre : {list}.",
+  "description": "Barbu a des rosettes pour les clubs de graines. Classe-les sur le podium."
 }

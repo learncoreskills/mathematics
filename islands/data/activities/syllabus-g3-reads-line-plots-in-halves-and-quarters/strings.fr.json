@@ -1,3 +1,15 @@
 {
-  "label": "Diagrammes en points"
+  "label": "Le drapeau limite",
+  "intro": "Déplace le drapeau de Barbu sur le graphique, puis compte les haricots après.",
+  "gMore": "Combien de haricots mesurent plus de {a} cm ? Mets le drapeau sur {a}, puis compte.",
+  "gLeast": "Combien de haricots mesurent au moins {a} cm ? Mets le drapeau sur {a}, puis compte.",
+  "gBetween": "Combien de haricots mesurent plus de {a} cm mais moins de {b} cm ? Mets un drapeau sur chaque, puis compte.",
+  "flag": "Drapeau {n}",
+  "left": "à gauche",
+  "right": "à droite",
+  "beans": "haricots",
+  "more": "Compte les croix allumées. Une croix sur le drapeau ne compte pas.",
+  "least": "Compte les croix allumées. Une croix sur le drapeau compte aussi.",
+  "solution": "{n} haricots.",
+  "description": "Déplace le drapeau de Barbu sur le graphique, puis compte les haricots après."
 }

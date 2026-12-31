@@ -1,4 +1,24 @@
 {
-  "label": "Best Graph",
-  "description": "Sort questions under the graph that answers them best: bar, line or pie."
+  "label": "Graph for Every Reader",
+  "intro": "Barbu builds a robot that reads your chart. Give each reader the right graph.",
+  "goal": "Tap a reader, then stamp the graph that answers their question best.",
+  "bar": "Bars",
+  "line": "Line",
+  "pie": "Pie",
+  "days": "Mon,Tue,Wed,Thu",
+  "times": "Plant height (cm),Visitors,Water used (litres),Shells found",
+  "cats": "Favourite fruit,Pets owned,Way to school,Favourite sport",
+  "items": "apple,pear,fig,kiwi;cat,dog,fish,bird;walk,bus,bike,car;judo,golf,swim,run",
+  "qline0": "How does it go up and down from day to day?",
+  "qline1": "I want to follow the change over the days.",
+  "qbar0": "I want to compare the amounts side by side, one tower each.",
+  "qbar1": "How many more in the biggest than in the smallest? Show towers to measure.",
+  "qpie0": "What fraction of the whole total is each one?",
+  "qpie1": "I want to see each part of the whole, like slices.",
+  "botbar": "The robot sees towers, but that does not answer this question.",
+  "botline": "The robot sees a line joining things, but that does not answer this question.",
+  "botpie": "The robot sees slices, but that does not answer this question.",
+  "botok": "The robot reads it!",
+  "solution": "{s}.",
+  "description": "Barbu builds a robot that reads your chart. Give each reader the right graph."
 }

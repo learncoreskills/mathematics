@@ -1,3 +1,11 @@
 {
-  "label": "La quête des questions de graphiques"
+  "label": "La chasse à l'écart",
+  "intro": "Barbu montre le panneau. Trouve deux étals qui ont cet écart.",
+  "goal": "Touche les deux barres dont la différence est {n}.",
+  "cats": "Figues,Prunes,Poires,Kiwis,Dattes,Limes,Noix,Melons",
+  "why": "L'écart entre tes barres est {got}, pas {n}. Compte les carrés.",
+  "solution": "{a} et {b} ont un écart de {n}.",
+  "gapYours": "Ton écart : {n}",
+  "gapSign": "Panneau : {n}",
+  "description": "Barbu montre le panneau. Trouve deux étals qui ont cet écart."
 }

@@ -1,4 +1,9 @@
 {
-  "label": "Parts de tarte",
-  "description": "Associe des parts de tarte données en fractions à leurs pourcentages."
+  "label": "Les parts et leurs étiquettes",
+  "intro": "Barbu a découpé les tartes. Donne à chaque part sa fraction et son pourcentage.",
+  "goal": "Touche une étiquette, puis une part. Chaque part veut une fraction et un pourcentage.",
+  "slice": "Part {l}",
+  "why": "L'assiette a 100 petits traits. Compte les traits de chaque part.",
+  "solution": "{s}.",
+  "description": "Barbu a découpé les tartes. Donne à chaque part sa fraction et son pourcentage."
 }

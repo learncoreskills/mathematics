@@ -1,3 +1,12 @@
 {
-  "label": "Symbol Worth Reader"
+  "label": "What's One Worth",
+  "intro": "Barbu spilled ink on the key. Find what one tulip is worth.",
+  "goal": "The row adds up to the total. Turn the dial until one flower has the right value.",
+  "key": "1 flower = {v}",
+  "total": "Total: {n}",
+  "less": "lower value",
+  "more": "higher value",
+  "why": "With {v} for each flower the row counts to {n}, not to the total.",
+  "solution": "One flower is worth {v}.",
+  "description": "Barbu spilled ink on the key. Find what one tulip is worth."
 }

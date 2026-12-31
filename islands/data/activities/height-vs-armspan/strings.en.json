@@ -1,4 +1,13 @@
 {
-  "label": "Height vs Armspan",
-  "description": "Plot each child's height and armspan as a dot on a grid with a sensible scale."
+  "label": "Tape Pair Plotter",
+  "description": "Plot a child's height and arm span as one dot.",
+  "intro": "Barbu holds two tapes. Turn them into one dot on the dome floor.",
+  "goal": "One dot: height across →, arm span up ↑.",
+  "height": "Height",
+  "span": "Arm span",
+  "across": "across",
+  "up": "up",
+  "zoom": "Zoom",
+  "tap": "Tap the grid.",
+  "why": "Your dot reads {x} across and {y} up. The tapes say {h} and {a}."
 }

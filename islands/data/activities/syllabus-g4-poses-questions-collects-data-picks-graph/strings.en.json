@@ -1,3 +1,15 @@
 {
-  "label": "Choosing a Graph"
+  "label": "Ask, Tally, Show",
+  "intro": "Barbu stops each villager. Tally their answers, then show them!",
+  "goal": "Tally each answer: tap its column. Then tap the graph that tells the truth.",
+  "topics": "Which fruit do you like?~apples,pears,plums,figs|Which pet do you have?~cats,dogs,fish,hens|How do you come to the harbour?~boat,bike,bus,feet|Which game do you play?~tag,chess,ball,rope|Which ice cream do you pick?~mint,lemon,berry,cocoa",
+  "bubbles": "I say @!|@, please.|For me it is @.|I love @!|Put me down for @.",
+  "left": "{n} to go",
+  "redo": "Tally again",
+  "graph": "Graph {n}",
+  "tallywrong": "A tally column does not match what the villagers said. Tally again.",
+  "graphwrong": "Set the graph against your tally. Count each column.",
+  "linewrong": "A line across separate groups shows nothing: there is nothing in between.",
+  "solution": "The true graph has the same counts as the tally.",
+  "description": "Barbu stops each villager. Tally their answers, then show them!"
 }

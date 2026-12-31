@@ -1,3 +1,22 @@
 {
-  "label": "Graph Studio"
+  "label": "Fix the Graph Studio",
+  "intro": "Barbu painted a graph all wrong. Fix it in the studio!",
+  "goal": "Tap what is wrong with the graph. Then switch it to a better type.",
+  "time": "{what} through the week",
+  "votes": "Votes for a favourite {what}",
+  "times": "temperature,tide,rain,wind,bean height",
+  "days": "Mon,Tue,Wed,Thu,Fri",
+  "things": "fruit~Apple,Pear,Plum,Fig|pet~Cat,Dog,Fish,Hen|game~Tag,Chess,Ball,Rope|boat~Gull,Seal,Crab,Orca",
+  "joined": "Separate groups are joined by a line",
+  "order": "The days are out of order",
+  "pie": "A pie cannot show change over time",
+  "bar": "▮ Bars",
+  "line": "〜 Line",
+  "piet": "◔ Pie",
+  "whybar": "Bars mix up the story: the line should go day by day.",
+  "whyline": "A line says there is something between two groups. There is not.",
+  "whypie": "A pie shows shares of one whole. The days and their order are lost.",
+  "whywrong": "Look again: what exactly makes this graph hard to read?",
+  "solution": "The graph now tells the truth.",
+  "description": "Barbu painted a graph all wrong. Fix it in the studio!"
 }

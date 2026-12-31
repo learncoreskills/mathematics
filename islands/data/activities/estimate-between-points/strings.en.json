@@ -1,4 +1,11 @@
 {
-  "label": "Between the Points",
-  "description": "Estimate the value of a line graph between two marked readings."
+  "label": "Guess the Hidden Day",
+  "intro": "Barbu spilled ink on a day. Both lines changed steadily there.",
+  "goal": "Both changed steadily. What were the two values on {d}?",
+  "a": "solid ●",
+  "b": "dashed ■",
+  "days": "Mon,Tue,Wed,Thu,Fri",
+  "why": "Join the days on each side with a straight line: the hidden value sits on it.",
+  "solution": "On {d}: {a} and {b}.",
+  "description": "Barbu spilled ink on a day. Both lines changed steadily there."
 }

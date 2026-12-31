@@ -1,3 +1,19 @@
 {
-  "label": "Investigation Report"
+  "label": "Prove It with Bars",
+  "intro": "Barbu doubts politely. Show the bars that prove it.",
+  "goal": "Tap every bar needed to check the sentence, then press Check.",
+  "goalTruth": "Say if the sentence is true, and tap every bar needed to check it.",
+  "names": "Drawing,Football,Reading,Dancing,Music,Cooking,Science,Chess",
+  "more": "More children chose {a} than {b}.",
+  "fewer": "Fewer children chose {a} than {b}.",
+  "both": "{a} and {b} together got more than {c}.",
+  "double": "{a} got twice as many as {b}.",
+  "most": "{a} got the most votes.",
+  "yes": "True",
+  "no": "Not true",
+  "missing": "A bar is missing: {x}.",
+  "extra": "You do not need the {x} bar.",
+  "truth": "Your bars are right. Now compare their numbers again.",
+  "solution": "Bars needed: {list}.",
+  "description": "Barbu doubts politely. Show the bars that prove it."
 }

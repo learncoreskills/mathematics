@@ -1,3 +1,14 @@
 {
-  "label": "Compter la cour de récréation"
+  "label": "Les tableaux de la cour",
+  "intro": "Compte les enfants à chaque jeu. Barbu garde les tableaux.",
+  "goal": "Touche chaque enfant, puis fais un trait sur son tableau pour chacun.",
+  "swing": "Balançoires",
+  "slide": "Toboggan",
+  "spin": "Tourniquet",
+  "child": "Enfant",
+  "add": "ajouter un trait",
+  "take": "enlever un trait",
+  "why": "Barbu numérote les enfants. Le dernier numéro doit égaler le nombre de traits.",
+  "solution": "Chaque tableau a un trait par enfant.",
+  "description": "Compte les enfants à chaque jeu. Barbu garde les tableaux."
 }

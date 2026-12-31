@@ -1,3 +1,14 @@
 {
-  "label": "Temperature line drawer"
+  "label": "La météo en points",
+  "intro": "Barbu lit le thermomètre. À toi de tracer la courbe !",
+  "goal": "Place un point par heure. Puis mets le drapeau à mi-chemin entre {a} h et {b} h : il fait environ combien ?",
+  "hour": "Heure",
+  "temp": "°C",
+  "left": "drapeau plus tôt",
+  "right": "drapeau plus tard",
+  "dots": "Suis la ligne pointillée du tableau jusqu'à ton point.",
+  "flag": "Mets le drapeau à mi-chemin entre {a} h et {b} h.",
+  "warm": "Regarde où la courbe passe sous le drapeau.",
+  "solution": "Au drapeau, il faisait environ {w} degrés.",
+  "description": "Barbu lit le thermomètre. À toi de tracer la courbe !"
 }

@@ -1,3 +1,14 @@
 {
-  "label": "Bar Chart Builder"
+  "label": "Between the Lines",
+  "intro": "Read the tide chart. The bars stop between the numbers!",
+  "goal": "Run the flag to the top of bar {bar}. Then pick its value.",
+  "up": "flag up",
+  "down": "flag down",
+  "up5": "flag up five",
+  "value": "Its value",
+  "why": "Count the small squares from the number below. Each one is worth {s}.",
+  "flag": "Put the flag right on top of bar {bar} first.",
+  "solution": "Bar {bar} shows {v}.",
+  "names": "A,B,C,D",
+  "description": "Read the tide chart. The bars stop between the numbers!"
 }

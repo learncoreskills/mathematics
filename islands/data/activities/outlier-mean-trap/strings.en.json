@@ -1,4 +1,10 @@
 {
-  "label": "Outlier Trap",
-  "description": "Add one extreme value to a data set and see how far the mean moves."
+  "label": "Who Dragged the Average?",
+  "intro": "Weights sit on a seesaw. The pivot is the mean. Barbu rides one end.",
+  "goal": "Tap the value whose removal moves the mean the most.",
+  "goal3": "Tap the value that drags the mean most, then give the new mean without it.",
+  "newmean": "New mean",
+  "why": "The mean is {m}. {v} is {d} away from it. The value furthest away pulls hardest.",
+  "solution": "Take away {v}: the mean moves to {m}.",
+  "description": "Weights sit on a seesaw. The pivot is the mean. Barbu rides one end."
 }

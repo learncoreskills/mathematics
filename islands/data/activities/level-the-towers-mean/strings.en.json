@@ -1,4 +1,10 @@
 {
   "label": "Level the Towers",
-  "description": "Share towers of blocks out equally to find the mean."
+  "intro": "Barbu moves coins until every tower is as tall as the others.",
+  "goal": "Level the coin towers: tap one tower, then another. Then give the level height.",
+  "level": "Level height",
+  "tower": "tower",
+  "why": "Share every coin so the tops match. The marked coins stick out.",
+  "solution": "Level, each tower has {m} coins.",
+  "description": "Barbu moves coins until every tower is as tall as the others."
 }

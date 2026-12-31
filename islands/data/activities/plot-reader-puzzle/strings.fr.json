@@ -1,3 +1,11 @@
 {
-  "label": "Puzzle de lecture de diagramme"
+  "label": "Les drapeaux à fractions",
+  "intro": "Les vers de Barbu sont sur le graphique. Plante le bon drapeau sur chaque croix.",
+  "goal": "Chaque croix est un ver. Touche un drapeau, puis sa croix. Un drapeau est en trop.",
+  "flag": "drapeau {v}",
+  "cross": "croix {n}",
+  "why": "Chaque pas entre deux entiers vaut un quart. Compte-les.",
+  "quarters": "À partir de {w} : {list}",
+  "solution": "Chaque drapeau est à sa place.",
+  "description": "Les vers de Barbu sont sur le graphique. Plante le bon drapeau sur chaque croix."
 }

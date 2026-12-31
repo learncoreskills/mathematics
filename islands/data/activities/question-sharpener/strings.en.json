@@ -1,3 +1,16 @@
 {
-  "label": "Question Sharpener"
+  "label": "Sharpen the Question",
+  "intro": "Barbu carries the megaphone. Fix the question on the sail!",
+  "goal": "We want to know {aim}. Aim for 3 to 6 answer groups.",
+  "like": "Do you like",
+  "which": "Which do you like best:",
+  "tell": "Tell us about",
+  "people": "{n} people answered",
+  "few": "Only {n} groups: this question does not tell enough.",
+  "many": "{n} different answers: far too open to chart.",
+  "off": "Neat groups, but not about {aim}.",
+  "solution": "Ask: {q}",
+  "yesno": "Yes,No",
+  "topics": "which fruit to sell~the fruits on the stall~apples~any food at all~the colours~Apple,Pear,Plum,Fig|which pet to feed at the club~the club's four pets~cats~any animal at all~the days of the week~Cat,Dog,Fish,Hen|which game to play at break~these four games~chess~anything you do~the seasons~Tag,Chess,Ball,Rope|which boat to paint~the four harbour boats~the red boat~anything on the sea~the fruits~Gull,Seal,Crab,Orca|which ice cream to stock~the ice cream flavours~mint ice cream~any sweet thing~the school days~Mint,Lemon,Berry,Cocoa|which day to hold the fair~the weekend and Friday~Sunday~any day ever~the colours~Friday,Saturday,Sunday|which song to sing~our four songs~the boat song~any sound at all~the sports~Boat,Rain,Gull,Star|which sport to add~these four sports~football~anything with moving~the ice cream flavours~Swim,Run,Sail,Surf|which tree to plant~the four young trees~the oak~any plant at all~the games~Oak,Pine,Palm,Lime|which soup to cook~the three soups~fish soup~any meal at all~the boats~Fish,Leek,Bean|which colour for the flag~the flag colours~red~anything you see~the pets~Red,Blue,Green,Gold|which trip to take~these four trips~the zoo~any place in the world~the soups~Zoo,Beach,Fort,Cave",
+  "description": "Barbu carries the megaphone. Fix the question on the sail!"
 }

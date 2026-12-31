@@ -1,4 +1,16 @@
 {
-  "label": "Labo des notes pondérées",
-  "description": "Compte chaque note autant de fois que son coefficient et vois comment la moyenne bouge."
+  "label": "Le labo des poids",
+  "description": "Change le poids de chaque note pour atteindre la note visée.",
+  "intro": "Barbu lit le compteur. Déplace les poids : ils font toujours 100 %.",
+  "goal": "Règle les poids pour une note de {t} exactement.",
+  "goalleast": "Règle les poids pour une note d’au moins {t}.",
+  "quiz": "Quiz",
+  "test": "Contrôle",
+  "project": "Projet",
+  "score": "note {n}",
+  "more": "{what} : plus de poids",
+  "less": "{what} : moins de poids",
+  "target": "but {t}",
+  "pullup": "Tes poids donnent {g} : trop haut. Donne plus de poids à une note plus basse.",
+  "pulldown": "Tes poids donnent {g} : trop bas. Donne plus de poids à une note plus haute."
 }

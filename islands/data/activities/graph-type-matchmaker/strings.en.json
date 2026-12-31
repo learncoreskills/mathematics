@@ -1,3 +1,13 @@
 {
-  "label": "Graph Type Matchmaker"
+  "label": "Graph Matchmaker",
+  "intro": "Barbu rows the story cards out. Send each one to the right boat!",
+  "goal": "Bar boat or line boat? Put every story card in a boat.",
+  "barboat": "▮ Bar boat",
+  "lineboat": "〜 Line boat",
+  "bar": "Pets: cats, dogs, fish|Favourite sports of 30 pupils|Shells found by Ann, Bo and Cy|Books read by class 4, 5 and 6|Goals scored by team 1, 2 and 3|Boats in 3 harbours today|Heights of 4 different children|Votes for 3 ice creams|Fish caught by 4 boats",
+  "line": "A bean plant's height each week|Temperature every hour|The tide level every hour|A puppy's weight each month|Water in a filling tank each minute|Your height on each birthday|A shadow's length through the day|A candle's height every 10 minutes",
+  "barwhy": "Those are separate groups: there is nothing in between them.",
+  "linewhy": "That changes over time: a line shows it going up and down.",
+  "solution": "Groups go in the bar boat. Changes over time go in the line boat.",
+  "description": "Barbu rows the story cards out. Send each one to the right boat!"
 }

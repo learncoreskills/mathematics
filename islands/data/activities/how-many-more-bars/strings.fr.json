@@ -1,3 +1,14 @@
 {
-  "label": "Questions sur les graphiques"
+  "label": "Devine l'écart",
+  "intro": "Barbu a une règle pliée. Devine l'écart entre deux barres, puis regarde.",
+  "goalMore": "Combien de plus pour {a} que pour {b} ?",
+  "goalFewer": "Combien de moins pour {b} que pour {a} ?",
+  "cats": "Chats,Chiens,Rats,Paons,Ours,Loups,Lions,Cerfs",
+  "ruler": "Écart",
+  "down": "raccourcir",
+  "up": "allonger",
+  "why": "La règle part du haut de la petite barre. Compte chaque carré jusqu'à la grande : un carré vaut {s}.",
+  "praise": "Oui ! La règle et ton repère se rejoignent.",
+  "solution": "L'écart est {n}.",
+  "description": "Barbu a une règle pliée. Devine l'écart entre deux barres, puis regarde."
 }

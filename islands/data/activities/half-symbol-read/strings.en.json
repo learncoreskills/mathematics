@@ -1,3 +1,15 @@
 {
-  "label": "Half Symbol Read"
+  "label": "Half Symbol Stamp",
+  "intro": "Stamp Barbu's picture page. A half star is worth half as much.",
+  "goal": "Stamp whole and half stars to show each number.",
+  "goalRead": "Stamp the rows, then read the last row.",
+  "key": "1 ★ = {k}",
+  "whole": "whole star",
+  "half": "half star",
+  "remove": "remove the last star",
+  "readAsk": "How many?",
+  "cats": "Apples,Pears,Plums,Kiwis,Lemons,Figs,Limes,Dates",
+  "why": "Each star shows the items it counts. Use whole stars first, then at most one half.",
+  "solution": "Every row now shows its number.",
+  "description": "Stamp Barbu's picture page. A half star is worth half as much."
 }

@@ -1,8 +1,8 @@
 {
   "id": "syllabus-g1-reads-simple-pictogram",
-  "version": "3.0.0",
+  "version": "4.0.0",
   "interfaceVersion": 1,
-  "format": "choice",
+  "format": "game",
   "grade": "G1",
   "competencyIds": [
     "math.data-graphs.reads-simple-pictogram"
@@ -12,5 +12,18 @@
     2,
     3
   ],
-  "icon": "📊"
+  "icon": "📊",
+  "defaults": {
+    "questionCount": 10
+  },
+  "estimatedMinutes": 7,
+  "game": {
+    "protocol": 1,
+    "world": "chartlands",
+    "variant": "g1",
+    "languages": [
+      "en",
+      "fr"
+    ]
+  }
 }

@@ -1,3 +1,14 @@
 {
-  "label": "More, Fewer & Total"
+  "label": "Pick the Sentence",
+  "intro": "Write the number sentence. Barbu runs it on the chart.",
+  "goal": "Build a number sentence that answers the question, run it, then tap the answer.",
+  "names": "Ana,Ben,Cy,Dee,Eli,Fay,Gus,Hana",
+  "qMore": "How many more flowers did {a} pick than {b}?",
+  "qBoth": "How many flowers did {a} and {b} pick together?",
+  "qThree": "How many flowers did {a}, {b} and {c} pick in all?",
+  "run": "Run",
+  "wipe": "Wipe",
+  "why": "Your sentence makes {v}. Check which bars the question asks about.",
+  "solution": "{s}",
+  "description": "Write the number sentence. Barbu runs it on the chart."
 }

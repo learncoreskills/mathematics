@@ -1,3 +1,19 @@
 {
-  "label": "Rapport d'enquête"
+  "label": "Prouve-le avec les barres",
+  "intro": "Barbu doute poliment. Montre les barres qui le prouvent.",
+  "goal": "Touche toutes les barres nécessaires pour vérifier la phrase, puis appuie sur Vérifier.",
+  "goalTruth": "Dis si la phrase est vraie et touche les barres nécessaires pour la vérifier.",
+  "names": "Dessin,Football,Lecture,Danse,Musique,Cuisine,Sciences,Échecs",
+  "more": "Plus d'enfants ont choisi {a} que {b}.",
+  "fewer": "Moins d'enfants ont choisi {a} que {b}.",
+  "both": "{a} et {b} réunis ont eu plus de voix que {c}.",
+  "double": "{a} a eu deux fois plus de voix que {b}.",
+  "most": "{a} a eu le plus de voix.",
+  "yes": "Vrai",
+  "no": "Faux",
+  "missing": "Il manque une barre : {x}.",
+  "extra": "Tu n'as pas besoin de la barre {x}.",
+  "truth": "Tes barres sont bonnes. Compare encore leurs nombres.",
+  "solution": "Barres nécessaires : {list}.",
+  "description": "Barbu doute poliment. Montre les barres qui le prouvent."
 }

@@ -1,3 +1,12 @@
 {
-  "label": "Block to Bar Switch"
+  "label": "Squash to Bars",
+  "intro": "Turn Barbu's block towers into smooth bars.",
+  "goal": "Pull each bar up to the height of its block tower.",
+  "bar": "Bar",
+  "lower": "lower",
+  "raise": "higher",
+  "cats": "Frogs,Snails,Birds,Fish,Cats,Dogs,Bees,Ants",
+  "why": "The inked bar does not match. Count the blocks in that tower.",
+  "solution": "The bars are now as tall as the towers.",
+  "description": "Turn block towers into bars of the same height."
 }

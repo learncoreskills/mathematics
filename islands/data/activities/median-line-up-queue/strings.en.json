@@ -1,4 +1,12 @@
 {
-  "label": "Median Queue",
-  "description": "Line values up in order and find the one in the middle."
+  "label": "Middle of the Queue",
+  "intro": "Numbers queue at the fountain. Barbu carries the middle flag.",
+  "goal": "Line them up, smallest first. Then tap the middle one.",
+  "goal2": "Line them up, smallest first. Tap the two middle ones, then give the number halfway.",
+  "again": "Start the line again",
+  "half": "Halfway",
+  "whyorder": "The queue is not in order yet. Smallest goes first.",
+  "why": "Send one from each end away, again and again, until the middle is left.",
+  "solution": "In order: {s}. The median is {m}.",
+  "description": "Numbers queue at the fountain. Barbu carries the middle flag."
 }

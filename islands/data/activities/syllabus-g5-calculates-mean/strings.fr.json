@@ -1,3 +1,11 @@
 {
-  "label": "Calculer la moyenne"
+  "label": "La tour mystère",
+  "intro": "Une tour se cache sous un drap. Le drapeau montre la moyenne de toutes.",
+  "goal": "Quelle est la hauteur de la tour cachée ? Règle-la, puis vérifie.",
+  "hidden": "Tour cachée",
+  "flag": "moyenne {m}",
+  "short": "Avec ta tour, il manque {d} pour faire {t}.",
+  "spare": "Avec ta tour, il y a {d} en trop : le total doit être {t}.",
+  "solution": "La tour cachée mesure {h}.",
+  "description": "Une tour se cache sous un drap. Le drapeau montre la moyenne de toutes."
 }

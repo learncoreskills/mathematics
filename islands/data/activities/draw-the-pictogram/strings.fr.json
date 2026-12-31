@@ -1,3 +1,15 @@
 {
-  "label": "Dessiner le pictogramme"
+  "label": "Emballer et dessiner",
+  "intro": "Emballe les fruits de Barbu, puis dessine le graphique en images.",
+  "goal": "Une image vaut {k}. Chaque ligne doit montrer ses fruits. Touche une image pour l'enlever.",
+  "apples": "pommes",
+  "pears": "poires",
+  "count": "{n} {thing}",
+  "fill": "Remplir une caisse de {thing}",
+  "whole": "Tamponner {thing}",
+  "half": "Demi {thing}",
+  "remove": "enlever l'image",
+  "why": "Chaque image s'ouvre en {k}, une moitié en {h}. Ta ligne montre {got} {thing}, pas {n}.",
+  "solution": "Les images correspondent aux fruits.",
+  "description": "Emballe les fruits de Barbu, puis dessine le graphique en images."
 }

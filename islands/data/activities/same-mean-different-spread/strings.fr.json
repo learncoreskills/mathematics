@@ -1,4 +1,13 @@
 {
-  "label": "Même moyenne, étendue différente",
-  "description": "Construis une série qui a la même moyenne qu'une autre mais une étendue différente."
+  "label": "Moyennes jumelles",
+  "description": "Donne à l’équipe B la même moyenne que la A, mais une plus grande étendue.",
+  "intro": "Barbu entraîne l’équipe B. Change ses flèches : même moyenne, autre étendue.",
+  "goalleast": "Équipe B : même moyenne que A, étendue d’au moins {t}.",
+  "goalexact": "Bouge 2 flèches. Même moyenne que A, étendue de {t} exactement.",
+  "teama": "Équipe A : moyenne {m}, étendue {r}",
+  "teamb": "Équipe B",
+  "up": "Flèche {n} plus haut",
+  "down": "Flèche {n} plus bas",
+  "why_mean": "B fait {sum} en tout. Pour une moyenne de {m}, il faut {want}.",
+  "why_range": "Plus grand moins plus petit dans B : {r}. Il faut {t}."
 }

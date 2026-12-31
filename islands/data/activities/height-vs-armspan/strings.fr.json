@@ -1,4 +1,13 @@
 {
-  "label": "Taille et envergure",
-  "description": "Place la taille et l'envergure de chaque enfant comme un point sur une grille avec une échelle adaptée."
+  "label": "Le traceur des deux mètres",
+  "description": "Place la taille et l’envergure d’un enfant avec un seul point.",
+  "intro": "Barbu tient deux mètres. Transforme-les en un point sur le sol du dôme.",
+  "goal": "Un point : taille →, envergure ↑.",
+  "height": "Taille",
+  "span": "Envergure",
+  "across": "vers la droite",
+  "up": "vers le haut",
+  "zoom": "Loupe",
+  "tap": "Touche la grille.",
+  "why": "Ton point indique {x} vers la droite et {y} vers le haut. Les mètres disent {h} et {a}."
 }

@@ -1,3 +1,19 @@
 {
-  "label": "Repérer un graphique trompeur"
+  "label": "Le docteur des graphiques",
+  "intro": "Barbu porte un stéthoscope. Trouve ce qui rend chaque graphique malade.",
+  "goal": "Touche chaque partie qui trompe, puis vérifie. Si tout va bien, dis-le.",
+  "axis": "Le début de l'axe",
+  "steps": "Les graduations de l'axe",
+  "width": "La largeur des barres",
+  "unit": "Les noms et l'unité",
+  "title": "Ce que dit le titre",
+  "none": "Tout va bien",
+  "topics": "Jus vendus,Livres prêtés,Canettes recyclées,Billets vendus,Arbres plantés,Cerfs-volants",
+  "units": "verres,livres,canettes,billets,arbres,cerfs-volants",
+  "days": "lun.,mar.,mer.",
+  "fair": "{t} : {d} par jour",
+  "boast": "{t} : le double {d} !",
+  "why": "Une partie en pointillé est encore malade. Une partie pâle est en bonne santé.",
+  "solution": "Ce qui trompe : {s}.",
+  "description": "Barbu porte un stéthoscope. Trouve ce qui rend chaque graphique malade."
 }

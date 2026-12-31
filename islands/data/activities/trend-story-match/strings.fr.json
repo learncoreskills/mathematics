@@ -1,3 +1,16 @@
 {
-  "label": "Trend story match"
+  "label": "Dessine l'histoire",
+  "intro": "Barbu mime la météo. Trace une courbe qui raconte la même histoire !",
+  "goal": "Monte ou descends les points pour que la courbe raconte l'histoire.",
+  "up": "monter le point {n}",
+  "down": "descendre le point {n}",
+  "topics": "la température,la marée,le vent,l'eau du tonneau,le cerf-volant,la foule",
+  "rose": "{t} : ça monte.",
+  "fell": "{t} : ça descend.",
+  "flat": "{t} : ça reste pareil.",
+  "slow": "{t} : ça monte un peu.",
+  "fast": "Puis {t} : ça monte encore plus qu'avant.",
+  "why": "La phrase {n} et la partie orange ne sont pas d'accord.",
+  "solution": "La courbe raconte maintenant l'histoire.",
+  "description": "Barbu mime la météo. Trace une courbe qui raconte la même histoire !"
 }

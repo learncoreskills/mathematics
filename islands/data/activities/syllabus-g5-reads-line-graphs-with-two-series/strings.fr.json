@@ -1,3 +1,15 @@
 {
-  "label": "Lire des graphiques linéaires"
+  "label": "Quelle courbe est laquelle",
+  "intro": "Barbu tient les étiquettes. Lis les indices et nomme les courbes.",
+  "goal": "Touche une étiquette, puis une courbe. Puis donne l'écart entre les courbes {d}.",
+  "goal3": "Touche une étiquette, puis une courbe. Puis touche le jour où l'écart est le plus grand.",
+  "names": "Pommes,Poires,Prunes,Figues,Citrons",
+  "days": "lun.,mar.,mer.,jeu.,ven.",
+  "clue": "{n} : {v}, {d}",
+  "line": "Courbe {l}",
+  "gap": "Écart",
+  "whyname": "Un indice ne va pas. Regarde la valeur de chaque courbe ce jour-là.",
+  "whygap": "Les noms sont bons. L'écart, c'est la plus grande valeur moins la plus petite.",
+  "solution": "Courbe A : {a}. Courbe B : {b}. {g}.",
+  "description": "Barbu tient les étiquettes. Lis les indices et nomme les courbes."
 }

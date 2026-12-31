@@ -1,3 +1,14 @@
 {
-  "label": "Read the Dot Plot"
+  "label": "Dot Plot Pencil Case",
+  "intro": "Barbu lost the pencils. Fill the case so it matches the dot plot.",
+  "goal": "Put one pencil in the case for each dot.",
+  "goalCount": "Fill the case, one pencil per dot. Then: how many are {n} cm?",
+  "pencil": "pencil, {n} cm",
+  "slot": "{n} cm place, {c} pencils",
+  "plot": "{n} cm: {d} dots",
+  "many": "How many?",
+  "why": "Pair each dot with a pencil of that length. The blotted places do not match.",
+  "whyCount": "The case is right. Count the dots above {n}.",
+  "solution": "One pencil for every dot.",
+  "description": "Barbu lost the pencils. Fill the case so it matches the dot plot."
 }

@@ -1,3 +1,13 @@
 {
-  "label": "Table to Graph Match"
+  "label": "Graph Twins",
+  "intro": "Barbu drew three graphs from one table. Only one is right.",
+  "goal": "Choose the graph that matches the table. Then tap a wrong bar in another graph.",
+  "votes": "Votes",
+  "cats": "🐱 Cats,🐶 Dogs,🐟 Fish,🐸 Frogs,🐝 Bees,🐜 Ants,🦉 Owls,🐷 Pigs",
+  "pick": "Graph {g}",
+  "bar": "graph {g}, {name}: {n}",
+  "why": "Lay the table on your graph: the blotted bar is not the same.",
+  "whyBar": "Your graph is right. The bar you tapped matches the table: find one that does not.",
+  "solution": "Graph {g} matches the table.",
+  "description": "Barbu drew three graphs from one table. Only one is right."
 }

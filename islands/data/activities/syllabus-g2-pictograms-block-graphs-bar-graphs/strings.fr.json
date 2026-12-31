@@ -1,3 +1,15 @@
 {
-  "label": "Pictogrammes et diagrammes en barres"
+  "label": "L'atelier des graphiques",
+  "intro": "Donne les fiches de Barbu à la bonne presse et imprime le graphique.",
+  "goal": "Choisis la presse qui peut imprimer ces nombres exactement, puis construis.",
+  "pic": "Presse à images : ★ = {k}, étoiles entières, 8 au plus",
+  "bars": "Presse à barres : jusqu'à 12",
+  "cats": "Chats,Chiens,Rats,Paons,Ours,Loups,Lions,Cerfs",
+  "down": "moins",
+  "up": "plus",
+  "jam": "La presse à images bloque sur {n} : ce n'est pas un compte entier de {k}.",
+  "short": "La presse à barres s'arrête à 12. Elle ne peut pas imprimer {n}.",
+  "why": "Regarde les lignes tachées et compare-les aux fiches.",
+  "solution": "Le graphique correspond aux fiches.",
+  "description": "Donne les fiches de Barbu à la bonne presse et imprime le graphique."
 }

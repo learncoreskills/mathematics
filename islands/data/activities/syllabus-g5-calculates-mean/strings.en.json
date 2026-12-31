@@ -1,3 +1,11 @@
 {
-  "label": "Calculating the Mean"
+  "label": "Mystery Tower Mean",
+  "intro": "One tower hides under a cloth. The flag shows the mean of them all.",
+  "goal": "How tall is the hidden tower? Set it, then Check.",
+  "hidden": "Hidden tower",
+  "flag": "mean {m}",
+  "short": "Your tower leaves the total {d} short of {t}.",
+  "spare": "Your tower makes {d} too many: the total must be {t}.",
+  "solution": "The hidden tower is {h}.",
+  "description": "One tower hides under a cloth. The flag shows the mean of them all."
 }

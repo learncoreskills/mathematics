@@ -1,4 +1,11 @@
 {
-  "label": "Entre deux points",
-  "description": "Estime la valeur d'un graphique linéaire entre deux mesures marquées."
+  "label": "Le jour caché",
+  "intro": "Barbu a renversé de l'encre sur un jour. Les deux courbes changent régulièrement à cet endroit.",
+  "goal": "Les deux ont changé régulièrement. Quelles étaient les deux valeurs ({d}) ?",
+  "a": "trait plein ●",
+  "b": "pointillé ■",
+  "days": "lun.,mar.,mer.,jeu.,ven.",
+  "why": "Relie les jours voisins par un trait droit : la valeur cachée est dessus.",
+  "solution": "{d} : {a} et {b}.",
+  "description": "Barbu a renversé de l'encre sur un jour. Les deux courbes changent régulièrement à cet endroit."
 }

@@ -1,3 +1,18 @@
 {
-  "label": "Questions from a Graph"
+  "label": "Pick the Tool",
+  "intro": "Barbu reads a question. Choose the crane to stack bars or the scales to compare them.",
+  "goalSum": "How many {a} and {b} altogether?",
+  "goalDiff": "How many more {a} than {b}?",
+  "goalSum3": "How many {a}, {b} and {c} altogether?",
+  "goalBoth": "How many more {a} than {b} and {c} together?",
+  "cats": "Cats,Dogs,Fish,Frogs,Bees,Ants,Owls,Pigs",
+  "crane": "Crane: stack",
+  "scales": "Scales: compare",
+  "answerAsk": "Answer:",
+  "whyToolSum": "The words « altogether » mean stack the bars with the crane.",
+  "whyToolDiff": "The words « how many more » mean compare with the scales.",
+  "whyBars": "Check which bars the question names.",
+  "whyNum": "Right tool and bars. Work it out: {sum}.",
+  "solution": "{sum}",
+  "description": "Barbu reads a question. Choose the crane to stack bars or the scales to compare them."
 }

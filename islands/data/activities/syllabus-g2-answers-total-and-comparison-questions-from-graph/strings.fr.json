@@ -1,3 +1,18 @@
 {
-  "label": "Questions sur un graphique"
+  "label": "Choisis l'outil",
+  "intro": "Barbu lit une question. Prends la grue pour empiler ou la balance pour comparer.",
+  "goalSum": "Combien de {a} et de {b} en tout ?",
+  "goalDiff": "Combien de {a} de plus que de {b} ?",
+  "goalSum3": "Combien de {a}, de {b} et de {c} en tout ?",
+  "goalBoth": "Combien de {a} de plus que de {b} et {c} réunis ?",
+  "cats": "Chats,Chiens,Rats,Paons,Lions,Loups,Cerfs,Lynx",
+  "crane": "Grue : empiler",
+  "scales": "Balance : comparer",
+  "answerAsk": "Réponse :",
+  "whyToolSum": "Les mots « en tout » veulent dire : empiler les barres avec la grue.",
+  "whyToolDiff": "Les mots « de plus » veulent dire : comparer avec la balance.",
+  "whyBars": "Vérifie quelles barres la question nomme.",
+  "whyNum": "Bon outil et bonnes barres. Calcule : {sum}.",
+  "solution": "{sum}",
+  "description": "Barbu lit une question. Prends la grue pour empiler ou la balance pour comparer."
 }
