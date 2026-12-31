@@ -1,4 +1,4 @@
-/* global window, document, performance, parent */
+/* global window, document, performance, parent, setTimeout */
 // The Chancery fair frame (shared by every Chancery game, copied in by `npm run game:assemble`). A game calls
 // Fair.play({ competency, make(rand, tier, n), }) and only draws its own round. It talks to the app by messages only.
 // eslint-disable-next-line @typescript-eslint/no-unused-vars -- the game page that copies this frame calls Fair
