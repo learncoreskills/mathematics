@@ -1,3 +1,13 @@
 {
-  "label": "Language of Chance"
+  "label": "Ruler Event Builder",
+  "intro": "Fill the bag so its firefly meets the star firefly.",
+  "goal": "Make the chance of red equal to {p}, with {n} marbles in the bag.",
+  "goalLock": "Make the chance of red equal to {p}, with {n} marbles. The locked marbles stay in.",
+  "white": "white",
+  "target": "target",
+  "yours": "your bag",
+  "bag": "Bag: {r} red, {w} white, room for {n}",
+  "solve": "{r} red and {w} white.",
+  "notFull": "The bag must hold {n} marbles.",
+  "why": "Your bag has {r} red out of {n}. Compare the two strips."
 }

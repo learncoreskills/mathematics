@@ -1,3 +1,9 @@
 {
-  "label": "Spinner Lab"
+  "label": "Two Wheels, One Prize",
+  "intro": "Red wins the lantern. Which wheel would you choose?",
+  "goal": "Red wins! Tap the wheel where red is more likely, or “Same chance”.",
+  "wheel": "Wheel {n}",
+  "same": "Same chance",
+  "why": "Wheel 1: {a} red parts out of {p}. Wheel 2: {b} red parts out of {q}.",
+  "over": "Red parts on top of each other (dashes: wheel 2)"
 }

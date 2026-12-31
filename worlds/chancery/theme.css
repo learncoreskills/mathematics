@@ -1,0 +1,41 @@
+:root{--ink:#2a1a3d;--paper:#fff8ec;--bg-top:#1f2a5c;--bg-mid:#3b4f8f;--ground:#3f7d55;--accent:#ffcf4d;--accent-ink:#2a1a3d;--hot:#ff7a59;--night:#1a1440;--glow:#ffe58a;--soft:#e7dcff;--veil:rgba(26,20,64,.88);--wood:#b9783f;--frog:#8ccf4a;--frog-dark:#558a22;--belly:#f0fbd8;--red:#e5484d;--blue:#3b82f6;--green:#2fa65a;--yellow:#f4b400;--purple:#8b5cf6;--radius:18px;--line:3px;--font:"Trebuchet MS","Segoe UI",system-ui,sans-serif}
+*{box-sizing:border-box}
+html,body{margin:0;min-height:100%}
+body{font-family:var(--font);color:var(--ink);display:flex;justify-content:center;background:linear-gradient(var(--bg-top) 0,var(--bg-mid) 62%,var(--ground) 62%,var(--ground) 100%)}
+#app{width:100%;max-width:760px;padding:10px 12px 20px;display:flex;flex-direction:column;gap:10px}
+h1{font-size:1.6rem;margin:0;color:var(--paper)}
+p{margin:0;font-size:1.15rem;line-height:1.4}
+button{font:inherit;cursor:pointer;min-height:52px;min-width:52px;border-radius:var(--radius);border:var(--line) solid var(--ink);background:var(--paper);color:var(--ink);padding:6px 14px;touch-action:manipulation}
+button:focus-visible{outline:4px solid var(--hot);outline-offset:3px}
+button:disabled{opacity:.5;cursor:default}
+button[aria-pressed="true"]{background:var(--glow);box-shadow:0 0 0 4px var(--hot)}
+.primary{background:var(--accent);color:var(--accent-ink);font-weight:800;font-size:1.25rem}
+.panel{background:var(--paper);border:var(--line) solid var(--ink);border-radius:var(--radius);padding:10px 12px}
+.lights{display:flex;justify-content:center;gap:8px;font-size:1.5rem}
+.lights span{filter:grayscale(1);opacity:.45}
+.lights span.on{filter:none;opacity:1}
+.goal{display:flex;gap:10px;align-items:center;font-weight:700}
+.goal p{flex:1}
+.counter{background:var(--paper);border:6px solid var(--wood);border-radius:var(--radius);padding:12px;display:flex;flex-direction:column;gap:12px;align-items:center;min-height:240px}
+.row{display:flex;flex-wrap:wrap;gap:8px;justify-content:center;align-items:center}
+.bin{flex:1;min-width:150px;border:var(--line) dashed var(--ink);border-radius:var(--radius);padding:8px;display:flex;flex-direction:column;gap:6px;align-items:stretch;background:var(--soft)}
+.bin>button.head{font-weight:800;font-size:1rem;padding:6px 2px;overflow-wrap:anywhere}
+.card{font-size:1.05rem;display:flex;flex-direction:column;align-items:center;gap:2px;max-width:170px}
+.card .pic{font-size:2rem;line-height:1.1}
+.big{font-size:2.4rem}
+.chip{font-weight:800;font-size:1.3rem}
+.bar{display:flex;border:var(--line) solid var(--ink);border-radius:8px;overflow:hidden;height:30px;width:100%;max-width:420px}
+.bar span{display:block;border-right:1px solid var(--ink)}
+.foot{display:flex;gap:10px;align-items:flex-end}
+.dede{width:110px;flex:none}
+.say{flex:1;min-height:3em;display:flex;align-items:center}
+.center{text-align:center;display:flex;flex-direction:column;gap:14px;align-items:center;padding-top:20px;color:var(--paper)}
+.center .dede{width:180px}
+.overlay{position:fixed;inset:0;background:var(--veil);color:var(--paper);display:flex;align-items:center;justify-content:center;font-size:2rem;font-weight:700}
+svg.wheel{width:220px;height:220px;max-width:100%}
+svg.wheel path{stroke:var(--ink);stroke-width:2;cursor:pointer}
+svg.wheel path:focus-visible{stroke:var(--hot);stroke-width:6}
+@keyframes juggle{50%{transform:translateY(-10px)}}
+body:not(.rm) .dede.happy .die{animation:juggle .6s ease-in-out 3}
+body:not(.rm) .dede.happy .die:nth-of-type(2){animation-delay:.2s}
+@media(max-width:480px){.dede{width:80px}.bin{min-width:104px;padding:4px}}

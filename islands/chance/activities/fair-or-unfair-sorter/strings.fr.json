@@ -1,4 +1,13 @@
 {
-  "label": "Équitable ou non",
-  "description": "Trie des jeux en jeux équitables et jeux inéquitables."
+  "label": "L’inspecteur des stands",
+  "intro": "Pèse les parts et vérifie chaque stand.",
+  "goal": "Mets chaque part dans le plateau de son joueur, puis tamponne juste ou pas juste. Si ce n’est pas juste, change une part.",
+  "slice": "part {n}",
+  "fair": "Juste",
+  "unfair": "Pas juste",
+  "move": "Donne une part à l’autre joueur :",
+  "isFair": "Chaque joueur a la moitié de la roue : c’est juste.",
+  "isUnfair": "Ce n’est pas juste. Donner la part {n} à l’autre joueur rend le jeu juste.",
+  "whyPan": "Regarde la forme sur chaque part pour trouver son plateau.",
+  "why": "Un jeu est juste quand les deux joueurs ont la même part de la roue."
 }

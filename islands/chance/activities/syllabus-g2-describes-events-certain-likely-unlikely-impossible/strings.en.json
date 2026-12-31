@@ -1,3 +1,18 @@
 {
-  "label": "Chance & Outcomes"
+  "label": "Storm Watch Wheel",
+  "intro": "Paint the forecast wheel to match the flags.",
+  "goal": "Paint all 8 parts. Likely: more than half. Unlikely: some, but less than half.",
+  "part": "Part {n}",
+  "blank": "not painted",
+  "sun": "sun",
+  "rain": "rain",
+  "snow": "snow",
+  "certain": "certain",
+  "likely": "likely",
+  "unlikely": "unlikely",
+  "impossible": "impossible",
+  "why_certain": "Certain ({w}): all 8 parts.",
+  "why_likely": "Likely ({w}): more than 4 parts, but not all 8.",
+  "why_unlikely": "Unlikely ({w}): at least 1 part, but fewer than 4.",
+  "why_impossible": "Impossible ({w}): no part at all."
 }

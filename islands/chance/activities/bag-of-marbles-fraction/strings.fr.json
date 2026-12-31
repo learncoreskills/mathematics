@@ -1,4 +1,9 @@
 {
-  "label": "Le sac de billes",
-  "description": "Nomme la chance de piocher une bille à partir du contenu d'un sac."
+  "label": "Les fractions de billes",
+  "intro": "Construis la chance en fraction avec les billes.",
+  "goal": "Quelle est la chance de tirer {c} ? Copie en haut les billes gagnantes, et en bas toutes les billes.",
+  "goalNot": "Quelle est la chance de ne PAS tirer {c} ? Copie en haut les billes gagnantes, et en bas toutes les billes.",
+  "top": "Plateau du haut",
+  "bottom": "Plateau du bas",
+  "why": "{t} billes gagnent sur {n}. Cherche les billes entourées."
 }

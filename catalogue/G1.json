@@ -3506,6 +3506,12 @@
           "role": "primary",
           "order": 3,
           "status": "built"
+        },
+        {
+          "activity": "fill-the-wizard-bag",
+          "role": "reuse",
+          "order": 4,
+          "status": "built"
         }
       ]
     },

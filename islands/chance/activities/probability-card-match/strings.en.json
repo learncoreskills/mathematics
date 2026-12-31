@@ -1,4 +1,9 @@
 {
-  "label": "Probability Card Match",
-  "description": "Match each event with a bag of marbles to its chance as a simplified fraction."
+  "label": "Fraction Card Match",
+  "intro": "Tie each picture to the fraction that says its chance.",
+  "goal": "Tap a picture, then the card with its chance in simplest form. One token or part is picked at random.",
+  "is": "Get {c}",
+  "not": "NOT get {c}",
+  "card": "Your card:",
+  "lines": "The two strips do not line up. Count the parts that fit, out of all the parts."
 }

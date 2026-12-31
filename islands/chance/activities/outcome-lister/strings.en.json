@@ -1,3 +1,19 @@
 {
-  "label": "Outcome Lister"
+  "label": "Coin Pair Parade",
+  "intro": "Lead every different pair into the parade, each one only once.",
+  "goal": "Flip the two coins. Send each different pair to the parade. When that is all, press Check.",
+  "goalSpin": "Flip the coin and turn the spinner. Send each different pair to the parade. Then press Check.",
+  "send": "Send to the parade",
+  "gold": "first coin",
+  "silver": "second coin",
+  "spinner": "spinner",
+  "twin": "Two twins bumped into each other. Tap one to take it out.",
+  "missing": "Empty places: {n}.",
+  "count": "There are {n} pairs.",
+  "frog": "frog",
+  "star": "star",
+  "sun": "sun",
+  "moon": "moon",
+  "fish": "fish",
+  "leaf": "leaf"
 }

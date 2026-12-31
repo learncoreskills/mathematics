@@ -1,3 +1,18 @@
 {
-  "label": "Chances et résultats"
+  "label": "La roue de la météo",
+  "intro": "Peins la roue de la météo comme les drapeaux le disent.",
+  "goal": "Peins les 8 parts. Probable : plus de la moitié. Peu probable : un peu, mais moins que la moitié.",
+  "part": "Part {n}",
+  "blank": "pas peinte",
+  "sun": "soleil",
+  "rain": "pluie",
+  "snow": "neige",
+  "certain": "certain",
+  "likely": "probable",
+  "unlikely": "peu probable",
+  "impossible": "impossible",
+  "why_certain": "Certain ({w}) : les 8 parts.",
+  "why_likely": "Probable ({w}) : plus de 4 parts, mais pas les 8.",
+  "why_unlikely": "Peu probable ({w}) : au moins 1 part, mais moins de 4.",
+  "why_impossible": "Impossible ({w}) : aucune part."
 }

@@ -1,15 +1,29 @@
 {
   "id": "all-the-outcomes-list",
-  "version": "2.0.0",
+  "version": "3.0.0",
   "interfaceVersion": 1,
-  "format": "choice",
+  "format": "game",
   "grade": "G2",
   "competencyIds": [
     "math.probability.describes-events-certain-likely-unlikely-impossible"
   ],
   "tiers": [
     1,
-    2
+    2,
+    3
   ],
-  "icon": "🎰"
+  "icon": "🎰",
+  "defaults": {
+    "questionCount": 5
+  },
+  "estimatedMinutes": 4,
+  "game": {
+    "protocol": 1,
+    "world": "chancery",
+    "variant": "square",
+    "languages": [
+      "en",
+      "fr"
+    ]
+  }
 }

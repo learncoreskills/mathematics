@@ -1,3 +1,14 @@
 {
-  "label": "All the Outcomes"
+  "label": "Fill the Faces",
+  "intro": "Look all around, then fill the shelf with every result that can happen.",
+  "goal_coin": "Turn the coin. Put every result you can get on the shelf.",
+  "goal_die": "Turn the die. Put each different result on the shelf, once.",
+  "turn": "Turn",
+  "shelf": "Shelf (tap a tile to take it off)",
+  "dot": "1 dot",
+  "dots": "{n} dots",
+  "heads": "heads",
+  "tails": "tails",
+  "why_extra": "Here is the whole object, unfolded. A tile on your shelf is not on any side.",
+  "why_miss": "Here is the whole object, unfolded. The circled sides are missing from your shelf."
 }

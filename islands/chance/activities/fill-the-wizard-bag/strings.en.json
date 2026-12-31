@@ -1,0 +1,18 @@
+{
+  "label": "Fill the Wizard’s Bag",
+  "intro": "Fill the bag the way the wizard’s card says.",
+  "star": "star",
+  "moon": "moon",
+  "add": "Add a",
+  "remove": "Take out a",
+  "full": "The bag is full.",
+  "want_certain": "A {a} is sure to come out.",
+  "want_impossible": "A {a} can never come out.",
+  "want_maybe": "A {a} might come out, or might not.",
+  "want_more": "A {a} might come out, but put more {b}s than {a}s.",
+  "atleast": "Use {n} or more.",
+  "why_certain": "Every one must be a {a}.",
+  "why_impossible": "There must be no {a} at all.",
+  "why_maybe": "You need both: a star and a moon.",
+  "why_more": "Put some {a}s, but more {b}s."
+}

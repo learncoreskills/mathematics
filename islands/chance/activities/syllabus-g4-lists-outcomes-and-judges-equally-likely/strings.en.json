@@ -1,3 +1,18 @@
 {
-  "label": "Outcomes and Chance"
+  "label": "Ticket Booth Outcomes",
+  "intro": "Spin the wheel and flip the coin: print every possible ticket.",
+  "goal": "Print one ticket for each wheel part with each coin side ({n} tickets). Then tap the most likely stack, or “Same chance”.",
+  "same": "Same chance",
+  "partStep": "1. Choose a wheel part.",
+  "coinStep": "2. Print it with a coin side.",
+  "part": "part",
+  "print": "print",
+  "printed": "Ticket printed:",
+  "tickets": "Tickets: {n}",
+  "pickPart": "Choose a wheel part first.",
+  "twice": "You already have that ticket.",
+  "missing": "{n} ticket(s) still missing. Look at the parts that jump out.",
+  "compare": "Count the stacks side by side. The tallest is the most likely.",
+  "praise": "Yes! Every ticket is printed and the stacks show the chances.",
+  "solution": "All {n} tickets, then:"
 }

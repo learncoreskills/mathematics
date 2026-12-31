@@ -1,3 +1,14 @@
 {
-  "label": "Tally Then Compare"
+  "label": "Forecast Then Roll",
+  "intro": "Look at the die, say how often each face should come, then roll.",
+  "goal": "Share all {n} sand blocks to forecast {n} rolls. Look at the faces of the die! Then press Check.",
+  "left": "Blocks left: {n}",
+  "net": "The die, unfolded:",
+  "face": "face {n}",
+  "star": "star",
+  "moon": "moon",
+  "sun": "sun",
+  "rolled": "Rolled:",
+  "why": "Deal the {n} blocks face by face: each of the 6 faces gets {k}.",
+  "after": "Real rolls: {list}. Real rolls wobble around the forecast."
 }

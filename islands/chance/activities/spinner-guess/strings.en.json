@@ -1,3 +1,16 @@
 {
-  "label": "Spinner Guess"
+  "label": "Peek and Pull",
+  "intro": "Tip out the bag and look. Then guess!",
+  "goal": "Tip out the bag. Will you pull a red one?",
+  "sure": "Sure",
+  "maybe": "Maybe",
+  "never": "Never",
+  "tip": "Tip the bag out, or put them back",
+  "tipped": "Look at them all. Tap the bag to put them back.",
+  "back": "All back in the bag.",
+  "dede": "Dédé guesses {g}",
+  "pull": "Pull one",
+  "why_sure": "Every one is red.",
+  "why_maybe": "Some are red and some are not.",
+  "why_never": "Not one is red."
 }

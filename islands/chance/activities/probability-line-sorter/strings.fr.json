@@ -1,4 +1,12 @@
 {
-  "label": "La droite des chances",
-  "description": "Place des événements sur la droite de 0 à 1, de l'impossible au certain."
+  "label": "Les portes de la chance",
+  "intro": "Illumine la route des lanternes de 0 à 1.",
+  "goal": "Touche une carte, puis sa place exacte sur la route de 0 à 1.",
+  "impossible": "impossible",
+  "unlikely": "peu probable",
+  "even": "une chance sur deux",
+  "likely": "probable",
+  "certain": "certain",
+  "spot": "place",
+  "why": "La partie jaune de chaque bande montre jusqu’où va la carte sur la route."
 }

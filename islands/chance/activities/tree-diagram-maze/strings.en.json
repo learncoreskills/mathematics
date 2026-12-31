@@ -1,4 +1,10 @@
 {
-  "label": "Tree Diagram Maze",
-  "description": "Walk the branches of a tree and multiply their chances, then add winning paths."
+  "label": "Maze of Branches",
+  "intro": "Split the fireflies at each fork and follow them to the lanterns.",
+  "goal": "24 fireflies climb. Each branch takes its fraction: tap ✨ to set how many. Then tap a lantern that gets {s} of all the fireflies.",
+  "branch": "Fireflies on branch {l}",
+  "end": "Fireflies at lantern {l}",
+  "split": "First split: take the fraction of the fireflies on the branch before it.",
+  "other": "Lantern {l} gets {n} fireflies out of 24. We want {t}.",
+  "solution": "Lantern {l} gets {n} fireflies out of 24."
 }

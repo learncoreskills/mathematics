@@ -1,4 +1,21 @@
 {
   "label": "Grow the Tree",
-  "description": "Give every leaf of a tree its chance by multiplying along its branches."
+  "intro": "Grow one branch for every way it can happen.",
+  "goal": "Grow the tree for {list}. Tap a tip, then add its seeds. Then count the end twigs.",
+  "then": " then ",
+  "the_coin": "a coin",
+  "the_bag": "a red or blue bead",
+  "the_spin": "a spinner of 3 colours",
+  "the_pet": "a cat or fish card",
+  "trunk": "trunk",
+  "frog": "frog",
+  "star": "star",
+  "cat": "cat",
+  "fish": "fish",
+  "pods": "Seeds for step {s}:",
+  "cut": "✂ Cut one",
+  "ends": "End twigs",
+  "shape": "The swaying tip has a branch missing or twice.",
+  "count": "The tree is right. Count its end twigs again.",
+  "solution": "The tree has {n} end twigs."
 }

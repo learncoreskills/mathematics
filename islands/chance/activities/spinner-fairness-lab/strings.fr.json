@@ -1,3 +1,13 @@
 {
-  "label": "Laboratoire de l'équité"
+  "label": "La pile de parts",
+  "intro": "Pose les parts du gâteau sur l’assiette et compare les chances.",
+  "goal": "Touche des parts pour les empiler sur l’assiette. Puis dis pour chaque paire de couleurs : même chance ou pas ?",
+  "cake": "La roue gâteau",
+  "plate": "L’assiette",
+  "step1": "Soulève une part (touche encore pour la reposer) :",
+  "lift": "Part {c}, taille {n}",
+  "same": "Même chance",
+  "notSame": "Pas pareil",
+  "why": "Une fois réunies : {a} occupe {m} sur 12, {b} occupe {n} sur 12.",
+  "praise": "Oui ! Seule la taille totale d’une couleur compte, pas le nombre de parts."
 }

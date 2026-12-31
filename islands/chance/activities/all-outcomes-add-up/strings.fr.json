@@ -1,4 +1,13 @@
 {
-  "label": "Toutes les issues font 1",
-  "description": "Complète les chances manquantes pour que toutes ensemble fassent 1."
+  "label": "La lune entière",
+  "intro": "Toutes les chances du sac remplissent ensemble la lune entière.",
+  "goal": "Le sac ne contient que ces couleurs. Quelle fraction manque ? Donne-la sous sa forme la plus simple.",
+  "goalTwo": "Les deux couleurs qui manquent ont la même chance. Quelle fraction a chacune ? Forme la plus simple.",
+  "top": "En haut",
+  "bottom": "En bas",
+  "more": "Règle d'abord la fraction. Si elle peut être plus simple, simplifie-la.",
+  "big": "Trop grand : la tranche déborde. La lune entière vaut 1.",
+  "small": "Trop petit : il reste un trou dans la lune.",
+  "over": "Ça déborde !",
+  "solution": "La fraction qui manque est {f}."
 }

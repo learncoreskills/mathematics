@@ -4402,6 +4402,12 @@
           "role": "primary",
           "order": 2,
           "status": "built"
+        },
+        {
+          "activity": "prize-machine",
+          "role": "reuse",
+          "order": 3,
+          "status": "built"
         }
       ]
     },

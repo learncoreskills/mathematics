@@ -1,4 +1,14 @@
 {
-  "label": "More Trials",
-  "description": "Rank experiment results from the furthest to the closest to the prediction."
+  "label": "Case Files",
+  "intro": "Open the folders. Which die needs a closer look?",
+  "goal": "Open the folders, then pick the strongest reason to suspect a die.",
+  "open": "Open file {n}",
+  "suspect": "Suspect die {n}",
+  "data": "{k} sixes in {n} rolls",
+  "line": "dotted line: 1 in 6",
+  "solve": "File {n} gives the strongest reason.",
+  "often": "a fair die does this or more about {k} times in 100",
+  "never": "a fair die does this less than 1 time in 100",
+  "why": "Far from 1 in 6, after many rolls, is the strongest clue. It is not a proof.",
+  "closer": "Look closer"
 }

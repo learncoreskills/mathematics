@@ -1,3 +1,9 @@
 {
-  "label": "Laboratoire de la roue"
+  "label": "Deux roues, un lot",
+  "intro": "Le rouge gagne la lanterne. Quelle roue choisirais-tu ?",
+  "goal": "Le rouge gagne ! Touche la roue où le rouge a le plus de chances, ou « Même chance ».",
+  "wheel": "Roue {n}",
+  "same": "Même chance",
+  "why": "Roue 1 : {a} parts rouges sur {p}. Roue 2 : {b} parts rouges sur {q}.",
+  "over": "Parts rouges superposées (tirets : roue 2)"
 }

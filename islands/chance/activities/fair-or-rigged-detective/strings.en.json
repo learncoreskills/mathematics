@@ -1,4 +1,11 @@
 {
-  "label": "Rigged Die Detective",
-  "description": "Read the tally of die rolls and sort fair dice from rigged ones."
+  "label": "Trial Slider",
+  "intro": "Turn the dial and watch ten tries settle.",
+  "goal": "Pick the fewest rolls where all ten charts stay between {a} and {b} in 100, in these ten tries.",
+  "band": "Heads, out of 100: band from {a} to {b}",
+  "rolls": "{n} rolls",
+  "chart": "try {n}: {v} in 100",
+  "solve": "{n} rolls is the fewest that works here.",
+  "smaller": "All ten stay in the band, but a smaller setting works too.",
+  "outside": "The outlined charts leave the band. Try more rolls."
 }

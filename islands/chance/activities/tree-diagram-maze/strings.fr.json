@@ -1,4 +1,10 @@
 {
-  "label": "Labyrinthe de l'arbre",
-  "description": "Parcours les branches d'un arbre et multiplie leurs chances, puis additionne les chemins gagnants."
+  "label": "Le labyrinthe des branches",
+  "intro": "Partage les lucioles à chaque fourche et suis-les jusqu'aux lanternes.",
+  "goal": "24 lucioles montent. Chaque branche prend sa fraction : touche ✨ pour dire combien. Puis touche une lanterne qui reçoit {s} de toutes les lucioles.",
+  "branch": "Lucioles sur la branche {l}",
+  "end": "Lucioles à la lanterne {l}",
+  "split": "Partage d'abord : prends la fraction des lucioles de la branche d'avant.",
+  "other": "La lanterne {l} reçoit {n} lucioles sur 24. On en veut {t}.",
+  "solution": "La lanterne {l} reçoit {n} lucioles sur 24."
 }

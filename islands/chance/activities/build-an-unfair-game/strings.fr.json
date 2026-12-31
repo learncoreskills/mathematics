@@ -1,3 +1,17 @@
 {
-  "label": "Construire un jeu injuste"
+  "label": "Repeindre pour l’équité",
+  "intro": "La grenouille, l’escargot et le grillon veulent une roue équitable. Prends un pot de peinture !",
+  "goal": "Repeins les {n} parts pour que les trois joueurs en aient autant, le plus possible. Les parts en trop sont grises : on relance.",
+  "wheel": "La roue à repeindre",
+  "frog": "grenouille",
+  "snail": "escargot",
+  "cricket": "grillon",
+  "again": "on relance",
+  "part": "part",
+  "step1": "1. Choisis un pot de peinture.",
+  "step2": "2. Peins une part.",
+  "uneven": "Regarde les tours : elles n’ont pas encore la même hauteur.",
+  "moreGrey": "Les tours sont égales, mais il reste des parts grises à partager.",
+  "praise": "Oui ! Autant de parts, autant de chances. Les joueurs se serrent la main.",
+  "solution": "{n} parts pour chaque joueur, {g} grises."
 }

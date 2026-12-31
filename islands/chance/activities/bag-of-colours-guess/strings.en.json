@@ -1,4 +1,12 @@
 {
-  "label": "Guess the Colour",
-  "description": "Look in a bag and guess which colour will come out most often. There is no wrong guess to worry about."
+  "label": "Break the Sign",
+  "intro": "Is the sign true? Look at the wheel and stamp it.",
+  "goal_always": "The sign says: always {c}. True or false?",
+  "goal_never": "The sign says: never {c}. True or false?",
+  "true": "True",
+  "false": "False",
+  "spin": "Spin",
+  "which": "Tap a part that breaks the sign.",
+  "part": "Part {n}",
+  "unrolled": "Look at every part, one by one."
 }

@@ -1,4 +1,14 @@
 {
-  "label": "Lucky Streak Detective",
-  "description": "Decide which results are just luck and which look suspicious."
+  "label": "Streak Spotter",
+  "intro": "The coin landed many times. Read its long ribbon like a detective.",
+  "goal": "{n} tosses. Tap the first and the last coin of the longest run. Count the frogs. Then: what is more likely next?",
+  "share": "Share of frogs",
+  "next": "Next toss, more likely:",
+  "frog": "frog",
+  "star": "star",
+  "same": "the same",
+  "memory": "Look at the coin: two equal sides. It does not remember the run.",
+  "frogs": "Count the frogs on the ribbon again.",
+  "run": "There is a longer run, or your choice holds two kinds of faces.",
+  "solution": "Longest run: {k}. Frogs: {f} out of {n}. Next toss: the same chance for both."
 }

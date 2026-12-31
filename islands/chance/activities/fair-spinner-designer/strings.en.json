@@ -1,4 +1,14 @@
 {
-  "label": "Fair Spinner",
-  "description": "Add sectors so every colour has the same chance."
+  "label": "Wheel Cutter",
+  "intro": "Cut the wheel so every player has the same chance.",
+  "goal": "{p} players: pick a cutter, cut, then tap the plates to deal all the slices fairly.",
+  "goalBan": "{p} players, but the cutter for {n} is broken. Cut and deal all the slices fairly.",
+  "pieces": "wheel cut in {n}",
+  "cutter": "cut in {n}",
+  "cut": "Cut",
+  "back": "Take back",
+  "plate": "player {n}, {k} slices",
+  "solve": "Cut in {c} and give {k} to each player.",
+  "left": "{k} slices are still waiting.",
+  "why": "{c} slices for {p} players: everyone needs the same number. The dashed plate has fewer."
 }

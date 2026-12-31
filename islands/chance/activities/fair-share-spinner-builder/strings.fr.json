@@ -1,3 +1,14 @@
 {
-  "label": "Construire une roue équitable"
+  "label": "Deux fois plus de chances",
+  "intro": "Déplace la séparation pour qu’une couleur ait plus de chances que l’autre.",
+  "goal2": "Donne au {a} deux fois plus de chances qu’au {b}.",
+  "goal3": "Donne au {a} trois fois plus de chances qu’au {b}.",
+  "green_fixed": "La part verte reste là.",
+  "wheel": "Roue avec des graduations",
+  "move": "Déplace la séparation",
+  "back": "Reculer",
+  "forward": "Avancer",
+  "long": "Les copies du {b} dépassent le {a} : le {a} doit être plus grand.",
+  "short": "Les copies du {b} s’arrêtent avant la fin du {a} : le {a} est trop grand.",
+  "praise": "Oui ! Les copies recouvrent exactement le {a}."
 }

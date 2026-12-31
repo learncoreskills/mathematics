@@ -1,3 +1,19 @@
 {
-  "label": "Lister les résultats"
+  "label": "La parade des pièces",
+  "intro": "Fais défiler chaque paire différente, une seule fois chacune.",
+  "goal": "Retourne les deux pièces. Envoie chaque paire différente à la parade. Quand tout y est, appuie sur Vérifier.",
+  "goalSpin": "Retourne la pièce et tourne la roulette. Envoie chaque paire différente à la parade. Puis appuie sur Vérifier.",
+  "send": "Envoyer à la parade",
+  "gold": "première pièce",
+  "silver": "deuxième pièce",
+  "spinner": "roulette",
+  "twin": "Deux jumelles se sont cognées. Touche l’une d’elles pour l’enlever.",
+  "missing": "Places vides : {n}.",
+  "count": "Il y a {n} paires.",
+  "frog": "grenouille",
+  "star": "étoile",
+  "sun": "soleil",
+  "moon": "lune",
+  "fish": "poisson",
+  "leaf": "feuille"
 }

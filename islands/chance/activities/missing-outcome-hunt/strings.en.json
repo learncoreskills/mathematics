@@ -1,4 +1,12 @@
 {
   "label": "Missing Outcome Hunt",
-  "description": "Find the outcomes missing from a list of a coin, a spinner or a die, without repeats."
+  "intro": "Some rows of the treasure map are torn out. Find them all!",
+  "goal": "Rows torn out: {n}. Turn the dials to build each missing row, then press Place.",
+  "place": "Place",
+  "remove": "Take back",
+  "frog": "frog",
+  "star": "star",
+  "twin": "The shining rows are twins. Each result is written only once.",
+  "fewer": "There are {n} rows to put back.",
+  "group": "Now the map is grouped by colour. Find the group with a hole."
 }

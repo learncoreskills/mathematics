@@ -1,4 +1,13 @@
 {
-  "label": "Fair or Unfair",
-  "description": "Sort games into fair ones and unfair ones."
+  "label": "Booth Inspector",
+  "intro": "Weigh the slices and check each game booth.",
+  "goal": "Put each slice in its player’s pan, then stamp fair or unfair. If unfair, move one slice.",
+  "slice": "slice {n}",
+  "fair": "Fair",
+  "unfair": "Unfair",
+  "move": "Give one slice to the other player:",
+  "isFair": "Both players have half the wheel: it is fair.",
+  "isUnfair": "It is unfair. Giving slice {n} to the other player makes it fair.",
+  "whyPan": "Look at the shape on each slice to find its pan.",
+  "why": "A game is fair when both players have the same share of the wheel."
 }

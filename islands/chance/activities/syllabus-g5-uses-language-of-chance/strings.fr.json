@@ -1,3 +1,13 @@
 {
-  "label": "Le vocabulaire des chances"
+  "label": "La règle du hasard",
+  "intro": "Remplis le sac pour que sa luciole rejoigne la luciole étoilée.",
+  "goal": "Fais que la chance de tirer rouge soit {p}, avec {n} billes dans le sac.",
+  "goalLock": "Fais que la chance de tirer rouge soit {p}, avec {n} billes. Les billes cadenassées restent.",
+  "white": "blanc",
+  "target": "but",
+  "yours": "ton sac",
+  "bag": "Sac : {r} rouges, {w} blanches, {n} places",
+  "solve": "{r} rouges et {w} blanches.",
+  "notFull": "Le sac doit contenir {n} billes.",
+  "why": "Ton sac a {r} rouges sur {n}. Compare les deux bandes."
 }

@@ -1,0 +1,17 @@
+{
+  "label": "Prize Machine",
+  "intro": "Which toys can the marble reach? Do they all have the same chance?",
+  "goal": "Tap every toy that could drop. Then say if they have the same chance. If not, tap the toy with the best chance.",
+  "same": "Same chance",
+  "diff": "Not the same",
+  "which": "Which toy has the best chance?",
+  "whyToys": "A toy can drop only if a chute leads to it.",
+  "whySame": "Put the chutes side by side: every toy gets the same total width.",
+  "whyDiff": "Put the chutes side by side: the widest total catches the marble most often.",
+  "bear": "bear",
+  "train": "train",
+  "duck": "duck",
+  "drum": "drum",
+  "ball": "ball",
+  "kite": "kite"
+}

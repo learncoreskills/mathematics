@@ -1,4 +1,9 @@
 {
-  "label": "Marble Bag",
-  "description": "Name the chance of a marble from the contents of a bag."
+  "label": "Marble Fractions",
+  "intro": "Build the chance as a fraction with marbles.",
+  "goal": "What is the chance of {c}? Copy the marbles that win to the top, and all marbles to the bottom.",
+  "goalNot": "What is the chance of NOT {c}? Copy the marbles that win to the top, and all marbles to the bottom.",
+  "top": "Top tray",
+  "bottom": "Bottom tray",
+  "why": "{t} marbles win out of {n}. Look for the marbles that stand out."
 }

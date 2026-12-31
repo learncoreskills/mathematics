@@ -1,4 +1,8 @@
 {
-  "label": "Roll It Many Times",
-  "description": "Order runs of 10, 100, 1000 tries by how close they get to the theory."
+  "label": "How Many Rolls?",
+  "intro": "Three die charts lost their labels. Hang them back.",
+  "goal": "A fair die with {f} faces was rolled a different number of times for each chart. Hang on each chart the number of rolls it probably had.",
+  "theory": "What we expect",
+  "tag": "Chart {l}: {n} rolls",
+  "gaps": "The orange gaps show the distance from the dotted line. Many rolls usually leave small gaps."
 }

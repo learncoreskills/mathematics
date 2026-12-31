@@ -1,3 +1,13 @@
 {
-  "label": "Bag of Same Colour"
+  "label": "Wish Bag Mender",
+  "intro": "Fill the bag so the wish comes true.",
+  "goal": "Make the wishes true. Put at least {n} marbles in the bag. Tap a marble in the bag to take it out.",
+  "bowl": "Marble bowl",
+  "w_certain": "{c}: certain",
+  "w_impossible": "{c}: impossible",
+  "w_possible": "{c}: possible, not certain",
+  "why_certain": "For {c} to be certain, every marble must be {c}.",
+  "why_impossible": "For {c} to be impossible, there must be no {c} marble.",
+  "why_possible": "{c} must be able to come out, and another colour too.",
+  "pulled": "You pull out a {c} marble!"
 }

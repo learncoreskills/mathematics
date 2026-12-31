@@ -1,3 +1,18 @@
 {
-  "label": "Every Outcome"
+  "label": "Impossible Intruder",
+  "intro": "The robot made a list. Find the result that can never happen.",
+  "goal_die": "Turn the die. Tap the result that can never happen.",
+  "goal_coin": "Turn the coin. Tap the result that can never happen.",
+  "goal_add_die": "Turn the die. Tap the impossible result, then add the one the robot forgot.",
+  "goal_add_coin": "Turn the coin. Tap the impossible result, then add the one the robot forgot.",
+  "turn": "Turn",
+  "list": "The robot’s list",
+  "tray": "Forgotten result?",
+  "sun": "sun",
+  "moon": "moon",
+  "star": "star",
+  "leaf": "clover",
+  "why_real": "Look at all the sides: {v} really is there.",
+  "why_none": "One result on the list is on no side. Tap it.",
+  "why_miss": "Right intruder! Now look at all the sides: one is not on the list."
 }

@@ -1,3 +1,14 @@
 {
-  "label": "Compter puis comparer"
+  "label": "Prévois puis lance",
+  "intro": "Regarde le dé, dis combien de fois chaque face devrait sortir, puis lance.",
+  "goal": "Partage les {n} blocs de sable pour prévoir {n} lancers. Regarde bien les faces du dé ! Puis appuie sur Vérifier.",
+  "left": "Blocs restants : {n}",
+  "net": "Le dé, déplié :",
+  "face": "face {n}",
+  "star": "étoile",
+  "moon": "lune",
+  "sun": "soleil",
+  "rolled": "Obtenu :",
+  "why": "Distribue les {n} blocs face par face : chacune des 6 faces en reçoit {k}.",
+  "after": "Vrais lancers : {list}. Les vrais lancers varient autour de la prévision."
 }

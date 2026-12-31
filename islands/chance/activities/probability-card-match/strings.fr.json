@@ -1,4 +1,9 @@
 {
-  "label": "Cartes de probabilité",
-  "description": "Associe chaque événement d'un sac de billes à sa chance en fraction simplifiée."
+  "label": "Les cartes-fractions",
+  "intro": "Attache chaque image à la fraction qui dit sa chance.",
+  "goal": "Touche une image, puis la carte qui donne sa chance sous la forme la plus simple. On tire un jeton ou une part au hasard.",
+  "is": "Obtenir {c}",
+  "not": "NE PAS obtenir {c}",
+  "card": "Ta carte :",
+  "lines": "Les deux bandes ne sont pas pareilles. Compte les parts qui conviennent, sur toutes les parts."
 }

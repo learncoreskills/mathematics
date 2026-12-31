@@ -1,0 +1,17 @@
+{
+  "label": "La machine à surprises",
+  "intro": "Quels jouets la bille peut-elle atteindre ? Ont-ils tous la même chance ?",
+  "goal": "Touche chaque jouet qui peut tomber. Dis ensuite s’ils ont la même chance. Sinon, touche le jouet qui a la meilleure chance.",
+  "same": "Même chance",
+  "diff": "Pas la même",
+  "which": "Quel jouet a la meilleure chance ?",
+  "whyToys": "Un jouet ne peut tomber que si un tuyau mène à lui.",
+  "whySame": "Mets les tuyaux côte à côte : chaque jouet a la même largeur en tout.",
+  "whyDiff": "Mets les tuyaux côte à côte : la plus grande largeur attrape la bille le plus souvent.",
+  "bear": "ourson",
+  "train": "train",
+  "duck": "canard",
+  "drum": "tambour",
+  "ball": "ballon",
+  "kite": "cerf-volant"
+}

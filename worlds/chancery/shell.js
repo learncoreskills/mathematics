@@ -1,0 +1,204 @@
+/* global window, document, performance, parent */
+// The Chancery fair frame (shared by every Chancery game, copied in by `npm run game:assemble`). A game calls
+// Fair.play({ competency, make(rand, tier, n), }) and only draws its own round. It talks to the app by messages only.
+// eslint-disable-next-line @typescript-eslint/no-unused-vars -- the game page that copies this frame calls Fair
+var Fair = (function () {
+  "use strict";
+  var V = 1, TOTAL = 5, TRIES = 3;
+  var COMMON = {
+    en: { start: "Play", check: "Check", next: "Next", replay: "Play again", done: "The fair is lit!", score: "{correct} of {total} right first time", paused: "Paused", round: "Round {n} of {total}", more: "Finish your work first, then press Check.", yes: "Yes! Dédé juggles for you.", again: "Not yet. Look, then try again.", reveal: "Here is one that works. Let's go on.", listen: "Read aloud", red: "red", blue: "blue", green: "green", yellow: "yellow", purple: "purple" },
+    fr: { start: "Jouer", check: "Vérifier", next: "Suite", replay: "Rejouer", done: "La fête est illuminée !", score: "{correct} sur {total} réussis du premier coup", paused: "Pause", round: "Manche {n} sur {total}", more: "Termine d'abord, puis appuie sur Vérifier.", yes: "Oui ! Dédé jongle pour toi.", again: "Pas encore. Regarde, puis réessaie.", reveal: "En voici un qui marche. On continue.", listen: "Lire à voix haute", red: "rouge", blue: "bleu", green: "vert", yellow: "jaune", purple: "violet" }
+  };
+  // Every colour has its own shape, so colour is never the only clue.
+  var MARK = { red: "●", blue: "■", green: "▲", yellow: "★", purple: "◆" };
+  var cfg, S, app, st = { lang: "en", seed: 1, tier: 1, paused: false, sound: false };
+  var items = [], at = 0, begun = 0, ended = null, pausedFor = 0, pausedAt = 0, seen = {}, rand, audio;
+
+  function send(m) { m.v = V; parent.postMessage(m, "*"); }
+  function t(key, o) {
+    var own = S[st.lang] || {}, s = own[key] !== undefined ? own[key] : COMMON[st.lang][key];
+    return String(s === undefined ? key : s).replace(/\{(\w+)\}/g, function (_, n) { return o && o[n] !== undefined ? o[n] : ""; });
+  }
+  function clock() { return performance.now() - pausedFor - (st.paused ? performance.now() - pausedAt : 0); }
+  function random(seed) { var s = seed >>> 0; return function () { s = (s + 0x6d2b79f5) >>> 0; var x = s; x = Math.imul(x ^ (x >>> 15), x | 1); x ^= x + Math.imul(x ^ (x >>> 7), x | 61); return ((x ^ (x >>> 14)) >>> 0) / 4294967296; }; }
+  function int(a, b) { return a + Math.floor(rand() * (b - a + 1)); }
+  function pick(list) { return list[Math.floor(rand() * list.length)]; }
+  function shuffle(list) { var a = list.slice(); for (var i = a.length - 1; i > 0; i--) { var j = Math.floor(rand() * (i + 1)), x = a[i]; a[i] = a[j]; a[j] = x; } return a; }
+
+  function el(tag, cls, text) { var e = document.createElement(tag); if (cls) e.className = cls; if (text !== undefined) e.textContent = text; return e; }
+  function add(parentNode) { for (var i = 1; i < arguments.length; i++) if (arguments[i]) parentNode.appendChild(arguments[i]); return parentNode; }
+  function btn(cls, text, onclick) { var b = el("button", cls, text); b.type = "button"; b.onclick = function (e) { if (!st.paused && onclick) { tone(440, 0.04); onclick.call(b, e); } }; return b; }
+  function tone(freq, secs) {
+    if (!st.sound || !window.AudioContext) return;
+    audio = audio || new window.AudioContext();
+    var o = audio.createOscillator(), g = audio.createGain();
+    o.frequency.value = freq; g.gain.value = 0.05; o.connect(g); g.connect(audio.destination); o.start(); o.stop(audio.currentTime + secs);
+  }
+
+  var NS = "http://www.w3.org/2000/svg";
+  function svg(tag, attrs, parentNode) { var e = document.createElementNS(NS, tag); for (var k in attrs) e.setAttribute(k, attrs[k]); if (parentNode) parentNode.appendChild(e); return e; }
+
+  function dede(pose) {
+    var s = svg("svg", { viewBox: "0 0 120 110", class: "dede " + (pose || ""), "aria-hidden": "true" });
+    function o(tag, a) { return svg(tag, a, s); }
+    function die(x, y) { var g = svg("g", { class: "die" }, s); svg("rect", { x: x, y: y, width: 16, height: 16, rx: 4, fill: "var(--paper)", stroke: "var(--ink)", "stroke-width": 2 }, g); svg("circle", { cx: x + 8, cy: y + 8, r: 2.5, fill: "var(--red)" }, g); }
+    o("ellipse", { cx: 36, cy: 102, rx: 18, ry: 6, fill: "var(--frog-dark)" }); o("ellipse", { cx: 84, cy: 102, rx: 18, ry: 6, fill: "var(--frog-dark)" });
+    o("ellipse", { cx: 60, cy: 74, rx: 34, ry: 30, fill: "var(--frog)", stroke: "var(--ink)", "stroke-width": 2 });
+    o("ellipse", { cx: 60, cy: 84, rx: 22, ry: 17, fill: "var(--belly)" });
+    [42, 78].forEach(function (x) { o("circle", { cx: x, cy: 46, r: 12, fill: "var(--frog)", stroke: "var(--ink)", "stroke-width": 2 }); o("circle", { cx: x, cy: 46, r: 7, fill: "var(--paper)" }); o("circle", { cx: x, cy: pose === "shrug" ? 49 : 46, r: 3.5, fill: "var(--ink)" }); });
+    o("path", { d: pose === "shrug" ? "M48 70q12-5 24 0" : "M46 66q14 12 28 0", fill: "none", stroke: "var(--ink)", "stroke-width": 3, "stroke-linecap": "round" });
+    if (pose === "happy") { die(8, 26); die(52, 4); die(96, 26); } else die(92, pose === "shrug" ? 58 : 66);
+    return s;
+  }
+
+  // A round wheel of equal (or weighted) parts. colors: array of colour names or "" for blank.
+  function wheel(colors, onTap, weights) {
+    var s = svg("svg", { viewBox: "-105 -105 210 210", class: "wheel", role: "group" });
+    var w = weights || colors.map(function () { return 1; }), sum = w.reduce(function (a, b) { return a + b; }, 0), from = 0;
+    colors.forEach(function (c, i) {
+      var a0 = (from / sum) * 2 * Math.PI, a1 = ((from += w[i]) / sum) * 2 * Math.PI;
+      var p = function (a) { return (100 * Math.sin(a)).toFixed(2) + " " + (-100 * Math.cos(a)).toFixed(2); };
+      var path = svg("path", { d: "M0 0L" + p(a0) + "A100 100 0 " + (a1 - a0 > Math.PI ? 1 : 0) + " 1 " + p(a1) + "Z", fill: c ? "var(--" + c + ")" : "var(--paper)", "aria-label": (i + 1) + " " + (c ? t(c) : "") }, s);
+      if (onTap) { path.setAttribute("tabindex", "0"); path.setAttribute("role", "button"); path.onclick = function () { if (!st.paused) onTap(i); }; path.onkeydown = function (e) { if (e.key === "Enter" || e.key === " ") { e.preventDefault(); path.onclick(); } }; }
+      var mid = (a0 + a1) / 2;
+      if (c) { var tx = svg("text", { x: (62 * Math.sin(mid)).toFixed(1), y: (-62 * Math.cos(mid) + 7).toFixed(1), "text-anchor": "middle", "font-size": 20, fill: "var(--paper)", "pointer-events": "none" }, s); tx.textContent = MARK[c]; }
+    });
+    return s;
+  }
+
+  // Cards sorted into bins: tap a card, then a bin (also works by drag). Returns { node, value() } where value is
+  // "cardId:binId,..." in card order, or null while a card is still waiting.
+  function sorter(cards, bins) {
+    var where = {}, held = null, node = el("div"), tray = el("div", "row"), shelf = el("div", "row");
+    node.style.width = "100%"; node.style.display = "flex"; node.style.flexDirection = "column"; node.style.gap = "10px";
+    function place(bin) { if (held === null) return; where[held] = bin; held = null; draw(); }
+    function face(c) {
+      var b = btn("card", undefined, function () { held = held === c.id ? null : c.id; draw(); });
+      if (c.pic !== undefined) add(b, typeof c.pic === "string" ? el("span", "pic", c.pic) : c.pic);
+      if (c.text) add(b, el("span", "", c.text));
+      if (c.label) b.setAttribute("aria-label", c.label);
+      b.setAttribute("aria-pressed", held === c.id ? "true" : "false"); b.draggable = true;
+      b.ondragstart = function (e) { held = c.id; if (e.dataTransfer) e.dataTransfer.setData("text/plain", c.id); };
+      return b;
+    }
+    function draw() {
+      tray.textContent = ""; shelf.textContent = "";
+      cards.forEach(function (c) { if (where[c.id] === undefined) add(tray, face(c)); });
+      bins.forEach(function (bin) {
+        var box = el("div", "bin"), head = btn("head", bin.label, function () { place(bin.id); });
+        box.ondragover = function (e) { e.preventDefault(); }; box.ondrop = function (e) { e.preventDefault(); place(bin.id); };
+        add(box, head);
+        cards.forEach(function (c) { if (where[c.id] === bin.id) add(box, face(c)); });
+        add(shelf, box);
+      });
+    }
+    add(node, tray, shelf); draw();
+    return { node: node, value: function () { var out = []; for (var i = 0; i < cards.length; i++) { if (where[cards[i].id] === undefined) return null; out.push(cards[i].id + ":" + where[cards[i].id]); } return out.join(","); } };
+  }
+
+  // A row of minus / value / plus.
+  function stepper(label, min, max, start, step, onChange) {
+    var v = start, row = el("div", "row"), out = el("span", "chip", String(v));
+    function move(d) { v = Math.min(max, Math.max(min, v + d)); out.textContent = String(v); if (onChange) onChange(v); }
+    var less = btn("", "−", function () { move(-step); }), more = btn("", "+", function () { move(step); });
+    less.setAttribute("aria-label", label + " −"); more.setAttribute("aria-label", label + " +");
+    add(row, el("span", "", label), less, out, more);
+    return { node: row, value: function () { return v; } };
+  }
+
+  // A choice among a few buttons; value() is the chosen id or null.
+  function choice(options, onChange) {
+    var v = null, row = el("div", "row");
+    options.forEach(function (o) {
+      var b = btn("card", undefined, function () { v = o.id; Array.prototype.forEach.call(row.children, function (x) { x.setAttribute("aria-pressed", x === b ? "true" : "false"); }); if (onChange) onChange(v); });
+      if (o.pic !== undefined) add(b, typeof o.pic === "string" ? el("span", "pic", o.pic) : o.pic);
+      if (o.text !== undefined) add(b, el("span", "", o.text));
+      b.setAttribute("aria-pressed", "false"); add(row, b);
+    });
+    return { node: row, value: function () { return v; } };
+  }
+
+  // A strip of equal units, for showing shares side by side.
+  function bar(colors) { var b = el("div", "bar"); colors.forEach(function (c) { var s = el("span"); s.style.flex = "1"; if (c) s.style.background = "var(--" + c + ")"; add(b, s); }); return b; }
+
+  function speak(text) { if (window.speechSynthesis && window.SpeechSynthesisUtterance) { window.speechSynthesis.cancel(); var u = new window.SpeechSynthesisUtterance(text); u.lang = st.lang; window.speechSynthesis.speak(u); } }
+
+  function centre(title, text, action, onclick, pose) {
+    var c = el("div", "center"); app.textContent = "";
+    add(c, dede(pose), el("h1", "", title), el("p", "", text), btn("primary", action, onclick)); add(app, c);
+  }
+
+  function firstTry() { return items.filter(function (i) { return i.correct && i.attempts === 1; }).length; }
+  function result(final) { return { type: "result", score: items.length ? firstTry() / items.length : 0, items: items.length, correct: firstTry(), total: TOTAL, durationMs: begun ? Math.ceil((ended === null ? clock() : ended) - begun) : 0, final: final }; }
+
+  function start() { items = []; at = 0; ended = null; seen = {}; rand = random(st.seed); begun = clock(); show(); }
+
+  function nextRound() {
+    var r, n = 0;
+    do r = cfg.make(st.tier, at); while (seen[r.id] && ++n < 200);
+    if (seen[r.id]) r.id = r.id + "~" + at;
+    seen[r.id] = 1; return r;
+  }
+
+  function show() {
+    var r = nextRound(), tries = 0, asked = clock(), over = false;
+    app.textContent = "";
+    var lights = el("div", "lights"); lights.setAttribute("aria-label", t("round", { n: at + 1, total: TOTAL }));
+    for (var i = 0; i < TOTAL; i++) add(lights, el("span", i < at ? "on" : "", "🏮"));
+    var goal = el("div", "goal panel"), words = el("p", "", r.goal), listen = btn("", "🔊", function () { speak(r.goal); });
+    listen.setAttribute("aria-label", t("listen")); add(goal, words, listen);
+    var board = el("div", "counter"), foot = el("div", "foot"), say = el("div", "say panel"), actions = el("div", "row");
+    say.setAttribute("role", "status");
+    var frog = dede(""), check = btn("primary", t("check"), judge);
+    function pose(p) { var f = dede(p); foot.replaceChild(f, frog); frog = f; }
+    function judge() {
+      if (over) return;
+      var given = r.answer();
+      if (given === null || given === undefined || given === "") { say.textContent = t("more"); return; }
+      tries++;
+      var ok = !!r.judge(given);
+      if (!ok && tries < TRIES) { pose("shrug"); tone(160, 0.2); say.textContent = t("again"); if (r.explain) { var w = r.explain(given); if (w) say.textContent = w; } return; }
+      over = true; check.disabled = true; pose(ok ? "happy" : "shrug"); tone(ok ? 660 : 200, 0.2);
+      if (!ok && r.explain) r.explain(given);
+      say.textContent = ok ? (r.praise || t("yes")) : t("reveal") + " " + (r.solution || "");
+      if (r.celebrate) r.celebrate(ok);
+      var item = { type: "item", competencyId: cfg.competency, questionId: r.id, correct: ok, attempts: tries, hintsUsed: 0, correctAnswer: ok ? String(given) : String(r.example), submittedAnswer: String(given), timeMs: Math.round(clock() - asked) };
+      items.push(item); send(item);
+      var next = btn("primary", t("next"), function () { at++; if (at < TOTAL) show(); else finish(); });
+      add(actions, next); next.focus();
+    }
+    add(actions, check); add(foot, frog, say);
+    add(app, lights, goal, board, actions, foot);
+    r.show(board, function (text) { say.textContent = text; });
+  }
+
+  function finish() { ended = clock(); centre(t("done"), t("score", { correct: firstTry(), total: TOTAL }), t("replay"), start, "happy"); send(result(true)); }
+
+  function pause(on) {
+    if (on === st.paused) return;
+    if (on) pausedAt = performance.now(); else pausedFor += performance.now() - pausedAt;
+    st.paused = on;
+    if (on) { var o = el("div", "overlay", t("paused")); o.id = "overlay"; o.setAttribute("role", "status"); document.body.appendChild(o); }
+    else { var x = document.getElementById("overlay"); if (x) x.remove(); }
+  }
+
+  function play(config) {
+    cfg = config; app = document.getElementById("app");
+    S = JSON.parse(document.getElementById("strings").textContent);
+    window.addEventListener("message", function (e) {
+      var m = e.data; if (e.source !== parent || !m || m.v !== V) return;
+      if (m.type === "init") {
+        st.lang = m.lang === "fr" ? "fr" : "en"; st.seed = m.seed | 0; st.tier = Math.min(3, Math.max(1, m.tier | 0)); st.sound = !!m.sound;
+        document.documentElement.lang = st.lang; document.title = t("label"); document.body.className = m.reducedMotion ? "rm" : "";
+        rand = random(st.seed);
+        centre(t("label"), t("intro"), t("start"), start); send({ type: "ready" });
+      } else if (m.type === "pause") pause(true);
+      else if (m.type === "resume") pause(false);
+      else if (m.type === "getResult") send(result(ended !== null));
+    });
+    window.addEventListener("error", function (e) { send({ type: "error", message: String(e.message || "error") }); });
+    send({ type: "hello" });
+  }
+
+  return { play: play, t: t, el: el, add: add, btn: btn, svg: svg, wheel: wheel, sorter: sorter, stepper: stepper, choice: choice, bar: bar, dede: dede, int: int, pick: pick, shuffle: shuffle, MARK: MARK, lang: function () { return st.lang; } };
+})();

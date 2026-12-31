@@ -1,4 +1,12 @@
 {
-  "label": "Chance Line",
-  "description": "Put events on the 0 to 1 line, from impossible to certain."
+  "label": "Chance Gates",
+  "intro": "Light the lantern road from 0 to 1.",
+  "goal": "Tap a card, then its exact spot on the road from 0 to 1.",
+  "impossible": "impossible",
+  "unlikely": "unlikely",
+  "even": "even chance",
+  "likely": "likely",
+  "certain": "certain",
+  "spot": "spot",
+  "why": "The yellow part of each strip shows how far along the road the card goes."
 }

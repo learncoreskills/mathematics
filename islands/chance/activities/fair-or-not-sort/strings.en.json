@@ -1,3 +1,18 @@
 {
-  "label": "Fair or Not Sort"
+  "label": "Unfair Booth Repair",
+  "intro": "This booth is not fair. Find out why and mend the wheel.",
+  "goal": "Tap the colour that had the best chance. Then move the dividers until every colour has the same chance.",
+  "past": "Past winners:",
+  "wheel": "The booth wheel",
+  "spin": "Spin for fun",
+  "landed": "It stopped on {c}. Just for fun!",
+  "step1": "1. Best chance at the start:",
+  "step2": "2. Pick a divider, then move it.",
+  "divider": "divider",
+  "back": "Move back",
+  "forward": "Move forward",
+  "whyBest": "Look at the lengths: which colour had the biggest slice at the start?",
+  "whySize": "Laid on each other, the slices are not the same length yet.",
+  "praise": "Yes! Same size slices, same chance. The booth is fair.",
+  "solution": "The best chance was {c}; then every colour needs {n} parts."
 }

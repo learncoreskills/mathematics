@@ -1,4 +1,17 @@
 {
-  "label": "Two Dice Grid",
-  "description": "Paint the squares of a two-dice table that match a rule, then read the chance."
+  "label": "Grid Highlighter",
+  "intro": "Light every square that fits, then write its chance as a fraction.",
+  "goal": "Red die across, blue die down. Light every square with {e}. Then make the fraction: lit squares over all squares.",
+  "double": "two equal numbers (a double)",
+  "sum": "a total of {k}",
+  "diff": "a difference of {k}",
+  "above": "a total above {k}",
+  "below": "a total below {k}",
+  "one": "at least one {k}",
+  "cell": "red {a}, blue {b}",
+  "top": "Top",
+  "bottom": "Bottom",
+  "cells": "Dashed squares are missing. Red squares do not fit.",
+  "frac": "The lights are right: {c} squares out of 36. Check your fraction.",
+  "solution": "{c} squares out of 36 fit."
 }

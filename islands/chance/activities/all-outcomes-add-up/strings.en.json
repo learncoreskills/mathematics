@@ -1,4 +1,13 @@
 {
-  "label": "All Outcomes Add Up",
-  "description": "Fill in the missing chances so that all of them add up to 1."
+  "label": "Make It Add to One",
+  "intro": "All the chances of the bag together fill the whole moon.",
+  "goal": "The bag holds only these colours. Which fraction is missing? Give it in its simplest form.",
+  "goalTwo": "The two missing colours have the same chance. Which fraction does each one have? Simplest form.",
+  "top": "Top",
+  "bottom": "Bottom",
+  "more": "Set the fraction first. If it can be made simpler, simplify it.",
+  "big": "Too big: the slice overlaps. The whole moon is 1.",
+  "small": "Too small: a gap stays in the moon.",
+  "over": "It overlaps!",
+  "solution": "The missing fraction is {f}."
 }

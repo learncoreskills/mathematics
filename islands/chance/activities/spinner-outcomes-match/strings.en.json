@@ -1,3 +1,9 @@
 {
-  "label": "Spinner Outcomes Match"
+  "label": "Spinner Pairs",
+  "intro": "Each wheel has a list of the colours it can land on. Find the pairs.",
+  "goal": "Tap a wheel, then the list of every colour it can land on. One list is extra.",
+  "spinner": "Wheel {n}",
+  "list": "List {n}",
+  "why_missing": "This wheel can land on {c}, but the list does not say so. Look for thin slices.",
+  "why_extra": "The list says {c}, but this wheel has no {c}."
 }

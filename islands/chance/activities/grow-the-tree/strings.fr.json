@@ -1,4 +1,21 @@
 {
   "label": "Fais pousser l'arbre",
-  "description": "Donne à chaque feuille d'un arbre sa chance en multipliant le long de ses branches."
+  "intro": "Fais pousser une branche pour chaque façon possible.",
+  "goal": "Fais pousser l'arbre pour {list}. Touche un bout, puis ajoute ses graines. Ensuite, compte les brindilles du bout.",
+  "then": " puis ",
+  "the_coin": "une pièce",
+  "the_bag": "une perle rouge ou bleue",
+  "the_spin": "une roue de 3 couleurs",
+  "the_pet": "une carte chat ou poisson",
+  "trunk": "tronc",
+  "frog": "grenouille",
+  "star": "étoile",
+  "cat": "chat",
+  "fish": "poisson",
+  "pods": "Graines de l'étape {s} :",
+  "cut": "✂ Couper une branche",
+  "ends": "Brindilles du bout",
+  "shape": "Au bout qui se balance, une branche manque ou est en double.",
+  "count": "L'arbre est juste. Recompte les brindilles du bout.",
+  "solution": "L'arbre a {n} brindilles au bout."
 }

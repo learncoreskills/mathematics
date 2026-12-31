@@ -1,4 +1,14 @@
 {
-  "label": "Plus d'essais",
-  "description": "Classe des résultats d'expériences du plus éloigné au plus proche de la prévision."
+  "label": "Les dossiers de l’enquête",
+  "intro": "Ouvre les dossiers. Quel dé faut-il examiner de près ?",
+  "goal": "Ouvre les dossiers, puis choisis la plus forte raison de soupçonner un dé.",
+  "open": "Ouvrir le dossier {n}",
+  "suspect": "Soupçonner le dé {n}",
+  "data": "{k} six en {n} lancers",
+  "line": "ligne pointillée : 1 sur 6",
+  "solve": "Le dossier {n} donne la plus forte raison.",
+  "often": "un dé équilibré fait ça ou plus environ {k} fois sur 100",
+  "never": "un dé équilibré fait ça moins de 1 fois sur 100",
+  "why": "Loin de 1 sur 6, après beaucoup de lancers : c’est l’indice le plus fort. Ce n’est pas une preuve.",
+  "closer": "À examiner"
 }

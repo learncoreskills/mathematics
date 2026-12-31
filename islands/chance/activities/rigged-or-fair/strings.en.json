@@ -1,4 +1,12 @@
 {
-  "label": "Rigged or Fair",
-  "description": "Sort games into the fair ones and the rigged ones by counting the ways to win."
+  "label": "Share the Sums",
+  "intro": "Share the totals so that both players have the same chance.",
+  "goal": "Two dice with {x} and {y} faces. Tap each total to give it to player A or B. Each player needs {h} squares.",
+  "goalFixed": "Dice with {x} and {y} faces. Some totals are locked. Share the others so each player gets {h} squares.",
+  "token": "Total {t}",
+  "playerA": "player A",
+  "playerB": "player B",
+  "tally": "Each player needs {h} squares. Count the colours.",
+  "towers": "Look at the two towers: each one needs {h} squares.",
+  "solution": "One fair way: player A takes {l}."
 }

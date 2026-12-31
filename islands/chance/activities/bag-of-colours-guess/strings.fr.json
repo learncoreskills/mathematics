@@ -1,4 +1,12 @@
 {
-  "label": "Devine la couleur",
-  "description": "Regarde dans un sac et devine quelle couleur sortira le plus souvent. Pas de mauvaise réponse à craindre."
+  "label": "Le panneau à l’épreuve",
+  "intro": "Le panneau dit-il vrai ? Regarde la roue et tamponne-le.",
+  "goal_always": "Le panneau dit : toujours {c}. Vrai ou faux ?",
+  "goal_never": "Le panneau dit : jamais {c}. Vrai ou faux ?",
+  "true": "Vrai",
+  "false": "Faux",
+  "spin": "Tourner",
+  "which": "Touche une part qui contredit le panneau.",
+  "part": "Part {n}",
+  "unrolled": "Regarde chaque part, une par une."
 }

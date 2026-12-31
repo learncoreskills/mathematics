@@ -1,3 +1,10 @@
 {
-  "label": "Chances et probabilité"
+  "label": "La course des escargots",
+  "intro": "Chaque escargot avance quand la roue s’arrête sur sa couleur. Fais ton choix !",
+  "goal": "Touche l’escargot qui a le plus de chances de gagner, puis appuie sur Vérifier. Tu peux tourner la roue pour voir la course.",
+  "spin": "Tourner",
+  "moves": "L’escargot {c} avance !",
+  "happens": "Ça peut arriver. Ton choix reste bon.",
+  "praise": "Oui ! Cet escargot a le plus de parts sur la roue. Il peut quand même perdre une course.",
+  "why": "L’escargot {c} a le plus de parts : {k} sur {p}."
 }

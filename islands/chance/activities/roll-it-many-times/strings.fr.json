@@ -1,4 +1,8 @@
 {
-  "label": "Lance-le très souvent",
-  "description": "Range des séries de 10, 100, 1000 essais selon leur proximité avec la théorie."
+  "label": "Combien de lancers ?",
+  "intro": "Trois graphiques de dés ont perdu leur étiquette. Raccroche-les.",
+  "goal": "Un dé équilibré à {f} faces a été lancé un nombre de fois différent pour chaque graphique. Accroche à chacun le nombre de lancers qu'il a sans doute eu.",
+  "theory": "Ce qu'on attend",
+  "tag": "Graphique {l} : {n} lancers",
+  "gaps": "Les écarts orange montrent la distance avec la ligne en pointillés. Avec beaucoup de lancers, les écarts sont souvent petits."
 }

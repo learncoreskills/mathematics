@@ -1,4 +1,11 @@
 {
-  "label": "Détective du dé truqué",
-  "description": "Lis le décompte de lancers de dé et trie les dés équitables et les dés truqués."
+  "label": "Le bouton des essais",
+  "intro": "Tourne le bouton et regarde dix essais se calmer.",
+  "goal": "Choisis le plus petit nombre de lancers où les dix graphiques restent entre {a} et {b} sur 100, dans ces dix essais.",
+  "band": "Faces, sur 100 : bande de {a} à {b}",
+  "rolls": "{n} lancers",
+  "chart": "essai {n} : {v} sur 100",
+  "solve": "{n} lancers est le plus petit nombre qui marche ici.",
+  "smaller": "Les dix restent dans la bande, mais un réglage plus petit marche aussi.",
+  "outside": "Les graphiques entourés sortent de la bande. Essaie plus de lancers."
 }

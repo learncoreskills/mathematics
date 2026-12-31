@@ -1,3 +1,16 @@
 {
-  "label": "La ligne des mots de chance"
+  "label": "Le pont des mots du hasard",
+  "intro": "Construis le pont : pose chaque carte sur la bonne planche.",
+  "goal": "Sera-ce rouge ? Touche une carte, puis une planche. Probable : plus de la moitié. Peu probable : moins de la moitié.",
+  "impossible": "impossible",
+  "unlikely": "peu probable",
+  "likely": "probable",
+  "certain": "certain",
+  "card_wheel": "roue : {r} parts rouges sur {n}",
+  "card_bag": "sac : {r} billes rouges sur {n}",
+  "why": "Le rouge, c’est {r} sur {n}.",
+  "why_impossible": "Il n’y a aucun rouge.",
+  "why_unlikely": "Il y a du rouge, mais moins que la moitié.",
+  "why_likely": "C’est plus que la moitié, mais pas tout.",
+  "why_certain": "Tout est rouge."
 }

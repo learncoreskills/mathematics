@@ -1,3 +1,14 @@
 {
-  "label": "Fair Spinner"
+  "label": "Twice as Lucky",
+  "intro": "Move the divider so one colour gets more chances than the other.",
+  "goal2": "Make {a} twice as likely as {b}.",
+  "goal3": "Make {a} three times as likely as {b}.",
+  "green_fixed": "The green slice stays.",
+  "wheel": "Wheel with tick marks",
+  "move": "Move the divider",
+  "back": "Move back",
+  "forward": "Move forward",
+  "long": "The copies of {b} go past {a}: {a} needs to be bigger.",
+  "short": "The copies of {b} stop before the end of {a}: {a} is too big.",
+  "praise": "Yes! The copies fit exactly over {a}."
 }

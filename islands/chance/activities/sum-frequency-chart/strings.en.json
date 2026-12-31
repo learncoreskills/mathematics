@@ -1,4 +1,18 @@
 {
-  "label": "Sum Frequency Chart",
-  "description": "Put the sums of two dice in order by how many pairs make them."
+  "label": "Sum Columns",
+  "intro": "Sort the pairs of dice into columns, then read the chart.",
+  "goalMost": "Two dice with {n} faces. Put each pair above its {w}. Then tap the {w} that comes up most often.",
+  "goalCount": "Two dice with {n} faces. Put each pair above its {w}. Then tap a {w} made by exactly {k} pairs.",
+  "sum": "total",
+  "diff": "difference",
+  "whereSum": "Tap its total.",
+  "whereDiff": "Tap its difference.",
+  "fly": "Let the other tiles fly in",
+  "askMost": "Which column is the tallest? Tap its number.",
+  "askCount": "Tap a column with exactly {k} tiles.",
+  "total": "Column {s}",
+  "countSum": "Count the pips: {a} and {b} make {s}.",
+  "countDiff": "Count the pips: between {a} and {b} there are {s}.",
+  "tall": "Column {s} holds {k} tiles. Count the other columns too.",
+  "solution": "Answer: {s}."
 }

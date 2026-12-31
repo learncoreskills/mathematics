@@ -1,3 +1,13 @@
 {
-  "label": "Fairness Lab"
+  "label": "Slice Stacker",
+  "intro": "Lift the cake slices onto the plate and compare the chances.",
+  "goal": "Tap slices to stack them on the plate. Then say, for each pair of colours: same chance or not?",
+  "cake": "The cake wheel",
+  "plate": "The stacking plate",
+  "step1": "Lift a slice (tap again to put it back):",
+  "lift": "Slice {c}, size {n}",
+  "same": "Same chance",
+  "notSame": "Not the same",
+  "why": "Joined together: {a} fills {m} of 12, {b} fills {n} of 12.",
+  "praise": "Yes! Only the total size of a colour counts, not how many slices it has."
 }

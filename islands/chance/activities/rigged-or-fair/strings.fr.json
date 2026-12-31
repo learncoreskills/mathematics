@@ -1,4 +1,12 @@
 {
-  "label": "Truqué ou équitable ?",
-  "description": "Trie des jeux en jeux équitables et jeux truqués en comptant les façons de gagner."
+  "label": "Partage les sommes",
+  "intro": "Partage les sommes pour que les deux joueurs aient la même chance.",
+  "goal": "Deux dés à {x} et {y} faces. Touche chaque somme pour la donner au joueur A ou B. Chaque joueur doit avoir {h} cases.",
+  "goalFixed": "Dés à {x} et {y} faces. Des sommes sont bloquées. Partage les autres pour que chaque joueur ait {h} cases.",
+  "token": "Somme {t}",
+  "playerA": "joueur A",
+  "playerB": "joueur B",
+  "tally": "Chaque joueur a besoin de {h} cases. Compte les couleurs.",
+  "towers": "Regarde les deux tours : chacune doit avoir {h} cases.",
+  "solution": "Une façon juste : le joueur A prend {l}."
 }

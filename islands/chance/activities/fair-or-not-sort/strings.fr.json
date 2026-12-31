@@ -1,3 +1,18 @@
 {
-  "label": "Équitable ou non"
+  "label": "La roue à réparer",
+  "intro": "Ce stand n’est pas équitable. Trouve pourquoi et répare la roue.",
+  "goal": "Touche la couleur qui avait le plus de chances. Puis déplace les séparations pour que chaque couleur ait la même chance.",
+  "past": "Les derniers gagnants :",
+  "wheel": "La roue du stand",
+  "spin": "Tourner pour s’amuser",
+  "landed": "Elle s’arrête sur {c}. Juste pour s’amuser !",
+  "step1": "1. Le plus de chances au départ :",
+  "step2": "2. Choisis une séparation, puis déplace-la.",
+  "divider": "séparation",
+  "back": "Reculer",
+  "forward": "Avancer",
+  "whyBest": "Regarde les longueurs : quelle couleur avait la plus grande part au départ ?",
+  "whySize": "Posées l’une sous l’autre, les parts n’ont pas encore la même longueur.",
+  "praise": "Oui ! Des parts égales, des chances égales. Le stand est équitable.",
+  "solution": "La meilleure chance était {c} ; puis chaque couleur doit avoir {n} parts."
 }

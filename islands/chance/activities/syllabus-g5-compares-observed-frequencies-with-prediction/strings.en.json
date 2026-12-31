@@ -1,3 +1,13 @@
 {
-  "label": "Predictions and Experiments"
+  "label": "Surprise Alarm",
+  "intro": "A tricky clerk brings logs. Which one is very surprising?",
+  "goal": "How many heads do you expect in 50 tosses? Toss, then tap the log that would be very surprising.",
+  "expected": "Heads expected",
+  "toss": "Toss 50 times",
+  "got": "You got {k} heads.",
+  "yours": "Your tosses",
+  "log": "Log {n}: {k} heads",
+  "solve": "Expect 25. Log {n}, with {k} heads, is very surprising.",
+  "whyHalf": "A coin has two equal sides, so we expect half of 50.",
+  "why": "The dashed line is 25. Ordinary logs stay near it."
 }

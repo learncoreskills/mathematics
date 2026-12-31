@@ -1,4 +1,14 @@
 {
-  "label": "Roue équitable",
-  "description": "Ajoute des secteurs pour que chaque couleur ait la même chance."
+  "label": "Le découpeur de roue",
+  "intro": "Découpe la roue pour que chaque joueur ait la même chance.",
+  "goal": "{p} joueurs : choisis un découpoir, coupe, puis touche les assiettes pour distribuer toutes les parts équitablement.",
+  "goalBan": "{p} joueurs, mais le découpoir de {n} est cassé. Coupe et distribue toutes les parts équitablement.",
+  "pieces": "roue coupée en {n}",
+  "cutter": "couper en {n}",
+  "cut": "Couper",
+  "back": "Reprendre",
+  "plate": "joueur {n}, {k} parts",
+  "solve": "Coupe en {c} et donne {k} à chaque joueur.",
+  "left": "Il reste {k} parts à distribuer.",
+  "why": "{c} parts pour {p} joueurs : chacun doit en avoir autant. L’assiette en pointillés en a moins."
 }

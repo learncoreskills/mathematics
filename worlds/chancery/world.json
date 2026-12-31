@@ -1,0 +1,22 @@
+{
+  "id": "chancery",
+  "name": { "en": "Chancery", "fr": "Chancery" },
+  "subjectArea": "probability",
+  "mood": "A night fair of spinners, lucky bags and lanterns that grows with the child: warm, curious, never a gamble.",
+  "mascot": "🐸",
+  "props": ["🎲", "🏮", "🎡", "👜", "🎫"],
+  "voice": "Dédé the dice frog guesses first, then finds out with you. Playful and calm. Say guess, never bet. Celebrate trying.",
+  "rules": [
+    "Use only the theme tokens (var(--...)) for colour; never write a colour literal.",
+    "A random result never decides whether the child was right.",
+    "Every colour also carries a shape, so colour alone never matters."
+  ],
+  "variants": {
+    "meadow": { "--bg-top": "#1f2a5c", "--bg-mid": "#3b4f8f", "--ground": "#3f7d55" },
+    "square": { "--bg-top": "#2b1f5c", "--bg-mid": "#5a3f8f", "--ground": "#8a6a5a" },
+    "dunes": { "--bg-top": "#2a2350", "--bg-mid": "#7a4a6e", "--ground": "#c9975a" },
+    "fields": { "--bg-top": "#172f4f", "--bg-mid": "#2f6a7a", "--ground": "#5b8a46" },
+    "orchard": { "--bg-top": "#1c2b4a", "--bg-mid": "#46557f", "--ground": "#4f6f3f" },
+    "treetop": { "--bg-top": "#120f33", "--bg-mid": "#2f2a66", "--ground": "#4a3426" }
+  }
+}

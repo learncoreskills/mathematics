@@ -1,3 +1,13 @@
 {
-  "label": "Le sac de même couleur"
+  "label": "Le sac à souhaits",
+  "intro": "Remplis le sac pour que le souhait se réalise.",
+  "goal": "Réalise les souhaits. Mets au moins {n} billes dans le sac. Touche une bille du sac pour la retirer.",
+  "bowl": "Bol de billes",
+  "w_certain": "{c} : certain",
+  "w_impossible": "{c} : impossible",
+  "w_possible": "{c} : possible, pas certain",
+  "why_certain": "Pour que le {c} soit certain, toutes les billes doivent être de la couleur {c}.",
+  "why_impossible": "Pour que le {c} soit impossible, il ne faut aucune bille de la couleur {c}.",
+  "why_possible": "Il faut au moins une bille de la couleur {c} et au moins une d’une autre couleur.",
+  "pulled": "Tu tires une bille : {c} !"
 }

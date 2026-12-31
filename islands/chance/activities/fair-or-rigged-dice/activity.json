@@ -1,15 +1,29 @@
 {
   "id": "fair-or-rigged-dice",
-  "version": "2.0.0",
+  "version": "3.0.0",
   "interfaceVersion": 1,
-  "format": "choice",
+  "format": "game",
   "grade": "G3",
   "competencyIds": [
     "math.probability.lists-outcomes-and-judges-equally-likely"
   ],
   "tiers": [
     1,
-    2
+    2,
+    3
   ],
-  "icon": "🎲"
+  "icon": "🎲",
+  "defaults": {
+    "questionCount": 5
+  },
+  "estimatedMinutes": 4,
+  "game": {
+    "protocol": 1,
+    "world": "chancery",
+    "variant": "dunes",
+    "languages": [
+      "en",
+      "fr"
+    ]
+  }
 }

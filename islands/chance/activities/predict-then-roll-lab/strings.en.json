@@ -1,4 +1,14 @@
 {
-  "label": "Two Dice Lab",
-  "description": "Count the ways to make a total with two dice and predict how often it comes up."
+  "label": "Closest Guess Ladder",
+  "intro": "Which result came closest to the guess?",
+  "goal": "Put each card on a rung. The smallest gap between guess and result goes at the bottom.",
+  "goalPct": "The number of rolls changes: compare the gaps in percent. Smallest gap at the bottom.",
+  "guess": "guess",
+  "result": "result",
+  "rolls": "{n} rolls",
+  "same": "{n} rolls",
+  "closest": "closest",
+  "furthest": "furthest",
+  "solve": "From the bottom: {list}.",
+  "why": "Each yellow bar is only the gap. The shortest goes at the bottom."
 }

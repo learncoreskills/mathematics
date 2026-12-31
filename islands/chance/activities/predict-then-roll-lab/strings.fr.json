@@ -1,4 +1,14 @@
 {
-  "label": "Labo des deux dés",
-  "description": "Compte les façons de faire un total avec deux dés et prévois sa fréquence."
+  "label": "L’échelle des écarts",
+  "intro": "Quel résultat est le plus près de la prévision ?",
+  "goal": "Place chaque carte sur un barreau. Le plus petit écart entre prévision et résultat va en bas.",
+  "goalPct": "Le nombre de lancers change : compare les écarts en pourcentage. Le plus petit écart en bas.",
+  "guess": "prévision",
+  "result": "résultat",
+  "rolls": "{n} lancers",
+  "same": "{n} lancers",
+  "closest": "le plus près",
+  "furthest": "le plus loin",
+  "solve": "En partant du bas : {list}.",
+  "why": "Chaque barre jaune montre seulement l’écart. La plus courte va en bas."
 }

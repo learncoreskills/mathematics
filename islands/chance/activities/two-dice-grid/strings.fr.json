@@ -1,4 +1,17 @@
 {
-  "label": "La grille des deux dés",
-  "description": "Colorie les cases d'un tableau à deux dés qui suivent une règle, puis lis la chance."
+  "label": "La grille aux lucioles",
+  "intro": "Allume chaque case qui convient, puis écris sa chance en fraction.",
+  "goal": "Dé rouge en haut, dé bleu sur le côté. Allume chaque case avec {e}. Puis fais la fraction : cases allumées sur toutes les cases.",
+  "double": "deux nombres égaux (un doublé)",
+  "sum": "une somme de {k}",
+  "diff": "une différence de {k}",
+  "above": "une somme plus grande que {k}",
+  "below": "une somme plus petite que {k}",
+  "one": "au moins un {k}",
+  "cell": "rouge {a}, bleu {b}",
+  "top": "En haut",
+  "bottom": "En bas",
+  "cells": "Les cases en pointillés manquent. Les cases rouges ne conviennent pas.",
+  "frac": "Les lumières sont justes : {c} cases sur 36. Vérifie ta fraction.",
+  "solution": "{c} cases sur 36 conviennent."
 }

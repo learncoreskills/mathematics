@@ -1,4 +1,9 @@
 {
-  "label": "Spinner Chances",
-  "description": "Name the chance of a spinner colour as a fraction of all the sectors."
+  "label": "Colour the Wheel",
+  "intro": "Paint the apple wheel to match the tag.",
+  "goal": "Paint the wheel so the chance is: {tag}.",
+  "part": "part {n}",
+  "yours": "your wheel",
+  "solve": "Paint {k} of the {n} parts {c}.",
+  "why": "The wheel has {n} equal parts. Make your strip match the tag strip."
 }

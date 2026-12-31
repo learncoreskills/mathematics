@@ -1,0 +1,18 @@
+{
+  "label": "Le sac du magicien",
+  "intro": "Remplis le sac comme le demande la carte du magicien.",
+  "star": "étoile",
+  "moon": "lune",
+  "add": "Ajouter une",
+  "remove": "Enlever une",
+  "full": "Le sac est plein.",
+  "want_certain": "C’est sûr : on tire une {a}.",
+  "want_impossible": "Impossible de tirer une {a}.",
+  "want_maybe": "On peut tirer une {a}, ou pas.",
+  "want_more": "Une {a} peut sortir, mais les {b}s doivent être plus nombreuses que les {a}s.",
+  "atleast": "Mets-en {n} ou plus.",
+  "why_certain": "Il ne faut que des {a}s.",
+  "why_impossible": "Il ne faut aucune {a}.",
+  "why_maybe": "Il faut les deux : une étoile et une lune.",
+  "why_more": "Mets des {a}s, mais plus de {b}s."
+}

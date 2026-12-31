@@ -1,4 +1,14 @@
 {
-  "label": "Détective de la chance",
-  "description": "Décide quels résultats relèvent du simple hasard et lesquels semblent suspects."
+  "label": "Le chasseur de séries",
+  "intro": "La pièce est tombée bien des fois. Lis son long ruban comme un détective.",
+  "goal": "{n} lancers. Touche la première et la dernière pièce de la plus longue série. Compte les grenouilles. Puis : qu'est-ce qui a le plus de chances ensuite ?",
+  "share": "Part de grenouilles",
+  "next": "Au prochain lancer, le plus probable :",
+  "frog": "grenouille",
+  "star": "étoile",
+  "same": "pareil",
+  "memory": "Regarde la pièce : deux côtés égaux. Elle ne se souvient pas de la série.",
+  "frogs": "Recompte les grenouilles sur le ruban.",
+  "run": "Il y a une série plus longue, ou ton choix contient les deux faces.",
+  "solution": "Plus longue série : {k}. Grenouilles : {f} sur {n}. Prochain lancer : la même chance pour les deux."
 }

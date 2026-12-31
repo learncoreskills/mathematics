@@ -1,4 +1,9 @@
 {
-  "label": "Chances de la roue",
-  "description": "Nomme la chance d'une couleur de la roue en fraction de tous les secteurs."
+  "label": "Peins la roue",
+  "intro": "Peins la roue-pomme comme sur l’étiquette.",
+  "goal": "Peins la roue pour que la chance soit : {tag}.",
+  "part": "part {n}",
+  "yours": "ta roue",
+  "solve": "Peins {k} des {n} parts en {c}.",
+  "why": "La roue a {n} parts égales. Fais que ta bande soit comme celle de l’étiquette."
 }

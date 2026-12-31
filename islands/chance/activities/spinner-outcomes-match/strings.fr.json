@@ -1,3 +1,9 @@
 {
-  "label": "Associer les résultats de la roue"
+  "label": "Les paires de roues",
+  "intro": "Chaque roue a une liste des couleurs où elle peut s’arrêter. Trouve les paires.",
+  "goal": "Touche une roue, puis la liste de toutes les couleurs où elle peut s’arrêter. Il y a une liste en trop.",
+  "spinner": "Roue {n}",
+  "list": "Liste {n}",
+  "why_missing": "Cette roue peut s’arrêter sur le {c}, mais la liste ne le dit pas. Cherche les parts très fines.",
+  "why_extra": "La liste dit {c}, mais cette roue n’a pas de {c}."
 }

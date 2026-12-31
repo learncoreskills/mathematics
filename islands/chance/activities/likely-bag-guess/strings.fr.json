@@ -1,3 +1,13 @@
 {
-  "label": "Deviner le sac le plus probable"
+  "label": "De quel sac venaient les billes ?",
+  "intro": "Mène l’enquête : de quel sac les billes viennent-elles le plus probablement ?",
+  "goal": "Touche le sac d’où les billes viennent le plus probablement. Puis réponds à la question sur ce sac.",
+  "string": "Tirées puis remises, 10 fois",
+  "pulled": "{r} rouges, {b} bleues",
+  "bag": "Sac {n}",
+  "ask": "Dans ce sac, tirer du {c} est…",
+  "likely": "probable",
+  "unlikely": "peu probable",
+  "why_bag": "Compare les rangées. Le bon sac ressemble le plus aux billes tirées.",
+  "why_word": "Dans ce sac, il y a {n} billes sur 10 de cette couleur : {c}. Est-ce plus ou moins que la moitié ?"
 }

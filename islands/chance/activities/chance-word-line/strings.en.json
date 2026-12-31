@@ -1,3 +1,16 @@
 {
-  "label": "Chance Word Line"
+  "label": "Chance Word Bridge",
+  "intro": "Build the bridge: put each card on the right plank.",
+  "goal": "Will it be red? Tap a card, then a plank. Likely is more than half, unlikely is less than half.",
+  "impossible": "impossible",
+  "unlikely": "unlikely",
+  "likely": "likely",
+  "certain": "certain",
+  "card_wheel": "wheel: {r} red parts out of {n}",
+  "card_bag": "bag: {r} red marbles out of {n}",
+  "why": "Red is {r} out of {n}.",
+  "why_impossible": "There is no red at all.",
+  "why_unlikely": "That is some red, but less than half.",
+  "why_likely": "That is more than half, but not all.",
+  "why_certain": "Everything is red."
 }
