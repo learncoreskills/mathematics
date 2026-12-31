@@ -1,4 +1,11 @@
 {
-  "label": "Fini ou périodique ?",
-  "description": "Prédis d'après le dénominateur si chaque fraction se termine ou se répète, et trie-les."
+  "label": "S'arrête ou tourne ?",
+  "intro": "Certaines divisions s'arrêtent. D'autres tournent sans fin. Range les brioches de Miettou.",
+  "description": "Certaines divisions s'arrêtent. D'autres tournent sans fin. Range les brioches de Miettou.",
+  "goal": "Chaque écriture décimale s'arrête-t-elle ou tourne-t-elle sans fin ? Range les quatre.",
+  "stops": "■ s'arrête",
+  "loops": "↻ sans fin",
+  "tool": "Décompose un bas en nombres premiers",
+  "digits": "{f} = {d}",
+  "solve": "{c}"
 }

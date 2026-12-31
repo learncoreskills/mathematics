@@ -1,3 +1,13 @@
 {
-  "label": "Whole wall slices"
+  "label": "Tranche les briques",
+  "intro": "Coupe les briques de pain de Miettou en tranches égales.",
+  "goal": "Coupe chaque brique en {p}. Puis écris la fraction que font toutes les tranches.",
+  "back": "{f} d'une brique : cela fait combien de briques entières ?",
+  "bottom": "bas",
+  "more": "une tranche de plus",
+  "fewer": "une tranche de moins",
+  "why": "Compte les tranches de toutes les briques, puis celles d'une seule brique.",
+  "backwhy": "{d} tranches de {u} font une brique. Compte les paquets de {d}.",
+  "done": "{w} briques coupées ainsi font {f}.",
+  "description": "Coupe les briques de pain de Miettou en tranches égales."
 }

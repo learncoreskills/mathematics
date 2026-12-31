@@ -1,4 +1,11 @@
 {
-  "label": "Combien y entrent ?",
-  "description": "Associe chaque longueur de piste et de morceau au nombre de morceaux qui y entrent."
+  "label": "Les wagons à la bonne taille",
+  "intro": "Choisis une longueur de wagon et accroches-en jusqu'à remplir la voie.",
+  "description": "Choisis une longueur de wagon et accroches-en jusqu'à remplir la voie.",
+  "goal": "Remplis {t} de voie avec exactement {k} wagons égaux. Quelle longueur ?",
+  "goalC": "Combien de wagons de {c} tiennent sur {t} de voie ?",
+  "couple": "Accroche",
+  "uncouple": "Décroche",
+  "count": "wagons",
+  "look": "{k} wagons de {c} font {t}."
 }

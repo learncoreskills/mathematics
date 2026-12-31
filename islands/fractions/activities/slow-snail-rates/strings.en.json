@@ -1,4 +1,11 @@
 {
-  "label": "Slow Snail Rates",
-  "description": "Find the amount for one hour from a fractional amount and a fractional time."
+  "label": "Snail Derby",
+  "intro": "Snails race across the bakery sill. Find each speed, then line them up.",
+  "description": "Snails race across the bakery sill. Find each speed, then line them up.",
+  "goal": "Dial each snail's cm for 1 minute, then tap the snails from fastest to slowest.",
+  "snail": "Snail {s}: {d} cm in {t} min",
+  "speed": "speed",
+  "order": "Fastest first",
+  "crawl": "In 1 minute snail {s} crawls {d} ÷ {t} cm.",
+  "solve": "Speeds: {c}. Fastest first: {o}."
 }

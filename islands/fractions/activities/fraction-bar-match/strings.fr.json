@@ -1,3 +1,10 @@
 {
-  "label": "Associer les barres de fractions"
+  "label": "Trouve la bonne barre",
+  "intro": "Trouve la barre qui montre vraiment la fraction.",
+  "description": "Trouve la barre qui montre vraiment la fraction.",
+  "one": "Touche la barre qui montre {f}.",
+  "two": "Touche les deux barres : une montre {f}, l'autre {g}.",
+  "bar": "Barre {n}",
+  "hint": "Vérifie d'abord que les parts sont égales. Puis compte toutes les parts et les coloriées.",
+  "sol": "La bonne barre a des parts égales et le bon nombre colorié."
 }

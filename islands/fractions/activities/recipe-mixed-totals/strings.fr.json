@@ -1,3 +1,13 @@
 {
-  "label": "Totaux de la recette"
+  "label": "Le verre doseur",
+  "intro": "Verse les deux recettes dans un seul verre doseur.",
+  "goal": "Verse {a} tasses et {b} tasses dans le verre.",
+  "cup": "+1 tasse",
+  "uncup": "−1 tasse",
+  "part": "+1 part",
+  "unpart": "−1 part",
+  "ticks": "Chaque petit trait vaut 1/{d} de tasse.",
+  "look": "Voici les deux recettes versées l'une après l'autre.",
+  "solve": "Ensemble cela fait {f}.",
+  "description": "Verse les deux recettes dans un seul verre doseur."
 }

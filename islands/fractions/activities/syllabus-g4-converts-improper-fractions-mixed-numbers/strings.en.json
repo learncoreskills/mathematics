@@ -1,3 +1,9 @@
 {
-  "label": "Improper Fractions & Mixed Numbers"
+  "label": "Unpack the Crates",
+  "intro": "Break the whole loaves into pieces and count all the pieces.",
+  "goal": "How many {d}ths are in {f}?",
+  "loaf": "Break a whole loaf",
+  "look": "Count the pieces: each whole loaf has {d}, then add the part.",
+  "solve": "{f} is {g}.",
+  "description": "Break the whole loaves into pieces and count all the pieces."
 }

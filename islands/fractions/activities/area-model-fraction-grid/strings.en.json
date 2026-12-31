@@ -1,4 +1,12 @@
 {
-  "label": "Fraction Area Grid",
-  "description": "Shade a fraction of the width and of the height; the double-shaded part is the product."
+  "label": "Overlap Grid",
+  "intro": "Ice the cake one way, then the other, and name the double iced part.",
+  "description": "Ice the cake one way, then the other, and name the double iced part.",
+  "goal": "Show {a} × {b} on the cake, then write the product.",
+  "goalLow": "Show {a} × {b} on the cake, then write the product in lowest terms.",
+  "rows": "rows",
+  "cols": "columns",
+  "top": "product top",
+  "bottom": "product bottom",
+  "count": "{p} double iced pieces out of {q}: rows times columns."
 }

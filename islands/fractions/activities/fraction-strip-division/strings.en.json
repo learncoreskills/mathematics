@@ -1,4 +1,10 @@
 {
-  "label": "Strip Division",
-  "description": "Rename two fractions with the same denominator to see how many of one fit in the other."
+  "label": "Strip Fit",
+  "intro": "Lay the short strip along the long one. How many times does it fit?",
+  "description": "Lay the short strip along the long one. How many times does it fit?",
+  "goal": "How many times does {b} fit into {a}?",
+  "lay": "Lay a copy",
+  "take": "Take back",
+  "hint": "Write whole copies, then any part of a copy.",
+  "fit": "{b} fits {r} times into {a}."
 }

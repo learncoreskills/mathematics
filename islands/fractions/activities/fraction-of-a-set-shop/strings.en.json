@@ -1,3 +1,12 @@
 {
-  "label": "Fraction of a Set Shop"
+  "label": "Crate Shop",
+  "intro": "Share the rolls into crates, then hand over the right number of crates.",
+  "description": "Share the rolls into crates, then hand over the right number of crates.",
+  "goal": "Give Miettou {f} of the {t} rolls.",
+  "crates": "Crates",
+  "loose": "Left over",
+  "crate": "Crate {n}",
+  "hint": "{f}: the rolls go into {d} equal crates, or a number that splits the same way, and {n} of every {d} go.",
+  "nothing": "Some rolls are left over. The crates must hold the same number.",
+  "sol": "Make {d} crates and hand over {n}."
 }

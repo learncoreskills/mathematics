@@ -1,3 +1,10 @@
 {
-  "label": "Retirer des parts"
+  "label": "Enlève des parts",
+  "intro": "Soulève des parts du pain, puis dis ce qui reste.",
+  "description": "Soulève des parts du pain, puis dis ce qui reste.",
+  "goal": "Miettou prend {b}. Soulève cela, puis écris ce qui reste.",
+  "goalNumbers": "Miettou prend {b}. Écris ce qui reste.",
+  "part": "Part {n}",
+  "hint": "Compte les parts soulevées et celles qui restent. Le nombre du bas reste {d}.",
+  "sol": "{a} − {b} = {c}"
 }

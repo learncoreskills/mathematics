@@ -1,3 +1,9 @@
 {
-  "label": "Make a Whole"
+  "label": "Complete the Whole",
+  "intro": "Find the tile that finishes the loaf.",
+  "one": "{f} of the loaf is here. Which tile makes it whole?",
+  "two": "{f} of the loaf is here. Which TWO tiles make it whole?",
+  "look": "Look for a gap or an overhang.",
+  "solve": "The missing part is {f}.",
+  "description": "Find the tile that finishes the loaf."
 }

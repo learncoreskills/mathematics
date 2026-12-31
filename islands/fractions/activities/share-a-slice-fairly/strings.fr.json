@@ -1,4 +1,11 @@
 {
-  "label": "Partage d'une part",
-  "description": "Partage une part entre amis, ou compte combien de parts y entrent, et nomme le résultat."
+  "label": "Recoupe la part",
+  "intro": "Partage une part entre des amis. Quelle part de la pizza entière fait chaque morceau ?",
+  "description": "Partage une part entre des amis. Quelle part de la pizza entière fait chaque morceau ?",
+  "goal": "{k} amis se partagent {f} d'une pizza. Quelle part de la pizza entière reçoit chacun ?",
+  "goalK": "On partage une part de {f}. Chaque ami reçoit {p} de la pizza entière. Combien d'amis ?",
+  "cuts": "Couper la part en",
+  "lay": "Pose un morceau sur la pizza",
+  "friends": "amis",
+  "look": "La pizza entière coupée à cette taille fait {d} morceaux."
 }

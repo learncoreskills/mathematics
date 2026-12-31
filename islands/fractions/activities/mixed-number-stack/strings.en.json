@@ -1,3 +1,11 @@
 {
-  "label": "Mixed Number Stack"
+  "label": "Tower Builder",
+  "intro": "Stack the blocks into whole towers. Count the towers and what is left.",
+  "counted": "{c} blocks, each 1/{d}. Write it as wholes and a part.",
+  "drawn": "Each block is 1/{d}. Write the whole pile as wholes and a part.",
+  "tower": "New tower",
+  "undo": "Take down",
+  "look": "A full tower is {d} blocks. Build them all and count.",
+  "solve": "That is {f}.",
+  "description": "Stack the blocks into whole towers. Count the towers and what is left."
 }

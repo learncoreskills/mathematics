@@ -1,4 +1,17 @@
 {
-  "label": "Five Faces of a Fraction",
-  "description": "Sort cards showing a fraction as a division, a decimal, a percent, a ratio or a picture."
+  "label": "Five Faces",
+  "intro": "Miettou rolls a bread die. One number can show five faces. Find them all.",
+  "description": "Miettou rolls a bread die. One number can show five faces. Find them all.",
+  "goal": "This die shows {f}. Fill every face with the same number.",
+  "pic": "picture",
+  "line": "line",
+  "div": "share",
+  "every": "parts",
+  "of": "of {n}",
+  "card": "card",
+  "divText": "{a} ÷ {b}",
+  "everyText": "{a} out of every {b}",
+  "ofText": "{a} of {n}",
+  "bar": "Look: {f} is {a} parts out of {b}.",
+  "solve": "All the faces show {f}."
 }

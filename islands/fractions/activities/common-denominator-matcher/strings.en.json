@@ -1,4 +1,15 @@
 {
-  "label": "Same-Size Pieces",
-  "description": "Match two fractions to their versions cut into the same-size pieces."
+  "label": "Beat Together",
+  "intro": "Step the two drums until both ring together, then rename the fractions.",
+  "description": "Step the two drums until both ring together, then rename the fractions.",
+  "goal": "Find the first beat where both ring, then write {a} and {b} with that bottom.",
+  "next": "Next",
+  "step": "Next beat",
+  "back": "Back",
+  "both": "Both ring here",
+  "every": "every {d}",
+  "mine": "My beat: {v}",
+  "top": "top of {f}",
+  "rows": "The first shared beat is {l}. Count the steps of each drum up to it.",
+  "praise": "Ding, both bells! {a} and {b} are now in the same size of parts."
 }

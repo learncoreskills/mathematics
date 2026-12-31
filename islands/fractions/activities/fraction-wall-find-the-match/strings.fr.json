@@ -1,4 +1,13 @@
 {
-  "label": "Le mur des fractions",
-  "description": "Trie les barres d'un mur de fractions sous la fraction à laquelle elles sont égales."
+  "label": "La grille de découpe",
+  "intro": "Règle la découpe pour que les mêmes traits conviennent aux deux barres.",
+  "description": "Règle la découpe pour que les mêmes traits conviennent aux deux barres.",
+  "goal": "Coupe {a} et {b} en un même nombre de parts. Combien de parts sont colorées ?",
+  "goalBig": "Coupe {a} et {b} en un même nombre de parts, compte les parts colorées, puis touche la plus grande.",
+  "cuts": "parts",
+  "cut": "Coupe les deux",
+  "top": "colorées dans {f}",
+  "big": "{f} est plus grande",
+  "jag": "Le bord entouré tombe au milieu d'une part : essaie un autre nombre de parts.",
+  "look": "Avec {l} parts, les deux bords tombent juste. Compte les parts colorées de chaque barre."
 }

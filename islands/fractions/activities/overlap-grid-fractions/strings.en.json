@@ -1,4 +1,12 @@
 {
-  "label": "Overlap Grid Fractions",
-  "description": "Shade a fraction of the columns and of the rows; the overlap is the product."
+  "label": "Zoom Slice Line",
+  "intro": "Miettou zooms in on a stretch of the line. Cut it in hops, walk, and name where you land.",
+  "description": "Miettou zooms in on a stretch of the line. Cut it in hops, walk, and name where you land.",
+  "goal": "Find {b} of {a}.",
+  "zoom": "Zoom: the stretch from 0 to {a}",
+  "hops": "equal hops",
+  "steps": "steps",
+  "land": "You landed at",
+  "fine": "Cut the whole line in that small size: each tick is {u}. You need {n} of them.",
+  "solve": "{h} hops, {s} steps: {c}."
 }

@@ -1,3 +1,9 @@
 {
-  "label": "Slice Names"
+  "label": "Count and Name",
+  "intro": "Count the slices, then pick the name.",
+  "description": "Count the slices, then pick the name.",
+  "one": "Tap the slices to count them. What is one slice called?",
+  "shaded": "What fraction of the pizza is coloured?",
+  "hint": "Count all the slices: that is the bottom number.",
+  "sol": "The pizza has {d} equal slices: {f}."
 }

@@ -1,4 +1,11 @@
 {
-  "label": "Vitesses d'escargot",
-  "description": "Trouve la quantité pour une heure à partir d'une quantité et d'un temps fractionnaires."
+  "label": "La course d'escargots",
+  "intro": "Des escargots font la course sur le rebord. Trouve chaque vitesse, puis classe-les.",
+  "description": "Des escargots font la course sur le rebord. Trouve chaque vitesse, puis classe-les.",
+  "goal": "Règle les cm de chaque escargot en 1 minute, puis touche-les du plus rapide au plus lent.",
+  "snail": "Escargot {s} : {d} cm en {t} min",
+  "speed": "vitesse",
+  "order": "Le plus rapide d'abord",
+  "crawl": "En 1 minute, l'escargot {s} parcourt {d} ÷ {t} cm.",
+  "solve": "Vitesses : {c}. Ordre : {o}."
 }

@@ -1,3 +1,12 @@
 {
-  "label": "Comparing Fractions"
+  "label": "Slot It In",
+  "intro": "The fractions go from smallest to largest. Slot the new one in.",
+  "goal": "Smallest on the left. Where does {f} go?",
+  "tool": "Rename tool: choose a bottom, then tap one card.",
+  "bottom": "Bottom",
+  "renamed": "{f} is {g}.",
+  "cannot": "{f} cannot be cut into bottom {m}.",
+  "look": "Compare the bars.",
+  "solve": "{f} goes in that gap.",
+  "description": "The fractions go from smallest to largest. Slot the new one in."
 }

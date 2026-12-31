@@ -1,3 +1,11 @@
 {
-  "label": "Half-Step Staircase"
+  "label": "Program the Climber",
+  "intro": "Program the robot baker to climb half steps to the flag.",
+  "description": "Program the robot baker to climb half steps to the flag.",
+  "goal": "The robot is at {s}. Send it to the flag at {f} with half steps.",
+  "up": "Up",
+  "down": "Down",
+  "steps": "Half steps",
+  "hint": "Your program stops at {g}. Each half step moves {h}.",
+  "sol": "Go {dir} {n} half steps."
 }

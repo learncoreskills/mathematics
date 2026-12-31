@@ -1,4 +1,9 @@
 {
-  "label": "Signed Fraction Walk",
-  "description": "Match each trip of fraction hops on the number line to where it ends."
+  "label": "Zero Crosser Walk",
+  "intro": "Miettou the hiker follows the move cards. Walk the line and stop at the camp.",
+  "description": "Miettou the hiker follows the move cards. Walk the line and stop at the camp.",
+  "goal": "Start at {s}. Play every card, then stop where you land.",
+  "cards": "Cards, left to right",
+  "again": "Not at camp yet. Watch each card hop from the start.",
+  "solve": "The camp is at {c}."
 }

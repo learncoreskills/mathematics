@@ -1,3 +1,11 @@
 {
-  "label": "La pile de nombres mixtes"
+  "label": "Tour de blocs",
+  "intro": "Empile les blocs en tours entières. Compte les tours et ce qui reste.",
+  "counted": "{c} blocs, chacun vaut 1/{d}. Écris-le avec des entiers et une partie.",
+  "drawn": "Chaque bloc vaut 1/{d}. Écris tout le tas avec des entiers et une partie.",
+  "tower": "Nouvelle tour",
+  "undo": "Démonter",
+  "look": "Une tour pleine a {d} blocs. Construis-les toutes et compte.",
+  "solve": "Cela fait {f}.",
+  "description": "Empile les blocs en tours entières. Compte les tours et ce qui reste."
 }

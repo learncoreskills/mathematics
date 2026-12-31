@@ -1,3 +1,9 @@
 {
-  "label": "Fractions on a Number Line"
+  "label": "Tick Mark Cards",
+  "intro": "Peg each fraction card on its tick.",
+  "description": "Peg each fraction card on its tick.",
+  "goal": "Peg all four cards on the line from 0 to 2. Pick a card, move the marker, then peg it.",
+  "peg": "Peg here",
+  "hint": "Count the steps from 0. Each whole is {d} steps.",
+  "sol": "Look where the flags are now."
 }

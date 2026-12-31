@@ -1,3 +1,9 @@
 {
-  "label": "Additionner et soustraire des fractions"
+  "label": "Devine la somme",
+  "intro": "Plante un repère où tu devines, coupe les deux barres pareil, puis écris la réponse.",
+  "description": "Plante un repère où tu devines, coupe les deux barres pareil, puis écris la réponse.",
+  "goal": "Calcule {s}. Devine d'abord, puis donne la forme la plus simple.",
+  "guess": "Mon estimation (pas notée)",
+  "cuts": "Couper les deux barres en",
+  "join": "Coupés en {l}, les morceaux peuvent se compter ensemble."
 }

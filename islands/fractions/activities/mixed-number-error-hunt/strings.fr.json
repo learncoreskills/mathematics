@@ -1,4 +1,11 @@
 {
-  "label": "Chasse aux erreurs mixtes",
-  "description": "Trie les étapes d'un calcul de nombres mixtes en étapes justes et en erreurs."
+  "label": "Au secours du calcul",
+  "intro": "Une ligne du tableau est fausse. Touche-la et corrige-la.",
+  "description": "Une ligne du tableau est fausse. Touche-la et corrige-la.",
+  "goal": "Touche la première ligne fausse, puis écris ce qu'elle devrait dire.",
+  "line": "ligne {n}",
+  "first": "Cherche la première ligne qui change la valeur.",
+  "ren": "Il faut le même bas, sans changer la quantité.",
+  "regroup": "Un entier vaut {d}/{d} : enlève 1 aux entiers et ajoute {d} en haut.",
+  "sub": "Soustrais les entiers, puis les hauts. Le bas ne change pas."
 }

@@ -1,3 +1,10 @@
 {
-  "label": "Take Away Slices"
+  "label": "Slice Removal",
+  "intro": "Lift slices off the loaf, then say what is left.",
+  "description": "Lift slices off the loaf, then say what is left.",
+  "goal": "Miettou takes {b}. Lift it off, then write what is left.",
+  "goalNumbers": "Miettou takes {b}. Write what is left.",
+  "part": "Part {n}",
+  "hint": "Count the parts you lifted and the parts that stay. The bottom number stays {d}.",
+  "sol": "{a} − {b} = {c}"
 }

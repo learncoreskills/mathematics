@@ -1,4 +1,12 @@
 {
-  "label": "Signed Decimal Mixer",
-  "description": "Match signed decimal and fraction calculations to their results: sign first, then size."
+  "label": "Decimal Mixer",
+  "intro": "Miettou mixes decimal dough. Work with whole numbers, then put the point and the sign back.",
+  "description": "Miettou mixes decimal dough. Work with whole numbers, then put the point and the sign back.",
+  "goal": "Work out {e}.",
+  "hint": "Type a number, then set the sign and move the point.",
+  "point": "point left",
+  "yours": "Your answer",
+  "shift": "{a} → {A} and {b} → {B}: {A} {s} {B} = {r}.",
+  "back": "Then move the point back and check the sign.",
+  "solve": "The result is {c}."
 }

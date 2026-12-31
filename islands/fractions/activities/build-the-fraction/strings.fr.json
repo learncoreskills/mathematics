@@ -1,3 +1,13 @@
 {
-  "label": "Construire la fraction"
+  "label": "La machine à morceaux",
+  "intro": "Règle la machine à pâte pour cuire la bonne part de pain.",
+  "goal": "Cuis {f} d'un pain.",
+  "words": "Cuis {f} d'un pain.",
+  "picture": "Cuis la même part que sur l'image.",
+  "sum": "Cuis {f} d'un pain.",
+  "size": "taille d'un morceau",
+  "count": "combien",
+  "bake": "Sorti du four : {n} morceaux de {u}.",
+  "done": "{f}, c'est {n} morceaux de {u}.",
+  "description": "Règle la machine à pâte pour cuire la bonne part de pain."
 }

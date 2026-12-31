@@ -1,3 +1,10 @@
 {
-  "label": "Fraction Bar Match"
+  "label": "Spot the True Bar",
+  "intro": "Find the bar that really shows the fraction.",
+  "description": "Find the bar that really shows the fraction.",
+  "one": "Tap the bar that shows {f}.",
+  "two": "Tap the two bars: one shows {f}, one shows {g}.",
+  "bar": "Bar {n}",
+  "hint": "First check the parts are all equal. Then count all the parts and the coloured ones.",
+  "sol": "The true bar has equal parts and the right number coloured."
 }

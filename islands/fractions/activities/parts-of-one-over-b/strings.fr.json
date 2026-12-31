@@ -1,3 +1,9 @@
 {
-  "label": "Parts d'unité fractionnaire"
+  "label": "Les maillons",
+  "intro": "Accroche chaque chaîne au crochet qui dit sa longueur.",
+  "goal": "Accroche chaque chaîne au bon crochet. Chaque maillon est une part.",
+  "chain": "Chaîne de {n} maillons de {u}",
+  "why": "Compte les maillons, puis regarde la taille d'un maillon.",
+  "done": "Une chaîne de n maillons d'une part fait n de ces parts.",
+  "description": "Accroche chaque chaîne au crochet qui dit sa longueur."
 }

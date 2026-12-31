@@ -1,4 +1,13 @@
 {
-  "label": "Fraction Wall Match",
-  "description": "Sort bars of a fraction wall under the fraction they are equal to."
+  "label": "Grid Cutter",
+  "intro": "Set the cutter so that the same cuts fit both bars.",
+  "description": "Set the cutter so that the same cuts fit both bars.",
+  "goal": "Cut {a} and {b} into the same number of parts. How many parts are shaded?",
+  "goalBig": "Cut {a} and {b} into the same number of parts, count the shaded parts, then tap the bigger one.",
+  "cuts": "parts",
+  "cut": "Cut both",
+  "top": "shaded in {f}",
+  "big": "{f} is bigger",
+  "jag": "The ringed edge falls inside a part: try another number of parts.",
+  "look": "In {l} parts both edges fit. Count the shaded parts of each bar."
 }

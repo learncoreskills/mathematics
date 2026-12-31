@@ -1,3 +1,11 @@
 {
-  "label": "Share in Groups"
+  "label": "Guess the Share",
+  "intro": "Guess how many buns each squirrel gets, then watch them dealt.",
+  "description": "Guess how many buns each squirrel gets, then watch them dealt.",
+  "goal": "Share {t} buns on {k} plates. How many on each plate?",
+  "goalMany": "Share {t} buns on {k} plates. How many are on {m} plates together?",
+  "short": "The buns run out before every plate has that many.",
+  "left": "Some buns are still in the pile.",
+  "look": "Each plate gets the same number. Look at the plates.",
+  "sol": "Each plate gets {e}."
 }

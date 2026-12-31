@@ -1,4 +1,12 @@
 {
-  "label": "Balance des fractions signées",
-  "description": "Réécris des fractions signées avec le même dénominateur, puis combine-les sur la balance."
+  "label": "Équilibre la balance",
+  "intro": "Les poids appuient, les ballons de givre tirent vers le haut. Ramène la balance à zéro.",
+  "description": "Les poids appuient, les ballons de givre tirent vers le haut. Ramène la balance à zéro.",
+  "goal": "Ajoute {k} carte(s) pour que la balance affiche zéro.",
+  "weight": "poids",
+  "balloon": "ballon",
+  "on": "Sur la balance",
+  "tray": "Plateau",
+  "walk": "Suis le total : il finit sur {t}, pas sur 0.",
+  "solve": "Ajoute {c}."
 }

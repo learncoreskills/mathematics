@@ -1,3 +1,10 @@
 {
-  "label": "Equivalent Fractions & Simplifying"
+  "label": "Hundred Grid Columns",
+  "intro": "Fill columns of the tray and give the fraction its other name.",
+  "description": "Fill columns of the tray and give the fraction its other name.",
+  "toHundred": "Fill {f} of the tray. How many hundredths is that?",
+  "toTenth": "Fill {f} of the tray. How many tenths is that?",
+  "column": "Column {n}",
+  "hint": "One column is one tenth, or ten hundredths. Count the columns by tens.",
+  "sol": "{f} is the same as {g}."
 }

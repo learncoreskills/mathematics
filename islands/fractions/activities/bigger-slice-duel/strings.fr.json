@@ -1,3 +1,10 @@
 {
-  "label": "Duel de la plus grande part"
+  "label": "Plus lourd, toujours",
+  "intro": "Garde un côté de la balance de Miettou plus lourd.",
+  "goal": "Touche tous les nombres qui rendent {s} plus lourd que {o}.",
+  "left": "le côté ?",
+  "right": "le côté {f}",
+  "why": "Mets {f} sous {g} : quelle barre est la plus longue ?",
+  "done": "Tous les bons nombres gardent la balance penchée.",
+  "description": "Garde un côté de la balance de Miettou plus lourd."
 }

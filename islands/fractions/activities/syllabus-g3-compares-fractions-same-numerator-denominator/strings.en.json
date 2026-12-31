@@ -1,3 +1,8 @@
 {
-  "label": "Comparing Fractions"
+  "label": "Fits in the Gap",
+  "intro": "Which fractions fit between the two posts?",
+  "description": "Which fractions fit between the two posts?",
+  "goal": "Tap every card that fits between {a} and {b}.",
+  "hint": "Compare the bars: from the first post down to the last post.",
+  "sol": "These fit: {list}."
 }

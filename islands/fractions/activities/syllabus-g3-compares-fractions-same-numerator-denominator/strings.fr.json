@@ -1,3 +1,8 @@
 {
-  "label": "Comparer des fractions"
+  "label": "Entre les deux poteaux",
+  "intro": "Quelles fractions entrent entre les deux poteaux ?",
+  "description": "Quelles fractions entrent entre les deux poteaux ?",
+  "goal": "Touche toutes les cartes qui vont entre {a} et {b}.",
+  "hint": "Compare les barres : du premier poteau au dernier.",
+  "sol": "Celles-ci entrent : {list}."
 }

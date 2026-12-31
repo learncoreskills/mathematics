@@ -1,4 +1,12 @@
 {
-  "label": "Stacked Fraction Solver",
-  "description": "Rewrite a fraction over a fraction as a division, flip, multiply and simplify."
+  "label": "Clear the Stack",
+  "intro": "Miettou tidies a fraction stacked on a fraction. Multiply top and bottom by the same number.",
+  "description": "Miettou tidies a fraction stacked on a fraction. Multiply top and bottom by the same number.",
+  "goal": "Pick a multiplier that clears the small fractions, then dial the simple result.",
+  "least": "Pick the SMALLEST multiplier that clears the small fractions, then dial the result.",
+  "mult": "Multiply top and bottom by",
+  "result": "Simple fraction",
+  "left": "× {m} leaves {t} over {b}.",
+  "notleast": "That works, but a smaller multiplier does too.",
+  "solve": "× {m} gives {c}."
 }

@@ -1,4 +1,11 @@
 {
-  "label": "Mixed Number Hunt",
-  "description": "Sort the steps of a mixed-number sum into the correct ones and the slips."
+  "label": "Regroup Rescue",
+  "intro": "One line on the chalk board is wrong. Tap it and write it right.",
+  "description": "One line on the chalk board is wrong. Tap it and write it right.",
+  "goal": "Tap the first wrong line, then write what it should say.",
+  "line": "line {n}",
+  "first": "Look for the first line that changes the value.",
+  "ren": "Both parts need the same bottom, with the same amount.",
+  "regroup": "One whole is {d}/{d}: take 1 from the wholes and add {d} to the top.",
+  "sub": "Subtract the wholes, then the tops. The bottom stays."
 }

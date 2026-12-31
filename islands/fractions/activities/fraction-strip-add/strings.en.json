@@ -1,3 +1,11 @@
 {
-  "label": "Fraction Strip Add"
+  "label": "Regroup and Read",
+  "intro": "Put the pieces in the tray. Full sets snap into a whole. Read the total.",
+  "add": "Add {a} and {b}.",
+  "sub": "Take {b} away from {a}.",
+  "one": "Move one piece",
+  "brk": "Break a whole",
+  "look": "Put the pieces end to end over the whole marks.",
+  "solve": "The answer is {f}.",
+  "description": "Put the pieces in the tray. Full sets snap into a whole. Read the total."
 }

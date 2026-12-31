@@ -1,3 +1,10 @@
 {
-  "label": "Fraction Train Past One"
+  "label": "Add a Wagon",
+  "intro": "Load little wagons until the train is as long as the sign says.",
+  "description": "Load little wagons until the train is as long as the sign says.",
+  "goal": "Each wagon is {u}. Make a train of {f}.",
+  "add": "Add a wagon",
+  "remove": "Remove a wagon",
+  "hint": "Each whole is {d} wagons. The wagons are now grouped in wholes.",
+  "sol": "You need {k} wagons of {u}."
 }

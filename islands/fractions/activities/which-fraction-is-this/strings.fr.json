@@ -1,3 +1,8 @@
 {
-  "label": "Quelle est cette fraction ?"
+  "label": "Lis le drapeau",
+  "intro": "Un drapeau est planté sur la règle de pain. Quelle fraction ?",
+  "description": "Un drapeau est planté sur la règle de pain. Quelle fraction ?",
+  "goal": "Écris la fraction où se trouve le drapeau.",
+  "hint": "Compte les parts égales dans un entier pour le nombre du bas. Puis compte les pas depuis 0.",
+  "sol": "Le drapeau est sur {f}."
 }

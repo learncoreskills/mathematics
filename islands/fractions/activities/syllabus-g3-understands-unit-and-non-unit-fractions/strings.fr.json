@@ -1,3 +1,10 @@
 {
-  "label": "Comprendre les fractions"
+  "label": "Empile les parts",
+  "intro": "Pose des parts sur le plateau pour faire la fraction.",
+  "description": "Pose des parts sur le plateau pour faire la fraction.",
+  "goal": "Fais {f} avec des parts.",
+  "goalAny": "Fais {f} avec des parts. Des parts plus petites peuvent aussi marcher.",
+  "add": "Ajoute {f}",
+  "hint": "Le contour montre {f}. Compare tes parts avec lui.",
+  "sol": "{n} parts de {u} font {f}."
 }

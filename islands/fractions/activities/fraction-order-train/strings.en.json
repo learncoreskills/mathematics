@@ -1,3 +1,9 @@
 {
-  "label": "Fraction Order Train"
+  "label": "Line Up the Cars",
+  "intro": "Put the train cars in order.",
+  "description": "Put the train cars in order.",
+  "up": "Line up the cars from smallest to biggest.",
+  "down": "Line up the cars from biggest to smallest.",
+  "hint": "All the cars are cut in the same parts. Compare the top numbers.",
+  "sol": "Same bottom: more parts is bigger."
 }

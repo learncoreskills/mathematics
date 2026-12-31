@@ -1,4 +1,11 @@
 {
-  "label": "Share the Pizzas",
-  "description": "Share pizzas fairly and write each share as a fraction or a mixed number."
+  "label": "Pizza Party Share",
+  "intro": "Cut the pizzas, deal the slices, then say what one guest gets.",
+  "description": "Cut the pizzas, deal the slices, then say what one guest gets.",
+  "goal": "{a} pizzas for {b} guests: what part of a pizza does each guest get?",
+  "goal1": "1 pizza for {b} guests: what part of the pizza does each guest get?",
+  "cuts": "Slices per pizza",
+  "each": "for everyone",
+  "plate": "plate {n}",
+  "look": "Cut each pizza in {b}: every guest takes one slice from each pizza, {a} in all."
 }

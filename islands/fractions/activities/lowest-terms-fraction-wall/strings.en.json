@@ -1,4 +1,10 @@
 {
-  "label": "Lowest Terms Check",
-  "description": "Sort fractions into those already in lowest terms and those that can be simplified."
+  "label": "Fewest Bricks",
+  "intro": "Find the row with the fewest bricks that stops at the same edge.",
+  "description": "Find the row with the fewest bricks that stops at the same edge.",
+  "goal": "Write {f} with the fewest bricks that reach the same edge.",
+  "row": "bricks in my row",
+  "top": "top",
+  "bottom": "bottom",
+  "look": "A row of {d} bricks already reaches the edge: {n} of them."
 }

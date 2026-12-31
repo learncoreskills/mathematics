@@ -1,3 +1,13 @@
 {
-  "label": "Ten hundredths make a tenth"
+  "label": "Rangées de dix",
+  "intro": "Range les petits carrés de sucre en rangées de dix. Chaque carré est un centième.",
+  "goal": "Chaque carré est un centième. Combien y a-t-il de dixièmes et de centièmes ?",
+  "whole": "Chaque carré est un centième. Combien y a-t-il d'entiers, de dixièmes et de centièmes ?",
+  "fill": "Faire une rangée",
+  "ones": "entiers",
+  "tenths": "dixièmes",
+  "hundredths": "centièmes",
+  "why": "Dix carrés font un dixième. Compte les rangées, puis les carrés qui restent.",
+  "done": "Dix centièmes font un dixième.",
+  "description": "Range les petits carrés de sucre en rangées de dix. Chaque carré est un centième."
 }

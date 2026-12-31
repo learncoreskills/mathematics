@@ -1,4 +1,13 @@
 {
-  "label": "Détective des périodiques",
-  "description": "Divise une fraction chiffre par chiffre et repère quand le décimal s'arrête ou se répète."
+  "label": "Détective des restes",
+  "intro": "Miettou suit les restes. Quand l'un d'eux revient, les chiffres se répètent.",
+  "description": "Miettou suit les restes. Quand l'un d'eux revient, les chiffres se répètent.",
+  "goal": "Divise {n} par {d}. Arrête quand un reste revient, puis marque les chiffres qui se répètent.",
+  "rem": "Restes",
+  "digit": "chiffre suivant",
+  "write": "écrire",
+  "caught": "je l'ai !",
+  "block": "Touche les chiffres qui se répètent",
+  "ring": "Le premier reste qui revient est {r}, après {k} chiffres.",
+  "solve": "{k} chiffres, bloc répété {b}."
 }

@@ -1,4 +1,13 @@
 {
-  "label": "Cross Multiply Duel",
-  "description": "Cross-multiply two fractions and drop the symbol that says which one wins."
+  "label": "Cross Duel",
+  "intro": "Two fractions duel for the crown. Cross-multiply, then crown the bigger one.",
+  "description": "Two fractions duel for the crown. Cross-multiply, then crown the bigger one.",
+  "goal": "Type each cross product, then crown the bigger fraction.",
+  "left": "left product",
+  "right": "right product",
+  "winA": "👑 {f}",
+  "winB": "👑 {f}",
+  "same": "👑 same",
+  "over": "Both over {d}: {a} = {x} and {b} = {y}.",
+  "solve": "{p} and {q}: {w}."
 }

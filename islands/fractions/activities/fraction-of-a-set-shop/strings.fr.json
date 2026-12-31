@@ -1,3 +1,12 @@
 {
-  "label": "La boutique des fractions d'un ensemble"
+  "label": "La boutique des caisses",
+  "intro": "Range les petits pains en caisses, puis donne le bon nombre de caisses.",
+  "description": "Range les petits pains en caisses, puis donne le bon nombre de caisses.",
+  "goal": "Donne à Miettou {f} des {t} petits pains.",
+  "crates": "Caisses",
+  "loose": "En trop",
+  "crate": "Caisse {n}",
+  "hint": "{f} : range les pains en {d} caisses égales, ou un nombre qui se partage pareil, et donne-en {n} sur {d}.",
+  "nothing": "Il reste des pains. Les caisses doivent en contenir autant.",
+  "sol": "Fais {d} caisses et donnes-en {n}."
 }

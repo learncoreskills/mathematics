@@ -1,3 +1,8 @@
 {
-  "label": "Comparer des fractions"
+  "label": "Le tournoi du plus grand",
+  "intro": "Touche le plus grand de chaque match jusqu'au champion.",
+  "description": "Touche le plus grand de chaque match jusqu'au champion.",
+  "goal": "Touche le plus grand nombre de chaque match. Le gagnant passe à droite.",
+  "champ": "champion",
+  "look": "Compare {a} et {b} sur la même barre."
 }

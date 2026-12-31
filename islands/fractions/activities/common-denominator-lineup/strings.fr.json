@@ -1,3 +1,10 @@
 {
-  "label": "Alignement au même dénominateur"
+  "label": "En douzièmes",
+  "intro": "Renomme les fractions, puis range-les de la plus petite à la plus grande.",
+  "goal": "Écris tout sur {m}, puis range de la plus petite à la plus grande.",
+  "pick": "Choisis le même bas pour les trois, renomme, puis range de la plus petite à la plus grande.",
+  "bottom": "Même bas",
+  "look": "Regarde les trois barres avec des morceaux de même taille.",
+  "solve": "Sur {m}, l'ordre est clair.",
+  "description": "Renomme les fractions, puis range-les de la plus petite à la plus grande."
 }

@@ -1,3 +1,10 @@
 {
-  "label": "Produit plus petit ou plus grand"
+  "label": "Rétrécit ou grandit",
+  "intro": "Le produit est-il plus petit, entre les deux, ou plus grand que les deux nombres ?",
+  "description": "Le produit est-il plus petit, entre les deux, ou plus grand que les deux nombres ?",
+  "goal": "Range chaque produit. S'il est égal à l'un des nombres, il va « entre les deux ».",
+  "s": "plus petit que les deux",
+  "m": "entre les deux",
+  "b": "plus grand que les deux",
+  "look": "{x} × {y} = {p}. Compare-le avec {x} et avec {y}."
 }

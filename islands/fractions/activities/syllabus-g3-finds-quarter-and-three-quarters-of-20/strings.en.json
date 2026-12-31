@@ -1,3 +1,10 @@
 {
-  "label": "Quarters of a Number"
+  "label": "Bakery Leftovers",
+  "intro": "Clear the trays that were sold, then count the buns.",
+  "description": "Clear the trays that were sold, then count the buns.",
+  "left": "There are {t} buns. {f} are sold. Clear the sold trays. How many buns are left?",
+  "sold": "There are {t} buns. {f} are sold. Clear the sold trays. How many buns were sold?",
+  "tray": "Tray {n}",
+  "hint": "The buns are on {d} equal trays. Each tray holds {e}.",
+  "sol": "Clear {n} trays. The answer is {x}."
 }

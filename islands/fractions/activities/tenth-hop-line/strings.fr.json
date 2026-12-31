@@ -1,3 +1,10 @@
 {
-  "label": "La grenouille et les dixièmes"
+  "label": "Les sauts de dixième",
+  "intro": "Saute sur le chemin de nénuphars, un dixième à la fois.",
+  "description": "Saute sur le chemin de nénuphars, un dixième à la fois.",
+  "goal": "Fais sauter la grenouille jusqu'à {f}.",
+  "goalFrom": "Pars de {s}. Fais sauter la grenouille jusqu'à {f}.",
+  "hint": "Chaque saut vaut un dixième. Tu es {g}.",
+  "sol": "Arrive sur {f}.",
+  "here": "sur {g}"
 }

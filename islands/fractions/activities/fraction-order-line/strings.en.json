@@ -1,3 +1,10 @@
 {
-  "label": "Fraction Order Line"
+  "label": "Odd One Out of Line",
+  "intro": "One card is pegged in the wrong place on Miettou's washing line.",
+  "goal": "Move the one stray card so they go from smallest to biggest.",
+  "card": "Card {f}",
+  "gap": "Move here, place {n}",
+  "why": "Look at the bars: each must be longer than the one before.",
+  "done": "From smallest to biggest: {l}.",
+  "description": "One card is pegged in the wrong place on Miettou's washing line."
 }

@@ -1,4 +1,11 @@
 {
-  "label": "Terminate or Repeat Sort",
-  "description": "Predict from the denominator whether each fraction ends or repeats, and sort them."
+  "label": "Stop or Loop Sort",
+  "intro": "Some buns divide and stop. Others loop for ever. Sort them on Miettou's shelf.",
+  "description": "Some buns divide and stop. Others loop for ever. Sort them on Miettou's shelf.",
+  "goal": "Does each decimal stop or loop for ever? Sort the four buns.",
+  "stops": "■ stops",
+  "loops": "↻ loops for ever",
+  "tool": "Break a bottom into primes",
+  "digits": "{f} = {d}",
+  "solve": "{c}"
 }

@@ -1,3 +1,9 @@
 {
-  "label": "Adding & Subtracting Unlike Fractions"
+  "label": "Guess the Sum",
+  "intro": "Put a pin where you guess, cut both bars the same way, then write the answer.",
+  "description": "Put a pin where you guess, cut both bars the same way, then write the answer.",
+  "goal": "Work out {s}. Guess first, then give it in lowest terms.",
+  "guess": "My guess (not marked)",
+  "cuts": "Cut both bars into",
+  "join": "Cut both in {l}: now the pieces can be counted together."
 }

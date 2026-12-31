@@ -1,3 +1,10 @@
 {
-  "label": "Le train des fractions au-delà de un"
+  "label": "Ajoute un wagon",
+  "intro": "Charge des petits wagons jusqu'à la longueur écrite sur le panneau.",
+  "description": "Charge des petits wagons jusqu'à la longueur écrite sur le panneau.",
+  "goal": "Chaque wagon vaut {u}. Fais un train de {f}.",
+  "add": "Ajoute un wagon",
+  "remove": "Enlève un wagon",
+  "hint": "Un entier, c'est {d} wagons. Les wagons sont groupés par entiers.",
+  "sol": "Il faut {k} wagons de {u}."
 }

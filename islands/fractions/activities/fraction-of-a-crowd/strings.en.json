@@ -1,4 +1,15 @@
 {
-  "label": "Fraction of a Crowd",
-  "description": "Find a fraction of a group: one part first, then as many parts as you need."
+  "label": "Quickest Route",
+  "intro": "Pick a road, then fill in the middle stop and the arrival.",
+  "description": "Pick a road, then fill in the middle stop and the arrival.",
+  "goal": "Find {f} of {w}. Choose a road: both roads work.",
+  "d": "÷ {d}, then × {n}",
+  "m": "× {n}, then ÷ {d}",
+  "mt": "middle top",
+  "mb": "middle bottom",
+  "at": "answer top",
+  "ab": "answer bottom",
+  "hint": "For a whole number, leave the bottom empty.",
+  "road": "First {a} = {b}, then {c} = {r}.",
+  "other": "Other road: {t}"
 }

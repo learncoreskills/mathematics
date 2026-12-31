@@ -1,3 +1,9 @@
 {
-  "label": "Join the Strips"
+  "label": "Snap the Strips",
+  "intro": "Snap the two loaves together and name the long one.",
+  "description": "Snap the two loaves together and name the long one.",
+  "goal": "Snap the strips, then write the fraction you get.",
+  "snap": "Snap!",
+  "hint": "Count the coloured parts one by one. The bottom number stays {d}.",
+  "sol": "{a} + {b} = {c}"
 }

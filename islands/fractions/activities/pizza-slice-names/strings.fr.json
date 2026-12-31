@@ -1,3 +1,9 @@
 {
-  "label": "Nommer les parts de pizza"
+  "label": "Compte et nomme",
+  "intro": "Compte les parts, puis choisis le nom.",
+  "description": "Compte les parts, puis choisis le nom.",
+  "one": "Touche les parts pour les compter. Comment s'appelle une part ?",
+  "shaded": "Quelle fraction de la pizza est coloriée ?",
+  "hint": "Compte toutes les parts : c'est le nombre du bas.",
+  "sol": "La pizza a {d} parts égales : {f}."
 }

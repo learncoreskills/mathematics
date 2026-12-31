@@ -1,4 +1,16 @@
 {
-  "label": "Cartes du prix pour un",
-  "description": "Associe chaque quantité et chaque coût fractionnaires au prix d'un seul."
+  "label": "Ramène à un",
+  "intro": "Miettou court et pâtisse. Change les deux quantités ensemble jusqu'à ce que la deuxième vaille 1.",
+  "description": "Miettou court et pâtisse. Change les deux quantités ensemble jusqu'à ce que la deuxième vaille 1.",
+  "goal": "{q} {u} pour {t} {w}. Combien de {u} pour 1 {w} ?",
+  "now": "{q} {u} ↔ {t} {w}",
+  "km": "km",
+  "h": "heure",
+  "cups": "tasses de lait",
+  "kg": "kg de farine",
+  "kgf": "kg de farine",
+  "cup": "tasse d'eau",
+  "per": "Pour 1 {w}",
+  "both": "Les deux changent ensemble : {s} ÷ {t} = {r} pour 1.",
+  "solve": "C'est {c} pour 1."
 }

@@ -1,3 +1,12 @@
 {
-  "label": "Pizza Pieces Add"
+  "label": "Two Plates Full",
+  "intro": "Tip two plates of slices into Miettou's pizza box.",
+  "goal": "Tip in two plates to fill the whole box.",
+  "part": "Tip in two plates to make {f} of the pizza.",
+  "plate": "Plate with {f}",
+  "over": "Too much: the slices spill over the box.",
+  "gap": "Not the right amount: look at the box.",
+  "short": "Choose two plates.",
+  "done": "{a} + {b} = {c}",
+  "description": "Tip two plates of slices into Miettou's pizza box."
 }

@@ -1,3 +1,9 @@
 {
-  "label": "Whole as fraction match"
+  "label": "Attrape le nombre",
+  "intro": "Remplis le panier de Miettou avec tous les noms du même nombre.",
+  "goal": "Touche toutes les cartes qui valent exactement {n}.",
+  "card": "Carte {f}",
+  "why": "{f} en pains entiers : cela fait-il exactement {n} ?",
+  "done": "Une fraction vaut {n} quand le haut est {n} fois le bas.",
+  "description": "Remplis le panier de Miettou avec tous les noms du même nombre."
 }

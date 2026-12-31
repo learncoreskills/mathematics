@@ -1,3 +1,11 @@
 {
-  "label": "Mixed Number Borrow"
+  "label": "Unlock a Whole",
+  "intro": "Unlock a whole loaf when you need more pieces, then take away the order.",
+  "goal": "You have {a}. Take away {b}. What is left?",
+  "unlock": "Unlock a whole",
+  "whole": "whole loaf",
+  "part": "piece",
+  "look": "Count what you crossed out. The order is {b}.",
+  "solve": "{f} is left.",
+  "description": "Unlock a whole loaf when you need more pieces, then take away the order."
 }

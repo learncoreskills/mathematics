@@ -1,3 +1,9 @@
 {
-  "label": "Wholes and parts puzzle"
+  "label": "Complète le pain",
+  "intro": "Trouve le morceau qui termine le pain.",
+  "one": "Voici {f} du pain. Quel morceau le complète ?",
+  "two": "Voici {f} du pain. Quels DEUX morceaux le complètent ?",
+  "look": "Cherche un trou ou un dépassement.",
+  "solve": "La partie qui manque est {f}.",
+  "description": "Trouve le morceau qui termine le pain."
 }

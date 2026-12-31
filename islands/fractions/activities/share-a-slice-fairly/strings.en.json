@@ -1,4 +1,11 @@
 {
-  "label": "Share a Slice",
-  "description": "Split one slice among friends, or count how many slices fit, and name the answer."
+  "label": "Slice the Slice",
+  "intro": "Share one slice between friends. How much of the whole pizza is each piece?",
+  "description": "Share one slice between friends. How much of the whole pizza is each piece?",
+  "goal": "{k} friends share {f} of a pizza. What part of the whole pizza does each get?",
+  "goalK": "A {f} slice is shared. Each friend gets {p} of the whole pizza. How many friends?",
+  "cuts": "Cut the slice in",
+  "lay": "Lay a piece on the pizza",
+  "friends": "friends",
+  "look": "The whole pizza cut in that size makes {d} pieces."
 }

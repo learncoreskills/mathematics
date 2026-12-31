@@ -1,4 +1,9 @@
 {
-  "label": "Restore the Whole",
-  "description": "Match each fraction clue to the full amount it comes from."
+  "label": "Tune the Total",
+  "intro": "Turn the knob to the total. The meter answers when you check.",
+  "description": "Turn the knob to the total. The meter answers when you check.",
+  "goal": "{f} of the total is {p}. Set the total.",
+  "total": "total",
+  "lock": "The meter: {f} of {t} is {m}. You need {p}.",
+  "meter": "Meter"
 }

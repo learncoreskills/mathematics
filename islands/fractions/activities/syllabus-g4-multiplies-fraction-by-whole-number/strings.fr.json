@@ -1,3 +1,10 @@
 {
-  "label": "Fraction fois un entier"
+  "label": "Combien de fois ?",
+  "intro": "Trouve ce que la machine a fait.",
+  "times": "Il entre {a}, il sort {b}. Combien de fois ?",
+  "input": "La machine fait × {k} et il sort {b}. Qu'est-ce qui est entré ?",
+  "dial": "Molette",
+  "look": "Ta machine donne la barre du haut. La vraie donne celle du bas.",
+  "solve": "{a} × {k} = {b}.",
+  "description": "Trouve ce que la machine a fait."
 }

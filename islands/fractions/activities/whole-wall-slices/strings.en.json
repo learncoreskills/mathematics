@@ -1,3 +1,13 @@
 {
-  "label": "Whole Wall Slices"
+  "label": "Slice the Whole",
+  "intro": "Cut Miettou's bread bricks into equal slices.",
+  "goal": "Cut each brick into {p}. Then write the fraction that all the slices make.",
+  "back": "{f} of a brick: how many whole bricks is that?",
+  "bottom": "bottom",
+  "more": "one more slice",
+  "fewer": "one slice fewer",
+  "why": "Count the slices in every brick, and the slices in one brick.",
+  "backwhy": "{d} slices of {u} make one brick. Count the groups of {d}.",
+  "done": "{w} bricks cut this way make {f}.",
+  "description": "Cut Miettou's bread bricks into equal slices."
 }

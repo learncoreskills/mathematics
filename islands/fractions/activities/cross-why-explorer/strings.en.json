@@ -1,4 +1,12 @@
 {
-  "label": "Cross Why Explorer",
-  "description": "See cross-multiplying as renaming both fractions over the same bottom."
+  "label": "Why Cross Works",
+  "intro": "Miettou explains the crosses: they are the new tops over a shared bottom.",
+  "description": "Miettou explains the crosses: they are the new tops over a shared bottom.",
+  "goal": "Rename {a} and {b} over one shared bottom.",
+  "find": "Over {d}, the two tops are {x} and {y}. Tap the first fraction, then the second.",
+  "bottom": "bottom",
+  "top1": "top 1",
+  "top2": "top 2",
+  "rename": "{a} = {x} and {b} = {y}: each top is one cross product.",
+  "solve": "Shared bottom {d}: {x} and {y}."
 }

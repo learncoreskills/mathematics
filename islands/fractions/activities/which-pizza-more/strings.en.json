@@ -1,3 +1,10 @@
 {
-  "label": "Which Pizza Is More?"
+  "label": "Guess Then Stack",
+  "intro": "Which plate has more pizza? Guess, stack to check, then answer.",
+  "description": "Which plate has more pizza? Guess, stack to check, then answer.",
+  "big": "Tap the plate with more pizza.",
+  "small": "Tap the plate with less pizza.",
+  "stack": "Stack them",
+  "hint": "The two shares are stacked as bars. See which reaches further.",
+  "sol": "Smaller slices come from more cuts."
 }

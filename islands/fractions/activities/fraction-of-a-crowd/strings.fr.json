@@ -1,4 +1,15 @@
 {
-  "label": "Fraction d'une foule",
-  "description": "Trouve une fraction d'un groupe : une part d'abord, puis autant de parts qu'il faut."
+  "label": "Le chemin le plus court",
+  "intro": "Choisis un chemin, puis écris l'étape du milieu et l'arrivée.",
+  "description": "Choisis un chemin, puis écris l'étape du milieu et l'arrivée.",
+  "goal": "Trouve {f} de {w}. Choisis un chemin : les deux marchent.",
+  "d": "÷ {d}, puis × {n}",
+  "m": "× {n}, puis ÷ {d}",
+  "mt": "milieu haut",
+  "mb": "milieu bas",
+  "at": "arrivée haut",
+  "ab": "arrivée bas",
+  "hint": "Pour un nombre entier, laisse le bas vide.",
+  "road": "D'abord {a} = {b}, puis {c} = {r}.",
+  "other": "Autre chemin : {t}"
 }

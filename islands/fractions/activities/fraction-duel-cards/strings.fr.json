@@ -1,3 +1,10 @@
 {
-  "label": "La ligne des fractions"
+  "label": "Juste plus qu'une moitié",
+  "intro": "Trouve le nombre du haut juste au-dessus ou juste au-dessous du repère.",
+  "over": "Le plus petit nombre du haut pour que ?/{d} dépasse {b}.",
+  "under": "Le plus grand nombre du haut pour que ?/{d} reste sous {b}.",
+  "top": "Haut",
+  "look": "Compare ta barre avec la barre {b}.",
+  "solve": "Le nombre du haut est {n} : {f}.",
+  "description": "Trouve le nombre du haut juste au-dessus ou juste au-dessous du repère."
 }

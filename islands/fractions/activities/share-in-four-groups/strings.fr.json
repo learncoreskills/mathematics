@@ -1,3 +1,11 @@
 {
-  "label": "Partager en quatre groupes"
+  "label": "Devine la part",
+  "intro": "Devine combien de brioches reçoit chaque écureuil, puis regarde la distribution.",
+  "description": "Devine combien de brioches reçoit chaque écureuil, puis regarde la distribution.",
+  "goal": "Partage {t} brioches dans {k} assiettes. Combien dans chacune ?",
+  "goalMany": "Partage {t} brioches dans {k} assiettes. Combien dans {m} assiettes ensemble ?",
+  "short": "Il n'y a pas assez de brioches pour en mettre autant partout.",
+  "left": "Il reste des brioches dans le tas.",
+  "look": "Chaque assiette reçoit le même nombre. Regarde les assiettes.",
+  "sol": "Chaque assiette en reçoit {e}."
 }

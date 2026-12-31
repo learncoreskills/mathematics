@@ -1,3 +1,13 @@
 {
-  "label": "Ten Hundredths Make a Tenth"
+  "label": "Rows of Ten",
+  "intro": "Sweep loose sugar squares into rows of ten. Each square is one hundredth.",
+  "goal": "Each square is one hundredth. How many tenths and hundredths are there?",
+  "whole": "Each square is one hundredth. How many wholes, tenths and hundredths are there?",
+  "fill": "Fill a row",
+  "ones": "wholes",
+  "tenths": "tenths",
+  "hundredths": "hundredths",
+  "why": "Ten squares make one tenth. Count the rows, then the squares left.",
+  "done": "Ten hundredths make one tenth.",
+  "description": "Sweep loose sugar squares into rows of ten. Each square is one hundredth."
 }

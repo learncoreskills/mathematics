@@ -1,4 +1,10 @@
 {
-  "label": "Bars Added Again",
-  "description": "See a whole number times a fraction as the same fraction added again and again."
+  "label": "Guess the Bars",
+  "intro": "Guess where the stack will land, stack the bars, then write the total.",
+  "description": "Guess where the stack will land, stack the bars, then write the total.",
+  "goal": "What is {k} × {f}? Guess first, stack the bars, then write the total.",
+  "guess": "My guess (not marked)",
+  "add": "Add a bar",
+  "take": "Take one away",
+  "join": "{k} bars of {f} end to end make {r}."
 }

@@ -1,3 +1,11 @@
 {
-  "label": "Sur tout le mur"
+  "label": "Les tours de piste",
+  "intro": "Miettou court autour de la piste en pain. Où arrive-t-elle ?",
+  "goal": "Miettou court {l} de tour. Où arrive-t-elle, en fraction de tours ?",
+  "then": " puis ",
+  "run": "avancer d'une section",
+  "back": "reculer d'une section",
+  "why": "Mets les courses bout à bout sur une route droite et compte les parts.",
+  "done": "{l} = {f}",
+  "description": "Miettou court autour de la piste en pain. Où arrive-t-elle ?"
 }

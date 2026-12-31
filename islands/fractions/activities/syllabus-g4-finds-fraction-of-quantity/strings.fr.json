@@ -1,3 +1,12 @@
 {
-  "label": "Fraction d'une quantité"
+  "label": "La boutique en barres",
+  "intro": "Dessine l'histoire avec une barre et trouve combien.",
+  "red": "{f} des {t} pommes sont rouges. Combien sont rouges ?",
+  "other": "{f} des {t} pommes sont rouges. Combien ne sont PAS rouges ?",
+  "parts": "Parts",
+  "each": "Dans une part",
+  "part": "Part",
+  "look": "Ajoute les parts une par une.",
+  "solve": "Chaque part contient {e}, donc la réponse est {a}.",
+  "description": "Dessine l'histoire avec une barre et trouve combien."
 }

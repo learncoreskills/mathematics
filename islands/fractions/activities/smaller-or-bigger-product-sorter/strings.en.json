@@ -1,3 +1,10 @@
 {
-  "label": "Smaller or Bigger Product Sorter"
+  "label": "Shrink or Grow",
+  "intro": "Is the product smaller, between or bigger than its two numbers?",
+  "description": "Is the product smaller, between or bigger than its two numbers?",
+  "goal": "Put each product in its bin. Equal to one of the numbers goes to “between”.",
+  "s": "smaller than both",
+  "m": "between the two",
+  "b": "bigger than both",
+  "look": "{x} × {y} = {p}. Compare it with {x} and with {y}."
 }

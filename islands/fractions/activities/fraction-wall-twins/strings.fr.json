@@ -1,3 +1,10 @@
 {
-  "label": "Jumeaux du mur des fractions"
+  "label": "Les jumelles du mur",
+  "intro": "Construis la même longueur avec des briques plus petites.",
+  "description": "Construis la même longueur avec des briques plus petites.",
+  "goal": "Reconstruis {f} avec la rangée coupée en {d}.",
+  "goalPick": "Reconstruis {f}. Choisis une rangée qui peut le faire.",
+  "brick": "Rangée de {d}, brique {n}",
+  "hint": "Regarde sous le bout des briques du haut. Tes briques doivent s'arrêter au même endroit.",
+  "sol": "{f} a la même longueur que {g}."
 }

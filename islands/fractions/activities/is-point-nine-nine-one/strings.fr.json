@@ -1,4 +1,15 @@
 {
-  "label": "0,999… égale-t-il 1 ?",
-  "description": "Remets dans l'ordre les étapes d'une preuve que 0,999… = 1."
+  "label": "La preuve des trois tiers",
+  "intro": "Miettou le juge additionne des décimaux sans fin et des fractions. Les deux totaux sont-ils pareils ?",
+  "description": "Miettou le juge additionne des décimaux sans fin et des fractions. Les deux totaux sont-ils pareils ?",
+  "goal": "Additionne les décimaux colonne par colonne, puis les fractions, et compare les deux totaux.",
+  "times": "Soit x = {x}. Alors 10x = {t}. Règle les chiffres après la virgule de 10x − x, puis x en fraction.",
+  "between": "Quel nombre se glisse entre {x} et 1 ?",
+  "none": "aucun",
+  "eq": "égaux",
+  "gap": "un tout petit écart",
+  "digits": "chiffres après la virgule",
+  "sum": "total en fraction",
+  "room": "Grossis autant que tu veux : aucun nombre ne tient entre les deux totaux, donc ils sont égaux.",
+  "solve": "{d}… et {f} : {e}."
 }

@@ -1,4 +1,10 @@
 {
-  "label": "Reconstruis la barre",
-  "description": "On donne une partie coloriée d'une barre : trouve un morceau, puis reconstruis toute la barre."
+  "label": "Étire la barre",
+  "intro": "Des parts valent des pièces. Trouve une part, puis la barre entière.",
+  "description": "Des parts valent des pièces. Trouve une part, puis la barre entière.",
+  "goal": "{f} de la barre vaut {v} pièces. Combien vaut une part, puis la barre entière ?",
+  "goalE": "Les parts vides, soit {f} de la barre, valent {v} pièces. Une part ? La barre entière ?",
+  "part": "une part",
+  "whole": "barre entière",
+  "deal": "{v} pièces partagées en {n} parts : {e} chacune. La barre a {d} parts."
 }

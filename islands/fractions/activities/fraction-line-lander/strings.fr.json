@@ -1,3 +1,10 @@
 {
-  "label": "L'atterrissage sur la droite des fractions"
+  "label": "Retrouve le départ",
+  "intro": "Il ne reste que deux épingles sur la ligne. Replace les drapeaux pour Miettou.",
+  "goal": "Remets les drapeaux {l} à leur place.",
+  "goal1": "Remets le drapeau {l} à sa place.",
+  "flag": "Drapeau {n}",
+  "why": "Compte un pas à la fois depuis une épingle : chaque pas vaut {u}.",
+  "done": "Compte des pas de {u} depuis une épingle.",
+  "description": "Il ne reste que deux épingles sur la ligne. Replace les drapeaux pour Miettou."
 }

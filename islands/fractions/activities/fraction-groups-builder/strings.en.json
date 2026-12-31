@@ -1,3 +1,12 @@
 {
-  "label": "Fraction Groups"
+  "label": "Basket Tank",
+  "intro": "Tip the baskets into the tank and name the total.",
+  "total": "Each basket holds {f} of a jar. {k} baskets go in. How much is that?",
+  "many": "Each basket holds {f} of a jar. Tip in baskets to make {t}.",
+  "basket": "Basket",
+  "tipped": "tipped",
+  "look": "Count the parts basket by basket.",
+  "solve": "That is {f}.",
+  "solveMany": "{k} baskets.",
+  "description": "Tip the baskets into the tank and name the total."
 }

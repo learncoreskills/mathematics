@@ -1,4 +1,15 @@
 {
-  "label": "Is Point Nine Nine One",
-  "description": "Put the steps of a proof that 0.999… = 1 in order."
+  "label": "Three Thirds Prove It",
+  "intro": "Miettou the judge adds endless decimals and fractions. Do the two totals match?",
+  "description": "Miettou the judge adds endless decimals and fractions. Do the two totals match?",
+  "goal": "Add the decimals column by column, add the fractions, then compare the two totals.",
+  "times": "Let x = {x}. Then 10x = {t}. Dial the digits of 10x − x after the point, then x as a fraction.",
+  "between": "Which number fits between {x} and 1?",
+  "none": "none",
+  "eq": "equal",
+  "gap": "a tiny gap",
+  "digits": "digits after the point",
+  "sum": "fraction total",
+  "room": "Zoom as far as you like: no number fits between the two totals, so they are equal.",
+  "solve": "{d}… and {f}: {e}."
 }

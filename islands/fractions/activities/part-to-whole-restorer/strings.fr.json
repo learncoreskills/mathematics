@@ -1,4 +1,9 @@
 {
-  "label": "Retrouve le tout",
-  "description": "Associe chaque indice de fraction au tout dont il vient."
+  "label": "Règle le total",
+  "intro": "Tourne le bouton jusqu'au total. Le cadran répond quand tu vérifies.",
+  "description": "Tourne le bouton jusqu'au total. Le cadran répond quand tu vérifies.",
+  "goal": "{f} du total, c'est {p}. Règle le total.",
+  "total": "total",
+  "lock": "Le cadran : {f} de {t}, c'est {m}. Il faut {p}.",
+  "meter": "Cadran"
 }

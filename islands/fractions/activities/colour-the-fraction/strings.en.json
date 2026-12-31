@@ -1,3 +1,10 @@
 {
-  "label": "Colour the Fraction"
+  "label": "Fix the Fraction Ticket",
+  "intro": "The ticket and the cake do not match. Change one thing to fix it.",
+  "description": "The ticket and the cake do not match. Change one thing to fix it.",
+  "goalShade": "Colour the cake so it matches the ticket.",
+  "goalTicket": "Fix the ticket so it matches the cake.",
+  "goalEither": "Change the ticket or the cake so they match.",
+  "hint": "The cake is cut in {parts} parts and {shaded} are coloured.",
+  "sol": "The bottom number counts all the parts, the top number counts the coloured ones."
 }

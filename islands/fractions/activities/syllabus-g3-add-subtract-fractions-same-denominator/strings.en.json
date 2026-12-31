@@ -1,3 +1,8 @@
 {
-  "label": "Add & Subtract Fractions"
+  "label": "Mystery Top Number",
+  "intro": "A top number is hidden under a lid. Find it.",
+  "description": "A top number is hidden under a lid. Find it.",
+  "goal": "Find the hidden top number.",
+  "hint": "All the parts are the same size. Count the coloured parts in the bars.",
+  "sol": "The hidden number is {x}."
 }

@@ -1,3 +1,10 @@
 {
-  "label": "Additionner et soustraire des fractions"
+  "label": "La balance",
+  "intro": "Mets le bon poids dans la case pour équilibrer la balance.",
+  "add": "Équilibre : {a} + ? = {c}.",
+  "two": "Avec DEUX poids : {a} + ? = {c}.",
+  "sub": "Équilibre : {a} − ? = {c}.",
+  "look": "Les deux côtés coupés en mêmes petites parts.",
+  "solve": "La case a besoin de {f}.",
+  "description": "Mets le bon poids dans la case pour équilibrer la balance."
 }

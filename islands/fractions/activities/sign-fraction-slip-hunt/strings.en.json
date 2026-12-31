@@ -1,4 +1,11 @@
 {
-  "label": "Sign Fraction Slip Hunt",
-  "description": "Sort worked products and quotients of signed fractions into correct ones and slips."
+  "label": "Stamp the Slips",
+  "intro": "Miettou checks the bakery slips. Stamp the wrong ones and write the right result.",
+  "description": "Miettou checks the bakery slips. Stamp the wrong ones and write the right result.",
+  "goal": "Stamp every wrong slip, then dial its right result.",
+  "stamp": "stamp",
+  "fix": "Right result for the stamped slip",
+  "signs": "Same signs give +, different signs give −.",
+  "size": "Check the size: multiply tops and bottoms (flip the divisor when you divide).",
+  "solve": "Wrong slips: {c}."
 }

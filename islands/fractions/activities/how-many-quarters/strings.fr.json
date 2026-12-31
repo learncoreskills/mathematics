@@ -1,4 +1,12 @@
 {
-  "label": "Combien de quarts ?",
-  "description": "Divise des fractions signées en comptant d'abord les morceaux, puis en réglant le signe."
+  "label": "Les molettes signe et taille",
+  "intro": "Miettou le banquier partage pièces et dettes. Règle le signe, puis la taille.",
+  "description": "Miettou le banquier partage pièces et dettes. Règle le signe, puis la taille.",
+  "goal": "Règle le signe et la taille du résultat.",
+  "debt": "pièces givrées = dette",
+  "back": "Recalcule : {g} × {b} = {p}, mais il faut {a}.",
+  "backTimes": "Vérifie la taille : {a} × {b}, c'est une part d'une part. Signe : {s}.",
+  "same": "Deux signes pareils donnent +.",
+  "diff": "Des signes différents donnent −.",
+  "solve": "Le résultat est {c}."
 }

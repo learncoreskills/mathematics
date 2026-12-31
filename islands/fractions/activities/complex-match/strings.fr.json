@@ -1,4 +1,11 @@
 {
-  "label": "Fractions complexes associées",
-  "description": "Associe chaque fraction empilée à sa valeur simple."
+  "label": "Relie les étages",
+  "intro": "Miettou relie chaque fraction à étages à sa division et à sa valeur.",
+  "description": "Miettou relie chaque fraction à étages à sa division et à sa valeur.",
+  "goal": "Touche une fraction à étages, puis sa division, puis sa valeur. Une division est un piège.",
+  "stacks": "Étages",
+  "divs": "Divisions",
+  "values": "Valeurs",
+  "chain": "La grande barre veut dire « divisé » : {a} ÷ {b} = {v}.",
+  "solve": "{c}"
 }

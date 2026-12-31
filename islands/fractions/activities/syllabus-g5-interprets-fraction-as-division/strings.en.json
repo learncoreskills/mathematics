@@ -1,3 +1,11 @@
 {
-  "label": "Fractions as Division"
+  "label": "Story Setter",
+  "intro": "Choose pizzas and friends so each friend gets the right share.",
+  "description": "Choose pizzas and friends so each friend gets the right share.",
+  "goal": "Make a story where each friend gets {f} of a pizza.",
+  "goalK": "With exactly {k} friends, make each one get {f} of a pizza.",
+  "pizzas": "pizzas",
+  "friends": "friends",
+  "share": "{p} pizzas shared by {f} friends: each gets {s}.",
+  "praise": "Yes! {p} ÷ {q} = {s}."
 }

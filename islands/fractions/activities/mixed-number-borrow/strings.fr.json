@@ -1,3 +1,11 @@
 {
-  "label": "Emprunter avec les nombres mixtes"
+  "label": "Ouvre un entier",
+  "intro": "Ouvre un pain entier quand il te faut plus de morceaux, puis enlève la commande.",
+  "goal": "Tu as {a}. Enlève {b}. Que reste-t-il ?",
+  "unlock": "Ouvrir un entier",
+  "whole": "pain entier",
+  "part": "morceau",
+  "look": "Compte ce que tu as barré. La commande est {b}.",
+  "solve": "Il reste {f}.",
+  "description": "Ouvre un pain entier quand il te faut plus de morceaux, puis enlève la commande."
 }

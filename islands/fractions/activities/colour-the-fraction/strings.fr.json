@@ -1,3 +1,10 @@
 {
-  "label": "Colour the fraction"
+  "label": "Répare le ticket",
+  "intro": "Le ticket et le gâteau ne vont pas ensemble. Change une chose pour réparer.",
+  "description": "Le ticket et le gâteau ne vont pas ensemble. Change une chose pour réparer.",
+  "goalShade": "Colorie le gâteau pour qu'il aille avec le ticket.",
+  "goalTicket": "Répare le ticket pour qu'il aille avec le gâteau.",
+  "goalEither": "Change le ticket ou le gâteau pour qu'ils aillent ensemble.",
+  "hint": "Le gâteau est coupé en {parts} parts et {shaded} sont coloriées.",
+  "sol": "Le nombre du bas compte toutes les parts, celui du haut les parts coloriées."
 }

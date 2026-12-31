@@ -1,3 +1,10 @@
 {
-  "label": "Soustraire des fractions"
+  "label": "Trouve l'écart",
+  "intro": "Trouve de combien une barre dépasse l'autre.",
+  "goal": "De combien {a} dépasse-t-il {b} ?",
+  "left": "⇤ ruban",
+  "right": "ruban ⇥",
+  "why": "Les parts communes aux deux barres pâlissent. Compte les parts qui restent.",
+  "done": "{a} − {b} = {c}",
+  "description": "Trouve de combien une barre dépasse l'autre."
 }

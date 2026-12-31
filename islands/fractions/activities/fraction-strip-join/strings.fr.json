@@ -1,3 +1,9 @@
 {
-  "label": "Assembler les bandes"
+  "label": "Colle les bandes",
+  "intro": "Colle les deux pains ensemble et nomme le grand.",
+  "description": "Colle les deux pains ensemble et nomme le grand.",
+  "goal": "Colle les bandes, puis écris la fraction obtenue.",
+  "snap": "Coller !",
+  "hint": "Compte les parts coloriées une à une. Le nombre du bas reste {d}.",
+  "sol": "{a} + {b} = {c}"
 }

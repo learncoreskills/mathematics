@@ -1,4 +1,20 @@
 {
-  "label": "Unlike Sum Race",
-  "description": "Add and subtract fractions with different denominators, step by step, then simplify."
+  "label": "Step Order Race",
+  "intro": "Tap each step to choose it, then fill in the numbers to reach the finish.",
+  "description": "Tap each step to choose it, then fill in the numbers to reach the finish.",
+  "goal": "Run the sum {s}: order the stages, then fill them in. The last stage gives lowest terms.",
+  "r": "Rename",
+  "a": "Add",
+  "s": "Subtract",
+  "t": "Tidy",
+  "x": "Add the bottoms",
+  "bottom": "bottom",
+  "t1": "top 1",
+  "t2": "top 2",
+  "rn": "= top",
+  "rd": "= low",
+  "order": "First rename, then work out, then tidy.",
+  "rename": "Rename first: both fractions need the same bottom, {l} works.",
+  "tops": "The new tops are not right. Compare the bars.",
+  "result": "Now work out the tops over {l}, then make it as simple as you can."
 }

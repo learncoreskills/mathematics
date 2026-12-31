@@ -1,3 +1,12 @@
 {
-  "label": "Rename and Add"
+  "label": "Cut and Add",
+  "intro": "Cut pieces until both bars match, then add.",
+  "goal": "Add {a} and {b}.",
+  "cut": "Cut each piece in {k}",
+  "join": "Join",
+  "reset": "Start again",
+  "sizes": "The pieces are not the same size yet, they wobble.",
+  "look": "Both bars cut into the same size pieces.",
+  "solve": "The total is {f}.",
+  "description": "Cut pieces until both bars match, then add."
 }

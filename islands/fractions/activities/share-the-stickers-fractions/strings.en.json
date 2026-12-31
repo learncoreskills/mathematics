@@ -1,3 +1,12 @@
 {
-  "label": "Share the Stickers"
+  "label": "Sticker Order Maker",
+  "intro": "Pick the fraction card that sends Miettou's friend the right stickers.",
+  "goal": "The sheet has {t} stickers. The friend needs exactly {n}. Which card?",
+  "group": "The sheet has {t} stickers. The friend needs exactly {n}. Which card, and how many in one group?",
+  "try": "Try it",
+  "one": "in one group",
+  "card": "Card {f}",
+  "why": "The sheet splits into {d} equal groups. Count the coloured stickers.",
+  "done": "{f} of {t} is {n}.",
+  "description": "Pick the fraction card that sends Miettou's friend the right stickers."
 }

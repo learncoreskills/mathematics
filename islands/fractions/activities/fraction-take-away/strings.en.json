@@ -1,3 +1,10 @@
 {
-  "label": "Fraction Take-Away"
+  "label": "Gap Finder",
+  "intro": "Find how much longer one bar is than the other.",
+  "goal": "How much longer is {a} than {b}?",
+  "left": "⇤ tape",
+  "right": "tape ⇥",
+  "why": "The parts both bars have fade. Count the parts left over.",
+  "done": "{a} − {b} = {c}",
+  "description": "Find how much longer one bar is than the other."
 }

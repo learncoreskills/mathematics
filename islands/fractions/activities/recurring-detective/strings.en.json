@@ -1,4 +1,13 @@
 {
-  "label": "Recurring Detective",
-  "description": "Divide a fraction digit by digit and spot when the decimal stops or repeats."
+  "label": "Remainder Detective",
+  "intro": "Miettou follows the remainders. When one comes back, the digits start to repeat.",
+  "description": "Miettou follows the remainders. When one comes back, the digits start to repeat.",
+  "goal": "Divide {n} by {d}. Stop when a remainder comes back, then mark the repeating digits.",
+  "rem": "Remainders",
+  "digit": "next digit",
+  "write": "write",
+  "caught": "caught it!",
+  "block": "Tap the digits that repeat",
+  "ring": "The first remainder that comes back is {r}, after {k} digits.",
+  "solve": "{k} digits, repeating block {b}."
 }

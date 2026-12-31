@@ -1,3 +1,13 @@
 {
-  "label": "Diviser avec des fractions unitaires"
+  "label": "La machine à trancher",
+  "intro": "Règle la trancheuse, dis ce qui va sortir, puis lance-la.",
+  "description": "Règle la trancheuse, dis ce qui va sortir, puis lance-la.",
+  "goal": "{n} ÷ {f} : combien de parts de {f} sortent de {n} pizzas ?",
+  "goalU": "{f} ÷ {n} : la trancheuse coupe {f} de pizza pour {n} amis. Quelle part de pizza est chaque morceau ?",
+  "cut": "parts par pizza",
+  "cutU": "parts dans le morceau",
+  "top": "morceaux (ou haut)",
+  "bottom": "bas, si fraction",
+  "count": "Une pizza donne {d} parts, donc {n} pizzas en donnent {r}.",
+  "countU": "Coupe le morceau de {f} en {n} : la pizza entière en aurait {r}."
 }

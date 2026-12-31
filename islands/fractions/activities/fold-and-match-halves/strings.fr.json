@@ -1,3 +1,10 @@
 {
-  "label": "La même quantité"
+  "label": "Plie et trouve le jumeau",
+  "intro": "Plie la bande en plus petites parts et trouve la fraction jumelle.",
+  "description": "Plie la bande en plus petites parts et trouve la fraction jumelle.",
+  "goal": "Plie chaque part de {f} en {k}. Écris le nouveau nom.",
+  "goalGiven": "Trouve la jumelle de {f} avec {d} en bas.",
+  "fold": "Plier en {k}",
+  "hint": "Ta fraction est sous la bande. Compare les bords.",
+  "sol": "{f} est égal à {g}."
 }

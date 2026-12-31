@@ -1,4 +1,12 @@
 {
-  "label": "Mélangeur de décimaux signés",
-  "description": "Associe des calculs de décimaux et de fractions signés à leurs résultats : le signe d'abord, puis la grandeur."
+  "label": "Le mélangeur décimal",
+  "intro": "Miettou pétrit des décimaux. Calcule avec des entiers, puis replace la virgule et le signe.",
+  "description": "Miettou pétrit des décimaux. Calcule avec des entiers, puis replace la virgule et le signe.",
+  "goal": "Calcule {e}.",
+  "hint": "Tape un nombre, puis règle le signe et déplace la virgule.",
+  "point": "virgule à gauche",
+  "yours": "Ta réponse",
+  "shift": "{a} → {A} et {b} → {B} : {A} {s} {B} = {r}.",
+  "back": "Ensuite replace la virgule et vérifie le signe.",
+  "solve": "Le résultat est {c}."
 }

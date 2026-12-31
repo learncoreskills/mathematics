@@ -1,3 +1,12 @@
 {
-  "label": "Fraction of a Quantity"
+  "label": "Bar Model Shop",
+  "intro": "Draw the story as a bar and find how many.",
+  "red": "{f} of {t} apples are red. How many are red?",
+  "other": "{f} of {t} apples are red. How many are NOT red?",
+  "parts": "Parts",
+  "each": "In one part",
+  "part": "Part",
+  "look": "Add the parts one by one.",
+  "solve": "Each part holds {e}, so the answer is {a}.",
+  "description": "Draw the story as a bar and find how many."
 }

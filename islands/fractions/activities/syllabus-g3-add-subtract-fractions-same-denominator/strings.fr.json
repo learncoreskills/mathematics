@@ -1,3 +1,8 @@
 {
-  "label": "Additionner et soustraire des fractions"
+  "label": "Le nombre caché",
+  "intro": "Un nombre du haut est caché sous un couvercle. Trouve-le.",
+  "description": "Un nombre du haut est caché sous un couvercle. Trouve-le.",
+  "goal": "Trouve le nombre du haut qui est caché.",
+  "hint": "Toutes les parts ont la même taille. Compte les parts coloriées dans les barres.",
+  "sol": "Le nombre caché est {x}."
 }

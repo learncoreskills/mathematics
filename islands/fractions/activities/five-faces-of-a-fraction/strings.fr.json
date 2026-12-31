@@ -1,4 +1,17 @@
 {
-  "label": "Les visages d'une fraction",
-  "description": "Trie des cartes qui montrent une fraction en division, décimal, pourcentage, rapport ou image."
+  "label": "Les cinq faces",
+  "intro": "Miettou lance un dé de pain. Un nombre peut montrer cinq faces. Trouve-les toutes.",
+  "description": "Miettou lance un dé de pain. Un nombre peut montrer cinq faces. Trouve-les toutes.",
+  "goal": "Ce dé montre {f}. Remplis chaque face avec le même nombre.",
+  "pic": "dessin",
+  "line": "droite",
+  "div": "partage",
+  "every": "parts",
+  "of": "sur {n}",
+  "card": "carte",
+  "divText": "{a} ÷ {b}",
+  "everyText": "{a} sur chaque {b}",
+  "ofText": "{a} parmi {n}",
+  "bar": "Regarde : {f}, c'est {a} parts sur {b}.",
+  "solve": "Toutes les faces montrent {f}."
 }

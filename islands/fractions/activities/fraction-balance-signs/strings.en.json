@@ -1,4 +1,12 @@
 {
-  "label": "Fraction Balance Signs",
-  "description": "Rename signed fractions to the same denominator, then combine them on the balance."
+  "label": "Level the Scale",
+  "intro": "Weights push down, frost balloons pull up. Bring the scale back to zero.",
+  "description": "Weights push down, frost balloons pull up. Bring the scale back to zero.",
+  "goal": "Add {k} card(s) so the scale shows zero.",
+  "weight": "weight",
+  "balloon": "balloon",
+  "on": "On the scale",
+  "tray": "Tray",
+  "walk": "Walk the total: it ends at {t}, not at 0.",
+  "solve": "Add {c}."
 }

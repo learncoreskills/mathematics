@@ -1,3 +1,10 @@
 {
-  "label": "Counting in Tenths"
+  "label": "Pour the Tenths",
+  "intro": "Pour one tenth of jam at a time into the jar.",
+  "description": "Pour one tenth of jam at a time into the jar.",
+  "goal": "The ladle holds 1/10. Pour {f} of a jar.",
+  "pour": "Pour",
+  "back": "Pour back",
+  "hint": "Now the jar shows its tenths. Count them one by one.",
+  "sol": "{n} ladles make {f}."
 }

@@ -1,3 +1,11 @@
 {
-  "label": "L'escalier des demi-pas"
+  "label": "Programme le robot",
+  "intro": "Programme le robot boulanger pour monter des demi-marches jusqu'au drapeau.",
+  "description": "Programme le robot boulanger pour monter des demi-marches jusqu'au drapeau.",
+  "goal": "Le robot est sur {s}. Envoie-le au drapeau sur {f} avec des demi-marches.",
+  "up": "Monter",
+  "down": "Descendre",
+  "steps": "Demi-marches",
+  "hint": "Ton programme s'arrête sur {g}. Chaque demi-marche fait {h}.",
+  "sol": "Va : {dir}, {n} demi-marches."
 }

@@ -1,4 +1,8 @@
 {
-  "label": "Beyond One Line",
-  "description": "Put fractions and mixed numbers above 1 in order on a line."
+  "label": "Between Which Wholes",
+  "intro": "Send each shot into the lane where it belongs.",
+  "description": "Send each shot into the lane where it belongs.",
+  "goal": "Tap a shot, then its lane: between which two whole numbers is it?",
+  "lane": "{a} to {b}",
+  "one": "{f} is {m}: it lands between {a} and {b}."
 }

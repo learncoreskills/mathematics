@@ -1,4 +1,10 @@
 {
-  "label": "Barres répétées",
-  "description": "Vois un entier fois une fraction comme la même fraction ajoutée plusieurs fois."
+  "label": "Devine les barres",
+  "intro": "Devine où ira la pile, empile les barres, puis écris le total.",
+  "description": "Devine où ira la pile, empile les barres, puis écris le total.",
+  "goal": "Combien font {k} × {f} ? Devine, empile les barres, puis écris le total.",
+  "guess": "Mon estimation (pas notée)",
+  "add": "Ajoute une barre",
+  "take": "Enlève-en une",
+  "join": "{k} barres de {f} bout à bout font {r}."
 }

@@ -1,3 +1,12 @@
 {
-  "label": "Additionner les parts de pizza"
+  "label": "Deux assiettes pleines",
+  "intro": "Verse deux assiettes de parts dans la boîte à pizza de Miettou.",
+  "goal": "Verse deux assiettes pour remplir toute la boîte.",
+  "part": "Verse deux assiettes pour faire {f} de la pizza.",
+  "plate": "Assiette avec {f}",
+  "over": "C'est trop : les parts débordent de la boîte.",
+  "gap": "Ce n'est pas la bonne quantité : regarde la boîte.",
+  "short": "Choisis deux assiettes.",
+  "done": "{a} + {b} = {c}",
+  "description": "Verse deux assiettes de parts dans la boîte à pizza de Miettou."
 }

@@ -1,3 +1,12 @@
 {
-  "label": "Associer le mur des fractions"
+  "label": "Couvre la brique",
+  "intro": "Couvre la brique exactement avec de petites briques, comme Miettou le maçon.",
+  "goal": "Couvre la brique {f} exactement avec une seule taille de petite brique.",
+  "size": "Taille de brique {f}",
+  "more": "ajouter une brique",
+  "fewer": "enlever une brique",
+  "over": "Tes briques dépassent. Essaie-en moins, ou une autre taille.",
+  "gap": "Il reste un trou. Essaie-en plus, ou une autre taille.",
+  "done": "{n} briques de {u} couvrent exactement {f}.",
+  "description": "Couvre la brique exactement avec de petites briques, comme Miettou le maçon."
 }

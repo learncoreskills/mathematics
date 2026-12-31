@@ -1,4 +1,11 @@
 {
-  "label": "Partage des pizzas",
-  "description": "Partage des pizzas équitablement et écris chaque part en fraction ou en nombre mixte."
+  "label": "La fête des pizzas",
+  "intro": "Coupe les pizzas, distribue les parts, puis dis ce que reçoit un invité.",
+  "description": "Coupe les pizzas, distribue les parts, puis dis ce que reçoit un invité.",
+  "goal": "{a} pizzas pour {b} invités : quelle part de pizza reçoit chacun ?",
+  "goal1": "1 pizza pour {b} invités : quelle part reçoit chacun ?",
+  "cuts": "Parts par pizza",
+  "each": "à chacun",
+  "plate": "assiette {n}",
+  "look": "Coupe chaque pizza en {b} : chacun prend une part de chaque pizza, {a} en tout."
 }

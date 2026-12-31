@@ -1,3 +1,10 @@
 {
-  "label": "Adding and Subtracting Fractions"
+  "label": "Balance the Sixths",
+  "intro": "Put the right weight in the box so the scale is level.",
+  "add": "Make it balance: {a} + ? = {c}.",
+  "two": "Use TWO weights: {a} + ? = {c}.",
+  "sub": "Make it balance: {a} − ? = {c}.",
+  "look": "Both sides cut into the same small parts.",
+  "solve": "The box needs {f}.",
+  "description": "Put the right weight in the box so the scale is level."
 }

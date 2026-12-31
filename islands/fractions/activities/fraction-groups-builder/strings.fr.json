@@ -1,3 +1,12 @@
 {
-  "label": "Groupes de fractions"
+  "label": "Paniers dans la cuve",
+  "intro": "Verse les paniers dans la cuve et trouve le total.",
+  "total": "Chaque panier contient {f} de bocal. On en verse {k}. Combien cela fait-il ?",
+  "many": "Chaque panier contient {f} de bocal. Verse des paniers pour obtenir {t}.",
+  "basket": "Panier",
+  "tipped": "versé",
+  "look": "Compte les parts panier par panier.",
+  "solve": "Cela fait {f}.",
+  "solveMany": "{k} paniers.",
+  "description": "Verse les paniers dans la cuve et trouve le total."
 }

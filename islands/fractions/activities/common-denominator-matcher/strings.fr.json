@@ -1,4 +1,15 @@
 {
-  "label": "Des parts de même taille",
-  "description": "Associe deux fractions à leurs versions découpées en parts de même taille."
+  "label": "Au même temps",
+  "intro": "Fais avancer les deux tambours jusqu'à ce qu'ils sonnent ensemble, puis renomme les fractions.",
+  "description": "Fais avancer les deux tambours jusqu'à ce qu'ils sonnent ensemble, puis renomme les fractions.",
+  "goal": "Trouve le premier temps où les deux sonnent, puis écris {a} et {b} avec ce nombre en bas.",
+  "next": "Suite",
+  "step": "Temps suivant",
+  "back": "Retour",
+  "both": "Les deux sonnent ici",
+  "every": "tous les {d}",
+  "mine": "Mon temps : {v}",
+  "top": "haut de {f}",
+  "rows": "Le premier temps commun est {l}. Compte les pas de chaque tambour jusque-là.",
+  "praise": "Ding, les deux cloches ! {a} et {b} ont maintenant des parts de même taille."
 }

@@ -1,4 +1,11 @@
 {
-  "label": "Simplifie-la",
-  "description": "Trouve le facteur commun, divise le haut et le bas, et arrive à la forme irréductible."
+  "label": "La machine à simplifier",
+  "intro": "Une seule pression : choisis la plus grande touche possible, puis écris le résultat.",
+  "description": "Une seule pression : choisis la plus grande touche possible, puis écris le résultat.",
+  "goal": "Simplifie {f} jusqu'au bout avec une seule touche, puis écris le résultat.",
+  "top": "haut",
+  "bottom": "bas",
+  "spark": "Des étincelles ! {k} ne divise pas les deux nombres.",
+  "still": "Après ÷{k} on obtient {g} : on peut encore diviser les deux par {r}.",
+  "calc": "{a} ÷ {k} = {n} et {b} ÷ {k} = {d}."
 }

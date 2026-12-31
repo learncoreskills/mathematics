@@ -1,4 +1,13 @@
 {
-  "label": "Duel en croix",
-  "description": "Fais le produit en croix de deux fractions et dépose le symbole qui dit laquelle gagne."
+  "label": "Le duel en croix",
+  "intro": "Deux fractions se disputent la couronne. Multiplie en croix, puis couronne la plus grande.",
+  "description": "Deux fractions se disputent la couronne. Multiplie en croix, puis couronne la plus grande.",
+  "goal": "Tape chaque produit en croix, puis couronne la plus grande fraction.",
+  "left": "produit gauche",
+  "right": "produit droit",
+  "winA": "👑 {f}",
+  "winB": "👑 {f}",
+  "same": "👑 égales",
+  "over": "Les deux sur {d} : {a} = {x} et {b} = {y}.",
+  "solve": "{p} et {q} : {w}."
 }

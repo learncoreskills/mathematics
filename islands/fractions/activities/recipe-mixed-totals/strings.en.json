@@ -1,3 +1,13 @@
 {
-  "label": "Recipe Totals"
+  "label": "Measuring Jug",
+  "intro": "Pour both recipes into one jug.",
+  "goal": "Pour {a} cups and {b} cups into the jug.",
+  "cup": "+1 cup",
+  "uncup": "−1 cup",
+  "part": "+1 part",
+  "unpart": "−1 part",
+  "ticks": "Each small line is 1/{d} of a cup.",
+  "look": "Here are the two recipes poured one after the other.",
+  "solve": "Together they make {f}.",
+  "description": "Pour both recipes into one jug."
 }

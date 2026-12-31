@@ -1,3 +1,10 @@
 {
-  "label": "Fraction Line Lander"
+  "label": "Find the Start",
+  "intro": "Only two pins are left on the line. Put the flags back for Miettou.",
+  "goal": "Put the flags {l} where they belong.",
+  "goal1": "Put the flag {l} where it belongs.",
+  "flag": "Flag {n}",
+  "why": "Count one step at a time from a pin: each step is {u}.",
+  "done": "Count steps of {u} from a pin.",
+  "description": "Only two pins are left on the line. Put the flags back for Miettou."
 }

@@ -1,3 +1,13 @@
 {
-  "label": "Dividing with Unit Fractions"
+  "label": "Slicer Machine",
+  "intro": "Set the slicer, say what will come out, then run it.",
+  "description": "Set the slicer, say what will come out, then run it.",
+  "goal": "{n} ÷ {f}: how many pieces of {f} come out of {n} pizzas?",
+  "goalU": "{f} ÷ {n}: the slicer cuts {f} of a pizza for {n} friends. What part of a pizza is each piece?",
+  "cut": "cuts per pizza",
+  "cutU": "cuts in the piece",
+  "top": "pieces (or top)",
+  "bottom": "bottom, if a fraction",
+  "count": "One pizza gives {d} pieces, so {n} pizzas give {r}.",
+  "countU": "Cut the {f} piece in {n}: the whole pizza would have {r} of those."
 }

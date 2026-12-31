@@ -1,3 +1,9 @@
 {
-  "label": "Compter sur la grille des centièmes"
+  "label": "Tamponne les centièmes",
+  "intro": "Tamponne des carrés de sucre sur le plateau de cent de Miettou.",
+  "goal": "Tamponne {f} du plateau.",
+  "parts": "Tamponne {t} et {h} du plateau.",
+  "why": "Compte les rangées de 10, puis les carrés seuls.",
+  "done": "Cela fait {n} carrés sur 100.",
+  "description": "Tamponne des carrés de sucre sur le plateau de cent de Miettou."
 }

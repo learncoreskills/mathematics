@@ -1,3 +1,13 @@
 {
-  "label": "Build the Fraction"
+  "label": "Piece Machine",
+  "intro": "Set the dough machine to bake the right part of a loaf.",
+  "goal": "Bake {f} of a loaf.",
+  "words": "Bake {f} of a loaf.",
+  "picture": "Bake the same part as in the picture.",
+  "sum": "Bake {f} of a loaf.",
+  "size": "size of one piece",
+  "count": "how many",
+  "bake": "Out of the oven: {n} pieces of {u}.",
+  "done": "{f} is {n} pieces of {u}.",
+  "description": "Set the dough machine to bake the right part of a loaf."
 }

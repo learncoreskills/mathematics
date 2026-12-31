@@ -1,3 +1,10 @@
 {
-  "label": "Tenth Hop Line"
+  "label": "Hops to the Mark",
+  "intro": "Hop along the lily path one tenth at a time.",
+  "description": "Hop along the lily path one tenth at a time.",
+  "goal": "Hop the frog to {f}.",
+  "goalFrom": "Start at {s}. Hop the frog to {f}.",
+  "hint": "Each hop is one tenth. You are {g}.",
+  "sol": "Land on {f}.",
+  "here": "at {g}"
 }

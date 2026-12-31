@@ -1,4 +1,10 @@
 {
-  "label": "Division par bandes",
-  "description": "Réécris deux fractions avec le même dénominateur pour voir combien de l'une entrent dans l'autre."
+  "label": "Combien de bandes",
+  "intro": "Pose la petite bande le long de la grande. Combien de fois tient-elle ?",
+  "description": "Pose la petite bande le long de la grande. Combien de fois tient-elle ?",
+  "goal": "Combien de fois {b} tient-il dans {a} ?",
+  "lay": "Pose une copie",
+  "take": "Retire",
+  "hint": "Écris les copies entières, puis la part de copie.",
+  "fit": "{b} tient {r} fois dans {a}."
 }

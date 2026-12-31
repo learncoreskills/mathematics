@@ -1,4 +1,9 @@
 {
-  "label": "Promenade en fractions signées",
-  "description": "Associe chaque trajet de sauts fractionnaires sur la droite numérique à son point d'arrivée."
+  "label": "Marche à travers zéro",
+  "intro": "Miettou le randonneur suit les cartes. Avance sur la droite et arrête-toi au camp.",
+  "description": "Miettou le randonneur suit les cartes. Avance sur la droite et arrête-toi au camp.",
+  "goal": "Pars de {s}. Joue toutes les cartes, puis arrête-toi à l'arrivée.",
+  "cards": "Cartes, de gauche à droite",
+  "again": "Pas encore au camp. Regarde chaque carte sauter depuis le départ.",
+  "solve": "Le camp est à {c}."
 }

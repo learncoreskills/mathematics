@@ -1,4 +1,20 @@
 {
-  "label": "Course des sommes",
-  "description": "Additionne et soustrais des fractions de dénominateurs différents, étape par étape, puis simplifie."
+  "label": "La course des étapes",
+  "intro": "Touche chaque étape pour la choisir, puis écris les nombres pour atteindre l'arrivée.",
+  "description": "Touche chaque étape pour la choisir, puis écris les nombres pour atteindre l'arrivée.",
+  "goal": "Fais la course {s} : range les étapes, puis complète. La dernière donne la forme la plus simple.",
+  "r": "Renommer",
+  "a": "Additionner",
+  "s": "Soustraire",
+  "t": "Simplifier",
+  "x": "Additionner les bas",
+  "bottom": "bas",
+  "t1": "haut 1",
+  "t2": "haut 2",
+  "rn": "= haut",
+  "rd": "= bas",
+  "order": "D'abord renommer, puis calculer, puis simplifier.",
+  "rename": "Renomme d'abord : il faut le même bas, {l} convient.",
+  "tops": "Les nouveaux hauts ne sont pas justes. Compare les barres.",
+  "result": "Calcule les hauts sur {l}, puis simplifie le plus possible."
 }

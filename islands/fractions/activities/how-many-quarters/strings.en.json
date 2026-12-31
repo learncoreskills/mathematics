@@ -1,4 +1,12 @@
 {
-  "label": "How Many Quarters",
-  "description": "Divide signed fractions by counting pieces first, then fixing the sign."
+  "label": "Sign and Size Dials",
+  "intro": "Miettou the banker shares coins and debts. Set the sign, then the size.",
+  "description": "Miettou the banker shares coins and debts. Set the sign, then the size.",
+  "goal": "Set the sign and size of the result.",
+  "debt": "frost coins = debt",
+  "back": "Multiply back: {g} × {b} = {p}, but we need {a}.",
+  "backTimes": "Check the size: {a} × {b} takes a part of a part. Sign: {s}.",
+  "same": "Same signs give +.",
+  "diff": "Different signs give −.",
+  "solve": "The result is {c}."
 }

@@ -1,3 +1,12 @@
 {
-  "label": "Égal ou pas ?"
+  "label": "La part intruse",
+  "intro": "Un gâteau a une part qui n'est pas vraiment égale. Trouve-le.",
+  "description": "Un gâteau a une part qui n'est pas vraiment égale. Trouve-le.",
+  "goal": "Toutes les parts éclairées s'appellent {f}. Laquelle ne l'est pas ?",
+  "goalWhy": "Toutes les parts éclairées s'appellent {f}. Laquelle ne l'est pas, et pourquoi ?",
+  "big": "Trop grande",
+  "small": "Trop petite",
+  "cake": "Gâteau {n}",
+  "hint": "En haut : la part intruse. En bas : un vrai {f}.",
+  "sol": "Le gâteau {n} a une part qui n'est pas {f}."
 }

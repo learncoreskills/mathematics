@@ -1,3 +1,10 @@
 {
-  "label": "Equivalent Fractions"
+  "label": "Multiplier Gate",
+  "intro": "Open the right gate and write the new number.",
+  "bot": "Send {f} through a gate so the bottom becomes {m}.",
+  "top": "Send {f} through a gate so the top becomes {m}.",
+  "gate": "Gate",
+  "solve": "Gate {g}: {f} is the same as {h}.",
+  "bars": "Look at the two bars. Do they have the same length?",
+  "description": "Open the right gate and write the new number."
 }

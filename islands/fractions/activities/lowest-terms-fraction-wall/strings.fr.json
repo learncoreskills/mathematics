@@ -1,4 +1,10 @@
 {
-  "label": "Vérifie l'irréductible",
-  "description": "Trie des fractions : celles déjà irréductibles et celles qui peuvent se simplifier."
+  "label": "Le moins de briques",
+  "intro": "Trouve la rangée qui a le moins de briques et s'arrête au même bord.",
+  "description": "Trouve la rangée qui a le moins de briques et s'arrête au même bord.",
+  "goal": "Écris {f} avec le moins de briques possible jusqu'au même bord.",
+  "row": "briques dans ma rangée",
+  "top": "haut",
+  "bottom": "bas",
+  "look": "Une rangée de {d} briques atteint déjà le bord : il en faut {n}."
 }

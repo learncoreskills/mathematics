@@ -1,8 +1,8 @@
 {
   "id": "complex-match",
-  "version": "2.0.0",
+  "version": "3.0.0",
   "interfaceVersion": 1,
-  "format": "choice",
+  "format": "game",
   "grade": "G6",
   "competencyIds": [
     "math.fractions.interprets-fraction-as-division"
@@ -12,5 +12,18 @@
     2,
     3
   ],
-  "icon": "🔗"
+  "icon": "🔗",
+  "defaults": {
+    "questionCount": 10
+  },
+  "estimatedMinutes": 7,
+  "game": {
+    "protocol": 1,
+    "world": "fractopia",
+    "variant": "g6",
+    "languages": [
+      "en",
+      "fr"
+    ]
+  }
 }

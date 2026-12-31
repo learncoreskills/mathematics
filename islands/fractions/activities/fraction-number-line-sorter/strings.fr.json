@@ -1,4 +1,8 @@
 {
-  "label": "La droite au-delà de 1",
-  "description": "Range sur une droite des fractions et des nombres mixtes plus grands que 1."
+  "label": "Entre quels entiers",
+  "intro": "Envoie chaque tir dans le bon couloir.",
+  "description": "Envoie chaque tir dans le bon couloir.",
+  "goal": "Touche un tir, puis son couloir : entre quels entiers est-il ?",
+  "lane": "{a} à {b}",
+  "one": "{f} vaut {m} : il tombe entre {a} et {b}."
 }

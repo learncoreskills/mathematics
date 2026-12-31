@@ -1,3 +1,12 @@
 {
-  "label": "Bigger Slice Battle"
+  "label": "Plate Showdown",
+  "intro": "Read both plates, then find which one has more.",
+  "description": "Read both plates, then find which one has more.",
+  "goalWrite": "Write each plate's fraction, then tap the plate with more.",
+  "goalFlags": "Look at the flags. Which plate has more?",
+  "left": "Left plate",
+  "right": "Right plate",
+  "same": "Same",
+  "hint": "Both pizzas are cut in the same parts. Count the coloured slices.",
+  "sol": "Count the coloured slices: {a} and {b}."
 }

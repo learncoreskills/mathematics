@@ -1,3 +1,11 @@
 {
-  "label": "Additionner avec des bandes"
+  "label": "Regroupe et lis",
+  "intro": "Mets les morceaux sur le plateau. Une série complète devient un entier. Lis le total.",
+  "add": "Ajoute {a} et {b}.",
+  "sub": "Enlève {b} de {a}.",
+  "one": "Déplacer un morceau",
+  "brk": "Casser un entier",
+  "look": "Mets les morceaux bout à bout sur les entiers.",
+  "solve": "La réponse est {f}.",
+  "description": "Mets les morceaux sur le plateau. Une série complète devient un entier. Lis le total."
 }

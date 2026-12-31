@@ -1,3 +1,8 @@
 {
-  "label": "Comparing Fractions"
+  "label": "Biggest Bracket",
+  "intro": "Tap the bigger one in each match until there is a champion.",
+  "description": "Tap the bigger one in each match until there is a champion.",
+  "goal": "Tap the larger number in every match. The winner moves to the right.",
+  "champ": "champion",
+  "look": "Compare {a} and {b} on the same bar."
 }

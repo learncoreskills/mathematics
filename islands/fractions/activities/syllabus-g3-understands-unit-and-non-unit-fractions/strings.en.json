@@ -1,3 +1,10 @@
 {
-  "label": "Understanding Fractions"
+  "label": "Stack the Pieces",
+  "intro": "Put unit pieces on the tray to make the fraction.",
+  "description": "Put unit pieces on the tray to make the fraction.",
+  "goal": "Make {f} with pieces.",
+  "goalAny": "Make {f} with pieces. Smaller pieces may do it too.",
+  "add": "Add {f}",
+  "hint": "The outline shows {f}. Compare your pieces with it.",
+  "sol": "{n} pieces of {u} make {f}."
 }

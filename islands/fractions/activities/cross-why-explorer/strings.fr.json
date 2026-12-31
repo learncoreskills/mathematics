@@ -1,4 +1,12 @@
 {
-  "label": "Pourquoi en croix ?",
-  "description": "Vois le produit en croix comme une réécriture des deux fractions sur le même dénominateur."
+  "label": "Pourquoi la croix marche",
+  "intro": "Miettou explique les croix : ce sont les nouveaux hauts sur un bas commun.",
+  "description": "Miettou explique les croix : ce sont les nouveaux hauts sur un bas commun.",
+  "goal": "Réécris {a} et {b} avec un même bas.",
+  "find": "Sur {d}, les deux hauts sont {x} et {y}. Touche la première fraction, puis la deuxième.",
+  "bottom": "bas",
+  "top1": "haut 1",
+  "top2": "haut 2",
+  "rename": "{a} = {x} et {b} = {y} : chaque haut est un produit en croix.",
+  "solve": "Bas commun {d} : {x} et {y}."
 }

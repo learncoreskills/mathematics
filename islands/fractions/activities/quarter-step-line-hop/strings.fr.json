@@ -1,3 +1,11 @@
 {
-  "label": "Quarter step line hop"
+  "label": "Attrape le mauvais saut",
+  "intro": "La grenouille saute de quart en quart. Un drapeau est mal placé.",
+  "description": "La grenouille saute de quart en quart. Un drapeau est mal placé.",
+  "goal": "Chaque saut vaut 1/4. Touche le mauvais drapeau, puis déplace-le.",
+  "flag": "Drapeau {n}",
+  "back": "Reculer",
+  "on": "Avancer",
+  "hint": "Compte un quart d'un drapeau au suivant.",
+  "sol": "Le drapeau {n} va un quart après le drapeau {m}."
 }

@@ -1,4 +1,12 @@
 {
-  "label": "Grille d'aire des fractions",
-  "description": "Colorie une fraction de la largeur et de la hauteur ; la partie doublement coloriée est le produit."
+  "label": "La grille des glaçages",
+  "intro": "Glace le gâteau dans un sens, puis dans l'autre, et nomme la partie glacée deux fois.",
+  "description": "Glace le gâteau dans un sens, puis dans l'autre, et nomme la partie glacée deux fois.",
+  "goal": "Montre {a} × {b} sur le gâteau, puis écris le produit.",
+  "goalLow": "Montre {a} × {b} sur le gâteau, puis écris le produit sous la forme la plus simple.",
+  "rows": "lignes",
+  "cols": "colonnes",
+  "top": "produit haut",
+  "bottom": "produit bas",
+  "count": "{p} morceaux glacés deux fois sur {q} : lignes fois colonnes."
 }

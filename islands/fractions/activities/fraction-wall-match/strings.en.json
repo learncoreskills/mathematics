@@ -1,3 +1,12 @@
 {
-  "label": "Fraction Wall Match"
+  "label": "Cover the Brick",
+  "intro": "Cover the brick exactly with small bricks, like Miettou the mason.",
+  "goal": "Cover the {f} brick exactly with one size of small brick.",
+  "size": "Brick size {f}",
+  "more": "add a brick",
+  "fewer": "take a brick away",
+  "over": "Your bricks stick out. Try fewer, or another size.",
+  "gap": "There is still a gap. Try more, or another size.",
+  "done": "{n} bricks of {u} cover {f} exactly.",
+  "description": "Cover the brick exactly with small bricks, like Miettou the mason."
 }

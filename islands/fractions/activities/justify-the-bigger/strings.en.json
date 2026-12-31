@@ -1,3 +1,12 @@
 {
-  "label": "Justify the Bigger"
+  "label": "Because Card",
+  "intro": "Pick the cake, then say why with a reason card.",
+  "description": "Pick the cake, then say why with a reason card.",
+  "big": "Which amount is bigger? Say why.",
+  "small": "Which amount is smaller? Say why.",
+  "fewer": "🔪 Fewer cuts: bigger pieces",
+  "more": "🔪🔪 More cuts: smaller pieces",
+  "number": "🔢 Bigger bottom number: bigger pieces",
+  "hint": "Look at one piece of each. More cuts make smaller pieces.",
+  "sol": "Both take {n} pieces, so the size of one piece decides."
 }

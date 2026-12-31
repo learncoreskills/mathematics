@@ -1,4 +1,11 @@
 {
-  "label": "Fraction of Fraction Folds",
-  "description": "Fold a fraction into a fraction: multiply the tops and the bottoms, then simplify."
+  "label": "Fold the Shaded Part",
+  "intro": "Miettou folds only the shaded part of the ribbon bread. Which part of the whole do you keep?",
+  "description": "Miettou folds only the shaded part of the ribbon bread. Which part of the whole do you keep?",
+  "goal": "Keep {k} of the shaded {p}. What fraction of the whole strip is that?",
+  "folds": "folds",
+  "keep": "Tap the pieces to keep",
+  "whole": "Of the whole strip",
+  "cut": "Cut the whole strip in the small size: {d} pieces, keep {n}.",
+  "solve": "Fold in {f}, keep {k}: {c} of the whole."
 }

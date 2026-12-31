@@ -1,3 +1,11 @@
 {
-  "label": "Quarter Step Hop"
+  "label": "Catch the Wrong Hop",
+  "intro": "The frog hops by quarters. One flag is in the wrong place.",
+  "description": "The frog hops by quarters. One flag is in the wrong place.",
+  "goal": "Each hop is 1/4. Tap the wrong flag, then move it.",
+  "flag": "Flag {n}",
+  "back": "Move back",
+  "on": "Move on",
+  "hint": "Count one quarter from each flag to the next.",
+  "sol": "Flag {n} belongs one quarter after flag {m}."
 }

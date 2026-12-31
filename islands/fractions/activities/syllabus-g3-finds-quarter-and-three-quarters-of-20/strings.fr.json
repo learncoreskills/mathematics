@@ -1,3 +1,10 @@
 {
-  "label": "Quarts d'un nombre"
+  "label": "Les restes de la boulangerie",
+  "intro": "Vide les plateaux vendus, puis compte les brioches.",
+  "description": "Vide les plateaux vendus, puis compte les brioches.",
+  "left": "Il y a {t} brioches. On en vend {f}. Vide les plateaux vendus. Combien en reste-t-il ?",
+  "sold": "Il y a {t} brioches. On en vend {f}. Vide les plateaux vendus. Combien a-t-on vendues ?",
+  "tray": "Plateau {n}",
+  "hint": "Les brioches sont sur {d} plateaux égaux. Chaque plateau en porte {e}.",
+  "sol": "Vide {n} plateaux. La réponse est {x}."
 }

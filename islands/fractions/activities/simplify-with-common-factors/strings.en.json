@@ -1,4 +1,11 @@
 {
-  "label": "Simplify It",
-  "description": "Find the common factor, divide the top and the bottom, and reach lowest terms."
+  "label": "Shrink Machine",
+  "intro": "One press only: pick the biggest key that works, then write the result.",
+  "description": "One press only: pick the biggest key that works, then write the result.",
+  "goal": "Shrink {f} all the way with one key, then write what comes out.",
+  "top": "top",
+  "bottom": "bottom",
+  "spark": "Sparks! {k} does not divide both numbers.",
+  "still": "After ÷{k} you get {g}: both can still be divided by {r}.",
+  "calc": "{a} ÷ {k} = {n} and {b} ÷ {k} = {d}."
 }

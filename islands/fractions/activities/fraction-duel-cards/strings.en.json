@@ -1,3 +1,10 @@
 {
-  "label": "Fraction Line"
+  "label": "Just Over Half",
+  "intro": "Find the top number that is just over or just under the marker.",
+  "over": "Smallest top number that makes ?/{d} more than {b}.",
+  "under": "Biggest top number that makes ?/{d} less than {b}.",
+  "top": "Top",
+  "look": "Compare your bar with the {b} bar.",
+  "solve": "The top number is {n}: {f}.",
+  "description": "Find the top number that is just over or just under the marker."
 }

@@ -1,3 +1,10 @@
 {
-  "label": "Simplifier en épluchant les facteurs"
+  "label": "Épluche la fraction",
+  "intro": "Épluche la fraction jusqu'à ce que le haut et le bas n'aient plus rien en commun.",
+  "goal": "Épluche {f} aussi loin que possible.",
+  "undo": "Annuler",
+  "no": "{g} ne divise pas les deux nombres.",
+  "shared": "{n} et {d} peuvent encore être partagés par {g}.",
+  "solve": "{f} s'épluche jusqu'à {g}.",
+  "description": "Épluche la fraction jusqu'à ce que le haut et le bas n'aient plus rien en commun."
 }

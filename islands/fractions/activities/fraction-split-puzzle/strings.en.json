@@ -1,3 +1,14 @@
 {
-  "label": "Fraction Split"
+  "label": "Tile the Bar",
+  "intro": "Cover the glowing part exactly with tiles. Tap a laid tile to lift it.",
+  "any": "Tile {f} of the bar.",
+  "mixed": "Tile {f} using at least two different sizes.",
+  "count": "Tile {f} using exactly {k} tiles.",
+  "tile": "Lay tile",
+  "lift": "Lift tile",
+  "gap": "There is still a gap.",
+  "over": "The tiles go over the mark.",
+  "rule": "The bar is covered, but check the rule.",
+  "solve": "One way: {f}.",
+  "description": "Cover the glowing part exactly with tiles. Tap a laid tile to lift it."
 }

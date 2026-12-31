@@ -1,3 +1,13 @@
 {
-  "label": "Décomposer une fraction"
+  "label": "Le trait qui partage",
+  "intro": "Coupe la partie colorée avec le couteau et écris la somme.",
+  "free": "Partage {f} en deux portions et écris la somme.",
+  "twice": "Partage {f} pour qu'une portion soit le double de l'autre.",
+  "unit": "Partage {f} pour qu'une portion soit {u}.",
+  "three": "Partage {f} en trois portions avec deux coupes.",
+  "knife": "Couteau",
+  "part": "Portion {n}",
+  "look": "Compte chaque côté du couteau et vérifie la règle.",
+  "solve": "Une façon : {f}.",
+  "description": "Coupe la partie colorée avec le couteau et écris la somme."
 }

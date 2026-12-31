@@ -1,3 +1,10 @@
 {
-  "label": "Fraction Times Whole Number"
+  "label": "How Many Times?",
+  "intro": "Work out what the machine did.",
+  "times": "In goes {a}, out comes {b}. How many times?",
+  "input": "The machine does × {k} and out comes {b}. What went in?",
+  "dial": "Dial",
+  "look": "Your machine gives the top bar. The real one gives the bottom bar.",
+  "solve": "{a} × {k} = {b}.",
+  "description": "Work out what the machine did."
 }

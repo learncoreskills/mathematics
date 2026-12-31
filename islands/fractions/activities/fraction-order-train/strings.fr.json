@@ -1,3 +1,9 @@
 {
-  "label": "Le train des fractions"
+  "label": "Range les wagons",
+  "intro": "Range les wagons dans l'ordre.",
+  "description": "Range les wagons dans l'ordre.",
+  "up": "Range les wagons du plus petit au plus grand.",
+  "down": "Range les wagons du plus grand au plus petit.",
+  "hint": "Tous les wagons sont coupés pareil. Compare les nombres du haut.",
+  "sol": "Même nombre en bas : plus de parts, c'est plus grand."
 }

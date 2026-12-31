@@ -1,3 +1,11 @@
 {
-  "label": "Des dixièmes aux centièmes"
+  "label": "Les ombres des dixièmes",
+  "intro": "Aligne les dixièmes et les centièmes sous la lampe de Miettou.",
+  "goal": "Place le repère du haut sur {f}, puis celui du bas au même endroit, en centièmes.",
+  "back": "Place le repère du bas sur {f}, puis celui du haut au même endroit, en dixièmes.",
+  "top": "repère des dixièmes",
+  "low": "repère des centièmes",
+  "why": "L'ombre montre le même point sur les deux lignes. Un dixième vaut dix centièmes.",
+  "done": "{a} = {b}",
+  "description": "Aligne les dixièmes et les centièmes sous la lampe de Miettou."
 }

@@ -1,3 +1,10 @@
 {
-  "label": "Fractions équivalentes et simplification"
+  "label": "Les colonnes de cent",
+  "intro": "Remplis des colonnes du plateau et donne à la fraction son autre nom.",
+  "description": "Remplis des colonnes du plateau et donne à la fraction son autre nom.",
+  "toHundred": "Remplis {f} du plateau. Combien de centièmes ?",
+  "toTenth": "Remplis {f} du plateau. Combien de dixièmes ?",
+  "column": "Colonne {n}",
+  "hint": "Une colonne, c'est un dixième, ou dix centièmes. Compte les colonnes de dix en dix.",
+  "sol": "{f} est égal à {g}."
 }

@@ -1,3 +1,11 @@
 {
-  "label": "Over the Whole"
+  "label": "Lap Runners",
+  "intro": "Miettou runs round the bread track. Where does she end up?",
+  "goal": "Miettou runs {l} of a lap. Where does she end, as a fraction of laps?",
+  "then": " then ",
+  "run": "run one section",
+  "back": "go back one section",
+  "why": "Lay the runs end to end on a straight road and count the parts.",
+  "done": "{l} = {f}",
+  "description": "Miettou runs round the bread track. Where does she end up?"
 }

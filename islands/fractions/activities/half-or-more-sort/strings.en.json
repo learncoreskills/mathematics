@@ -1,3 +1,12 @@
 {
-  "label": "Half or More"
+  "label": "Half Machine",
+  "intro": "Feed each card into the right chute: under, exactly or over a half.",
+  "goal": "Sort the cards: under, exactly, or over one half.",
+  "under": "▼ Under",
+  "exact": "● Half",
+  "over": "▲ Over",
+  "twice": "Double the top",
+  "look": "{f}: lay it next to one half.",
+  "solve": "Double the top, then compare it with the bottom.",
+  "description": "Feed each card into the right chute: under, exactly or over a half."
 }

@@ -1,4 +1,11 @@
 {
-  "label": "How Many Fit?",
-  "description": "Match each track and piece length to the number of pieces that fit."
+  "label": "Right-Size Carriages",
+  "intro": "Choose a carriage length and couple copies until the track is just full.",
+  "description": "Choose a carriage length and couple copies until the track is just full.",
+  "goal": "Fill {t} of track with exactly {k} equal carriages. Which length?",
+  "goalC": "How many carriages of {c} fit on {t} of track?",
+  "couple": "Couple one",
+  "uncouple": "Uncouple",
+  "count": "carriages",
+  "look": "{k} carriages of {c} make {t}."
 }

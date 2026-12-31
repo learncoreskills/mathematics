@@ -1,3 +1,12 @@
 {
-  "label": "Equal or Not Split"
+  "label": "Odd Slice Out",
+  "intro": "One cake has a slice that is not really an equal share. Find it.",
+  "description": "One cake has a slice that is not really an equal share. Find it.",
+  "goal": "All lit slices are called {f}. Which one is not?",
+  "goalWhy": "All lit slices are called {f}. Which one is not, and why?",
+  "big": "Too big",
+  "small": "Too small",
+  "cake": "Cake {n}",
+  "hint": "Top: your odd slice. Bottom: a fair {f}.",
+  "sol": "Cake {n} has a slice that is not {f}."
 }

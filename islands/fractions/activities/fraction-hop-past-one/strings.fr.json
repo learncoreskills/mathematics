@@ -1,3 +1,11 @@
 {
-  "label": "Sauter au-delà de un"
+  "label": "La fusée à loupe",
+  "intro": "Coupe la ligne avec la loupe, puis fais voler la fusée de pain de Miettou.",
+  "goal": "Gare la fusée sur {f}.",
+  "locked": "La loupe est coincée : gare la fusée sur {f}.",
+  "lens": "parts dans un entier",
+  "why": "Compte tes pas depuis 0. Chacun vaut {u}.",
+  "cut": "Coupe d'abord la ligne avec la loupe.",
+  "done": "{f}, c'est {n} pas de {u} depuis 0.",
+  "description": "Coupe la ligne avec la loupe, puis fais voler la fusée de pain de Miettou."
 }

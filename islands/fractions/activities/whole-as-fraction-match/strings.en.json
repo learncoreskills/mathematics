@@ -1,3 +1,9 @@
 {
-  "label": "Whole as Fraction"
+  "label": "Catch the Whole",
+  "intro": "Fill Miettou's basket with every name for the same number.",
+  "goal": "Tap every card that means exactly {n}.",
+  "card": "Card {f}",
+  "why": "{f} in whole loaves: does it make exactly {n}?",
+  "done": "A fraction makes {n} when the top is {n} times the bottom.",
+  "description": "Fill Miettou's basket with every name for the same number."
 }

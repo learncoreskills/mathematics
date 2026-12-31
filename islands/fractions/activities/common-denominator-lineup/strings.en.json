@@ -1,3 +1,10 @@
 {
-  "label": "Common Denominator Lineup"
+  "label": "Rename in Twelfths",
+  "intro": "Rename the fractions, then line them up from smallest to largest.",
+  "goal": "Rename in {m}ths, then line up smallest to largest.",
+  "pick": "Choose one bottom for all three, rename, then line up smallest to largest.",
+  "bottom": "Same bottom",
+  "look": "Look at the three bars with the same size pieces.",
+  "solve": "In {m}ths the order is clear.",
+  "description": "Rename the fractions, then line them up from smallest to largest."
 }

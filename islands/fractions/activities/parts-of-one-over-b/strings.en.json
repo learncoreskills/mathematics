@@ -1,3 +1,9 @@
 {
-  "label": "Unit Fraction Parts"
+  "label": "Chain Links",
+  "intro": "Hang each chain on the hook that says how long it is.",
+  "goal": "Hang each chain on the right hook. Each link is one part.",
+  "chain": "Chain of {n} links of {u}",
+  "why": "Count the links, then look at the size of one link.",
+  "done": "A chain of n links of one part makes n of those parts.",
+  "description": "Hang each chain on the hook that says how long it is."
 }

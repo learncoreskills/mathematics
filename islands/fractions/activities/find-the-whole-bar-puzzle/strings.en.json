@@ -1,4 +1,10 @@
 {
-  "label": "Rebuild the Bar",
-  "description": "A shaded part of a bar is given: find one piece, then rebuild the whole bar."
+  "label": "Stretch the Bar",
+  "intro": "Some parts are worth some coins. Find one part, then the whole bar.",
+  "description": "Some parts are worth some coins. Find one part, then the whole bar.",
+  "goal": "{f} of the bar is worth {v} coins. What is one part worth, and the whole bar?",
+  "goalE": "The empty parts, {f} of the bar, are worth {v} coins. One part? The whole bar?",
+  "part": "one part",
+  "whole": "whole bar",
+  "deal": "{v} coins shared into {n} parts: {e} each. The bar has {d} parts."
 }

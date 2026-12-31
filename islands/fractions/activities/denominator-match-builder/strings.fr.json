@@ -1,3 +1,12 @@
 {
-  "label": "Renommer et additionner"
+  "label": "Coupe et ajoute",
+  "intro": "Coupe les morceaux pour que les barres s'accordent, puis ajoute.",
+  "goal": "Ajoute {a} et {b}.",
+  "cut": "Couper chaque morceau en {k}",
+  "join": "Réunir",
+  "reset": "Recommencer",
+  "sizes": "Les morceaux n'ont pas encore la même taille, ça bouge.",
+  "look": "Les deux barres coupées en morceaux de même taille.",
+  "solve": "Le total est {f}.",
+  "description": "Coupe les morceaux pour que les barres s'accordent, puis ajoute."
 }

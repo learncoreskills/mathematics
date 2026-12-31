@@ -1,3 +1,12 @@
 {
-  "label": "Simplifier les fractions"
+  "label": "En boîtes",
+  "intro": "Range les morceaux dans des boîtes égales et écris la fraction plus simple.",
+  "shaded": "Écris la partie cuite, {f}, sous sa forme la plus simple.",
+  "plain": "{f} de la barre est cuite. Écris la partie PAS cuite sous sa forme la plus simple.",
+  "size": "Taille de boîte",
+  "box": "Emballer",
+  "broken": "Une boîte reste cassée. Essaie une autre taille.",
+  "look": "Regarde les boîtes : chaque boîte doit avoir une seule couleur, et être la plus grande possible.",
+  "solve": "Des boîtes de {g} donnent {f}.",
+  "description": "Range les morceaux dans des boîtes égales et écris la fraction plus simple."
 }

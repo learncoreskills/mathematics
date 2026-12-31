@@ -1,3 +1,10 @@
 {
-  "label": "Fractions équivalentes"
+  "label": "La porte qui multiplie",
+  "intro": "Ouvre la bonne porte et écris le nouveau nombre.",
+  "bot": "Fais passer {f} par une porte pour que le bas devienne {m}.",
+  "top": "Fais passer {f} par une porte pour que le haut devienne {m}.",
+  "gate": "Porte",
+  "solve": "Porte {g} : {f} vaut {h}.",
+  "bars": "Regarde les deux barres. Ont-elles la même longueur ?",
+  "description": "Ouvre la bonne porte et écris le nouveau nombre."
 }

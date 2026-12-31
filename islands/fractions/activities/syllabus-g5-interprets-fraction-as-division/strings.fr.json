@@ -1,3 +1,11 @@
 {
-  "label": "La fraction comme division"
+  "label": "Invente l'histoire",
+  "intro": "Choisis les pizzas et les amis pour que chacun reçoive la bonne part.",
+  "description": "Choisis les pizzas et les amis pour que chacun reçoive la bonne part.",
+  "goal": "Invente une histoire où chaque ami reçoit {f} de pizza.",
+  "goalK": "Avec exactement {k} amis, fais en sorte que chacun reçoive {f} de pizza.",
+  "pizzas": "pizzas",
+  "friends": "amis",
+  "share": "{p} pizzas partagées entre {f} amis : chacun reçoit {s}.",
+  "praise": "Oui ! {p} ÷ {q} = {s}."
 }

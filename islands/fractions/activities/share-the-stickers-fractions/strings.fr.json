@@ -1,3 +1,12 @@
 {
-  "label": "Partager les autocollants"
+  "label": "La commande d'autocollants",
+  "intro": "Choisis la carte fraction qui envoie les bons autocollants à l'ami de Miettou.",
+  "goal": "La planche a {t} autocollants. L'ami en veut exactement {n}. Quelle carte ?",
+  "group": "La planche a {t} autocollants. L'ami en veut exactement {n}. Quelle carte, et combien dans un groupe ?",
+  "try": "Essayer",
+  "one": "dans un groupe",
+  "card": "Carte {f}",
+  "why": "La planche se partage en {d} groupes égaux. Compte les autocollants colorés.",
+  "done": "{f} de {t}, c'est {n}.",
+  "description": "Choisis la carte fraction qui envoie les bons autocollants à l'ami de Miettou."
 }

@@ -1,3 +1,9 @@
 {
-  "label": "Fractions sur une droite numérique"
+  "label": "Les cartes sur la règle",
+  "intro": "Accroche chaque carte de fraction à son cran.",
+  "description": "Accroche chaque carte de fraction à son cran.",
+  "goal": "Accroche les quatre cartes sur la règle de 0 à 2. Choisis une carte, déplace le repère, puis accroche.",
+  "peg": "Accrocher ici",
+  "hint": "Compte les pas depuis 0. Chaque entier vaut {d} pas.",
+  "sol": "Regarde où sont les drapeaux."
 }

@@ -1,4 +1,12 @@
 {
-  "label": "Fractions empilées",
-  "description": "Réécris une fraction sur une fraction en division, inverse, multiplie et simplifie."
+  "label": "Aplatis la pile",
+  "intro": "Miettou range une fraction posée sur une fraction. Multiplie le haut et le bas par le même nombre.",
+  "description": "Miettou range une fraction posée sur une fraction. Multiplie le haut et le bas par le même nombre.",
+  "goal": "Choisis un multiplicateur qui efface les petites fractions, puis règle le résultat simple.",
+  "least": "Choisis le PLUS PETIT multiplicateur qui efface les petites fractions, puis règle le résultat.",
+  "mult": "Multiplie le haut et le bas par",
+  "result": "Fraction simple",
+  "left": "× {m} laisse {t} sur {b}.",
+  "notleast": "Ça marche, mais un multiplicateur plus petit aussi.",
+  "solve": "× {m} donne {c}."
 }

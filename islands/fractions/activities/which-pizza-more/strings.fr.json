@@ -1,3 +1,10 @@
 {
-  "label": "Quelle pizza est la plus grosse ?"
+  "label": "Devine puis superpose",
+  "intro": "Quelle assiette a le plus de pizza ? Devine, superpose, puis réponds.",
+  "description": "Quelle assiette a le plus de pizza ? Devine, superpose, puis réponds.",
+  "big": "Touche l'assiette qui a le plus de pizza.",
+  "small": "Touche l'assiette qui a le moins de pizza.",
+  "stack": "Superposer",
+  "hint": "Les deux parts sont posées en barres. Regarde laquelle va le plus loin.",
+  "sol": "Quand on coupe plus, les parts sont plus petites."
 }

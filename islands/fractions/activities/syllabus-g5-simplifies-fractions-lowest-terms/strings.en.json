@@ -1,3 +1,12 @@
 {
-  "label": "Simplifying Fractions"
+  "label": "Bundle Up",
+  "intro": "Pack the pieces in equal boxes and write the simpler fraction.",
+  "shaded": "Write the baked part, {f}, in its simplest form.",
+  "plain": "{f} of the bar is baked. Write the NOT baked part in its simplest form.",
+  "size": "Box size",
+  "box": "Box it",
+  "broken": "A box is left broken. Try another size.",
+  "look": "Look at the boxes: every box must hold one colour, and boxes should be as big as possible.",
+  "solve": "Boxes of {g} give {f}.",
+  "description": "Pack the pieces in equal boxes and write the simpler fraction."
 }

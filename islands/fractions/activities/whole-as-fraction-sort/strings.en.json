@@ -1,3 +1,11 @@
 {
-  "label": "Whole or More?"
+  "label": "Less, One or More",
+  "intro": "Put each fraction card in the right basket.",
+  "description": "Put each fraction card in the right basket.",
+  "goal": "Is each fraction less than 1, exactly 1 or more than 1?",
+  "less": "◔ less than 1",
+  "one": "● exactly 1",
+  "more": "◕+ more than 1",
+  "hint": "{f} is built in loaves of {d} parts.",
+  "sol": "Compare the top with the bottom."
 }

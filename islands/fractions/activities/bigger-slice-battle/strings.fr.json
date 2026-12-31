@@ -1,3 +1,12 @@
 {
-  "label": "Bataille de la plus grande part"
+  "label": "Duel d'assiettes",
+  "intro": "Lis les deux assiettes, puis trouve celle qui a le plus.",
+  "description": "Lis les deux assiettes, puis trouve celle qui a le plus.",
+  "goalWrite": "Écris la fraction de chaque assiette, puis touche celle qui a le plus.",
+  "goalFlags": "Regarde les drapeaux. Quelle assiette a le plus ?",
+  "left": "Assiette de gauche",
+  "right": "Assiette de droite",
+  "same": "Pareil",
+  "hint": "Les deux pizzas sont coupées pareil. Compte les parts coloriées.",
+  "sol": "Compte les parts coloriées : {a} et {b}."
 }

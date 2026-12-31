@@ -1,3 +1,10 @@
 {
-  "label": "Fraction Wall Twins"
+  "label": "Wall Twin Hunt",
+  "intro": "Build the same length with smaller bricks.",
+  "description": "Build the same length with smaller bricks.",
+  "goal": "Build {f} again with {d}ths in the lower row.",
+  "goalPick": "Build {f} again. Pick a row that can do it.",
+  "brick": "Row of {d}, brick {n}",
+  "hint": "Look down from the end of the top bricks. Your bricks must stop at the same place.",
+  "sol": "{f} is the same length as {g}."
 }

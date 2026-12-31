@@ -1,4 +1,16 @@
 {
-  "label": "Rate Per One Cards",
-  "description": "Match each fractional quantity and cost to the price of one."
+  "label": "Scale to One",
+  "intro": "Miettou runs and bakes. Scale both amounts together until the second one is exactly 1.",
+  "description": "Miettou runs and bakes. Scale both amounts together until the second one is exactly 1.",
+  "goal": "{q} {u} for {t} {w}. How many {u} for 1 {w}?",
+  "now": "{q} {u} ↔ {t} {w}",
+  "km": "km",
+  "h": "hour",
+  "cups": "cups of milk",
+  "kg": "kg of flour",
+  "kgf": "kg of flour",
+  "cup": "cup of water",
+  "per": "For 1 {w}",
+  "both": "Both scale together: {s} ÷ {t} = {r} for 1.",
+  "solve": "It is {c} for 1."
 }

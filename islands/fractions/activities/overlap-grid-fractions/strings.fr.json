@@ -1,4 +1,12 @@
 {
-  "label": "Grille de chevauchement",
-  "description": "Colorie une fraction des colonnes et des lignes ; le chevauchement est le produit."
+  "label": "La loupe sur la droite",
+  "intro": "Miettou grossit un bout de la droite. Découpe-le en sauts, avance, et nomme le point d'arrivée.",
+  "description": "Miettou grossit un bout de la droite. Découpe-le en sauts, avance, et nomme le point d'arrivée.",
+  "goal": "Trouve {b} de {a}.",
+  "zoom": "Loupe : le bout de 0 à {a}",
+  "hops": "sauts égaux",
+  "steps": "pas",
+  "land": "Tu es arrivé à",
+  "fine": "Découpe toute la droite dans cette petite taille : chaque cran vaut {u}. Il en faut {n}.",
+  "solve": "{h} sauts, {s} pas : {c}."
 }

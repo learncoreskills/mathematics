@@ -1,3 +1,14 @@
 {
-  "label": "Partager une fraction"
+  "label": "Carrelage de pain",
+  "intro": "Couvre exactement la partie qui brille. Touche un carreau posé pour l'enlever.",
+  "any": "Carrelle {f} de la barre.",
+  "mixed": "Carrelle {f} avec au moins deux tailles différentes.",
+  "count": "Carrelle {f} avec exactement {k} carreaux.",
+  "tile": "Poser le carreau",
+  "lift": "Enlever le carreau",
+  "gap": "Il reste un trou.",
+  "over": "Les carreaux dépassent.",
+  "rule": "La barre est couverte, mais vérifie la règle.",
+  "solve": "Une façon : {f}.",
+  "description": "Couvre exactement la partie qui brille. Touche un carreau posé pour l'enlever."
 }

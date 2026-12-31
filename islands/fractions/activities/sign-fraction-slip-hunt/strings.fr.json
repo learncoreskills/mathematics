@@ -1,4 +1,11 @@
 {
-  "label": "Chasse aux erreurs de signe",
-  "description": "Trie des produits et des quotients de fractions signées en calculs justes et en erreurs."
+  "label": "Tamponne les tickets",
+  "intro": "Miettou vérifie les tickets de la boulangerie. Tamponne les faux et écris le bon résultat.",
+  "description": "Miettou vérifie les tickets de la boulangerie. Tamponne les faux et écris le bon résultat.",
+  "goal": "Tamponne chaque ticket faux, puis règle son bon résultat.",
+  "stamp": "tampon",
+  "fix": "Bon résultat du ticket tamponné",
+  "signs": "Deux signes pareils donnent +, des signes différents donnent −.",
+  "size": "Vérifie la taille : multiplie les hauts et les bas (retourne le diviseur pour diviser).",
+  "solve": "Tickets faux : {c}."
 }

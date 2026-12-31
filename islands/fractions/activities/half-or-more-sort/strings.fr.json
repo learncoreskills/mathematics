@@ -1,3 +1,12 @@
 {
-  "label": "Moitié ou plus"
+  "label": "La machine à moitiés",
+  "intro": "Mets chaque carte dans la bonne glissière : moins, juste ou plus qu'une moitié.",
+  "goal": "Trie les cartes : moins d'une moitié, juste une moitié, ou plus.",
+  "under": "▼ Moins",
+  "exact": "● Moitié",
+  "over": "▲ Plus",
+  "twice": "Le double du haut",
+  "look": "{f} : pose-la à côté d'une moitié.",
+  "solve": "Double le haut, puis compare avec le bas.",
+  "description": "Mets chaque carte dans la bonne glissière : moins, juste ou plus qu'une moitié."
 }

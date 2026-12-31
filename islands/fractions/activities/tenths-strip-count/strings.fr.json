@@ -1,3 +1,9 @@
 {
-  "label": "Tenths strip count"
+  "label": "Remplis les dixièmes",
+  "intro": "Des carreaux de dixièmes sont tombés de la rangée. Remets-les.",
+  "description": "Des carreaux de dixièmes sont tombés de la rangée. Remets-les.",
+  "up": "Remplis les trous. La rangée avance d'un dixième.",
+  "down": "Remplis les trous. La rangée recule d'un dixième.",
+  "hint": "Pars du premier carreau visible et compte dixième par dixième.",
+  "sol": "Les carreaux manquants étaient {list}."
 }

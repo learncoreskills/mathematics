@@ -1,3 +1,10 @@
 {
-  "label": "Ranger les fractions"
+  "label": "La carte mal accrochée",
+  "intro": "Une carte est mal accrochée sur le fil à linge de Miettou.",
+  "goal": "Déplace la carte mal placée pour aller du plus petit au plus grand.",
+  "card": "Carte {f}",
+  "gap": "Mettre ici, place {n}",
+  "why": "Regarde les barres : chacune doit être plus longue que la précédente.",
+  "done": "Du plus petit au plus grand : {l}.",
+  "description": "Une carte est mal accrochée sur le fil à linge de Miettou."
 }

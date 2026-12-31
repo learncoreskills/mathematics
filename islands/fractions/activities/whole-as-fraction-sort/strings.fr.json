@@ -1,3 +1,11 @@
 {
-  "label": "Whole as fraction sort"
+  "label": "Moins, un ou plus",
+  "intro": "Mets chaque carte de fraction dans le bon panier.",
+  "description": "Mets chaque carte de fraction dans le bon panier.",
+  "goal": "Chaque fraction vaut-elle moins que 1, juste 1 ou plus que 1 ?",
+  "less": "◔ moins que 1",
+  "one": "● juste 1",
+  "more": "◕+ plus que 1",
+  "hint": "{f} construit avec des pains de {d} parts.",
+  "sol": "Compare le nombre du haut avec celui du bas."
 }

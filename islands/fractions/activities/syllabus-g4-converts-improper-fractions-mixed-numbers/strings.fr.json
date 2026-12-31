@@ -1,3 +1,9 @@
 {
-  "label": "Fractions impropres et nombres mixtes"
+  "label": "Vide les caisses",
+  "intro": "Casse les pains entiers en morceaux et compte tous les morceaux.",
+  "goal": "Écris {f} avec un seul nombre en haut, sur {d}.",
+  "loaf": "Casser un pain entier",
+  "look": "Compte les morceaux : chaque pain entier en a {d}, puis ajoute le reste.",
+  "solve": "{f}, c'est {g}.",
+  "description": "Casse les pains entiers en morceaux et compte tous les morceaux."
 }

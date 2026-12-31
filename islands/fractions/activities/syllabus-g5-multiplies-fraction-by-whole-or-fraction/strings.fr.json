@@ -1,3 +1,9 @@
 {
-  "label": "Multiplier des fractions"
+  "label": "Le côté mystère",
+  "intro": "Un côté de la partie glacée est caché. Trouve-le.",
+  "description": "Un côté de la partie glacée est caché. Trouve-le.",
+  "goal": "{a} × ? = {p}. Quelle fraction est le côté caché ?",
+  "down": "côté vertical : {a}",
+  "over": "Ton côté dessiné sur la cible :",
+  "look": "{a} de {b}, cela fait {p}."
 }

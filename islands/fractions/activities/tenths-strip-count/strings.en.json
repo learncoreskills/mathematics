@@ -1,3 +1,9 @@
 {
-  "label": "Counting Tenths"
+  "label": "Fill the Tenth Gaps",
+  "intro": "Some tenth tiles fell out of the row. Put them back.",
+  "description": "Some tenth tiles fell out of the row. Put them back.",
+  "up": "Fill the gaps. The row counts on by one tenth.",
+  "down": "Fill the gaps. The row counts back by one tenth.",
+  "hint": "Start at the first tile you can see and count one tenth at a time.",
+  "sol": "The missing tiles were {list}."
 }

@@ -1,3 +1,9 @@
 {
-  "label": "Multiplying Fractions"
+  "label": "Mystery Side",
+  "intro": "One side of the iced part is hidden. Find it.",
+  "description": "One side of the iced part is hidden. Find it.",
+  "goal": "{a} × ? = {p}. Which fraction is the hidden side?",
+  "down": "down side: {a}",
+  "over": "Your side drawn over the target:",
+  "look": "{a} of {b} is {p}."
 }

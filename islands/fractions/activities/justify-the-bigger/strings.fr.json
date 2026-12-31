@@ -1,3 +1,12 @@
 {
-  "label": "Justifie le plus grand"
+  "label": "La carte « parce que »",
+  "intro": "Choisis le gâteau, puis dis pourquoi avec une carte.",
+  "description": "Choisis le gâteau, puis dis pourquoi avec une carte.",
+  "big": "Quelle quantité est la plus grande ? Dis pourquoi.",
+  "small": "Quelle quantité est la plus petite ? Dis pourquoi.",
+  "fewer": "🔪 Moins de coupes : de plus grosses parts",
+  "more": "🔪🔪 Plus de coupes : de plus petites parts",
+  "number": "🔢 Plus grand nombre en bas : de plus grosses parts",
+  "hint": "Regarde une part de chacun. Plus on coupe, plus les parts sont petites.",
+  "sol": "On prend {n} parts de chaque côté, donc c'est la taille d'une part qui compte."
 }

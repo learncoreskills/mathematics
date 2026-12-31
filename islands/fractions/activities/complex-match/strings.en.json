@@ -1,4 +1,11 @@
 {
-  "label": "Complex Match",
-  "description": "Match each stacked fraction to its simple value."
+  "label": "Stack Link-Up",
+  "intro": "Miettou ties strings between each stacked fraction, its division and its value.",
+  "description": "Miettou ties strings between each stacked fraction, its division and its value.",
+  "goal": "Tap a stack, then its division, then its value. One division is a trap.",
+  "stacks": "Stacks",
+  "divs": "Divisions",
+  "values": "Values",
+  "chain": "The big bar means “divide”: {a} ÷ {b} = {v}.",
+  "solve": "{c}"
 }

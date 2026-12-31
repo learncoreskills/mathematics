@@ -1,3 +1,11 @@
 {
-  "label": "Tenths to Hundredths Zoom"
+  "label": "Tenths Shadow Lines",
+  "intro": "Line up the tenths and the hundredths under Miettou's lamp.",
+  "goal": "Put the top marker on {f}, then the bottom marker on the same point in hundredths.",
+  "back": "Put the bottom marker on {f}, then the top marker on the same point in tenths.",
+  "top": "tenths marker",
+  "low": "hundredths marker",
+  "why": "The shadow shows the same point on both lines. One tenth is ten hundredths.",
+  "done": "{a} = {b}",
+  "description": "Line up the tenths and the hundredths under Miettou's lamp."
 }

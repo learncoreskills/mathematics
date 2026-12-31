@@ -1,3 +1,10 @@
 {
-  "label": "Factor Peel"
+  "label": "Peel It Down",
+  "intro": "Peel the fraction until the top and bottom share nothing.",
+  "goal": "Peel {f} down as far as it can go.",
+  "undo": "Undo",
+  "no": "{g} does not go into both numbers.",
+  "shared": "Both {n} and {d} can still be shared by {g}.",
+  "solve": "{f} peels down to {g}.",
+  "description": "Peel the fraction until the top and bottom share nothing."
 }

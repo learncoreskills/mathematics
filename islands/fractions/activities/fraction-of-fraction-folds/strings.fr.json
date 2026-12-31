@@ -1,4 +1,11 @@
 {
-  "label": "Les plis d'une fraction",
-  "description": "Plie une fraction en fraction : multiplie les numérateurs et les dénominateurs, puis simplifie."
+  "label": "Plie la part coloriée",
+  "intro": "Miettou plie seulement la part coloriée du pain ruban. Quelle part du tout gardes-tu ?",
+  "description": "Miettou plie seulement la part coloriée du pain ruban. Quelle part du tout gardes-tu ?",
+  "goal": "Garde {k} de la part coloriée {p}. Quelle fraction de la bande entière est-ce ?",
+  "folds": "plis",
+  "keep": "Touche les morceaux à garder",
+  "whole": "De la bande entière",
+  "cut": "Coupe toute la bande en petits morceaux : {d} morceaux, garde-en {n}.",
+  "solve": "Plie en {f}, garde {k} : {c} du tout."
 }

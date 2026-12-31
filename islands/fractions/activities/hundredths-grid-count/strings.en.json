@@ -1,3 +1,9 @@
 {
-  "label": "Hundredths Grid Count"
+  "label": "Stamp the Hundredths",
+  "intro": "Stamp sugar squares on Miettou's tray of one hundred.",
+  "goal": "Stamp {f} of the tray.",
+  "parts": "Stamp {t} and {h} of the tray.",
+  "why": "Count the full rows of 10, then the single squares.",
+  "done": "That is {n} squares out of 100.",
+  "description": "Stamp sugar squares on Miettou's tray of one hundred."
 }

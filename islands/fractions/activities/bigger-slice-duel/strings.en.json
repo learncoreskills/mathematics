@@ -1,3 +1,10 @@
 {
-  "label": "Bigger Slice Duel"
+  "label": "Keep It Bigger",
+  "intro": "Keep one side of Miettou's scale heavier.",
+  "goal": "Tap every number that makes {s} heavier than {o}.",
+  "left": "the ? side",
+  "right": "the {f} side",
+  "why": "Put {f} under {g}: which bar is longer?",
+  "done": "Every number that works keeps the scale tipped.",
+  "description": "Keep one side of Miettou's scale heavier."
 }

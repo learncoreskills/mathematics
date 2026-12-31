@@ -1,3 +1,10 @@
 {
-  "label": "Same Amount"
+  "label": "Fold for Twins",
+  "intro": "Fold the strip into smaller parts and find the twin fraction.",
+  "description": "Fold the strip into smaller parts and find the twin fraction.",
+  "goal": "Fold each part of {f} in {k}. Write the new name.",
+  "goalGiven": "Find the twin of {f} with {d} at the bottom.",
+  "fold": "Fold in {k}",
+  "hint": "Your fraction is under the strip. Line up the edges.",
+  "sol": "{f} is the same as {g}."
 }

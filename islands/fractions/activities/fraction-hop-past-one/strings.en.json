@@ -1,3 +1,11 @@
 {
-  "label": "Hop Past One"
+  "label": "Zoom Lens Rocket",
+  "intro": "Cut the line with the lens, then fly Miettou's bread rocket.",
+  "goal": "Park the rocket on {f}.",
+  "locked": "The lens is stuck: park the rocket on {f}.",
+  "lens": "cuts in one whole",
+  "why": "Count your steps from 0. Each one is {u}.",
+  "cut": "Cut the line first with the lens.",
+  "done": "{f} is {n} steps of {u} from 0.",
+  "description": "Cut the line with the lens, then fly Miettou's bread rocket."
 }

@@ -1,3 +1,10 @@
 {
-  "label": "Compter par dixièmes"
+  "label": "Verse les dixièmes",
+  "intro": "Verse la confiture un dixième à la fois dans le bocal.",
+  "description": "Verse la confiture un dixième à la fois dans le bocal.",
+  "goal": "La louche contient 1/10. Verse {f} de bocal.",
+  "pour": "Verser",
+  "back": "Reprendre",
+  "hint": "Le bocal montre ses dixièmes. Compte-les un à un.",
+  "sol": "{n} louches font {f}."
 }

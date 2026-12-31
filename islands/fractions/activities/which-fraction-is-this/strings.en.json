@@ -1,3 +1,8 @@
 {
-  "label": "Which Fraction Is This"
+  "label": "Read the Flag",
+  "intro": "A flag is planted on the bread ruler. Which fraction is it?",
+  "description": "A flag is planted on the bread ruler. Which fraction is it?",
+  "goal": "Write the fraction where the flag is.",
+  "hint": "Count the equal parts in one whole for the bottom number. Then count steps from 0.",
+  "sol": "The flag is at {f}."
 }

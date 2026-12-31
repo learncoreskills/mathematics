@@ -1,3 +1,13 @@
 {
-  "label": "Splitting Fractions"
+  "label": "Split Line",
+  "intro": "Cut the shaded part with the knife and write the sum.",
+  "free": "Split {f} into two portions and write the sum.",
+  "twice": "Split {f} so one portion is twice the other.",
+  "unit": "Split {f} so one portion is {u}.",
+  "three": "Split {f} into three portions with two cuts.",
+  "knife": "Knife",
+  "part": "Portion {n}",
+  "look": "Count each side of the knife and check the rule.",
+  "solve": "One way: {f}.",
+  "description": "Cut the shaded part with the knife and write the sum."
 }
