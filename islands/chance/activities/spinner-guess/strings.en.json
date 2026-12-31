@@ -12,5 +12,6 @@
   "pull": "Pull one",
   "why_sure": "Every one is red.",
   "why_maybe": "Some are red and some are not.",
-  "why_never": "Not one is red."
+  "why_never": "Not one is red.",
+  "description": "Tip out the bag and look. Then guess!"
 }

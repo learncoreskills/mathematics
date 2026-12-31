@@ -10,5 +10,6 @@
   "o_possible": "{c}: possible, not certain",
   "why_certain": "These parts are not {c}, so {c} is not certain.",
   "why_impossible": "These parts are {c}, so the wheel can land on {c}.",
-  "why_possible": "The wheel needs some {c}, but not only {c}."
+  "why_possible": "The wheel needs some {c}, but not only {c}.",
+  "description": "Paint the wheel as the guard asks, and the gate opens."
 }

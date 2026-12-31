@@ -5,5 +5,6 @@
   "goalNot": "Quelle est la chance de ne PAS tirer {c} ? Copie en haut les billes gagnantes, et en bas toutes les billes.",
   "top": "Plateau du haut",
   "bottom": "Plateau du bas",
-  "why": "{t} billes gagnent sur {n}. Cherche les billes entourées."
+  "why": "{t} billes gagnent sur {n}. Cherche les billes entourées.",
+  "description": "Construis la chance en fraction avec les billes."
 }

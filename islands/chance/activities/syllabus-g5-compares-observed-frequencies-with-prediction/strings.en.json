@@ -9,5 +9,6 @@
   "log": "Log {n}: {k} heads",
   "solve": "Expect 25. Log {n}, with {k} heads, is very surprising.",
   "whyHalf": "A coin has two equal sides, so we expect half of 50.",
-  "why": "The dashed line is 25. Ordinary logs stay near it."
+  "why": "The dashed line is 25. Ordinary logs stay near it.",
+  "description": "A tricky clerk brings logs. Which one is very surprising?"
 }

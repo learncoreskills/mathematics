@@ -10,5 +10,6 @@
   "plate": "joueur {n}, {k} parts",
   "solve": "Coupe en {c} et donne {k} à chaque joueur.",
   "left": "Il reste {k} parts à distribuer.",
-  "why": "{c} parts pour {p} joueurs : chacun doit en avoir autant. L’assiette en pointillés en a moins."
+  "why": "{c} parts pour {p} joueurs : chacun doit en avoir autant. L’assiette en pointillés en a moins.",
+  "description": "Découpe la roue pour que chaque joueur ait la même chance."
 }

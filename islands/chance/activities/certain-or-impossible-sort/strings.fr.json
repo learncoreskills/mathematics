@@ -10,5 +10,6 @@
   "o_possible": "{c} : possible, pas certain",
   "why_certain": "Ces parts ne sont pas de la couleur {c} : le {c} n’est pas certain.",
   "why_impossible": "Ces parts sont de la couleur {c} : la roue peut s’arrêter sur le {c}.",
-  "why_possible": "Il faut du {c} sur la roue, mais pas seulement du {c}."
+  "why_possible": "Il faut du {c} sur la roue, mais pas seulement du {c}.",
+  "description": "Peins la roue comme le garde le demande, et la porte s’ouvre."
 }

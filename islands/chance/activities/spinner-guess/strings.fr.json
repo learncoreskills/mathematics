@@ -12,5 +12,6 @@
   "pull": "Tirer une bille",
   "why_sure": "Elles sont toutes rouges.",
   "why_maybe": "Certaines sont rouges, d’autres non.",
-  "why_never": "Aucune n’est rouge."
+  "why_never": "Aucune n’est rouge.",
+  "description": "Vide le sac et regarde. Puis devine !"
 }

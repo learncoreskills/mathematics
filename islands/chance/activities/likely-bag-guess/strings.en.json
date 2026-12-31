@@ -9,5 +9,6 @@
   "likely": "likely",
   "unlikely": "unlikely",
   "why_bag": "Compare the rows. The right bag looks most like the marbles pulled.",
-  "why_word": "That bag has {n} {c} marbles out of 10. Is that more or less than half?"
+  "why_word": "That bag has {n} {c} marbles out of 10. Is that more or less than half?",
+  "description": "Be a detective: which bag did the marbles most likely come from?"
 }

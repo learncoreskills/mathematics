@@ -14,5 +14,6 @@
   "countSum": "Compte les points : {a} et {b} font {s}.",
   "countDiff": "Compte les points : entre {a} et {b} il y a {s}.",
   "tall": "La colonne {s} a {k} tuiles. Compte aussi les autres colonnes.",
-  "solution": "Réponse : {s}."
+  "solution": "Réponse : {s}.",
+  "description": "Range les paires de dés en colonnes, puis lis le graphique."
 }

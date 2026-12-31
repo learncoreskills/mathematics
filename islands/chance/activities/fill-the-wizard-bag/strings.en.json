@@ -14,5 +14,6 @@
   "why_certain": "Every one must be a {a}.",
   "why_impossible": "There must be no {a} at all.",
   "why_maybe": "You need both: a star and a moon.",
-  "why_more": "Put some {a}s, but more {b}s."
+  "why_more": "Put some {a}s, but more {b}s.",
+  "description": "Fill the bag the way the wizard’s card says."
 }

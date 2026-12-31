@@ -5,5 +5,6 @@
   "is": "Get {c}",
   "not": "NOT get {c}",
   "card": "Your card:",
-  "lines": "The two strips do not line up. Count the parts that fit, out of all the parts."
+  "lines": "The two strips do not line up. Count the parts that fit, out of all the parts.",
+  "description": "Tie each picture to the fraction that says its chance."
 }

@@ -7,5 +7,6 @@
   "board": "Tableau {n}",
   "typical": "Un dé équilibré ordinaire",
   "why": "En 30 lancers, chaque face sort environ 5 fois (la ligne en tirets). Un peu plus ou un peu moins, c’est le hasard. Une barre très haute mérite qu’on vérifie.",
-  "praise": "Oui ! Cela ne prouve pas que le dé est truqué : cela dit seulement de vérifier."
+  "praise": "Oui ! Cela ne prouve pas que le dé est truqué : cela dit seulement de vérifier.",
+  "description": "Chaque tableau montre 30 lancers d’un dé. Est-ce que ça peut être le hasard ?"
 }

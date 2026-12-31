@@ -7,5 +7,6 @@
   "chart": "essai {n} : {v} sur 100",
   "solve": "{n} lancers est le plus petit nombre qui marche ici.",
   "smaller": "Les dix restent dans la bande, mais un réglage plus petit marche aussi.",
-  "outside": "Les graphiques entourés sortent de la bande. Essaie plus de lancers."
+  "outside": "Les graphiques entourés sortent de la bande. Essaie plus de lancers.",
+  "description": "Tourne le bouton et regarde dix essais se calmer."
 }

@@ -6,5 +6,6 @@
   "end": "Fireflies at lantern {l}",
   "split": "First split: take the fraction of the fireflies on the branch before it.",
   "other": "Lantern {l} gets {n} fireflies out of 24. We want {t}.",
-  "solution": "Lantern {l} gets {n} fireflies out of 24."
+  "solution": "Lantern {l} gets {n} fireflies out of 24.",
+  "description": "Split the fireflies at each fork and follow them to the lanterns."
 }

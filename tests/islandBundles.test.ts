@@ -1,7 +1,7 @@
 import { resolve } from "node:path";
 import { describe, expect, it, vi } from "vitest";
 
-import { islandFolders } from "../scripts/activityDirs.ts";
+import { activityDirs, gameDirs, islandFolders } from "../scripts/activityDirs.ts";
 import { activityCards, cardsModule, islandActivities, islandEntry, islandModules } from "../scripts/islandBundles.ts";
 import { discoveredActivities } from "../src/discover.js";
 
@@ -14,7 +14,10 @@ type Hook = (this: unknown, id: string) => string | undefined;
 describe("island bundles", () => {
   it("put every activity that asks questions in its island's module, and only there", () => {
     const modules = [...islandActivities(ROOT)];
-    expect(modules.map(([island]) => island).sort()).toEqual([...islandFolders(ROOT)].sort());
+    // An island made only of standalone games has no module of its own.
+    const games = gameDirs(ROOT);
+    const asking = [...islandFolders(ROOT)].filter((island) => [...activityDirs(ROOT)].some(([id, dir]) => dir.startsWith(`islands/${island}/`) && !games.has(id)));
+    expect(modules.map(([island]) => island).sort()).toEqual(asking.sort());
     expect(modules.every(([island, dirs]) => dirs.every((dir) => dir.startsWith(`islands/${island}/`)))).toBe(true);
     expect(modules.flatMap(([, dirs]) => dirs)).not.toContain("islands/time/activities/chronia-station-clock-g2");
   });

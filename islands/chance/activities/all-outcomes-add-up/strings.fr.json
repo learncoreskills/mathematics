@@ -9,5 +9,6 @@
   "big": "Trop grand : la tranche déborde. La lune entière vaut 1.",
   "small": "Trop petit : il reste un trou dans la lune.",
   "over": "Ça déborde !",
-  "solution": "La fraction qui manque est {f}."
+  "solution": "La fraction qui manque est {f}.",
+  "description": "Toutes les chances du sac remplissent ensemble la lune entière."
 }

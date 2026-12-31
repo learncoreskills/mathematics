@@ -14,5 +14,6 @@
   "why_certain": "Certain ({w}) : les 8 parts.",
   "why_likely": "Probable ({w}) : plus de 4 parts, mais pas les 8.",
   "why_unlikely": "Peu probable ({w}) : au moins 1 part, mais moins de 4.",
-  "why_impossible": "Impossible ({w}) : aucune part."
+  "why_impossible": "Impossible ({w}) : aucune part.",
+  "description": "Peins la roue de la météo comme les drapeaux le disent."
 }

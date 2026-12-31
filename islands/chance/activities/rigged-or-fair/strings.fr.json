@@ -8,5 +8,6 @@
   "playerB": "joueur B",
   "tally": "Chaque joueur a besoin de {h} cases. Compte les couleurs.",
   "towers": "Regarde les deux tours : chacune doit avoir {h} cases.",
-  "solution": "Une façon juste : le joueur A prend {l}."
+  "solution": "Une façon juste : le joueur A prend {l}.",
+  "description": "Partage les sommes pour que les deux joueurs aient la même chance."
 }

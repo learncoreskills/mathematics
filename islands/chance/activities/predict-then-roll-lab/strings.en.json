@@ -10,5 +10,6 @@
   "closest": "closest",
   "furthest": "furthest",
   "solve": "From the bottom: {list}.",
-  "why": "Each yellow bar is only the gap. The shortest goes at the bottom."
+  "why": "Each yellow bar is only the gap. The shortest goes at the bottom.",
+  "description": "Which result came closest to the guess?"
 }

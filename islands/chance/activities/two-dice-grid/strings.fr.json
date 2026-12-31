@@ -13,5 +13,6 @@
   "bottom": "En bas",
   "cells": "Les cases en pointillés manquent. Les cases rouges ne conviennent pas.",
   "frac": "Les lumières sont justes : {c} cases sur 36. Vérifie ta fraction.",
-  "solution": "{c} cases sur 36 conviennent."
+  "solution": "{c} cases sur 36 conviennent.",
+  "description": "Allume chaque case qui convient, puis écris sa chance en fraction."
 }

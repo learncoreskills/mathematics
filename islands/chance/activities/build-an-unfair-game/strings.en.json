@@ -13,5 +13,6 @@
   "uneven": "Look at the towers: they are not the same height yet.",
   "moreGrey": "The towers match, but grey still has parts that could be shared.",
   "praise": "Yes! Same number of parts, same chance. The players shake hands.",
-  "solution": "{n} parts for each player, {g} grey."
+  "solution": "{n} parts for each player, {g} grey.",
+  "description": "Frog, snail and cricket want a fair wheel. Grab a paint pot!"
 }

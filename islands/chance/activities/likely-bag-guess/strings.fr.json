@@ -9,5 +9,6 @@
   "likely": "probable",
   "unlikely": "peu probable",
   "why_bag": "Compare les rangées. Le bon sac ressemble le plus aux billes tirées.",
-  "why_word": "Dans ce sac, il y a {n} billes sur 10 de cette couleur : {c}. Est-ce plus ou moins que la moitié ?"
+  "why_word": "Dans ce sac, il y a {n} billes sur 10 de cette couleur : {c}. Est-ce plus ou moins que la moitié ?",
+  "description": "Mène l’enquête : de quel sac les billes viennent-elles le plus probablement ?"
 }

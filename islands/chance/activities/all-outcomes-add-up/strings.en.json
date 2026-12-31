@@ -9,5 +9,6 @@
   "big": "Too big: the slice overlaps. The whole moon is 1.",
   "small": "Too small: a gap stays in the moon.",
   "over": "It overlaps!",
-  "solution": "The missing fraction is {f}."
+  "solution": "The missing fraction is {f}.",
+  "description": "All the chances of the bag together fill the whole moon."
 }

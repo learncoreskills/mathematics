@@ -6,5 +6,6 @@
   "end": "Lucioles à la lanterne {l}",
   "split": "Partage d'abord : prends la fraction des lucioles de la branche d'avant.",
   "other": "La lanterne {l} reçoit {n} lucioles sur 24. On en veut {t}.",
-  "solution": "La lanterne {l} reçoit {n} lucioles sur 24."
+  "solution": "La lanterne {l} reçoit {n} lucioles sur 24.",
+  "description": "Partage les lucioles à chaque fourche et suis-les jusqu'aux lanternes."
 }

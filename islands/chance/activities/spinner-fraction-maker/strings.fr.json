@@ -5,5 +5,6 @@
   "part": "part {n}",
   "yours": "ta roue",
   "solve": "Peins {k} des {n} parts en {c}.",
-  "why": "La roue a {n} parts égales. Fais que ta bande soit comme celle de l’étiquette."
+  "why": "La roue a {n} parts égales. Fais que ta bande soit comme celle de l’étiquette.",
+  "description": "Peins la roue-pomme comme sur l’étiquette."
 }

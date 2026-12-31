@@ -10,5 +10,6 @@
   "often": "un dé équilibré fait ça ou plus environ {k} fois sur 100",
   "never": "un dé équilibré fait ça moins de 1 fois sur 100",
   "why": "Loin de 1 sur 6, après beaucoup de lancers : c’est l’indice le plus fort. Ce n’est pas une preuve.",
-  "closer": "À examiner"
+  "closer": "À examiner",
+  "description": "Ouvre les dossiers. Quel dé faut-il examiner de près ?"
 }

@@ -8,5 +8,6 @@
   "likely": "probable",
   "certain": "certain",
   "spot": "place",
-  "why": "La partie jaune de chaque bande montre jusqu’où va la carte sur la route."
+  "why": "La partie jaune de chaque bande montre jusqu’où va la carte sur la route.",
+  "description": "Illumine la route des lanternes de 0 à 1."
 }

@@ -14,5 +14,6 @@
   "missing": "Il manque {n} billet(s). Regarde les parts entourées.",
   "compare": "Compare les piles côte à côte. La plus haute est la plus probable.",
   "praise": "Oui ! Tous les billets sont imprimés et les piles montrent les chances.",
-  "solution": "Les {n} billets, puis :"
+  "solution": "Les {n} billets, puis :",
+  "description": "La roue et la pièce : imprime tous les billets possibles."
 }

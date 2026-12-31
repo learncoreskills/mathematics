@@ -5,5 +5,6 @@
   "goalNot": "What is the chance of NOT {c}? Copy the marbles that win to the top, and all marbles to the bottom.",
   "top": "Top tray",
   "bottom": "Bottom tray",
-  "why": "{t} marbles win out of {n}. Look for the marbles that stand out."
+  "why": "{t} marbles win out of {n}. Look for the marbles that stand out.",
+  "description": "Build the chance as a fraction with marbles."
 }

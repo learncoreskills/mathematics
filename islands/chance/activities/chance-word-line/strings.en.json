@@ -12,5 +12,6 @@
   "why_impossible": "There is no red at all.",
   "why_unlikely": "That is some red, but less than half.",
   "why_likely": "That is more than half, but not all.",
-  "why_certain": "Everything is red."
+  "why_certain": "Everything is red.",
+  "description": "Build the bridge: put each card on the right plank."
 }

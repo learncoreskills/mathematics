@@ -8,5 +8,6 @@
   "star": "étoile",
   "twin": "Les lignes qui brillent sont jumelles. Chaque résultat s'écrit une seule fois.",
   "fewer": "Il y a {n} lignes à remettre.",
-  "group": "La carte est rangée par couleur. Cherche le groupe où il manque une ligne."
+  "group": "La carte est rangée par couleur. Cherche le groupe où il manque une ligne.",
+  "description": "Des lignes de la carte au trésor sont déchirées. Retrouve-les toutes !"
 }

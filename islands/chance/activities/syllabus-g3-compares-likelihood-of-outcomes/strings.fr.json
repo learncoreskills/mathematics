@@ -6,5 +6,6 @@
   "moves": "L’escargot {c} avance !",
   "happens": "Ça peut arriver. Ton choix reste bon.",
   "praise": "Oui ! Cet escargot a le plus de parts sur la roue. Il peut quand même perdre une course.",
-  "why": "L’escargot {c} a le plus de parts : {k} sur {p}."
+  "why": "L’escargot {c} a le plus de parts : {k} sur {p}.",
+  "description": "Chaque escargot avance quand la roue s’arrête sur sa couleur. Fais ton choix !"
 }

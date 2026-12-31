@@ -17,5 +17,6 @@
   "ends": "Brindilles du bout",
   "shape": "Au bout qui se balance, une branche manque ou est en double.",
   "count": "L'arbre est juste. Recompte les brindilles du bout.",
-  "solution": "L'arbre a {n} brindilles au bout."
+  "solution": "L'arbre a {n} brindilles au bout.",
+  "description": "Fais pousser une branche pour chaque façon possible."
 }

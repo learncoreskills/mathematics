@@ -10,5 +10,6 @@
   "forward": "Avancer",
   "long": "Les copies du {b} dépassent le {a} : le {a} doit être plus grand.",
   "short": "Les copies du {b} s’arrêtent avant la fin du {a} : le {a} est trop grand.",
-  "praise": "Oui ! Les copies recouvrent exactement le {a}."
+  "praise": "Oui ! Les copies recouvrent exactement le {a}.",
+  "description": "Déplace la séparation pour qu’une couleur ait plus de chances que l’autre."
 }

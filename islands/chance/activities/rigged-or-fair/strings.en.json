@@ -8,5 +8,6 @@
   "playerB": "player B",
   "tally": "Each player needs {h} squares. Count the colours.",
   "towers": "Look at the two towers: each one needs {h} squares.",
-  "solution": "One fair way: player A takes {l}."
+  "solution": "One fair way: player A takes {l}.",
+  "description": "Share the totals so that both players have the same chance."
 }

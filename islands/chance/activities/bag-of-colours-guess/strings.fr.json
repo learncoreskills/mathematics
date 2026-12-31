@@ -8,5 +8,6 @@
   "spin": "Tourner",
   "which": "Touche une part qui contredit le panneau.",
   "part": "Part {n}",
-  "unrolled": "Regarde chaque part, une par une."
+  "unrolled": "Regarde chaque part, une par une.",
+  "description": "Le panneau dit-il vrai ? Regarde la roue et tamponne-le."
 }

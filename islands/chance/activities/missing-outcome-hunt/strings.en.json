@@ -8,5 +8,6 @@
   "star": "star",
   "twin": "The shining rows are twins. Each result is written only once.",
   "fewer": "There are {n} rows to put back.",
-  "group": "Now the map is grouped by colour. Find the group with a hole."
+  "group": "Now the map is grouped by colour. Find the group with a hole.",
+  "description": "Some rows of the treasure map are torn out. Find them all!"
 }

@@ -14,5 +14,6 @@
   "whyBest": "Look at the lengths: which colour had the biggest slice at the start?",
   "whySize": "Laid on each other, the slices are not the same length yet.",
   "praise": "Yes! Same size slices, same chance. The booth is fair.",
-  "solution": "The best chance was {c}; then every colour needs {n} parts."
+  "solution": "The best chance was {c}; then every colour needs {n} parts.",
+  "description": "This booth is not fair. Find out why and mend the wheel."
 }

@@ -9,5 +9,6 @@
   "isFair": "Chaque joueur a la moitié de la roue : c’est juste.",
   "isUnfair": "Ce n’est pas juste. Donner la part {n} à l’autre joueur rend le jeu juste.",
   "whyPan": "Regarde la forme sur chaque part pour trouver son plateau.",
-  "why": "Un jeu est juste quand les deux joueurs ont la même part de la roue."
+  "why": "Un jeu est juste quand les deux joueurs ont la même part de la roue.",
+  "description": "Pèse les parts et vérifie chaque stand."
 }

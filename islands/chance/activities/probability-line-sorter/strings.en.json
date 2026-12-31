@@ -8,5 +8,6 @@
   "likely": "likely",
   "certain": "certain",
   "spot": "spot",
-  "why": "The yellow part of each strip shows how far along the road the card goes."
+  "why": "The yellow part of each strip shows how far along the road the card goes.",
+  "description": "Light the lantern road from 0 to 1."
 }

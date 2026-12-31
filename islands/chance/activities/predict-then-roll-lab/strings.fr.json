@@ -10,5 +10,6 @@
   "closest": "le plus près",
   "furthest": "le plus loin",
   "solve": "En partant du bas : {list}.",
-  "why": "Chaque barre jaune montre seulement l’écart. La plus courte va en bas."
+  "why": "Chaque barre jaune montre seulement l’écart. La plus courte va en bas.",
+  "description": "Quel résultat est le plus près de la prévision ?"
 }

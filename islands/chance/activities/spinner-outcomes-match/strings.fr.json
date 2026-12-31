@@ -5,5 +5,6 @@
   "spinner": "Roue {n}",
   "list": "Liste {n}",
   "why_missing": "Cette roue peut s’arrêter sur le {c}, mais la liste ne le dit pas. Cherche les parts très fines.",
-  "why_extra": "La liste dit {c}, mais cette roue n’a pas de {c}."
+  "why_extra": "La liste dit {c}, mais cette roue n’a pas de {c}.",
+  "description": "Chaque roue a une liste des couleurs où elle peut s’arrêter. Trouve les paires."
 }

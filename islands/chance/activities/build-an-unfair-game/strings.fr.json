@@ -13,5 +13,6 @@
   "uneven": "Regarde les tours : elles n’ont pas encore la même hauteur.",
   "moreGrey": "Les tours sont égales, mais il reste des parts grises à partager.",
   "praise": "Oui ! Autant de parts, autant de chances. Les joueurs se serrent la main.",
-  "solution": "{n} parts pour chaque joueur, {g} grises."
+  "solution": "{n} parts pour chaque joueur, {g} grises.",
+  "description": "La grenouille, l’escargot et le grillon veulent une roue équitable. Prends un pot de peinture !"
 }

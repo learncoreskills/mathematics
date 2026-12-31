@@ -7,5 +7,6 @@
   "chart": "try {n}: {v} in 100",
   "solve": "{n} rolls is the fewest that works here.",
   "smaller": "All ten stay in the band, but a smaller setting works too.",
-  "outside": "The outlined charts leave the band. Try more rolls."
+  "outside": "The outlined charts leave the band. Try more rolls.",
+  "description": "Turn the dial and watch ten tries settle."
 }

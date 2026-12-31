@@ -10,5 +10,6 @@
   "plate": "player {n}, {k} slices",
   "solve": "Cut in {c} and give {k} to each player.",
   "left": "{k} slices are still waiting.",
-  "why": "{c} slices for {p} players: everyone needs the same number. The dashed plate has fewer."
+  "why": "{c} slices for {p} players: everyone needs the same number. The dashed plate has fewer.",
+  "description": "Cut the wheel so every player has the same chance."
 }

@@ -12,5 +12,6 @@
   "why_impossible": "Il n’y a aucun rouge.",
   "why_unlikely": "Il y a du rouge, mais moins que la moitié.",
   "why_likely": "C’est plus que la moitié, mais pas tout.",
-  "why_certain": "Tout est rouge."
+  "why_certain": "Tout est rouge.",
+  "description": "Construis le pont : pose chaque carte sur la bonne planche."
 }

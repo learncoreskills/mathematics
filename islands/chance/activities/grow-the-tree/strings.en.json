@@ -17,5 +17,6 @@
   "ends": "End twigs",
   "shape": "The swaying tip has a branch missing or twice.",
   "count": "The tree is right. Count its end twigs again.",
-  "solution": "The tree has {n} end twigs."
+  "solution": "The tree has {n} end twigs.",
+  "description": "Grow one branch for every way it can happen."
 }

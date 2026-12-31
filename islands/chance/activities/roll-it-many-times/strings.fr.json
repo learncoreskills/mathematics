@@ -4,5 +4,6 @@
   "goal": "Un dé équilibré à {f} faces a été lancé un nombre de fois différent pour chaque graphique. Accroche à chacun le nombre de lancers qu'il a sans doute eu.",
   "theory": "Ce qu'on attend",
   "tag": "Graphique {l} : {n} lancers",
-  "gaps": "Les écarts orange montrent la distance avec la ligne en pointillés. Avec beaucoup de lancers, les écarts sont souvent petits."
+  "gaps": "Les écarts orange montrent la distance avec la ligne en pointillés. Avec beaucoup de lancers, les écarts sont souvent petits.",
+  "description": "Trois graphiques de dés ont perdu leur étiquette. Raccroche-les."
 }

@@ -6,5 +6,6 @@
   "moves": "The {c} snail moves!",
   "happens": "It can happen. Your guess is still a good one.",
   "praise": "Yes! That snail has the most parts of the wheel. It can still lose a race.",
-  "why": "The {c} snail has the most parts: {k} of {p}."
+  "why": "The {c} snail has the most parts: {k} of {p}.",
+  "description": "Each snail moves when the wheel stops on its colour. Make your guess!"
 }

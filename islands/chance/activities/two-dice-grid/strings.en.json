@@ -13,5 +13,6 @@
   "bottom": "Bottom",
   "cells": "Dashed squares are missing. Red squares do not fit.",
   "frac": "The lights are right: {c} squares out of 36. Check your fraction.",
-  "solution": "{c} squares out of 36 fit."
+  "solution": "{c} squares out of 36 fit.",
+  "description": "Light every square that fits, then write its chance as a fraction."
 }

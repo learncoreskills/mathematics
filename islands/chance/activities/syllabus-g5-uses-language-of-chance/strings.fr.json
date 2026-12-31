@@ -9,5 +9,6 @@
   "bag": "Sac : {r} rouges, {w} blanches, {n} places",
   "solve": "{r} rouges et {w} blanches.",
   "notFull": "Le sac doit contenir {n} billes.",
-  "why": "Ton sac a {r} rouges sur {n}. Compare les deux bandes."
+  "why": "Ton sac a {r} rouges sur {n}. Compare les deux bandes.",
+  "description": "Remplis le sac pour que sa luciole rejoigne la luciole étoilée."
 }

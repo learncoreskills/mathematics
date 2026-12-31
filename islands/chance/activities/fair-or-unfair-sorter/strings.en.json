@@ -9,5 +9,6 @@
   "isFair": "Both players have half the wheel: it is fair.",
   "isUnfair": "It is unfair. Giving slice {n} to the other player makes it fair.",
   "whyPan": "Look at the shape on each slice to find its pan.",
-  "why": "A game is fair when both players have the same share of the wheel."
+  "why": "A game is fair when both players have the same share of the wheel.",
+  "description": "Weigh the slices and check each game booth."
 }

@@ -7,5 +7,6 @@
   "board": "Board {n}",
   "typical": "A usual fair die",
   "why": "In 30 rolls, each face comes about 5 times (the dashed line). A little more or less is luck. One very tall bar is worth a closer look.",
-  "praise": "Yes! It does not prove a die is crooked: it only says to look closer."
+  "praise": "Yes! It does not prove a die is crooked: it only says to look closer.",
+  "description": "Each board shows 30 rolls of one die. Could it be ordinary luck?"
 }

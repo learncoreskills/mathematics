@@ -14,5 +14,6 @@
   "whyBest": "Regarde les longueurs : quelle couleur avait la plus grande part au départ ?",
   "whySize": "Posées l’une sous l’autre, les parts n’ont pas encore la même longueur.",
   "praise": "Oui ! Des parts égales, des chances égales. Le stand est équitable.",
-  "solution": "La meilleure chance était {c} ; puis chaque couleur doit avoir {n} parts."
+  "solution": "La meilleure chance était {c} ; puis chaque couleur doit avoir {n} parts.",
+  "description": "Ce stand n’est pas équitable. Trouve pourquoi et répare la roue."
 }

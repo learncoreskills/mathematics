@@ -9,5 +9,6 @@
   "same": "Même chance",
   "notSame": "Pas pareil",
   "why": "Une fois réunies : {a} occupe {m} sur 12, {b} occupe {n} sur 12.",
-  "praise": "Oui ! Seule la taille totale d’une couleur compte, pas le nombre de parts."
+  "praise": "Oui ! Seule la taille totale d’une couleur compte, pas le nombre de parts.",
+  "description": "Pose les parts du gâteau sur l’assiette et compare les chances."
 }

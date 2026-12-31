@@ -4,5 +4,6 @@
   "goal": "A fair die with {f} faces was rolled a different number of times for each chart. Hang on each chart the number of rolls it probably had.",
   "theory": "What we expect",
   "tag": "Chart {l}: {n} rolls",
-  "gaps": "The orange gaps show the distance from the dotted line. Many rolls usually leave small gaps."
+  "gaps": "The orange gaps show the distance from the dotted line. Many rolls usually leave small gaps.",
+  "description": "Three die charts lost their labels. Hang them back."
 }

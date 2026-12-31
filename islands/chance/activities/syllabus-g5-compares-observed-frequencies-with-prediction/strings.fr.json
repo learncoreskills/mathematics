@@ -9,5 +9,6 @@
   "log": "Registre {n} : {k} faces",
   "solve": "On attend 25. Le registre {n}, avec {k} faces, est très surprenant.",
   "whyHalf": "Une pièce a deux côtés égaux, on attend donc la moitié de 50.",
-  "why": "La ligne en pointillés est à 25. Les registres ordinaires restent près d’elle."
+  "why": "La ligne en pointillés est à 25. Les registres ordinaires restent près d’elle.",
+  "description": "Un greffier malin apporte des registres. Lequel est très surprenant ?"
 }

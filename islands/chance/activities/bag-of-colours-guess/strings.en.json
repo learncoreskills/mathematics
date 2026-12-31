@@ -8,5 +8,6 @@
   "spin": "Spin",
   "which": "Tap a part that breaks the sign.",
   "part": "Part {n}",
-  "unrolled": "Look at every part, one by one."
+  "unrolled": "Look at every part, one by one.",
+  "description": "Is the sign true? Look at the wheel and stamp it."
 }

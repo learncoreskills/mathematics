@@ -14,5 +14,6 @@
   "leaf": "trèfle",
   "why_real": "Regarde toutes les faces : {v} est bien là.",
   "why_none": "Un résultat de la liste n’est sur aucune face. Touche-le.",
-  "why_miss": "C’est le bon intrus ! Regarde toutes les faces : il en manque une dans la liste."
+  "why_miss": "C’est le bon intrus ! Regarde toutes les faces : il en manque une dans la liste.",
+  "description": "Le robot a écrit une liste. Trouve le résultat qui ne peut jamais arriver."
 }

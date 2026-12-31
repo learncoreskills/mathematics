@@ -5,5 +5,6 @@
   "wheel": "Wheel {n}",
   "same": "Same chance",
   "why": "Wheel 1: {a} red parts out of {p}. Wheel 2: {b} red parts out of {q}.",
-  "over": "Red parts on top of each other (dashes: wheel 2)"
+  "over": "Red parts on top of each other (dashes: wheel 2)",
+  "description": "Red wins the lantern. Which wheel would you choose?"
 }

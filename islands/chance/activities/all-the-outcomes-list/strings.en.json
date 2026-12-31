@@ -10,5 +10,6 @@
   "heads": "heads",
   "tails": "tails",
   "why_extra": "Here is the whole object, unfolded. A tile on your shelf is not on any side.",
-  "why_miss": "Here is the whole object, unfolded. The circled sides are missing from your shelf."
+  "why_miss": "Here is the whole object, unfolded. The circled sides are missing from your shelf.",
+  "description": "Look all around, then fill the shelf with every result that can happen."
 }

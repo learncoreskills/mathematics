@@ -10,5 +10,6 @@
   "forward": "Move forward",
   "long": "The copies of {b} go past {a}: {a} needs to be bigger.",
   "short": "The copies of {b} stop before the end of {a}: {a} is too big.",
-  "praise": "Yes! The copies fit exactly over {a}."
+  "praise": "Yes! The copies fit exactly over {a}.",
+  "description": "Move the divider so one colour gets more chances than the other."
 }

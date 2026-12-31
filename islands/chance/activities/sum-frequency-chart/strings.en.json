@@ -14,5 +14,6 @@
   "countSum": "Count the pips: {a} and {b} make {s}.",
   "countDiff": "Count the pips: between {a} and {b} there are {s}.",
   "tall": "Column {s} holds {k} tiles. Count the other columns too.",
-  "solution": "Answer: {s}."
+  "solution": "Answer: {s}.",
+  "description": "Sort the pairs of dice into columns, then read the chart."
 }

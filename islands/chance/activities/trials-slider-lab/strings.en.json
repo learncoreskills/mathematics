@@ -10,5 +10,6 @@
   "often": "a fair die does this or more about {k} times in 100",
   "never": "a fair die does this less than 1 time in 100",
   "why": "Far from 1 in 6, after many rolls, is the strongest clue. It is not a proof.",
-  "closer": "Look closer"
+  "closer": "Look closer",
+  "description": "Open the folders. Which die needs a closer look?"
 }

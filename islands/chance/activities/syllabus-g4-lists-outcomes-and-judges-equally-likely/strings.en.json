@@ -14,5 +14,6 @@
   "missing": "{n} ticket(s) still missing. Look at the parts that jump out.",
   "compare": "Count the stacks side by side. The tallest is the most likely.",
   "praise": "Yes! Every ticket is printed and the stacks show the chances.",
-  "solution": "All {n} tickets, then:"
+  "solution": "All {n} tickets, then:",
+  "description": "Spin the wheel and flip the coin: print every possible ticket."
 }

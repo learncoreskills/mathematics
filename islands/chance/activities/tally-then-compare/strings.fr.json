@@ -10,5 +10,6 @@
   "sun": "soleil",
   "rolled": "Obtenu :",
   "why": "Distribue les {n} blocs face par face : chacune des 6 faces en reçoit {k}.",
-  "after": "Vrais lancers : {list}. Les vrais lancers varient autour de la prévision."
+  "after": "Vrais lancers : {list}. Les vrais lancers varient autour de la prévision.",
+  "description": "Regarde le dé, dis combien de fois chaque face devrait sortir, puis lance."
 }

@@ -5,5 +5,6 @@
   "is": "Obtenir {c}",
   "not": "NE PAS obtenir {c}",
   "card": "Ta carte :",
-  "lines": "Les deux bandes ne sont pas pareilles. Compte les parts qui conviennent, sur toutes les parts."
+  "lines": "Les deux bandes ne sont pas pareilles. Compte les parts qui conviennent, sur toutes les parts.",
+  "description": "Attache chaque image à la fraction qui dit sa chance."
 }

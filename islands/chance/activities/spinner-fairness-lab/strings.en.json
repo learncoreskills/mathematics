@@ -9,5 +9,6 @@
   "same": "Same chance",
   "notSame": "Not the same",
   "why": "Joined together: {a} fills {m} of 12, {b} fills {n} of 12.",
-  "praise": "Yes! Only the total size of a colour counts, not how many slices it has."
+  "praise": "Yes! Only the total size of a colour counts, not how many slices it has.",
+  "description": "Lift the cake slices onto the plate and compare the chances."
 }

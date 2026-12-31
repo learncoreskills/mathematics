@@ -15,5 +15,6 @@
   "sun": "soleil",
   "moon": "lune",
   "fish": "poisson",
-  "leaf": "feuille"
+  "leaf": "feuille",
+  "description": "Fais défiler chaque paire différente, une seule fois chacune."
 }

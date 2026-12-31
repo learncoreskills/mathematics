@@ -24,5 +24,6 @@
   "nobody": "personne encore",
   "wrongTiles": "Relis la règle pour les tuiles en pointillés.",
   "compare": "Compare les deux tours. Juste veut dire la même hauteur.",
-  "solution": "La grenouille a {f} résultats, l'escargot en a {s}."
+  "solution": "La grenouille a {f} résultats, l'escargot en a {s}.",
+  "description": "Donne chaque résultat à son gagnant, puis juge le jeu."
 }

@@ -25,5 +25,6 @@
   "fishbike": "un poisson fait du vélo",
   "rock": "un caillou parle",
   "elephant": "un éléphant tient dans un sac à main",
-  "cat": "un chat lit un livre"
+  "cat": "un chat lit un livre",
+  "description": "Range chaque image dans le bon coffre."
 }

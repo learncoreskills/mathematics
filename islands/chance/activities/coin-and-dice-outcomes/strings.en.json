@@ -14,5 +14,6 @@
   "leaf": "clover",
   "why_real": "Look at all the sides: {v} really is there.",
   "why_none": "One result on the list is on no side. Tap it.",
-  "why_miss": "Right intruder! Now look at all the sides: one is not on the list."
+  "why_miss": "Right intruder! Now look at all the sides: one is not on the list.",
+  "description": "The robot made a list. Find the result that can never happen."
 }

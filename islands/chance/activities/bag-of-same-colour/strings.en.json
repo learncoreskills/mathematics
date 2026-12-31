@@ -9,5 +9,6 @@
   "why_certain": "For {c} to be certain, every marble must be {c}.",
   "why_impossible": "For {c} to be impossible, there must be no {c} marble.",
   "why_possible": "{c} must be able to come out, and another colour too.",
-  "pulled": "You pull out a {c} marble!"
+  "pulled": "You pull out a {c} marble!",
+  "description": "Fill the bag so the wish comes true."
 }

@@ -13,5 +13,6 @@
   "duck": "canard",
   "drum": "tambour",
   "ball": "ballon",
-  "kite": "cerf-volant"
+  "kite": "cerf-volant",
+  "description": "Quels jouets la bille peut-elle atteindre ? Ont-ils tous la même chance ?"
 }

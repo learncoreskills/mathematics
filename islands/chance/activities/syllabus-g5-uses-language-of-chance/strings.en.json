@@ -9,5 +9,6 @@
   "bag": "Bag: {r} red, {w} white, room for {n}",
   "solve": "{r} red and {w} white.",
   "notFull": "The bag must hold {n} marbles.",
-  "why": "Your bag has {r} red out of {n}. Compare the two strips."
+  "why": "Your bag has {r} red out of {n}. Compare the two strips.",
+  "description": "Fill the bag so its firefly meets the star firefly."
 }

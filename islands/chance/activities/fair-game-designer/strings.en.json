@@ -24,5 +24,6 @@
   "nobody": "nobody yet",
   "wrongTiles": "Read the rule again for the dashed tiles.",
   "compare": "Compare the two towers. Fair means the same height.",
-  "solution": "Frog has {f} results, Snail has {s}."
+  "solution": "Frog has {f} results, Snail has {s}.",
+  "description": "Give every result to its winner, then judge the game."
 }
