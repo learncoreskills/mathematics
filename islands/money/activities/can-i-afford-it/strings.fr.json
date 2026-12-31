@@ -1,3 +1,16 @@
 {
-  "label": "Est-ce que je peux me le payer ?"
+  "label": "Est-ce que je peux me le payer ?",
+  "intro": "Arrondis les prix pour voir si le porte-monnaie suffit.",
+  "goal": "Arrondis chaque prix au dollar le plus proche, additionne, puis dis si c'est assez.",
+  "goal3": "C'est juste ! Arrondis chaque prix au dollar SUPÉRIEUR, additionne, puis dis si c'est assez.",
+  "up": "▲ plus",
+  "down": "▼ moins",
+  "wallet": "Porte-monnaie",
+  "est": "Estimation $",
+  "yes": "✔ Assez",
+  "no": "✖ Pas assez",
+  "praise": "Oui ! Le chariot passe.",
+  "solution": "Arrondis : {s}.",
+  "sum": "Somme arrondie : {s}. Porte-monnaie : {w}.",
+  "description": "Arrondis les prix pour voir si le porte-monnaie suffit."
 }

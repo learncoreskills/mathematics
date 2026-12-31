@@ -1,4 +1,13 @@
 {
   "label": "L'étagère des bonnes affaires",
-  "description": "Classe des offres de l'étagère de la meilleure affaire à la plus chère en trouvant le prix d'un."
+  "intro": "Trouve le prix d'un seul dans chaque paquet, puis pose le ruban sur la meilleure affaire.",
+  "description": "Trouve le prix d'un seul dans chaque paquet, puis pose le ruban sur la meilleure affaire.",
+  "goal": "Touche un paquet et écris le prix d'UN SEUL. Pose le ruban sur la meilleure affaire.",
+  "packOf": "Paquet de {n}",
+  "each": "Prix d'un seul :",
+  "pin": "Poser le ruban sur le paquet {n}",
+  "praise": "Oui ! Le ruban brille sur la meilleure affaire.",
+  "solution": "Le prix d'un seul dans chaque paquet : {u}.",
+  "share": "Partage {total} également en {n}. Combien coûte un seul ?",
+  "ribbonWrong": "Tes prix sont justes. La meilleure affaire a le plus petit prix pour un seul."
 }

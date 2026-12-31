@@ -1,3 +1,15 @@
 {
-  "label": "Money in Decimals"
+  "label": "Price Threads",
+  "intro": "Join each amount said in words to its price tag.",
+  "goal": "Tap a bubble, then tap its price tag. Tap a joined bubble to undo.",
+  "dollar": "dollar",
+  "dollars": "dollars",
+  "cent": "cent",
+  "centsWord": "cents",
+  "and": "and",
+  "praise": "Yes! Every thread is right.",
+  "solution": "Each bubble goes with the tag of the same amount.",
+  "wrong": "Compare the coins: dollars go before the point, cents after it in two places.",
+  "missing": "Join every bubble to a tag.",
+  "description": "Join each amount said in words to its price tag."
 }

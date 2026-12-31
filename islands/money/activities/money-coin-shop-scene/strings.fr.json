@@ -1,3 +1,12 @@
 {
-  "label": "Totaux de la boutique"
+  "label": "Les totaux de la boutique",
+  "intro": "Lis chaque prix avec les barres et les cubes, puis additionne-les.",
+  "description": "Lis chaque prix avec les barres et les cubes, puis additionne-les.",
+  "goal": "Une barre vaut 10 cents et un cube 1 cent. Pousse les prix sur le tapis, puis tape le total en cents.",
+  "push": "Pousse le prix {n}",
+  "swap": "Échange 10 cubes contre une barre",
+  "mat": "Tapis de caisse",
+  "praise": "Dring ! C'est le total.",
+  "solution": "Le total est {total}.",
+  "count": "Compte les barres par dizaines : {tens}. Puis continue avec les cubes : {ones}."
 }

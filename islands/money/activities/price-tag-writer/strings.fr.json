@@ -1,3 +1,17 @@
 {
-  "label": "Écrire les étiquettes de prix"
+  "label": "Les molettes du prix",
+  "intro": "Tourne les molettes pour écrire le prix sur l'étiquette.",
+  "goal": "Écris ce prix sur l'étiquette : {words}.",
+  "dollar": "dollar",
+  "dollars": "dollars",
+  "cent": "cent",
+  "centsWord": "cents",
+  "and": "et",
+  "dCol": "dollars",
+  "tCol": "dizaines",
+  "oCol": "unités",
+  "praise": "Oui ! L'étiquette indique {price}.",
+  "solution": "L'étiquette indique {price}.",
+  "wrong": "Ton étiquette donne ces pièces. Il faut {words}.",
+  "description": "Tourne les molettes pour écrire le prix sur l'étiquette."
 }

@@ -1,4 +1,11 @@
 {
-  "label": "Purse or Price?",
-  "description": "Compare your purse with the price tags and sort what you can buy."
+  "label": "Price Slider",
+  "intro": "Find the highest price the purse can pay.",
+  "goal": "Set the tag to the highest price this purse can pay.",
+  "goalShelf": "Tap the highest price on the shelf that this purse can pay.",
+  "praise": "Yes! That is the most the purse can buy.",
+  "solution": "The best price is {n}.",
+  "dear": "Too dear. The purse holds less than that.",
+  "cheap": "You could pay more. Count the whole purse.",
+  "description": "Find the highest price the purse can pay."
 }

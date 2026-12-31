@@ -1,3 +1,14 @@
 {
-  "label": "Staying Within Budget"
+  "label": "Staying Within Budget",
+  "intro": "Find the sale prices and fill the bag as close to your money as you can.",
+  "description": "Find the sale prices and fill the bag as close to your money as you can.",
+  "goal": "You have {b}. Tap items into the bag and type each sale price. Get as close as you can, not over.",
+  "saleOf": "Sale price of item {n}",
+  "praise": "Yes! The bag is packed.",
+  "solution": "For example {list} = {t}.",
+  "bar": "Price {p}, {n} off: take away {t}.",
+  "sale": "Take the discount away from the price.",
+  "total": "Your bag costs {t}.",
+  "over": "That is over your money. Put something back.",
+  "fits": "It fits, but a better bag gets closer."
 }

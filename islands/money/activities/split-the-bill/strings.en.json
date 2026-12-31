@@ -1,3 +1,11 @@
 {
-  "label": "Split the Bill"
+  "label": "Split the Bill",
+  "intro": "Share the bill fairly: every plate pays the same.",
+  "goal": "{n} friends split {b}. Type what each one pays.",
+  "free": "{n} friends, but one pays nothing. The others split {b}. Type one share.",
+  "praise": "Yes! The plates clink.",
+  "solution": "Each pays {s}.",
+  "check": "{p} × {g} = {r}, but the bill is {b}.",
+  "hint": "Coins go on every paying plate.",
+  "description": "Share the bill fairly: every plate pays the same."
 }

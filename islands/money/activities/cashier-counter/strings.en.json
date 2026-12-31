@@ -1,3 +1,16 @@
 {
-  "label": "Cashier Counter"
+  "label": "Cashier Counter",
+  "intro": "Ring up the order: dollars in one pocket, cents in the other, then the total.",
+  "goal": "Add the dollars, add the cents, then type the total.",
+  "goal3": "Add dollars and cents, type the total, then the change from {paid}.",
+  "dollars": "Dollar pocket",
+  "cents": "Cent pocket ¢",
+  "total": "Total",
+  "change": "Change",
+  "praise": "Yes! The receipt prints.",
+  "solution": "Dollars {d}, cents {c}, total {t}.",
+  "regroup": "Dollars: {d}. Cents: {c}¢ = {w} dollar and {r}¢.",
+  "plain": "Dollars: {d}. Cents: {c}¢, under 100. Put them side by side.",
+  "after": "Now take the total from {paid}.",
+  "description": "Ring up the order: dollars in one pocket, cents in the other, then the total."
 }

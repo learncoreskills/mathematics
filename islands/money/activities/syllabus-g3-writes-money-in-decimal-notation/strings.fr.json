@@ -1,3 +1,15 @@
 {
-  "label": "L'argent en écriture décimale"
+  "label": "Les fils des prix",
+  "intro": "Relie chaque montant dit en mots à son étiquette.",
+  "goal": "Touche une bulle, puis son étiquette. Touche une bulle reliée pour défaire.",
+  "dollar": "dollar",
+  "dollars": "dollars",
+  "cent": "cent",
+  "centsWord": "cents",
+  "and": "et",
+  "praise": "Oui ! Tous les fils sont justes.",
+  "solution": "Chaque bulle va avec l'étiquette du même montant.",
+  "wrong": "Compare les pièces : les dollars avant la virgule, les cents après, sur deux chiffres.",
+  "missing": "Relie chaque bulle à une étiquette.",
+  "description": "Relie chaque montant dit en mots à son étiquette."
 }

@@ -1,3 +1,15 @@
 {
-  "label": "Do I Have Enough?"
+  "label": "Which Purse Pays?",
+  "intro": "Find the purse that holds exactly the price.",
+  "goal": "Tap the purse with exactly the price.",
+  "goalTwo": "Tap a toy, then the purse that pays it exactly.",
+  "toy": "Toy",
+  "price": "price",
+  "purse": "Purse",
+  "praise": "Yes! The coins fly to the till.",
+  "solution": "The right purse: {n}.",
+  "missing": "Every toy needs a purse.",
+  "less": "That purse holds less than {n}.",
+  "more": "That purse holds more than {n}.",
+  "description": "Find the purse that holds exactly the price."
 }

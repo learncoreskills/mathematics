@@ -1,4 +1,19 @@
 {
   "label": "Vérifie la monnaie",
-  "description": "Additionne les articles, puis vérifie la monnaie rendue."
+  "intro": "Deux caisses, un même panier. Trouve la différence et tamponne la caisse qui se trompe.",
+  "description": "Deux caisses, un même panier. Trouve la différence et tamponne la caisse qui se trompe.",
+  "goal": "Touche la première ligne différente. Puis tamponne la caisse qui se trompe.",
+  "till": "Caisse {t}",
+  "stamp": "Tamponner {t}",
+  "total": "Total",
+  "change": "Monnaie sur {p}",
+  "discount": "{n} de remise {i}",
+  "praise": "Oui ! La mauvaise caisse reçoit une croix.",
+  "solution": "La caisse {t} se trompe. Cette ligne doit indiquer {v}.",
+  "tap": "Touche une ligne des reçus.",
+  "work": "{n} de {p} font {v}.",
+  "add": "En additionnant les lignes, on obtient {v}.",
+  "same": "Les deux caisses sont d'accord sur cette ligne. Cherche une différence.",
+  "first": "Cette ligne vient d'une erreur plus haut. Trouve la première différence.",
+  "which": "C'est la bonne ligne. Tamponne maintenant la caisse qui se trompe."
 }

@@ -1,3 +1,17 @@
 {
-  "label": "Symbol Price Tags"
+  "label": "Tag Fixer",
+  "intro": "Some price tags are written wrong. Fix them all.",
+  "description": "Some price tags are written wrong. Fix them all.",
+  "goal": "The coins show each real price. Tap a tag, then tap its repair.",
+  "tag": "Tag",
+  "fine": "It is fine",
+  "move": "Move the sign",
+  "swap": "Swap $ and ¢",
+  "point": "Fix the point",
+  "praise": "Yes! The shop window sparkles.",
+  "solution": "The dollar sign goes first, the cent sign goes last, and a point splits dollars from cents.",
+  "means": "Tag {n} says {written}. That is not what the coins show.",
+  "before": "The $ goes before the number. The ¢ goes after it.",
+  "tiny": "A point before ¢ makes less than one cent.",
+  "also": "Tag {n}: look at the sign and the number again."
 }

@@ -1,3 +1,13 @@
 {
-  "label": "Making Amounts with Coins"
+  "label": "Empty Coin Bins",
+  "intro": "Some bins in the till are empty. Pay with the others.",
+  "description": "Some bins in the till are empty. Pay with the others.",
+  "goal": "Pay {total} with coins from the full bins.",
+  "only": "Only {k} of the {coin} coin left.",
+  "none": "empty",
+  "praise": "Yes! The till closes.",
+  "gem": "Yes! And with the fewest coins: you win a gem 💎",
+  "solution": "One way: {way}.",
+  "less": "Your coins make {sum}. The price is {total}: add more.",
+  "more": "Your coins make {sum}. The price is {total}: take some back."
 }

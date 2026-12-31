@@ -1,3 +1,12 @@
 {
-  "label": "Basket Total Builder"
+  "label": "Basket Total Builder",
+  "intro": "Fill the basket so the prices add up to the tag.",
+  "description": "Fill the basket so the prices add up to the tag.",
+  "goal": "Put {k} things in the basket that cost {total} together. Tap again to take one out.",
+  "tag": "Target",
+  "praise": "Up goes the basket!",
+  "solution": "One way: {way}.",
+  "count": "You need exactly {k} things.",
+  "less": "Those prices make less than the target. Look at the rods and cubes.",
+  "more": "Those prices make more than the target. Look at the rods and cubes."
 }

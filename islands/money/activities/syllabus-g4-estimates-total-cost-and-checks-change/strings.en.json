@@ -1,3 +1,15 @@
 {
-  "label": "Estimating Cost and Change"
+  "label": "Estimating Cost and Change",
+  "intro": "Guess the bill before Piécette lifts the cloche.",
+  "goal": "About how much in all? Move the flag to your guess.",
+  "goal3": "Move the flag to your guess, then: is the change right or wrong?",
+  "est": "My guess: {v}",
+  "paid": "Paid {p}, change {c}",
+  "ok": "✔ Change right",
+  "no": "✖ Change wrong",
+  "praise": "Yes! The cloche rises.",
+  "solution": "About {e}. Exact total {t}.",
+  "round": "Round each and add: {s}.",
+  "real": "Exact total: {t}",
+  "description": "Guess the bill before Piécette lifts the cloche."
 }

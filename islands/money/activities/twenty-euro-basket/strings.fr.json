@@ -1,4 +1,13 @@
 {
   "label": "Panier à budget",
-  "description": "Calcule les nouveaux prix et remplis le panier sans dépasser le budget."
+  "intro": "Ton panier coûte trop cher. Échange le moins de choses possible pour rester dans ton argent.",
+  "description": "Ton panier coûte trop cher. Échange le moins de choses possible pour rester dans ton argent.",
+  "goal": "La limite est {l}. Fais le moins d'échanges possible pour que le panier la respecte.",
+  "basket": "Dans le panier",
+  "shelf": "Rayon d'échange",
+  "was": "{p} −{n}",
+  "praise": "Oui ! La caisse s'ouvre.",
+  "solution": "Par exemple, échange : {list}.",
+  "over": "Tu dépasses encore la limite. Choisis des échanges qui font plus d'économies.",
+  "many": "Ça passe, mais tu as fait un échange de trop. Garde le plus de choses possible."
 }

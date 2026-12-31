@@ -1,0 +1,56 @@
+{
+  "id": "mintopia",
+  "name": {
+    "en": "Mintopia",
+    "fr": "Mintopia"
+  },
+  "subjectArea": "money",
+  "mood": "Sunny treasure market with tills and stalls.",
+  "mascot": "🪙",
+  "props": [
+    "🪙",
+    "👛",
+    "🏷️",
+    "🧾",
+    "⚖️"
+  ],
+  "voice": "Piécette the coin-crab runs a stall or goes shopping. Cheerful and patient. Celebrate trying.",
+  "rules": [
+    "Use only the theme tokens (var(--...)) for colour; never write a colour literal.",
+    "Every colour also carries a shape, so colour alone never matters.",
+    "Handing over coins and giving change are the maths.",
+    "Money is dollars and cents in both languages."
+  ],
+  "variants": {
+    "k": {
+      "--bg-top": "#a6dcff",
+      "--bg-mid": "#e6f6ff",
+      "--ground": "#9ed67f"
+    },
+    "g1": {
+      "--bg-top": "#ffd98a",
+      "--bg-mid": "#fff1cc",
+      "--ground": "#d8b36a"
+    },
+    "g2": {
+      "--bg-top": "#ffc2a0",
+      "--bg-mid": "#ffe9da",
+      "--ground": "#c3a184"
+    },
+    "g3": {
+      "--bg-top": "#b8e3c4",
+      "--bg-mid": "#e9f8ed",
+      "--ground": "#a9b98a"
+    },
+    "g4": {
+      "--bg-top": "#9fd6e0",
+      "--bg-mid": "#e0f4f7",
+      "--ground": "#b9946a"
+    },
+    "g5": {
+      "--bg-top": "#c9b4f0",
+      "--bg-mid": "#efe8ff",
+      "--ground": "#a8886f"
+    }
+  }
+}

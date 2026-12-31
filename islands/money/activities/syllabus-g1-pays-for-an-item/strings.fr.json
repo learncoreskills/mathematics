@@ -1,3 +1,15 @@
 {
-  "label": "Ai-je assez d'argent ?"
+  "label": "Quelle bourse paie ?",
+  "intro": "Trouve la bourse qui contient exactement le prix.",
+  "goal": "Touche la bourse qui a exactement le prix.",
+  "goalTwo": "Touche un jouet, puis la bourse qui le paie exactement.",
+  "toy": "Jouet",
+  "price": "prix",
+  "purse": "Bourse",
+  "praise": "Oui ! Les pièces volent vers la caisse.",
+  "solution": "La bonne bourse : {n}.",
+  "missing": "Chaque jouet a besoin d'une bourse.",
+  "less": "Cette bourse contient moins de {n}.",
+  "more": "Cette bourse contient plus de {n}.",
+  "description": "Trouve la bourse qui contient exactement le prix."
 }

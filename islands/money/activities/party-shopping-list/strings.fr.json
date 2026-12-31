@@ -1,3 +1,17 @@
 {
-  "label": "Liste de courses de la fête"
+  "label": "Liste de courses de la fête",
+  "intro": "Fais les courses de la fête : assez pour tous, sans paquet en trop.",
+  "goal": "Fête pour {g} ! Achète juste assez de paquets, puis écris la monnaie sur {b}.",
+  "pack": "paquet de {s} : {p}",
+  "each": "{k} chacun",
+  "juice": "jus",
+  "cake": "petit gâteau",
+  "hat": "ballon",
+  "praise": "Oui ! La fête commence.",
+  "solution": "Paquets : {n}. Monnaie : {c}.",
+  "short": "{item} : {have} pour {need} nécessaires. Il en manque.",
+  "spare": "{item} : un paquet entier est en trop.",
+  "bill": "Facture : {lines} = {t}.",
+  "change": "Monnaie",
+  "description": "Fais les courses de la fête : assez pour tous, sans paquet en trop."
 }

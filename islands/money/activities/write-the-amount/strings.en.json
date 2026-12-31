@@ -1,3 +1,11 @@
 {
-  "label": "Write the Amount"
+  "label": "Write the Amount",
+  "intro": "Count the coins and write the price tag.",
+  "description": "Count the coins and write the price tag.",
+  "goal": "Write what the coins are worth on the tag, then tap $ or ¢.",
+  "praise": "Yes! The tag is tied on.",
+  "solution": "The coins make {total}.",
+  "count": "Count the coins group by group: {groups}.",
+  "says": "Your tag says {tag}.",
+  "sign": "Tap $ or ¢ to place the sign."
 }

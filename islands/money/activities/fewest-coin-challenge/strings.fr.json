@@ -1,3 +1,13 @@
 {
-  "label": "Le moins de pièces"
+  "label": "Le moins de pièces",
+  "intro": "Piécette veut une poche légère. Prends le moins de pièces possible.",
+  "description": "Piécette veut une poche légère. Prends le moins de pièces possible.",
+  "goal": "Fais {total} avec le moins de pièces possible.",
+  "coins": "Pièces dans l'assiette : {n}",
+  "praise": "Oui ! La poche la plus légère. Une étoile ⭐",
+  "solution": "Le moins de pièces : {way}.",
+  "less": "Tes pièces font {sum}. Il en faut plus.",
+  "more": "Tes pièces font {sum}. C'est trop.",
+  "swap": "Le bon montant ! Mais les pièces qui brillent s'échangent contre une plus grosse.",
+  "fewer": "Le bon montant ! Mais on peut avec moins de pièces. Commence par la plus grosse."
 }

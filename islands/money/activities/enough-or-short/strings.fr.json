@@ -1,4 +1,14 @@
 {
-  "label": "Assez ou pas assez ?",
-  "description": "Trie les clients qui ont assez de ceux qui n'ont pas assez, et trouve combien il leur en faut de plus."
+  "label": "Assez ou pas assez ?",
+  "intro": "Qui a assez d'argent pour payer, et qui en manque ?",
+  "goal": "Touche un client, puis une file. Qui a assez rentre à la maison.",
+  "home": "Rentre",
+  "more": "Il en manque",
+  "customer": "Client",
+  "price": "prix",
+  "praise": "Oui ! La file repart.",
+  "solution": "Compte chaque bourse, puis compare avec le prix.",
+  "hasEnough": "Cette bourse suffit : elle vaut le prix ou plus.",
+  "isShort": "Cette bourse ne suffit pas : elle vaut moins que le prix.",
+  "description": "Qui a assez d'argent pour payer, et qui en manque ?"
 }

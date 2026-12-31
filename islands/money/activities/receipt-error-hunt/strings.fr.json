@@ -1,4 +1,22 @@
 {
   "label": "Chasse aux erreurs de ticket",
-  "description": "Trouve les lignes fausses d'un ticket de caisse : mauvais total, mauvaise remise ou mauvaise addition."
+  "intro": "Une ligne du reçu est fausse. Trouve-la et répare-la.",
+  "description": "Une ligne du reçu est fausse. Trouve-la et répare-la.",
+  "goal": "Touche la ligne fausse, puis écris le bon montant.",
+  "goalTotal": "Touche la ligne fausse, écris le bon montant et le nouveau total.",
+  "total": "Total",
+  "discount": "{n} de remise {i}",
+  "weighed": "{g} 🥜 à {p} les 100 g",
+  "right": "Ligne :",
+  "newTotal": "Total :",
+  "praise": "Oui ! La ligne se réimprime en vert.",
+  "solution": "La ligne fausse doit indiquer {v}.",
+  "solutionTotal": "La ligne fausse doit indiquer {v} et le total {t}.",
+  "tap": "Touche une ligne du reçu.",
+  "totalNote": "Le total additionne seulement ce qui est imprimé.",
+  "same": "Cette ligne est juste. Vérifie les autres.",
+  "amount": "C'est la bonne ligne. Calcule maintenant le montant.",
+  "amountTotal": "C'est la bonne ligne. Calcule le montant et le total.",
+  "work": "{n} de {p} font {v}.",
+  "scale": "{g}, c'est {k} × 100 g à {p} : {v}."
 }

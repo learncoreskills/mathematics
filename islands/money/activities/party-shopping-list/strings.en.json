@@ -1,3 +1,17 @@
 {
-  "label": "Party Shopping"
+  "label": "Party Shopping",
+  "intro": "Shop for the party: enough for everyone, no spare pack.",
+  "goal": "Party for {g}! Buy just enough packs, then type the change from {b}.",
+  "pack": "pack of {s}: {p}",
+  "each": "{k} each",
+  "juice": "juice",
+  "cake": "cupcake",
+  "hat": "balloon",
+  "praise": "Yes! The party starts.",
+  "solution": "Packs: {n}. Change: {c}.",
+  "short": "{item}: {have} for {need} needed. Someone is left out.",
+  "spare": "{item}: a whole pack is spare.",
+  "bill": "Bill: {lines} = {t}.",
+  "change": "Change",
+  "description": "Shop for the party: enough for everyone, no spare pack."
 }

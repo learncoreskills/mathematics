@@ -1,3 +1,15 @@
 {
-  "label": "Comparing Prices"
+  "label": "Price Ladder",
+  "intro": "Stack the price tags, cheapest at the bottom, then find what the purse can pay.",
+  "goal": "Tap the tags from cheapest to dearest. Then tap 👛 on the highest one the purse can pay.",
+  "top": "Purse can pay",
+  "parts": "{d} dollars and {c} cents",
+  "tooDear": "{tag} is more than the {purse} in the purse.",
+  "higher": "The purse holds {purse}. A dearer tag than {tag} still fits.",
+  "order": "Compare the dollars first, then the cents.",
+  "missing": "Put every tag on the ladder, then tap 👛.",
+  "afford": "Compare each tag with the purse.",
+  "praise": "Yes! The tags hang firm.",
+  "solution": "From the bottom: {list}. The highest to pay is {top}.",
+  "description": "Stack the price tags, cheapest at the bottom, then find what the purse can pay."
 }

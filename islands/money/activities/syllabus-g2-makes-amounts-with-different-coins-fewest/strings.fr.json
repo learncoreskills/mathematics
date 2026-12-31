@@ -1,3 +1,13 @@
 {
-  "label": "Faire une somme avec le moins de pièces"
+  "label": "Les casiers vides",
+  "intro": "Des casiers de la caisse sont vides. Paie avec les autres.",
+  "description": "Des casiers de la caisse sont vides. Paie avec les autres.",
+  "goal": "Paie {total} avec les pièces des casiers pleins.",
+  "only": "Il reste seulement {k} pièces de {coin}.",
+  "none": "vide",
+  "praise": "Oui ! La caisse se ferme.",
+  "gem": "Oui ! Et avec le moins de pièces : tu gagnes une gemme 💎",
+  "solution": "Une façon : {way}.",
+  "less": "Tes pièces font {sum}. Le prix est {total} : ajoutes-en.",
+  "more": "Tes pièces font {sum}. Le prix est {total} : reprends-en."
 }

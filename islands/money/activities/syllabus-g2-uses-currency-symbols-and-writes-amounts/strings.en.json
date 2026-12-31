@@ -1,3 +1,17 @@
 {
-  "label": "Money Symbols & Amounts"
+  "label": "Price Tile Train",
+  "intro": "Load the wagons with tiles to write each price.",
+  "description": "Load the wagons with tiles to write each price.",
+  "goal": "Write {words}. Tap tiles to load the wagons. Tap a wagon to empty it.",
+  "wagon": "Wagon",
+  "empty": "empty",
+  "praise": "Toot toot! The tag is on the train.",
+  "solution": "The tag reads {tag}.",
+  "read": "Your tag reads {built}. Piécette wants {words}.",
+  "side": "The dollar sign goes first. The cent sign goes last.",
+  "cent": "cent",
+  "cents": "cents",
+  "dollar": "dollar",
+  "dollars": "dollars",
+  "and": "and"
 }

@@ -1,3 +1,13 @@
 {
-  "label": "Le sac de monnaie exacte"
+  "label": "Le sac de monnaie",
+  "intro": "Trouve le sac qui contient la bonne monnaie.",
+  "description": "Trouve le sac qui contient la bonne monnaie.",
+  "goal": "Un client paie 1 $ pour un objet à {price}. Vide les sacs et donne la bonne monnaie.",
+  "bag": "Sac {n}",
+  "tip": "Vider",
+  "give": "Donner",
+  "praise": "Oui ! Le client dit au revoir.",
+  "solution": "La monnaie est {change}.",
+  "short": "{price} et {bag} font {sum}. Il manque pour faire {paid}.",
+  "past": "{price} et {bag} font {sum}. C'est plus que {paid}."
 }

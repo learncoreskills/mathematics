@@ -1,3 +1,17 @@
 {
-  "label": "Symboles monétaires et sommes"
+  "label": "Le train des prix",
+  "intro": "Charge les wagons avec des tuiles pour écrire chaque prix.",
+  "description": "Charge les wagons avec des tuiles pour écrire chaque prix.",
+  "goal": "Écris {words}. Touche les tuiles pour charger les wagons. Touche un wagon pour le vider.",
+  "wagon": "Wagon",
+  "empty": "vide",
+  "praise": "Tchou tchou ! L'étiquette est dans le train.",
+  "solution": "L'étiquette dit {tag}.",
+  "read": "Ton étiquette dit {built}. Piécette veut {words}.",
+  "side": "En français, le signe du dollar va après le nombre, comme le signe du cent.",
+  "cent": "cent",
+  "cents": "cents",
+  "dollar": "dollar",
+  "dollars": "dollars",
+  "and": "et"
 }

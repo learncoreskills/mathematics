@@ -1,3 +1,11 @@
 {
-  "label": "Write the amount"
+  "label": "Écris le montant",
+  "intro": "Compte les pièces et écris l'étiquette.",
+  "description": "Compte les pièces et écris l'étiquette.",
+  "goal": "Écris la valeur des pièces sur l'étiquette, puis touche $ ou ¢.",
+  "praise": "Oui ! L'étiquette est attachée.",
+  "solution": "Les pièces font {total}.",
+  "count": "Compte les pièces groupe par groupe : {groups}.",
+  "says": "Ton étiquette dit {tag}.",
+  "sign": "Touche $ ou ¢ pour placer le signe."
 }

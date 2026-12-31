@@ -1,3 +1,12 @@
 {
-  "label": "Count up change till"
+  "label": "Grimpe jusqu'à la pièce",
+  "intro": "Grimpe du prix jusqu'à l'argent payé, puis tape la monnaie.",
+  "description": "Grimpe du prix jusqu'à l'argent payé, puis tape la monnaie.",
+  "goal": "Ça coûte {price}. Piécette a payé {paid}. Grimpe par bonds, puis tape la monnaie en cents.",
+  "first": "Essaie d'abord d'arriver sur une dizaine.",
+  "again": "Recommencer",
+  "hop": "Bond de {n}",
+  "praise": "Ding ! Piécette sonne la cloche du haut.",
+  "solution": "La monnaie est {change}.",
+  "hops": "Depuis {price}, compte : {path}. Les bonds font {change}."
 }

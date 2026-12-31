@@ -1,3 +1,14 @@
 {
-  "label": "Best Buy"
+  "label": "Best Buy",
+  "intro": "Set the price of your 3-pack so one costs less than at the rival stall.",
+  "description": "Set the price of your 3-pack so one costs less than at the rival stall.",
+  "lessEach": "Make your 3-pack so that each one costs exactly {d} less than the rival's.",
+  "highest": "Make your 3-pack as dear as you can but still cheaper for one. Prices go in steps of {step}.",
+  "rival": "Rival stall",
+  "mine": "Your stall",
+  "forN": "for {n}",
+  "praise": "Yes! The customers cross over to your stall.",
+  "solution": "A price of {p} for 3 works.",
+  "high": "Too dear. The rival sells {n} for {one}: find the price of one first.",
+  "low": "Too low. The rival sells {n} for {one}: find the price of one first."
 }

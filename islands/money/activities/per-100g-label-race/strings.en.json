@@ -1,3 +1,14 @@
 {
-  "label": "Per 100 g Label Race"
+  "label": "Per 100 g Label Race",
+  "intro": "Work out the price of 100 g for each jar, then line them up from cheapest to dearest.",
+  "description": "Work out the price of 100 g for each jar, then line them up from cheapest to dearest.",
+  "goal": "Type the price for 100 g of each jar. Then place them, cheapest first.",
+  "per": "Price for 100 g:",
+  "place": "Place",
+  "rank": "No. {n}",
+  "tag": "Label of jar {n}",
+  "praise": "Yes! All the labels stick.",
+  "solution": "Price for 100 g of each jar: {p}.",
+  "cut": "{g} cost {price}. That is {k} portions of 100 g. Share the price between them.",
+  "orderWrong": "Your labels are right. Place the cheapest 100 g first."
 }

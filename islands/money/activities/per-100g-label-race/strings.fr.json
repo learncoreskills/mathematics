@@ -1,3 +1,14 @@
 {
-  "label": "Course des étiquettes pour 100 g"
+  "label": "Course des étiquettes pour 100 g",
+  "intro": "Trouve le prix de 100 g pour chaque pot, puis range-les du moins cher au plus cher.",
+  "description": "Trouve le prix de 100 g pour chaque pot, puis range-les du moins cher au plus cher.",
+  "goal": "Écris le prix de 100 g de chaque pot. Puis place-les, le moins cher d'abord.",
+  "per": "Prix de 100 g :",
+  "place": "Placer",
+  "rank": "N° {n}",
+  "tag": "Étiquette du pot {n}",
+  "praise": "Oui ! Toutes les étiquettes tiennent.",
+  "solution": "Prix de 100 g de chaque pot : {p}.",
+  "cut": "{g} coûtent {price}. Cela fait {k} portions de 100 g. Partage le prix entre elles.",
+  "orderWrong": "Tes étiquettes sont justes. Place d'abord le 100 g le moins cher."
 }

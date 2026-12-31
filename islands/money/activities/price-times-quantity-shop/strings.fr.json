@@ -1,3 +1,13 @@
 {
-  "label": "Prix fois quantité"
+  "label": "Prix fois quantité",
+  "intro": "Devine le total avant que la caisse l'additionne.",
+  "goal": "{n} fois le même article à {p}. Écris le total.",
+  "goal3": "{n} fois le même article à {p}, payé avec {paid}. Écris le total et la monnaie.",
+  "total": "Total",
+  "change": "Monnaie",
+  "buy": "La caisse ajoute un par un :",
+  "praise": "Oui ! La boîte se ferme.",
+  "solution": "{n} × {p} = {t}.",
+  "solution3": "{n} × {p} = {t}, monnaie {c}.",
+  "description": "Devine le total avant que la caisse l'additionne."
 }

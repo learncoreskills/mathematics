@@ -1,4 +1,22 @@
 {
   "label": "Receipt Error Hunt",
-  "description": "Find the wrong lines on a till receipt: bad total, bad discount or bad addition."
+  "intro": "One line on the receipt is wrong. Find it and repair it.",
+  "description": "One line on the receipt is wrong. Find it and repair it.",
+  "goal": "Tap the wrong line, then type the right amount.",
+  "goalTotal": "Tap the wrong line, type the right amount and the new total.",
+  "total": "Total",
+  "discount": "{n} off {i}",
+  "weighed": "{g} 🥜 at {p} per 100 g",
+  "right": "Line:",
+  "newTotal": "Total:",
+  "praise": "Yes! The line prints again, all green.",
+  "solution": "The wrong line should be {v}.",
+  "solutionTotal": "The wrong line should be {v} and the total {t}.",
+  "tap": "Tap a line on the receipt.",
+  "totalNote": "The total only adds what is printed.",
+  "same": "That line is right. Check the others.",
+  "amount": "Right line. Now work out the amount.",
+  "amountTotal": "Right line. Now work out the amount and the total.",
+  "work": "{n} of {p} is {v}.",
+  "scale": "{g} is {k} × 100 g, at {p} each: {v}."
 }

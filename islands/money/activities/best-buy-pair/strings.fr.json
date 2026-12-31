@@ -1,3 +1,12 @@
 {
-  "label": "La meilleure affaire"
+  "label": "Le drapeau du moins cher",
+  "intro": "Plante le drapeau sur le moins cher, puis dis combien il coûte de moins.",
+  "goal": "Touche le moins cher. Puis écris combien il coûte de moins, en dollars.",
+  "flag": "Drapeau sur",
+  "how": "Combien de moins ? ($)",
+  "praise": "Oui ! Il coûte {gap} de moins.",
+  "solution": "{price} est le moins cher, de {gap}.",
+  "gap": "Compte du petit prix jusqu'au grand.",
+  "side": "Sur la droite numérique, le moins cher est à gauche.",
+  "description": "Plante le drapeau sur le moins cher, puis dis combien il coûte de moins."
 }

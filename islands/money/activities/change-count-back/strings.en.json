@@ -1,3 +1,16 @@
 {
-  "label": "Count Up the Change"
+  "label": "Count Up the Change",
+  "intro": "The receipt is torn. Find the missing price.",
+  "goal1": "One price is torn off. Type it.",
+  "goal2": "Two things were bought. Type the missing price.",
+  "goal3": "3 of the same were bought. Type the price of one.",
+  "paid": "Paid",
+  "change": "Change",
+  "price": "Price",
+  "each": "Price of one ×3",
+  "praise": "Yes! The two halves join.",
+  "solution": "The price is {p}.",
+  "check": "{sum} + change {c} = {r}, but {paid} was paid.",
+  "nothing": "Type a price.",
+  "description": "The receipt is torn. Find the missing price."
 }

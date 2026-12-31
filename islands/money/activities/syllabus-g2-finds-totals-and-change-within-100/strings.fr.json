@@ -1,3 +1,14 @@
 {
-  "label": "Totaux et monnaie"
+  "label": "Le reçu caché",
+  "intro": "Un montant du reçu est sous un tissu. Trouve-le.",
+  "description": "Un montant du reçu est sous un tissu. Trouve-le.",
+  "goal": "Piécette a caché un montant. Tape-le en cents.",
+  "price": "Prix",
+  "total": "Total",
+  "paid": "Payé",
+  "change": "Monnaie",
+  "praise": "Oui ! Le tissu s'envole.",
+  "solution": "Le montant caché est {hidden}.",
+  "bar": "Le prix et la monnaie font ensemble le montant payé. Tu as tapé {typed}.",
+  "sum": "Le total, c'est les deux prix ensemble. Tu as tapé {typed}."
 }

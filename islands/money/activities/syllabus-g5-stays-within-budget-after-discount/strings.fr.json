@@ -1,3 +1,14 @@
 {
-  "label": "Rester dans le budget"
+  "label": "Rester dans le budget",
+  "intro": "Trouve les prix soldés et remplis le sac au plus près de ton argent.",
+  "description": "Trouve les prix soldés et remplis le sac au plus près de ton argent.",
+  "goal": "Tu as {b}. Mets des articles dans le sac et écris chaque prix soldé. Approche-toi le plus possible sans dépasser.",
+  "saleOf": "Prix soldé de l'article {n}",
+  "praise": "Oui ! Le sac est rempli.",
+  "solution": "Par exemple {list} = {t}.",
+  "bar": "Prix {p}, {n} de remise : retire {t}.",
+  "sale": "Retire la remise du prix.",
+  "total": "Ton sac coûte {t}.",
+  "over": "Tu dépasses ton argent. Repose quelque chose.",
+  "fits": "Ça passe, mais un autre sac s'approche davantage."
 }

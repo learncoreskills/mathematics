@@ -1,3 +1,14 @@
 {
-  "label": "Le meilleur prix"
+  "label": "Le meilleur prix",
+  "intro": "Fixe le prix de ton paquet de 3 pour qu'un seul coûte moins cher que chez le rival.",
+  "description": "Fixe le prix de ton paquet de 3 pour qu'un seul coûte moins cher que chez le rival.",
+  "lessEach": "Fais un paquet de 3 où chacun coûte exactement {d} de moins que chez le rival.",
+  "highest": "Fais un paquet de 3 le plus cher possible, mais encore moins cher à l'unité. Les prix avancent par pas de {step}.",
+  "rival": "Étal rival",
+  "mine": "Ton étal",
+  "forN": "pour {n}",
+  "praise": "Oui ! Les clients viennent à ton étal.",
+  "solution": "Un prix de {p} pour 3 convient.",
+  "high": "Trop cher. Le rival vend {n} pour {one} : trouve d'abord le prix d'un seul.",
+  "low": "Trop bas. Le rival vend {n} pour {one} : trouve d'abord le prix d'un seul."
 }

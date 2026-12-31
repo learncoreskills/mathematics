@@ -1,4 +1,11 @@
 {
   "label": "Payer à l'épicerie",
+  "intro": "Mets des pièces sur le comptoir pour payer le prix exact.",
+  "goal": "Paie exactement {n}.",
+  "only": "Pièces de {v} : {n} au plus.",
+  "praise": "Oui ! Le jouet est emballé.",
+  "solution": "Une façon : {n}.",
+  "short": "Il manque {n}.",
+  "over": "Il y a {n} de trop.",
   "description": "Mets des pièces sur le comptoir pour payer le prix exact."
 }

@@ -1,3 +1,11 @@
 {
-  "label": "Counting Coins up to 20"
+  "label": "Number Path Count",
+  "intro": "Count the coins and move Piécette along the number path.",
+  "goal": "Count the coins. Move Piécette to the total. Tap a coin to set it aside.",
+  "stone": "Stone",
+  "praise": "Yes! Piécette dances on the right stone.",
+  "solution": "The coins make {n}.",
+  "under": "Piécette stopped too soon. Follow each hop.",
+  "over": "Piécette went too far. Follow each hop.",
+  "description": "Count the coins and move Piécette along the number path."
 }

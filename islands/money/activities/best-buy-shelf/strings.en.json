@@ -1,4 +1,13 @@
 {
   "label": "Best Buy Shelf",
-  "description": "Rank shelf offers from the best buy to the dearest by finding the price of one."
+  "intro": "Find the price of one in each pack, then pin the ribbon on the best buy.",
+  "description": "Find the price of one in each pack, then pin the ribbon on the best buy.",
+  "goal": "Tap a pack and type the price of ONE. Pin the ribbon on the best buy.",
+  "packOf": "Pack of {n}",
+  "each": "Price of one:",
+  "pin": "Pin the ribbon on pack {n}",
+  "praise": "Yes! The ribbon shines on the best buy.",
+  "solution": "The price of one in each pack: {u}.",
+  "share": "Share {total} equally between {n}. What does one cost?",
+  "ribbonWrong": "Your prices are right. The best buy is the smallest price for one."
 }

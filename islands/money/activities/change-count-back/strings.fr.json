@@ -1,3 +1,16 @@
 {
-  "label": "Compter la monnaie à rebours"
+  "label": "Compter la monnaie à rebours",
+  "intro": "Le reçu est déchiré. Trouve le prix qui manque.",
+  "goal1": "Un prix est arraché. Écris-le.",
+  "goal2": "On a acheté deux choses. Écris le prix qui manque.",
+  "goal3": "On a acheté 3 fois la même chose. Écris le prix d'une seule.",
+  "paid": "Payé",
+  "change": "Monnaie",
+  "price": "Prix",
+  "each": "Prix d'un ×3",
+  "praise": "Oui ! Les deux moitiés se recollent.",
+  "solution": "Le prix est {p}.",
+  "check": "{sum} + monnaie {c} = {r}, mais on a payé {paid}.",
+  "nothing": "Écris un prix.",
+  "description": "Le reçu est déchiré. Trouve le prix qui manque."
 }

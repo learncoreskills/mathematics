@@ -1,3 +1,17 @@
 {
-  "label": "Étiquettes de prix à symboles"
+  "label": "Le réparateur d'étiquettes",
+  "intro": "Des étiquettes sont mal écrites. Répare-les toutes.",
+  "description": "Des étiquettes sont mal écrites. Répare-les toutes.",
+  "goal": "Les pièces montrent le vrai prix. Touche une étiquette, puis sa réparation.",
+  "tag": "Étiquette",
+  "fine": "Elle est juste",
+  "move": "Déplacer le signe",
+  "swap": "Échanger $ et ¢",
+  "point": "Réparer la virgule",
+  "praise": "Oui ! La vitrine brille.",
+  "solution": "Les signes $ et ¢ vont après le nombre, et une virgule sépare les dollars des cents.",
+  "means": "L'étiquette {n} dit {written}. Ce n'est pas ce que montrent les pièces.",
+  "before": "Les signes $ et ¢ vont après le nombre.",
+  "tiny": "Une virgule avant ¢ fait moins d'un cent.",
+  "also": "Étiquette {n} : regarde encore le signe et le nombre."
 }

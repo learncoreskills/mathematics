@@ -1,3 +1,13 @@
 {
-  "label": "Fewest Coins"
+  "label": "Fewest Coins",
+  "intro": "Piécette wants a light pocket. Use as few coins as you can.",
+  "description": "Piécette wants a light pocket. Use as few coins as you can.",
+  "goal": "Make {total} with as few coins as you can.",
+  "coins": "Coins in the dish: {n}",
+  "praise": "Yes! The lightest pocket. A star ⭐",
+  "solution": "The fewest: {way}.",
+  "less": "Your coins make {sum}. You need more.",
+  "more": "Your coins make {sum}. That is too much.",
+  "swap": "Right amount! But the glowing coins can swap for one bigger coin.",
+  "fewer": "Right amount! But fewer coins can do it. Start with the biggest coin."
 }

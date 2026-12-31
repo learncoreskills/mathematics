@@ -1,3 +1,12 @@
 {
-  "label": "Count Up the Change"
+  "label": "Climb to the Coin",
+  "intro": "Climb from the price to the money paid, then type the change.",
+  "description": "Climb from the price to the money paid, then type the change.",
+  "goal": "It costs {price}. Piécette paid {paid}. Climb with hops, then type the change in cents.",
+  "first": "Try to land on a ten first.",
+  "again": "Start again",
+  "hop": "Hop {n}",
+  "praise": "Ding! Piécette rings the top bell.",
+  "solution": "The change is {change}.",
+  "hops": "From {price}, count up: {path}. The hops make {change}."
 }

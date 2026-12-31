@@ -1,3 +1,13 @@
 {
-  "label": "Échanger centimes et dollars"
+  "label": "Les seaux de cents et de dollars",
+  "intro": "Mets chaque carte-ballon dans le seau qui vaut autant.",
+  "goal": "Touche une carte, puis le seau du même montant.",
+  "dollar": "dollar",
+  "dollars": "dollars",
+  "cent": "cent",
+  "centsWord": "cents",
+  "praise": "Oui ! Chaque carte est dans son seau.",
+  "solution": "Chaque carte va dans le seau du même montant.",
+  "wrong": "Un dollar, c'est 100 cents. Découpe la carte en dollars et en cents.",
+  "description": "Mets chaque carte-ballon dans le seau qui vaut autant."
 }

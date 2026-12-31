@@ -1,3 +1,16 @@
 {
-  "label": "L'enquêteur de la monnaie"
+  "label": "L'enquêteur de la monnaie",
+  "intro": "Un reçu a rendu la mauvaise monnaie. Trouve-le en arrondissant.",
+  "goal": "Touche le reçu dont la monnaie est impossible, puis écris une bonne estimation de sa monnaie.",
+  "goal3": "DEUX reçus ont une monnaie impossible. Touche les deux et estime la monnaie de chacun.",
+  "total": "Total",
+  "paid": "Payé",
+  "change": "Monnaie",
+  "est": "Estimation : {v}",
+  "praise": "Oui ! Tamponné, détective.",
+  "solution": "Faux : {l}.",
+  "innocent": "Reçu {n} : {t} + {c} fait environ {s}, et on a payé {p}. Celui-là va bien.",
+  "guess": "Bons reçus ! Arrondis le total et enlève-le de l'argent donné.",
+  "missing": "Cherches-en encore un.",
+  "description": "Un reçu a rendu la mauvaise monnaie. Trouve-le en arrondissant."
 }

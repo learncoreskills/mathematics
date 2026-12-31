@@ -1,3 +1,10 @@
 {
-  "label": "Shop Till Change"
+  "label": "Count On Till",
+  "intro": "Piécette pays at your till. Count on from the price to give the change.",
+  "goal": "It costs {price}. Piécette pays {paid}. Count on from the price with coins.",
+  "praise": "Yes! The change is {change}.",
+  "solution": "The change is {change}.",
+  "short": "Counting on stops at {at}. It must reach {paid}.",
+  "over": "Counting on goes to {at}, past {paid}.",
+  "description": "Piécette pays at your till. Count on from the price to give the change."
 }

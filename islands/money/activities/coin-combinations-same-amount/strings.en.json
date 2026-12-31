@@ -1,3 +1,14 @@
 {
-  "label": "Coin Combinations Same Amount"
+  "label": "Another Way to Pay",
+  "intro": "Pay the same amount with different coins.",
+  "description": "Pay the same amount with different coins.",
+  "goal": "Make the same amount as the left dish, with different coins.",
+  "ban": "Do not use the {coin} coin.",
+  "paid": "Paid",
+  "yours": "Your dish",
+  "praise": "Yes! The scales balance.",
+  "solution": "One way: {way}.",
+  "same": "Same coins: that is the same way. Swap one coin for smaller ones.",
+  "used": "You used the {coin} coin. Make it with other coins.",
+  "counted": "The paid dish is {paid}. Yours is {yours}."
 }

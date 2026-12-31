@@ -1,3 +1,13 @@
 {
-  "label": "Remplir le porte-monnaie"
+  "label": "Les cases à pièces",
+  "intro": "Remplis toutes les cases du porte-monnaie pour faire le total.",
+  "description": "Remplis toutes les cases du porte-monnaie pour faire le total.",
+  "goal": "Remplis les {k} cases pour faire {total}. Touche une case pour la vider.",
+  "slot": "Case",
+  "empty": "vide",
+  "praise": "Clac ! Le porte-monnaie est plein.",
+  "solution": "Une façon : {way}.",
+  "open": "Chaque case a besoin d'une pièce.",
+  "less": "Tes pièces font {sum}. Il manque {diff}.",
+  "more": "Tes pièces font {sum}. Il y a {diff} de trop."
 }

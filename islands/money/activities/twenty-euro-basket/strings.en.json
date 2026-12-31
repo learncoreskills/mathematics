@@ -1,4 +1,13 @@
 {
   "label": "Budget Basket",
-  "description": "Work out the new prices and fill the basket without going over the budget."
+  "intro": "Your basket costs too much. Swap as few things as you can to get within your money.",
+  "description": "Your basket costs too much. Swap as few things as you can to get within your money.",
+  "goal": "The limit is {l}. Make as few swaps as you can to get the basket within it.",
+  "basket": "In the basket",
+  "shelf": "Swap shelf",
+  "was": "{p} −{n}",
+  "praise": "Yes! The till opens.",
+  "solution": "For example swap: {list}.",
+  "over": "Still over the limit. Choose swaps that save more.",
+  "many": "It fits, but one swap too many. Keep as much as you can."
 }

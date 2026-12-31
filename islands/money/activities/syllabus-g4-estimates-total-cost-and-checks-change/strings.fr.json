@@ -1,3 +1,15 @@
 {
-  "label": "Estimer le coût et la monnaie"
+  "label": "Estimer le coût et la monnaie",
+  "intro": "Devine l'addition avant que Piécette soulève la cloche.",
+  "goal": "Environ combien en tout ? Place le drapeau sur ton estimation.",
+  "goal3": "Place le drapeau, puis dis : la monnaie est-elle juste ou fausse ?",
+  "est": "Mon estimation : {v}",
+  "paid": "Payé {p}, monnaie {c}",
+  "ok": "✔ Monnaie juste",
+  "no": "✖ Monnaie fausse",
+  "praise": "Oui ! La cloche se lève.",
+  "solution": "Environ {e}. Total exact {t}.",
+  "round": "Arrondis et additionne : {s}.",
+  "real": "Total exact : {t}",
+  "description": "Devine l'addition avant que Piécette soulève la cloche."
 }

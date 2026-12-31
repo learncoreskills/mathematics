@@ -1,4 +1,12 @@
 {
-  "label": "Le puzzle de la bourse",
-  "description": "Compte une bourse en mettant la plus grosse pièce d'abord, puis choisis le total."
+  "label": "L'erreur du lutin",
+  "intro": "Un lutin a compté les pièces et fait une erreur. Trouve-la.",
+  "goal": "Touche le premier panneau faux, puis écris le bon nombre.",
+  "sign": "Panneau",
+  "praise": "Oui ! Le lutin rougit et corrige ses panneaux.",
+  "solution": "Le panneau {n} doit dire {v}.",
+  "signRight": "Ce panneau est juste. Additionne les pièces jusque-là.",
+  "signEarlier": "Il y a une erreur avant ce panneau.",
+  "signValue": "Bon panneau. Additionne encore les pièces pour trouver son nombre.",
+  "description": "Un lutin a compté les pièces et fait une erreur. Trouve-la."
 }

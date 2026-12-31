@@ -1,4 +1,15 @@
 {
   "label": "L'échelle des remises",
-  "description": "Associe des remises de 10 %, 20 % et 25 % d'un même article aux prix qu'elles donnent."
+  "intro": "Coupe la remise sur la barre du prix, puis écris le prix soldé.",
+  "description": "Coupe la remise sur la barre du prix, puis écris le prix soldé.",
+  "goal": "Chaque barreau vaut un dixième du prix. Coupe la remise, puis écris le prix soldé.",
+  "banner": "{p} avec {n} de remise",
+  "rung": "Barreau {n}",
+  "split": "Couper un demi-barreau",
+  "newPrice": "Prix soldé :",
+  "praise": "Oui ! Les tranches tombent dans le panier des bonnes affaires.",
+  "solution": "Coupe {n}. Le prix soldé est {p}.",
+  "oneRung": "{p} en 10 barreaux : un barreau vaut {r}.",
+  "rungs": "Un barreau vaut 10 %. Un demi-barreau vaut 5 %.",
+  "price": "Tes barreaux sont justes. Retire {n} barreaux du prix."
 }

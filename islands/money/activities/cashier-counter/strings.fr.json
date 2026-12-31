@@ -1,3 +1,16 @@
 {
-  "label": "La caisse"
+  "label": "La caisse",
+  "intro": "Encaisse la commande : les dollars dans une poche, les cents dans l'autre, puis le total.",
+  "goal": "Additionne les dollars, puis les cents, puis écris le total.",
+  "goal3": "Additionne dollars et cents, écris le total, puis la monnaie sur {paid}.",
+  "dollars": "Poche des dollars",
+  "cents": "Poche des cents ¢",
+  "total": "Total",
+  "change": "Monnaie",
+  "praise": "Oui ! Le reçu s'imprime.",
+  "solution": "Dollars {d}, cents {c}, total {t}.",
+  "regroup": "Dollars : {d}. Cents : {c} ¢ = {w} dollar et {r} ¢.",
+  "plain": "Dollars : {d}. Cents : {c} ¢, moins de 100. Mets-les côte à côte.",
+  "after": "Puis enlève le total de {paid}.",
+  "description": "Encaisse la commande : les dollars dans une poche, les cents dans l'autre, puis le total."
 }

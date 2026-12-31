@@ -1,3 +1,13 @@
 {
-  "label": "Price Times Quantity"
+  "label": "Price Times Quantity",
+  "intro": "Guess the total before the till adds it up.",
+  "goal": "{n} copies at {p} each. Type the total.",
+  "goal3": "{n} copies at {p} each, paid with {paid}. Type the total and the change.",
+  "total": "Total",
+  "change": "Change",
+  "buy": "The till adds one by one:",
+  "praise": "Yes! The box closes.",
+  "solution": "{n} × {p} = {t}.",
+  "solution3": "{n} × {p} = {t}, change {c}.",
+  "description": "Guess the total before the till adds it up."
 }

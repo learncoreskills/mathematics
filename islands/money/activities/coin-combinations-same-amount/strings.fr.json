@@ -1,3 +1,14 @@
 {
-  "label": "Des pièces, même somme"
+  "label": "Une autre façon de payer",
+  "intro": "Paie le même montant avec d'autres pièces.",
+  "description": "Paie le même montant avec d'autres pièces.",
+  "goal": "Fais le même montant que dans l'assiette, avec d'autres pièces.",
+  "ban": "N'utilise pas la pièce de {coin}.",
+  "paid": "Payé",
+  "yours": "Ton assiette",
+  "praise": "Oui ! La balance est en équilibre.",
+  "solution": "Une façon : {way}.",
+  "same": "Les mêmes pièces : c'est la même façon. Échange une pièce contre des plus petites.",
+  "used": "Tu as pris la pièce de {coin}. Fais-le avec d'autres pièces.",
+  "counted": "L'assiette payée vaut {paid}. La tienne vaut {yours}."
 }

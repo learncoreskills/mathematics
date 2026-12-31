@@ -1,4 +1,13 @@
 {
-  "label": "La bourse des 5",
-  "description": "Touche les pièces d'une rangée et compte de 5 en 5, de 2 en 2 ou de 10 en 10."
+  "label": "La bourse à remplir",
+  "intro": "Remplis la bourse de pièces identiques jusqu'à la bonne somme.",
+  "goal": "Remplis la bourse jusqu'à {n}. Touche le pot pour ajouter une pièce.",
+  "goalSome": "Il y a déjà des pièces. Remplis la bourse jusqu'à {n}.",
+  "jar": "Pot",
+  "takeOut": "Retirer",
+  "praise": "Clic ! La bourse est pleine.",
+  "solution": "Ajoute {n} pièces.",
+  "under": "La bourse contient moins de {n}. Compte par bonds.",
+  "over": "La bourse contient plus de {n}. Retire des pièces.",
+  "description": "Remplis la bourse de pièces identiques jusqu'à la bonne somme."
 }

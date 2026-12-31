@@ -1,4 +1,19 @@
 {
   "label": "Check the Change",
-  "description": "Add up the items, then check the change handed back."
+  "intro": "Two tills, one basket. Find where they differ and stamp the wrong one.",
+  "description": "Two tills, one basket. Find where they differ and stamp the wrong one.",
+  "goal": "Tap the first line that is different. Then stamp the till that is wrong.",
+  "till": "Till {t}",
+  "stamp": "Stamp {t}",
+  "total": "Total",
+  "change": "Change from {p}",
+  "discount": "{n} off {i}",
+  "praise": "Yes! The wrong till gets a cross.",
+  "solution": "Till {t} is wrong. That line should be {v}.",
+  "tap": "Tap a line on the receipts.",
+  "work": "{n} of {p} is {v}.",
+  "add": "Adding the lines gives {v}.",
+  "same": "Both tills agree on that line. Look for a difference.",
+  "first": "That line follows from an earlier mistake. Find the first difference.",
+  "which": "Right line. Now stamp the till that is wrong."
 }

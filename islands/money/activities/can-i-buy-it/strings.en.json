@@ -1,3 +1,11 @@
 {
-  "label": "Can I Buy It?"
+  "label": "Fill the Basket",
+  "intro": "Fill the basket. Get as close to the money in the wallet as you can.",
+  "goal": "You have {wallet}. Tap things to get as close to it as you can, without going over.",
+  "praise": "Yes! {total} is the closest you can get.",
+  "solution": "The closest basket is {list} = {total}.",
+  "over": "That is more than {wallet}. Take something out.",
+  "fits": "Something for {price} still fits.",
+  "closer": "Another mix gets closer to {wallet}. Try a swap.",
+  "description": "Fill the basket. Get as close to the money in the wallet as you can."
 }

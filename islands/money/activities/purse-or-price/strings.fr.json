@@ -1,4 +1,11 @@
 {
-  "label": "Bourse ou prix ?",
-  "description": "Compare ta bourse avec les prix et trie ce que tu peux acheter."
+  "label": "Le prix qui glisse",
+  "intro": "Trouve le plus grand prix que la bourse peut payer.",
+  "goal": "Règle l'étiquette sur le plus grand prix que la bourse peut payer.",
+  "goalShelf": "Touche le plus grand prix de l'étagère que la bourse peut payer.",
+  "praise": "Oui ! C'est le plus que la bourse peut acheter.",
+  "solution": "Le meilleur prix est {n}.",
+  "dear": "Trop cher. La bourse contient moins que ça.",
+  "cheap": "Tu peux payer plus. Compte toute la bourse.",
+  "description": "Trouve le plus grand prix que la bourse peut payer."
 }

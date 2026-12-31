@@ -1,3 +1,17 @@
 {
-  "label": "Price Tag Writer"
+  "label": "Tag Dials",
+  "intro": "Turn the dials to write the price on the tag.",
+  "goal": "Write this price on the tag: {words}.",
+  "dollar": "dollar",
+  "dollars": "dollars",
+  "cent": "cent",
+  "centsWord": "cents",
+  "and": "and",
+  "dCol": "dollars",
+  "tCol": "tens",
+  "oCol": "ones",
+  "praise": "Yes! The tag says {price}.",
+  "solution": "The tag says {price}.",
+  "wrong": "Your tag shows these coins. You need {words}.",
+  "description": "Turn the dials to write the price on the tag."
 }

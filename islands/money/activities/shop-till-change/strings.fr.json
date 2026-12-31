@@ -1,3 +1,10 @@
 {
-  "label": "La monnaie de la caisse"
+  "label": "Rendre la monnaie en comptant",
+  "intro": "Piécette paie à ta caisse. Compte à partir du prix pour rendre la monnaie.",
+  "goal": "Le prix est {price}. Piécette donne {paid}. Complète à partir du prix avec des pièces.",
+  "praise": "Oui ! La monnaie est {change}.",
+  "solution": "La monnaie est {change}.",
+  "short": "Tu t'arrêtes à {at}. Il faut arriver à {paid}.",
+  "over": "Tu arrives à {at}, plus que {paid}.",
+  "description": "Piécette paie à ta caisse. Compte à partir du prix pour rendre la monnaie."
 }

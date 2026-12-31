@@ -1,3 +1,15 @@
 {
-  "label": "Greedy Coin Hint"
+  "label": "Biggest Coin First",
+  "intro": "Feed the jar the biggest coin that still fits, then work out what is left.",
+  "description": "Feed the jar the biggest coin that still fits, then work out what is left.",
+  "goal": "Pay {total}. Tap the biggest coin that fits, then set what is left to pay. Go down to zero.",
+  "left": "Left to pay",
+  "feed": "In the jar",
+  "undo": "Undo",
+  "praise": "Burp! The jar is happy.",
+  "solution": "Biggest first: {way}.",
+  "bigger": "With {before} left, a bigger coin fits: the {coin} coin.",
+  "over": "With {before} left, the {coin} coin does not fit.",
+  "sub": "Check this step: {before} take away {coin}.",
+  "more": "There is still money to pay. Keep feeding the jar."
 }

@@ -1,3 +1,12 @@
 {
-  "label": "Shop Totals"
+  "label": "Shop Totals",
+  "intro": "Read each price from rods and cubes, then add them up.",
+  "description": "Read each price from rods and cubes, then add them up.",
+  "goal": "A rod is 10 cents and a cube is 1 cent. Push the prices onto the mat, then type the total in cents.",
+  "push": "Push price {n}",
+  "swap": "Swap 10 cubes for a rod",
+  "mat": "Till mat",
+  "praise": "Ring ring! That is the total.",
+  "solution": "The total is {total}.",
+  "count": "Count the rods by tens: {tens}. Then count on the cubes: {ones}."
 }

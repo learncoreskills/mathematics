@@ -1,3 +1,11 @@
 {
-  "label": "Partager l'addition"
+  "label": "Partager l'addition",
+  "intro": "Partagez l'addition : chaque assiette paie la même chose.",
+  "goal": "{n} amis partagent {b}. Écris la part de chacun.",
+  "free": "{n} amis, mais un ne paie rien. Les autres partagent {b}. Écris une part.",
+  "praise": "Oui ! Les assiettes tintent.",
+  "solution": "Chacun paie {s}.",
+  "check": "{p} × {g} = {r}, mais l'addition est de {b}.",
+  "hint": "Les pièces vont sur chaque assiette qui paie.",
+  "description": "Partagez l'addition : chaque assiette paie la même chose."
 }

@@ -1,4 +1,14 @@
 {
   "label": "La boutique des soldes",
-  "description": "Calcule la remise et le nouveau prix affiché sur le panneau de soldes."
+  "intro": "Tourne le cadran sur la remise qui donne le prix de l'étiquette.",
+  "description": "Tourne le cadran sur la remise qui donne le prix de l'étiquette.",
+  "goal": "Tourne le cadran sur la remise qui fait passer de l'ancien prix au prix soldé.",
+  "old": "Ancien prix",
+  "new": "Prix soldé",
+  "off": "Remise :",
+  "praise": "Oui ! On colle l'étiquette !",
+  "solution": "La remise est de {n}.",
+  "work": "{n} de {p} font {t}, donc le prix devient {r}.",
+  "more": "Encore trop cher. Retire davantage.",
+  "less": "Maintenant trop bas. Retire moins."
 }

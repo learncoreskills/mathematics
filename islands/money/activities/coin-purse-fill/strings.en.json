@@ -1,3 +1,13 @@
 {
-  "label": "Fill the Purse"
+  "label": "Coin Slots",
+  "intro": "Fill every slot of the purse to make the total.",
+  "description": "Fill every slot of the purse to make the total.",
+  "goal": "Fill all {k} slots to make {total}. Tap a slot to empty it.",
+  "slot": "Slot",
+  "empty": "empty",
+  "praise": "Snap! The purse is full.",
+  "solution": "One way: {way}.",
+  "open": "Every slot needs a coin.",
+  "less": "Your coins make {sum}. That is {diff} short.",
+  "more": "Your coins make {sum}. That is {diff} too much."
 }

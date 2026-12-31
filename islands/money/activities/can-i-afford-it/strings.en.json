@@ -1,3 +1,16 @@
 {
-  "label": "Can I Afford It"
+  "label": "Can I Afford It",
+  "intro": "Round the prices to check the wallet is big enough.",
+  "goal": "Round each price to the nearest dollar, add, then say if it is enough.",
+  "goal3": "Money is tight! Round every price UP, add, then say if it is enough.",
+  "up": "▲ up",
+  "down": "▼ down",
+  "wallet": "Wallet",
+  "est": "Estimate $",
+  "yes": "✔ Enough",
+  "no": "✖ Not enough",
+  "praise": "Yes! The cart rolls through.",
+  "solution": "Rounded: {s}.",
+  "sum": "Rounded sum: {s}. Wallet: {w}.",
+  "description": "Round the prices to check the wallet is big enough."
 }

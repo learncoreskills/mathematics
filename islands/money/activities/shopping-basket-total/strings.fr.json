@@ -1,3 +1,14 @@
 {
-  "label": "Total du panier"
+  "label": "La caisse en colonnes",
+  "intro": "Aligne les prix, puis additionne une colonne à la fois.",
+  "goal": "Additionne {list}. Aligne les virgules, puis écris le total à partir de la droite.",
+  "left": "déplacer le prix {n} à gauche",
+  "right": "déplacer le prix {n} à droite",
+  "carry": "retenue",
+  "erase": "effacer",
+  "praise": "Oui ! La caisse imprime {total}.",
+  "solution": "Le total est {total}.",
+  "columns": "À partir de la droite : {list}",
+  "wrong": "Recompte la colonne qui brille.",
+  "description": "Aligne les prix, puis additionne une colonne à la fois."
 }

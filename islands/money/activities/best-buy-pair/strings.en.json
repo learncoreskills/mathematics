@@ -1,3 +1,12 @@
 {
-  "label": "Best Buy Pair"
+  "label": "Flag the Cheaper",
+  "intro": "Plant the flag on the cheaper one, then say how much cheaper it is.",
+  "goal": "Tap the cheaper one. Then type how much cheaper it is, in dollars.",
+  "flag": "Flag on",
+  "how": "How much cheaper? ($)",
+  "praise": "Yes! It is {gap} cheaper.",
+  "solution": "{price} is cheaper, by {gap}.",
+  "gap": "Count from the smaller price up to the bigger one.",
+  "side": "On the number line, the cheaper price is on the left.",
+  "description": "Plant the flag on the cheaper one, then say how much cheaper it is."
 }

@@ -1,3 +1,15 @@
 {
-  "label": "Indice de la pièce gourmande"
+  "label": "La plus grosse d'abord",
+  "intro": "Donne au bocal la plus grosse pièce qui entre encore, puis calcule ce qui reste.",
+  "description": "Donne au bocal la plus grosse pièce qui entre encore, puis calcule ce qui reste.",
+  "goal": "Paie {total}. Touche la plus grosse pièce possible, puis règle ce qui reste à payer. Descends à zéro.",
+  "left": "Reste à payer",
+  "feed": "Dans le bocal",
+  "undo": "Annuler",
+  "praise": "Burp ! Le bocal est content.",
+  "solution": "La plus grosse d'abord : {way}.",
+  "bigger": "Quand il reste {before}, une plus grosse pièce entre : la pièce de {coin}.",
+  "over": "Quand il reste {before}, la pièce de {coin} est trop grosse.",
+  "sub": "Vérifie cette étape : {before} moins {coin}.",
+  "more": "Il reste de l'argent à payer. Continue de nourrir le bocal."
 }

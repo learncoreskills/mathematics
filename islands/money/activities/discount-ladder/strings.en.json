@@ -1,4 +1,15 @@
 {
   "label": "Discount Ladder",
-  "description": "Match 10%, 20% and 25% discounts of one item to the prices they give."
+  "intro": "Slice the discount off the price bar, then type the sale price.",
+  "description": "Slice the discount off the price bar, then type the sale price.",
+  "goal": "Each rung is one tenth of the price. Slice off the discount, then type the sale price.",
+  "banner": "{p} with {n} off",
+  "rung": "Rung {n}",
+  "split": "Slice half a rung",
+  "newPrice": "Sale price:",
+  "praise": "Yes! The slices drop into the bargain bin.",
+  "solution": "Slice off {n}. The sale price is {p}.",
+  "oneRung": "{p} in 10 rungs: one rung is {r}.",
+  "rungs": "One rung is 10%. Half a rung is 5%.",
+  "price": "Your rungs are right. Take {n} rungs away from the price."
 }

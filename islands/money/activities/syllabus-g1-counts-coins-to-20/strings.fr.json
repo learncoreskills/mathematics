@@ -1,3 +1,11 @@
 {
-  "label": "Compter les pièces jusqu'à 20"
+  "label": "Le sentier des nombres",
+  "intro": "Compte les pièces et avance Piécette sur le sentier.",
+  "goal": "Compte les pièces. Mène Piécette au total. Touche une pièce pour la mettre de côté.",
+  "stone": "Pierre",
+  "praise": "Oui ! Piécette danse sur la bonne pierre.",
+  "solution": "Les pièces font {n}.",
+  "under": "Piécette s'est arrêtée trop tôt. Suis chaque bond.",
+  "over": "Piécette est allée trop loin. Suis chaque bond.",
+  "description": "Compte les pièces et avance Piécette sur le sentier."
 }

@@ -1,4 +1,13 @@
 {
-  "label": "Count the Fives Purse",
-  "description": "Tap the coins in a row and count on in fives, twos or tens."
+  "label": "Fill the Fives Purse",
+  "intro": "Fill the purse with equal coins until it holds the right amount.",
+  "goal": "Fill the purse to {n}. Tap the jar to add a coin.",
+  "goalSome": "Coins are already inside. Fill the purse to {n}.",
+  "jar": "Jar",
+  "takeOut": "Take out",
+  "praise": "Click! The purse is full.",
+  "solution": "Add {n} coins.",
+  "under": "The purse holds less than {n}. Count by jumps.",
+  "over": "The purse holds more than {n}. Take coins out.",
+  "description": "Fill the purse with equal coins until it holds the right amount."
 }

@@ -1,4 +1,12 @@
 {
-  "label": "Purse Total Puzzle",
-  "description": "Count a purse by putting the biggest coin first, then pick the total."
+  "label": "Gnome's Miscount",
+  "intro": "A gnome counted the coins and made one mistake. Find it.",
+  "goal": "Tap the first wrong sign, then type what it should say.",
+  "sign": "Sign",
+  "praise": "Yes! The gnome blushes and fixes his signs.",
+  "solution": "Sign {n} should say {v}.",
+  "signRight": "That sign is right. Add the coins up to it.",
+  "signEarlier": "There is a mistake before that sign.",
+  "signValue": "Good sign. Now add the coins again for its number.",
+  "description": "A gnome counted the coins and made one mistake. Find it."
 }

@@ -1,3 +1,16 @@
 {
-  "label": "Estimate Detective"
+  "label": "Estimate Detective",
+  "intro": "One receipt gave the wrong change. Catch it by rounding.",
+  "goal": "Tap the receipt whose change cannot be right, then type a good guess of its change.",
+  "goal3": "TWO receipts have impossible change. Tap both and type a good guess for each.",
+  "total": "Total",
+  "paid": "Paid",
+  "change": "Change",
+  "est": "Guess: {v}",
+  "praise": "Yes! Stamped, detective.",
+  "solution": "Wrong: {l}.",
+  "innocent": "Receipt {n}: {t} + {c} is about {s}, and {p} was paid. That one is fine.",
+  "guess": "Right receipt! Now round the total and take it from the money paid.",
+  "missing": "Look for one more.",
+  "description": "One receipt gave the wrong change. Catch it by rounding."
 }

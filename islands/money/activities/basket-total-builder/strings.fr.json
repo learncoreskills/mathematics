@@ -1,3 +1,12 @@
 {
-  "label": "Le total du panier"
+  "label": "Le panier au bon total",
+  "intro": "Remplis le panier pour que les prix fassent le total de l'étiquette.",
+  "description": "Remplis le panier pour que les prix fassent le total de l'étiquette.",
+  "goal": "Mets {k} objets dans le panier qui coûtent {total} en tout. Touche encore pour en enlever un.",
+  "tag": "Total",
+  "praise": "Le panier se soulève !",
+  "solution": "Une façon : {way}.",
+  "count": "Il faut exactement {k} objets.",
+  "less": "Ces prix font moins que le total. Regarde les barres et les cubes.",
+  "more": "Ces prix font plus que le total. Regarde les barres et les cubes."
 }

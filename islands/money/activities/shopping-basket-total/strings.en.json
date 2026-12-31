@@ -1,3 +1,14 @@
 {
-  "label": "Shopping Basket Total"
+  "label": "Column Till",
+  "intro": "Line up the prices, then add one column at a time.",
+  "goal": "Add {list}. Line up the points, then type the total from the right.",
+  "left": "move price {n} left",
+  "right": "move price {n} right",
+  "carry": "carry one",
+  "erase": "erase",
+  "praise": "Yes! The till prints {total}.",
+  "solution": "The total is {total}.",
+  "columns": "From the right: {list}",
+  "wrong": "Add the glowing column again.",
+  "description": "Line up the prices, then add one column at a time."
 }

@@ -1,3 +1,13 @@
 {
-  "label": "Exact Change Bag"
+  "label": "Exact Change Bag",
+  "intro": "Find the bag that holds the right change.",
+  "description": "Find the bag that holds the right change.",
+  "goal": "A customer pays $1 for something that costs {price}. Tip the bags and give the right change.",
+  "bag": "Bag {n}",
+  "tip": "Tip",
+  "give": "Give",
+  "praise": "Yes! The customer waves goodbye.",
+  "solution": "The change is {change}.",
+  "short": "{price} and {bag} make {sum}. That is short of {paid}.",
+  "past": "{price} and {bag} make {sum}. That is past {paid}."
 }

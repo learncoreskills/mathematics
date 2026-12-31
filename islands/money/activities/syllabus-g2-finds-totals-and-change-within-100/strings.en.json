@@ -1,3 +1,14 @@
 {
-  "label": "Totals & Change"
+  "label": "Hidden Receipt",
+  "intro": "One amount on the receipt is under a cloth. Work it out.",
+  "description": "One amount on the receipt is under a cloth. Work it out.",
+  "goal": "Piécette hid one amount. Type it in cents.",
+  "price": "Price",
+  "total": "Total",
+  "paid": "Paid",
+  "change": "Change",
+  "praise": "Yes! The cloth flies off.",
+  "solution": "The hidden amount is {hidden}.",
+  "bar": "The price and the change together make what was paid. You typed {typed}.",
+  "sum": "The total is both prices put together. You typed {typed}."
 }

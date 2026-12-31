@@ -1,3 +1,15 @@
 {
-  "label": "Comparer les prix"
+  "label": "L'échelle des prix",
+  "intro": "Empile les étiquettes, la moins chère en bas, puis trouve ce que le porte-monnaie peut payer.",
+  "goal": "Touche les étiquettes de la moins chère à la plus chère. Puis touche 👛 sur la plus haute qu'on peut payer.",
+  "top": "Le porte-monnaie peut payer",
+  "parts": "{d} dollars et {c} cents",
+  "tooDear": "{tag}, c'est plus que les {purse} du porte-monnaie.",
+  "higher": "Il y a {purse}. Une étiquette plus chère que {tag} peut encore être payée.",
+  "order": "Compare d'abord les dollars, puis les cents.",
+  "missing": "Mets chaque étiquette sur l'échelle, puis touche 👛.",
+  "afford": "Compare chaque étiquette avec le porte-monnaie.",
+  "praise": "Oui ! Les étiquettes tiennent bien.",
+  "solution": "De bas en haut : {list}. La plus haute à payer est {top}.",
+  "description": "Empile les étiquettes, la moins chère en bas, puis trouve ce que le porte-monnaie peut payer."
 }

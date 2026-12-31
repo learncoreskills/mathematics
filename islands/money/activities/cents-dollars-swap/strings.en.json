@@ -1,3 +1,13 @@
 {
-  "label": "Cents-Dollars Swap"
+  "label": "Cents and Dollars Buckets",
+  "intro": "Put every balloon card in the bucket worth the same.",
+  "goal": "Tap a card, then the bucket with the same amount.",
+  "dollar": "dollar",
+  "dollars": "dollars",
+  "cent": "cent",
+  "centsWord": "cents",
+  "praise": "Yes! Every card is in its bucket.",
+  "solution": "Each card goes in the bucket with the same amount.",
+  "wrong": "One dollar is 100 cents. Break the card into dollars and cents.",
+  "description": "Put every balloon card in the bucket worth the same."
 }

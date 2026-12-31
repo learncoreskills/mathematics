@@ -1,3 +1,11 @@
 {
-  "label": "Est-ce que je peux l'acheter ?"
+  "label": "Remplis le panier",
+  "intro": "Remplis le panier. Approche-toi le plus possible de l'argent du porte-monnaie.",
+  "goal": "Tu as {wallet}. Choisis des articles pour t'en approcher le plus possible, sans dépasser.",
+  "praise": "Oui ! {total}, c'est le plus près possible.",
+  "solution": "Le meilleur panier est {list} = {total}.",
+  "over": "C'est plus que {wallet}. Enlève un article.",
+  "fits": "Un article à {price} entre encore.",
+  "closer": "Un autre choix s'approche plus de {wallet}. Essaie un échange.",
+  "description": "Remplis le panier. Approche-toi le plus possible de l'argent du porte-monnaie."
 }

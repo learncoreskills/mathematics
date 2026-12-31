@@ -1,4 +1,14 @@
 {
   "label": "Sale Price Shop",
-  "description": "Work out the discount and the new price shown on the sale sign."
+  "intro": "Turn the dial to the discount that gives the price on the sticker.",
+  "description": "Turn the dial to the discount that gives the price on the sticker.",
+  "goal": "Turn the dial to the discount that turns the old price into the sale price.",
+  "old": "Old price",
+  "new": "Sale price",
+  "off": "Discount:",
+  "praise": "Yes! Slap the sticker on!",
+  "solution": "The discount is {n}.",
+  "work": "{n} of {p} is {t}, so the price becomes {r}.",
+  "more": "Still too dear. Take off more.",
+  "less": "Now too cheap. Take off less."
 }

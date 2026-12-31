@@ -1,4 +1,11 @@
 {
   "label": "Corner Shop Pay",
+  "intro": "Put coins on the counter to pay the exact price.",
+  "goal": "Pay exactly {n}.",
+  "only": "Only {n} coin(s) of {v}.",
+  "praise": "Yes! The toy is wrapped.",
+  "solution": "One way: {n}.",
+  "short": "You need {n} more.",
+  "over": "That is {n} too much.",
   "description": "Put coins on the counter to pay the exact price."
 }
