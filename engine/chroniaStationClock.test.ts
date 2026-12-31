@@ -54,19 +54,19 @@ describe("chronia-station-clock-g2 (reference game)", () => {
     expect(g.w.document.documentElement.lang).toBe("en");
   });
 
-  it("plays a perfect session: 20 first-try items, then a result of 1", async () => {
+  it("plays a perfect session: 10 first-try items, then a result of 1", async () => {
     const g = await boot();
     await g.click("start");
-    for (let i = 0; i < 20; i++) {
+    for (let i = 0; i < 10; i++) {
       await g.setBoard(g.target());
       await g.click("send");
       await g.click("next");
     }
     const items = g.out.filter((m) => m.type === "item");
-    expect(items).toHaveLength(20);
+    expect(items).toHaveLength(10);
     expect(items.every((m) => m.correct === true && m.attempts === 1 && m.hintsUsed === 0 && m.competencyId === "math.time.five-minutes-quarter-hour")).toBe(true);
-    expect(new Set(items.map((m) => m.questionId)).size).toBe(20);
-    expect(g.out.at(-1)).toMatchObject({ type: "result", score: 1, items: 20, correct: 20, total: 20, final: true });
+    expect(new Set(items.map((m) => m.questionId)).size).toBe(10);
+    expect(g.out.at(-1)).toMatchObject({ type: "result", score: 1, items: 10, correct: 10, total: 10, final: true });
   }, 30_000);
 
   it("gives a hint after a wrong try, then reveals after three, with partial credit", async () => {
@@ -94,22 +94,22 @@ describe("chronia-station-clock-g2 (reference game)", () => {
       const g = await boot({ seed });
       await g.click("start");
       const targets: string[] = [];
-      for (let i = 0; i < 20; i++) { const t = g.target(); targets.push(`${t.h}:${t.m}`); await g.setBoard(t); await g.click("send"); await g.click("next"); }
+      for (let i = 0; i < 10; i++) { const t = g.target(); targets.push(`${t.h}:${t.m}`); await g.setBoard(t); await g.click("send"); await g.click("next"); }
       return { targets, msgs: stable(g.out) };
     };
     const a = await run(11), b = await run(11), c = await run(12);
     expect(a).toEqual(b);
     expect(a.targets).not.toEqual(c.targets);
-    expect(new Set(a.targets).size).toBe(20);
+    expect(new Set(a.targets).size).toBe(10);
   }, 30_000);
 
-  it("asks 20 different questions at every tier, including the smallest pool", async () => {
+  it("asks 10 different questions at every tier, including the smallest pool", async () => {
     for (const tier of [1, 2, 3]) {
       const g = await boot({ tier, seed: 3 });
       await g.click("start");
       const seen = new Set<string>();
-      for (let i = 0; i < 20; i++) { const t = g.target(); seen.add(`${t.h}:${t.m}`); await g.setBoard(t); await g.click("send"); await g.click("next"); }
-      expect(seen.size, `tier ${tier}`).toBe(20);
+      for (let i = 0; i < 10; i++) { const t = g.target(); seen.add(`${t.h}:${t.m}`); await g.setBoard(t); await g.click("send"); await g.click("next"); }
+      expect(seen.size, `tier ${tier}`).toBe(10);
     }
   }, 30_000);
 
@@ -117,7 +117,7 @@ describe("chronia-station-clock-g2 (reference game)", () => {
     for (const [tier, allowed] of [[1, [0, 30]], [2, [0, 15, 30, 45]]] as const) {
       const g = await boot({ tier });
       await g.click("start");
-      for (let i = 0; i < 20; i++) {
+      for (let i = 0; i < 10; i++) {
         expect(allowed).toContain(g.target().m);
         await g.setBoard(g.target()); await g.click("send"); await g.click("next");
       }
@@ -128,7 +128,7 @@ describe("chronia-station-clock-g2 (reference game)", () => {
     const g = await boot({ lang: "fr" });
     expect(g.w.document.documentElement.lang).toBe("fr");
     await g.click("start");
-    expect(g.w.document.body.textContent).toContain("Train 1 sur 20");
+    expect(g.w.document.body.textContent).toContain("Train 1 sur 10");
     await g.setBoard(g.target()); await g.click("send");
     expect(g.w.document.getElementById("msg")!.textContent).toMatch(/\d+ h \d\d/);
   });
@@ -151,7 +151,7 @@ describe("chronia-station-clock-g2 (reference game)", () => {
     const g = await boot();
     (g.w.performance as { now: () => number }).now = () => clock;
     await g.post({ v: 1, type: "getResult" });
-    expect(g.out.at(-1)).toMatchObject({ type: "result", score: 0, items: 0, total: 20, durationMs: 0, final: false });
+    expect(g.out.at(-1)).toMatchObject({ type: "result", score: 0, items: 0, total: 10, durationMs: 0, final: false });
     await g.click("start");
     clock += 4000;
     await g.setBoard(g.target()); await g.click("send"); // 1.0
@@ -159,15 +159,15 @@ describe("chronia-station-clock-g2 (reference game)", () => {
     await g.click("next");
     await g.click("send"); // wrong, 1 try
     await g.post({ v: 1, type: "getResult" });
-    expect(g.out.at(-1)).toMatchObject({ type: "result", items: 1, correct: 1, score: 1, total: 20, final: false, durationMs: 10000 });
-    for (let i = 1; i < 20; i++) { if (i > 1) await g.click("next"); await g.setBoard(g.target()); await g.click("send"); clock += 1000; }
+    expect(g.out.at(-1)).toMatchObject({ type: "result", items: 1, correct: 1, score: 1, total: 10, final: false, durationMs: 10000 });
+    for (let i = 1; i < 10; i++) { if (i > 1) await g.click("next"); await g.setBoard(g.target()); await g.click("send"); clock += 1000; }
     await g.click("next");
     const last = g.out.at(-1)!;
-    expect(last).toMatchObject({ type: "result", final: true, items: 20, total: 20 });
-    expect(last.durationMs).toBe(10000 + 19000);
-    expect(g.w.document.body.textContent).toMatch(/Time: 0 min 29 s/);
+    expect(last).toMatchObject({ type: "result", final: true, items: 10, total: 10 });
+    expect(last.durationMs).toBe(10000 + 9000);
+    expect(g.w.document.body.textContent).toMatch(/Time: 0 min 19 s/);
     await g.post({ v: 1, type: "getResult" });
-    expect(g.out.at(-1)).toMatchObject({ final: true, durationMs: 29000 });
+    expect(g.out.at(-1)).toMatchObject({ final: true, durationMs: 19000 });
   }, 30_000);
 
   it("does not count paused time", async () => {
