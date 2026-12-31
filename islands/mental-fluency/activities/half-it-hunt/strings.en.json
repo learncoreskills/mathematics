@@ -1,3 +1,8 @@
 {
-  "label": "Half It Hunt"
+  "label": "Half It Hunt",
+  "intro": "Read the clue and hunt for the number.",
+  "description": "Read the clue and hunt for the number.",
+  "one": "Half of me is {v}. Jump along the star strip to find me.",
+  "two": "Half of half of me is {v}. Jump along the star strip to find me.",
+  "why": "{n} splits into {h} and {h}."
 }

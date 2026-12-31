@@ -1,3 +1,10 @@
 {
-  "label": "Near Doubles Detective"
+  "label": "Double Zone Parking",
+  "intro": "Choose a number whose double parks in the zone.",
+  "description": "Choose a number whose double parks in the zone.",
+  "any": "Zwip's zone goes from {lo} to {hi}. Dial a number whose double parks inside.",
+  "small": "Zone {lo} to {hi}. Dial the smallest number whose double fits.",
+  "big": "Zone {lo} to {hi}. Dial the biggest number whose double fits.",
+  "park": "My number",
+  "why": "Double {v} is {d}. The zone goes from {lo} to {hi}."
 }

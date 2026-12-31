@@ -1,3 +1,11 @@
 {
-  "label": "Doubles et moitiés jusqu'à 50"
+  "label": "Double ou moitié ?",
+  "intro": "Nomme chaque flèche d'étoiles et trouve la fausse.",
+  "description": "Nomme chaque flèche d'étoiles et trouve la fausse.",
+  "goal": "Nomme chaque flèche ×2 ou ½. Une flèche est fausse : marque-la ✗ et écris le bon nombre.",
+  "dbl": "×2",
+  "half": "½",
+  "fix": "✗",
+  "wrong": "fausse",
+  "why": "Compare deux barres : le double de {a} est {d}, la moitié de {a} est {h}."
 }

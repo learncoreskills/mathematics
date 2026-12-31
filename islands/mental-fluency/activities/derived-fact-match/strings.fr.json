@@ -1,3 +1,8 @@
 {
-  "label": "Associer les faits dérivés"
+  "label": "Rétrécis le calcul",
+  "intro": "Rétrécis un grand calcul pour en faire un petit.",
+  "description": "Rétrécis un grand calcul pour en faire un petit.",
+  "goal": "L'écran montre {big}. Active le rayon et écris le petit calcul caché dedans.",
+  "fire": "🔫 Rayon rétrécissant",
+  "why": "Agrandis ton calcul : {mine}. L'écran affiche {big}."
 }

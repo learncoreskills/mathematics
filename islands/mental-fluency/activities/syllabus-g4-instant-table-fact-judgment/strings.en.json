@@ -1,3 +1,10 @@
 {
-  "label": "True or False: Table Facts"
+  "label": "True or False: Table Facts",
+  "intro": "Sort the facts: true or false?",
+  "goal": "Tap a fact card, then the true hatch or the false hatch. Sort all five, then press Check.",
+  "yesBin": "true",
+  "noBin": "false",
+  "whyTimes": "Look again at {card}. Count {a} rows of {b}.",
+  "whyShare": "Look again at {card}. {t} in {a} equal rows: how many in each?",
+  "description": "Sort the facts: true or false?"
 }

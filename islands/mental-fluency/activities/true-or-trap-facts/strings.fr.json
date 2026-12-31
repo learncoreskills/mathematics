@@ -1,3 +1,12 @@
 {
-  "label": "True or trap facts"
+  "label": "Les faits voisins",
+  "intro": "Sers-toi d'un calcul connu pour trouver son voisin.",
+  "goal": "Tu sais que {a} × {b} = {p}. Change le tableau pour faire {x} × {y}, puis écris le résultat.",
+  "lessRow": "Enlever une rangée",
+  "moreRow": "Ajouter une rangée",
+  "lessCol": "Enlever une colonne",
+  "moreCol": "Ajouter une colonne",
+  "whyMore": "Pars de {p} et avance de {step} : {seq}.",
+  "whyLess": "Pars de {p} et recule de {step} : {seq}.",
+  "description": "Sers-toi d'un calcul connu pour trouver son voisin."
 }

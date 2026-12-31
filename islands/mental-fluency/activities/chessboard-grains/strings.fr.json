@@ -1,4 +1,8 @@
 {
-  "label": "Grains sur l'échiquier",
-  "description": "Les grains doublent à chaque case : remplis les cases et vois comme ça grandit vite."
+  "label": "Les tas de grains",
+  "intro": "Le grain double d'une case à l'autre : pose chaque tas sur sa case.",
+  "description": "Le grain double d'une case à l'autre : pose chaque tas sur sa case.",
+  "goal": "La case 1 a 1 grain et chaque case a le double de la précédente. Touche un tas, puis sa case.",
+  "square": "Case {n}",
+  "why": "Continue de doubler : {list}"
 }

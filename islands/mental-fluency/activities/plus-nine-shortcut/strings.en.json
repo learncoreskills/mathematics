@@ -1,3 +1,10 @@
 {
-  "label": "Plus Nine Shortcut"
+  "label": "Plus Nine Shortcut",
+  "intro": "Boost ten, then step back.",
+  "description": "Boost ten, then step back.",
+  "goal": "Launch {sum}: boost by tens, fix with little steps, then type where you land.",
+  "boosts": "Boosts: {v}",
+  "steps": "Steps: {v}",
+  "clear": "Start again",
+  "why": "Shortcut: {a} {ten} is {mid}, then {fix} gives {res}."
 }

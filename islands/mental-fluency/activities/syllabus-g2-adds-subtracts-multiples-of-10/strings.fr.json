@@ -1,3 +1,10 @@
 {
-  "label": "Dizaines de tête"
+  "label": "Le convoi de caisses",
+  "intro": "Des caisses entières arrivent ou partent. Compte par dizaines.",
+  "description": "Des caisses entières arrivent ou partent. Compte par dizaines.",
+  "add": "Il y a {a} objets dans des caisses de {u}. {b} autres arrivent. Combien d'objets maintenant ?",
+  "sub": "Il y a {a} objets dans des caisses de {u}. {b} s'en vont. Combien d'objets reste-t-il ?",
+  "more": "+ caisse",
+  "less": "− caisse",
+  "why": "Compte les caisses : {c} caisses de {u} font {res}."
 }

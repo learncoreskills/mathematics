@@ -1,3 +1,7 @@
 {
-  "label": "Product Magnitude Check"
+  "label": "Which Tank Holds More?",
+  "intro": "Round, then tap the fuller tank.",
+  "description": "Round, then tap the fuller tank.",
+  "goal": "Round the two-digit number on each tank to the nearest ten, then tap the fuller tank.",
+  "why": "Compare the groups: {l} and {r}."
 }

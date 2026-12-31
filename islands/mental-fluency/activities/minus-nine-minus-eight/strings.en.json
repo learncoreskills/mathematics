@@ -1,3 +1,9 @@
 {
-  "label": "Minus Nine Minus Eight"
+  "label": "Row-Break Rambler",
+  "intro": "Walk to the start of the row, then finish the steps.",
+  "description": "Walk to the start of the row, then finish the steps.",
+  "goal": "Zwip walks {sum} on the board. Walk to the row start, set the steps still left, tap the last square.",
+  "walk": "👣 Walk to the row start",
+  "left": "Steps still left",
+  "why": "Count each step back from {a}: {b} steps end on {res}."
 }

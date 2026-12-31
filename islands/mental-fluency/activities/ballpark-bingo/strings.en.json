@@ -1,3 +1,7 @@
 {
-  "label": "Ballpark Bingo"
+  "label": "Ballpark Bingo",
+  "intro": "Round, then mark the square.",
+  "goal": "Round each number to the nearest hundred. Tap the square for problem 1, then 2, then 3.",
+  "why": "For {sum}, work out {r}.",
+  "description": "Round, then mark the square."
 }

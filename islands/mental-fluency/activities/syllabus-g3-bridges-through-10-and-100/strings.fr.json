@@ -1,3 +1,10 @@
 {
-  "label": "Passer la dizaine et la centaine"
+  "label": "Passer la dizaine et la centaine",
+  "intro": "Envoie chaque calcul dans le bon couloir.",
+  "goal": "Range chaque carte dans le couloir du plus grand repère qu'elle franchit. Puis calcule ⭐ {card} et écris le résultat.",
+  "tenBin": "couloir des dizaines",
+  "hunBin": "couloir des centaines",
+  "whyHun": "{card} saute par-dessus {mark}, une centaine.",
+  "whyTen": "{card} saute par-dessus {mark}, une dizaine, mais aucune centaine.",
+  "description": "Envoie chaque calcul dans le bon couloir."
 }

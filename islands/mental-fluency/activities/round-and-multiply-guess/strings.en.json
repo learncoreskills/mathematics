@@ -1,3 +1,8 @@
 {
-  "label": "Round and Multiply"
+  "label": "Round and Multiply",
+  "intro": "Load the cards with the same estimate.",
+  "goal": "Target: about {t}. Tap every card whose estimate is {t}.",
+  "sign": "Round only the two-digit number, to the nearest ten.",
+  "why": "Look at the rounded form under each card: load the ones that make {t}.",
+  "description": "Load the cards with the same estimate."
 }

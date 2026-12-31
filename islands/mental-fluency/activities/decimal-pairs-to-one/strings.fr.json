@@ -1,4 +1,7 @@
 {
-  "label": "Partenaires décimaux",
-  "description": "Trouve le partenaire décimal qui complète 1 ou 10, puis dépose-le sur sa somme."
+  "label": "Moins, pile, plus",
+  "intro": "Compare chaque paire de décimaux à un entier.",
+  "goal": "Touche une carte, puis sa baie : moins de 1, exactement 1 ou plus de 1.",
+  "why": "Une bande pleine vaut 1. Regarde ce que chaque paire remplit.",
+  "description": "Compare chaque paire de décimaux à un entier."
 }

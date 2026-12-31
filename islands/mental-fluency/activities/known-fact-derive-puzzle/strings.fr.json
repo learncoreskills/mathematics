@@ -1,4 +1,9 @@
 {
-  "label": "Déduis un calcul",
-  "description": "Utilise un calcul connu comme 4 × 3 = 12 pour trouver 4 × 0,3 ou 40 × 30."
+  "label": "Relie les faits",
+  "intro": "Un fait que tu connais en allume un nouveau.",
+  "goal": "Branche le câble qui transforme le fait en {t}, puis écris la réponse.",
+  "goalTwo": "Les deux nombres ont changé. Branche deux câbles pour faire {t}, puis écris la réponse.",
+  "cable": "Câble :",
+  "why": "Vois ce que ton câble fait à la réponse connue. Comment chaque nombre a-t-il changé ?",
+  "description": "Un fait que tu connais en allume un nouveau."
 }

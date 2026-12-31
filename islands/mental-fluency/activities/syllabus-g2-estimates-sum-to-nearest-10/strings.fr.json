@@ -1,3 +1,10 @@
 {
-  "label": "Estimer des sommes"
+  "label": "Le contrôle du camion",
+  "intro": "Arrondis les charges : le camion sera-t-il trop lourd ?",
+  "description": "Arrondis les charges : le camion sera-t-il trop lourd ?",
+  "goal": "La limite est {limit}. Arrondis chaque charge à la dizaine, puis décide : est-ce que ça passe ?",
+  "yes": "✔ Ça passe",
+  "no": "✖ Trop lourd",
+  "limit": "Limite {v}",
+  "why": "Environ {sum} pour une limite de {limit} : arrondis chaque charge, puis compare."
 }

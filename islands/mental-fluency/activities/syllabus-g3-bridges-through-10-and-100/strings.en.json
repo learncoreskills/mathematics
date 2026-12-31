@@ -1,3 +1,10 @@
 {
-  "label": "Bridging Through 10 & 100"
+  "label": "Bridging Through 10 & 100",
+  "intro": "Send each sum to the right lane.",
+  "goal": "Put each card in the lane of the biggest landmark it crosses. Then solve ⭐ {card} and type the answer.",
+  "tenBin": "ten lane",
+  "hunBin": "hundred lane",
+  "whyHun": "{card} jumps over {mark}, a hundred.",
+  "whyTen": "{card} jumps over {mark}, a ten, but no hundred.",
+  "description": "Send each sum to the right lane."
 }

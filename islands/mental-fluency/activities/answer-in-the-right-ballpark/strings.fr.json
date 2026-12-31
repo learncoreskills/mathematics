@@ -1,4 +1,9 @@
 {
-  "label": "Le bon ordre de grandeur",
-  "description": "Associe chaque calcul à la taille de sa réponse avant de le résoudre."
+  "label": "La porte de la bonne taille",
+  "intro": "Estime d'abord, puis ouvre la porte dont la réponse a la bonne taille.",
+  "goal": "{a} × {b} : écris une estimation arrondie, puis touche la bonne porte.",
+  "whyGuess": "C'est la bonne porte. Arrondis chaque nombre et multiplie pour ton estimation.",
+  "whyBig": "Cette porte est environ dix fois plus grande que l'estimation. Trop grand.",
+  "whySmall": "Cette porte est environ dix fois plus petite que l'estimation. Trop petit.",
+  "description": "Estime d'abord, puis ouvre la porte dont la réponse a la bonne taille."
 }

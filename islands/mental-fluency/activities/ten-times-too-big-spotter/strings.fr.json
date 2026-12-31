@@ -1,4 +1,9 @@
 {
-  "label": "Dix fois trop grand",
-  "description": "Trie les réponses : la raisonnable et celles décalées d'une puissance de dix."
+  "label": "Déplace la virgule",
+  "intro": "La virgule d'un écran abîmé est peut-être mal placée. Répare-le.",
+  "goal": "Fais glisser la virgule pour corriger l'écran, ou laisse-la si c'est déjà juste. Puis appuie sur Vérifier.",
+  "left": "Déplacer la virgule à gauche",
+  "right": "Déplacer la virgule à droite",
+  "why": "Compare avec le produit arrondi : la réponse doit être à peu près de cette taille.",
+  "description": "La virgule d'un écran abîmé est peut-être mal placée. Répare-le."
 }

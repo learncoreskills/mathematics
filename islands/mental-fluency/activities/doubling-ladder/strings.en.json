@@ -1,4 +1,12 @@
 {
-  "label": "Doubling Ladder",
-  "description": "Climb the powers of 2: put the numbers on the rungs, each double the one below."
+  "label": "Anchor Ladder",
+  "intro": "Start from a rung you know and double or halve your way to the flag.",
+  "description": "Start from a rung you know and double or halve your way to the flag.",
+  "goal": "Start at {a} and climb to {t}. Press Double or Halve, then type the new number.",
+  "double": "Double ↑",
+  "halve": "Halve ↓",
+  "undo": "Take back a rung",
+  "solution": "The rungs are {list}.",
+  "whyUp": "Going up, each rung is double: {a} × 2 = {b}.",
+  "whyDown": "Going down, each rung is half: {a} ÷ 2 = {b}."
 }

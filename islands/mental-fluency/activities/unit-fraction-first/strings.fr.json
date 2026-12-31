@@ -1,4 +1,11 @@
 {
-  "label": "Une part d'abord",
-  "description": "Trouve une part d'une quantité, puis utilise-la pour plusieurs parts, comme 3/8 à partir de 1/8."
+  "label": "Empile les parts",
+  "intro": "Trouve d'abord une part, puis empile-la plusieurs fois.",
+  "goal": "Empile des parts pour faire {f} de {w}, puis écris combien cela fait.",
+  "goalShare": "Trouve d'abord une part de {w}. Empile {f}, puis écris une part et le total.",
+  "of": "de",
+  "one": "Une part",
+  "total": "Total",
+  "why": "{n}/{d}, c'est {n} fois une part.",
+  "description": "Trouve d'abord une part, puis empile-la plusieurs fois."
 }

@@ -1,3 +1,9 @@
 {
-  "label": "Zero Count Sprint"
+  "label": "Zero Stack",
+  "intro": "Stack the zero rings on the basic fact.",
+  "goal": "The crate holds the basic fact. Add the zero rings to make {a} × {b}.",
+  "add": "Add a ring",
+  "remove": "Take a ring",
+  "why": "Split it: {split}.",
+  "description": "Stack the zero rings on the basic fact."
 }

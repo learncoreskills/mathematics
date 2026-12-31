@@ -1,3 +1,10 @@
 {
-  "label": "Tens jump line"
+  "label": "Le grand saut des dizaines",
+  "intro": "Place la cible là où le saut va atterrir.",
+  "description": "Place la cible là où le saut va atterrir.",
+  "fwd": "Saute de {t} dizaines en avant depuis {a}. Place la cible sur le point d'arrivée.",
+  "back": "Saute de {t} dizaines en arrière depuis {a}. Place la cible sur le point d'arrivée.",
+  "count": "Zwip part de {a}. Combien de dizaines doit-il sauter pour atterrir sur {b} ?",
+  "tens": "Dizaines",
+  "why": "Chaque dizaine fait un saut : de {a} à {b}."
 }

@@ -1,3 +1,9 @@
 {
-  "label": "Faits des tables, en vitesse"
+  "label": "Faits des tables, en vitesse",
+  "intro": "Attrape la bonne bulle.",
+  "goal": "Pour chaque calcul, touche la bulle qui donne le résultat. Attrape les trois, puis appuie sur Vérifier.",
+  "back": "Revoir les bulles",
+  "whyTimes": "{a} rangées de {b}. Compte-les.",
+  "whyShare": "{t} en groupes de {a} : combien de groupes de {a} peux-tu faire ?",
+  "description": "Attrape la bonne bulle."
 }

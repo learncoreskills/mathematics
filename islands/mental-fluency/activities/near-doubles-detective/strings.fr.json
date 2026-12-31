@@ -1,3 +1,10 @@
 {
-  "label": "L'enquêteur des presque-doubles"
+  "label": "Le parking des doubles",
+  "intro": "Choisis un nombre dont le double se gare dans la zone.",
+  "description": "Choisis un nombre dont le double se gare dans la zone.",
+  "any": "La zone de Zwip va de {lo} à {hi}. Choisis un nombre dont le double se gare dedans.",
+  "small": "Zone de {lo} à {hi}. Choisis le plus petit nombre dont le double rentre.",
+  "big": "Zone de {lo} à {hi}. Choisis le plus grand nombre dont le double rentre.",
+  "park": "Mon nombre",
+  "why": "Le double de {v} est {d}. La zone va de {lo} à {hi}."
 }

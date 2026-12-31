@@ -1,3 +1,10 @@
 {
-  "label": "Mental Tens"
+  "label": "Crate Convoy",
+  "intro": "Whole crates arrive or leave. Count in tens.",
+  "description": "Whole crates arrive or leave. Count in tens.",
+  "add": "There are {a} items in crates of {u}. {b} more arrive. How many items now?",
+  "sub": "There are {a} items in crates of {u}. {b} leave. How many items are left?",
+  "more": "+ crate",
+  "less": "− crate",
+  "why": "Count the crates: {c} crates of {u} make {res}."
 }

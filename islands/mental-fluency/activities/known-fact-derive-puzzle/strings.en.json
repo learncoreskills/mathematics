@@ -1,4 +1,9 @@
 {
-  "label": "Derive a Fact",
-  "description": "Use a known fact like 4 × 3 = 12 to work out 4 × 0.3 or 40 × 30."
+  "label": "Link the Facts",
+  "intro": "One fact you know lights up a new one.",
+  "goal": "Connect the cable that turns the fact into {t}, then type the answer.",
+  "goalTwo": "Both numbers changed. Connect two cables to make {t}, then type the answer.",
+  "cable": "Cable:",
+  "why": "See how your cable changes the known answer. How did each number change?",
+  "description": "One fact you know lights up a new one."
 }

@@ -1,3 +1,14 @@
 {
-  "label": "Check It Two Ways"
+  "label": "Two-Lock Gate",
+  "intro": "Open both locks: estimate, then undo.",
+  "description": "Open both locks: estimate, then undo.",
+  "one": "The gate says {sum} = {shown}. Fill the estimate lock and the undo lock.",
+  "three": "The gate says {sum} = {shown}. It may be wrong! Fill both locks, then keep or fix.",
+  "est": "Estimate =",
+  "inv": "Undo =",
+  "keep": "✔ Keep",
+  "fix": "✖ Fix",
+  "lockE": "Estimate lock: {x} + {y} = {z}.",
+  "lockI": "Undo lock: {s} − {b} = {z}.",
+  "lockK": "The undo gives {z}, the sum started with {a}."
 }

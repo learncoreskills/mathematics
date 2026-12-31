@@ -1,3 +1,11 @@
 {
-  "label": "Le saut par la dizaine"
+  "label": "Le saut par la dizaine",
+  "intro": "Rembobine le bond pour trouver le départ.",
+  "goalUp": "La fusée s'est posée sur {finish}. Elle a avancé de {hop} en passant par {ten}. Reviens à la dizaine, puis fais le reste, et écris le départ.",
+  "goalDown": "La fusée s'est posée sur {finish}. Elle a reculé de {hop} en passant par {ten}. Reviens à la dizaine, puis fais le reste, et écris le départ.",
+  "f1": "Vers la dizaine :",
+  "f2": "Le reste :",
+  "f3": "Départ :",
+  "why": "Depuis {s}, un bond de {hop} arrive sur {to}. Il faut {finish}. Le premier pas en arrière est de {rest}, jusqu'à {ten}.",
+  "description": "Rembobine le bond pour trouver le départ."
 }

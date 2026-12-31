@@ -1,3 +1,7 @@
 {
-  "label": "Loto de l'ordre de grandeur"
+  "label": "Loto de l'ordre de grandeur",
+  "intro": "Arrondis, puis coche la case.",
+  "goal": "Arrondis chaque nombre à la centaine la plus proche. Touche la case du calcul 1, puis du 2, puis du 3.",
+  "why": "Pour {sum}, calcule {r}.",
+  "description": "Arrondis, puis coche la case."
 }

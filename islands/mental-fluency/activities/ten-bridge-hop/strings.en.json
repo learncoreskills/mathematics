@@ -1,3 +1,11 @@
 {
-  "label": "Ten Bridge Hop"
+  "label": "Ten Bridge Hop",
+  "intro": "Rewind the hop to find the start.",
+  "goalUp": "The rocket landed on {finish}. It hopped up {hop}, passing {ten}. Rewind to the ten, then hop the rest, and type the start.",
+  "goalDown": "The rocket landed on {finish}. It hopped down {hop}, passing {ten}. Rewind to the ten, then hop the rest, and type the start.",
+  "f1": "To the ten:",
+  "f2": "The rest:",
+  "f3": "Start:",
+  "why": "From {s}, a hop of {hop} lands on {to}. We need {finish}. The first step back is {rest}, to {ten}.",
+  "description": "Rewind the hop to find the start."
 }

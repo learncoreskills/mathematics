@@ -1,3 +1,7 @@
 {
-  "label": "La grenouille et la dizaine"
+  "label": "Répare la piste de la grenouille",
+  "intro": "Un nombre de la piste est faux. Répare-le.",
+  "description": "Un nombre de la piste est faux. Répare-le.",
+  "goal": "La grenouille de l'espace calcule {sum}. Un nombre de son journal est faux : touche-le et écris la réparation.",
+  "why": "Les sauts doivent faire {b} en tout et passer par la dizaine, {ten}."
 }

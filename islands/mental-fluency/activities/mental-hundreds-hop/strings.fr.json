@@ -1,3 +1,8 @@
 {
-  "label": "Sauts de centaines de tête"
+  "label": "Saute jusqu'à la cible",
+  "intro": "Joue des cartes de saut pour atteindre le drapeau.",
+  "description": "Joue des cartes de saut pour atteindre le drapeau.",
+  "goal": "Saute de {a} jusqu'au drapeau sur {b}. Joue des cartes, puis vérifie.",
+  "played": "Tes sauts (touche une carte pour la reprendre)",
+  "why": "Tes sauts arrivent à {got}. Drapeau : {h} centaines, {t} dizaines, {o} unités. Compare."
 }

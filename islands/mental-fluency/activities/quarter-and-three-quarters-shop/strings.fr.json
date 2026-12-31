@@ -1,4 +1,10 @@
 {
-  "label": "La boutique du quart",
-  "description": "Les panneaux annoncent 25 % ou 75 % d'un prix : prends la moitié de la moitié, ou trois quarts."
+  "label": "Le rayon des soldes",
+  "intro": "Plie le prix en deux, puis encore en deux, et paie ce qui reste.",
+  "goal": "Le prix est de {p} avec {o} de rabais. Écris un quart, puis ce que tu paies.",
+  "off": "{o} de rabais",
+  "fold": "Plier en deux",
+  "pay": "Tu paies",
+  "why": "Quatre parts égales. Enlève les parts du rabais et paie le reste.",
+  "description": "Plie le prix en deux, puis encore en deux, et paie ce qui reste."
 }

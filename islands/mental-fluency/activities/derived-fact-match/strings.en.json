@@ -1,3 +1,8 @@
 {
-  "label": "Derived Fact Match"
+  "label": "Shrink the Fact",
+  "intro": "Shrink a big fact into a small one.",
+  "description": "Shrink a big fact into a small one.",
+  "goal": "The screen shows {big}. Fire the shrink ray and type the small fact hiding inside.",
+  "fire": "🔫 Shrink ray",
+  "why": "Blow your fact up again: {mine}. The screen says {big}."
 }

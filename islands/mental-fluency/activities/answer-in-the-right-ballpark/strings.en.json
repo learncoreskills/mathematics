@@ -1,4 +1,9 @@
 {
-  "label": "Right Ballpark",
-  "description": "Match each calculation to the size of its answer before you work it out."
+  "label": "Right Size Door",
+  "intro": "Estimate first, then open the door with an answer of the right size.",
+  "goal": "{a} × {b}: type a rounded estimate, then tap the right door.",
+  "whyGuess": "Right door. Now round each number and multiply for your estimate.",
+  "whyBig": "This door is about ten times your estimate should be. Too big.",
+  "whySmall": "This door is about ten times smaller than the estimate. Too small.",
+  "description": "Estimate first, then open the door with an answer of the right size."
 }

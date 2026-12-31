@@ -1,0 +1,61 @@
+{
+  "id": "zoomia",
+  "name": {
+    "en": "Zoomia",
+    "fr": "Zoomia"
+  },
+  "subjectArea": "mental-fluency",
+  "mood": "A bright space race: every right answer is a streak of light and a longer flight, growing with the child.",
+  "mascot": "⚡",
+  "props": [
+    "🚀",
+    "☄️",
+    "🛰️",
+    "⭐",
+    "🔋"
+  ],
+  "voice": "Zwip the lightning beetle races alongside and needs fuel. Bright and quick to cheer, never hurries the child.",
+  "rules": [
+    "Use only the theme tokens (var(--...)) for colour; never write a colour literal.",
+    "Every colour also carries a shape, so colour alone never matters.",
+    "Racing further is the maths.",
+    "No countdown and no time limit: nothing moves out of reach."
+  ],
+  "variants": {
+    "k": {
+      "--bg-top": "#9fe3f2",
+      "--bg-mid": "#e2f8fc",
+      "--ground": "#a9d98a"
+    },
+    "g1": {
+      "--bg-top": "#a9c8ff",
+      "--bg-mid": "#e6eeff",
+      "--ground": "#c9b48a"
+    },
+    "g2": {
+      "--bg-top": "#ffc79a",
+      "--bg-mid": "#ffe9d6",
+      "--ground": "#b9a07a"
+    },
+    "g3": {
+      "--bg-top": "#ffe08a",
+      "--bg-mid": "#fff4cc",
+      "--ground": "#d0a868"
+    },
+    "g4": {
+      "--bg-top": "#9fe0c8",
+      "--bg-mid": "#def6ec",
+      "--ground": "#86b394"
+    },
+    "g5": {
+      "--bg-top": "#e0b8f4",
+      "--bg-mid": "#f4e6fc",
+      "--ground": "#a893b8"
+    },
+    "g6": {
+      "--bg-top": "#9fb0ec",
+      "--bg-mid": "#dbe2fb",
+      "--ground": "#8890ac"
+    }
+  }
+}

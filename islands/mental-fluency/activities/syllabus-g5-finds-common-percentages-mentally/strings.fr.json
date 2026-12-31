@@ -1,3 +1,10 @@
 {
-  "label": "Pourcentages courants de tête"
+  "label": "La virgule glisse",
+  "intro": "Fais glisser la virgule pour trouver 10 % ou 1 %, puis le pourcentage demandé.",
+  "goal": "Combien font {p} de {b} ? Fais glisser la virgule pour t'aider, puis écris la réponse.",
+  "left": "Déplacer la virgule à gauche",
+  "right": "Déplacer la virgule à droite",
+  "of": "de",
+  "why": "Chaque glissement vers la gauche rend le nombre dix fois plus petit.",
+  "description": "Fais glisser la virgule pour trouver 10 % ou 1 %, puis le pourcentage demandé."
 }

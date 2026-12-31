@@ -1,4 +1,10 @@
 {
   "label": "Undo to Verify",
-  "description": "Undo the operations, last step first, to get back to the starting number."
+  "intro": "Undo the operations, last step first, to get back to the starting number.",
+  "description": "Undo the operations, last step first, to get back to the starting number.",
+  "goal": "Run the belt backwards: tap an undo gear, type the value, and so on. Do you get back to {s}?",
+  "undo": "Take back a gear",
+  "yes": "It matches",
+  "no": "It does not match",
+  "why": "Start from the result, undo the last step first, and compare with {s}."
 }

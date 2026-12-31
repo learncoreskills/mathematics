@@ -1,3 +1,10 @@
 {
-  "label": "Round to the Nearest Ten"
+  "label": "Sweep or Top Up",
+  "intro": "Sweep cubes away or add some, the shorter way.",
+  "description": "Sweep cubes away or add some, the shorter way.",
+  "goal": "Round {v} to the nearest ten: sweep or add cubes until only rods remain, then type the number.",
+  "five": "Five tops up.",
+  "sweep": "🧹 Sweep one cube",
+  "add": "➕ Add one cube",
+  "why": "Sweep {a} or add {b}: {m} is the shorter way, to {r}."
 }

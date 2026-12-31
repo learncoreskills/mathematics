@@ -1,3 +1,11 @@
 {
-  "label": "Instant Table Facts"
+  "label": "Instant Table Facts",
+  "intro": "Pass the baton from pod to pod.",
+  "goal": "Work out each pod. Each result goes into the next pod. Then press Check.",
+  "pass": "Hand on",
+  "undo": "Back",
+  "whyAdd": "Count on from {a}: add {k}.",
+  "whyTimes": "{a} rows of {k}. Count them.",
+  "whyShare": "Share {a} into {k} equal rows. How many in each row?",
+  "description": "Pass the baton from pod to pod."
 }

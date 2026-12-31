@@ -1,4 +1,9 @@
 {
-  "label": "Halve the Halve",
-  "description": "Match 25%, 50% and 75% of an amount to the answers by halving."
+  "label": "Two Tanks",
+  "intro": "Halve it, then halve it again to find a quarter.",
+  "goal": "The tank holds {b}. Pour half, then half again, and type each level.",
+  "goalThree": "The tank holds {b}. Type half, a quarter and three quarters.",
+  "pour": "Pour half",
+  "why": "A quarter is half of a half. Three quarters are three of those.",
+  "description": "Halve it, then halve it again to find a quarter."
 }

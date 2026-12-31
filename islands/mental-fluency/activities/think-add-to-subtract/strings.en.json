@@ -1,15 +1,9 @@
 {
   "label": "Fact Family Garage",
-  "ui.title.fl.factgarage": "Fact Family Garage",
-  "q.factgarage": "A number is hiding. Open every door with a true fact that uses all 3 triangle numbers.",
-  "garage.triangle": "Number triangle: top, left, right",
-  "garage.doors": "Garage doors",
-  "hint.1": "Think addition: {k} plus what makes {total}?",
-  "hint.2": "Start at {k}. Count up to {total}. That is the hidden number.",
-  "hint.3": "Check each door. Add the two smaller numbers. Do they make the biggest one?",
-  "reason.added-shown": "{total} is the top number, the biggest one. The two bottom numbers add up to it.",
-  "reason.false-fact": "Check with addition: {k} plus the hidden number must make {total}.",
-  "reason.other-family": "A fact can be true and still belong to another family. Look for all 3 triangle numbers.",
-  "reason.left-shut": "Your open doors are right. Another door belongs to the family too.",
-  "description": "Subtract by asking what to add to the small number to reach the big one."
+  "intro": "Open the doors that belong to the number family.",
+  "description": "Open the doors that belong to the number family.",
+  "goal": "One number is hiding. Open every door with a true fact of the family, then type the hidden number.",
+  "hidden": "Hidden number",
+  "why": "The family is {w} + {k} = {t}. A door is true only if it fits these three numbers.",
+  "tri": "Number triangle"
 }

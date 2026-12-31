@@ -1,3 +1,10 @@
 {
-  "label": "Estimate Then Add"
+  "label": "Estimate Then Add",
+  "intro": "Plant your estimate, then find the exact answer.",
+  "description": "Plant your estimate, then find the exact answer.",
+  "goal": "First plant about where {sum} lands. Then type the exact answer.",
+  "close": "Exact! Your flag was {d} away.",
+  "sharp": "Exact! Your flag was right on it.",
+  "flag": "My estimate",
+  "why": "Tens first: {t}. Then ones: {o}. Together: {res}."
 }

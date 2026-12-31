@@ -1,3 +1,11 @@
 {
-  "label": "Mental Multiplication"
+  "label": "Whole From the Parts",
+  "intro": "Two engine parts came from one multiplication. Put it back together.",
+  "goal": "The parts are {p} and {q}. Tap the product they came from, then type the whole.",
+  "goalType": "The parts are {p} and {q}. Type the two numbers that were multiplied, then the whole.",
+  "first": "Number",
+  "second": "Times",
+  "whole": "Whole",
+  "why": "Split your product into tens and ones: the parts must match the engine.",
+  "description": "Two engine parts came from one multiplication. Put it back together."
 }

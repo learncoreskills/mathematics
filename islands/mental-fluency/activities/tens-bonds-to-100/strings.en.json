@@ -1,3 +1,10 @@
 {
-  "label": "Tens Bonds to 100"
+  "label": "Fill to a Hundred",
+  "intro": "Carry bars to fill the tank to one hundred.",
+  "description": "Carry bars to fill the tank to one hundred.",
+  "goalT": "The tank holds {s}. Add ten-bars up to 100, then type how many tens you needed.",
+  "goalO": "The tank holds {s}. Fill it to 100 with bars and cubes, then type how much more it needed.",
+  "bar": "Ten-bars",
+  "cube": "Cubes",
+  "why": "{s} and {need} make 100. Count in tens along the tank."
 }

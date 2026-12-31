@@ -1,4 +1,12 @@
 {
-  "label": "L'échelle des doubles",
-  "description": "Monte les puissances de 2 : place les nombres sur les barreaux, chacun double du précédent."
+  "label": "L'échelle repère",
+  "intro": "Pars d'un barreau connu et double ou divise par deux jusqu'au drapeau.",
+  "description": "Pars d'un barreau connu et double ou divise par deux jusqu'au drapeau.",
+  "goal": "Pars de {a} et va jusqu'à {t}. Appuie sur Doubler ou Moitié, puis écris le nouveau nombre.",
+  "double": "Doubler ↑",
+  "halve": "Moitié ↓",
+  "undo": "Retirer un barreau",
+  "solution": "Les barreaux sont {list}.",
+  "whyUp": "En montant, chaque barreau est le double : {a} × 2 = {b}.",
+  "whyDown": "En descendant, chaque barreau est la moitié : {a} ÷ 2 = {b}."
 }

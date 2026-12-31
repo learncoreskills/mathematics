@@ -1,3 +1,8 @@
 {
-  "label": "Fact Families"
+  "label": "Fact Family Tiles",
+  "intro": "Use the same numbers to build both divisions.",
+  "goal": "Zwip juggles {fact}. Tap tiles to build its two different divisions.",
+  "erase": "Erase the last tile",
+  "why": "{c} dots in rows of {a}: that makes {b} rows. Now swap them.",
+  "description": "Use the same numbers to build both divisions."
 }

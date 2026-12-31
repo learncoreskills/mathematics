@@ -1,3 +1,7 @@
 {
-  "label": "Pourcentages à partir de dix pour cent"
+  "label": "Les piles de dix pour cent",
+  "intro": "Construis un pourcentage avec des blocs de 10 %, 5 % et 1 %.",
+  "goal": "Empile des blocs pour faire {p} de {b}, puis écris la quantité.",
+  "why": "Coupe la cargaison en dix. Chaque bloc vaut ce que tu vois.",
+  "description": "Construis un pourcentage avec des blocs de 10 %, 5 % et 1 %."
 }

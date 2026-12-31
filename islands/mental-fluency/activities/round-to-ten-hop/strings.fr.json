@@ -1,3 +1,10 @@
 {
-  "label": "Arrondir à la dizaine la plus proche"
+  "label": "Balayer ou compléter",
+  "intro": "Balaie des cubes ou ajoutes-en, par le chemin le plus court.",
+  "description": "Balaie des cubes ou ajoutes-en, par le chemin le plus court.",
+  "goal": "Arrondis {v} à la dizaine la plus proche : balaie ou ajoute des cubes jusqu'à ne garder que des barres, puis écris le nombre.",
+  "five": "Le cinq monte.",
+  "sweep": "🧹 Balayer un cube",
+  "add": "➕ Ajouter un cube",
+  "why": "Balayer {a} ou ajouter {b} : {m} est le chemin le plus court, vers {r}."
 }

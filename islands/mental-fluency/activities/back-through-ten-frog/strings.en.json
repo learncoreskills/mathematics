@@ -1,3 +1,7 @@
 {
-  "label": "Back Through the Ten"
+  "label": "Repair the Frog Trail",
+  "intro": "One number on the trail is wrong. Repair it.",
+  "description": "One number on the trail is wrong. Repair it.",
+  "goal": "The space frog hops {sum}. One number in its log is wrong: tap it and type the repair.",
+  "why": "The hops must add up to {b} and pass through the ten, {ten}."
 }

@@ -1,3 +1,7 @@
 {
-  "label": "Défi de calcul mental mixte"
+  "label": "Les molettes à chiffres",
+  "intro": "Tourne la bonne molette du cadenas.",
+  "description": "Tourne la bonne molette du cadenas.",
+  "goal": "Le cadenas affiche {n}. Ordre : {orders}. Tourne les molettes jusqu'au nouveau nombre.",
+  "why": "Départ {n}, ordre {orders} : regarde quels blocs changent."
 }

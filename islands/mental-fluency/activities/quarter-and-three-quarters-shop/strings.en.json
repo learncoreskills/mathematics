@@ -1,4 +1,10 @@
 {
-  "label": "Quarter Shop",
-  "description": "Shop signs offer 25% or 75% of a price: halve and halve again, or take three quarters."
+  "label": "Sale Shelf",
+  "intro": "Fold the price in half, then in half again, and pay what is left.",
+  "goal": "The price is {p} with {o} off. Type one quarter, then what you pay.",
+  "off": "{o} off",
+  "fold": "Fold in half",
+  "pay": "You pay",
+  "why": "Four equal parts. Take away the parts on the sticker and pay the rest.",
+  "description": "Fold the price in half, then in half again, and pay what is left."
 }

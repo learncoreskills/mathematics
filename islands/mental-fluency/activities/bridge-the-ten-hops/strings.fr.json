@@ -1,3 +1,12 @@
 {
-  "label": "Franchir la dizaine"
+  "label": "Remplis la caisse",
+  "intro": "Remplis la caisse jusqu'à dix, puis ouvres-en une nouvelle.",
+  "description": "Remplis la caisse jusqu'à dix, puis ouvres-en une nouvelle.",
+  "goal": "{a} bestioles sont emballées et {b} autres arrivent. Range-les, puis écris combien il y en a en tout.",
+  "critter": "Ranger une bestiole",
+  "newCrate": "Nouvelle caisse",
+  "undo": "Vider",
+  "full": "Cette caisse est pleine. Ouvre une nouvelle caisse.",
+  "whyFill": "Remplis d'abord la caisse : {a} + {gap} = {ten}. Puis encore {rest}.",
+  "whyCount": "Compte d'abord les dizaines, puis les unités : {ten} et encore {rest}."
 }

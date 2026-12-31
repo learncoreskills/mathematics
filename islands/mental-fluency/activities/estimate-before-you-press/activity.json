@@ -1,15 +1,29 @@
 {
   "id": "estimate-before-you-press",
-  "version": "2.0.0",
+  "version": "3.0.0",
   "interfaceVersion": 1,
-  "format": "choice",
+  "format": "game",
   "grade": "G6",
   "competencyIds": [
     "math.mathematical-reasoning.estimates-before-calculating"
   ],
   "tiers": [
     1,
-    2
+    2,
+    3
   ],
-  "icon": "🎯"
+  "icon": "🎯",
+  "defaults": {
+    "questionCount": 10
+  },
+  "estimatedMinutes": 7,
+  "game": {
+    "protocol": 1,
+    "world": "zoomia",
+    "variant": "g6",
+    "languages": [
+      "en",
+      "fr"
+    ]
+  }
 }

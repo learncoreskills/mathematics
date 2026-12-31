@@ -1,3 +1,8 @@
 {
-  "label": "Round or Not Sort"
+  "label": "Tipping Point",
+  "intro": "Find the step where the ball tips over.",
+  "description": "Find the step where the ball tips over.",
+  "first": "Hill from {lo} to {hi}. Move the ball to the first step that rolls up to {hi}.",
+  "last": "Hill from {lo} to {hi}. Move the ball to the last step that rolls back to {lo}.",
+  "why": "{v} is {a} from {lo} and {b} from {hi}. Halfway rolls up."
 }

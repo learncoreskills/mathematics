@@ -1,3 +1,11 @@
 {
-  "label": "Doubles & Halves to 50"
+  "label": "Double or Half?",
+  "intro": "Label each star arrow, and catch the wrong one.",
+  "description": "Label each star arrow, and catch the wrong one.",
+  "goal": "Label each arrow ×2 or ½. One arrow is wrong: mark it ✗ and type the right number.",
+  "dbl": "×2",
+  "half": "½",
+  "fix": "✗",
+  "wrong": "wrong",
+  "why": "Compare two bars: double of {a} is {d}, half of {a} is {h}."
 }

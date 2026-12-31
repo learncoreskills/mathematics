@@ -1,3 +1,9 @@
 {
-  "label": "Quick Table Facts"
+  "label": "Quick Table Facts",
+  "intro": "Net the right bubble.",
+  "goal": "For each fact, tap the bubble with the answer. Catch all three, then press Check.",
+  "back": "Back to the bubbles",
+  "whyTimes": "{a} rows of {b}. Count them.",
+  "whyShare": "{t} in rows of {a}: how many rows of {a} can you make?",
+  "description": "Net the right bubble."
 }

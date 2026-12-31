@@ -1,3 +1,10 @@
 {
-  "label": "Additionner et soustraire jusqu'à 20"
+  "label": "Marche arrière",
+  "intro": "Fais reculer le robot lunaire et dis où il s'arrête.",
+  "description": "Fais reculer le robot lunaire et dis où il s'arrête.",
+  "goal": "{a} − {b}. Passe la marche arrière, touche « recule d'un » à chaque pas, puis place le repère là où le robot s'arrête.",
+  "gear": "Marche R",
+  "back": "Recule d'un",
+  "steps": "Pas en arrière",
+  "why": "Recule de {b} à partir de {a}, un pas à la fois."
 }

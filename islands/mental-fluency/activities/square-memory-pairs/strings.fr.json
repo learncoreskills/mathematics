@@ -1,4 +1,9 @@
 {
   "label": "Paires de carrés",
-  "description": "Trouve les paires : associe chaque carré ou cube à sa valeur."
+  "intro": "Retourne deux cartes et garde un carré ou un cube avec sa valeur.",
+  "description": "Retourne deux cartes et garde un carré ou un cube avec sa valeur.",
+  "goal": "Retourne deux cartes à la fois et trouve toutes les paires. Puis appuie sur Vérifier.",
+  "hidden": "Carte cachée {n}",
+  "kept": "Une paire ! Elle reste.",
+  "miss": "{a} et {b} ne vont pas ensemble. Touche une carte pour continuer."
 }

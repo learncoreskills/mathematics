@@ -1,3 +1,8 @@
 {
-  "label": "Arrondir et multiplier"
+  "label": "Arrondir et multiplier",
+  "intro": "Charge les cartes qui ont la même estimation.",
+  "goal": "Cible : environ {t}. Touche toutes les cartes dont l'estimation est {t}.",
+  "sign": "Arrondis seulement le nombre à deux chiffres, à la dizaine.",
+  "why": "Regarde la forme arrondie sous chaque carte : charge celles qui donnent {t}.",
+  "description": "Charge les cartes qui ont la même estimation."
 }

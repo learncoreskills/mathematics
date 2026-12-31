@@ -1,3 +1,9 @@
 {
-  "label": "Double Trouble Mirror"
+  "label": "Double Trouble Mirror",
+  "intro": "Push the number and its mirror copy together.",
+  "description": "Push the number and its mirror copy together.",
+  "goal": "What is double {n}? Use the blocks, then type the double.",
+  "push": "🪞 Push together",
+  "trade": "Trade 10 cubes for a rod",
+  "why": "Double the tens: {t}. Double the ones: {o}. Together: {res}."
 }

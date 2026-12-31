@@ -1,3 +1,7 @@
 {
-  "label": "Split or Adjust"
+  "label": "Split or Adjust",
+  "intro": "Lay the track, step by step.",
+  "goal": "Build a route for {sum}. Put the start first, then the two steps. Type where it ends.",
+  "why": "Your route ends on {end}. Does it do the same as {sum}?",
+  "description": "Lay the track, step by step."
 }

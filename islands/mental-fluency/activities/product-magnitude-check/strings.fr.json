@@ -1,3 +1,7 @@
 {
-  "label": "Vérifier l'ordre de grandeur du produit"
+  "label": "Quel réservoir contient le plus ?",
+  "intro": "Arrondis, puis touche le réservoir le plus plein.",
+  "description": "Arrondis, puis touche le réservoir le plus plein.",
+  "goal": "Arrondis à la dizaine le nombre à deux chiffres de chaque réservoir, puis touche le plus plein.",
+  "why": "Compare les groupes : {l} et {r}."
 }

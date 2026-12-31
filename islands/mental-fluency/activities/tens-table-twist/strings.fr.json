@@ -1,3 +1,13 @@
 {
-  "label": "Tens table twist"
+  "label": "Les rangées de dix",
+  "intro": "Construis avec des barres de dix.",
+  "goal": "Commande : {order}. Fais les rangées de barres de dix, puis écris le nombre de dizaines et le nombre.",
+  "goalMissing": "Commande : {order}. Fais {a} rangées avec le bon nombre de barres de dix dans chacune, puis écris le nombre de dizaines et le nombre.",
+  "rows": "Rangées",
+  "rods": "Barres",
+  "f1": "Dizaines :",
+  "f2": "Nombre :",
+  "tens": "dizaines",
+  "why": "{a} rangées de {b} barres font {t} dizaines, et {t} dizaines font {n}.",
+  "description": "Construis avec des barres de dix."
 }

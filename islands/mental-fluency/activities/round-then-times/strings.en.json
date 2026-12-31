@@ -1,3 +1,8 @@
 {
-  "label": "Round Then Times"
+  "label": "Round-Up Rockets",
+  "intro": "Round one load, then count all the rockets.",
+  "description": "Round one load, then count all the rockets.",
+  "goal": "{k} rockets carry {v} crates each. Round one load, then type about how many crates in all.",
+  "load": "One load, about",
+  "why": "Count the rockets in tens: {list}."
 }

@@ -1,3 +1,9 @@
 {
-  "label": "Mental Decimals"
+  "label": "Jug Pour",
+  "intro": "Pour the fuel scoop by scoop and keep the total in your head.",
+  "goal": "Pour {n} scoops of {a}. Then type the total in litres.",
+  "goalTwo": "Pour {n} × {a} and {m} × {b}. Then type the total in litres.",
+  "empty": "Empty",
+  "why": "Add one scoop at a time and watch the levels.",
+  "description": "Pour the fuel scoop by scoop and keep the total in your head."
 }

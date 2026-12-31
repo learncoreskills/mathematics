@@ -1,4 +1,9 @@
 {
-  "label": "La moitié de la moitié",
-  "description": "Associe 25 %, 50 % et 75 % d'une quantité aux réponses en prenant des moitiés."
+  "label": "Les deux réservoirs",
+  "intro": "Prends la moitié, puis encore la moitié pour trouver le quart.",
+  "goal": "Le réservoir contient {b}. Verse la moitié, puis encore la moitié, et écris chaque niveau.",
+  "goalThree": "Le réservoir contient {b}. Écris la moitié, le quart et les trois quarts.",
+  "pour": "Verser la moitié",
+  "why": "Un quart, c'est la moitié de la moitié. Trois quarts, ce sont trois de ces parts.",
+  "description": "Prends la moitié, puis encore la moitié pour trouver le quart."
 }

@@ -1,3 +1,12 @@
 {
-  "label": "Bridge the Ten"
+  "label": "Top Up the Crate",
+  "intro": "Fill the crate up to ten, then start a new one.",
+  "description": "Fill the crate up to ten, then start a new one.",
+  "goal": "{a} critters are packed and {b} more arrive. Pack them, then type how many in all.",
+  "critter": "Pack one critter",
+  "newCrate": "New crate",
+  "undo": "Unpack",
+  "full": "This crate is full. Open a new crate.",
+  "whyFill": "Fill the crate first: {a} + {gap} = {ten}. Then {rest} more.",
+  "whyCount": "Count the tens first, then the ones: {ten} and {rest} more."
 }

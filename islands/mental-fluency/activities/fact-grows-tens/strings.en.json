@@ -1,3 +1,8 @@
 {
-  "label": "Fact Grows Tens"
+  "label": "Fact and Its Giant Twin",
+  "intro": "Build a small fact, then its giant twin.",
+  "description": "Build a small fact, then its giant twin.",
+  "goal": "The small console shows {fact}. Place tiles: the small fact on top, its giant twin of tens below.",
+  "undo": "Undo",
+  "why": "Each cube on the small console is a rod on the giant one."
 }

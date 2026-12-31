@@ -1,3 +1,11 @@
 {
-  "label": "L'enquêteur de réponses"
+  "label": "Le détective des chiffres",
+  "intro": "Vérifie le calcul, puis répare le chiffre faux.",
+  "description": "Vérifie le calcul, puis répare le chiffre faux.",
+  "goal": "L'écran dit {sum} = {shown}. Un chiffre est faux. Écris la vérification, touche le chiffre faux, écris le bon.",
+  "check": "Vérif",
+  "digit": "Bon chiffre",
+  "tens": "dizaines",
+  "ones": "unités",
+  "why": "Colonne par colonne : les unités donnent {o}, puis le résultat est {res}."
 }

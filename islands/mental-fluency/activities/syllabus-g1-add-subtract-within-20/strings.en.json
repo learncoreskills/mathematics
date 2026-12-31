@@ -1,3 +1,10 @@
 {
-  "label": "Add & Subtract within 20"
+  "label": "Reverse Gear",
+  "intro": "Back the moon rover up and say where it stops.",
+  "description": "Back the moon rover up and say where it stops.",
+  "goal": "{a} − {b}. Pull the reverse gear, tap back one for each step, then set the marker where the rover stopped.",
+  "gear": "R gear",
+  "back": "Back one",
+  "steps": "Steps back",
+  "why": "Count back {b} from {a}, one step at a time."
 }

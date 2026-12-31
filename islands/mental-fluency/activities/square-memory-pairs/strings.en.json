@@ -1,4 +1,9 @@
 {
-  "label": "Square Memory Pairs",
-  "description": "Find the pairs: match each square or cube with its value."
+  "label": "Square Pairs",
+  "intro": "Turn over two cards and keep a square or cube with its value.",
+  "description": "Turn over two cards and keep a square or cube with its value.",
+  "goal": "Turn over two cards at a time and find every pair. Then press Check.",
+  "hidden": "Hidden card {n}",
+  "kept": "A pair! It stays.",
+  "miss": "{a} and {b} do not match. Tap a card to go on."
 }

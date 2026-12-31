@@ -1,4 +1,8 @@
 {
   "label": "Vérifier de trois façons",
-  "description": "Des amis ne sont pas d'accord : teste chaque réponse en défaisant l'opération ou avec une autre méthode."
+  "intro": "Trois robots ont répondu : vérifie avec une autre méthode et trouve celui qui n'est pas d'accord.",
+  "description": "Trois robots ont répondu : vérifie avec une autre méthode et trouve celui qui n'est pas d'accord.",
+  "goal": "Les robots ont calculé {a} × {b}. Calcule les deux parties, puis touche le robot qui se trompe.",
+  "split": "Décompose {b} en {t} et {o}. Touche une ligne, puis écris.",
+  "odd": "Le robot {r} se trompe."
 }

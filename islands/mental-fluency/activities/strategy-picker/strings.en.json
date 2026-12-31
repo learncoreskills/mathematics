@@ -1,3 +1,16 @@
 {
-  "label": "Strategy Picker"
+  "label": "Trick Maker",
+  "intro": "Build a calculation that the trick makes easy.",
+  "goal": "Zwip deals the trick: {trick}. Build a calculation it makes easy, then type the answer.",
+  "round": "round and adjust",
+  "dh": "double and halve",
+  "zeros": "basic fact and zeros",
+  "split": "split into tens and ones",
+  "hintRound": "Use + or − with a number 1 or 2 away from a ten or a hundred.",
+  "hintDh": "Use × with 5, 25 or 50 and an even number.",
+  "hintZeros": "Use × with two numbers that end in 0.",
+  "hintSplit": "Use + with two 2-digit numbers that are not close to a ten.",
+  "wrong": "The calculation fits the trick. Work out the answer again.",
+  "empty": "Empty the box",
+  "description": "Build a calculation that the trick makes easy."
 }

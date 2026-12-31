@@ -1,3 +1,8 @@
 {
-  "label": "Hundreds Hop"
+  "label": "Card Hop to Target",
+  "intro": "Play jump cards to reach the flag.",
+  "description": "Play jump cards to reach the flag.",
+  "goal": "Hop from {a} to the flag on {b}. Play jump cards, then Check.",
+  "played": "Your jumps (tap one to take it back)",
+  "why": "Your jumps land on {got}. Flag: {h} hundreds, {t} tens, {o} ones. Compare them."
 }

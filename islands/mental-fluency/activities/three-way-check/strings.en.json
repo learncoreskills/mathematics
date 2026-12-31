@@ -1,4 +1,8 @@
 {
   "label": "Three Way Check",
-  "description": "Friends disagree: test each answer by undoing the operation or with a second method."
+  "intro": "Three robots answered: check with a second method and find the one that disagrees.",
+  "description": "Three robots answered: check with a second method and find the one that disagrees.",
+  "goal": "The robots worked out {a} × {b}. Work out the two parts, then tap the robot that is wrong.",
+  "split": "Split {b} into {t} and {o}. Tap a line, then type.",
+  "odd": "Robot {r} is wrong."
 }

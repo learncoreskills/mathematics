@@ -1,3 +1,11 @@
 {
-  "label": "Mental Tens and Hundreds"
+  "label": "Missing Tens",
+  "intro": "Break the code: find the missing number with its zeros.",
+  "goal": "The console is locked. Set the first digit and the zeros to fill the gap.",
+  "digit": "Digit",
+  "zeros": "Zeros",
+  "made": "Yours",
+  "want": "Target",
+  "why": "Compare your result with the target, place by place.",
+  "description": "Break the code: find the missing number with its zeros."
 }

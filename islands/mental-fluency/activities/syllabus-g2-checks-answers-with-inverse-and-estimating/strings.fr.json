@@ -1,3 +1,9 @@
 {
-  "label": "Vérifier ma réponse"
+  "label": "Choisis l'inverse",
+  "intro": "Choisis la carte qui fait le calcul à l'envers.",
+  "description": "Choisis la carte qui fait le calcul à l'envers.",
+  "goal": "On a écrit {eq}. Touche la carte qui fait l'inverse, écris son résultat, puis décide : juste ou faux ?",
+  "right": "✔ Juste",
+  "wrong": "✖ Faux",
+  "why": "Le tout est {w}, les parties sont {p} et {q}."
 }

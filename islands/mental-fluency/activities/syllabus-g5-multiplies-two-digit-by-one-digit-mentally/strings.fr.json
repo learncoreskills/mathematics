@@ -1,3 +1,11 @@
 {
-  "label": "Multiplication mentale"
+  "label": "Le tout à partir des parties",
+  "intro": "Deux pièces de moteur viennent d'une même multiplication. Reconstitue-la.",
+  "goal": "Les parties sont {p} et {q}. Touche le produit d'où elles viennent, puis écris le tout.",
+  "goalType": "Les parties sont {p} et {q}. Écris les deux nombres multipliés, puis le tout.",
+  "first": "Nombre",
+  "second": "Fois",
+  "whole": "Tout",
+  "why": "Décompose ton produit en dizaines et unités : les parties doivent correspondre au moteur.",
+  "description": "Deux pièces de moteur viennent d'une même multiplication. Reconstitue-la."
 }

@@ -1,4 +1,7 @@
 {
-  "label": "Decimal Partners",
-  "description": "Find the decimal partner that makes 1 or 10, then drop it on its sum."
+  "label": "Under, Exactly, Over",
+  "intro": "Weigh each pair of decimals against one whole.",
+  "goal": "Tap a card, then its bay: under 1, exactly 1 or over 1.",
+  "why": "One full strip is 1. See what each pair fills.",
+  "description": "Weigh each pair of decimals against one whole."
 }

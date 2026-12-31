@@ -1,3 +1,11 @@
 {
-  "label": "Calcul mental : deux nombres à deux chiffres"
+  "label": "Deux trajets",
+  "intro": "Deux cartes de vol, l'une a une erreur. Trouve le bon trajet.",
+  "description": "Deux cartes de vol, l'une a une erreur. Trouve le bon trajet.",
+  "goal": "Deux cartes pour {a} {sign} {b}. Touche une carte pour voler étape par étape. Écris où finit le bon trajet et choisis cette carte.",
+  "mapA": "Carte A",
+  "mapB": "Carte B",
+  "result": "Le bon trajet finit sur",
+  "use": "La bonne carte",
+  "why": "La carte {m} est juste : {legs}. L'autre a une erreur."
 }

@@ -1,3 +1,15 @@
 {
-  "label": "Double and Halve"
+  "label": "Slice and Restack",
+  "intro": "Slice the solar sheet and stack it to make an easy side.",
+  "goal": "Slice the {w} by {h} sheet until one side is round, then type its area.",
+  "goalType": "Before the cut: type a new width and height for the {w} by {h} sheet, one side round, then the area.",
+  "cutW": "Halve width, stack",
+  "cutH": "Halve height, stretch",
+  "undo": "Undo",
+  "odd": "That side is odd: cut the other one.",
+  "width": "Width",
+  "height": "Height",
+  "area": "Area",
+  "why": "Halve one side and double the other: {w} × {h} = {c} × {d}. Count the rows in tens.",
+  "description": "Slice the solar sheet and stack it to make an easy side."
 }

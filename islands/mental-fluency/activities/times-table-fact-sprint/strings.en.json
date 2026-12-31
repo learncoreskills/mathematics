@@ -1,3 +1,11 @@
 {
-  "label": "Fact Sprint"
+  "label": "Grid Zoom",
+  "intro": "Zoom into the star grid and find the fact.",
+  "goal": "Find a square whose row × column makes {n}.",
+  "goalTwo": "Find two different squares whose row × column makes {n}.",
+  "zoom": "Rows {r}, columns {c}",
+  "back": "Whole grid",
+  "cell": "Row {r}, column {c}",
+  "why": "{r} × {c} = {p}, not {n}.",
+  "description": "Zoom into the star grid and find the fact."
 }

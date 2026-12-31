@@ -1,4 +1,8 @@
 {
   "label": "Estimate Before You Press",
-  "description": "Predict with rounded numbers, then reveal the exact answer and compare."
+  "intro": "Put the marker where the answer should land, then check.",
+  "description": "Put the marker where the answer should land, then check.",
+  "goal": "Where will {e} land? Move the marker close to the answer.",
+  "marker": "Marker: {v}",
+  "why": "Rounded, it is about {r}. The exact answer is {v}."
 }

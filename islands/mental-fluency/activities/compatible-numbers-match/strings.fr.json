@@ -1,3 +1,9 @@
 {
-  "label": "Nombres compatibles"
+  "label": "Le nombre qui s'emboîte",
+  "intro": "Arrime-toi au nombre ami, puis estime la division.",
+  "goal": "Estime {a} ÷ {d} : touche le nombre ami où t'arrimer, puis écris l'estimation.",
+  "why": "Choisis un nombre proche de {a} que {r} partage sans reste.",
+  "left": "Avec {f} ÷ {r}, il reste {n}.",
+  "near": "{f} est trop loin de {a}.",
+  "description": "Arrime-toi au nombre ami, puis estime la division."
 }

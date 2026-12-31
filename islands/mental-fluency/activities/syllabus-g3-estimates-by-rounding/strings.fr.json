@@ -1,3 +1,8 @@
 {
-  "label": "Estimer en arrondissant"
+  "label": "Répare l'arrondi",
+  "intro": "Un nombre est mal arrondi. Répare-le.",
+  "description": "Un nombre est mal arrondi. Répare-le.",
+  "goal": "Un nombre de l'estimation est mal arrondi. Touche-le et corrige-le.",
+  "value": "Bon nombre",
+  "why": "{v} est entre {lo} et {hi}. Le plus proche est {r}."
 }

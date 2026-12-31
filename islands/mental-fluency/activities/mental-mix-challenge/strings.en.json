@@ -1,3 +1,7 @@
 {
-  "label": "Mental Mix Challenge"
+  "label": "Digit Dials",
+  "intro": "Turn the right wheel of the cargo lock.",
+  "description": "Turn the right wheel of the cargo lock.",
+  "goal": "The lock shows {n}. Order: {orders}. Turn the wheels to the new number.",
+  "why": "Start {n}, order {orders}: see which blocks change."
 }

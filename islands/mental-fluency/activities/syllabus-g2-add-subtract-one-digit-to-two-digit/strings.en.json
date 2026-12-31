@@ -1,3 +1,10 @@
 {
-  "label": "Mental Add & Subtract to 2-Digit"
+  "label": "Pit Crew Toolbox",
+  "intro": "Pick a bridge tool, stop on the ten, then finish.",
+  "description": "Pick a bridge tool, stop on the ten, then finish.",
+  "goal": "The panel is broken: {sum}. Pick a tool, set the stop on the ten, type the answer.",
+  "up": "🔧 Bridge up",
+  "down": "🔧 Bridge down",
+  "stop": "Stop on the ten",
+  "why": "Two hops: first to {ten}, then {rest} more."
 }

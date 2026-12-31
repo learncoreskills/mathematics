@@ -1,3 +1,10 @@
 {
-  "label": "Tens Jump Line"
+  "label": "Tens Leap Landing",
+  "intro": "Set the ring where the leap will land.",
+  "description": "Set the ring where the leap will land.",
+  "fwd": "Leap {t} tens forward from {a}. Move the ring to the landing spot.",
+  "back": "Leap {t} tens back from {a}. Move the ring to the landing spot.",
+  "count": "Zwip starts on {a}. How many tens does he leap to land on {b}?",
+  "tens": "Tens",
+  "why": "Each ten is one hop: {a} to {b}."
 }

@@ -1,3 +1,12 @@
 {
-  "label": "True or Trap?"
+  "label": "Next Door Facts",
+  "intro": "Use a fact you know to find its neighbour.",
+  "goal": "You know {a} × {b} = {p}. Change the rows to make {x} × {y}, then type how much it is.",
+  "lessRow": "Remove a row",
+  "moreRow": "Add a row",
+  "lessCol": "Remove a column",
+  "moreCol": "Add a column",
+  "whyMore": "Start at {p} and count on by {step}: {seq}.",
+  "whyLess": "Start at {p} and count back by {step}: {seq}.",
+  "description": "Use a fact you know to find its neighbour."
 }

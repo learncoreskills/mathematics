@@ -1,3 +1,9 @@
 {
-  "label": "Friendly Numbers"
+  "label": "Friendly Fit",
+  "intro": "Dock at the friendly number, then estimate the division.",
+  "goal": "Estimate {a} ÷ {d}: tap the friendly number to dock at, then type the estimate.",
+  "why": "Pick a number close to {a} that {r} divides with nothing left.",
+  "left": "{f} ÷ {r} leaves {n}.",
+  "near": "{f} is too far from {a}.",
+  "description": "Dock at the friendly number, then estimate the division."
 }

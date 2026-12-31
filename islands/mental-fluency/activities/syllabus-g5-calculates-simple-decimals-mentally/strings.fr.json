@@ -1,3 +1,9 @@
 {
-  "label": "Décimaux de tête"
+  "label": "Verse le carburant",
+  "intro": "Verse le carburant mesure par mesure et garde le total en tête.",
+  "goal": "Verse {n} mesures de {a}. Puis écris le total en litres.",
+  "goalTwo": "Verse {n} × {a} et {m} × {b}. Puis écris le total en litres.",
+  "empty": "Vider",
+  "why": "Ajoute une mesure à la fois et regarde les niveaux.",
+  "description": "Verse le carburant mesure par mesure et garde le total en tête."
 }

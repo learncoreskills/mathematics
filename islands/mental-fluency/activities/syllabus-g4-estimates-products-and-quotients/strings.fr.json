@@ -1,3 +1,11 @@
 {
-  "label": "Estimer d'abord"
+  "label": "Plus ou moins ?",
+  "intro": "Arrondis, estime, puis dis si le vrai résultat est plus grand ou plus petit.",
+  "goal": "Estime {a} × {b} avec {r} × {b}. Puis dis : le vrai résultat est-il plus grand ou plus petit ?",
+  "higher": "Plus grand",
+  "lower": "Plus petit",
+  "why": "{a}, c'est {n} de moins que {r} : le vrai résultat est plus petit que l'estimation.",
+  "whyMore": "{a}, c'est {n} de plus que {r} : le vrai résultat est plus grand que l'estimation.",
+  "whyTimes": "Recalcule d'abord {r} × {b}.",
+  "description": "Arrondis, estime, puis dis si le vrai résultat est plus grand ou plus petit."
 }

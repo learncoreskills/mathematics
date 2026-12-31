@@ -1,3 +1,12 @@
 {
-  "label": "Head or Paper?"
+  "label": "Trick Lanes",
+  "intro": "Send each calculation down the lane with the best trick.",
+  "goal": "Tap a calculation, then tap the lane that makes it easiest.",
+  "near": "▲ Round it",
+  "dh": "■ Double-half",
+  "zeros": "● Zeros",
+  "paper": "★ Use paper",
+  "why": "Look at the easy way for each card.",
+  "columns": "{c}: no shortcut, write it in columns.",
+  "description": "Send each calculation down the lane with the best trick."
 }

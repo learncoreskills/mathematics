@@ -1,3 +1,9 @@
 {
-  "label": "Round and Bet"
+  "label": "Bracket the Answer",
+  "intro": "Plant a low flag and a high flag around the answer.",
+  "goal": "Set the flags close around {a} × {b}: one under the answer, one over.",
+  "low": "Low flag",
+  "high": "High flag",
+  "why": "Try {x} and {y}.",
+  "description": "Plant a low flag and a high flag around the answer."
 }

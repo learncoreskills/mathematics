@@ -1,3 +1,8 @@
 {
-  "label": "La chasse à la moitié"
+  "label": "La chasse à la moitié",
+  "intro": "Lis l'indice et cherche le nombre.",
+  "description": "Lis l'indice et cherche le nombre.",
+  "one": "Ma moitié est {v}. Saute sur la bande d'étoiles pour me trouver.",
+  "two": "La moitié de ma moitié est {v}. Saute sur la bande d'étoiles pour me trouver.",
+  "why": "{n} se partage en {h} et {h}."
 }

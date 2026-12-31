@@ -1,3 +1,11 @@
 {
-  "label": "Which Digit Changes?"
+  "label": "Hundreds, Tens or Ones?",
+  "intro": "Send each card to the digit that changes.",
+  "description": "Send each card to the digit that changes.",
+  "goal": "Tap a card, then the bin for the digit that changes. Then type the answer of {card}.",
+  "h": "▦ Hundreds",
+  "t": "▮ Tens",
+  "o": "▪ Ones",
+  "two": "More than one",
+  "why": "{card} = {res}. Look at which digits are different."
 }

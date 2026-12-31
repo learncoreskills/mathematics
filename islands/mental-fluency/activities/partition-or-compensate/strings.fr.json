@@ -1,3 +1,7 @@
 {
-  "label": "Partager ou compenser"
+  "label": "Partager ou compenser",
+  "intro": "Pose la voie, étape par étape.",
+  "goal": "Construis un trajet pour {sum}. Mets d'abord le départ, puis les deux étapes. Écris où il arrive.",
+  "why": "Ton trajet arrive sur {end}. Fait-il la même chose que {sum} ?",
+  "description": "Pose la voie, étape par étape."
 }

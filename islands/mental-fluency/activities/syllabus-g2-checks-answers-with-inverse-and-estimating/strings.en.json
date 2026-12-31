@@ -1,3 +1,9 @@
 {
-  "label": "Check Your Answer"
+  "label": "Pick the Undo",
+  "intro": "Choose the card that undoes the sum.",
+  "description": "Choose the card that undoes the sum.",
+  "goal": "Someone wrote {eq}. Tap the card that undoes it, type its total, then decide: right or wrong?",
+  "right": "✔ Right",
+  "wrong": "✖ Wrong",
+  "why": "The whole is {w}, the parts are {p} and {q}."
 }

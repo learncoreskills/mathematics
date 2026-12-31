@@ -1,3 +1,10 @@
 {
-  "label": "The Halfway Rule"
+  "label": "The Halfway Flag",
+  "intro": "Plant the flag in the middle, then dock each ship.",
+  "description": "Plant the flag in the middle, then dock each ship.",
+  "goal": "Plant the flag halfway between {lo} and {hi}. Then send each ship to the nearer ten.",
+  "up": "Halfway goes up.",
+  "flag": "🚩 Flag",
+  "dock": "Dock {v}",
+  "why": "{v} is {a} steps from {lo} and {b} steps from {hi}."
 }

@@ -1,3 +1,12 @@
 {
-  "label": "Mental Rounding & Compensation"
+  "label": "Fix the Correction",
+  "intro": "Find the broken step in the flight log and repair it.",
+  "goal": "Smoke in the flight log! Tap the wrong step, repair it, then type the result.",
+  "flip": "Flip + / −",
+  "smaller": "Smaller",
+  "bigger": "Bigger",
+  "why": "Jump {round}, then {fix} steps the other way or the same way: check which.",
+  "whyOver": "The big jump went too far: come back {fix}.",
+  "whyShort": "The big jump stops short: keep going {fix}.",
+  "description": "Find the broken step in the flight log and repair it."
 }

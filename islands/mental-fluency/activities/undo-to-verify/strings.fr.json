@@ -1,4 +1,10 @@
 {
   "label": "Défaire pour vérifier",
-  "description": "Défais les opérations, la dernière étape d'abord, pour retrouver le nombre de départ."
+  "intro": "Défais les opérations, la dernière étape d'abord, pour retrouver le nombre de départ.",
+  "description": "Défais les opérations, la dernière étape d'abord, pour retrouver le nombre de départ.",
+  "goal": "Fais tourner le tapis à l'envers : touche un engrenage qui défait, écris la valeur, et continue. Retrouves-tu {s} ?",
+  "undo": "Retirer un engrenage",
+  "yes": "Ça correspond",
+  "no": "Ça ne correspond pas",
+  "why": "Pars du résultat, défais d'abord la dernière étape, puis compare avec {s}."
 }

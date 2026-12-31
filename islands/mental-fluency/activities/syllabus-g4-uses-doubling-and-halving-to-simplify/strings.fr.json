@@ -1,3 +1,15 @@
 {
-  "label": "Doubler et diviser par deux"
+  "label": "Couper et empiler",
+  "intro": "Coupe la voile solaire et empile-la pour obtenir un côté facile.",
+  "goal": "Coupe la voile de {w} sur {h} jusqu'à avoir un côté rond, puis écris son aire.",
+  "goalType": "Avant de couper : écris une nouvelle largeur et une nouvelle hauteur pour la voile de {w} sur {h}, avec un côté rond, puis l'aire.",
+  "cutW": "Couper la largeur",
+  "cutH": "Couper la hauteur",
+  "undo": "Annuler",
+  "odd": "Ce côté est impair : coupe l'autre.",
+  "width": "Largeur",
+  "height": "Hauteur",
+  "area": "Aire",
+  "why": "La moitié d'un côté, le double de l'autre : {w} × {h} = {c} × {d}. Compte les rangées par dizaines.",
+  "description": "Coupe la voile solaire et empile-la pour obtenir un côté facile."
 }

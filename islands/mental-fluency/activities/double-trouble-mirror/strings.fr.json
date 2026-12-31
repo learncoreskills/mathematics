@@ -1,3 +1,9 @@
 {
-  "label": "Le miroir du double"
+  "label": "Le miroir des doubles",
+  "intro": "Rassemble le nombre et sa copie dans le miroir.",
+  "description": "Rassemble le nombre et sa copie dans le miroir.",
+  "goal": "Quel est le double de {n} ? Sers-toi des blocs, puis écris le double.",
+  "push": "🪞 Rassembler",
+  "trade": "Échanger 10 cubes contre une barre",
+  "why": "Double les dizaines : {t}. Double les unités : {o}. En tout : {res}."
 }

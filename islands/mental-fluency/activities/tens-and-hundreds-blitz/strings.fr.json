@@ -1,4 +1,10 @@
 {
-  "label": "Éclair dizaines et centaines",
-  "description": "Associe des produits de multiples de 10 et de 100 à leurs réponses, sans chronomètre."
+  "label": "Le tableau des valeurs",
+  "intro": "Construis la réponse dans le tableau, chiffre par chiffre.",
+  "goal": "Choisis une colonne, puis touche les chiffres pour former la réponse.",
+  "places": "CM,DM,UM,C,D,U",
+  "clear": "Effacer",
+  "why": "Multiplie d'abord les chiffres, puis compte les dizaines.",
+  "whyDivide": "Vérifie en multipliant : la réponse fois le diviseur redonne le premier nombre.",
+  "description": "Construis la réponse dans le tableau, chiffre par chiffre."
 }

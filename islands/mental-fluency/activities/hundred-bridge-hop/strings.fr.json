@@ -1,3 +1,10 @@
 {
-  "label": "Saut du pont de la centaine"
+  "label": "Saut du pont de la centaine",
+  "intro": "Arrête-toi à la centaine, puis termine le bond.",
+  "goal": "Calcule {sum}. Glisse l'arrêt sur la centaine que tu franchis. Puis écris le premier bond, ce qui reste et le résultat.",
+  "f1": "Premier bond :",
+  "f2": "Reste :",
+  "f3": "Résultat :",
+  "why": "Pars de {x}. L'arrêt est {h} : bondis de {gap} pour y arriver, puis de ce qui reste de {y}.",
+  "description": "Arrête-toi à la centaine, puis termine le bond."
 }

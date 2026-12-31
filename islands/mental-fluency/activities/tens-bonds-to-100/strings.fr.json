@@ -1,3 +1,10 @@
 {
-  "label": "Les dizaines qui font 100"
+  "label": "Remplis jusqu'à cent",
+  "intro": "Ajoute des barres pour remplir le réservoir jusqu'à cent.",
+  "description": "Ajoute des barres pour remplir le réservoir jusqu'à cent.",
+  "goalT": "Le réservoir contient {s}. Ajoute des barres de dix jusqu'à 100, puis écris combien de dizaines il fallait.",
+  "goalO": "Le réservoir contient {s}. Remplis-le jusqu'à 100 avec des barres et des cubes, puis écris combien il manquait.",
+  "bar": "Barres de dix",
+  "cube": "Cubes",
+  "why": "{s} et {need} font 100. Compte par dizaines le long du réservoir."
 }

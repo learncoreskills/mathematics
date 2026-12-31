@@ -1,3 +1,12 @@
 {
-  "label": "De tête ou à l'écrit ?"
+  "label": "Les couloirs à astuces",
+  "intro": "Envoie chaque calcul dans le couloir de la meilleure astuce.",
+  "goal": "Touche un calcul, puis le couloir qui le rend le plus facile.",
+  "near": "▲ Arrondir",
+  "dh": "■ Double-moitié",
+  "zeros": "● Zéros",
+  "paper": "★ À l'écrit",
+  "why": "Regarde la façon facile pour chaque carte.",
+  "columns": "{c} : pas de raccourci, pose-le en colonnes.",
+  "description": "Envoie chaque calcul dans le couloir de la meilleure astuce."
 }

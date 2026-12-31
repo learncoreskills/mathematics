@@ -1,4 +1,12 @@
 {
-  "label": "Sprint des carrés",
-  "description": "Dépose les réponses d'une pile de carrés et de cubes, sans chronomètre."
+  "label": "Sprint du côté carré",
+  "intro": "Trouve le côté de chaque piste à partir de son aire.",
+  "description": "Trouve le côté de chaque piste à partir de son aire.",
+  "goal": "Cette piste a une aire de {a}. Règle la longueur de son côté.",
+  "goalCube": "Ce cube contient {a} petits cubes. Règle la longueur de son arête.",
+  "side": "Côté",
+  "edge": "Arête",
+  "solution": "La longueur est {s}.",
+  "why": "Un côté de {s} donne une aire de {a}, pas {t}.",
+  "whyCube": "Une arête de {s} donne {a} petits cubes, pas {t}."
 }

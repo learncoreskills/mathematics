@@ -1,3 +1,11 @@
 {
-  "label": "Estimate First"
+  "label": "High or Low?",
+  "intro": "Round, estimate, then say if the real answer is higher or lower.",
+  "goal": "Estimate {a} × {b} with {r} × {b}. Then say: is the real answer higher or lower?",
+  "higher": "Higher",
+  "lower": "Lower",
+  "why": "{a} has {n} fewer than {r}: the real answer is lower than the estimate.",
+  "whyMore": "{a} has {n} more than {r}: the real answer is higher than the estimate.",
+  "whyTimes": "First work out {r} × {b} again.",
+  "description": "Round, estimate, then say if the real answer is higher or lower."
 }

@@ -1,4 +1,12 @@
 {
-  "label": "Square Sprint",
-  "description": "Drop the answers for a stack of squares and cubes, with no clock."
+  "label": "Square Side Sprint",
+  "intro": "Find the side of each landing pad from its area.",
+  "description": "Find the side of each landing pad from its area.",
+  "goal": "This pad has an area of {a}. Set the length of its side.",
+  "goalCube": "This cube holds {a} small cubes. Set the length of its edge.",
+  "side": "Side",
+  "edge": "Edge",
+  "solution": "The side is {s}.",
+  "why": "A side of {s} makes an area of {a}, not {t}.",
+  "whyCube": "An edge of {s} makes {a} small cubes, not {t}."
 }

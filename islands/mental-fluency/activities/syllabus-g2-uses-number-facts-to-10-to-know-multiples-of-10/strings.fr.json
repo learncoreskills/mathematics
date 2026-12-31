@@ -1,3 +1,10 @@
 {
-  "label": "De 3 + 7 à 30 + 70"
+  "label": "Les jumeaux des dizaines",
+  "intro": "Associe chaque carte de dizaines à son petit calcul jumeau.",
+  "description": "Associe chaque carte de dizaines à son petit calcul jumeau.",
+  "goal": "Touche une carte de dizaines, puis son anneau jumeau, puis écris le total de la carte. Fais toutes les cartes.",
+  "ring": "Anneau",
+  "card": "Carte",
+  "total": "Total de cette carte",
+  "why": "{f} donne {r}, donc {t} donne {tr} : les mêmes nombres en barres de dix."
 }

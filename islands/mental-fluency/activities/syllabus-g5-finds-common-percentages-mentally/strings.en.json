@@ -1,3 +1,10 @@
 {
-  "label": "Mental Percentages"
+  "label": "Percent Slide",
+  "intro": "Slide the point to find 10% or 1%, then build the percent you need.",
+  "goal": "What is {p} of {b}? Slide the point to help, then type it.",
+  "left": "Move the point left",
+  "right": "Move the point right",
+  "of": "of",
+  "why": "Each slide to the left makes the number ten times smaller.",
+  "description": "Slide the point to find 10% or 1%, then build the percent you need."
 }

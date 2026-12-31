@@ -1,4 +1,11 @@
 {
-  "label": "Sépare et multiplie",
-  "description": "Sépare un nombre à 2 chiffres en dizaines et unités, multiplie chaque partie, puis additionne les deux produits."
+  "label": "Découpe le rectangle",
+  "intro": "Coupe la voile solaire en deux parties faciles, puis additionne leurs aires.",
+  "goal": "Coupe la voile pour {a} × {b}. Écris chaque partie, puis le total.",
+  "cut": "Coupe",
+  "part1": "Partie 1",
+  "part2": "Partie 2",
+  "total": "Total",
+  "why": "Regarde les grilles : chaque partie est sa largeur fois la hauteur.",
+  "description": "Coupe la voile solaire en deux parties faciles, puis additionne leurs aires."
 }

@@ -1,4 +1,9 @@
 {
-  "label": "Ten Times Too Big",
-  "description": "Sort answers into the sensible one and those that are out by a power of ten."
+  "label": "Move the Point",
+  "intro": "A damaged readout may have its point in the wrong place. Repair it.",
+  "goal": "Slide the point so the readout is right, or leave it if it already is. Then press Check.",
+  "left": "Move the point left",
+  "right": "Move the point right",
+  "why": "Compare with the rounded product: the answer must be about that size.",
+  "description": "A damaged readout may have its point in the wrong place. Repair it."
 }

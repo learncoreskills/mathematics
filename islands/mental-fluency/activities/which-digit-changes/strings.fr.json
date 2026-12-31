@@ -1,3 +1,11 @@
 {
-  "label": "Which digit changes"
+  "label": "Centaines, dizaines ou unités ?",
+  "intro": "Envoie chaque carte vers le chiffre qui change.",
+  "description": "Envoie chaque carte vers le chiffre qui change.",
+  "goal": "Touche une carte, puis le bac du chiffre qui change. Puis écris le résultat de {card}.",
+  "h": "▦ Centaines",
+  "t": "▮ Dizaines",
+  "o": "▪ Unités",
+  "two": "Plus d'un",
+  "why": "{card} = {res}. Regarde quels chiffres sont différents."
 }

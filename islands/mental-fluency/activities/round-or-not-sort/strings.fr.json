@@ -1,3 +1,8 @@
 {
-  "label": "Arrondi ou pas ?"
+  "label": "Le point de bascule",
+  "intro": "Trouve la marche où la balle bascule.",
+  "description": "Trouve la marche où la balle bascule.",
+  "first": "Colline de {lo} à {hi}. Place la balle sur la première marche qui roule vers {hi}.",
+  "last": "Colline de {lo} à {hi}. Place la balle sur la dernière marche qui redescend vers {lo}.",
+  "why": "{v} est à {a} de {lo} et à {b} de {hi}. Le milieu monte."
 }

@@ -1,3 +1,8 @@
 {
-  "label": "Familles de faits"
+  "label": "La famille de calculs",
+  "intro": "Avec les mêmes nombres, construis les deux divisions.",
+  "goal": "Zwip jongle avec {fact}. Touche les tuiles pour construire ses deux divisions différentes.",
+  "erase": "Effacer la dernière tuile",
+  "why": "{c} points en rangées de {a} : cela fait {b} rangées. Puis échange-les.",
+  "description": "Avec les mêmes nombres, construis les deux divisions."
 }

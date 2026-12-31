@@ -1,3 +1,14 @@
 {
-  "label": "Mental x10 & x100"
+  "label": "Mental x10 & x100",
+  "intro": "Warp the digits to new places.",
+  "goal": "Make {n} × {f} on the rack. Move the digits and tap an empty box to put a 0.",
+  "goalBack": "? × {f} = {p}. Turn the rack back into the missing number. Tap a 0 to remove it.",
+  "th": "Th",
+  "h": "H",
+  "t": "T",
+  "o": "O",
+  "hint": "Arrows move a digit. Tap a box to add or remove a 0.",
+  "why": "Times {f} moves every digit {k} place(s) left. Zeros fill the empty places.",
+  "whyBack": "To undo times {f}, move every digit {k} place(s) right.",
+  "description": "Warp the digits to new places."
 }

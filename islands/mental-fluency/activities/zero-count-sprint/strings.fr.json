@@ -1,3 +1,9 @@
 {
-  "label": "Sprint des zéros"
+  "label": "La pile de zéros",
+  "intro": "Empile les anneaux zéro sur le calcul de base.",
+  "goal": "La caisse porte le calcul de base. Ajoute les anneaux zéro pour faire {a} × {b}.",
+  "add": "Ajouter un anneau",
+  "remove": "Retirer un anneau",
+  "why": "Décompose : {split}.",
+  "description": "Empile les anneaux zéro sur le calcul de base."
 }

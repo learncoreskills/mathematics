@@ -1,3 +1,10 @@
 {
-  "label": "Le raccourci de plus neuf"
+  "label": "Le raccourci du plus neuf",
+  "intro": "Fonce de dix, puis recule.",
+  "description": "Fonce de dix, puis recule.",
+  "goal": "Lance {sum} : avance par dizaines, corrige avec de petits pas, puis écris où tu arrives.",
+  "boosts": "Bonds : {v}",
+  "steps": "Pas : {v}",
+  "clear": "Recommencer",
+  "why": "Raccourci : {a} {ten} fait {mid}, puis {fix} donne {res}."
 }

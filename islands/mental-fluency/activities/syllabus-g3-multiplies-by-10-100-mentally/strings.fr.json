@@ -1,3 +1,14 @@
 {
-  "label": "Multiplier par 10 et 100 de tête"
+  "label": "Multiplier par 10 et 100 de tête",
+  "intro": "Propulse les chiffres vers de nouvelles places.",
+  "goal": "Forme {n} × {f} sur le tableau. Déplace les chiffres et touche une case vide pour mettre un 0.",
+  "goalBack": "? × {f} = {p}. Remets le tableau sur le nombre qui manque. Touche un 0 pour l'enlever.",
+  "th": "UM",
+  "h": "C",
+  "t": "D",
+  "o": "U",
+  "hint": "Les flèches déplacent un chiffre. Touche une case pour ajouter ou enlever un 0.",
+  "why": "Multiplier par {f} déplace chaque chiffre de {k} rang(s) vers la gauche. Des zéros remplissent les places vides.",
+  "whyBack": "Pour défaire la multiplication par {f}, déplace chaque chiffre de {k} rang(s) vers la droite.",
+  "description": "Propulse les chiffres vers de nouvelles places."
 }

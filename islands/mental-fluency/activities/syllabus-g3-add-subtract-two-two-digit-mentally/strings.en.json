@@ -1,3 +1,11 @@
 {
-  "label": "Mental Add & Subtract: Two 2-Digit Numbers"
+  "label": "Two Routes",
+  "intro": "Two flight maps, one has a slip. Find the good route.",
+  "description": "Two flight maps, one has a slip. Find the good route.",
+  "goal": "Two maps for {a} {sign} {b}. Tap a map to fly it leg by leg. Type where the good route ends and tap that map.",
+  "mapA": "Map A",
+  "mapB": "Map B",
+  "result": "Good route ends on",
+  "use": "Good map",
+  "why": "Map {m} is right: {legs}. The other map has a slip."
 }

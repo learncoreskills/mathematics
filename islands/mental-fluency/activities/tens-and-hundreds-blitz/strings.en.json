@@ -1,4 +1,10 @@
 {
-  "label": "Tens and Hundreds Blitz",
-  "description": "Match products of multiples of 10 and 100 to their answers, with no timer."
+  "label": "Place Value Blitz",
+  "intro": "Build the answer in the place chart, digit by digit.",
+  "goal": "Pick a column, then tap the digits to build the answer.",
+  "places": "HTh,TTh,Th,H,T,O",
+  "clear": "Clear",
+  "why": "Multiply the digits first, then count the tens.",
+  "whyDivide": "Check by multiplying back: the answer times the divisor gives the start number.",
+  "description": "Build the answer in the place chart, digit by digit."
 }

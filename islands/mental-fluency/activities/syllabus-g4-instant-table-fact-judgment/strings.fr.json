@@ -1,3 +1,10 @@
 {
-  "label": "Vrai ou faux : faits des tables"
+  "label": "Vrai ou faux : faits des tables",
+  "intro": "Trie les calculs : vrai ou faux ?",
+  "goal": "Touche une carte, puis la trappe « vrai » ou « faux ». Trie les cinq, puis appuie sur Vérifier.",
+  "yesBin": "vrai",
+  "noBin": "faux",
+  "whyTimes": "Regarde bien {card}. Compte {a} rangées de {b}.",
+  "whyShare": "Regarde bien {card}. {t} en {a} rangées égales : combien dans chacune ?",
+  "description": "Trie les calculs : vrai ou faux ?"
 }

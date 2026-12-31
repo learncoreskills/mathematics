@@ -1,3 +1,14 @@
 {
-  "label": "Vérifier de deux façons"
+  "label": "La porte à deux serrures",
+  "intro": "Ouvre les deux serrures : estime, puis fais l'inverse.",
+  "description": "Ouvre les deux serrures : estime, puis fais l'inverse.",
+  "one": "La porte dit {sum} = {shown}. Remplis la serrure estimation et la serrure inverse.",
+  "three": "La porte dit {sum} = {shown}. C'est peut-être faux ! Remplis les deux serrures, puis garde ou corrige.",
+  "est": "Estimation =",
+  "inv": "Inverse =",
+  "keep": "✔ Garder",
+  "fix": "✖ Corriger",
+  "lockE": "Serrure estimation : {x} + {y} = {z}.",
+  "lockI": "Serrure inverse : {s} − {b} = {z}.",
+  "lockK": "L'inverse donne {z}, le calcul commençait par {a}."
 }

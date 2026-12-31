@@ -1,3 +1,11 @@
 {
-  "label": "Times table fact sprint"
+  "label": "Loupe sur la grille",
+  "intro": "Zoome sur la grille d'étoiles et trouve le calcul.",
+  "goal": "Trouve une case dont ligne × colonne donne {n}.",
+  "goalTwo": "Trouve deux cases différentes dont ligne × colonne donne {n}.",
+  "zoom": "Lignes {r}, colonnes {c}",
+  "back": "Toute la grille",
+  "cell": "Ligne {r}, colonne {c}",
+  "why": "{r} × {c} = {p}, pas {n}.",
+  "description": "Zoome sur la grille d'étoiles et trouve le calcul."
 }

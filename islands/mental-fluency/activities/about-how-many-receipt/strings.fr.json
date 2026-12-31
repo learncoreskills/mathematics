@@ -1,3 +1,9 @@
 {
-  "label": "Environ combien sur le reçu"
+  "label": "Le ticket du « à peu près »",
+  "intro": "Arrondis chaque ligne, puis additionne les dizaines.",
+  "description": "Arrondis chaque ligne, puis additionne les dizaines.",
+  "goal": "Mets la dizaine la plus proche à côté de chaque ligne, puis écris le total : à peu près combien ?",
+  "away": "à retirer",
+  "about": "Environ",
+  "why": "{v} est entre {lo} et {hi} : la dizaine la plus proche est {r}."
 }

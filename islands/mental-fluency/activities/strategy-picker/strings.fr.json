@@ -1,3 +1,16 @@
 {
-  "label": "Choisir la stratégie"
+  "label": "Fabrique à astuces",
+  "intro": "Construis un calcul que l'astuce rend facile.",
+  "goal": "Zwip distribue l'astuce : {trick}. Construis un calcul qu'elle rend facile, puis écris le résultat.",
+  "round": "arrondir et ajuster",
+  "dh": "doubler et couper en deux",
+  "zeros": "calcul de base et zéros",
+  "split": "séparer dizaines et unités",
+  "hintRound": "Utilise + ou − avec un nombre à 1 ou 2 d'une dizaine ou d'une centaine.",
+  "hintDh": "Utilise × avec 5, 25 ou 50 et un nombre pair.",
+  "hintZeros": "Utilise × avec deux nombres qui finissent par 0.",
+  "hintSplit": "Utilise + avec deux nombres à 2 chiffres loin d'une dizaine.",
+  "wrong": "Le calcul convient à l'astuce. Recalcule le résultat.",
+  "empty": "Vider la case",
+  "description": "Construis un calcul que l'astuce rend facile."
 }

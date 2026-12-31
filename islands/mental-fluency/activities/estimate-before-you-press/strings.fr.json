@@ -1,4 +1,8 @@
 {
   "label": "Estime avant d'appuyer",
-  "description": "Prédis avec des nombres arrondis, puis révèle la réponse exacte et compare."
+  "intro": "Place le repère là où la réponse devrait tomber, puis vérifie.",
+  "description": "Place le repère là où la réponse devrait tomber, puis vérifie.",
+  "goal": "Où tombera {e} ? Place le repère près de la réponse.",
+  "marker": "Repère : {v}",
+  "why": "En arrondissant, c'est environ {r}. La réponse exacte est {v}."
 }

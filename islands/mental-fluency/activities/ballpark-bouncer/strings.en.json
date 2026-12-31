@@ -1,4 +1,11 @@
 {
   "label": "Ballpark Bouncer",
-  "description": "Check claimed answers with a quick estimate: let in the near ones, bounce the far ones."
+  "intro": "Check claimed answers with a quick estimate: let in the good ones, bounce the others.",
+  "description": "Check claimed answers with a quick estimate: let in the good ones, bounce the others.",
+  "goal": "Three answers are at the door. For each, type a rounded estimate, then let it in or bounce it.",
+  "check_est": "My quick estimate",
+  "in": "Let in",
+  "out": "Bounce",
+  "first": "Type your estimate first.",
+  "claimed": "claimed {v}"
 }

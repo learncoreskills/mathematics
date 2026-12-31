@@ -1,3 +1,11 @@
 {
-  "label": "Halving Machine"
+  "label": "Halving Machine",
+  "intro": "Halve the tens, halve the ones, join them.",
+  "description": "Halve the tens, halve the ones, join them.",
+  "goal": "The machine takes {n}. Type half of each part, then the joined half.",
+  "own": "The machine takes {n}. Split it yourself: half of the tens, half of the ones, then half of all.",
+  "tens": "½ tens",
+  "ones": "½ ones",
+  "all": "Half",
+  "why": "Deal the blocks of {n} into two trays: {h} in each."
 }

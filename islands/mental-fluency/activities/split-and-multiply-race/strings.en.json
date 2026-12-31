@@ -1,4 +1,11 @@
 {
-  "label": "Split and Multiply",
-  "description": "Split a 2-digit number into tens and ones, multiply each part, then add the two products."
+  "label": "Slice the Rectangle",
+  "intro": "Cut the solar sail into two easy parts, then add their areas.",
+  "goal": "Cut the sail for {a} × {b}. Type each part, then the total.",
+  "cut": "Cut",
+  "part1": "Part 1",
+  "part2": "Part 2",
+  "total": "Total",
+  "why": "Count one grid at a time: each part is its width times the height.",
+  "description": "Cut the solar sail into two easy parts, then add their areas."
 }

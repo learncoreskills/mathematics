@@ -1,3 +1,10 @@
 {
-  "label": "From 3 + 7 to 30 + 70"
+  "label": "Tens Twin Sort",
+  "intro": "Match each tens card with its little twin fact.",
+  "description": "Match each tens card with its little twin fact.",
+  "goal": "Tap a tens card, tap its twin ring, then type the card's total. Do all the cards.",
+  "ring": "Ring",
+  "card": "Card",
+  "total": "Total of this card",
+  "why": "{f} makes {r}, so {t} makes {tr}: the same numbers in ten-rods."
 }

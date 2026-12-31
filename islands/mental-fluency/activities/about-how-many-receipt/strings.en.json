@@ -1,3 +1,9 @@
 {
-  "label": "About How Many Receipt"
+  "label": "About How Many Receipt",
+  "intro": "Round each line, then add the tens.",
+  "description": "Round each line, then add the tens.",
+  "goal": "Set the nearest ten beside each line, then type the total: about how many?",
+  "away": "take away",
+  "about": "About",
+  "why": "{v} is between {lo} and {hi}: the nearest ten is {r}."
 }

@@ -1,3 +1,8 @@
 {
-  "label": "Estimating Before Calculating"
+  "label": "Size Order",
+  "intro": "Estimate each crate, then line them up by size.",
+  "goal": "Tap the crates in order: smallest estimate first.",
+  "undo": "Undo",
+  "why": "Round each factor, multiply, then compare.",
+  "description": "Estimate each crate, then line them up by size."
 }

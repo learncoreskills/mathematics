@@ -1,3 +1,8 @@
 {
-  "label": "Estimer avant de calculer"
+  "label": "Du plus petit au plus grand",
+  "intro": "Estime chaque caisse, puis range-les selon leur taille.",
+  "goal": "Touche les caisses dans l'ordre : la plus petite estimation en premier.",
+  "undo": "Annuler",
+  "why": "Arrondis chaque facteur, multiplie, puis compare.",
+  "description": "Estime chaque caisse, puis range-les selon leur taille."
 }

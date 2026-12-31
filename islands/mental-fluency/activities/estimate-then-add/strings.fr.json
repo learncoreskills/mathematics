@@ -1,3 +1,10 @@
 {
-  "label": "Estimer puis additionner"
+  "label": "Estime, puis additionne",
+  "intro": "Plante ton estimation, puis trouve le résultat exact.",
+  "description": "Plante ton estimation, puis trouve le résultat exact.",
+  "goal": "Plante d'abord le repère vers le résultat de {sum}. Puis écris le résultat exact.",
+  "close": "Exact ! Ton drapeau était à {d} du résultat.",
+  "sharp": "Exact ! Ton drapeau était pile dessus.",
+  "flag": "Mon estimation",
+  "why": "Les dizaines d'abord : {t}. Puis les unités : {o}. En tout : {res}."
 }

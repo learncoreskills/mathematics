@@ -1,3 +1,11 @@
 {
-  "label": "Dizaines et centaines de tête"
+  "label": "Le nombre caché",
+  "intro": "Perce le code : trouve le nombre caché avec ses zéros.",
+  "goal": "La console est bloquée. Règle le premier chiffre et les zéros pour remplir le trou.",
+  "digit": "Chiffre",
+  "zeros": "Zéros",
+  "made": "Le tien",
+  "want": "Cible",
+  "why": "Compare ton résultat à la cible, chiffre par chiffre.",
+  "description": "Perce le code : trouve le nombre caché avec ses zéros."
 }

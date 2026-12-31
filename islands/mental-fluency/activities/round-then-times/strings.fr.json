@@ -1,3 +1,8 @@
 {
-  "label": "Arrondir puis multiplier"
+  "label": "Les fusées à dizaines",
+  "intro": "Arrondis un chargement, puis compte toutes les fusées.",
+  "description": "Arrondis un chargement, puis compte toutes les fusées.",
+  "goal": "{k} fusées portent {v} caisses chacune. Arrondis un chargement, puis écris environ combien de caisses en tout.",
+  "load": "Un chargement, environ",
+  "why": "Compte les fusées par dizaines : {list}."
 }

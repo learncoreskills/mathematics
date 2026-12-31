@@ -1,3 +1,11 @@
 {
-  "label": "Double-Half Machine"
+  "label": "Double-Half Machine",
+  "intro": "Halve one side and double the other until it is easy.",
+  "goal": "Work the levers until {a} × {b} is easy, then type the product.",
+  "left": "Halve left, double right",
+  "right": "Double left, halve right",
+  "undo": "Undo",
+  "odd": "An odd number cannot be halved here.",
+  "why": "Cut the rectangle and restack it: the area stays the same. {a} × {b} = {c} × {d}.",
+  "description": "Halve one side and double the other until it is easy."
 }

@@ -1,3 +1,10 @@
 {
-  "label": "Estimating Sums"
+  "label": "Lorry Load Check",
+  "intro": "Round the loads: will the lorry be too heavy?",
+  "description": "Round the loads: will the lorry be too heavy?",
+  "goal": "The limit is {limit}. Round each load to the nearest ten, then decide: does it fit?",
+  "yes": "✔ It fits",
+  "no": "✖ Too heavy",
+  "limit": "Limit {v}",
+  "why": "About {sum} on a limit of {limit}: round each load, then compare."
 }

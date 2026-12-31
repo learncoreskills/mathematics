@@ -1,4 +1,8 @@
 {
-  "label": "Chessboard Grains",
-  "description": "The grains double on every square: fill in the squares and find how fast it grows."
+  "label": "Grain Piles",
+  "intro": "The grain doubles from square to square: put each pile on its square.",
+  "description": "The grain doubles from square to square: put each pile on its square.",
+  "goal": "Square 1 has 1 grain and each square has double the one before. Tap a pile, then its square.",
+  "square": "Square {n}",
+  "why": "Keep doubling: {list}"
 }

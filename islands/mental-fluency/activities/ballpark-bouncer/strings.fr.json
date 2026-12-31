@@ -1,4 +1,11 @@
 {
   "label": "Le videur des estimations",
-  "description": "Vérifie des réponses avec une estimation rapide : laisse entrer les proches, refoule les éloignées."
+  "intro": "Vérifie des réponses avec une estimation rapide : laisse entrer les bonnes, refoule les autres.",
+  "description": "Vérifie des réponses avec une estimation rapide : laisse entrer les bonnes, refoule les autres.",
+  "goal": "Trois réponses sont à la porte. Pour chacune, écris une estimation arrondie, puis laisse-la entrer ou refoule-la.",
+  "check_est": "Mon estimation rapide",
+  "in": "Entrer",
+  "out": "Refouler",
+  "first": "Écris d'abord ton estimation.",
+  "claimed": "annoncé {v}"
 }

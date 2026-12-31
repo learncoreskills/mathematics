@@ -1,3 +1,11 @@
 {
-  "label": "La machine à moitiés"
+  "label": "La machine à moitiés",
+  "intro": "Prends la moitié des dizaines, puis des unités, et rassemble.",
+  "description": "Prends la moitié des dizaines, puis des unités, et rassemble.",
+  "goal": "La machine avale {n}. Écris la moitié de chaque partie, puis la moitié totale.",
+  "own": "La machine avale {n}. Partage-le toi-même : moitié des dizaines, moitié des unités, puis moitié du tout.",
+  "tens": "½ dizaines",
+  "ones": "½ unités",
+  "all": "Moitié",
+  "why": "Distribue les blocs de {n} dans deux plateaux : {h} dans chacun."
 }

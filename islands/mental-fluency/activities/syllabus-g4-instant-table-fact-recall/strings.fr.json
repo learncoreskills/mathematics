@@ -1,3 +1,11 @@
 {
-  "label": "Faits des tables, en un instant"
+  "label": "Faits des tables, en un instant",
+  "intro": "Passe le relais de capsule en capsule.",
+  "goal": "Calcule chaque capsule. Chaque résultat va dans la suivante. Puis appuie sur Vérifier.",
+  "pass": "Passer",
+  "undo": "Retour",
+  "whyAdd": "Compte à partir de {a} : ajoute {k}.",
+  "whyTimes": "{a} rangées de {k}. Compte-les.",
+  "whyShare": "Partage {a} en {k} rangées égales. Combien dans chaque rangée ?",
+  "description": "Passe le relais de capsule en capsule."
 }

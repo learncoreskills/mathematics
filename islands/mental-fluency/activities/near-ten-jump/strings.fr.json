@@ -1,3 +1,10 @@
 {
-  "label": "Saut vers la dizaine proche"
+  "label": "La monnaie ronde",
+  "intro": "Paie avec un billet rond, puis ajuste la monnaie.",
+  "goal": "La caisse affiche {base}, puis encore {add}. Donne un billet rond, règle la monnaie (ou le supplément), écris le total.",
+  "note": "Billet",
+  "change": "Monnaie ou supplément",
+  "why": "{note}, c'est {diff} de plus que {add} : on le rend.",
+  "whyMore": "{add}, c'est {diff} de plus que {note} : on paie le supplément.",
+  "description": "Paie avec un billet rond, puis ajuste la monnaie."
 }

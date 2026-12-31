@@ -1,3 +1,13 @@
 {
-  "label": "Tens Table Twist"
+  "label": "Tens Table Twist",
+  "intro": "Build with ten-rods.",
+  "goal": "Order: {order}. Make the rows of ten-rods, then type how many tens and what number.",
+  "goalMissing": "Order: {order}. Make {a} rows with the right number of ten-rods in each, then type how many tens and what number.",
+  "rows": "Rows",
+  "rods": "Rods",
+  "f1": "Tens:",
+  "f2": "Number:",
+  "tens": "tens",
+  "why": "{a} rows of {b} rods is {t} tens, and {t} tens is {n}.",
+  "description": "Build with ten-rods."
 }

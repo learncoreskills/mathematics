@@ -1,3 +1,8 @@
 {
-  "label": "Estimating by Rounding"
+  "label": "Fix the Rounding",
+  "intro": "One number was rounded badly. Fix it.",
+  "description": "One number was rounded badly. Fix it.",
+  "goal": "One number in the estimate is rounded badly. Tap it and dial it right.",
+  "value": "Right number",
+  "why": "{v} sits between {lo} and {hi}. The nearer one is {r}."
 }

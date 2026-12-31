@@ -1,3 +1,10 @@
 {
-  "label": "Calcul mental jusqu'à 2 chiffres"
+  "label": "La boîte à outils",
+  "intro": "Choisis un outil, arrête-toi à la dizaine, puis termine.",
+  "description": "Choisis un outil, arrête-toi à la dizaine, puis termine.",
+  "goal": "Le panneau est en panne : {sum}. Choisis un outil, règle l'arrêt sur la dizaine, écris la réponse.",
+  "up": "🔧 Pont montant",
+  "down": "🔧 Pont descendant",
+  "stop": "Arrêt sur la dizaine",
+  "why": "Deux sauts : d'abord jusqu'à {ten}, puis encore {rest}."
 }

@@ -1,3 +1,10 @@
 {
-  "label": "Hundred Bridge Hop"
+  "label": "Hundred Bridge Hop",
+  "intro": "Stop at the hundred, then finish the hop.",
+  "goal": "Solve {sum}. Slide the stop to the hundred you cross. Then type the first hop, what is left and the result.",
+  "f1": "First hop:",
+  "f2": "Left over:",
+  "f3": "Result:",
+  "why": "Start at {x}. The stop is {h}: hop {gap} to reach it, then what is left of {y}.",
+  "description": "Stop at the hundred, then finish the hop."
 }

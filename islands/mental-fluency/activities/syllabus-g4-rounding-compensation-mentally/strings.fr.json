@@ -1,3 +1,12 @@
 {
-  "label": "Arrondir et compenser de tête"
+  "label": "Répare la correction",
+  "intro": "Trouve l'étape abîmée du journal de vol et répare-la.",
+  "goal": "De la fumée dans le journal de vol ! Touche l'étape fausse, répare-la, puis écris le résultat.",
+  "flip": "Changer + / −",
+  "smaller": "Plus petit",
+  "bigger": "Plus grand",
+  "why": "Saute de {round}, puis de {fix} : vérifie dans quel sens.",
+  "whyOver": "Le grand saut va trop loin : reviens de {fix}.",
+  "whyShort": "Le grand saut s'arrête avant : continue de {fix}.",
+  "description": "Trouve l'étape abîmée du journal de vol et répare-la."
 }

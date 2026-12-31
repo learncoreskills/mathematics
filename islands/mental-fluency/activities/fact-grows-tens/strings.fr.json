@@ -1,3 +1,8 @@
 {
-  "label": "Faits qui grandissent par dizaines"
+  "label": "Le calcul et son jumeau géant",
+  "intro": "Construis un petit calcul, puis son jumeau géant.",
+  "description": "Construis un petit calcul, puis son jumeau géant.",
+  "goal": "La petite console montre {fact}. Place les tuiles : le petit calcul en haut, son jumeau géant en dizaines en bas.",
+  "undo": "Annuler",
+  "why": "Chaque cube de la petite console devient une barre sur la géante."
 }

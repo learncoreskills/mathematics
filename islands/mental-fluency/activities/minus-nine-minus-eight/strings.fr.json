@@ -1,3 +1,9 @@
 {
-  "label": "Moins neuf, moins huit"
+  "label": "La balade des rangées",
+  "intro": "Va au début de la rangée, puis termine les pas.",
+  "description": "Va au début de la rangée, puis termine les pas.",
+  "goal": "Zwip calcule {sum} sur le tableau. Va au début de la rangée, règle les pas qui restent, touche la dernière case.",
+  "walk": "👣 Aller au début de la rangée",
+  "left": "Pas qui restent",
+  "why": "Compte chaque pas en arrière depuis {a} : {b} pas finissent sur {res}."
 }

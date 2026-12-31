@@ -1,4 +1,9 @@
 {
-  "label": "Arrondis et estime",
-  "description": "Arrondis les nombres à des nombres faciles, calcule l'estimation et glisse-la à sa place."
+  "label": "Règle les facteurs",
+  "intro": "Arrondis chaque facteur à un nombre facile, puis estime.",
+  "goal": "Règle chaque facteur sur un nombre facile, puis écris l'estimation.",
+  "whyOne": "De quel nombre entier {v} est-il le plus proche ?",
+  "whyTen": "De quelle dizaine {v} est-il le plus proche ?",
+  "whyTimes": "Ton arrondi est bon. Maintenant, calcule {x} × {y}.",
+  "description": "Arrondis chaque facteur à un nombre facile, puis estime."
 }

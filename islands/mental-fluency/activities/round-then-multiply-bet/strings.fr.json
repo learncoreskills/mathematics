@@ -1,3 +1,9 @@
 {
-  "label": "Arrondir puis parier"
+  "label": "Encadre le résultat",
+  "intro": "Plante un drapeau bas et un drapeau haut autour du résultat.",
+  "goal": "Place les drapeaux près de {a} × {b} : l'un sous le résultat, l'autre au-dessus.",
+  "low": "Drapeau bas",
+  "high": "Drapeau haut",
+  "why": "Essaie {x} et {y}.",
+  "description": "Plante un drapeau bas et un drapeau haut autour du résultat."
 }

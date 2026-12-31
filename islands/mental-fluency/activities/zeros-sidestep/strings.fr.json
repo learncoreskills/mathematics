@@ -1,4 +1,9 @@
 {
-  "label": "Le pas de côté des zéros",
-  "description": "Mets les zéros de côté, fais le calcul de base, puis remets les zéros sur la réponse."
+  "label": "Les zéros baladeurs",
+  "intro": "Les zéros peuvent sauter d'un astéroïde à l'autre. Le produit ne change pas.",
+  "goal": "Déplace les zéros si ça t'aide, puis touche chaque carte qui a le même produit.",
+  "toRight": "Envoyer un zéro à droite",
+  "toLeft": "Envoyer un zéro à gauche",
+  "why": "Garde les cartes qui font {p}. Compte les zéros.",
+  "description": "Les zéros peuvent sauter d'un astéroïde à l'autre. Le produit ne change pas."
 }

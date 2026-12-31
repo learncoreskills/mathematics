@@ -1,4 +1,11 @@
 {
-  "label": "One Share First",
-  "description": "Find one share of an amount, then use it to find several shares, like 3/8 from 1/8."
+  "label": "Stack the Shares",
+  "intro": "Find one share first, then stack copies of it.",
+  "goal": "Stack shares to make {f} of {w}, then type how much that is.",
+  "goalShare": "First find one share of {w}. Stack {f}, then type one share and the total.",
+  "of": "of",
+  "one": "One share",
+  "total": "Total",
+  "why": "{n}/{d} means {n} copies of one share.",
+  "description": "Find one share first, then stack copies of it."
 }

@@ -1,4 +1,9 @@
 {
-  "label": "Zeros Sidestep",
-  "description": "Step the zeros aside, do the basic fact, then put the zeros back on the answer."
+  "label": "Zero Shuffle",
+  "intro": "Zeros can hop from one asteroid to the other. The product stays the same.",
+  "goal": "Move the zeros if it helps, then tap every card with the same product.",
+  "toRight": "Move a zero to the right",
+  "toLeft": "Move a zero to the left",
+  "why": "Keep the cards that make {p}. Count the zeros.",
+  "description": "Zeros can hop from one asteroid to the other. The product stays the same."
 }

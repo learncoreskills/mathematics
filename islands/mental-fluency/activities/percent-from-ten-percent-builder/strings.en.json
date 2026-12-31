@@ -1,3 +1,7 @@
 {
-  "label": "Percent from Ten Percent Builder"
+  "label": "Ten Percent Stacks",
+  "intro": "Build any percent from 10%, 5% and 1% blocks.",
+  "goal": "Stack blocks to make {p} of {b}, then type the amount.",
+  "why": "Cut the cargo in ten. Each block is worth what you see.",
+  "description": "Build any percent from 10%, 5% and 1% blocks."
 }

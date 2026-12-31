@@ -1,3 +1,11 @@
 {
-  "label": "La machine double-moitié"
+  "label": "La machine double-moitié",
+  "intro": "Prends la moitié d'un côté et le double de l'autre jusqu'à ce que ce soit facile.",
+  "goal": "Actionne les leviers jusqu'à ce que {a} × {b} soit facile, puis écris le produit.",
+  "left": "Moitié à gauche, double à droite",
+  "right": "Double à gauche, moitié à droite",
+  "undo": "Annuler",
+  "odd": "On ne peut pas couper un nombre impair ici.",
+  "why": "Coupe le rectangle et empile-le : l'aire ne change pas. {a} × {b} = {c} × {d}.",
+  "description": "Prends la moitié d'un côté et le double de l'autre jusqu'à ce que ce soit facile."
 }

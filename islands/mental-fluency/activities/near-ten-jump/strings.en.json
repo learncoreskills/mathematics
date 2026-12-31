@@ -1,3 +1,10 @@
 {
-  "label": "Near-Round Jump"
+  "label": "Round Note Change",
+  "intro": "Pay with a round note, then fix the change.",
+  "goal": "The till shows {base}, then {add} more. Hand over a round note, set the change (or extra), type the total.",
+  "note": "Note",
+  "change": "Change or extra",
+  "why": "{note} is {diff} more than {add}: give that back.",
+  "whyMore": "{add} is {diff} more than {note}: pay the extra.",
+  "description": "Pay with a round note, then fix the change."
 }

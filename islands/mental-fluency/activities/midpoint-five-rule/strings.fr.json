@@ -1,3 +1,10 @@
 {
-  "label": "La règle de la moitié"
+  "label": "Le drapeau du milieu",
+  "intro": "Plante le drapeau au milieu, puis range chaque vaisseau.",
+  "description": "Plante le drapeau au milieu, puis range chaque vaisseau.",
+  "goal": "Plante le drapeau à mi-chemin entre {lo} et {hi}. Puis envoie chaque vaisseau à la dizaine la plus proche.",
+  "up": "Le milieu monte.",
+  "flag": "🚩 Drapeau",
+  "dock": "Quai {v}",
+  "why": "{v} est à {a} pas de {lo} et à {b} pas de {hi}."
 }

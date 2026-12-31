@@ -1,3 +1,11 @@
 {
-  "label": "Answer Detective"
+  "label": "Digit Sleuth",
+  "intro": "Check the sum, then fix the wrong digit.",
+  "description": "Check the sum, then fix the wrong digit.",
+  "goal": "The screen says {sum} = {shown}. One digit is wrong. Type the check, tap the wrong digit, type the right one.",
+  "check": "Check",
+  "digit": "New digit",
+  "tens": "tens",
+  "ones": "ones",
+  "why": "Column by column: ones make {o}, tens make {res}."
 }
