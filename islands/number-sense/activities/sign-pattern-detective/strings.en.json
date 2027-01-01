@@ -1,4 +1,9 @@
 {
   "label": "Sign Pattern Detective",
-  "description": "Extend a times-table pattern past zero and discover why a negative times a negative is positive."
+  "intro": "Follow the pattern past zero and fill the table.",
+  "goal": "Fill the three empty rows. Tap a row, then type.",
+  "why": "From one row to the next, add {d}.",
+  "row": "Row {e}",
+  "sol": "The missing products are {r}.",
+  "description": "Follow the pattern past zero and fill the table."
 }

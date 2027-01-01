@@ -1,3 +1,24 @@
 {
-  "label": "How big is a billion"
+  "label": "L’échelle des zéros",
+  "intro": "Monte l’échelle trois zéros à la fois, puis compte combien de petits font un grand.",
+  "goal": "Monte jusqu’à 1 {big}. Combien de {small} faut-il ?",
+  "up": "+000",
+  "down": "−000",
+  "r0": "un",
+  "r1": "millier",
+  "r2": "million",
+  "r3": "milliard",
+  "s10": "dizaines",
+  "s100": "centaines",
+  "s1000": "milliers",
+  "s10000": "dizaines de mille",
+  "s100000": "centaines de mille",
+  "s1000000": "millions",
+  "s10000000": "dizaines de millions",
+  "s100000000": "centaines de millions",
+  "praise": "Le barreau brille !",
+  "climb": "Monte d’abord au bon barreau.",
+  "look": "Compte les zéros par trois : {big} en a {a}, un petit en a {b}.",
+  "answer": "La réponse est {x}.",
+  "description": "Monte l’échelle trois zéros à la fois, puis compte combien de petits font un grand."
 }

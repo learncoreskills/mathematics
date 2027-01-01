@@ -1,3 +1,9 @@
 {
-  "label": "Counting to 1,000"
+  "label": "Mile Markers",
+  "intro": "Tizon trots along the road. Fill in the blank signs.",
+  "description": "Tizon trots along the road. Fill in the blank signs.",
+  "goal": "Some signs are blank. Tap a blank sign and type its number.",
+  "praise": "Every sign is lit!",
+  "more": "Each sign is {n} more than the one before.",
+  "less": "Each sign is {n} less than the one before."
 }

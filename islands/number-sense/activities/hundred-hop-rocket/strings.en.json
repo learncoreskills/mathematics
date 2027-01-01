@@ -1,3 +1,11 @@
 {
-  "label": "Hundred Hop Rocket"
+  "label": "Hundred Hop Rocket",
+  "intro": "Fly the rocket with Tizon, 100 at a time.",
+  "description": "Fly the rocket with Tizon, 100 at a time.",
+  "goal": "Boost until you reach the flag planet, then answer the question.",
+  "passed": "Which planet number did you reach after the {k} boost?",
+  "below": "Which number is 2 boosts below the flag planet?",
+  "praise": "Perfect landing!",
+  "sol": "boosts: {j}, planet {p}",
+  "hint": "Only the hundreds digit changes with each boost."
 }

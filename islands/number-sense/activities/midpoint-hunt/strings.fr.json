@@ -1,4 +1,10 @@
 {
-  "label": "À la chasse au milieu",
-  "description": "Additionne deux nombres, prends la moitié de la somme et tombe pile entre eux."
+  "label": "La chasse au milieu",
+  "intro": "Tu connais une extrémité et le milieu. Trouve l’autre extrémité.",
+  "goal": "Une extrémité est {a}, le milieu est {m}. Déplace le repère sur l’autre extrémité.",
+  "end": "bout {v}",
+  "mid": "½ {v}",
+  "why": "De {a} au milieu, il y a {d}. Du milieu à ton repère, il y a {e}.",
+  "sol": "L’autre extrémité est {r}.",
+  "description": "Tu connais une extrémité et le milieu. Trouve l’autre extrémité."
 }

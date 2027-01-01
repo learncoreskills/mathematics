@@ -1,3 +1,12 @@
 {
-  "label": "Number Line to 1,000"
+  "label": "Put the Flag Right",
+  "intro": "One flag stands in the wrong place. Move it.",
+  "description": "One flag stands in the wrong place. Move it.",
+  "goal": "Tap the flag that is in the wrong place, then move it with the arrows.",
+  "road": "Number line with four flags",
+  "left": "Move left",
+  "right": "Move right",
+  "solution": "Flag {n} was in the wrong place.",
+  "hintTick": "Right flag. Count the marks in jumps of {s}.",
+  "hintFlag": "Check each flag: count the marks in jumps of {s}."
 }

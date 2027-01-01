@@ -1,3 +1,9 @@
 {
-  "label": "Counting in Multiples"
+  "label": "Odd One in the Chain",
+  "intro": "One link of the counting chain is wrong. Fix it.",
+  "goal": "This chain counts in {s}s. Tap the wrong link, then type the right number.",
+  "right": "The right number:",
+  "sol": "{a} should be {b}.",
+  "why": "Look at the jumps between the links.",
+  "description": "One link of the counting chain is wrong. Fix it."
 }

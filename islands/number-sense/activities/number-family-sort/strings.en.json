@@ -1,4 +1,15 @@
 {
-  "label": "Number Family Sort",
-  "description": "Drop numbers into their smallest family: natural, integer, fraction or not a fraction."
+  "label": "Family Rings",
+  "intro": "Put every number in the smallest ring it belongs to.",
+  "goal": "Tap a number, then the smallest ring for it.",
+  "nat": "Whole numbers 0, 1, 2, …",
+  "int": "Integers",
+  "rat": "Rational numbers",
+  "irr": "Not a fraction",
+  "whyfrac": "{v} can be written as {f}.",
+  "whyirr": "{v} cannot be written as a fraction: its decimals never end or repeat.",
+  "whyint": "{v} is an integer, but it is negative: not in 0, 1, 2, …",
+  "whynat": "{v} is one of 0, 1, 2, …",
+  "sol": "{r}",
+  "description": "Put every number in the smallest ring it belongs to."
 }

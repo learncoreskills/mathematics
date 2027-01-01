@@ -1,4 +1,10 @@
 {
   "label": "Ranking Board",
-  "description": "Rank towns by their number of people, from the smallest to the biggest or the other way round."
+  "intro": "Two towns are in the wrong place on the board.",
+  "description": "Two towns are in the wrong place on the board.",
+  "goal": "Rank the towns from the smallest population to the biggest. Tap two rows to swap them.",
+  "top": "▲ smallest",
+  "towns": "Ash,Birch,Cedar,Dune,Elm,Fern,Glen,Hill,Iris,Juniper",
+  "hint": "Look at the two dashed rows: compare them from the left.",
+  "praise": "Stamp! The board is in order."
 }

@@ -1,3 +1,13 @@
 {
-  "label": "Counting in Steps"
+  "label": "Step Machine",
+  "intro": "Set the printing machine so it prints the same ribbon as the one Tizon holds.",
+  "description": "Set the printing machine so it prints the same ribbon as the one Tizon holds.",
+  "goal": "Set the start and the step to print this ribbon.",
+  "start": "Start",
+  "step": "Step",
+  "print": "Print",
+  "set": "Choose a step and a direction first.",
+  "praise": "The ribbons match!",
+  "sol": "start at {s}, step {d}",
+  "hint": "Look at the circled number. How far apart are two numbers on the top ribbon?"
 }

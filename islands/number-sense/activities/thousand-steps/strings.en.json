@@ -1,3 +1,9 @@
 {
-  "label": "Thousand Steps"
+  "label": "Back to the Bottom Step",
+  "intro": "Count down the stairs to find the bottom number.",
+  "goal": "Every stair adds the same amount. Type the number of the bottom step.",
+  "alt": "A staircase. {l}.",
+  "stair": "step {k} shows {v}",
+  "why": "Count down in steps of {s}.",
+  "description": "Count down the stairs to find the bottom number."
 }

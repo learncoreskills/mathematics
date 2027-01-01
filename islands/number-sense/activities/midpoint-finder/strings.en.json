@@ -1,3 +1,11 @@
 {
-  "label": "Midpoint Finder"
+  "label": "Halfway Gate",
+  "intro": "Put the gate halfway, then send each number before or after it.",
+  "goal": "Type the number halfway between {a} and {b}. Then tap each number: before or after the gate?",
+  "before": "before",
+  "after": "after",
+  "sol": "The gate is at {m}.",
+  "fold": "Fold the line in half: it is {w} long, so the gate is {h} after {a}.",
+  "sides": "Smaller than {m} is before the gate, greater is after.",
+  "description": "Put the gate halfway, then send each number before or after it."
 }

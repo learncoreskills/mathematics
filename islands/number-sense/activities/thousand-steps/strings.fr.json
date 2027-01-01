@@ -1,3 +1,9 @@
 {
-  "label": "Mille pas"
+  "label": "Retour en bas de l'escalier",
+  "intro": "Redescends l'escalier pour trouver le nombre du bas.",
+  "goal": "Chaque marche ajoute la même quantité. Écris le nombre de la marche du bas.",
+  "alt": "Un escalier. {l}.",
+  "stair": "la marche {k} montre {v}",
+  "why": "Redescends par pas de {s}.",
+  "description": "Redescends l'escalier pour trouver le nombre du bas."
 }

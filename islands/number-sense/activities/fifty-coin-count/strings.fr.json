@@ -1,3 +1,10 @@
 {
-  "label": "Compter jusqu'à cinquante"
+  "label": "Le coffre aux pièces",
+  "intro": "Tizon garde le coffre. Mets les pièces dedans et trouve le total.",
+  "description": "Tizon garde le coffre. Mets les pièces dedans et trouve le total.",
+  "goal": "Mets toutes les pièces dans le coffre, puis tape le total.",
+  "has": "Déjà dedans : {n}",
+  "empty": "Le coffre est vide",
+  "praise": "Clac ! Le coffre se ferme.",
+  "hint": "Compte pièce par pièce : ajoute 50 ou 100 à chaque fois."
 }

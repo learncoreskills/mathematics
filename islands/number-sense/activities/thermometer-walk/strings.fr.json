@@ -1,3 +1,12 @@
 {
-  "label": "Monter le thermomètre"
+  "label": "L’escalade du thermomètre",
+  "intro": "Grimpe sur le thermomètre du départ à l’arrivée et compte les degrés.",
+  "goal": "De {a} à {b} : combien de degrés ?",
+  "start": "départ",
+  "end": "but",
+  "praise": "Le drapeau est planté !",
+  "one": "Compte chaque marche : {n}.",
+  "two": "{a} degrés jusqu’à 0, puis {b} de plus.",
+  "answer": "Il y a {n} degrés.",
+  "description": "Grimpe sur le thermomètre du départ à l’arrivée et compte les degrés."
 }

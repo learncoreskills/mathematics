@@ -1,3 +1,15 @@
 {
-  "label": "Biggest Number Duel"
+  "label": "Draw and Place Duel",
+  "intro": "Place your digit cards one by one to beat the rival's number.",
+  "bigger": "Place every card to make a number bigger than your rival's.",
+  "least": "Make the smallest number that is still bigger than your rival's.",
+  "rival": "Rival",
+  "slot": "Place {n}",
+  "again": "Start again",
+  "praise": "Your tower is taller!",
+  "look": "Compare from the left. The first different digit decides.",
+  "tight": "It beats the rival, but a smaller number also does.",
+  "short": "Place every card first.",
+  "answer": "One winner: {x}.",
+  "description": "Place your digit cards one by one to beat the rival's number."
 }

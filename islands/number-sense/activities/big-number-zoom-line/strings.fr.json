@@ -1,3 +1,11 @@
 {
-  "label": "Big number zoom line"
+  "label": "La droite du million",
+  "intro": "La droite est coupée en parts égales. Écris le nombre de chaque repère à lettre.",
+  "goal": "Des parts égales. Tape le nombre de chaque lettre.",
+  "line": "Droite graduée",
+  "mark": "Repère {l}",
+  "praise": "Les repères s’allument !",
+  "look": "Chaque part vaut {x}.",
+  "answer": "Les nombres sont {x}.",
+  "description": "La droite est coupée en parts égales. Écris le nombre de chaque repère à lettre."
 }

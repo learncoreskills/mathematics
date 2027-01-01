@@ -1,3 +1,11 @@
 {
-  "label": "Halfway Hunt"
+  "label": "Halfway Hunt",
+  "intro": "Carry the lantern to the spot exactly halfway between the two landmarks.",
+  "move": "Move the lantern exactly halfway.",
+  "type": "Type the number exactly halfway.",
+  "praise": "Both halves match!",
+  "look": "From the left: {a}. From the right: {b}. Both halves must be equal.",
+  "half": "Each half is {h}.",
+  "answer": "Halfway is {x}.",
+  "description": "Carry the lantern to the spot exactly halfway between the two landmarks."
 }

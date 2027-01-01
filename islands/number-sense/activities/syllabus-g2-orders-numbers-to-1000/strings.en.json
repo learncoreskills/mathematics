@@ -1,3 +1,9 @@
 {
-  "label": "Ordering Numbers to 1,000"
+  "label": "Number Stairs",
+  "intro": "Put the boulders on the stairs from smallest to biggest.",
+  "description": "Put the boulders on the stairs from smallest to biggest.",
+  "goal": "Climb from the smallest to the biggest. Then choose < or >.",
+  "solution": "{list}, and {a} {s} {b}.",
+  "hintOrder": "Compare the hundreds first, then the tens, then the ones.",
+  "hintSign": "The stairs are right. The open side of the sign faces the bigger number."
 }

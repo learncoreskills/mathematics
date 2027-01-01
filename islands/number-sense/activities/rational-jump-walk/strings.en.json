@@ -1,4 +1,10 @@
 {
   "label": "Rational Jump Walk",
-  "description": "Choose two signed jumps that carry the frog from its start to the flag."
+  "intro": "Pick the jump cards that carry the walker from the start to the flag.",
+  "goal": "From {a} to {b}: choose {n}.",
+  "one": "one jump",
+  "two": "two jumps",
+  "why": "You land on {v}, not on {b}.",
+  "sol": "Jumps: {r}",
+  "description": "Pick the jump cards that carry the walker from the start to the flag."
 }

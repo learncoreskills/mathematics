@@ -1,3 +1,18 @@
 {
-  "label": "Biggest Number Cards"
+  "label": "Spot the Difference Duel",
+  "intro": "Find where the numbers differ, then pick the bigger one.",
+  "goal": "Find the first place that differs. Then tap the greatest number.",
+  "first": "First place that differs:",
+  "bigger": "Greatest number:",
+  "sol": "First difference: {place}. Greatest: {n}.",
+  "why": "Compare the places from the left. The first different place decides.",
+  "p.th": "thousands",
+  "p.h": "hundreds",
+  "p.t": "tens",
+  "p.o": "ones",
+  "s.th": "Th",
+  "s.h": "H",
+  "s.t": "T",
+  "s.o": "O",
+  "description": "Find where the numbers differ, then pick the bigger one."
 }

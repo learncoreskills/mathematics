@@ -1,3 +1,9 @@
 {
-  "label": "Ranger les nombres jusqu'à 1000"
+  "label": "L’escalier des nombres",
+  "intro": "Place les rochers sur l’escalier, du plus petit au plus grand.",
+  "description": "Place les rochers sur l’escalier, du plus petit au plus grand.",
+  "goal": "Monte du plus petit au plus grand. Puis choisis < ou >.",
+  "solution": "{list}, et {a} {s} {b}.",
+  "hintOrder": "Compare d’abord les centaines, puis les dizaines, puis les unités.",
+  "hintSign": "L’escalier est juste. Le côté ouvert du signe est tourné vers le plus grand nombre."
 }

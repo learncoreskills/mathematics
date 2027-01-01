@@ -1,3 +1,8 @@
 {
-  "label": "Number Lines to 10,000"
+  "label": "Thousand Sorting Bins",
+  "intro": "Drop each number in its part of the line from 0 to 10,000.",
+  "goal": "Tap a number, then its bin. An exact thousand goes in the bin that starts with it.",
+  "bin": "From {a} to {b}",
+  "why": "Look at the thousands: they tell you the bin.",
+  "description": "Drop each number in its part of the line from 0 to 10,000."
 }

@@ -1,4 +1,9 @@
 {
-  "label": "À la chasse aux erreurs de signe",
-  "description": "Trie des divisions résolues : celles qui sont justes et celles où un signe a glissé."
+  "label": "La chasse aux erreurs de signe",
+  "intro": "Des divisions de la page sont fausses. Trouve-les et corrige-les.",
+  "goal": "Divisions fausses : {n}. Touche chacune, puis tape la bonne réponse.",
+  "why": "Multiplie pour vérifier : {e}.",
+  "all": "Vérifie chaque ligne en multipliant.",
+  "sol": "Bonnes réponses : {r}",
+  "description": "Des divisions de la page sont fausses. Trouve-les et corrige-les."
 }

@@ -1,3 +1,11 @@
 {
-  "label": "Roman Numeral Builder"
+  "label": "Roman Stone Builder",
+  "intro": "Build numbers with the Roman stones I, V and X.",
+  "description": "Build numbers with the Roman stones I, V and X.",
+  "goal": "Build {n} in Roman numerals.",
+  "off": "Take off",
+  "solution": "{n} is {r}.",
+  "four": "Never four I in a row. Put I before V to take one away: IV.",
+  "many": "Too many of the same stone. Use a bigger stone.",
+  "hint": "Add the stones from big to small. A small one before a big one is taken away."
 }

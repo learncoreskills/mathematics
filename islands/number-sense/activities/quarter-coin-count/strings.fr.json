@@ -1,3 +1,11 @@
 {
-  "label": "Quarter coin count"
+  "label": "La bourse aux pièces",
+  "intro": "Paie le prix avec des pièces, puis dis combien il en faut.",
+  "goal": "Le prix est de {p} points. Paie avec des pièces de {c}. Combien de pièces ?",
+  "give": "Poser une pièce de {c}",
+  "take": "Reprendre une pièce",
+  "how": "Combien de pièces ?",
+  "sol": "{n} pièces de {c}.",
+  "why": "Compte les pièces : {l}.",
+  "description": "Paie le prix avec des pièces, puis dis combien il en faut."
 }

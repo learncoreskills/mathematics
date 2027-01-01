@@ -1,3 +1,16 @@
 {
-  "label": "Le tableau des lakhs et des crores"
+  "label": "Le pont des lakhs",
+  "intro": "Lis le nombre sur la rive des lakhs, puis construis le même avec les rouleaux sur l’autre rive.",
+  "goal": "Construis le même nombre avec les rouleaux.",
+  "key": "1 lakh = 1,00,000 · 1 crore = 1,00,00,000",
+  "bank": "Rive des lakhs",
+  "up": "Monter le rouleau {n}",
+  "down": "Descendre le rouleau {n}",
+  "lakh": "lakh",
+  "crore": "crore",
+  "thousand": "mille",
+  "praise": "Le pont se referme !",
+  "look": "Aligne les positions : {x}.",
+  "answer": "Le nombre est {x}.",
+  "description": "Lis le nombre sur la rive des lakhs, puis construis le même avec les rouleaux sur l’autre rive."
 }

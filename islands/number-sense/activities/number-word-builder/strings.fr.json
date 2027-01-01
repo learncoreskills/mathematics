@@ -1,3 +1,6 @@
 {
-  "label": "Number word builder"
+  "label": "L'atelier des noms de nombres",
+  "intro": "Écris le nom du nombre avec les étiquettes.",
+  "goal": "Touche les étiquettes dans l'ordre pour écrire ce nombre.",
+  "description": "Écris le nom du nombre avec les étiquettes."
 }

@@ -1,3 +1,11 @@
 {
-  "label": "Le plus grand nombre avec les cartes"
+  "label": "Le plus grand des nombres",
+  "intro": "Avec les cartes, construis le plus grand et le plus petit nombre.",
+  "description": "Avec les cartes, construis le plus grand et le plus petit nombre.",
+  "goal": "Construis le plus grand nombre, puis le plus petit. Un nombre ne commence pas par 0.",
+  "big": "Le plus grand",
+  "small": "Le plus petit",
+  "solution": "Le plus grand : {a}. Le plus petit : {b}.",
+  "hintBig": "Pour le plus grand, mets le plus grand chiffre aux centaines.",
+  "hintSmall": "Pour le plus petit, mets aux centaines le plus petit chiffre qui n’est pas 0."
 }

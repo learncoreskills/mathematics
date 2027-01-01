@@ -1,3 +1,11 @@
 {
-  "label": "Below zero lift"
+  "label": "L'ascenseur sous zéro",
+  "intro": "Prends l'ascenseur au-dessus et au-dessous du sol.",
+  "goal": "L'ascenseur est à l'étage {a}. {m}. Touche l'étage où il s'arrête.",
+  "down": "Il descend de {n}",
+  "up": "Il monte de {n}",
+  "then": ", puis ",
+  "sol": "Il s'arrête à l'étage {n}.",
+  "why": "Compte étage par étage : {l}.",
+  "description": "Prends l'ascenseur au-dessus et au-dessous du sol."
 }

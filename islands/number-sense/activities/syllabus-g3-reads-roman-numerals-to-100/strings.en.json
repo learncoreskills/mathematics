@@ -1,3 +1,11 @@
 {
-  "label": "Roman Numerals"
+  "label": "Split the Roman Stone",
+  "intro": "Cut the Roman numeral into parts and add them up.",
+  "goal": "Cut the stone into parts. Type each part's value, then the total.",
+  "total": "Total",
+  "part": "Value of {p}",
+  "cut": "Cut after letter {n}",
+  "why": "A small letter before a bigger one is taken away: keep that pair together.",
+  "whyOne": "One letter: read its value.",
+  "description": "Cut the Roman numeral into parts and add them up."
 }

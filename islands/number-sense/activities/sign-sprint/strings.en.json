@@ -1,4 +1,9 @@
 {
   "label": "Sign Sprint",
-  "description": "Race through a row of signed products and quotients, dropping each answer in its box."
+  "intro": "Match every calculation to its answer on the board.",
+  "goal": "Tap a calculation, then its answer. Place all five.",
+  "cell": "answer {v}",
+  "why": "Work these out again: {e}",
+  "sol": "{e}",
+  "description": "Match every calculation to its answer on the board."
 }

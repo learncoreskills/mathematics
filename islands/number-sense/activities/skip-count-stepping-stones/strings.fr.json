@@ -1,3 +1,9 @@
 {
-  "label": "Compter par bonds sur les pierres"
+  "label": "Les pierres du ruisseau",
+  "intro": "Tizon traverse le ruisseau. Choisis une pierre dans chaque rangée.",
+  "description": "Tizon traverse le ruisseau. Choisis une pierre dans chaque rangée.",
+  "goal": "Pars de {s} et avance par bonds de {n}. Une pierre par rangée.",
+  "goalDown": "Pars de {s} et recule par bonds de {n}. Une pierre par rangée.",
+  "praise": "Tizon atteint la lanterne !",
+  "hint": "Cette pierre s’enfonce. Chaque bond est de {n}."
 }

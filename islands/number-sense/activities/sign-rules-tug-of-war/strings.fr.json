@@ -1,4 +1,11 @@
 {
   "label": "Tir à la corde des signes",
-  "description": "Construis le produit de deux entiers : le signe décide quelle équipe gagne."
+  "intro": "Chaque tireur est un facteur. Trouve le signe et la taille du produit.",
+  "goal": "Où va la corde ? Choisis le signe, puis tape le produit sans son signe.",
+  "plus": "+ positif",
+  "minus": "− négatif",
+  "why": "Tireurs négatifs : {n}. Chaque paire redevient positive.",
+  "size": "Le signe est juste. Multiplie encore les tailles.",
+  "sol": "{e} = {r}",
+  "description": "Chaque tireur est un facteur. Trouve le signe et la taille du produit."
 }

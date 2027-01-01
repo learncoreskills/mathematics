@@ -1,4 +1,16 @@
 {
-  "label": "Range les rationnels",
-  "description": "Range des fractions, des décimaux et des négatifs du plus petit au plus grand, ou l'inverse."
+  "label": "L’affirmation du robot plongeur",
+  "intro": "Le robot plongeur dit quel point est le plus haut. A-t-il raison, et pourquoi ?",
+  "description": "Décide si le robot a bien comparé deux nombres, et dis pourquoi.",
+  "goal": "Tends le ruban pour tester, réponds, puis choisis la règle.",
+  "claim": "🤖 « {a} est plus haut que {b}. »",
+  "stretch": "📏 {v}",
+  "accept": "✔ Accepter",
+  "reject": "✘ Refuser",
+  "near": "Deux négatifs : le plus proche de 0 est plus haut.",
+  "sign": "Un positif est toujours plus haut qu’un négatif.",
+  "big": "Deux positifs : le plus loin de 0 est plus haut.",
+  "why": "Regarde la droite : le nombre le plus haut est {v}.",
+  "rule": "Ton verdict est juste. Regarde les deux signes pour choisir la règle.",
+  "sol": "{v} est plus haut. {r}"
 }

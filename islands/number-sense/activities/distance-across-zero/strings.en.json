@@ -1,4 +1,9 @@
 {
-  "label": "Distance Across Zero",
-  "description": "Walk from a number to zero and on to the other number, then read the distance."
+  "label": "Rope Flags",
+  "intro": "A rope starts at one flag. Where can its other end be? There are two places.",
+  "goal": "Flag at {f}, rope {r} long. Plant both possible flags.",
+  "why": "Count {r} steps from {f}, once to the left and once to the right.",
+  "lens": "Your ropes: {a} and {b}",
+  "sol": "The flags go at {a} and {b}.",
+  "description": "A rope starts at one flag. Where can its other end be? There are two places."
 }

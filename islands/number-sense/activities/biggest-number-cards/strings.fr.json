@@ -1,3 +1,18 @@
 {
-  "label": "Biggest number cards"
+  "label": "Le duel des différences",
+  "intro": "Trouve où les nombres diffèrent, puis choisis le plus grand.",
+  "goal": "Trouve le premier rang différent. Puis touche le plus grand nombre.",
+  "first": "Premier rang différent :",
+  "bigger": "Le plus grand :",
+  "sol": "Première différence : {place}. Le plus grand : {n}.",
+  "why": "Compare les rangs en partant de la gauche. Le premier rang différent décide.",
+  "p.th": "milliers",
+  "p.h": "centaines",
+  "p.t": "dizaines",
+  "p.o": "unités",
+  "s.th": "M",
+  "s.h": "C",
+  "s.t": "D",
+  "s.o": "U",
+  "description": "Trouve où les nombres diffèrent, puis choisis le plus grand."
 }

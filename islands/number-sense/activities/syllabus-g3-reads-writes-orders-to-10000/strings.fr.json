@@ -1,3 +1,13 @@
 {
-  "label": "Nombres jusqu'à 10 000"
+  "label": "La chasse aux noms voisins",
+  "intro": "Trouve le bon nom, puis écris le nombre d'un mauvais.",
+  "goal": "Touche le nom de {n}. Puis écris le nombre d'un mauvais parchemin.",
+  "second": "Nombre d'un mauvais parchemin :",
+  "diff": "Ce parchemin a un autre chiffre des {place}.",
+  "typeWrong": "Ce nom est juste. Écris maintenant le nombre d'un autre parchemin.",
+  "p.th": "milliers",
+  "p.h": "centaines",
+  "p.t": "dizaines",
+  "p.o": "unités",
+  "description": "Trouve le bon nom, puis écris le nombre d'un mauvais."
 }

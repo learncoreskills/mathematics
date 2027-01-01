@@ -1,4 +1,10 @@
 {
-  "label": "Sauts sur la droite",
-  "description": "Choisis deux sauts signés qui mènent la grenouille de son départ au drapeau."
+  "label": "La promenade à grands sauts",
+  "intro": "Choisis les cartes de saut qui mènent le marcheur du départ au drapeau.",
+  "goal": "De {a} à {b} : choisis {n}.",
+  "one": "un saut",
+  "two": "deux sauts",
+  "why": "Tu arrives sur {v}, pas sur {b}.",
+  "sol": "Sauts : {r}",
+  "description": "Choisis les cartes de saut qui mènent le marcheur du départ au drapeau."
 }

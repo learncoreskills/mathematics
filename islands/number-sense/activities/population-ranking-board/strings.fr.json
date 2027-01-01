@@ -1,4 +1,10 @@
 {
   "label": "Tableau des classements",
-  "description": "Classe des villes selon leur nombre d'habitants, du plus petit au plus grand ou l'inverse."
+  "intro": "Le tableau des villes est mal rangé.",
+  "description": "Le tableau des villes est mal rangé.",
+  "goal": "Range les villes de la moins peuplée à la plus peuplée. Touche deux lignes pour les échanger.",
+  "top": "▲ la plus petite",
+  "towns": "Aulne,Bouleau,Cèdre,Dune,Érable,Fougère,Genêt,Houx,Iris,Jonc",
+  "hint": "Regarde les deux lignes en pointillés : compare-les depuis la gauche.",
+  "praise": "Tamponné ! Le tableau est en ordre."
 }

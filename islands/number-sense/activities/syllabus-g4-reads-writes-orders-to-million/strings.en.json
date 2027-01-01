@@ -1,3 +1,24 @@
 {
-  "label": "Numbers to a Million"
+  "label": "Number Inventor",
+  "intro": "Turn the drums to invent a number that fits every clue, then say it.",
+  "goal": "Invent a {k}-digit number that fits. Then pick its name.",
+  "goalBig": "Make the biggest {k}-digit number that fits. Then pick its name.",
+  "up": "Digit {n} up",
+  "down": "Digit {n} down",
+  "at": "The {place} digit is {d}.",
+  "more": "It is more than {x}.",
+  "less": "It is less than {x}.",
+  "max": "No digit is bigger than {d}.",
+  "p0": "ones",
+  "p1": "tens",
+  "p2": "hundreds",
+  "p3": "thousands",
+  "p4": "ten thousands",
+  "p5": "hundred thousands",
+  "p6": "millions",
+  "praise": "The plaque goes on the wall!",
+  "fail": "Check the underlined clue.",
+  "name": "Your number fits. Pick the name that matches your drums.",
+  "answer": "One number that works: {x}.",
+  "description": "Turn the drums to invent a number that fits every clue, then say it."
 }

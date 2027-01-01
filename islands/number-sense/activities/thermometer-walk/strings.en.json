@@ -1,3 +1,12 @@
 {
-  "label": "Thermometer Climb"
+  "label": "Thermometer Climb",
+  "intro": "Climb the thermometer from the start to the goal and count the degrees.",
+  "goal": "From {a} to {b}: how many degrees?",
+  "start": "start",
+  "end": "goal",
+  "praise": "The flag is planted!",
+  "one": "Count every step: {n}.",
+  "two": "{a} degrees to reach 0, then {b} more.",
+  "answer": "It is {n} degrees.",
+  "description": "Climb the thermometer from the start to the goal and count the degrees."
 }

@@ -1,3 +1,14 @@
 {
-  "label": "Swing Through Zero"
+  "label": "Cut the Gap at Zero",
+  "intro": "Cut the gap between two temperatures at zero, measure each part, then the whole.",
+  "goal": "How far from {a} to {b}? Cut at 0 first.",
+  "cut": "✂ Cut at 0",
+  "line": "Temperature line",
+  "below": "Below 0",
+  "above": "Above 0",
+  "whole": "Whole gap",
+  "praise": "The parts join up!",
+  "look": "Count the degrees on each side of zero: {a} below, {b} above.",
+  "answer": "{a} + {b} = {c} degrees.",
+  "description": "Cut the gap between two temperatures at zero, measure each part, then the whole."
 }

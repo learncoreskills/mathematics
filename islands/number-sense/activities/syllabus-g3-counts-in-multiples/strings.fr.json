@@ -1,3 +1,9 @@
 {
-  "label": "Compter par multiples"
+  "label": "L'intrus de la chaîne",
+  "intro": "Un maillon de la chaîne est faux. Répare-le.",
+  "goal": "Cette chaîne compte par bonds de {s}. Touche le maillon faux, puis écris le bon nombre.",
+  "right": "Le bon nombre :",
+  "sol": "{a} doit être {b}.",
+  "why": "Regarde les bonds entre les maillons.",
+  "description": "Un maillon de la chaîne est faux. Répare-le."
 }

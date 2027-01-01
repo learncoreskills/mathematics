@@ -1,3 +1,9 @@
 {
-  "label": "Four and eight train"
+  "label": "Le train des nombres",
+  "intro": "Le train compte de 4 en 4 ou de 8 en 8. Numérote les wagons vides.",
+  "description": "Le train compte de 4 en 4 ou de 8 en 8. Numérote les wagons vides.",
+  "goal": "Ce train avance par bonds de {n}. Touche une étiquette, puis son wagon.",
+  "goalDown": "Ce train recule par bonds de {n}. Touche une étiquette, puis son wagon.",
+  "praise": "En voiture ! Le train part.",
+  "hint": "Regarde deux wagons voisins : l’écart entre eux est toujours de {n}."
 }

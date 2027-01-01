@@ -1,3 +1,9 @@
 {
-  "label": "Skip Count Stepping Stones"
+  "label": "Stepping Stone Stream",
+  "intro": "Tizon hops across the stream. Pick one stone in each row.",
+  "description": "Tizon hops across the stream. Pick one stone in each row.",
+  "goal": "Start at {s} and count on by {n}. Pick one stone in each row.",
+  "goalDown": "Start at {s} and count back by {n}. Pick one stone in each row.",
+  "praise": "Tizon reaches the lantern!",
+  "hint": "That stone sinks. Each hop is {n}."
 }

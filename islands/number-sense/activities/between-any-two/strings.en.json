@@ -1,4 +1,17 @@
 {
   "label": "Between Any Two",
-  "description": "Squeeze numbers strictly between two decimals and see that there is always room for more."
+  "intro": "There is always room between two numbers. Squeeze in three times.",
+  "goal": "Type a number between the two, three times. It becomes a new end.",
+  "squeeze": "🔍 Squeeze in",
+  "undo": "Start again",
+  "upper": "next one replaces the right end →",
+  "lower": "← next one replaces the left end",
+  "step": "Number {n} of 3",
+  "why": "{v} is not between {a} and {b}: it fell on the {side}.",
+  "left": "left",
+  "right": "right",
+  "end": "end",
+  "three": "Type all three numbers.",
+  "sol": "One way: {r}",
+  "description": "There is always room between two numbers. Squeeze in three times."
 }

@@ -1,3 +1,11 @@
 {
-  "label": "Le point mystère sur la droite"
+  "label": "Le drapeau mystère",
+  "intro": "Un drapeau est planté sur la route. Quel est son nombre ?",
+  "description": "Un drapeau est planté sur la route. Quel est son nombre ?",
+  "goal": "Quel nombre est au drapeau ? Écris-le.",
+  "road": "Route graduée avec un drapeau",
+  "solution": "Le drapeau est à {n}.",
+  "hint1": "Chaque trait est un bond de {s}. Compte depuis 0.",
+  "hint2": "Chaque trait est un bond de {s}. Compte depuis 0 ou depuis 500.",
+  "hint3": "Chaque petit trait est un bond de {s}. Compte depuis la centaine avant le drapeau."
 }

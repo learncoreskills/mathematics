@@ -1,4 +1,9 @@
 {
   "label": "Integer Lift",
-  "description": "Read a signed card and ride the lift up or down, through floor zero, to the right floor."
+  "intro": "Choose the lift buttons to reach the right floor.",
+  "description": "Choose the lift buttons to reach the right floor.",
+  "goal": "Press {k} buttons, each once, to get from floor {a} to floor {b}. Then check.",
+  "start": "Now: {a}",
+  "target": "Go to: {b}",
+  "praise": "Ding! The doors open."
 }

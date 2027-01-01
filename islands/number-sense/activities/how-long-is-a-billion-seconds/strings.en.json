@@ -1,4 +1,21 @@
 {
   "label": "A Billion Seconds",
-  "description": "Match a number of seconds to how long it really lasts, from minutes to years."
+  "intro": "How long do big numbers of seconds last?",
+  "description": "How long do big numbers of seconds last?",
+  "goal": "About how long is {n} seconds?",
+  "anchor": "1 hour = 3,600 s · 1 day = 86,400 s",
+  "d500": "about 8 minutes",
+  "d1000": "about 17 minutes",
+  "d10000": "about 3 hours",
+  "d100000": "about 1 day",
+  "d500000": "about 6 days",
+  "d1000000": "about 12 days",
+  "d10000000": "about 4 months",
+  "d100000000": "about 3 years",
+  "d500000000": "about 16 years",
+  "d1000000000": "about 32 years",
+  "d5000000000": "about 160 years",
+  "d10000000000": "about 320 years",
+  "hint": "1,000 s ≈ 17 minutes. × 1,000 → 12 days. × 1,000 again → 32 years.",
+  "praise": "Right box! Time is huge."
 }

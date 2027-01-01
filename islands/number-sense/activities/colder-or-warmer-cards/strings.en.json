@@ -1,3 +1,7 @@
 {
-  "label": "Colder or Warmer Cards"
+  "label": "Colder Card Duel",
+  "intro": "Line up the temperatures from coldest to warmest.",
+  "goal": "Tap the cards from the coldest to the warmest.",
+  "why": "Below zero, the bigger the number after the minus, the colder it is.",
+  "description": "Line up the temperatures from coldest to warmest."
 }

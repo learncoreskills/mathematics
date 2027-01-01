@@ -1,3 +1,9 @@
 {
-  "label": "Zero Crossing Count"
+  "label": "Hop Over Zero",
+  "intro": "Fill in the landing numbers as the marker hops past zero.",
+  "up": "Start at {a} and hop up by {s}. Type each landing number.",
+  "down": "Start at {a} and hop down by {s}. Type each landing number.",
+  "hop": "Landing {n}",
+  "why": "Every hop is {s}. Zero is on the way.",
+  "description": "Fill in the landing numbers as the marker hops past zero."
 }

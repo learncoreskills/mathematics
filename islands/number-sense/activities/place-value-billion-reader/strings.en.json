@@ -1,4 +1,19 @@
 {
   "label": "Billion Reader",
-  "description": "Read a number into the billions in words and drag the digits into boxes grouped by billions, millions, thousands and ones."
+  "intro": "Build big numbers, three digits at a time.",
+  "description": "Build big numbers, three digits at a time.",
+  "goal": "Write the number on the cards in digits. Put each part in its group.",
+  "g0": "billions",
+  "g1": "millions",
+  "g2": "thousands",
+  "g3": "ones",
+  "c0": "{n} billion",
+  "c0s": "{n} billion",
+  "c1": "{n} million",
+  "c1s": "{n} million",
+  "c2": "{n} thousand",
+  "c2s": "{n} thousand",
+  "erase": "Erase",
+  "hint": "Read group by group. After the first group, every group has exactly 3 digits: use zeros.",
+  "praise": "The telescope opens! Every group is right."
 }

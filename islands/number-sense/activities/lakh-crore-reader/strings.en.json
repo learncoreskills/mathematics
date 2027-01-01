@@ -1,3 +1,16 @@
 {
-  "label": "Lakh and Crore Chart"
+  "label": "Lakh to Million Bridge",
+  "intro": "Read the number on the lakh bank, then build the same number with drums on the other bank.",
+  "goal": "Build the same number on the drums.",
+  "key": "1 lakh = 1,00,000 · 1 crore = 1,00,00,000",
+  "bank": "Lakh bank",
+  "up": "Drum {n} up",
+  "down": "Drum {n} down",
+  "lakh": "lakh",
+  "crore": "crore",
+  "thousand": "thousand",
+  "praise": "The bridge closes!",
+  "look": "Line up the places: {x}.",
+  "answer": "The number is {x}.",
+  "description": "Read the number on the lakh bank, then build the same number with drums on the other bank."
 }

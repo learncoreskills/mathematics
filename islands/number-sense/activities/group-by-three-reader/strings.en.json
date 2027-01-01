@@ -1,3 +1,14 @@
 {
-  "label": "Group Reader"
+  "label": "Name the Groups",
+  "intro": "Give every group of three digits its name, then read one digit's value.",
+  "goal": "Name each group. Then type the value of the first digit in the thick box.",
+  "thousand": "thousand",
+  "million": "million",
+  "billion": "billion",
+  "group": "Group {g}",
+  "praise": "The labels light up!",
+  "look": "Count the groups from the right: ones, thousands, millions, billions.",
+  "value": "The names are right. Now look at the place of the boxed digit.",
+  "answer": "The value is {x}.",
+  "description": "Give every group of three digits its name, then read one digit's value."
 }

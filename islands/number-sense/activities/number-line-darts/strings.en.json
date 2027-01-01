@@ -1,3 +1,11 @@
 {
-  "label": "Number Line Darts"
+  "label": "Number Line Darts",
+  "intro": "Aim your dart at the number on the line, then press Check.",
+  "description": "Aim your dart at the number on the line, then press Check.",
+  "goal": "Move the dart to {n}, then Check to throw.",
+  "solution": "{n} is at the purple dot.",
+  "star3": "★★★ Bullseye!",
+  "star2": "★★ Very close!",
+  "star1": "★ Close enough!",
+  "hint": "The purple dot is {n}. Move your dart there."
 }

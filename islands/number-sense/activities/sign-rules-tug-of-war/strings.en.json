@@ -1,4 +1,11 @@
 {
   "label": "Sign Rules Tug of War",
-  "description": "Build the product of two integers: the sign decides which team wins the pull."
+  "intro": "Each puller is a factor. Find the sign and the size of the product.",
+  "goal": "Where does the rope go? Choose the sign, then type the product without its sign.",
+  "plus": "+ positive",
+  "minus": "− negative",
+  "why": "Negative pullers: {n}. Each pair of them flips back to positive.",
+  "size": "The sign is right. Multiply the sizes again.",
+  "sol": "{e} = {r}",
+  "description": "Each puller is a factor. Find the sign and the size of the product."
 }

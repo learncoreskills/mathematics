@@ -1,4 +1,11 @@
 {
-  "label": "Relais des signes",
-  "description": "Passe le témoin à travers trois opérations signées pour atteindre le nombre final."
+  "label": "Le relais des signes",
+  "intro": "Donne une opération à chaque témoin pour que la chaîne atteigne le drapeau.",
+  "goal": "Atteins {t}. Touche chaque témoin pour changer son opération.",
+  "order": "D’abord les multiplications, puis additions et soustractions de gauche à droite.",
+  "baton": "Témoin {n} : {op}",
+  "none": "vide",
+  "why": "Ta chaîne : {e}",
+  "sol": "{e}",
+  "description": "Donne une opération à chaque témoin pour que la chaîne atteigne le drapeau."
 }

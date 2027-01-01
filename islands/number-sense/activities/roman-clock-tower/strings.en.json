@@ -1,3 +1,10 @@
 {
-  "label": "Roman Clock Tower"
+  "label": "Clock Tower Timeline",
+  "intro": "Each monument carries its year in Roman numerals. Line them up from oldest to newest.",
+  "goal": "Earliest year first.",
+  "monument": "Monument from {y}",
+  "praise": "The bells ring!",
+  "look": "Here are the years in digits.",
+  "answer": "The order is {x}.",
+  "description": "Each monument carries its year in Roman numerals. Line them up from oldest to newest."
 }

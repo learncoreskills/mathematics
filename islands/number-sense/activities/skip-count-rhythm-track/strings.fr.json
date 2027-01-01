@@ -1,3 +1,9 @@
 {
-  "label": "Compter par bonds en rythme"
+  "label": "Le tambour qui compte",
+  "intro": "Tizon bat la mesure. Tape les nombres suivants, un par battement.",
+  "description": "Tizon bat la mesure. Tape les nombres suivants, un par battement.",
+  "goal": "Tape le nombre suivant, puis frappe le tambour. Trois battements !",
+  "beat": "Boum",
+  "praise": "Quelle jolie chanson !",
+  "hint": "Le tambour s’arrête au battement {n}. Regarde l’écart entre les deux premiers nombres."
 }

@@ -1,3 +1,10 @@
 {
-  "label": "Last Digit Sort"
+  "label": "Odd Door, Even Door",
+  "intro": "Send each ball through the even door or the odd door.",
+  "description": "Send each ball through the even door or the odd door.",
+  "goal": "Tap a ball, then its door. Look at the last digit.",
+  "even": "Even",
+  "odd": "Odd",
+  "solution": "The odd numbers are {odd}.",
+  "hint": "Only the last digit matters. Can it be shared into pairs?"
 }

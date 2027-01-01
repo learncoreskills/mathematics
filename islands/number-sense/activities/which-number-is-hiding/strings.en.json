@@ -1,4 +1,15 @@
 {
   "label": "Hidden Number",
-  "description": "Find the number hiding between two marks from a clue, and drag it into place."
+  "intro": "A number hides behind the curtain.",
+  "description": "A number hides behind the curtain.",
+  "goal": "Plant a flag for each clue, then type the hidden number.",
+  "gt": "It is greater than {a}.",
+  "lt": "It is less than {b}.",
+  "e0": "It is a whole number ending in 5.",
+  "e1": "It has one decimal digit and ends in 5.",
+  "e2": "It has two decimal digits and ends in 5.",
+  "flagR": "Flag pointing right",
+  "flagL": "Flag pointing left",
+  "hint": "It hides between {a} and {b}. Only one number there fits the last clue.",
+  "praise": "The curtain opens!"
 }

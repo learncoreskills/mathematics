@@ -1,3 +1,11 @@
 {
-  "label": "Population lineup"
+  "label": "La pancarte tachée",
+  "intro": "Un chiffre du tableau des villes est taché. Trouve tous les chiffres qui gardent l’ordre.",
+  "goal": "La plus grande ville d’abord. Touche TOUS les chiffres possibles sous la tache.",
+  "digit": "Chiffre {d}",
+  "praise": "Le tableau brille !",
+  "fails": "Avec {d}, l’ordre est cassé.",
+  "missing": "{d} garde aussi l’ordre.",
+  "answer": "Les chiffres sont {x}.",
+  "description": "Un chiffre du tableau des villes est taché. Trouve tous les chiffres qui gardent l’ordre."
 }

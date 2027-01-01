@@ -1,3 +1,11 @@
 {
-  "label": "Compter le double du double"
+  "label": "Le double du double",
+  "intro": "Tizon peint des empreintes sur le chemin des 2.",
+  "description": "Tizon peint des empreintes sur le chemin des 2.",
+  "goal": "Peins une empreinte sur un nombre sur deux après {s}, pour compter de 4 en 4.",
+  "goal4": "Peins une empreinte sur un nombre sur deux après {s}, pour compter de 4 en 4.",
+  "goal8": "Touche une fois chaque bond de 4 après {s}. Touche deux fois une empreinte sur deux, pour compter de 8 en 8.",
+  "praise": "Deux couches qui brillent !",
+  "hint4": "Groupe les 2 par paires. Peins le deuxième nombre de chaque paire.",
+  "hint8": "Peins d’abord un nombre sur deux, puis mets deux empreintes sur une empreinte sur deux."
 }

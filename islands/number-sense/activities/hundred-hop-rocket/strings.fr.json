@@ -1,3 +1,11 @@
 {
-  "label": "Hundred hop rocket"
+  "label": "La fusée des centaines",
+  "intro": "Pilote la fusée avec Tizon, de 100 en 100.",
+  "description": "Pilote la fusée avec Tizon, de 100 en 100.",
+  "goal": "Propulse jusqu’à la planète au drapeau, puis réponds à la question.",
+  "passed": "Quel numéro as-tu atteint après la {k} poussée ?",
+  "below": "Quel nombre est 2 poussées en dessous de la planète au drapeau ?",
+  "praise": "Atterrissage parfait !",
+  "sol": "poussées : {j}, planète {p}",
+  "hint": "Seul le chiffre des centaines change à chaque poussée."
 }

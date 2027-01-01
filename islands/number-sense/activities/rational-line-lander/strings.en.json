@@ -1,4 +1,12 @@
 {
   "label": "Rational Line Lander",
-  "description": "Land fraction and decimal cards on the right ticks of a number line, negatives included."
+  "intro": "Cut each unit into equal parts, then land both numbers on their ticks.",
+  "goal": "Choose the parts per unit, then place {a} and {b}.",
+  "parts": "Parts per unit",
+  "left": "one tick left",
+  "right": "one tick right",
+  "between": "{v} falls between two ticks. Try another number of parts.",
+  "why": "Count the parts from 0: {v} is not there yet.",
+  "sol": "Use {p} parts per unit.",
+  "description": "Cut each unit into equal parts, then land both numbers on their ticks."
 }

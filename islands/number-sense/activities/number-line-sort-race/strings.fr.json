@@ -1,3 +1,8 @@
 {
-  "label": "Course de rangement sur la droite numérique"
+  "label": "Course de rangement sur la droite numérique",
+  "intro": "Range des fractions, des décimaux et des négatifs.",
+  "description": "Range des fractions, des décimaux et des négatifs.",
+  "goal": "Range les cartes, de la plus petite à la plus grande.",
+  "hint": "Écris chacune en nombre décimal, puis trouve sa place sur la droite.",
+  "praise": "Tizon file le long de la droite !"
 }

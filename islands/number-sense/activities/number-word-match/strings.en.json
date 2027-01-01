@@ -1,3 +1,14 @@
 {
-  "label": "Words to Digits"
+  "label": "Sign Painter's Gaps",
+  "intro": "Finish the number's name on the shop sign with the right unit words.",
+  "goal": "Finish the name of this number.",
+  "gap": "Gap {n}",
+  "thousand": "thousand",
+  "million": "million",
+  "hundred": "hundred",
+  "billion": "billion",
+  "praise": "The paint dries gold!",
+  "look": "Look at the digit groups: each one has its own word.",
+  "answer": "The name is: {words}.",
+  "description": "Finish the number's name on the shop sign with the right unit words."
 }

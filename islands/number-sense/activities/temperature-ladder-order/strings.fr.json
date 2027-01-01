@@ -1,4 +1,12 @@
 {
   "label": "L'échelle des températures",
-  "description": "Mets des températures au-dessus et en dessous de zéro dans l'ordre, du plus froid au plus chaud."
+  "intro": "Range les températures de deux façons.",
+  "description": "Range les températures de deux façons.",
+  "goal": "Remplis les deux échelles. Le bouton change d’échelle.",
+  "t0": "Échelle 1 : de la plus froide à la plus chaude",
+  "t1": "Échelle 2 : de la plus proche de zéro à la plus éloignée",
+  "flip": "Changer d’échelle",
+  "back": "Reprendre la dernière carte",
+  "hint": "Distance à zéro : {list}",
+  "praise": "Les deux échelles brillent !"
 }

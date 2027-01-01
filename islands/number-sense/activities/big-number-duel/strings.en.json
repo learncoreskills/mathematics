@@ -1,4 +1,14 @@
 {
   "label": "Big Number Duel",
-  "description": "Two big numbers face each other: drag the sign that shows which one is bigger."
+  "intro": "Lift the tiles and find the bigger number.",
+  "description": "Lift the tiles and find the bigger number.",
+  "goal": "Which number is bigger? Reveal only as many digits as you need.",
+  "next": "Reveal next digit",
+  "L": "A is bigger",
+  "R": "B is bigger",
+  "same": "Same",
+  "early": "Look a little more.",
+  "hintLen": "Count the tiles: more digits means a bigger number.",
+  "hint": "Compare place by place from the left. The first different digit decides.",
+  "praise": "The winner’s flag goes up!"
 }

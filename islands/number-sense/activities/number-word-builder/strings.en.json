@@ -1,3 +1,6 @@
 {
-  "label": "Number Word Builder"
+  "label": "Number Name Workshop",
+  "intro": "Build the name of the number with word tiles.",
+  "goal": "Tap the word tiles in order to write this number.",
+  "description": "Build the name of the number with word tiles."
 }

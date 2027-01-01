@@ -1,4 +1,9 @@
 {
   "label": "Sign Slip Hunt",
-  "description": "Sort worked divisions into the ones that check out and the ones where a sign slipped."
+  "intro": "Some division facts on the page are wrong. Find them and fix them.",
+  "goal": "Wrong facts: {n}. Tap each one, then type the right answer.",
+  "why": "Multiply back: {e}.",
+  "all": "Check every line by multiplying back.",
+  "sol": "Right answers: {r}",
+  "description": "Some division facts on the page are wrong. Find them and fix them."
 }

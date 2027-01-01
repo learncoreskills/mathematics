@@ -1,4 +1,13 @@
 {
   "label": "Construis un milliard",
-  "description": "Empile des milliers et des millions : complète le nombre manquant pour construire un milliard avec des 1 000."
+  "intro": "Empile des caisses jusqu’à obtenir un bloc géant.",
+  "description": "Empile des caisses jusqu’à obtenir un bloc géant.",
+  "goal": "Construis un bloc de {t} avec des caisses de {u}. Combien de caisses faut-il ?",
+  "more": "Par dix",
+  "less": "Défaire",
+  "crate": "une caisse : {u}",
+  "block": "ton bloc : {v}",
+  "ask": "Nombre de caisses :",
+  "hint": "{h} caisses de {u} font {v}. Continue jusqu’à {t}.",
+  "praise": "Le bloc brille ! C’est le bon nombre de caisses."
 }

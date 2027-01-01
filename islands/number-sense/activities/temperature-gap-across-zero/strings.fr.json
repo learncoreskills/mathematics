@@ -1,3 +1,10 @@
 {
-  "label": "L'écart de température autour de zéro"
+  "label": "L'écart de température autour de zéro",
+  "intro": "Tiens le carnet météo de Tizon.",
+  "description": "Tiens le carnet météo de Tizon.",
+  "goal": "Écris la température après chaque jour. Touche un jour pour y écrire.",
+  "start": "Au départ : {a} °C",
+  "day": "Jour {n} : {c}",
+  "hint": "Jour {n} : pars de {a}, fais {c}.",
+  "praise": "Le carnet météo est tamponné !"
 }

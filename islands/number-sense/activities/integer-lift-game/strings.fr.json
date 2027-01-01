@@ -1,4 +1,9 @@
 {
   "label": "L'ascenseur des entiers",
-  "description": "Lis une carte avec un signe et fais monter ou descendre l'ascenseur, en passant par l'étage zéro, jusqu'au bon étage."
+  "intro": "Choisis les boutons de l’ascenseur pour atteindre le bon étage.",
+  "description": "Choisis les boutons de l’ascenseur pour atteindre le bon étage.",
+  "goal": "Appuie sur {k} boutons, une fois chacun, pour aller de l’étage {a} à l’étage {b}. Puis vérifie.",
+  "start": "Départ : {a}",
+  "target": "Arrivée : {b}",
+  "praise": "Ding ! Les portes s’ouvrent."
 }

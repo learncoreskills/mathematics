@@ -1,4 +1,17 @@
 {
   "label": "Environ combien ?",
-  "description": "Trie des nombres arrondis selon l'arrondi dont ils viennent, comme sur les panneaux et les affiches."
+  "intro": "Arrondis les nombres et peins le panneau.",
+  "description": "Arrondis les nombres et peins le panneau.",
+  "goal": "Place la loupe sur le rang demandé, puis écris le nombre arrondi.",
+  "s0": "{n} billets ont été vendus.",
+  "s1": "{n} personnes vivent dans la région.",
+  "s2": "La bibliothèque possède {n} livres.",
+  "s3": "La forêt compte {n} arbres.",
+  "to1000": "Dis-le au millier près.",
+  "to10000": "Dis-le à la dizaine de mille près.",
+  "to1000000": "Dis-le au million près.",
+  "left": "Loupe à gauche",
+  "right": "Loupe à droite",
+  "hint": "Il est entre {a} et {b}. Lequel est le plus proche ?",
+  "praise": "Le panneau est accroché !"
 }

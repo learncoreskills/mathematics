@@ -1,4 +1,10 @@
 {
   "label": "La machine à diviser et vérifier",
-  "description": "Divise deux entiers, puis multiplie en retour dans la machine pour vérifier."
+  "intro": "Tape la réponse, puis teste-la dans le vérificateur en multipliant.",
+  "goal": "Trouve le nombre manquant. Teste-le dans le vérificateur avant de vérifier.",
+  "drop": "⚙️ Mettre dans le vérificateur",
+  "empty": "Vérificateur : en attente",
+  "why": "Le vérificateur donne {r}, mais il faut {a}. Mêmes signes : positif ; signes différents : négatif.",
+  "sol": "{e}",
+  "description": "Tape la réponse, puis teste-la dans le vérificateur en multipliant."
 }

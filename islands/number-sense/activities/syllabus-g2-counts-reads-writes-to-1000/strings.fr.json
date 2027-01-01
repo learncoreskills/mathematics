@@ -1,3 +1,9 @@
 {
-  "label": "Compter jusqu'à 1 000"
+  "label": "Les bornes du chemin",
+  "intro": "Tizon trotte sur la route. Complète les panneaux vides.",
+  "description": "Tizon trotte sur la route. Complète les panneaux vides.",
+  "goal": "Des panneaux sont vides. Touche un panneau vide et tape son nombre.",
+  "praise": "Tous les panneaux sont allumés !",
+  "more": "Chaque panneau compte {n} de plus que le précédent.",
+  "less": "Chaque panneau compte {n} de moins que le précédent."
 }

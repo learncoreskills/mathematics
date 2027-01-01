@@ -1,3 +1,13 @@
 {
-  "label": "Le compteur"
+  "label": "Le compteur",
+  "intro": "Tizon roule dans la petite voiture. Tourne les molettes.",
+  "description": "Tizon roule dans la petite voiture. Tourne les molettes.",
+  "goal": "La voiture affiche {n}. Tourne les molettes pour afficher le nombre suivant.",
+  "goalBack": "La voiture affiche {n}. Tourne les molettes pour afficher le nombre d’avant.",
+  "praise": "Tut tut ! C’est ça.",
+  "roll": "Compte un de plus. Quand une molette passe de 9 à 0, celle de gauche monte de 1.",
+  "rollBack": "Compte un de moins. Quand une molette passe de 0 à 9, celle de gauche descend de 1.",
+  "p0": "Centaines",
+  "p1": "Dizaines",
+  "p2": "Unités"
 }

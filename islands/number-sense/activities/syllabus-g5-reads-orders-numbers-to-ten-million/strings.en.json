@@ -1,3 +1,11 @@
 {
-  "label": "Numbers to Ten Million"
+  "label": "Numbers to Ten Million",
+  "intro": "Sort big numbers into thousands, millions and billions.",
+  "description": "Sort big numbers into thousands, millions and billions.",
+  "goal": "Put each number in the bin of its biggest group.",
+  "t": "thousands",
+  "m": "millions",
+  "b": "billions",
+  "hint": "Look at the underlined group, then count the groups of three after it.",
+  "praise": "The bins hum! All sorted."
 }

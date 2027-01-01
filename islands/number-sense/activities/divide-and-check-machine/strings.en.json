@@ -1,4 +1,10 @@
 {
   "label": "Divide and Check Machine",
-  "description": "Divide two integers, then multiply back in the machine to check the answer."
+  "intro": "Type the answer, then test it in the checker by multiplying back.",
+  "goal": "Find the missing number. Test it in the checker before you press Check.",
+  "drop": "⚙️ Drop in the checker",
+  "empty": "Checker: waiting",
+  "why": "The checker gives {r}, but we need {a}. Same signs give a positive, different signs a negative.",
+  "sol": "{e}",
+  "description": "Type the answer, then test it in the checker by multiplying back."
 }

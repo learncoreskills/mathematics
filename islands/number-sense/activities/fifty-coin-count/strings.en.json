@@ -1,3 +1,10 @@
 {
-  "label": "Fifty Coin Count"
+  "label": "Treasure Chest Coins",
+  "intro": "Tizon guards the chest. Put the coins in and work out the total.",
+  "description": "Tizon guards the chest. Put the coins in and work out the total.",
+  "goal": "Tap every coin into the chest, then type how much it holds.",
+  "has": "Already inside: {n}",
+  "empty": "The chest is empty",
+  "praise": "The chest closes with a clunk!",
+  "hint": "Count on coin by coin: add 50 or 100 each time."
 }

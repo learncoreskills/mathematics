@@ -1,3 +1,15 @@
 {
-  "label": "Bigger number duel"
+  "label": "Duel des cartes à placer",
+  "intro": "Place tes cartes une à une pour battre le nombre de ton rival.",
+  "bigger": "Place toutes les cartes pour faire un nombre plus grand que celui du rival.",
+  "least": "Fais le plus petit nombre qui reste plus grand que celui du rival.",
+  "rival": "Rival",
+  "slot": "Place {n}",
+  "again": "Recommencer",
+  "praise": "Ta tour est la plus haute !",
+  "look": "Compare depuis la gauche. Le premier chiffre différent décide.",
+  "tight": "Tu bats le rival, mais un nombre plus petit le bat aussi.",
+  "short": "Place d’abord toutes les cartes.",
+  "answer": "Un nombre gagnant : {x}.",
+  "description": "Place tes cartes une à une pour battre le nombre de ton rival."
 }

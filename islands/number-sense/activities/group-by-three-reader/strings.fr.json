@@ -1,3 +1,14 @@
 {
-  "label": "Lecteur des groupes de trois"
+  "label": "Nomme les tranches",
+  "intro": "Donne son nom à chaque tranche de trois chiffres, puis trouve la valeur d’un chiffre.",
+  "goal": "Nomme chaque tranche. Puis tape la valeur du premier chiffre du cadre épais.",
+  "thousand": "mille",
+  "million": "million",
+  "billion": "milliard",
+  "group": "Tranche {g}",
+  "praise": "Les étiquettes s’allument !",
+  "look": "Compte les tranches depuis la droite : unités, mille, millions, milliards.",
+  "value": "Les noms sont justes. Regarde la position du chiffre encadré.",
+  "answer": "La valeur est {x}.",
+  "description": "Donne son nom à chaque tranche de trois chiffres, puis trouve la valeur d’un chiffre."
 }

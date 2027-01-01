@@ -1,3 +1,8 @@
 {
-  "label": "Count Back Bridge the Hundred"
+  "label": "Bridge Planks",
+  "intro": "The bridge counts backwards. Put the missing planks back so Tizon can cross.",
+  "description": "The bridge counts backwards. Put the missing planks back so Tizon can cross.",
+  "goal": "Count back by ones. Tap a plank, then tap its gap.",
+  "praise": "The bridge is whole. Tizon crosses!",
+  "hint": "Each plank is 1 less than the one before. Read the bridge from the first plank."
 }

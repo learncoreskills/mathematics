@@ -1,3 +1,10 @@
 {
-  "label": "Trier par chiffre des unités"
+  "label": "Porte paire, porte impaire",
+  "intro": "Envoie chaque boule par la porte des pairs ou des impairs.",
+  "description": "Envoie chaque boule par la porte des pairs ou des impairs.",
+  "goal": "Touche une boule, puis sa porte. Regarde le dernier chiffre.",
+  "even": "Pair",
+  "odd": "Impair",
+  "solution": "Les nombres impairs sont {odd}.",
+  "hint": "Seul le dernier chiffre compte. Peut-on en faire des paires ?"
 }

@@ -1,3 +1,10 @@
 {
-  "label": "Numbers in Digits, Words & Expanded Form"
+  "label": "Fix the Numeria Sign",
+  "intro": "One board of the signpost is wrong. Find it and fix it.",
+  "description": "One board of the signpost is wrong. Find it and fix it.",
+  "goal": "One board does not match the others. Tap it, then fix it.",
+  "tap": "Tap the wrong board.",
+  "solution": "All three boards say {n}: {w}.",
+  "fix": "Right board. Count the blocks: {h} hundreds, {t} tens, {o} ones.",
+  "board": "Look again: which board is different? The blocks show {h} hundreds, {t} tens, {o} ones."
 }

@@ -1,3 +1,11 @@
 {
-  "label": "Halfway hunt"
+  "label": "Chasse au milieu",
+  "intro": "Porte la lanterne exactement au milieu des deux repères.",
+  "move": "Place la lanterne exactement au milieu.",
+  "type": "Tape le nombre exactement au milieu.",
+  "praise": "Les deux moitiés sont égales !",
+  "look": "Depuis la gauche : {a}. Depuis la droite : {b}. Les moitiés doivent être égales.",
+  "half": "Chaque moitié vaut {h}.",
+  "answer": "Le milieu est {x}.",
+  "description": "Porte la lanterne exactement au milieu des deux repères."
 }

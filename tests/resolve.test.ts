@@ -97,7 +97,7 @@ describe("resolveExercises", () => {
 
   it("clamps a grade the activity does not offer into its own tiers", () => {
     const out = resolveExercises(found, allCompetencies, new Map(), order);
-    const tug = out.find((e) => e.pluginId === "sign-rules-tug-of-war")!;
+    const tug = out.find((e) => e.pluginId === "number-sense-odd-even")!;
     expect(tug.createSession(6, 1).questions.length).toBeGreaterThan(0);
   });
 

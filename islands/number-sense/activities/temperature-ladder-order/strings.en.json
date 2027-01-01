@@ -1,4 +1,12 @@
 {
   "label": "Temperature Ladder",
-  "description": "Put temperatures above and below zero in order, from the coldest to the warmest."
+  "intro": "Order the temperatures two ways.",
+  "description": "Order the temperatures two ways.",
+  "goal": "Fill both ladders. Use the switch to change ladder.",
+  "t0": "Ladder 1: coldest to warmest",
+  "t1": "Ladder 2: closest to zero to farthest",
+  "flip": "Switch ladder",
+  "back": "Take back the last card",
+  "hint": "Distance from zero: {list}",
+  "praise": "Both ladders glow!"
 }

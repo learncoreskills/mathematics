@@ -1,4 +1,12 @@
 {
   "label": "Hop the Line",
-  "description": "Work out sums like −3 + 5 and 2 − 6 by hopping on the line, then write the result with its sign."
+  "intro": "Hop along the number line.",
+  "description": "Hop along the number line.",
+  "goal": "Set the arrow’s direction and length, then move the marker to where Tizon lands.",
+  "len": "Length",
+  "left": "⬅ left",
+  "right": "right ➡",
+  "land": "Start at {a}. Where do you land?",
+  "hint": "Adding a positive goes right, adding a negative goes left. Subtracting goes the other way.",
+  "praise": "The arrow flies! Tizon lands."
 }

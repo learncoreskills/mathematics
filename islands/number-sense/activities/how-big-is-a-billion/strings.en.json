@@ -1,3 +1,24 @@
 {
-  "label": "Billion Ladder"
+  "label": "Zero Ladder to a Billion",
+  "intro": "Climb the ladder three zeros at a time, then count how many small ones make the big one.",
+  "goal": "Climb to 1 {big}. How many {small} make it?",
+  "up": "+000",
+  "down": "−000",
+  "r0": "one",
+  "r1": "thousand",
+  "r2": "million",
+  "r3": "billion",
+  "s10": "tens",
+  "s100": "hundreds",
+  "s1000": "thousands",
+  "s10000": "ten thousands",
+  "s100000": "hundred thousands",
+  "s1000000": "millions",
+  "s10000000": "ten millions",
+  "s100000000": "hundred millions",
+  "praise": "The rung glows!",
+  "climb": "First climb to the right rung.",
+  "look": "Count the zeros in threes: {big} has {a}, one of the small ones has {b}.",
+  "answer": "The answer is {x}.",
+  "description": "Climb the ladder three zeros at a time, then count how many small ones make the big one."
 }

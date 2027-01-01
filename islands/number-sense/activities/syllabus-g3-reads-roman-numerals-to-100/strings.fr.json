@@ -1,3 +1,11 @@
 {
-  "label": "Chiffres romains jusqu'à 100"
+  "label": "Coupe la pierre romaine",
+  "intro": "Coupe le nombre romain en morceaux et additionne-les.",
+  "goal": "Coupe la pierre en morceaux. Écris la valeur de chacun, puis le total.",
+  "total": "Total",
+  "part": "Valeur de {p}",
+  "cut": "Couper après la lettre {n}",
+  "why": "Une petite lettre avant une grande se soustrait : garde ces deux lettres ensemble.",
+  "whyOne": "Une seule lettre : lis sa valeur.",
+  "description": "Coupe le nombre romain en morceaux et additionne-les."
 }

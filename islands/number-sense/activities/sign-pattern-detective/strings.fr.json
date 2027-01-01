@@ -1,4 +1,9 @@
 {
-  "label": "Détective des motifs de signes",
-  "description": "Prolonge une table de multiplication au-delà de zéro et découvre pourquoi − fois − donne +."
+  "label": "Détective des signes",
+  "intro": "Suis la régularité après zéro et complète le tableau.",
+  "goal": "Complète les trois lignes vides. Touche une ligne, puis tape.",
+  "why": "D’une ligne à la suivante, ajoute {d}.",
+  "row": "Ligne {e}",
+  "sol": "Les produits manquants sont {r}.",
+  "description": "Suis la régularité après zéro et complète le tableau."
 }

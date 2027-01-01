@@ -1,4 +1,12 @@
 {
   "label": "Atterrissage sur la droite",
-  "description": "Dépose des cartes de fractions et de décimaux sur les bonnes graduations, négatifs compris."
+  "intro": "Partage chaque unité en parts égales, puis pose les deux nombres sur leurs traits.",
+  "goal": "Choisis les parts par unité, puis place {a} et {b}.",
+  "parts": "Parts par unité",
+  "left": "un trait à gauche",
+  "right": "un trait à droite",
+  "between": "{v} tombe entre deux traits. Essaie un autre nombre de parts.",
+  "why": "Compte les parts à partir de 0 : {v} n’est pas encore à sa place.",
+  "sol": "Prends {p} parts par unité.",
+  "description": "Partage chaque unité en parts égales, puis pose les deux nombres sur leurs traits."
 }

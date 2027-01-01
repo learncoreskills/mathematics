@@ -1,4 +1,13 @@
 {
-  "label": "L'écart de l'ascenseur",
-  "description": "Associe chaque trajet d'ascenseur, au-dessus et au-dessous du sol, au nombre d'étages parcourus."
+  "label": "L’écart des ascenseurs",
+  "intro": "Deux ascenseurs vont d’un étage à l’autre, au-dessus et sous le sol. Lequel va le plus loin ?",
+  "goal": "Quel ascenseur va le plus loin ? Puis tape le plus grand nombre d’étages.",
+  "a": "● Ascenseur A",
+  "b": "■ Ascenseur B",
+  "same": "Pareil",
+  "floors": "Étages parcourus",
+  "ground": "sol 0",
+  "why": "Compte étage par étage : A fait {x} étages, B en fait {y}.",
+  "sol": "A fait {x} étages, B en fait {y}.",
+  "description": "Deux ascenseurs vont d’un étage à l’autre, au-dessus et sous le sol. Lequel va le plus loin ?"
 }

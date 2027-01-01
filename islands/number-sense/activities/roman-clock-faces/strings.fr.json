@@ -1,3 +1,10 @@
 {
-  "label": "Roman clock faces"
+  "label": "L’horloge romaine",
+  "intro": "Remets les chiffres romains manquants sur l’horloge.",
+  "description": "Remets les chiffres romains manquants sur l’horloge.",
+  "goal": "Touche un chiffre romain, puis sa place vide sur l’horloge.",
+  "goalDigits": "Couvre chaque nombre en pointillés avec son chiffre romain.",
+  "space": "Place vide {n}",
+  "note": "Beaucoup d’horloges écrivent 4 ainsi : IIII. Ici, c’est IV.",
+  "hint": "Compte les places autour de l’horloge, en partant juste après le haut."
 }

@@ -1,4 +1,16 @@
 {
-  "label": "Order the Rationals",
-  "description": "Order mixed fractions, decimals and negatives from smallest to biggest or the reverse."
+  "label": "Robot's Reef Claim",
+  "intro": "The diving robot says which spot is higher. Is it right, and why?",
+  "description": "Decide whether the robot compared two numbers correctly, and say why.",
+  "goal": "Stretch the tape to check the claim, answer, then pick the rule.",
+  "claim": "🤖 “{a} is higher than {b}.”",
+  "stretch": "📏 {v}",
+  "accept": "✔ Accept",
+  "reject": "✘ Reject",
+  "near": "Two negatives: the one nearer 0 is higher.",
+  "sign": "A positive is always higher than a negative.",
+  "big": "Two positives: the one farther from 0 is higher.",
+  "why": "Look at the line: the higher number is {v}.",
+  "rule": "Your verdict is right. Look at the two signs to pick the rule.",
+  "sol": "{v} is higher. {r}"
 }

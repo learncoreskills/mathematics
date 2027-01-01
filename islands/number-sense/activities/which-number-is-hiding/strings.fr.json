@@ -1,4 +1,15 @@
 {
   "label": "Le nombre caché",
-  "description": "Trouve le nombre caché entre deux repères grâce à un indice, et glisse-le à sa place."
+  "intro": "Un nombre se cache derrière le rideau.",
+  "description": "Un nombre se cache derrière le rideau.",
+  "goal": "Plante un drapeau pour chaque indice, puis écris le nombre caché.",
+  "gt": "Il est plus grand que {a}.",
+  "lt": "Il est plus petit que {b}.",
+  "e0": "C’est un entier qui finit par 5.",
+  "e1": "Il a un chiffre après la virgule et finit par 5.",
+  "e2": "Il a deux chiffres après la virgule et finit par 5.",
+  "flagR": "Drapeau vers la droite",
+  "flagL": "Drapeau vers la gauche",
+  "hint": "Il se cache entre {a} et {b}. Un seul nombre y convient au dernier indice.",
+  "praise": "Le rideau s’ouvre !"
 }

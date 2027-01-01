@@ -1,3 +1,13 @@
 {
-  "label": "La marche depuis zéro"
+  "label": "La marche depuis zéro",
+  "intro": "Zéro est un miroir. Va poser le drapeau opposé.",
+  "description": "Zéro est un miroir. Va poser le drapeau opposé.",
+  "goal": "Place le repère sur l’opposé du drapeau. Puis écris à quelle distance de zéro ils sont.",
+  "goalD": "Un drapeau est à {d} pas {side} de zéro. Place le repère sur son opposé. Puis écris le nombre du drapeau.",
+  "left": "à gauche",
+  "right": "à droite",
+  "ask": "Pas depuis zéro :",
+  "askD": "Le nombre du drapeau :",
+  "hint": "Compte les pas de 0 au drapeau, puis fais-en autant de l’autre côté.",
+  "praise": "Les reflets se rejoignent !"
 }

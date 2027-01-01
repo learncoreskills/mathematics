@@ -1,3 +1,10 @@
 {
-  "label": "Roman Clock"
+  "label": "Roman Clock Puzzle",
+  "intro": "Put the missing Roman numerals back on the clock.",
+  "description": "Put the missing Roman numerals back on the clock.",
+  "goal": "Tap a numeral, then its empty place on the clock.",
+  "goalDigits": "Cover each dashed number with its Roman numeral.",
+  "space": "Empty place {n}",
+  "note": "Many clocks write 4 as IIII. Here it is IV.",
+  "hint": "Count the places round the clock, starting just after the top."
 }

@@ -1,3 +1,10 @@
 {
-  "label": "Zoom Line Lander"
+  "label": "Zoom Line Lander",
+  "intro": "Zoom in on the line, step by step, and land on the number.",
+  "goal": "Land on {n}: pick the part, then zoom in.",
+  "goalZoom": "The line is already zoomed. Land on {n}: pick the part it is in.",
+  "back": "Zoom back out",
+  "part": "Part {n} of 10",
+  "path": "Zoom like this: {p}.",
+  "description": "Zoom in on the line, step by step, and land on the number."
 }

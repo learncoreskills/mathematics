@@ -1,3 +1,12 @@
 {
-  "label": "Big Number Slide"
+  "label": "Block Board Reader",
+  "intro": "Read the blocks on the board and type the number.",
+  "description": "Read the blocks on the board and type the number.",
+  "goal": "Which number do the blocks make?",
+  "thousands": "thousands",
+  "hundreds": "hundreds",
+  "tens": "tens",
+  "ones": "ones",
+  "solution": "The blocks make {n}.",
+  "hint": "Write one digit for each column: thousands, hundreds, tens, ones. An empty column is 0."
 }

@@ -1,4 +1,15 @@
 {
-  "label": "Tri des familles de nombres",
-  "description": "Dépose chaque nombre dans sa plus petite famille : naturel, entier, fraction ou pas une fraction."
+  "label": "Les anneaux des familles",
+  "intro": "Place chaque nombre dans le plus petit anneau qui le contient.",
+  "goal": "Touche un nombre, puis son plus petit anneau.",
+  "nat": "Entiers naturels 0, 1, 2, …",
+  "int": "Entiers relatifs",
+  "rat": "Nombres rationnels",
+  "irr": "Pas une fraction",
+  "whyfrac": "{v} peut s’écrire {f}.",
+  "whyirr": "{v} ne s’écrit pas en fraction : ses décimales ne finissent pas et ne se répètent pas.",
+  "whyint": "{v} est un entier, mais négatif : pas dans 0, 1, 2, …",
+  "whynat": "{v} fait partie de 0, 1, 2, …",
+  "sol": "{r}",
+  "description": "Place chaque nombre dans le plus petit anneau qui le contient."
 }

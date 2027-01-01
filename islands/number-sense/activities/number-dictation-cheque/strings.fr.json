@@ -1,3 +1,12 @@
 {
-  "label": "Dictée de nombres"
+  "label": "Le chèque de la banque",
+  "intro": "Tizon est le banquier. Écoute la somme et écris-la en chiffres.",
+  "description": "Tizon est le banquier. Écoute la somme et écris-la en chiffres.",
+  "goal": "Écoute la somme, puis écris-la sur le chèque.",
+  "hear": "Écouter",
+  "bank": "Banque des nombres",
+  "praise": "Tamponné !",
+  "said": "Tu as entendu",
+  "typed": "Tu as écrit",
+  "hint": "Compare les centaines, les dizaines et les unités."
 }

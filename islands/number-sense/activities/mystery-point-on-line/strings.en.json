@@ -1,3 +1,11 @@
 {
-  "label": "Mystery Point on Line"
+  "label": "Mystery Flag on the Road",
+  "intro": "A flag stands on the road. Which number is it?",
+  "description": "A flag stands on the road. Which number is it?",
+  "goal": "Which number is at the flag? Type it.",
+  "road": "Road with number marks and a flag",
+  "solution": "The flag is at {n}.",
+  "hint1": "Each mark is a jump of {s}. Count from 0.",
+  "hint2": "Each mark is a jump of {s}. Count from 0 or from 500.",
+  "hint3": "Each small mark is a jump of {s}. Count from the hundred before the flag."
 }

@@ -1,3 +1,9 @@
 {
-  "label": "Skip-Count Track"
+  "label": "Drum the Count",
+  "intro": "Tizon taps the beat. Type the next numbers, one beat each.",
+  "description": "Tizon taps the beat. Type the next numbers, one beat each.",
+  "goal": "Type the next number, then hit the drum. Three beats!",
+  "beat": "Beat",
+  "praise": "What a song!",
+  "hint": "The drum stops at beat {n}. Check the step between the first two numbers."
 }

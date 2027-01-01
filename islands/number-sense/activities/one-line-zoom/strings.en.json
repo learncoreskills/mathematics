@@ -1,4 +1,8 @@
 {
   "label": "One Line for All",
-  "description": "Put fractions, decimals and whole numbers on one line, in the right order."
+  "intro": "Match decimals to fractions on one line.",
+  "description": "Match decimals to fractions on one line.",
+  "goal": "Tap a card, then the mark with the same value.",
+  "hint": "Cut both into hundredths: {list}",
+  "praise": "The pairs merge!"
 }

@@ -1,3 +1,11 @@
 {
-  "label": "Nombres jusqu'à dix millions"
+  "label": "Nombres jusqu'à dix millions",
+  "intro": "Range les grands nombres : milliers, millions ou milliards.",
+  "description": "Range les grands nombres : milliers, millions ou milliards.",
+  "goal": "Mets chaque nombre dans la case de son plus grand groupe.",
+  "t": "milliers",
+  "m": "millions",
+  "b": "milliards",
+  "hint": "Regarde le groupe souligné, puis compte les groupes de trois qui le suivent.",
+  "praise": "Les cases ronronnent ! Tout est rangé."
 }

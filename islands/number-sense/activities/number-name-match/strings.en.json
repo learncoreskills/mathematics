@@ -1,3 +1,9 @@
 {
-  "label": "Number Name Match"
+  "label": "Three-Way Number Cards",
+  "intro": "Find the digits, the words and the sum that show the same number.",
+  "description": "Find the digits, the words and the sum that show the same number.",
+  "goal": "Turn over three cards that show the same number. Find them all, then Check.",
+  "card": "Card {n}",
+  "praise": "All the triples!",
+  "hint": "Keep turning cards: each number has digits, words and a sum."
 }

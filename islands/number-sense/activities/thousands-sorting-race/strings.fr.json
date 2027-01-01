@@ -1,3 +1,8 @@
 {
-  "label": "Course de tri des milliers"
+  "label": "Glisse-la à sa place",
+  "intro": "Place les nouvelles pierres au bon endroit dans la rangée.",
+  "goal": "Touche une nouvelle pierre, puis sa place. Du plus petit au plus grand.",
+  "gap": "Place {n}",
+  "why": "{a} est plus grand que {b}. Compare-les rang par rang.",
+  "description": "Place les nouvelles pierres au bon endroit dans la rangée."
 }

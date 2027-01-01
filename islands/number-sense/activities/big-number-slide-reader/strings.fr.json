@@ -1,3 +1,12 @@
 {
-  "label": "Big number slide reader"
+  "label": "Le tableau des blocs",
+  "intro": "Lis les blocs du tableau et écris le nombre.",
+  "description": "Lis les blocs du tableau et écris le nombre.",
+  "goal": "Quel nombre les blocs forment-ils ?",
+  "thousands": "milliers",
+  "hundreds": "centaines",
+  "tens": "dizaines",
+  "ones": "unités",
+  "solution": "Les blocs font {n}.",
+  "hint": "Écris un chiffre par colonne : milliers, centaines, dizaines, unités. Une colonne vide vaut 0."
 }

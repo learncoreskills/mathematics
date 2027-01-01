@@ -1,3 +1,9 @@
 {
-  "label": "Associer les nombres et leurs noms"
+  "label": "Les cartes en trio",
+  "intro": "Trouve les chiffres, les mots et la somme qui montrent le même nombre.",
+  "description": "Trouve les chiffres, les mots et la somme qui montrent le même nombre.",
+  "goal": "Retourne trois cartes du même nombre. Trouve tous les trios, puis vérifie.",
+  "card": "Carte {n}",
+  "praise": "Tous les trios !",
+  "hint": "Continue à retourner les cartes : chaque nombre a des chiffres, des mots et une somme."
 }

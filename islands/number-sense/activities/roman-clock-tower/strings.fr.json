@@ -1,3 +1,10 @@
 {
-  "label": "Roman clock tower"
+  "label": "La frise de l’horloge",
+  "intro": "Chaque monument porte son année en chiffres romains. Range-les du plus ancien au plus récent.",
+  "goal": "L’année la plus ancienne d’abord.",
+  "monument": "Monument de l’an {y}",
+  "praise": "Les cloches sonnent !",
+  "look": "Voici les années en chiffres.",
+  "answer": "L’ordre est {x}.",
+  "description": "Chaque monument porte son année en chiffres romains. Range-les du plus ancien au plus récent."
 }

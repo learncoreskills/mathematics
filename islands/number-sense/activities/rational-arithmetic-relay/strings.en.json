@@ -1,4 +1,8 @@
 {
   "label": "Rational Arithmetic Relay",
-  "description": "Follow a temperature or sea level through rises and falls of decimals, one leg at a time."
+  "intro": "Change both numbers to the same form, then pass the baton with the answer.",
+  "goal": "Work out the sum. Tap the converter tiles if you like.",
+  "why": "On the line: start at {a}, then jump {b}.",
+  "sol": "The answer is {r}.",
+  "description": "Change both numbers to the same form, then pass the baton with the answer."
 }

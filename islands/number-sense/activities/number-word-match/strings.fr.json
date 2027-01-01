@@ -1,3 +1,14 @@
 {
-  "label": "Number word match"
+  "label": "Les trous de l’enseigne",
+  "intro": "Complète le nom du nombre sur l’enseigne avec les bons mots.",
+  "goal": "Complète le nom de ce nombre.",
+  "gap": "Trou {n}",
+  "thousand": "mille",
+  "million": "million",
+  "hundred": "cent",
+  "billion": "milliard",
+  "praise": "La peinture sèche en doré !",
+  "look": "Regarde les tranches de chiffres : chacune a son mot.",
+  "answer": "Le nom est : {words}.",
+  "description": "Complète le nom du nombre sur l’enseigne avec les bons mots."
 }

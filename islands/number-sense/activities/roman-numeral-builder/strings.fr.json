@@ -1,3 +1,11 @@
 {
-  "label": "Roman numeral builder"
+  "label": "Les pierres romaines",
+  "intro": "Construis des nombres avec les pierres romaines I, V et X.",
+  "description": "Construis des nombres avec les pierres romaines I, V et X.",
+  "goal": "Écris {n} en chiffres romains avec les pierres.",
+  "off": "Enlever",
+  "solution": "{n} s’écrit {r}.",
+  "four": "Jamais quatre I de suite. Mets I avant V pour enlever un : IV.",
+  "many": "Trop de pierres identiques. Prends une pierre plus grande.",
+  "hint": "Additionne du plus grand au plus petit. Un petit avant un grand se soustrait."
 }

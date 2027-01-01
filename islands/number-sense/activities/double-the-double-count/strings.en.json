@@ -1,3 +1,11 @@
 {
-  "label": "Double the Double Count"
+  "label": "Double the Double",
+  "intro": "Tizon paints footprints on the path of 2s.",
+  "description": "Tizon paints footprints on the path of 2s.",
+  "goal": "Paint a footprint on every second number after {s}, to count by 4s.",
+  "goal4": "Paint a footprint on every second number after {s}, to count by 4s.",
+  "goal8": "Tap once for every 4 after {s}. Tap twice on every second footprint, to count by 8s.",
+  "praise": "Two glowing layers!",
+  "hint4": "Group the 2s in pairs. Paint the second number of each pair.",
+  "hint8": "First paint every second number, then give two footprints to every second painted one."
 }

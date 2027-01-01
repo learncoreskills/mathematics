@@ -1,3 +1,8 @@
 {
-  "label": "Sauts du thermomètre"
+  "label": "Les drapeaux du thermomètre",
+  "intro": "Accroche les drapeaux de température sur le thermomètre.",
+  "goal": "Touche un drapeau, puis sa place. Le plus froid va en bas.",
+  "slot": "Place {n} en partant du bas",
+  "why": "Regarde les repères : plus il fait froid, plus c'est bas.",
+  "description": "Accroche les drapeaux de température sur le thermomètre."
 }

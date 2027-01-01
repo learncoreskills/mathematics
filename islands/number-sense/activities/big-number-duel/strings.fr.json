@@ -1,4 +1,14 @@
 {
   "label": "Duel de grands nombres",
-  "description": "Deux grands nombres s'affrontent : glisse le signe qui montre le plus grand."
+  "intro": "Soulève les tuiles et trouve le plus grand nombre.",
+  "description": "Soulève les tuiles et trouve le plus grand nombre.",
+  "goal": "Quel nombre est le plus grand ? Dévoile seulement les chiffres utiles.",
+  "next": "Chiffre suivant",
+  "L": "A est plus grand",
+  "R": "B est plus grand",
+  "same": "Égaux",
+  "early": "Regarde encore un peu.",
+  "hintLen": "Compte les tuiles : plus de chiffres, c’est plus grand.",
+  "hint": "Compare rang par rang depuis la gauche. Le premier chiffre différent décide.",
+  "praise": "Le drapeau du vainqueur se lève !"
 }

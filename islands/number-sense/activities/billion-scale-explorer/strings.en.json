@@ -1,4 +1,13 @@
 {
   "label": "Build a Billion",
-  "description": "Stack thousands and millions: fill the missing number to build a billion out of 1 000s."
+  "intro": "Stack crates until they make a huge block.",
+  "description": "Stack crates until they make a huge block.",
+  "goal": "Build a block of {t} with crates of {u}. How many crates does it take?",
+  "more": "Ten together",
+  "less": "Take apart",
+  "crate": "one crate: {u}",
+  "block": "your block: {v}",
+  "ask": "Number of crates:",
+  "hint": "{h} crates of {u} make {v}. Keep going up to {t}.",
+  "praise": "The block gleams! That many crates."
 }

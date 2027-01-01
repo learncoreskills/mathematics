@@ -1,3 +1,12 @@
 {
-  "label": "Number Dictation Cheque"
+  "label": "Cheque from the Number Bank",
+  "intro": "Tizon is the banker. Listen to the amount and write it in digits.",
+  "description": "Tizon is the banker. Listen to the amount and write it in digits.",
+  "goal": "Listen to the amount, then write it on the cheque.",
+  "hear": "Listen",
+  "bank": "Number Bank",
+  "praise": "Stamped!",
+  "said": "You heard",
+  "typed": "You wrote",
+  "hint": "Compare the hundreds, tens and ones."
 }

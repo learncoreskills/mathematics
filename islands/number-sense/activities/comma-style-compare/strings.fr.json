@@ -1,3 +1,12 @@
 {
-  "label": "Comma style compare"
+  "label": "Place les virgules",
+  "intro": "Place les virgules dans le même nombre de deux façons : indienne et internationale. La virgule sépare ici les groupes.",
+  "goal": "Touche un chiffre pour mettre une virgule après lui, dans les deux lignes.",
+  "indian": "À l’indienne (lakh, crore)",
+  "world": "À l’internationale (mille, million)",
+  "after": "{row} : virgule après le chiffre {i}",
+  "praise": "Les deux lignes sont tamponnées !",
+  "look": "À l’indienne : 3 chiffres à droite, puis par 2. Internationale : par 3.",
+  "answer": "{a} et {b}.",
+  "description": "Place les virgules dans le même nombre de deux façons : indienne et internationale. La virgule sépare ici les groupes."
 }

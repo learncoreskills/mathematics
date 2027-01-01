@@ -1,3 +1,11 @@
 {
-  "label": "Négatifs et intervalles autour de zéro"
+  "label": "Négatifs et intervalles autour de zéro",
+  "intro": "Quels nombres passent la porte ?",
+  "description": "Quels nombres passent la porte ?",
+  "goal": "Touche toutes les cartes qui sont dans la porte, puis vérifie.",
+  "in": "De {a} à {b}, les deux bouts compris.",
+  "noA": "De {a} à {b}. {a} n’est pas compris.",
+  "noB": "De {a} à {b}. {b} n’est pas compris.",
+  "hint": "Cherche chaque carte sur la droite. Un point plein compte, un point vide ne compte pas.",
+  "praise": "La porte se ferme : tout est dedans !"
 }

@@ -1,3 +1,10 @@
 {
-  "label": "Temperature Gap Across Zero"
+  "label": "Temperature Gap Across Zero",
+  "intro": "Keep Tizon’s weather log.",
+  "description": "Keep Tizon’s weather log.",
+  "goal": "Type the temperature after each day. Tap a day to write in it.",
+  "start": "At the start: {a} °C",
+  "day": "Day {n}: {c}",
+  "hint": "Day {n}: start at {a}, move {c}.",
+  "praise": "The weather log is stamped!"
 }

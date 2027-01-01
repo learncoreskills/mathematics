@@ -1,3 +1,7 @@
 {
-  "label": "La grenouille qui compte par bonds"
+  "label": "Les bonds de la grenouille",
+  "intro": "Trouve où la grenouille atterrit.",
+  "goal": "La grenouille part de {a} et fait {n} bonds de {s}. Sur quel nombre atterrit-elle ?",
+  "why": "Ajoute {s} à chaque bond.",
+  "description": "Trouve où la grenouille atterrit."
 }

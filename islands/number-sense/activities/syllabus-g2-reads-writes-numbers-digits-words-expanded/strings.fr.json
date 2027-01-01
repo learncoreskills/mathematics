@@ -1,3 +1,10 @@
 {
-  "label": "Nombres en chiffres, en lettres, décomposés"
+  "label": "Répare le panneau de Numéria",
+  "intro": "Une pancarte est fausse. Trouve-la et répare-la.",
+  "description": "Une pancarte est fausse. Trouve-la et répare-la.",
+  "goal": "Une pancarte ne va pas avec les autres. Touche-la, puis corrige-la.",
+  "tap": "Touche la pancarte fausse.",
+  "solution": "Les trois pancartes disent {n} : {w}.",
+  "fix": "C’est la bonne pancarte. Compte les blocs : centaines {h}, dizaines {t}, unités {o}.",
+  "board": "Regarde encore : quelle pancarte est différente ? Les blocs montrent : centaines {h}, dizaines {t}, unités {o}."
 }

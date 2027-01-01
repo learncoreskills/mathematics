@@ -1,4 +1,17 @@
 {
   "label": "Arrondis le titre",
-  "description": "Réécris un nombre d'actualité avec un nombre rond, à la position qu'il faut pour le titre."
+  "intro": "Un des gros titres est mal arrondi.",
+  "description": "Un des gros titres est mal arrondi.",
+  "goal": "Un nombre est mal arrondi. Touche-le, puis écris le bon.",
+  "h0": "{n} supporters",
+  "h1": "{n} visiteurs",
+  "h2": "{n} arbres plantés",
+  "h3": "{n} livres lus",
+  "exact": "exact : {n}, arrondi {u}",
+  "u1000": "au millier",
+  "u10000": "à la dizaine de mille",
+  "u100000": "à la centaine de mille",
+  "u1000000": "au million",
+  "hint": "Regarde le chiffre juste après le rang : à partir de 5, on arrondit au-dessus.",
+  "praise": "Le journal s’imprime ! C’est corrigé."
 }

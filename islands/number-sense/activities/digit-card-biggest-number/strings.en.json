@@ -1,3 +1,11 @@
 {
-  "label": "Digit Card Biggest Number"
+  "label": "Make the Mightiest Number",
+  "intro": "Use the digit cards to build the biggest and the smallest number.",
+  "description": "Use the digit cards to build the biggest and the smallest number.",
+  "goal": "Build the biggest number, then the smallest. A number does not start with 0.",
+  "big": "Biggest",
+  "small": "Smallest",
+  "solution": "Biggest {a}, smallest {b}.",
+  "hintBig": "For the biggest number, put the greatest digit in the hundreds place.",
+  "hintSmall": "For the smallest number, put the smallest digit that is not 0 in the hundreds place."
 }

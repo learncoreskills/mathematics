@@ -1,3 +1,13 @@
 {
-  "label": "Odometer"
+  "label": "Odometer",
+  "intro": "Tizon rides the toy car. Turn the number wheels.",
+  "description": "Tizon rides the toy car. Turn the number wheels.",
+  "goal": "The car shows {n}. Turn the wheels to show the next number.",
+  "goalBack": "The car shows {n}. Turn the wheels to show the number just before.",
+  "praise": "Beep beep! That is it.",
+  "roll": "Count one more. When a wheel goes from 9 to 0, the wheel on its left goes up by 1.",
+  "rollBack": "Count one less. When a wheel goes from 0 to 9, the wheel on its left goes down by 1.",
+  "p0": "Hundreds",
+  "p1": "Tens",
+  "p2": "Ones"
 }

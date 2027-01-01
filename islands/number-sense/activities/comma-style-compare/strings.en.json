@@ -1,3 +1,12 @@
 {
-  "label": "Comma Match"
+  "label": "Comma Placer",
+  "intro": "Put the commas in the same number twice: the Indian way and the international way.",
+  "goal": "Tap a digit to put a comma after it, in both rows.",
+  "indian": "Indian style (lakh, crore)",
+  "world": "International style (thousand, million)",
+  "after": "{row}: comma after digit {i}",
+  "praise": "Both rows are stamped!",
+  "look": "Indian: 3 digits on the right, then twos. International: threes.",
+  "answer": "{a} and {b}.",
+  "description": "Put the commas in the same number twice: the Indian way and the international way."
 }

@@ -1,4 +1,19 @@
 {
   "label": "Lecteur de milliards",
-  "description": "Lis un nombre jusqu'aux milliards en mots et glisse les chiffres dans des cases groupées en milliards, millions, milliers et unités."
+  "intro": "Construis de grands nombres, trois chiffres à la fois.",
+  "description": "Construis de grands nombres, trois chiffres à la fois.",
+  "goal": "Écris en chiffres le nombre des cartes. Mets chaque partie dans son groupe.",
+  "g0": "milliards",
+  "g1": "millions",
+  "g2": "mille",
+  "g3": "unités",
+  "c0": "{n} milliard",
+  "c0s": "{n} milliards",
+  "c1": "{n} million",
+  "c1s": "{n} millions",
+  "c2": "{n} mille",
+  "c2s": "{n} mille",
+  "erase": "Effacer",
+  "hint": "Lis groupe par groupe. Après le premier groupe, chaque groupe a exactement 3 chiffres : mets des zéros.",
+  "praise": "Le télescope s’ouvre ! Chaque groupe est juste."
 }

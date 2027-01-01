@@ -1,4 +1,11 @@
 {
   "label": "Sign Chain Relay",
-  "description": "Pass the baton through three signed operations to reach the final number."
+  "intro": "Give each baton an operation so the chain reaches the flag.",
+  "goal": "Reach {t}. Tap each baton to change its operation.",
+  "order": "Multiply first, then add or subtract from left to right.",
+  "baton": "Baton {n}: {op}",
+  "none": "empty",
+  "why": "Your chain: {e}",
+  "sol": "{e}",
+  "description": "Give each baton an operation so the chain reaches the flag."
 }

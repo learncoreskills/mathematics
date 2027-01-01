@@ -1,3 +1,11 @@
 {
-  "label": "Number line darts"
+  "label": "Fléchettes sur la droite",
+  "intro": "Vise le nombre sur la droite, puis appuie sur Vérifier.",
+  "description": "Vise le nombre sur la droite, puis appuie sur Vérifier.",
+  "goal": "Place la fléchette sur {n}, puis vérifie pour lancer.",
+  "solution": "{n} est au point violet.",
+  "star3": "★★★ En plein centre !",
+  "star2": "★★ Tout près !",
+  "star1": "★ Assez près !",
+  "hint": "Le point violet est {n}. Amène ta fléchette là."
 }

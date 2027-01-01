@@ -1,3 +1,11 @@
 {
-  "label": "Trouver le milieu"
+  "label": "La porte du milieu",
+  "intro": "Place la porte au milieu, puis envoie chaque nombre avant ou après.",
+  "goal": "Écris le nombre au milieu entre {a} et {b}. Puis touche chaque nombre : avant ou après la porte ?",
+  "before": "avant",
+  "after": "après",
+  "sol": "La porte est à {m}.",
+  "fold": "Plie la droite en deux : elle mesure {w}, donc la porte est {h} après {a}.",
+  "sides": "Plus petit que {m} : avant la porte. Plus grand : après.",
+  "description": "Place la porte au milieu, puis envoie chaque nombre avant ou après."
 }

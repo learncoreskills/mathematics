@@ -1,3 +1,10 @@
 {
-  "label": "Atterrissage sur la droite zoomée"
+  "label": "Atterrissage en zoom",
+  "intro": "Zoome sur la droite, étape par étape, et pose-toi sur le nombre.",
+  "goal": "Pose-toi sur {n} : choisis la partie, puis zoome.",
+  "goalZoom": "La droite est déjà zoomée. Pose-toi sur {n} : choisis sa partie.",
+  "back": "Dézoomer",
+  "part": "Partie {n} sur 10",
+  "path": "Zoome comme ceci : {p}.",
+  "description": "Zoome sur la droite, étape par étape, et pose-toi sur le nombre."
 }

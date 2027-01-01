@@ -1,3 +1,11 @@
 {
-  "label": "Quarter Coin Count"
+  "label": "Quarter Purse",
+  "intro": "Pay the price with coins, then say how many you need.",
+  "goal": "The price is {p} points. Pay with {c}-point coins. How many coins?",
+  "give": "Put a {c} coin",
+  "take": "Take a coin back",
+  "how": "How many coins?",
+  "sol": "{n} coins of {c}.",
+  "why": "Count the coins: {l}.",
+  "description": "Pay the price with coins, then say how many you need."
 }

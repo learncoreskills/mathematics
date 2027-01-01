@@ -1,3 +1,13 @@
 {
-  "label": "Numbers to 10,000"
+  "label": "Near-Miss Name Hunt",
+  "intro": "Find the right name, then write the number of a wrong one.",
+  "goal": "Tap the name of {n}. Then type the number of a wrong scroll.",
+  "second": "Number of a wrong scroll:",
+  "diff": "That scroll has a different number in the {place}.",
+  "typeWrong": "That name is right. Now type the number of another scroll.",
+  "p.th": "thousands",
+  "p.h": "hundreds",
+  "p.t": "tens",
+  "p.o": "ones",
+  "description": "Find the right name, then write the number of a wrong one."
 }

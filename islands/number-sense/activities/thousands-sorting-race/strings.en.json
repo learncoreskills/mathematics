@@ -1,3 +1,8 @@
 {
-  "label": "Thousands Sorting Race"
+  "label": "Squeeze It In",
+  "intro": "Put the new stones where they belong in the row.",
+  "goal": "Tap a new stone, then the gap where it fits. Smallest first.",
+  "gap": "Gap {n}",
+  "why": "{a} is greater than {b}. Compare them place by place.",
+  "description": "Put the new stones where they belong in the row."
 }

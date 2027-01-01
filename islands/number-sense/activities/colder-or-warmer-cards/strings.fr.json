@@ -1,3 +1,7 @@
 {
-  "label": "Colder or warmer cards"
+  "label": "Le duel des cartes froides",
+  "intro": "Range les températures de la plus froide à la plus chaude.",
+  "goal": "Touche les cartes de la plus froide à la plus chaude.",
+  "why": "Sous zéro, plus le nombre après le moins est grand, plus il fait froid.",
+  "description": "Range les températures de la plus froide à la plus chaude."
 }

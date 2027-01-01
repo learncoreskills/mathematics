@@ -1,3 +1,13 @@
 {
-  "label": "Compter par bonds"
+  "label": "La machine à bonds",
+  "intro": "Règle la machine pour qu’elle imprime le même ruban que celui de Tizon.",
+  "description": "Règle la machine pour qu’elle imprime le même ruban que celui de Tizon.",
+  "goal": "Règle le départ et le bond pour imprimer ce ruban.",
+  "start": "Départ",
+  "step": "Bond",
+  "print": "Imprimer",
+  "set": "Choisis d’abord un bond et un sens.",
+  "praise": "Les rubans sont pareils !",
+  "sol": "départ {s}, bond {d}",
+  "hint": "Regarde le nombre entouré. Quel est l’écart entre deux nombres du ruban du haut ?"
 }

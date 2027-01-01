@@ -1,3 +1,13 @@
 {
-  "label": "Distance From Zero Walk"
+  "label": "Distance From Zero Walk",
+  "intro": "Zero is a mirror. Walk to the opposite flag.",
+  "description": "Zero is a mirror. Walk to the opposite flag.",
+  "goal": "Put the marker on the opposite of the flag. Then type how far each one is from zero.",
+  "goalD": "A flag stands {d} steps {side} of zero. Put the marker on its opposite. Then type the flag’s number.",
+  "left": "to the left",
+  "right": "to the right",
+  "ask": "Steps from zero:",
+  "askD": "The flag’s number:",
+  "hint": "Count the steps from 0 to the flag, then take as many on the other side.",
+  "praise": "The reflections meet!"
 }

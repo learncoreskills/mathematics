@@ -1,3 +1,8 @@
 {
-  "label": "Count back bridge the hundred"
+  "label": "Les planches du pont",
+  "intro": "Le pont compte à rebours. Replace les planches pour que Tizon traverse.",
+  "description": "Le pont compte à rebours. Replace les planches pour que Tizon traverse.",
+  "goal": "Compte à rebours de un en un. Touche une planche, puis son trou.",
+  "praise": "Le pont est réparé. Tizon traverse !",
+  "hint": "Chaque planche vaut 1 de moins que la précédente. Lis le pont depuis la première."
 }

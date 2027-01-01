@@ -1,3 +1,9 @@
 {
-  "label": "The 4s and 8s Train"
+  "label": "The Number Train",
+  "intro": "The train counts in 4s or 8s. Label the empty carriages.",
+  "description": "The train counts in 4s or 8s. Label the empty carriages.",
+  "goal": "This train counts up by {n}. Tap a label, then tap its carriage.",
+  "goalDown": "This train counts down by {n}. Tap a label, then tap its carriage.",
+  "praise": "All aboard! The train leaves.",
+  "hint": "Look at two carriages side by side: the gap between them is always {n}."
 }

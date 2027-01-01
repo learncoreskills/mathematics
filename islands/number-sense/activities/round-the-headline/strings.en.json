@@ -1,4 +1,17 @@
 {
   "label": "Round the Headline",
-  "description": "Rewrite a news number with a round number, to the place the headline needs."
+  "intro": "One headline has a rounding mistake.",
+  "description": "One headline has a rounding mistake.",
+  "goal": "One figure is rounded wrongly. Tap it, then type the right one.",
+  "h0": "{n} fans",
+  "h1": "{n} visitors",
+  "h2": "{n} trees planted",
+  "h3": "{n} books read",
+  "exact": "exact: {n}, to the nearest {u}",
+  "u1000": "thousand",
+  "u10000": "ten thousand",
+  "u100000": "hundred thousand",
+  "u1000000": "million",
+  "hint": "In each one, look at the digit just after the place: 5 or more rounds up.",
+  "praise": "The paper prints! Fixed."
 }

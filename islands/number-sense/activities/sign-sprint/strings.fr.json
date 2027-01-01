@@ -1,4 +1,9 @@
 {
   "label": "Sprint des signes",
-  "description": "Cours à travers une rangée de produits et de quotients signés en déposant chaque réponse."
+  "intro": "Associe chaque calcul à sa réponse sur le plateau.",
+  "goal": "Touche un calcul, puis sa réponse. Place les cinq.",
+  "cell": "réponse {v}",
+  "why": "Recalcule : {e}",
+  "sol": "{e}",
+  "description": "Associe chaque calcul à sa réponse sur le plateau."
 }

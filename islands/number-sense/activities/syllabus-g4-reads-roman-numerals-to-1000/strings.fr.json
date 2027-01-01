@@ -1,3 +1,13 @@
 {
-  "label": "Chiffres romains jusqu'à 1 000"
+  "label": "Change une lettre",
+  "intro": "Taille une lettre du nombre romain pour obtenir le nombre demandé.",
+  "goal": "Change UNE lettre pour faire {n}.",
+  "make": "Fais {n}",
+  "stone": "Lettre {i} : {c}",
+  "carve": "Graver {c}",
+  "praise": "La pierre brille !",
+  "bad": "{r} n’est pas un nombre romain correct.",
+  "worth": "{r} vaut {v}.",
+  "answer": "Le nombre est {r}.",
+  "description": "Taille une lettre du nombre romain pour obtenir le nombre demandé."
 }

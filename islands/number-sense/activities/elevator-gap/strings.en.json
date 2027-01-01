@@ -1,4 +1,13 @@
 {
   "label": "Elevator Gap",
-  "description": "Match each lift trip, above and below ground, with the number of floors it covers."
+  "intro": "Two lifts travel between floors, above and below ground. Which goes farther?",
+  "goal": "Which lift travels farther? Then type the bigger number of floors.",
+  "a": "● Lift A",
+  "b": "■ Lift B",
+  "same": "Same",
+  "floors": "Floors travelled",
+  "ground": "ground 0",
+  "why": "Count floor by floor: A goes {x} floors, B goes {y}.",
+  "sol": "A goes {x} floors, B goes {y}.",
+  "description": "Two lifts travel between floors, above and below ground. Which goes farther?"
 }

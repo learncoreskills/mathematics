@@ -1,4 +1,10 @@
 {
   "label": "Midpoint Hunt",
-  "description": "Add two numbers, halve the sum and land exactly halfway between them."
+  "intro": "You know one end and the middle. Find the other end.",
+  "goal": "One end is {a}, the middle is {m}. Move the flag to the other end.",
+  "end": "end {v}",
+  "mid": "½ {v}",
+  "why": "From {a} to the middle is {d}. From the middle to your flag is {e}.",
+  "sol": "The other end is {r}.",
+  "description": "You know one end and the middle. Find the other end."
 }

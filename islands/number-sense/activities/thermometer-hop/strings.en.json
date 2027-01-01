@@ -1,3 +1,8 @@
 {
-  "label": "Thermometer Hop"
+  "label": "Thermometer Flag Line-Up",
+  "intro": "Pin the temperature flags on the thermometer.",
+  "goal": "Tap a flag, then its place. The coldest goes at the bottom.",
+  "slot": "Place {n} from the bottom",
+  "why": "Now look at the marks: colder is lower.",
+  "description": "Pin the temperature flags on the thermometer."
 }

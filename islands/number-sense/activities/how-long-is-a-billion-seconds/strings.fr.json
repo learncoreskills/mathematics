@@ -1,4 +1,21 @@
 {
   "label": "Un milliard de secondes",
-  "description": "Associe un nombre de secondes à sa vraie durée, des minutes aux années."
+  "intro": "Combien de temps durent de grands nombres de secondes ?",
+  "description": "Combien de temps durent de grands nombres de secondes ?",
+  "goal": "Environ combien de temps durent {n} secondes ?",
+  "anchor": "1 heure = 3 600 s · 1 jour = 86 400 s",
+  "d500": "environ 8 minutes",
+  "d1000": "environ 17 minutes",
+  "d10000": "environ 3 heures",
+  "d100000": "environ 1 jour",
+  "d500000": "environ 6 jours",
+  "d1000000": "environ 12 jours",
+  "d10000000": "environ 4 mois",
+  "d100000000": "environ 3 ans",
+  "d500000000": "environ 16 ans",
+  "d1000000000": "environ 32 ans",
+  "d5000000000": "environ 160 ans",
+  "d10000000000": "environ 320 ans",
+  "hint": "1 000 s ≈ 17 minutes. × 1 000 → 12 jours. × 1 000 encore → 32 ans.",
+  "praise": "La bonne case ! Que c’est long."
 }

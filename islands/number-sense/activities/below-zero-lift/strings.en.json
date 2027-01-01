@@ -1,3 +1,11 @@
 {
-  "label": "Below Zero Lift"
+  "label": "Below Zero Lift",
+  "intro": "Ride the lift above and below the ground.",
+  "goal": "The lift is on floor {a}. {m}. Tap the floor where it stops.",
+  "down": "Go down {n}",
+  "up": "Go up {n}",
+  "then": ", then ",
+  "sol": "It stops on floor {n}.",
+  "why": "Count floor by floor: {l}.",
+  "description": "Ride the lift above and below the ground."
 }

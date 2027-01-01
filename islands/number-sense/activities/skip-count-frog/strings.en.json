@@ -1,3 +1,7 @@
 {
-  "label": "Skip-Count Frog"
+  "label": "Frog Leaps",
+  "intro": "Work out where the frog lands.",
+  "goal": "The frog starts on {a} and makes {n} leaps of {s}. On which number does it land?",
+  "why": "Add {s} at every leap.",
+  "description": "Work out where the frog lands."
 }

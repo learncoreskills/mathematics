@@ -1,4 +1,9 @@
 {
-  "label": "Distance de part et d'autre de zéro",
-  "description": "Va d'un nombre jusqu'à zéro puis jusqu'à l'autre nombre, et lis la distance."
+  "label": "Les drapeaux à la corde",
+  "intro": "Une corde part d’un drapeau. Où peut être son autre bout ? Il y a deux endroits.",
+  "goal": "Drapeau en {f}, corde de longueur {r}. Plante les deux drapeaux possibles.",
+  "why": "Compte {r} pas depuis {f}, une fois à gauche et une fois à droite.",
+  "lens": "Tes cordes : {a} et {b}",
+  "sol": "Les drapeaux vont en {a} et {b}.",
+  "description": "Une corde part d’un drapeau. Où peut être son autre bout ? Il y a deux endroits."
 }

@@ -1,3 +1,9 @@
 {
-  "label": "Zero crossing count"
+  "label": "Saute par-dessus zéro",
+  "intro": "Écris les nombres où le repère atterrit en passant zéro.",
+  "up": "Pars de {a} et monte par bonds de {s}. Écris chaque atterrissage.",
+  "down": "Pars de {a} et descends par bonds de {s}. Écris chaque atterrissage.",
+  "hop": "Atterrissage {n}",
+  "why": "Chaque saut vaut {s}. Zéro est sur le chemin.",
+  "description": "Écris les nombres où le repère atterrit en passant zéro."
 }

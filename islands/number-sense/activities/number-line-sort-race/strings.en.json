@@ -1,3 +1,8 @@
 {
-  "label": "Number Line Sort Race"
+  "label": "Number Line Sort Race",
+  "intro": "Line up fractions, decimals and negatives.",
+  "description": "Line up fractions, decimals and negatives.",
+  "goal": "Put the cards in order, from least to greatest.",
+  "hint": "Write each one as a decimal, then find its spot on the line.",
+  "praise": "Tizon races along the line!"
 }

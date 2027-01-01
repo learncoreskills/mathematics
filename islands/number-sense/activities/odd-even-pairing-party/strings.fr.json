@@ -1,3 +1,17 @@
 {
-  "label": "Odd even pairing party"
+  "label": "La fête des paires",
+  "intro": "Trouve un partenaire à chaque invité. Le nombre est-il pair ou impair ?",
+  "description": "Trouve un partenaire à chaque invité. Le nombre est-il pair ou impair ?",
+  "goal": "Forme des paires : touche deux invités. Leur nombre est-il pair ou impair ?",
+  "goalBig": "{n} est-il pair ou impair ?",
+  "even": "Pair",
+  "odd": "Impair",
+  "each": "Deux groupes égaux de",
+  "pair": "Une paire : touche pour la séparer",
+  "guest": "Un invité",
+  "solEven": "{n} est pair : {k} + {k}.",
+  "solOdd": "{n} est impair : il en reste un tout seul.",
+  "allPaired": "Tout le monde a un partenaire. Alors, comment est le nombre ?",
+  "lonely": "Un invité n’a pas de partenaire.",
+  "same": "C’est pair. Trouve les deux groupes égaux : compte les paires."
 }

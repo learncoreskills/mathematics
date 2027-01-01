@@ -1,3 +1,11 @@
 {
-  "label": "Negatives and Intervals"
+  "label": "Negatives and Intervals",
+  "intro": "Which numbers fit through the gate?",
+  "description": "Which numbers fit through the gate?",
+  "goal": "Tap every card that is inside the gate, then check.",
+  "in": "From {a} to {b}, both ends included.",
+  "noA": "From {a} to {b}. {a} is not included.",
+  "noB": "From {a} to {b}. {b} is not included.",
+  "hint": "Find each card on the line. A filled dot is in, an open dot is out.",
+  "praise": "The gate closes: all in!"
 }

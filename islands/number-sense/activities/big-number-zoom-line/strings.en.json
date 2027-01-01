@@ -1,3 +1,11 @@
 {
-  "label": "Zoom Line"
+  "label": "Label the Million Line",
+  "intro": "The line is cut into equal parts. Write the number under each lettered mark.",
+  "goal": "Equal parts. Type the number for each letter.",
+  "line": "Number line",
+  "mark": "Mark {l}",
+  "praise": "The marks light up!",
+  "look": "Each part is worth {x}.",
+  "answer": "The labels are {x}.",
+  "description": "The line is cut into equal parts. Write the number under each lettered mark."
 }

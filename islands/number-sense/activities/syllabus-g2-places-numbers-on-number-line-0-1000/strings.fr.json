@@ -1,3 +1,12 @@
 {
-  "label": "Placer des nombres jusqu'à 1 000"
+  "label": "Remets le drapeau",
+  "intro": "Un drapeau est mal placé. Déplace-le.",
+  "description": "Un drapeau est mal placé. Déplace-le.",
+  "goal": "Touche le drapeau mal placé, puis déplace-le avec les flèches.",
+  "road": "Droite graduée avec quatre drapeaux",
+  "left": "Vers la gauche",
+  "right": "Vers la droite",
+  "solution": "Le drapeau {n} était mal placé.",
+  "hintTick": "C’est le bon drapeau. Compte les traits par bonds de {s}.",
+  "hintFlag": "Vérifie chaque drapeau : compte les traits par bonds de {s}."
 }

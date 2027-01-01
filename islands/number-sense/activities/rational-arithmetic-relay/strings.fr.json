@@ -1,4 +1,8 @@
 {
-  "label": "Relais des rationnels",
-  "description": "Suis une température ou un niveau de la mer à travers des montées et des descentes décimales."
+  "label": "Le relais des rationnels",
+  "intro": "Mets les deux nombres sous la même forme, puis passe le témoin avec la réponse.",
+  "goal": "Calcule. Touche les tuiles du convertisseur si tu veux.",
+  "why": "Sur la droite : pars de {a}, puis saute de {b}.",
+  "sol": "La réponse est {r}.",
+  "description": "Mets les deux nombres sous la même forme, puis passe le témoin avec la réponse."
 }

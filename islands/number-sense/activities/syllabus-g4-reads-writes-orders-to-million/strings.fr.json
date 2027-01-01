@@ -1,3 +1,24 @@
 {
-  "label": "Nombres jusqu'au million"
+  "label": "L’inventeur de nombres",
+  "intro": "Tourne les rouleaux pour inventer un nombre qui suit tous les indices, puis dis son nom.",
+  "goal": "Invente un nombre à {k} chiffres qui convient, puis choisis son nom.",
+  "goalBig": "Fais le plus grand nombre à {k} chiffres qui convient, puis choisis son nom.",
+  "up": "Monter le chiffre {n}",
+  "down": "Descendre le chiffre {n}",
+  "at": "Le chiffre des {place} est {d}.",
+  "more": "Il est plus grand que {x}.",
+  "less": "Il est plus petit que {x}.",
+  "max": "Aucun chiffre ne dépasse {d}.",
+  "p0": "unités",
+  "p1": "dizaines",
+  "p2": "centaines",
+  "p3": "milliers",
+  "p4": "dizaines de mille",
+  "p5": "centaines de mille",
+  "p6": "millions",
+  "praise": "La plaque est fixée au mur !",
+  "fail": "Regarde l’indice souligné.",
+  "name": "Ton nombre convient. Choisis le nom qui va avec les rouleaux.",
+  "answer": "Un nombre qui convient : {x}.",
+  "description": "Tourne les rouleaux pour inventer un nombre qui suit tous les indices, puis dis son nom."
 }

@@ -1,3 +1,13 @@
 {
-  "label": "Roman Numerals"
+  "label": "Change One Letter",
+  "intro": "Chisel one letter of the stone numeral so it shows the number asked.",
+  "goal": "Change ONE letter to make {n}.",
+  "make": "Make {n}",
+  "stone": "Letter {i}: {c}",
+  "carve": "Carve {c}",
+  "praise": "The stone glows!",
+  "bad": "{r} is not a proper Roman numeral.",
+  "worth": "{r} is worth {v}.",
+  "answer": "The numeral is {r}.",
+  "description": "Chisel one letter of the stone numeral so it shows the number asked."
 }

@@ -1,4 +1,17 @@
 {
   "label": "About How Many?",
-  "description": "Sort rounded numbers under the rounding they come from, as on signs and posters."
+  "intro": "Round numbers and paint the sign.",
+  "description": "Round numbers and paint the sign.",
+  "goal": "Move the lens to the place the story needs, then type the rounded number.",
+  "s0": "{n} tickets were sold.",
+  "s1": "{n} people live in the region.",
+  "s2": "The library holds {n} books.",
+  "s3": "The forest has {n} trees.",
+  "to1000": "Say it to the nearest thousand.",
+  "to10000": "Say it to the nearest ten thousand.",
+  "to1000000": "Say it to the nearest million.",
+  "left": "Lens left",
+  "right": "Lens right",
+  "hint": "It is between {a} and {b}. Which is closer?",
+  "praise": "The sign is hung!"
 }

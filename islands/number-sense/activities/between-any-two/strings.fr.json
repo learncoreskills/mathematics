@@ -1,4 +1,17 @@
 {
-  "label": "Toujours un nombre entre deux",
-  "description": "Glisse des nombres strictement entre deux décimaux et vois qu'il y a toujours de la place."
+  "label": "Entre deux nombres",
+  "intro": "Il y a toujours de la place entre deux nombres. Glisse-toi trois fois.",
+  "goal": "Tape un nombre entre les deux, trois fois. Il devient une nouvelle borne.",
+  "squeeze": "🔍 Glisser",
+  "undo": "Recommencer",
+  "upper": "le prochain remplace la borne de droite →",
+  "lower": "← le prochain remplace la borne de gauche",
+  "step": "Nombre {n} sur 3",
+  "why": "{v} n’est pas entre {a} et {b} : il est tombé à {side}.",
+  "left": "gauche",
+  "right": "droite",
+  "end": "l’extrémité",
+  "three": "Tape les trois nombres.",
+  "sol": "Par exemple : {r}",
+  "description": "Il y a toujours de la place entre deux nombres. Glisse-toi trois fois."
 }

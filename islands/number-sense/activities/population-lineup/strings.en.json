@@ -1,3 +1,11 @@
 {
-  "label": "Population Lineup"
+  "label": "Smudged Sign Fix",
+  "intro": "One digit on the town board is smudged. Find every digit that keeps the towns in order.",
+  "goal": "Biggest town first. Tap EVERY digit the smudge could be.",
+  "digit": "Digit {d}",
+  "praise": "The board shines!",
+  "fails": "With {d}, the order breaks.",
+  "missing": "{d} would also keep the order.",
+  "answer": "The digits are {x}.",
+  "description": "One digit on the town board is smudged. Find every digit that keeps the towns in order."
 }

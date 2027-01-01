@@ -1,3 +1,17 @@
 {
-  "label": "Pairing Party"
+  "label": "Pairing Party",
+  "intro": "Give every guest a partner. Is the number odd or even?",
+  "description": "Give every guest a partner. Is the number odd or even?",
+  "goal": "Pair the guests: tap two of them. Is their number odd or even?",
+  "goalBig": "Is {n} odd or even?",
+  "even": "Even",
+  "odd": "Odd",
+  "each": "Two equal groups of",
+  "pair": "A pair: tap to part them",
+  "guest": "A guest",
+  "solEven": "{n} is even: {k} + {k}.",
+  "solOdd": "{n} is odd: one is left alone.",
+  "allPaired": "Everyone has a partner, so what is the number?",
+  "lonely": "One guest has no partner.",
+  "same": "It is even. Find the two equal groups: count the pairs."
 }

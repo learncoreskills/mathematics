@@ -1,3 +1,14 @@
 {
-  "label": "Temperature swing cards"
+  "label": "Coupe l’écart à zéro",
+  "intro": "Coupe l’écart entre deux températures à zéro, mesure chaque morceau, puis le tout.",
+  "goal": "Quel écart entre {a} et {b} ? Coupe d’abord à 0.",
+  "cut": "✂ Couper à 0",
+  "line": "Droite des températures",
+  "below": "Sous 0",
+  "above": "Au-dessus",
+  "whole": "Écart total",
+  "praise": "Les morceaux se rejoignent !",
+  "look": "Compte les degrés de chaque côté de zéro : {a} en dessous, {b} au-dessus.",
+  "answer": "{a} + {b} = {c} degrés.",
+  "description": "Coupe l’écart entre deux températures à zéro, mesure chaque morceau, puis le tout."
 }
