@@ -1,3 +1,18 @@
 {
-  "label": "Coordinates in the First Quadrant"
+  "label": "Join the Dots",
+  "intro": "Bousso wants the constellation. Place each star in the order of the list, then name the shape.",
+  "goal": "Place the stars in order, then name the shape.",
+  "help": "Star {n} should be at {a}. You put it at {b}. Across first, then up.",
+  "names": "The stars are right. Now look at the shape again and pick its name.",
+  "solution": "It is: {name}.",
+  "triangle": "triangle",
+  "rectangle": "rectangle",
+  "square": "square",
+  "trapezium": "trapezium",
+  "parallelogram": "parallelogram",
+  "pentagon": "pentagon",
+  "hexagon": "hexagon",
+  "lshape": "L-shape",
+  "undo": "Remove the last star",
+  "description": "Bousso wants the constellation. Place each star in the order of the list, then name the shape."
 }

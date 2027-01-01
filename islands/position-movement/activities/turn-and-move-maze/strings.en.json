@@ -1,3 +1,13 @@
 {
-  "label": "Turn and Move Maze"
+  "label": "Junction Turner",
+  "description": "Follow a written route through a maze and choose left, right or straight at each junction.",
+  "intro": "Bousso drives and you steer. At every junction, choose the way the route says!",
+  "goal": "{route}.",
+  "f": "forward {n}",
+  "ahead": "straight on",
+  "restart": "Start again",
+  "maze": "Maze seen from above",
+  "choices": "Your turns: {list}",
+  "help": "Solid line: your walk. Dashed line: the written route. Right and left are the robot's own.",
+  "solution": "At the junctions: {list}."
 }

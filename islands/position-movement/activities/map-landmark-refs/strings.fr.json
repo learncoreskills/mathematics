@@ -1,3 +1,16 @@
 {
-  "label": "Repères sur la carte"
+  "label": "La carte mélangée",
+  "description": "Trouve le mauvais repère dans la liste de la carte et corrige-le.",
+  "intro": "La liste de Bousso a une erreur. Trouve la mauvaise ligne et donne-lui la bonne case.",
+  "goal": "Une ligne est fausse. Touche-la, puis choisis la bonne lettre et le bon nombre.",
+  "line": "{thing} {ref}",
+  "tree": "Arbre",
+  "hut": "Cabane",
+  "cave": "Grotte",
+  "tower": "Tour",
+  "island": "Carte de l'île",
+  "letters": "Lettres",
+  "numbers": "Nombres",
+  "help": "Ta ligne {ref} plante l'épingle ici. Vérifie chaque ligne sur la carte.",
+  "solution": "{thing} : case {ref}."
 }

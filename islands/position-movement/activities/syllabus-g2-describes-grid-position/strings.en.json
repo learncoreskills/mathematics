@@ -1,3 +1,15 @@
 {
-  "label": "Grid Positions"
+  "label": "Name That Square",
+  "description": "Say which square an object is on: letter for the column, number for the row.",
+  "intro": "Bousso writes in his notebook. Give him the letter and the number of the square.",
+  "goal": "Where is the {thing}? Pick a letter and a number.",
+  "thing0": "crab",
+  "thing1": "shell",
+  "thing2": "turtle",
+  "thing3": "starfish",
+  "card": "Square: {ref}",
+  "letters": "Letters",
+  "numbers": "Numbers",
+  "help": "The marker is on {mine}. Read the column letter first, then the row number.",
+  "solution": "The {thing} is on {ref}."
 }

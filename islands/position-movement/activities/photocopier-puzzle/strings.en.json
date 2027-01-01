@@ -1,4 +1,22 @@
 {
-  "label": "Photocopier Puzzle",
-  "description": "Scale a rectangle's lengths and see how its area changes: by the scale factor times itself."
+  "label": "Times k Bins",
+  "description": "Sort measures into times k or times k times k when a map is enlarged.",
+  "intro": "Bousso copies the chart. Lengths grow one way, areas another!",
+  "goal": "Map × {k}. Sort the cards, then type the new value of ★.",
+  "goalFind": "The lake covers {a} cm² on the small map and {b} cm² on the copy. Every length was multiplied by k. Type k.",
+  "path": "path {v} cm",
+  "border": "border {v} cm",
+  "lake": "lake {v} squares",
+  "field": "field {v} cm²",
+  "once": "× {k}",
+  "twice": "× {k} × {k}",
+  "small": "small map",
+  "copy": "copy",
+  "digit": "type {d}",
+  "erase": "Erase",
+  "helpLen": "A length is a line: each centimetre becomes {k} centimetres.",
+  "helpArea": "An area is covered with squares: each 1 cm square becomes {k} rows of {k} squares.",
+  "helpFind": "With k = {g}, the area would be {a} × {g} × {g} = {b} cm².",
+  "solution": "The new value is {v}.",
+  "solK": "k is {k}."
 }

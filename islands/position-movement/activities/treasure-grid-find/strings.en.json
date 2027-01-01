@@ -1,3 +1,14 @@
 {
-  "label": "Treasure Grid"
+  "label": "Missing Labels",
+  "description": "Put the washed-off letters and numbers back on the sea map.",
+  "intro": "A wave washed off some labels! Put them back so that every note is true.",
+  "goal": "Tap a label tile, then tap a gap on the edge of the map.",
+  "note": "Chest {n} is at {ref}",
+  "now": "now reads {ref}",
+  "gapCol": "Gap under column {n}",
+  "gapRow": "Gap beside row {n}",
+  "chest": "chest {n}",
+  "map": "Sea map",
+  "help": "Letters go in ABC order from the left, numbers count up from the bottom.",
+  "solution": "The missing labels were: {list}."
 }

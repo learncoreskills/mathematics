@@ -1,3 +1,14 @@
 {
-  "label": "Symétries sur quadrillage"
+  "label": "Trouve le faux jumeau",
+  "intro": "Le cartographe a dessiné chaque point et son image dans le miroir. Une image est fausse : trouve-la et corrige-la.",
+  "goal": "Une image est fausse. Touche sa ligne, puis règle sa vraie position.",
+  "across": "vers la droite",
+  "up": "vers le haut",
+  "less": "{a} : un de moins",
+  "more": "{a} : un de plus",
+  "helpRow": "Ligne {a} : plie la carte le long du miroir. Ses deux points se touchent-ils ?",
+  "helpFold": "Le point est à {a} du miroir, ton image à {b}.",
+  "solution": "La ligne {a} doit finir en {b}.",
+  "grid": "Points, images et miroir",
+  "description": "Le cartographe a dessiné chaque point et son image dans le miroir. Une image est fausse : trouve-la et corrige-la."
 }

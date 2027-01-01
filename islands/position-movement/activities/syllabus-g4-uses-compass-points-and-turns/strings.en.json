@@ -1,3 +1,14 @@
 {
-  "label": "Compass Points and Turns"
+  "label": "Steer the Ship",
+  "intro": "You are at the helm. Only north is marked. Turn the ship the way Bousso calls.",
+  "sail": "The ship points {a}. Sail {b}.",
+  "turn": "The ship points {a}. Turn {deg}° {way}.",
+  "buoy": "Which direction is the buoy from the ship?",
+  "left": "Turn 45° anticlockwise",
+  "right": "Turn 45° clockwise",
+  "help": "Your ship points {a}. Each press is 45°: count from where you started.",
+  "helpBuoy": "N is up. Go round clockwise from N to the buoy.",
+  "solution": "The answer is {a}.",
+  "sea": "The ship and the buoys, north is at the top",
+  "description": "You are at the helm. Only north is marked. Turn the ship the way Bousso calls."
 }

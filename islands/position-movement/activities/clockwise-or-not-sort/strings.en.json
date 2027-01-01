@@ -1,3 +1,10 @@
 {
-  "label": "Clockwise or Not Sort"
+  "label": "Spin Sorter",
+  "description": "Sort ship wheels: which turn clockwise and which turn anticlockwise?",
+  "intro": "Each wheel's handle turns as its arrow shows. Drop every wheel in the right barrel!",
+  "goal": "Which way does each wheel turn? Tap a wheel, then a barrel.",
+  "wheel": "Wheel {n}: handle goes from {a} to {b}",
+  "demo": "Wheel turning beside a clock",
+  "help": "Compare with the clock hand: clockwise goes 12, 3, 6, 9.",
+  "solution": "Clockwise: wheels {cw}. The others turn the opposite way."
 }

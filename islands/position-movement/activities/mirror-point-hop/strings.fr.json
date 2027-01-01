@@ -1,3 +1,10 @@
 {
-  "label": "Saut du point miroir"
+  "label": "Par-dessus le miroir",
+  "intro": "Une grenouille est près du miroir. Pose sa jumelle à la même distance, de l'autre côté.",
+  "goal": "Pose la jumelle de la grenouille en {a}.",
+  "goalBlind": "Une grenouille est en {a}. Le miroir est la droite x = {m}. Pose sa jumelle.",
+  "help": "Distance au miroir : la tienne {b}, l'autre {a}. Même hauteur.",
+  "solution": "La jumelle est en {a}.",
+  "pond": "Mare quadrillée avec un miroir",
+  "description": "Une grenouille est près du miroir. Pose sa jumelle à la même distance, de l'autre côté."
 }

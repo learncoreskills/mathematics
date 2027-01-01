@@ -1,3 +1,11 @@
 {
-  "label": "Décrire le trajet"
+  "label": "Prépare la traversée",
+  "description": "Écris le trajet du voyageur : une direction et un nombre de cases, étape par étape.",
+  "intro": "Écris le trajet du voyageur : une direction et un nombre de cases, étape par étape.",
+  "goal": "Guide le voyageur jusqu'au drapeau. Évite les rochers.",
+  "goalVia": "Passe par l'île avant d'aller au drapeau. Évite les rochers.",
+  "squares": "{n} cases",
+  "send": "Enlever le dernier",
+  "walk": "Le voyageur suit ton trajet. Regarde où ça ne va pas.",
+  "solution": "Un trajet possible : {a}."
 }

@@ -1,3 +1,12 @@
 {
-  "label": "Échelle sur un plan ou une carte"
+  "label": "Pose la borne",
+  "intro": "Sers-toi de l'échelle pour poser la borne à la bonne distance sur la route.",
+  "goal": "La barre mesure {b}. Pose la borne à {d} du départ.",
+  "back": "Reculer",
+  "on": "Avancer",
+  "jback": "Reculer d'une barre",
+  "jon": "Avancer d'une barre",
+  "help": "Reporte la barre bout à bout : ta borne est à {d}.",
+  "solution": "La borne se place à {n} barres du départ.",
+  "description": "Sers-toi de l'échelle pour poser la borne à la bonne distance sur la route."
 }

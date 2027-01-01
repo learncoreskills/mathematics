@@ -1,3 +1,9 @@
 {
-  "label": "Tours"
+  "label": "Le bon tour",
+  "description": "Associe chaque image du phare à son tour : quart, demi, trois quarts ou tour complet.",
+  "intro": "Bousso a perdu les étiquettes ! Regarde de combien chaque faisceau a tourné et donne-lui son nom.",
+  "goal": "Touche une étiquette, puis son image.",
+  "pic": "Image {n}",
+  "help": "Compte les quarts le long de la flèche, un par un.",
+  "solution": "Les tours étaient : {list}."
 }

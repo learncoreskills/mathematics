@@ -1,3 +1,14 @@
 {
-  "label": "Left and Right"
+  "label": "Left Side, Right Side",
+  "description": "Sort the things on the deck into the explorer's left chest and right chest.",
+  "intro": "Help Bousso pack. Is each thing on the explorer's left or right?",
+  "goal": "Tap a thing, then the chest on the explorer's side: left or right.",
+  "goalTurned": "The explorer has turned! Tap a thing, then the chest for the explorer's left or right.",
+  "leftChest": "Left chest",
+  "rightChest": "Right chest",
+  "thing": "Thing {n}",
+  "letterL": "L",
+  "letterR": "R",
+  "help": "The red line splits the deck. Stand like the explorer, nose first, and sort the marked things again.",
+  "solution": "The lids are shut."
 }

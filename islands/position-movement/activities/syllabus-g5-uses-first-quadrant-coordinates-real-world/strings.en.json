@@ -1,3 +1,24 @@
 {
-  "label": "Coordinates in the Real World"
+  "label": "Design Your Own Reach",
+  "intro": "Put each landmark on the park map, then write its coordinates on its sign.",
+  "goalFree": "Bousso's park: place each landmark and write its sign.",
+  "goal": "Place each one and write its sign.",
+  "east": "{b}: {k} east of {a}.",
+  "west": "{b}: {k} west of {a}.",
+  "north": "{b}: {k} north of {a}.",
+  "south": "{b}: {k} south of {a}.",
+  "pond": "the pond",
+  "bench": "the bench",
+  "tree": "the tree",
+  "slide": "the slide",
+  "kiosk": "the kiosk",
+  "tent": "the tent",
+  "statue": "the statue",
+  "sign": "Sign {p}",
+  "missing": "Place every landmark on the map first.",
+  "same": "Two landmarks cannot share a point.",
+  "badSign": "The sign of {b} does not match its place.",
+  "badRule": "This is not met: {r}",
+  "solution": "One way: {s}.",
+  "description": "Put each landmark on the park map, then write its coordinates on its sign."
 }

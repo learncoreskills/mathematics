@@ -1,4 +1,15 @@
 {
-  "label": "Ray and Measure",
-  "description": "Follow the ray from the star through a point and paint where its enlargement lands."
+  "label": "Catch the Slipped Corner",
+  "description": "Find the wrong corner of an enlargement and move it to its true place.",
+  "intro": "Bousso's copy does not look right. Follow the rays and measure from the centre!",
+  "goal": "This copy is × {k} from O, but one corner slipped. Pick it and move it to its true place.",
+  "corner": "Corner {c}",
+  "help": "Corner {g}: {a}, copy {b} (× {k}). Corner {c}: {d}. Where must {c}' be?",
+  "helpBad": "Corner {c}: {a} from O. Its copy: × {k} as far, {b}.",
+  "none": "nowhere",
+  "r": "{n} right",
+  "l": "{n} left",
+  "u": "{n} up",
+  "dn": "{n} down",
+  "solution": "Corner {c} belongs at {p}."
 }

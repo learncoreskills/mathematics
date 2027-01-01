@@ -1,3 +1,10 @@
 {
-  "label": "Robot Turns"
+  "label": "Face the Treasure",
+  "description": "Choose the turn that makes the robot face the treasure.",
+  "intro": "The robot's red nose shows where it looks. Turn it to face the treasure!",
+  "goal": "Which turn faces the treasure?",
+  "goalTwo": "Face treasure 1, then treasure 2. Pick two turns.",
+  "island": "Robot on a round island",
+  "help": "Look from the robot's nose: its own left and right.",
+  "solution": "The turns are: {list}."
 }

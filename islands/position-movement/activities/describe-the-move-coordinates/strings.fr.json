@@ -1,3 +1,16 @@
 {
-  "label": "Décrire le déplacement"
+  "label": "Le tableau des coins",
+  "intro": "Bousso donne la glissade. Touche une case du tableau et règle les coordonnées manquantes.",
+  "description": "Écris les nouvelles coordonnées d'une forme déplacée.",
+  "goal": "Glissade : {m}. Complète les coordonnées manquantes.",
+  "r": "{n} vers la droite",
+  "l": "{n} vers la gauche",
+  "u": "{n} vers le haut",
+  "d": "{n} vers le bas",
+  "old": "avant",
+  "neu": "après",
+  "cell": "{c} {w} {axis}",
+  "value": "Valeur",
+  "help": "Le coin {c} n'est pas là. Déplace chaque coin de la même façon.",
+  "solution": "Il fallait : {s}."
 }

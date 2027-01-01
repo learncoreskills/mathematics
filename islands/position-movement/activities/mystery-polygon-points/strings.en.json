@@ -1,3 +1,9 @@
 {
-  "label": "Mystery Polygon Points"
+  "label": "Untangle the Trail",
+  "intro": "Bousso's rope is knotted. The corners are joined in the order of the cards. Swap cards until no rope crosses.",
+  "goal": "Swap two cards at a time until the outline never crosses itself.",
+  "help": "The ropes still cross at the red ring. Find the points on those two ropes.",
+  "solution": "One good order: {a}.",
+  "cards": "Corner cards, in joining order",
+  "description": "Bousso's rope is knotted. The corners are joined in the order of the cards. Swap cards until no rope crosses."
 }

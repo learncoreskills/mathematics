@@ -1,3 +1,9 @@
 {
-  "label": "Treasure Point Plot"
+  "label": "Fourth Corner",
+  "description": "Bousso has three corners of a rectangle. Find the fourth one and the chest rises.",
+  "intro": "Bousso has three corners of a rectangle. Find the fourth one and the chest rises.",
+  "goal": "Three flags mark corners of a rectangle. Mark the fourth corner.",
+  "goalPairs": "A rectangle has corners {a}, {b} and {c}. Mark the fourth.",
+  "help": "Join your point: {mine} does not close a rectangle. Line it up with the flags.",
+  "solution": "The fourth corner is {a}."
 }

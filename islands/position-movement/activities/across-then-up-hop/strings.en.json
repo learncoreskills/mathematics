@@ -1,3 +1,15 @@
 {
-  "label": "Across Then Up Hop"
+  "label": "Frog Hop Pairs",
+  "description": "Hop the frog to the lily pad named by a pair: across first, then up.",
+  "intro": "Hop the frog to the lily pad named by a pair: across first, then up.",
+  "goal": "Hop to {a}.",
+  "goalTwo": "Put a lily pad at {a} and at {b}.",
+  "pond": "Pond grid",
+  "l": "← back",
+  "r": "across →",
+  "u": "up ↑",
+  "d": "down ↓",
+  "land": "Land here",
+  "help": "You reached {mine}. For {a}, count across first, then up.",
+  "solution": "The pads are at {a}."
 }

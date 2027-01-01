@@ -1,3 +1,17 @@
 {
-  "label": "Map Square Finder"
+  "label": "Ruler Crossing",
+  "description": "Move the two bands until they cross on the square Bousso names, then say what is there.",
+  "intro": "Move the two bands until they cross on the square Bousso names, then say what is there.",
+  "goal": "What is at {ref}? Cross the bands there, then tap the name.",
+  "map": "Island map",
+  "tree": "tree",
+  "house": "house",
+  "tent": "tent",
+  "tower": "tower",
+  "anchor": "anchor",
+  "mushroom": "mushroom",
+  "shell": "shell",
+  "palm": "palm",
+  "help": "Your bands cross at {mine}. Bousso asked for {ref}.",
+  "solution": "At {ref} there is the {name}."
 }

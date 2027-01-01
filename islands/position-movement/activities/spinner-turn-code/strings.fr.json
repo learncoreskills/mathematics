@@ -1,3 +1,13 @@
 {
-  "label": "Le code de la roue"
+  "label": "Le code de la roue",
+  "description": "Regarde la roue tourner et écris le code : de combien et dans quel sens.",
+  "intro": "Regarde la roue, puis envoie le code à Bousso : de combien elle a tourné, et dans quel sens.",
+  "goal": "Regarde la roue. Écris le code de son tour.",
+  "goalTwo": "Regarde deux tours. Écris les deux codes dans l'ordre.",
+  "watch": "▶ Regarder",
+  "spin": "Tour {n}",
+  "yours": "Ton code",
+  "theirs": "La roue",
+  "help": "Ton code fait tourner la deuxième roue. Regarde encore et compare.",
+  "solution": "Le code était : {list}."
 }

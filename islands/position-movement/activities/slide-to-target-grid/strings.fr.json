@@ -1,4 +1,14 @@
 {
-  "label": "Glisse vers la cible",
-  "description": "Fais glisser une forme selon un déplacement donné et colorie où elle arrive."
+  "label": "Rembobine la glissade",
+  "intro": "La forme a glissé sur la cible. Place le fantôme à son départ et règle le déplacement qui annule la glissade.",
+  "description": "Remonte d'une forme déplacée à sa position de départ.",
+  "goal": "Elle a glissé de {m} jusqu'à la forme jaune.\nPlace le fantôme au départ, puis règle le retour.",
+  "r": "{n} vers la droite",
+  "l": "{n} vers la gauche",
+  "u": "{n} vers le haut",
+  "d": "{n} vers le bas",
+  "then": " puis ",
+  "undo": "Retour",
+  "help": "Ton départ, déplacé comme l'indique le panneau, manque la cible.",
+  "solution": "Le coin 1 partait de {p}."
 }

@@ -1,4 +1,10 @@
 {
-  "label": "La droite miroir",
-  "description": "Fais la symétrie d'une forme par rapport à une droite miroir sur une grille et colorie l'image."
+  "label": "Plie et vérifie",
+  "intro": "Bousso tient le pli. Règle où arrive chaque coin de l'autre côté.",
+  "description": "Fais la symétrie d'une figure par rapport à une droite et donne les nouvelles coordonnées.",
+  "goal": "Fais la symétrie du triangle par rapport à la droite {line}. Règle chaque coin image.",
+  "cell": "Image de {c}, {axis}",
+  "value": "Valeur",
+  "help": "Le papier se plie : tes points rouges manquent leurs coins.",
+  "solution": "Images : {s}."
 }

@@ -1,3 +1,13 @@
 {
-  "label": "Le labyrinthe du robot"
+  "label": "Au carrefour",
+  "description": "Suis un trajet écrit dans un labyrinthe et choisis à gauche, à droite ou tout droit à chaque carrefour.",
+  "intro": "Bousso conduit et tu diriges. À chaque carrefour, choisis le chemin indiqué par le trajet !",
+  "goal": "{route}.",
+  "f": "avance de {n}",
+  "ahead": "tout droit",
+  "restart": "Recommencer",
+  "maze": "Labyrinthe vu de dessus",
+  "choices": "Tes choix : {list}",
+  "help": "Trait plein : ton chemin. Pointillés : le trajet écrit. La droite et la gauche sont celles du robot.",
+  "solution": "Aux carrefours : {list}."
 }

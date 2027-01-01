@@ -1,3 +1,13 @@
 {
-  "label": "Mystère de la droite de symétrie"
+  "label": "Où est le miroir ?",
+  "intro": "Une forme et son reflet. Déplace le miroir là où doit se trouver le bord de l'eau.",
+  "goal": "Déplace le miroir pour que la forme en pointillés soit le reflet de la forme pleine.",
+  "upright": "Vertical",
+  "flat": "Horizontal",
+  "help": "Ton miroir donne le contour rouge. Il doit être à mi-chemin des coins jumeaux.",
+  "solution": "Le miroir est {a}.",
+  "grid": "Forme, reflet et miroir mobile",
+  "back": "Reculer la ligne",
+  "on": "Avancer la ligne",
+  "description": "Une forme et son reflet. Déplace le miroir là où doit se trouver le bord de l'eau."
 }

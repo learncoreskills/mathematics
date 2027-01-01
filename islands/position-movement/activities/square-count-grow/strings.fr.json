@@ -1,4 +1,12 @@
 {
-  "label": "Les carrés qui grandissent",
-  "description": "Compte combien de carrés couvrent des copies plus grandes, ou retrouve le facteur d'échelle à partir des aires."
+  "label": "Pave la grande version",
+  "description": "Construis une figure agrandie avec des carrés et dis combien de fois plus il en faut.",
+  "intro": "Bousso construit le grand pont. Chaque côté grandit, alors compte les dalles !",
+  "goal": "Construis la figure × {k}. Puis indique combien de fois plus de dalles il faut.",
+  "fill": "Remplir la rangée",
+  "times": "Fois plus",
+  "small": "Petite figure, {n} dalles",
+  "help": "Chaque petite dalle devient un bloc de {k} sur {k} : {s} dalles.",
+  "helpShape": "Ton pont n'est pas encore la figure × {k}. Chaque côté doit être {k} fois plus long.",
+  "solution": "{t} dalles, soit {s} fois plus."
 }

@@ -1,3 +1,12 @@
 {
-  "label": "Compass Rose Run"
+  "label": "Compass Cards",
+  "description": "Watch the explorer hop, then file the move: which way on the compass, and how many squares.",
+  "intro": "Watch the explorer hop, then file the move: which way on the compass, and how many squares.",
+  "goal": "Which way did the explorer hop, and how far?",
+  "goalTwo": "Two hops! File both moves in order.",
+  "again2": "Watch again",
+  "hop": "Hop {n}",
+  "map": "Island map",
+  "yours": "The pale explorer made your move. Look where it stops.",
+  "solution": "The move was {a}."
 }

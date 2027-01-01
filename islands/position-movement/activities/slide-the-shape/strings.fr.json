@@ -1,3 +1,13 @@
 {
-  "label": "Faire glisser la forme"
+  "label": "Nomme la glissade",
+  "intro": "La luge de Bousso a glissé. Dis comment : combien de cases sur le côté, et combien vers le haut ou le bas.",
+  "goal": "La forme pleine a glissé sur la forme en pointillés. Dis son déplacement.",
+  "n": "{n} cases",
+  "help": "Ta glissade manque la cible. Suis le coin marqué jusqu'à son jumeau en pointillés et compte.",
+  "solution": "Elle a glissé de {a}.",
+  "none": "0",
+  "less": "un de moins",
+  "more": "un de plus",
+  "grid": "La forme et sa place en pointillés",
+  "description": "La luge de Bousso a glissé. Dis comment : combien de cases sur le côté, et combien vers le haut ou le bas."
 }

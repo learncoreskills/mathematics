@@ -1,4 +1,14 @@
 {
-  "label": "Agrandir depuis le centre",
-  "description": "Agrandis une figure depuis l'étoile avec un facteur d'échelle entier et colorie la grande copie."
+  "label": "Agrandis le phare",
+  "description": "Agrandis une figure depuis un centre avec un facteur entier.",
+  "intro": "Bousso veut un phare plus grand. Mesure depuis le point central, puis multiplie !",
+  "goal": "Agrandis la figure × {k} depuis le point O. Place chaque coin de la copie.",
+  "corner": "Coin {c}",
+  "help": "De O à {c} : {a}. Fois {k} : {b}.",
+  "none": "sur place",
+  "r": "{n} à droite",
+  "l": "{n} à gauche",
+  "u": "{n} vers le haut",
+  "d": "{n} vers le bas",
+  "solution": "Les coins vont en {pts}."
 }

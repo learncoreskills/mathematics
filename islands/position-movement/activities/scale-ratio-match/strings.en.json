@@ -1,4 +1,9 @@
 {
-  "label": "Scale Match",
-  "description": "Match a scale and a length on a map to the real distance."
+  "label": "Which Scale Links Them?",
+  "intro": "Bousso's labels fell off. Tap a scale, then tap the plan it belongs to.",
+  "description": "Match each plan length and real length with its scale.",
+  "goal": "Give each plan its scale.",
+  "plan": "{c} cm on the plan = {r} in real life",
+  "help": "{p}: {cm} cm ÷ {c} = {s}.",
+  "solution": "Scales: {s}."
 }

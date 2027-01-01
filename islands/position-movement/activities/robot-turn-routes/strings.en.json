@@ -1,3 +1,11 @@
 {
-  "label": "Robot Turns"
+  "label": "Where Did I Start?",
+  "intro": "Bousso missed the start. The lantern robot turned: which way was it facing at first?",
+  "goal": "I face {a}. I turned {note}. Which way did I start?",
+  "note": "{deg}° {way}",
+  "and": ", then ",
+  "help": "Start at {a} and turn as told: you end facing {b}, not {c}.",
+  "solution": "I started facing {a}.",
+  "robot": "The robot, facing {a}",
+  "description": "Bousso missed the start. The lantern robot turned: which way was it facing at first?"
 }

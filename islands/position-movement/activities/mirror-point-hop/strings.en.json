@@ -1,3 +1,10 @@
 {
-  "label": "Mirror Hop"
+  "label": "Hop Over the Mirror",
+  "intro": "A frog sits by the mirror line. Put its twin the same distance away on the other side.",
+  "goal": "Put the twin of the frog at {a}.",
+  "goalBlind": "A frog is at {a}. The mirror is the line x = {m}. Put its twin.",
+  "help": "Mirror distance: yours {b}, the first frog {a}. Same height too.",
+  "solution": "The twin is at {a}.",
+  "pond": "Pond grid with a mirror line",
+  "description": "A frog sits by the mirror line. Put its twin the same distance away on the other side."
 }

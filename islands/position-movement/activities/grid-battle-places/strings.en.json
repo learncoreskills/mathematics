@@ -1,3 +1,15 @@
 {
-  "label": "Grid Battle Places"
+  "label": "Fleet Placement",
+  "description": "Place the boats, the flag and the whale on the squares the harbour orders.",
+  "intro": "Bousso is the harbour master. Put each piece on the square he asks for.",
+  "goal": "Harbour orders: {list}.",
+  "order": "{thing} on {ref}",
+  "flag": "flag",
+  "boat": "boat",
+  "whale": "whale",
+  "buoy": "buoy",
+  "bay": "Bay grid",
+  "wrong": "{thing}: on {mine}, asked {ref}",
+  "help": "{list}.",
+  "solution": "The orders were: {list}."
 }

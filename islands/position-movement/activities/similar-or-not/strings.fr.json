@@ -1,4 +1,15 @@
 {
-  "label": "Semblables ou pas",
-  "description": "Trie des paires de rectangles en agrandissements, réductions et figures simplement déformées."
+  "label": "Le port des jumeaux",
+  "description": "Décide quelles paires de figures sont semblables et trouve le facteur.",
+  "intro": "Bousso ne laisse accoster que les vrais jumeaux. Tous les côtés doivent être multipliés par le même nombre !",
+  "goal": "Envoie chaque paire à son quai : semblable ou pas ?",
+  "goalK": "Envoie chaque paire à son quai. Puis règle combien de fois la paire ★ est plus grande.",
+  "yes": "Semblables",
+  "no": "Pas semblables",
+  "pair": "Paire {n} : {a} et {b}",
+  "k": "★ fois",
+  "help": "Compare les rapports, côté par côté : {rows}.",
+  "row": "paire {n} : {r}",
+  "solution": "Semblables : {list}.",
+  "sk": "★ : × {k}."
 }

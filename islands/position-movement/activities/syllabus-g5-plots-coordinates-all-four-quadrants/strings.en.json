@@ -1,3 +1,10 @@
 {
-  "label": "Coordinates in Four Quadrants"
+  "label": "Quadrant Docks",
+  "intro": "Send each buoy to the dock of its quadrant, then log where the circled one is.",
+  "goal": "Dock each buoy. Then dial where buoy {c} is (circled).",
+  "buoy": "Buoy {c}",
+  "dock": "Dock {c}",
+  "sign": "{c}: x {x}, y {y}",
+  "solution": "Docks: {d}. Buoy {c} is at {p}.",
+  "description": "Send each buoy to the dock of its quadrant, then log where the circled one is."
 }

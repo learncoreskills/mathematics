@@ -1,3 +1,17 @@
 {
-  "label": "Trouver la case sur la carte"
+  "label": "Bandes croisées",
+  "description": "Déplace les deux bandes jusqu'à la case que Bousso nomme, puis dis ce qui s'y trouve.",
+  "intro": "Déplace les deux bandes jusqu'à la case que Bousso nomme, puis dis ce qui s'y trouve.",
+  "goal": "Qu'y a-t-il en {ref} ? Croise les bandes dessus, puis touche le nom.",
+  "map": "Carte de l'île",
+  "tree": "arbre",
+  "house": "maison",
+  "tent": "tente",
+  "tower": "tour",
+  "anchor": "ancre",
+  "mushroom": "champignon",
+  "shell": "coquillage",
+  "palm": "palmier",
+  "help": "Tes bandes se croisent en {mine}. Bousso a demandé {ref}.",
+  "solution": "En {ref}, on trouve : {name}."
 }

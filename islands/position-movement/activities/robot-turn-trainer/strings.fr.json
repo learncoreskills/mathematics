@@ -1,3 +1,10 @@
 {
-  "label": "L'entraîneur de virages du robot"
+  "label": "Vise le trésor",
+  "description": "Choisis le tour qui met le robot face au trésor.",
+  "intro": "Le nez rouge du robot montre où il regarde. Tourne-le vers le trésor !",
+  "goal": "Quel tour fait face au trésor ?",
+  "goalTwo": "Vise le trésor 1, puis le trésor 2. Choisis deux tours.",
+  "island": "Robot sur une île ronde",
+  "help": "Pars du nez du robot : sa gauche et sa droite à lui.",
+  "solution": "Les tours sont : {list}."
 }

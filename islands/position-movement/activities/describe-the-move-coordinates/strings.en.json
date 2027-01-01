@@ -1,3 +1,16 @@
 {
-  "label": "Describe the Move Coordinates"
+  "label": "New Corner Table",
+  "intro": "Bousso gives the slide. Tap a box in the table and dial the missing coordinates.",
+  "description": "Write the new coordinates of a slid shape.",
+  "goal": "Slide {m}. Fill in the missing coordinates.",
+  "r": "{n} right",
+  "l": "{n} left",
+  "u": "{n} up",
+  "d": "{n} down",
+  "old": "before",
+  "neu": "after",
+  "cell": "{c} {w} {axis}",
+  "value": "Value",
+  "help": "Corner {c} is not there. Slide every corner the same way.",
+  "solution": "Missing: {s}."
 }

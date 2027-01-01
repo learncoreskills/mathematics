@@ -1,3 +1,13 @@
 {
-  "label": "Compass Walk"
+  "label": "Finish the Rose",
+  "intro": "Bousso's compass rose lost its in-between names. Put them back, then say which way the boat must sail.",
+  "goal": "Put the four names on the empty spokes, then tap the direction of the island.",
+  "goalTwo": "Put the four names on the spokes, then tap the direction of island 1 and island 2.",
+  "isle": "island {n}",
+  "spoke": "spoke {n}",
+  "help": "{tag} sits between {a} and {b}.",
+  "helpBoat": "Start at N and go round the rose clockwise to find the island.",
+  "solution": "Island direction: {a}.",
+  "sea": "The boat in the middle and the island",
+  "description": "Bousso's compass rose lost its in-between names. Put them back, then say which way the boat must sail."
 }

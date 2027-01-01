@@ -1,3 +1,24 @@
 {
-  "label": "Coordonnées dans la vraie vie"
+  "label": "Dessine ton île",
+  "intro": "Place chaque repère sur le plan du parc, puis écris ses coordonnées sur son panneau.",
+  "goalFree": "Le parc de Bousso : place chaque repère et écris son panneau.",
+  "goal": "Place chacun et écris son panneau.",
+  "east": "{b} : à {k} à l'est de {a}.",
+  "west": "{b} : à {k} à l'ouest de {a}.",
+  "north": "{b} : à {k} au nord de {a}.",
+  "south": "{b} : à {k} au sud de {a}.",
+  "pond": "l'étang",
+  "bench": "le banc",
+  "tree": "l'arbre",
+  "slide": "le toboggan",
+  "kiosk": "le kiosque",
+  "tent": "la tente",
+  "statue": "la statue",
+  "sign": "Panneau {p}",
+  "missing": "Place d'abord tous les repères sur le plan.",
+  "same": "Deux repères ne peuvent pas être au même point.",
+  "badSign": "Le panneau de {b} ne correspond pas à sa place.",
+  "badRule": "Cette consigne n'est pas suivie : {r}",
+  "solution": "Une solution : {s}.",
+  "description": "Place chaque repère sur le plan du parc, puis écris ses coordonnées sur son panneau."
 }

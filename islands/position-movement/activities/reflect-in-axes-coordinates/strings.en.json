@@ -1,4 +1,10 @@
 {
-  "label": "Reflect in the Axes",
-  "description": "Reflect points in the axes and write the new coordinates."
+  "label": "Which Rule Flipped It?",
+  "intro": "P jumped across the chart. Pick the rule, then use it on Q.",
+  "description": "Find the rule of a reflection and use it on a new point.",
+  "goal": "P {a} jumped to P' {b}.\nPick the rule, then dial where Q {q} lands.",
+  "rule": "Rule {r}",
+  "help": "With your rule, P would go to {p}.",
+  "helpQ": "Your rule is right. Now use it on Q.",
+  "solution": "The rule is {r}, so Q goes to {p}."
 }

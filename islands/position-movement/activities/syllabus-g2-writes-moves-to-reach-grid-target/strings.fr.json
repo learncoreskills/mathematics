@@ -1,3 +1,13 @@
 {
-  "label": "Déplacements sur un quadrillage"
+  "label": "Le grand saut",
+  "description": "Résume une piste de petits sauts en un seul message : tant sur le côté, tant vers le haut.",
+  "intro": "Bousso ne peut envoyer qu'un message court. Fais un grand saut qui arrive là où finissent les petits !",
+  "goal": "Envoie un seul message qui arrive au bout de la piste.",
+  "ui_check": "Envoyer",
+  "hop": "{way} {n}",
+  "across2": "Sur le côté",
+  "up2": "Haut ou bas",
+  "board": "Nénuphars avec la piste des sauts",
+  "help": "Ajoute les sauts qui vont dans le même sens et enlève ceux qui reviennent.",
+  "solution": "Le message court est : {way}."
 }

@@ -1,3 +1,14 @@
 {
-  "label": "Tours et angles droits"
+  "label": "Même direction ?",
+  "description": "Deux robots suivent deux listes de tours. Tourne chacun, puis dis s'ils regardent du même côté.",
+  "intro": "Deux robots suivent deux listes de tours. Tourne chacun, puis dis s'ils regardent du même côté.",
+  "goal": "Tourne chaque robot comme le dit sa liste. Regardent-ils du même côté à la fin ?",
+  "key": "↻ sens des aiguilles · ↺ sens inverse",
+  "same": "pareil",
+  "diff": "différent",
+  "robot": "Robot {n}",
+  "left": "tourner le robot {n} à gauche",
+  "right": "tourner le robot {n} à droite",
+  "count": "Robot 1 : {a} angles droits. Robot 2 : {b} angles droits. Regarde-les.",
+  "solution": "La réponse est : {a}."
 }

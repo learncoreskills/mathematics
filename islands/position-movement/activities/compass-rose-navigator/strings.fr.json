@@ -1,3 +1,13 @@
 {
-  "label": "Compass rose navigator"
+  "label": "Complète la rose",
+  "intro": "La rose des vents de Bousso a perdu ses noms intermédiaires. Remets-les, puis dis vers où doit aller le bateau.",
+  "goal": "Place les quatre noms sur les branches vides, puis touche la direction de l'île.",
+  "goalTwo": "Place les quatre noms, puis touche la direction de l'île 1 et de l'île 2.",
+  "isle": "île {n}",
+  "spoke": "branche {n}",
+  "help": "{tag} se place entre {a} et {b}.",
+  "helpBoat": "Pars de N et tourne dans le sens des aiguilles d'une montre pour trouver l'île.",
+  "solution": "Direction de l'île : {a}.",
+  "sea": "Le bateau au milieu et l'île",
+  "description": "La rose des vents de Bousso a perdu ses noms intermédiaires. Remets-les, puis dis vers où doit aller le bateau."
 }

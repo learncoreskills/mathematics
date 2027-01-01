@@ -1,4 +1,11 @@
 {
-  "label": "Le point miroir",
-  "description": "Fais la symétrie d'un point par rapport à un axe et colorie son image."
+  "label": "Retrouve l'original",
+  "intro": "Bousso n'a vu que le reflet. Place le repère là où était le point d'origine.",
+  "goal": "L'étoile est le reflet par rapport {line}.\nOù était le point d'origine ?",
+  "xaxis": "à l'axe des x",
+  "yaxis": "à l'axe des y",
+  "line": "à la droite {e}",
+  "help": "Ton point {p} se reflète en {q}, pas sur l'étoile.",
+  "solution": "L'original était en {p}.",
+  "description": "Bousso n'a vu que le reflet. Place le repère là où était le point d'origine."
 }

@@ -1,3 +1,13 @@
 {
-  "label": "Moves on a Grid"
+  "label": "One Big Hop",
+  "description": "Turn a trail of small hops into one short message: so many across, so many up.",
+  "intro": "Bousso can only send one short message. Make one big hop that lands where the small hops end!",
+  "goal": "Send one message that ends where the trail ends.",
+  "ui_check": "Send",
+  "hop": "{way} {n}",
+  "across2": "Across",
+  "up2": "Up or down",
+  "board": "Lily pads with the trail of hops",
+  "help": "Add the hops that go the same way, and take away the ones that go back.",
+  "solution": "The short message is: {way}."
 }

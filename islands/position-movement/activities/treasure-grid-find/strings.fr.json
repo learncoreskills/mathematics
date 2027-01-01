@@ -1,3 +1,14 @@
 {
-  "label": "Treasure grid find"
+  "label": "Les repères effacés",
+  "description": "Replace les lettres et les nombres effacés de la carte marine.",
+  "intro": "Une vague a effacé des repères ! Remets-les pour que chaque message soit vrai.",
+  "goal": "Touche une étiquette, puis un trou au bord de la carte.",
+  "note": "Coffre {n} en {ref}",
+  "now": "on lit {ref}",
+  "gapCol": "Trou sous la colonne {n}",
+  "gapRow": "Trou à côté de la ligne {n}",
+  "chest": "coffre {n}",
+  "map": "Carte marine",
+  "help": "Les lettres suivent l'alphabet depuis la gauche, les nombres montent depuis le bas.",
+  "solution": "Les repères effacés étaient : {list}."
 }

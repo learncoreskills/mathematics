@@ -1,3 +1,13 @@
 {
-  "label": "Describing a Route"
+  "label": "Tell the Walk",
+  "description": "Watch the sailor walk, then say how many steps forward and back.",
+  "intro": "Bousso was not looking! Watch the sailor, then tell Bousso the walk.",
+  "goal": "Watch the sailor. How many steps did he take each way?",
+  "planks": "A boardwalk of planks",
+  "watch": "Watch again",
+  "stepsForward": "steps forward",
+  "stepsBack": "steps back",
+  "then": "then",
+  "help": "The yellow sailor walks your sentence. Watch again and count the planks.",
+  "solution": "The walk was: {walk}."
 }

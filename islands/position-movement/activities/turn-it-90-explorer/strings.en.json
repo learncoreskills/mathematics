@@ -1,4 +1,11 @@
 {
-  "label": "Turn It",
-  "description": "Turn a point a quarter turn or a half turn about the origin and write where it lands."
+  "label": "Where Will the Flag Point?",
+  "intro": "The flag turns about the pin. Mark where its tip will land.",
+  "description": "Predict where a point lands after a turn.",
+  "goal": "Turn the flag {t} {w} about the pin.\nWhere does the tip {p} land?",
+  "goalHalf": "Give the flag a half turn about the pin.\nWhere does the tip {p} land?",
+  "inCw": "clockwise",
+  "inAcw": "anticlockwise",
+  "help": "Watch the tip's path: it does not end on {p}.",
+  "solution": "The tip lands on {p}."
 }

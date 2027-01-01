@@ -1,4 +1,10 @@
 {
-  "label": "Plan à l'échelle",
-  "description": "Dessine une pièce à l'échelle sur une grille, avec ce que représente un carré."
+  "label": "Tire les murs",
+  "intro": "Bousso dessine la cabane. Tire les murs pour que le plan soit à l'échelle. 1 carreau vaut 1 cm.",
+  "description": "Dessine une pièce à l'échelle sur du papier quadrillé.",
+  "goal": "La cabane mesure {w} m de large et {l} m de long.\nDessine-la au 1 : {s} (1 carreau = 1 cm).",
+  "width": "Largeur",
+  "length": "Longueur",
+  "help": "Sur ton mur, 1 cm vaut {r} m : ta pièce mesurerait {w} m sur {l} m.",
+  "solution": "Le plan mesure {w} cm sur {l} cm."
 }

@@ -1,0 +1,60 @@
+{
+  "id": "wayfinder-reach",
+  "name": {
+    "en": "Wayfinder Reach",
+    "fr": "Wayfinder Reach"
+  },
+  "subjectArea": "position",
+  "mood": "Open sea charts, small islands and robot routes, growing with the child.",
+  "mascot": "🐉",
+  "props": [
+    "🧭",
+    "📍",
+    "➡️",
+    "🗺️",
+    "🚩"
+  ],
+  "voice": "Bousso the compass dragon knows the way but needs you to say it or draw it. Calm and keen. Celebrate trying.",
+  "rules": [
+    "Use only the theme tokens (var(--...)) for colour; never write a colour literal.",
+    "Every colour also carries a shape, so colour alone never matters.",
+    "The route, the turn and the point are the maths."
+  ],
+  "variants": {
+    "k": {
+      "--bg-top": "#a6ddff",
+      "--bg-mid": "#e6f6ff",
+      "--ground": "#f0d69a"
+    },
+    "g1": {
+      "--bg-top": "#ffcf9e",
+      "--bg-mid": "#fff0de",
+      "--ground": "#b98a5e"
+    },
+    "g2": {
+      "--bg-top": "#93dccb",
+      "--bg-mid": "#dff6f0",
+      "--ground": "#8fcb78"
+    },
+    "g3": {
+      "--bg-top": "#9ec6f5",
+      "--bg-mid": "#e0eefd",
+      "--ground": "#a9a294"
+    },
+    "g4": {
+      "--bg-top": "#8fd6e6",
+      "--bg-mid": "#dcf5fa",
+      "--ground": "#5fb3a6"
+    },
+    "g5": {
+      "--bg-top": "#b9b0ee",
+      "--bg-mid": "#eae6ff",
+      "--ground": "#d69a8a"
+    },
+    "g6": {
+      "--bg-top": "#f2c48d",
+      "--bg-mid": "#fbe7cc",
+      "--ground": "#8a7a6a"
+    }
+  }
+}

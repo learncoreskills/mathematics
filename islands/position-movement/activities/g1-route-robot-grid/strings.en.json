@@ -1,4 +1,11 @@
 {
-  "label": "Program the Robot",
-  "description": "Line up arrow cards and press Go to move the robot to the token."
+  "label": "Which Program?",
+  "description": "Find the program that takes the robot to the flag, and where another one ends.",
+  "intro": "Bousso wants the robot at the flag. Read each program from the robot's nose!",
+  "goal": "Tap the program that reaches the flag. Then tap the square where program {n} would end.",
+  "program": "Program {n}",
+  "square": "Square: column {c}, row {r}",
+  "helpProgram": "Watch program {n}: it does not stop on the flag.",
+  "helpSquare": "The program is right! Watch program {n} to see where it ends.",
+  "solution": "Program {a} reaches the flag. The robot shows it; check where program {b} stops."
 }

@@ -1,3 +1,10 @@
 {
-  "label": "Nommer la case"
+  "label": "Touche la case",
+  "description": "Trouve la case qu'indique un repère comme B4 et déterre le trésor.",
+  "intro": "Bousso lit une case sur la carte au trésor. Trouve-la : la lettre d'abord, puis le nombre !",
+  "goal": "Creuse en {a}.",
+  "goalTwo": "Creuse en {a} et en {b}.",
+  "island": "Quadrillage de l'île au trésor",
+  "help": "Tu as touché {mine}. Pour {a}, trouve d'abord la colonne {col}, puis monte jusqu'à la ligne {row}.",
+  "solution": "Le trésor est en {refs}."
 }

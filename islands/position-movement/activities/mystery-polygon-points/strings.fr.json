@@ -1,3 +1,9 @@
 {
-  "label": "Les sommets du polygone mystère"
+  "label": "Démêle le sentier",
+  "intro": "La corde de Bousso est emmêlée. Les sommets sont reliés dans l'ordre des cartes. Échange des cartes jusqu'à ce que rien ne se croise.",
+  "goal": "Échange les cartes deux par deux jusqu'à ce que le contour ne se croise plus.",
+  "help": "La corde se croise encore au rond rouge. Cherche les points de ces deux brins.",
+  "solution": "Un ordre qui marche : {a}.",
+  "cards": "Cartes des sommets, dans l'ordre de liaison",
+  "description": "La corde de Bousso est emmêlée. Les sommets sont reliés dans l'ordre des cartes. Échange des cartes jusqu'à ce que rien ne se croise."
 }

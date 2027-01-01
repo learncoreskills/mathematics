@@ -1,4 +1,17 @@
 {
-  "label": "Le robot dit",
-  "description": "Choisis les instructions qui amènent le robot jusqu'à la cible."
+  "label": "La marche au phare",
+  "description": "Avance vers le phare ou éloigne-toi, pas à pas.",
+  "intro": "Bousso annonce les pas. Approche-toi ou éloigne-toi, puis appuie sur Vérifier !",
+  "goal": "{a}.",
+  "then": "{a}. Puis {b}.",
+  "towards_light": "Fais {n} vers le phare",
+  "away_light": "Fais {n} pour t'éloigner du phare",
+  "towards_boat": "Fais {n} vers le bateau",
+  "away_boat": "Fais {n} pour t'éloigner du bateau",
+  "one": "1 pas",
+  "many": "{n} pas",
+  "stepLeft": "un pas à gauche",
+  "stepRight": "un pas à droite",
+  "help": "C'était ta marche. Écoute encore.",
+  "solution": "L'explorateur arrive ici."
 }

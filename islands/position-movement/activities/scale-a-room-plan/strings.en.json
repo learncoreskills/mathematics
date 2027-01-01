@@ -1,4 +1,10 @@
 {
-  "label": "Scale a Room",
-  "description": "Draw a room to scale on a grid, using what one square stands for."
+  "label": "Pull the Walls",
+  "intro": "Bousso draws the cabin. Pull the walls until the plan is to scale. 1 square is 1 cm.",
+  "description": "Draw a room to scale on squared paper.",
+  "goal": "The cabin is {w} m wide and {l} m long.\nDraw it at 1 : {s} (1 square = 1 cm).",
+  "width": "Width",
+  "length": "Length",
+  "help": "On your wall, 1 cm stands for {r} m: your room would be {w} m by {l} m.",
+  "solution": "The plan is {w} cm by {l} cm."
 }

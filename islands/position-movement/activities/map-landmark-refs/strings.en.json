@@ -1,3 +1,16 @@
 {
-  "label": "Map References"
+  "label": "Map Mix-up",
+  "description": "Find the wrong reference on the island map list and fix it.",
+  "intro": "Bousso's list has one mistake. Find the wrong line and give it the right square.",
+  "goal": "One line is wrong. Tap it, then pick its right letter and number.",
+  "line": "{thing} {ref}",
+  "tree": "Tree",
+  "hut": "Hut",
+  "cave": "Cave",
+  "tower": "Tower",
+  "island": "Island map",
+  "letters": "Letters",
+  "numbers": "Numbers",
+  "help": "Your line {ref} puts the pin here. Check every line against the map.",
+  "solution": "{thing} is on {ref}."
 }

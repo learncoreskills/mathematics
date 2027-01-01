@@ -1,4 +1,11 @@
 {
-  "label": "Robot Obstacle Course",
-  "description": "Program the robot to the token, going around the rocks."
+  "label": "Block Course",
+  "description": "Put the robot's blocks in order so it reaches the flag without bumping a rock.",
+  "intro": "Bousso tipped out the block tray. Build the robot's way to the flag!",
+  "goal": "Tap blocks to take the robot to the flag. Mind the rocks!",
+  "rail": "Program",
+  "tray": "Tray",
+  "bump": "Bump! Watch where the robot stopped, then change the order.",
+  "short": "The robot stops away from the flag. Change your blocks.",
+  "solution": "One way: {list}."
 }

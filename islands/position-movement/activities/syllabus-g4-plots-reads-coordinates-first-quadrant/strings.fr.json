@@ -1,3 +1,18 @@
 {
-  "label": "Coordonnées dans le premier quadrant"
+  "label": "Relie les étoiles",
+  "intro": "Bousso veut la constellation. Place chaque étoile dans l'ordre de la liste, puis nomme la figure.",
+  "goal": "Place les étoiles dans l'ordre, puis nomme la figure.",
+  "help": "L'étoile {n} doit être en {a}. Tu l'as mise en {b}. D'abord vers la droite, puis vers le haut.",
+  "names": "Les étoiles sont bien placées. Regarde la figure et choisis son nom.",
+  "solution": "C'est : {name}.",
+  "triangle": "triangle",
+  "rectangle": "rectangle",
+  "square": "carré",
+  "trapezium": "trapèze",
+  "parallelogram": "parallélogramme",
+  "pentagon": "pentagone",
+  "hexagon": "hexagone",
+  "lshape": "forme en L",
+  "undo": "Enlever la dernière étoile",
+  "description": "Bousso veut la constellation. Place chaque étoile dans l'ordre de la liste, puis nomme la figure."
 }

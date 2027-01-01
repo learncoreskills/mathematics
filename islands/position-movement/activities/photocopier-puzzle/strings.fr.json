@@ -1,4 +1,22 @@
 {
-  "label": "Casse-tête du photocopieur",
-  "description": "Change les longueurs d'un rectangle et vois comment son aire change : le facteur d'échelle fois lui-même."
+  "label": "Les bacs fois k",
+  "description": "Classe des mesures en fois k ou fois k fois k quand on agrandit une carte.",
+  "intro": "Bousso recopie la carte. Les longueurs grandissent d'une façon, les aires d'une autre !",
+  "goal": "Carte × {k}. Classe les étiquettes, puis tape la nouvelle valeur de ★.",
+  "goalFind": "Le lac couvre {a} cm² sur la petite carte et {b} cm² sur la copie. Chaque longueur a été multipliée par k. Tape k.",
+  "path": "chemin {v} cm",
+  "border": "bordure {v} cm",
+  "lake": "lac {v} carrés",
+  "field": "champ {v} cm²",
+  "once": "× {k}",
+  "twice": "× {k} × {k}",
+  "small": "petite carte",
+  "copy": "copie",
+  "digit": "taper {d}",
+  "erase": "Effacer",
+  "helpLen": "Une longueur est une ligne : chaque centimètre devient {k} centimètres.",
+  "helpArea": "Une aire se couvre de carrés : chaque carré de 1 cm devient {k} rangées de {k} carrés.",
+  "helpFind": "Avec k = {g}, l'aire serait {a} × {g} × {g} = {b} cm².",
+  "solution": "La nouvelle valeur est {v}.",
+  "solK": "k vaut {k}."
 }

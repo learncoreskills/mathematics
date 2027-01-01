@@ -1,3 +1,10 @@
 {
-  "label": "Rotating Shapes"
+  "label": "Describe the Spin",
+  "intro": "Bousso's weather vane moved. Choose the centre, the angle and the way it turned.",
+  "description": "Describe the turn that moves a shape onto its copy.",
+  "goal": "Blue turned onto purple. Which centre, angle and way?",
+  "centre": "Centre {c}",
+  "help": "Red dashes: your turn. It misses the purple shape.",
+  "solution": "Centre {c}, {a}°, {w}.",
+  "either": "either way"
 }

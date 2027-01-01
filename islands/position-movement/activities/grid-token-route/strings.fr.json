@@ -1,3 +1,12 @@
 {
-  "label": "Le trajet du robot"
+  "label": "Les deux cadrans",
+  "description": "Règle deux cadrans pour que le jeton glisse sur le côté puis monte jusqu'au drapeau.",
+  "intro": "Bousso attend au drapeau. Règle les cadrans : combien de cases sur le côté, combien vers le haut ou le bas ?",
+  "goal": "Amène le jeton au drapeau. Règle les deux cadrans, puis appuie sur Partir.",
+  "ui_check": "Partir",
+  "across2": "Sur le côté",
+  "up2": "Haut ou bas",
+  "board": "Quadrillage avec le jeton et le drapeau",
+  "help": "Compte les cases qu'il faut sur le côté, puis vers le haut ou le bas.",
+  "solution": "Le chemin était : {way}."
 }

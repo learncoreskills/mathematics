@@ -1,4 +1,10 @@
 {
-  "label": "Rayon réducteur",
-  "description": "Réduis une figure vers l'étoile avec un facteur d'échelle fractionnaire et colorie la petite copie."
+  "label": "Règle le rayon réducteur",
+  "description": "Choisis le facteur qui envoie une figure sur son cadre en pointillés.",
+  "intro": "Bousso vise avec le rayon réducteur. Compare les côtés, puis règle le facteur !",
+  "goal": "Règle le facteur depuis O pour que la figure tombe dans le cadre en pointillés.",
+  "goalUndo": "La figure a été faite avec × {k}. Règle le facteur qui la ramène dans le cadre en pointillés.",
+  "dial": "Facteur",
+  "help": "Avec × {g}, le côté {s} de {a} carreaux devient {b}. Le côté du cadre mesure {c}.",
+  "solution": "Le facteur est × {f}."
 }

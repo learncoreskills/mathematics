@@ -1,3 +1,22 @@
 {
-  "label": "Grid References & Routes"
+  "label": "Follow the Route",
+  "description": "Read the route, walk it square by square if you like, then name the square where you finish.",
+  "intro": "Read the route, walk it square by square if you like, then name the square where you finish.",
+  "goal": "Start at {s}: {route}. Where do you finish?",
+  "mark": "the {m}",
+  "house": "house",
+  "tree": "tree",
+  "tent": "tent",
+  "anchor": "anchor",
+  "go": "{d} {n}",
+  "turnR": "turn right, {n}",
+  "turnL": "turn left, {n}",
+  "N": "north",
+  "E": "east",
+  "S": "south",
+  "W": "west",
+  "letters": "Letter {v}",
+  "numbers": "Number {v}",
+  "walk": "Watch the route, leg by leg.",
+  "solution": "You finish at {ref}."
 }

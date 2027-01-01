@@ -1,3 +1,20 @@
 {
-  "label": "Compass Directions & Turns"
+  "label": "Face the Compass",
+  "description": "The explorer stands on a rock. Only north is marked. Make the turn Bousso calls.",
+  "intro": "The explorer stands on a rock. Only north is marked. Make the turn Bousso calls.",
+  "goal": "You face {d}. Turn {t}.",
+  "goalTwo": "You face {d}. Turn {t}, then {u}.",
+  "N": "north",
+  "E": "east",
+  "S": "south",
+  "W": "west",
+  "q1": "a quarter turn",
+  "q2": "a half turn",
+  "q3": "three quarters of a turn",
+  "cwT": "clockwise",
+  "acwT": "anticlockwise",
+  "l": "↺ quarter",
+  "r": "↻ quarter",
+  "sweep": "Watch the asked turn sweep from where you started.",
+  "solution": "You end facing {d}."
 }

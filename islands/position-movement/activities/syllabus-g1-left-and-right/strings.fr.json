@@ -1,3 +1,14 @@
 {
-  "label": "Gauche et droite"
+  "label": "À gauche, à droite",
+  "description": "Range les objets du pont dans le coffre gauche ou droit de l'explorateur.",
+  "intro": "Aide Bousso à ranger. Chaque objet est-il à gauche ou à droite de l'explorateur ?",
+  "goal": "Touche un objet, puis le coffre du côté de l'explorateur : gauche ou droite.",
+  "goalTurned": "L'explorateur a tourné ! Touche un objet, puis le coffre de sa gauche ou de sa droite.",
+  "leftChest": "Coffre gauche",
+  "rightChest": "Coffre droit",
+  "thing": "Objet {n}",
+  "letterL": "G",
+  "letterR": "D",
+  "help": "La ligne rouge coupe le pont. Mets-toi comme l'explorateur, le nez devant, et range les objets marqués.",
+  "solution": "Les coffres sont fermés."
 }

@@ -1,4 +1,11 @@
 {
-  "label": "Fais-le tourner",
-  "description": "Fais tourner un point d'un quart de tour ou d'un demi-tour autour de l'origine et écris où il arrive."
+  "label": "Où pointera le drapeau ?",
+  "intro": "Le drapeau tourne autour de la punaise. Marque où arrivera sa pointe.",
+  "description": "Prévois où arrive un point après une rotation.",
+  "goal": "Tourne le drapeau d'un {t} {w} autour de la punaise.\nOù arrive la pointe {p} ?",
+  "goalHalf": "Fais faire un demi-tour au drapeau autour de la punaise.\nOù arrive la pointe {p} ?",
+  "inCw": "dans le sens des aiguilles d'une montre",
+  "inAcw": "en sens inverse des aiguilles d'une montre",
+  "help": "Regarde le trajet de la pointe : il n'arrive pas en {p}.",
+  "solution": "La pointe arrive en {p}."
 }

@@ -1,4 +1,11 @@
 {
-  "label": "Programme le robot",
-  "description": "Aligne des cartes flèches et appuie sur Vas-y pour conduire le robot jusqu'au jeton."
+  "label": "Quel programme ?",
+  "description": "Trouve le programme qui mène le robot au drapeau, et où un autre s'arrête.",
+  "intro": "Bousso veut le robot au drapeau. Lis chaque programme depuis le nez du robot !",
+  "goal": "Touche le programme qui arrive au drapeau. Puis la case où s'arrêterait le programme {n}.",
+  "program": "Programme {n}",
+  "square": "Case : colonne {c}, ligne {r}",
+  "helpProgram": "Regarde le programme {n} : il ne s'arrête pas sur le drapeau.",
+  "helpSquare": "Bon programme ! Regarde le programme {n} pour voir où il s'arrête.",
+  "solution": "Le programme {a} arrive au drapeau. Le robot le montre ; regarde bien où s'arrête le programme {b}."
 }

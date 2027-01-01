@@ -1,3 +1,11 @@
 {
-  "label": "Treasure map coordinates"
+  "label": "Radio du garde",
+  "intro": "Un randonneur attend dans le parc. Lis la carte et annonce les deux nombres : vers la droite, puis vers le haut.",
+  "goal": "Où est le randonneur ? Annonce les deux nombres.",
+  "across": "vers la droite",
+  "up": "vers le haut",
+  "help": "Ton appel désigne {b}. Compte d'abord vers la droite, puis vers le haut.",
+  "solution": "Le randonneur est en {a}.",
+  "park": "Carte du parc",
+  "description": "Un randonneur attend dans le parc. Lis la carte et annonce les deux nombres : vers la droite, puis vers le haut."
 }

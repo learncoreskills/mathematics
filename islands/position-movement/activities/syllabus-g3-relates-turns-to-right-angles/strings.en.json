@@ -1,3 +1,14 @@
 {
-  "label": "Turns & Right Angles"
+  "label": "Same Way Round?",
+  "description": "Two robots follow two turn lists. Turn each one, then say if they face the same way.",
+  "intro": "Two robots follow two turn lists. Turn each one, then say if they face the same way.",
+  "goal": "Turn each robot as its list says. Do they end facing the same way?",
+  "key": "↻ clockwise · ↺ anticlockwise",
+  "same": "same",
+  "diff": "different",
+  "robot": "Robot {n}",
+  "left": "turn {n} left",
+  "right": "turn {n} right",
+  "count": "Robot 1: {a} right angles. Robot 2: {b} right angles. Watch them run.",
+  "solution": "The answer is: {a}."
 }

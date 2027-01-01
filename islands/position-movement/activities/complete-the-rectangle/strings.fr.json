@@ -1,4 +1,11 @@
 {
-  "label": "Le quatrième coin",
-  "description": "Trois coins d'un rectangle ou d'un parallélogramme sont montrés : colorie le quatrième."
+  "label": "Les roues des coins",
+  "intro": "La carte est dans le brouillard ! Tourne les deux roues pour donner le coin manquant.",
+  "description": "Trouve le quatrième coin d'un rectangle à partir des seules coordonnées.",
+  "goal": "Un rectangle a pour coins {a}, {b} et {c}.\nOù est le quatrième ?",
+  "above": "{a} et {b} sont des coins opposés d'un carré.\nTrouve le coin juste au-dessus ou au-dessous de {a}.",
+  "beside": "{a} et {b} sont des coins opposés d'un carré.\nTrouve le coin juste à gauche ou à droite de {a}.",
+  "fog": "Brouillard sur la carte",
+  "help": "Regarde : avec {p}, la figure ne forme pas un rectangle.",
+  "solution": "Le coin est {p}."
 }

@@ -1,3 +1,11 @@
 {
-  "label": "Route Describer"
+  "label": "Plan Your Passage",
+  "description": "Write the route for the traveller: a direction and a number of squares, leg by leg.",
+  "intro": "Write the route for the traveller: a direction and a number of squares, leg by leg.",
+  "goal": "Guide the traveller to the flag. Keep clear of the rocks.",
+  "goalVia": "Visit the island on the way to the flag. Keep clear of the rocks.",
+  "squares": "{n} squares",
+  "send": "Remove last",
+  "walk": "The traveller walks your route. Watch where it goes wrong.",
+  "solution": "One route is {a}."
 }

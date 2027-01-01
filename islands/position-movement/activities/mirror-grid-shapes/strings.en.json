@@ -1,3 +1,10 @@
 {
-  "label": "Mirror Shapes"
+  "label": "Finish the Other Half",
+  "intro": "Bousso's flag is half sewn. Place each missing corner so both sides match.",
+  "goal": "Place the {n} missing corners of the other half.",
+  "help": "Fold along the mirror: the red corners do not meet a corner.",
+  "short": "Each corner must be the same distance from the mirror as its twin.",
+  "solution": "The flag shows the right corners.",
+  "grid": "Grid with half a flag and the mirror",
+  "description": "Bousso's flag is half sewn. Place each missing corner so both sides match."
 }

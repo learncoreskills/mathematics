@@ -1,4 +1,15 @@
 {
-  "label": "Coordinate Battleship",
-  "description": "Find hidden ships on a grid with four quadrants using their coordinates."
+  "label": "Fleet Finder",
+  "intro": "The lookout calls each boat from the buoy at the centre. Dial its coordinates!",
+  "description": "Find hidden boats on a four-quadrant sonar from clues.",
+  "goal": "From the buoy at {o}:\nBoat 1: {a}.",
+  "second": "Boat 2: {b}.",
+  "rel": "Boat 2: from boat 1, {b}.",
+  "e": "{n} east",
+  "w": "{n} west",
+  "n": "{n} north",
+  "s": "{n} south",
+  "boat": "Boat {n}",
+  "help": "Splash! Your calls landed at {p}.",
+  "solution": "The boats are at {p}."
 }

@@ -1,3 +1,13 @@
 {
-  "label": "Décrire un trajet"
+  "label": "Raconte la marche",
+  "description": "Regarde le marin marcher, puis dis combien de pas il fait en avant et en arrière.",
+  "intro": "Bousso ne regardait pas ! Observe le marin, puis raconte sa marche à Bousso.",
+  "goal": "Regarde le marin. Combien de pas a-t-il faits dans chaque sens ?",
+  "planks": "Une passerelle en planches",
+  "watch": "Revoir",
+  "stepsForward": "pas en avant",
+  "stepsBack": "pas en arrière",
+  "then": "puis",
+  "help": "Le marin jaune suit ta phrase. Regarde encore et compte les planches.",
+  "solution": "La marche était : {walk}."
 }

@@ -1,3 +1,12 @@
 {
-  "label": "Clock Turn Match"
+  "label": "Hand Twist Pairs",
+  "intro": "Bousso mixed up the postcards. Each card turns the hand: tap a card, then the clock where the hand ends up.",
+  "goal": "Match each turn to the clock that shows where the hand ends.",
+  "card": "{deg}° {way} from {h}",
+  "clock": "Clock with the hand at {h}",
+  "help": "Watch the hand: each quarter turn is 90°, three hours.",
+  "solution": "{list}",
+  "cw": "clockwise",
+  "acw": "anticlockwise",
+  "description": "Bousso mixed up the postcards. Each card turns the hand: tap a card, then the clock where the hand ends up."
 }

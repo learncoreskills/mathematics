@@ -1,4 +1,11 @@
 {
-  "label": "Mirror Point",
-  "description": "Reflect a point in an axis and paint its mirror image."
+  "label": "Find the Original",
+  "intro": "Bousso only saw the reflection. Put the marker where the original point was.",
+  "goal": "The star is the reflection in {line}.\nWhere was the original?",
+  "xaxis": "the x-axis",
+  "yaxis": "the y-axis",
+  "line": "the line {e}",
+  "help": "Your point {p} flips to {q}, not onto the star.",
+  "solution": "The original was at {p}.",
+  "description": "Bousso only saw the reflection. Put the marker where the original point was."
 }

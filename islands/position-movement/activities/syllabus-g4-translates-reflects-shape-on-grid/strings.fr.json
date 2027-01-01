@@ -1,3 +1,15 @@
 {
-  "label": "Translater et symétriser sur quadrillage"
+  "label": "Glisse puis retourne",
+  "intro": "Déplace le drapeau comme le dit Bousso : fais-le glisser avec les flèches et retourne-le par le miroir.",
+  "slideFlip": "Glisse de {k} vers {way}, puis retourne par le miroir.",
+  "flipSlide": "Retourne par le miroir, puis glisse de {k} vers {way}.",
+  "flip": "Retourner par le miroir",
+  "help": "Regarde les deux étapes, une à la fois.",
+  "solution": "Le drapeau en pointillés montre la bonne place.",
+  "grid": "Quadrillage avec le drapeau et le miroir",
+  "L": "la gauche",
+  "R": "la droite",
+  "U": "le haut",
+  "D": "le bas",
+  "description": "Déplace le drapeau comme le dit Bousso : fais-le glisser avec les flèches et retourne-le par le miroir."
 }

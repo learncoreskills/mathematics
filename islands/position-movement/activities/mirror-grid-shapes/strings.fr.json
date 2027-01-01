@@ -1,3 +1,10 @@
 {
-  "label": "Formes miroirs sur quadrillage"
+  "label": "Termine l'autre moitié",
+  "intro": "Le drapeau de Bousso est cousu à moitié. Place chaque sommet manquant pour que les deux côtés soient pareils.",
+  "goal": "Place les {n} sommets manquants de l'autre moitié.",
+  "help": "Plie sur le miroir : les sommets rouges ne tombent sur aucun sommet.",
+  "short": "Chaque sommet doit être à la même distance du miroir que son jumeau.",
+  "solution": "Le drapeau montre les bons sommets.",
+  "grid": "Quadrillage avec un demi-drapeau et le miroir",
+  "description": "Le drapeau de Bousso est cousu à moitié. Place chaque sommet manquant pour que les deux côtés soient pareils."
 }

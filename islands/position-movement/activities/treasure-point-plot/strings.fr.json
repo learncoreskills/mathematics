@@ -1,3 +1,9 @@
 {
-  "label": "Treasure point plot"
+  "label": "Le quatrième coin",
+  "description": "Bousso a trois coins d'un rectangle. Trouve le quatrième et le coffre remonte.",
+  "intro": "Bousso a trois coins d'un rectangle. Trouve le quatrième et le coffre remonte.",
+  "goal": "Trois drapeaux marquent des coins d'un rectangle. Place le quatrième coin.",
+  "goalPairs": "Un rectangle a pour coins {a}, {b} et {c}. Place le quatrième.",
+  "help": "Relie ton point : {mine} ne ferme pas un rectangle. Aligne-le avec les drapeaux.",
+  "solution": "Le quatrième coin est {a}."
 }

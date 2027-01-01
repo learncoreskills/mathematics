@@ -1,4 +1,11 @@
 {
-  "label": "Suis mes pas",
-  "description": "Touche des cartes de pas en avant et en arrière pour marcher jusqu'au bon endroit."
+  "label": "Retour à la maison",
+  "description": "Défais la marche de l'explorateur, carte par carte, pour revenir au drapeau.",
+  "intro": "Bousso attend au drapeau. Défais la marche, la dernière carte d'abord !",
+  "goal": "Ramène l'explorateur. Défais la marche, la dernière carte d'abord.",
+  "trail": "Un sentier sur la plage avec le drapeau de la maison",
+  "watch": "Revoir la marche",
+  "undo": "Défais la carte {n}",
+  "help": "Ce chemin s'arrête loin du drapeau. Pour défaire une carte, va dans l'autre sens, du même nombre de pas.",
+  "solution": "Le chemin du retour : {walk}."
 }

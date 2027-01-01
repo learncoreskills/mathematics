@@ -1,4 +1,15 @@
 {
-  "label": "Bataille de coordonnées",
-  "description": "Trouve des bateaux cachés sur une grille à quatre quadrants avec leurs coordonnées."
+  "label": "À la recherche de la flotte",
+  "intro": "La vigie annonce chaque bateau depuis la bouée au centre. Règle ses coordonnées !",
+  "description": "Trouve des bateaux cachés sur un sonar à quatre quadrants grâce à des indices.",
+  "goal": "Depuis la bouée en {o} :\nBateau 1 : {a}.",
+  "second": "Bateau 2 : {b}.",
+  "rel": "Bateau 2 : depuis le bateau 1, {b}.",
+  "e": "{n} vers l'est",
+  "w": "{n} vers l'ouest",
+  "n": "{n} vers le nord",
+  "s": "{n} vers le sud",
+  "boat": "Bateau {n}",
+  "help": "Plouf ! Tes tirs sont tombés en {p}.",
+  "solution": "Les bateaux sont en {p}."
 }

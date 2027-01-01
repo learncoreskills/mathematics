@@ -1,4 +1,10 @@
 {
-  "label": "Symétries dans les axes",
-  "description": "Fais la symétrie de points dans les axes et écris les nouvelles coordonnées."
+  "label": "Quelle règle l'a retourné ?",
+  "intro": "P a sauté sur la carte. Choisis la règle, puis applique-la à Q.",
+  "description": "Trouve la règle d'une symétrie et applique-la à un autre point.",
+  "goal": "P {a} a sauté en P' {b}.\nChoisis la règle, puis règle où arrive Q {q}.",
+  "rule": "Règle {r}",
+  "help": "Avec ta règle, P irait en {p}.",
+  "helpQ": "Ta règle est juste. Applique-la maintenant à Q.",
+  "solution": "La règle est {r}, donc Q va en {p}."
 }

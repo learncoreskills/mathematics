@@ -1,3 +1,14 @@
 {
-  "label": "Route Debug"
+  "label": "Route Debug",
+  "description": "One route card is wrong. Find it and change it so the robot reaches the flag.",
+  "intro": "Bousso wrote one card wrong. Find it, choose a better card, and send the robot to the flag!",
+  "goal": "One card is wrong. Tap it, then choose the card to put there.",
+  "run": "▶ Run this route",
+  "f": "{n} forward",
+  "l": "turn left",
+  "r": "turn right",
+  "card": "Card {n}: {what}",
+  "put": "New card: {what}",
+  "help": "This is your new route. See where it stops.",
+  "solution": "Change card {n} to: {what}."
 }

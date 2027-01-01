@@ -1,3 +1,14 @@
 {
-  "label": "Mirror Reflections"
+  "label": "Spot the Bad Twin",
+  "intro": "The map maker drew each point and its mirror image. One image is wrong: find it and fix it.",
+  "goal": "One image is wrong. Tap its line, then dial where it should be.",
+  "across": "across",
+  "up": "up",
+  "less": "{a} one less",
+  "more": "{a} one more",
+  "helpRow": "Line {a}: fold the map along the mirror. Do its two points meet?",
+  "helpFold": "The point is {a} from the mirror, your image is {b} from it.",
+  "solution": "Line {a} should end at {b}.",
+  "grid": "Points, images and the mirror",
+  "description": "The map maker drew each point and its mirror image. One image is wrong: find it and fix it."
 }

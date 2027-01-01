@@ -1,4 +1,14 @@
 {
-  "label": "Slide to the Target",
-  "description": "Slide a shape by a given move and paint where it lands."
+  "label": "Rewind the Slide",
+  "intro": "The shape slid onto the glowing target. Put the ghost where it began and set the move that undoes it.",
+  "description": "Work backwards from a slid shape to its start.",
+  "goal": "It slid {m} and landed on the yellow shape.\nMove the ghost to the start, then set the undo move.",
+  "r": "{n} right",
+  "l": "{n} left",
+  "u": "{n} up",
+  "d": "{n} down",
+  "then": " then ",
+  "undo": "Undo",
+  "help": "Your start, slid by the signpost, misses the target.",
+  "solution": "Corner 1 started at {p}."
 }

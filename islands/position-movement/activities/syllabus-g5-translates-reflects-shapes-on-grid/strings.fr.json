@@ -1,3 +1,11 @@
 {
-  "label": "Translater et symétriser"
+  "label": "Glissé, retourné ou ni l'un ni l'autre ?",
+  "intro": "Bousso trie les tuiles échouées. La forme foncée a-t-elle glissé, été retournée, ou ni l'un ni l'autre ?",
+  "description": "Distingue une glissade d'une symétrie sur une grille.",
+  "goal": "La bleue est devenue la violette. Glissade, retournement ou aucun ?",
+  "slide": "Glissade",
+  "flip": "Retournée",
+  "neither": "Aucun",
+  "help": "En pointillés : la bleue glissée (rouge) et retournée (vert) sur la violette.",
+  "solution": "Réponses : {s}."
 }

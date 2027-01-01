@@ -1,3 +1,13 @@
 {
-  "label": "Spinner Turn Code"
+  "label": "Spinner Code",
+  "description": "Watch the spinner turn and write the code: how much and which way.",
+  "intro": "Watch the spinner, then send Bousso the code: how far it turned, and which way.",
+  "goal": "Watch the spinner. Write the code for its turn.",
+  "goalTwo": "Watch two spins. Write both codes in order.",
+  "watch": "▶ Watch",
+  "spin": "Spin {n}",
+  "yours": "Your code",
+  "theirs": "The spinner",
+  "help": "Your code turns the second spinner. Watch again and compare.",
+  "solution": "The code was: {list}."
 }

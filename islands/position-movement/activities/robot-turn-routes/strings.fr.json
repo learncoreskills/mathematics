@@ -1,3 +1,11 @@
 {
-  "label": "Les virages du robot"
+  "label": "D'où suis-je parti ?",
+  "intro": "Bousso a manqué le départ. Le robot à la lanterne a tourné : vers où regardait-il au début ?",
+  "goal": "Je regarde : {a}. J'ai tourné de {note}. Et au départ ?",
+  "note": "{deg}° ({way})",
+  "and": ", puis de ",
+  "help": "Départ {a} : tu finis sur {b}, pas sur {c}.",
+  "solution": "Au départ : {a}.",
+  "robot": "Le robot, direction : {a}",
+  "description": "Bousso a manqué le départ. Le robot à la lanterne a tourné : vers où regardait-il au début ?"
 }

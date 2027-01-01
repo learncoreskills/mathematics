@@ -1,3 +1,20 @@
 {
-  "label": "Mark the Corners"
+  "label": "Shape Forecast",
+  "intro": "Read the corners and guess the shape. Then plot them and see if you were right.",
+  "goal": "Guess the shape, plot its corners, then give its most exact name.",
+  "guess": "My guess:",
+  "first": "First guess: {name}.",
+  "help": "Corner {a} is missing from your plot. Across first, then up.",
+  "names": "Corners right. Count the sides and check which are equal or parallel.",
+  "solution": "It is: {name}.",
+  "triangle": "triangle",
+  "rectangle": "rectangle",
+  "square": "square",
+  "trapezium": "trapezium",
+  "parallelogram": "parallelogram",
+  "pentagon": "pentagon",
+  "hexagon": "hexagon",
+  "lshape": "L-shape",
+  "undo": "Remove the last point",
+  "description": "Read the corners and guess the shape. Then plot them and see if you were right."
 }

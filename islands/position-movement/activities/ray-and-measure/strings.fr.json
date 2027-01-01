@@ -1,4 +1,15 @@
 {
-  "label": "Rayon et mesure",
-  "description": "Suis la demi-droite qui part de l'étoile et passe par un point, puis colorie où son agrandissement arrive."
+  "label": "Rattrape le coin glissé",
+  "description": "Trouve le coin faux d'un agrandissement et remets-le à sa place.",
+  "intro": "La copie de Bousso a l'air bizarre. Suis les demi-droites et mesure depuis le centre !",
+  "goal": "Cette copie est × {k} depuis O, mais un coin a glissé. Choisis-le et remets-le à sa place.",
+  "corner": "Coin {c}",
+  "help": "Coin {g} : {a}, sa copie : {b} (× {k}). Coin {c} : {d}. Où doit être {c}' ?",
+  "helpBad": "Coin {c} : {a} depuis O. Sa copie : × {k} plus loin, {b}.",
+  "none": "sur place",
+  "r": "{n} à droite",
+  "l": "{n} à gauche",
+  "u": "{n} vers le haut",
+  "dn": "{n} vers le bas",
+  "solution": "Le coin {c} doit être en {p}."
 }

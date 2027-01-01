@@ -1,4 +1,15 @@
 {
   "label": "Tourne la marionnette",
-  "description": "Aligne des quarts de tour et des demi-tours pour que la marionnette regarde la cible."
+  "description": "Fais tourner le marin de quarts de tour, de demi-tours et de tours complets.",
+  "intro": "Bousso annonce un tour. Tourne la marionnette un quart à la fois.",
+  "goal": "Bousso dit : {a}. Tourne la marionnette, puis vérifie.",
+  "goalTwo": "Bousso dit : {a}, puis {b}. Tourne la marionnette, puis vérifie.",
+  "mat": "Un tapis rond avec un coquillage, une ancre, un poisson et une étoile",
+  "each": "Chaque bouton fait un quart de tour.",
+  "help": "Regarde le trait : il montre le tour depuis le départ. À toi de le faire.",
+  "mark0": "coquillage",
+  "mark1": "ancre",
+  "mark2": "poisson",
+  "mark3": "étoile",
+  "solution": "La marionnette regarde à la fin : {mark}."
 }

@@ -1,3 +1,15 @@
 {
-  "label": "Traverser puis monter"
+  "label": "La grenouille saute",
+  "description": "Fais sauter la grenouille jusqu'au couple donné : d'abord vers la droite, puis vers le haut.",
+  "intro": "Fais sauter la grenouille jusqu'au couple donné : d'abord vers la droite, puis vers le haut.",
+  "goal": "Saute en {a}.",
+  "goalTwo": "Pose un nénuphar en {a} et en {b}.",
+  "pond": "Quadrillage de la mare",
+  "l": "← retour",
+  "r": "droite →",
+  "u": "haut ↑",
+  "d": "bas ↓",
+  "land": "Poser ici",
+  "help": "Tu es arrivé en {mine}. Pour {a}, compte d'abord vers la droite, puis vers le haut.",
+  "solution": "Les nénuphars sont en {a}."
 }

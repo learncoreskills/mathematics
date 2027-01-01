@@ -1,3 +1,14 @@
 {
-  "label": "Points cardinaux et tours"
+  "label": "À la barre",
+  "intro": "Tu tiens la barre. Seul le nord est indiqué. Tourne le bateau comme Bousso le demande.",
+  "sail": "Le bateau pointe : {a}. Mets le cap : {b}.",
+  "turn": "Le bateau pointe : {a}. Tourne de {deg}° dans le {way}.",
+  "buoy": "Dans quelle direction est la bouée, vue du bateau ?",
+  "left": "Tourner de 45° en sens inverse",
+  "right": "Tourner de 45° dans le sens des aiguilles",
+  "help": "Ton bateau pointe : {a}. Chaque appui fait 45° : compte depuis le départ.",
+  "helpBuoy": "N est en haut. Tourne depuis N jusqu'à la bouée.",
+  "solution": "La réponse est {a}.",
+  "sea": "Le bateau et les bouées, le nord est en haut",
+  "description": "Tu tiens la barre. Seul le nord est indiqué. Tourne le bateau comme Bousso le demande."
 }

@@ -1,3 +1,11 @@
 {
-  "label": "Défi du plus court chemin"
+  "label": "Le plus court chemin",
+  "description": "Compte les pas de deux chemins et choisis le plus court qui arrive au drapeau.",
+  "intro": "Bousso est pressé ! Compte les deux chemins et choisis le plus court jusqu'au drapeau.",
+  "goal": "Compte les pas de A et de B. Quel est le chemin le plus court qui arrive au drapeau ?",
+  "steps": "Pas de {r}",
+  "best": "Meilleur : {r}",
+  "board": "Départ, drapeau et rochers",
+  "help": "Les deux chemins sont parcourus. Un chemin doit finir sur le drapeau pour compter.",
+  "solution": "A a {a} pas, B a {b} pas. Le meilleur chemin est {r}."
 }

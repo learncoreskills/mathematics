@@ -1,4 +1,25 @@
 {
-  "label": "Hide the Teddy",
-  "description": "Follow the clue and hide the teddy: beside, above, below, behind, in front of or between."
+  "label": "Whisper the Clue",
+  "description": "Say where Teddy is hiding: in front, behind, between, next to, above or below.",
+  "intro": "Teddy is hiding. Bousso's puppet cannot see him: tell it where to look!",
+  "goal": "Where is Teddy? Tap a place picture, then tap the thing.",
+  "help": "The puppet looked where you said. No Teddy there!",
+  "solution": "Teddy is {a}.",
+  "rel_front": "in front of",
+  "rel_behind": "behind",
+  "rel_between": "between",
+  "rel_next": "next to",
+  "rel_above": "above",
+  "rel_below": "below",
+  "tree": "tree",
+  "rock": "rock",
+  "box": "box",
+  "hut": "hut",
+  "boat": "boat",
+  "at_front": "in front of the {x}",
+  "at_behind": "behind the {x}",
+  "at_next": "next to the {x}",
+  "at_above": "above the {x}",
+  "at_below": "below the {x}",
+  "at_between": "between the {x} and the {y}"
 }

@@ -1,3 +1,13 @@
 {
-  "label": "Slide the Shape"
+  "label": "Name the Slide",
+  "intro": "Bousso's sledge slid. Say how: how many squares across, and how many up or down.",
+  "goal": "The solid shape slid onto the dotted one. Say how it moved.",
+  "n": "{n} squares",
+  "help": "Your slide misses. Follow the marked corner to its dotted twin and count.",
+  "solution": "It moved {a}.",
+  "none": "0",
+  "less": "one less",
+  "more": "one more",
+  "grid": "Shape and its dotted place",
+  "description": "Bousso's sledge slid. Say how: how many squares across, and how many up or down."
 }

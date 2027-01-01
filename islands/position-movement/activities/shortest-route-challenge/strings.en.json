@@ -1,3 +1,11 @@
 {
-  "label": "Shortest Route Challenge"
+  "label": "Shortest Way",
+  "description": "Count the steps of two routes and pick the shortest one that reaches the flag.",
+  "intro": "Bousso is in a hurry! Count both routes and pick the shorter way to the flag.",
+  "goal": "Count the steps of A and B. Which is the shorter way that reaches the flag?",
+  "steps": "Steps of {r}",
+  "best": "Best: {r}",
+  "board": "Start, flag and rocks",
+  "help": "Both routes are walked. A route must end on the flag to count.",
+  "solution": "A has {a} steps, B has {b} steps. The best way is {r}."
 }

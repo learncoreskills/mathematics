@@ -1,3 +1,12 @@
 {
-  "label": "Associer les tours d'horloge"
+  "label": "Les aiguilles en paires",
+  "intro": "Bousso a mélangé les cartes. Chaque carte fait tourner l'aiguille : touche une carte, puis l'horloge où elle arrive.",
+  "goal": "Associe chaque tour à l'horloge qui montre où arrive l'aiguille.",
+  "card": "{deg}° {way} depuis {h}",
+  "clock": "Horloge avec l'aiguille sur {h}",
+  "help": "Regarde l'aiguille : chaque quart de tour fait 90°, soit trois heures.",
+  "solution": "{list}",
+  "cw": "sens horaire",
+  "acw": "sens antihoraire",
+  "description": "Bousso a mélangé les cartes. Chaque carte fait tourner l'aiguille : touche une carte, puis l'horloge où elle arrive."
 }

@@ -1,3 +1,22 @@
 {
-  "label": "Coordonnées et trajets"
+  "label": "Suis le trajet",
+  "description": "Lis le trajet, parcours-le case par case si tu veux, puis nomme la case d'arrivée.",
+  "intro": "Lis le trajet, parcours-le case par case si tu veux, puis nomme la case d'arrivée.",
+  "goal": "Départ {s} : {route}. Où arrives-tu ?",
+  "mark": "{m}",
+  "house": "à la maison",
+  "tree": "à l'arbre",
+  "tent": "à la tente",
+  "anchor": "à l'ancre",
+  "go": "{d} {n}",
+  "turnR": "tourne à droite, {n}",
+  "turnL": "tourne à gauche, {n}",
+  "N": "nord",
+  "E": "est",
+  "S": "sud",
+  "W": "ouest",
+  "letters": "Lettre {v}",
+  "numbers": "Nombre {v}",
+  "walk": "Regarde le trajet, étape par étape.",
+  "solution": "Tu arrives en {ref}."
 }

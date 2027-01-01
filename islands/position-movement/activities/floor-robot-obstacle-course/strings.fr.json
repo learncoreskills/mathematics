@@ -1,4 +1,11 @@
 {
-  "label": "Robot et obstacles",
-  "description": "Programme le robot jusqu'au jeton en contournant les rochers."
+  "label": "Parcours de blocs",
+  "description": "Range les blocs du robot pour qu'il atteigne le drapeau sans toucher de rocher.",
+  "intro": "Bousso a renversé la boîte de blocs. Construis le chemin du robot jusqu'au drapeau !",
+  "goal": "Touche les blocs pour mener le robot au drapeau. Attention aux rochers !",
+  "rail": "Programme",
+  "tray": "Boîte",
+  "bump": "Boum ! Regarde où le robot s'est arrêté, puis change l'ordre.",
+  "short": "Le robot s'arrête loin du drapeau. Change tes blocs.",
+  "solution": "Une solution : {list}."
 }

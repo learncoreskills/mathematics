@@ -1,4 +1,12 @@
 {
-  "label": "Square Count Grow",
-  "description": "Count how many squares bigger copies cover, or find the scale factor from the areas."
+  "label": "Tile the Big Version",
+  "description": "Build an enlarged shape from unit squares and say how many times more tiles it takes.",
+  "intro": "Bousso builds the big deck. Every side grows, so count the tiles!",
+  "goal": "Build the shape × {k}. Then set how many times more tiles it takes.",
+  "fill": "Fill row",
+  "times": "Times more",
+  "small": "Small shape, {n} tiles",
+  "help": "Every small tile grows into a {k} by {k} block: {s} tiles.",
+  "helpShape": "Your deck is not the shape × {k} yet. Every side must be {k} times as long.",
+  "solution": "{t} tiles, which is {s} times more."
 }

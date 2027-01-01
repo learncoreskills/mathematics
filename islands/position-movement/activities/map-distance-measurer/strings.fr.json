@@ -1,4 +1,11 @@
 {
-  "label": "Distances sur la carte",
-  "description": "Utilise l'échelle d'une carte pour passer des centimètres de la carte aux distances réelles, et inversement."
+  "label": "La règle des sentiers",
+  "intro": "Pose la règle sur chaque partie du sentier, puis tape la distance réelle.",
+  "description": "Utilise l'échelle d'une carte pour passer des centimètres à la distance réelle.",
+  "goal": "Échelle : 1 cm = {s}. Quelle est la longueur de tout le sentier, en km ?",
+  "part": "Mesurer la partie {n}",
+  "cm": "{n} cm",
+  "typed": "Distance : {v} km",
+  "help": "Convertis chaque partie : {sum} = {t} km.",
+  "solution": "Le sentier mesure {t} km."
 }

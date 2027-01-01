@@ -1,3 +1,15 @@
 {
-  "label": "Translating & Reflecting Shapes"
+  "label": "Slide Then Flip",
+  "intro": "Move the flag as Bousso says: slide it with the arrows and flip it over the mirror.",
+  "slideFlip": "Slide {k} {way}, then flip over the mirror.",
+  "flipSlide": "Flip over the mirror, then slide {k} {way}.",
+  "flip": "Flip over mirror",
+  "help": "Watch the two steps, one at a time.",
+  "solution": "The dotted flag shows the right place.",
+  "grid": "Grid with the flag and the mirror line",
+  "L": "left",
+  "R": "right",
+  "U": "up",
+  "D": "down",
+  "description": "Move the flag as Bousso says: slide it with the arrows and flip it over the mirror."
 }

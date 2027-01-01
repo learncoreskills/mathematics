@@ -1,3 +1,10 @@
 {
-  "label": "Dans le sens horaire ou non"
+  "label": "Trie les roues",
+  "description": "Trie les roues du bateau : lesquelles tournent dans le sens des aiguilles d'une montre ?",
+  "intro": "La poignée de chaque roue tourne comme sa flèche. Range chaque roue dans le bon tonneau !",
+  "goal": "Dans quel sens tourne chaque roue ? Touche une roue, puis un tonneau.",
+  "wheel": "Roue {n} : la poignée va de {a} à {b}",
+  "demo": "Roue qui tourne à côté d'une horloge",
+  "help": "Compare avec l'aiguille : le sens des aiguilles va 12, 3, 6, 9.",
+  "solution": "Sens des aiguilles d'une montre : roues {cw}. Les autres tournent dans le sens inverse."
 }

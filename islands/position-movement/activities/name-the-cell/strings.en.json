@@ -1,3 +1,10 @@
 {
-  "label": "Name the Cell"
+  "label": "Grid Tap",
+  "description": "Find the square that a grid reference like B4 names, and dig up the treasure.",
+  "intro": "Bousso reads a square on the treasure map. Find it: letter first, then number!",
+  "goal": "Dig at {a}.",
+  "goalTwo": "Dig at {a} and at {b}.",
+  "island": "Treasure island grid",
+  "help": "You tapped {mine}. For {a}, find the column {col} first, then go up to row {row}.",
+  "solution": "The treasure is at {refs}."
 }

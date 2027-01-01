@@ -1,3 +1,15 @@
 {
-  "label": "Bataille sur la grille"
+  "label": "La flotte au port",
+  "description": "Place les bateaux, le drapeau et la baleine sur les cases demandées par le port.",
+  "intro": "Bousso est le chef du port. Pose chaque pièce sur la case qu'il demande.",
+  "goal": "Ordres du port : {list}.",
+  "order": "{thing} en {ref}",
+  "flag": "drapeau",
+  "boat": "bateau",
+  "whale": "baleine",
+  "buoy": "bouée",
+  "bay": "Quadrillage de la baie",
+  "wrong": "{thing} : en {mine}, demandé {ref}",
+  "help": "{list}.",
+  "solution": "Les ordres étaient : {list}."
 }

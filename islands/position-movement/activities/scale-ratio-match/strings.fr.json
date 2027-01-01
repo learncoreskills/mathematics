@@ -1,4 +1,9 @@
 {
-  "label": "Échelles à associer",
-  "description": "Associe une échelle et une longueur sur une carte à la distance réelle."
+  "label": "Quelle échelle les relie ?",
+  "intro": "Les étiquettes de Bousso sont tombées. Touche une échelle, puis le plan qui va avec.",
+  "description": "Associe à chaque plan son échelle d'après les longueurs.",
+  "goal": "Donne à chaque plan son échelle.",
+  "plan": "{c} cm sur le plan = {r} en vrai",
+  "help": "{p} : {cm} cm ÷ {c} = {s}.",
+  "solution": "Échelles : {s}."
 }

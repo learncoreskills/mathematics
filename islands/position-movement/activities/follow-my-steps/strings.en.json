@@ -1,4 +1,11 @@
 {
-  "label": "Follow My Steps",
-  "description": "Tap forward and back step cards to walk to the right place."
+  "label": "Walk Home Again",
+  "description": "Undo the explorer's walk, card by card, to get back to the flag.",
+  "intro": "Bousso waits at the home flag. Undo the walk, last card first!",
+  "goal": "Bring the explorer home. Undo the walk, last card first.",
+  "trail": "A trail on the beach with the home flag",
+  "watch": "Watch the walk",
+  "undo": "Undo card {n}",
+  "help": "That walk stops away from the flag. To undo a card, go the other way the same number of steps.",
+  "solution": "The way home: {walk}."
 }

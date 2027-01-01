@@ -1,3 +1,11 @@
 {
-  "label": "Translate and Reflect"
+  "label": "Slide, Flip or Neither?",
+  "intro": "Bousso sorts the washed-up tiles. Was the dark shape slid, flipped, or neither?",
+  "description": "Tell a slide from a flip on a grid.",
+  "goal": "Blue became purple. Slide, flip or neither?",
+  "slide": "Slide",
+  "flip": "Flip",
+  "neither": "Neither",
+  "help": "Dashed: the blue shape slid (red) and flipped (green) onto the purple one.",
+  "solution": "Answers: {s}."
 }

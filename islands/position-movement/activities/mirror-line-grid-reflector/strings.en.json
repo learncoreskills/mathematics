@@ -1,4 +1,10 @@
 {
-  "label": "Mirror Line",
-  "description": "Reflect a shape in a mirror line on a grid and paint the image."
+  "label": "Fold and Check",
+  "intro": "Bousso holds the fold. Dial where each corner lands on the other side.",
+  "description": "Reflect a shape in a mirror line and give the new coordinates.",
+  "goal": "Reflect the triangle in the line {line}. Dial each image corner.",
+  "cell": "Image of {c}, {axis}",
+  "value": "Value",
+  "help": "The paper folds: your red points miss their corners.",
+  "solution": "Images: {s}."
 }

@@ -1,3 +1,20 @@
 {
-  "label": "Points cardinaux et tours"
+  "label": "Face à la boussole",
+  "description": "L'explorateur est sur un rocher. Seul le nord est indiqué. Fais le tour que Bousso annonce.",
+  "intro": "L'explorateur est sur un rocher. Seul le nord est indiqué. Fais le tour que Bousso annonce.",
+  "goal": "Tu regardes vers {d}. Fais {t}.",
+  "goalTwo": "Tu regardes vers {d}. Fais {t}, puis {u}.",
+  "N": "le nord",
+  "E": "l'est",
+  "S": "le sud",
+  "W": "l'ouest",
+  "q1": "un quart de tour",
+  "q2": "un demi-tour",
+  "q3": "trois quarts de tour",
+  "cwT": "dans le sens des aiguilles d'une montre",
+  "acwT": "dans le sens inverse des aiguilles",
+  "l": "↺ quart",
+  "r": "↻ quart",
+  "sweep": "Regarde le tour demandé depuis ton point de départ.",
+  "solution": "Tu regardes à la fin vers {d}."
 }

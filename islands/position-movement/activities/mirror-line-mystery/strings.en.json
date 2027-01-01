@@ -1,3 +1,13 @@
 {
-  "label": "Mirror Line Mystery"
+  "label": "Where Is the Mirror?",
+  "intro": "A shape and its reflection. Move the mirror line to where the water's edge must be.",
+  "goal": "Move the mirror line so the dotted shape is the reflection of the solid one.",
+  "upright": "Up and down",
+  "flat": "Across",
+  "help": "Your mirror gives the red outline. It must be halfway between twin corners.",
+  "solution": "The mirror is {a}.",
+  "grid": "Shape, reflection and movable mirror",
+  "back": "Move the line back",
+  "on": "Move the line on",
+  "description": "A shape and its reflection. Move the mirror line to where the water's edge must be."
 }

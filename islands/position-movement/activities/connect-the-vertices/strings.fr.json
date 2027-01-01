@@ -1,3 +1,20 @@
 {
-  "label": "Connect the vertices"
+  "label": "La figure prévue",
+  "intro": "Lis les sommets et devine la figure. Place-les ensuite pour voir si tu avais raison.",
+  "goal": "Devine la figure, place ses sommets, puis donne son nom le plus précis.",
+  "guess": "Je parie sur :",
+  "first": "Première idée : {name}.",
+  "help": "Il manque le sommet {a}. D'abord vers la droite, puis vers le haut.",
+  "names": "Sommets justes. Compte les côtés et regarde lesquels sont égaux ou parallèles.",
+  "solution": "C'est : {name}.",
+  "triangle": "triangle",
+  "rectangle": "rectangle",
+  "square": "carré",
+  "trapezium": "trapèze",
+  "parallelogram": "parallélogramme",
+  "pentagon": "pentagone",
+  "hexagon": "hexagone",
+  "lshape": "forme en L",
+  "undo": "Enlever le dernier point",
+  "description": "Lis les sommets et devine la figure. Place-les ensuite pour voir si tu avais raison."
 }

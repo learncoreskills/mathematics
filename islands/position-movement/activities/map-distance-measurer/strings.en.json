@@ -1,4 +1,11 @@
 {
-  "label": "Map Distances",
-  "description": "Use a map scale to turn centimetres on the map into real distances, and back."
+  "label": "Trail Ruler",
+  "intro": "Lay the ruler on each part of the trail, then type the real distance.",
+  "description": "Use a map scale to turn map centimetres into real distances.",
+  "goal": "Scale: 1 cm = {s}. How long is the whole trail, in km?",
+  "part": "Measure part {n}",
+  "cm": "{n} cm",
+  "typed": "Distance: {v} km",
+  "help": "Convert each part: {sum} = {t} km.",
+  "solution": "The trail is {t} km long."
 }

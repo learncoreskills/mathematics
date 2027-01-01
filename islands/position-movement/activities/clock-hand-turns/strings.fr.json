@@ -1,3 +1,10 @@
 {
-  "label": "Les tours de l'aiguille"
+  "label": "L'aiguille qui tourne",
+  "description": "Tourne l'aiguille d'un quart, d'un demi ou de trois quarts de tour et touche où elle arrive.",
+  "intro": "Bousso annonce un tour. Où l'aiguille va-t-elle arriver ?",
+  "goal": "{turn}, {way}, en partant de {from}. Où arrive l'aiguille ?",
+  "dial": "Cadran de l'horloge",
+  "hour": "{n} heures",
+  "help": "Chaque quart de tour vaut 3 heures. Regarde l'aiguille tourner.",
+  "solution": "L'aiguille arrive sur le {n}."
 }

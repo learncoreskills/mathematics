@@ -1,3 +1,12 @@
 {
-  "label": "Scale on Plans & Maps"
+  "label": "Mark the Milestone",
+  "intro": "Use the scale bar to put the milestone at the right distance along the road.",
+  "goal": "The bar is {b} long. Put the milestone at {d} from the start.",
+  "back": "Move back",
+  "on": "Move on",
+  "jback": "Back one bar",
+  "jon": "On one bar",
+  "help": "Lay the bar end to end: your stone is at {d}.",
+  "solution": "The milestone goes {n} bars from the start.",
+  "description": "Use the scale bar to put the milestone at the right distance along the road."
 }

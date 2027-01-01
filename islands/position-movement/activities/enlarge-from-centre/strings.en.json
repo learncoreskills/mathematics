@@ -1,4 +1,14 @@
 {
-  "label": "Enlarge From Centre",
-  "description": "Enlarge a shape from the star by a whole-number scale factor and paint the bigger copy."
+  "label": "Stretch the Beacon",
+  "description": "Enlarge a shape from a centre point by a whole-number scale factor.",
+  "intro": "Bousso wants a bigger beacon. Measure from the centre dot, then multiply!",
+  "goal": "Enlarge the shape × {k} from the centre dot O. Place every corner of the copy.",
+  "corner": "Corner {c}",
+  "help": "From O to {c}: {a}. Times {k}: {b}.",
+  "none": "stay level",
+  "r": "{n} right",
+  "l": "{n} left",
+  "u": "{n} up",
+  "d": "{n} down",
+  "solution": "The corners go to {pts}."
 }

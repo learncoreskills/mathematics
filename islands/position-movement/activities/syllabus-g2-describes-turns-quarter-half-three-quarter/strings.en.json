@@ -1,3 +1,9 @@
 {
-  "label": "Turns"
+  "label": "Turn Match",
+  "description": "Match each lighthouse beam picture with its turn: quarter, half, three-quarter or whole.",
+  "intro": "Bousso has lost the labels! Look how far each beam turned and give it its name.",
+  "goal": "Tap a label, then tap its picture.",
+  "pic": "Picture {n}",
+  "help": "Count the quarters along the arrow, one by one.",
+  "solution": "The turns were: {list}."
 }

@@ -1,3 +1,10 @@
 {
-  "label": "Clock Hand Turns"
+  "label": "Clock Hand Flip",
+  "description": "Turn the clock hand by a quarter, half or three-quarter turn and tap where it lands.",
+  "intro": "Bousso calls a turn. Where will the clock hand land?",
+  "goal": "{turn} {way} from {from}. Where does the hand land?",
+  "dial": "Clock face",
+  "hour": "{n} o'clock",
+  "help": "Each quarter turn is 3 hours. Watch the hand sweep.",
+  "solution": "The hand lands on {n}."
 }

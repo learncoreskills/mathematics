@@ -1,4 +1,15 @@
 {
   "label": "Turn the Puppet",
-  "description": "Line up quarter and half turns so the puppet faces the target."
+  "description": "Turn the sailor puppet by quarter, half and whole turns.",
+  "intro": "Bousso calls a turn. Move the puppet one quarter at a time.",
+  "goal": "Bousso says: {a}. Turn the puppet, then check.",
+  "goalTwo": "Bousso says: {a}, then {b}. Turn the puppet, then check.",
+  "mat": "A round mat with a shell, an anchor, a fish and a star",
+  "each": "Each button is one quarter turn.",
+  "help": "Watch the line: it shows the turn from the start. Now do it yourself.",
+  "mark0": "shell",
+  "mark1": "anchor",
+  "mark2": "fish",
+  "mark3": "star",
+  "solution": "The puppet ends facing the {mark}."
 }

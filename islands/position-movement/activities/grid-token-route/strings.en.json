@@ -1,3 +1,12 @@
 {
-  "label": "Robot Route"
+  "label": "Two Dials Route",
+  "description": "Set two dials so the token slides across and then up to the flag.",
+  "intro": "Bousso waits at the flag. Set the dials: how many across, how many up or down?",
+  "goal": "Take the token to the flag. Set the two dials, then press Go.",
+  "ui_check": "Go",
+  "across2": "Across",
+  "up2": "Up or down",
+  "board": "Grid with the token and the flag",
+  "help": "Count the squares you still need across, then up or down.",
+  "solution": "The way was: {way}."
 }

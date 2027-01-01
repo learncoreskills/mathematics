@@ -1,3 +1,12 @@
 {
-  "label": "La rose des vents"
+  "label": "Cartes de la boussole",
+  "description": "Regarde l'explorateur sauter, puis classe son déplacement : quelle direction de la boussole et combien de cases.",
+  "intro": "Regarde l'explorateur sauter, puis classe son déplacement : quelle direction de la boussole et combien de cases.",
+  "goal": "Dans quelle direction l'explorateur a-t-il sauté, et de combien ?",
+  "goalTwo": "Deux sauts ! Classe les deux déplacements dans l'ordre.",
+  "again2": "Revoir",
+  "hop": "Saut {n}",
+  "map": "Carte de l'île",
+  "yours": "L'explorateur pâle a fait ton déplacement. Regarde où il s'arrête.",
+  "solution": "Le déplacement était {a}."
 }

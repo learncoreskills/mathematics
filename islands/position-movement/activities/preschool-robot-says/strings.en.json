@@ -1,4 +1,17 @@
 {
-  "label": "Robot Says",
-  "description": "Follow the robot's instructions to move it to the target."
+  "label": "Beacon Walk",
+  "description": "Walk towards the lighthouse or away from it, step by step.",
+  "intro": "Bousso calls the steps. Walk towards or away, then press Check!",
+  "goal": "{a}.",
+  "then": "{a}. Then {b}.",
+  "towards_light": "Walk {n} towards the lighthouse",
+  "away_light": "Walk {n} away from the lighthouse",
+  "towards_boat": "Walk {n} towards the boat",
+  "away_boat": "Walk {n} away from the boat",
+  "one": "1 step",
+  "many": "{n} steps",
+  "stepLeft": "one step left",
+  "stepRight": "one step right",
+  "help": "That was your walk. Listen again.",
+  "solution": "The explorer ends here."
 }

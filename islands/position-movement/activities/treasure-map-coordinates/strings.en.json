@@ -1,3 +1,11 @@
 {
-  "label": "Treasure Map"
+  "label": "Ranger Radio",
+  "intro": "A hiker is waiting in the park. Read the map and radio the two numbers: across, then up.",
+  "goal": "Where is the hiker? Call across and up.",
+  "across": "across",
+  "up": "up",
+  "help": "Your call points to {b}. Count across first, then up.",
+  "solution": "The hiker is at {a}.",
+  "park": "Park map",
+  "description": "A hiker is waiting in the park. Read the map and radio the two numbers: across, then up."
 }

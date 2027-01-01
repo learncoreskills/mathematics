@@ -1,4 +1,15 @@
 {
-  "label": "Similar or Not",
-  "description": "Sort pairs of rectangles into enlargements, reductions and shapes that are only stretched."
+  "label": "Twin Check Harbour",
+  "description": "Decide which pairs of shapes are similar and find the scale factor.",
+  "intro": "Bousso lets only true twins moor. Every side must be multiplied by the same number!",
+  "goal": "Send each pair to its dock: similar or not?",
+  "goalK": "Send each pair to its dock. Then dial how many times bigger pair ★ is.",
+  "yes": "Similar",
+  "no": "Not similar",
+  "pair": "Pair {n}: {a} and {b}",
+  "k": "★ times",
+  "help": "Compare the ratios, side by side: {rows}.",
+  "row": "pair {n}: {r}",
+  "solution": "Similar: {list}.",
+  "sk": "★ is × {k}."
 }

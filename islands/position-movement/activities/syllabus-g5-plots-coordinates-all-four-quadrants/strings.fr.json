@@ -1,3 +1,10 @@
 {
-  "label": "Coordonnées dans les quatre quadrants"
+  "label": "Les quais des quadrants",
+  "intro": "Envoie chaque bouée au quai de son quadrant, puis note la position de la bouée entourée.",
+  "goal": "Mets chaque bouée à son quai. Puis règle la position de la bouée {c} (entourée).",
+  "buoy": "Bouée {c}",
+  "dock": "Quai {c}",
+  "sign": "{c} : x {x}, y {y}",
+  "solution": "Quais : {d}. La bouée {c} est en {p}.",
+  "description": "Envoie chaque bouée au quai de son quadrant, puis note la position de la bouée entourée."
 }

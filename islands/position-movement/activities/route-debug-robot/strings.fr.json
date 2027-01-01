@@ -1,3 +1,14 @@
 {
-  "label": "Corriger le trajet du robot"
+  "label": "Répare le trajet",
+  "description": "Une carte du trajet est fausse. Trouve-la et change-la pour que le robot atteigne le drapeau.",
+  "intro": "Bousso s'est trompé sur une carte. Trouve-la, choisis la bonne et envoie le robot au drapeau !",
+  "goal": "Une carte est fausse. Touche-la, puis choisis la carte à mettre à sa place.",
+  "run": "▶ Essayer ce trajet",
+  "f": "avance de {n}",
+  "l": "tourne à gauche",
+  "r": "tourne à droite",
+  "card": "Carte {n} : {what}",
+  "put": "Nouvelle carte : {what}",
+  "help": "Voici ton nouveau trajet. Regarde où il s'arrête.",
+  "solution": "Change la carte {n} en : {what}."
 }

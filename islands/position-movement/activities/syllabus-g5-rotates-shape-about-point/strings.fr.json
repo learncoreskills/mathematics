@@ -1,3 +1,10 @@
 {
-  "label": "Faire tourner une figure"
+  "label": "Décris la rotation",
+  "intro": "La girouette de Bousso a bougé. Choisis le centre, l'angle et le sens de la rotation.",
+  "description": "Décris la rotation qui amène une figure sur sa copie.",
+  "goal": "La bleue a tourné jusqu'à la violette. Quel centre, quel angle, quel sens ?",
+  "centre": "Centre {c}",
+  "help": "En rouge : ta rotation. Elle manque la forme violette.",
+  "solution": "Centre {c}, {a}°, {w}.",
+  "either": "dans un sens ou l'autre"
 }

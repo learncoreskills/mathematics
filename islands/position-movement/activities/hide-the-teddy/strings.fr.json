@@ -1,4 +1,25 @@
 {
-  "label": "Cache l’ours",
-  "description": "Suis l’indice et cache l’ours : à côté, au-dessus, en dessous, derrière, devant ou entre."
+  "label": "Chuchote l'indice",
+  "description": "Dis où se cache Nounours : devant, derrière, entre, à côté, au-dessus ou en dessous.",
+  "intro": "Nounours se cache. La marionnette de Bousso ne le voit pas : dis-lui où chercher !",
+  "goal": "Où est Nounours ? Touche une image de place, puis l'objet.",
+  "help": "La marionnette a cherché là où tu as dit. Pas de Nounours !",
+  "solution": "Nounours est {a}.",
+  "rel_front": "devant",
+  "rel_behind": "derrière",
+  "rel_between": "entre",
+  "rel_next": "à côté",
+  "rel_above": "au-dessus",
+  "rel_below": "en dessous",
+  "tree": "arbre",
+  "rock": "rocher",
+  "box": "boîte",
+  "hut": "cabane",
+  "boat": "bateau",
+  "at_front": "devant : {x}",
+  "at_behind": "derrière : {x}",
+  "at_next": "à côté : {x}",
+  "at_above": "au-dessus : {x}",
+  "at_below": "en dessous : {x}",
+  "at_between": "entre : {x} et {y}"
 }

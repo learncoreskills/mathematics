@@ -1,4 +1,10 @@
 {
-  "label": "Shrink Ray",
-  "description": "Shrink a shape toward the star by a fractional scale factor and paint the small copy."
+  "label": "Dial the Shrinker",
+  "description": "Choose the scale factor that sends a shape onto its dashed frame.",
+  "intro": "Bousso aims the shrink ray. Compare the sides, then dial the factor!",
+  "goal": "Dial the factor from O that lands the shape in the dashed frame.",
+  "goalUndo": "The shape was made with × {k}. Dial the factor that takes it back to the dashed frame.",
+  "dial": "Factor",
+  "help": "With × {g}, the side {s} of {a} squares becomes {b}. The frame's side is {c}.",
+  "solution": "The factor is × {f}."
 }

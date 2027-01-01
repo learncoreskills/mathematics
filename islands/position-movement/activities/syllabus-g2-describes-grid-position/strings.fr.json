@@ -1,3 +1,15 @@
 {
-  "label": "Décrire une position sur une grille"
+  "label": "Nomme la case",
+  "description": "Dis sur quelle case est un objet : la lettre de la colonne, le nombre de la ligne.",
+  "intro": "Bousso écrit dans son carnet. Donne-lui la lettre et le nombre de la case.",
+  "goal": "Où est {thing} ? Choisis une lettre et un nombre.",
+  "thing0": "le crabe",
+  "thing1": "le coquillage",
+  "thing2": "la tortue",
+  "thing3": "l'étoile de mer",
+  "card": "Case : {ref}",
+  "letters": "Lettres",
+  "numbers": "Nombres",
+  "help": "Le repère est en {mine}. Lis d'abord la lettre de la colonne, puis le nombre de la ligne.",
+  "solution": "Pour {thing}, c'est la case {ref}."
 }
