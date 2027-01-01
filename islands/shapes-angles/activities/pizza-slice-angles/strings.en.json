@@ -1,3 +1,10 @@
 {
-  "label": "Pizza Slice Angles"
+  "label": "Last Slice Wanted",
+  "intro": "Kubo is hungry. Find the slice or slices that fill the gap in the pie.",
+  "description": "Find the missing angle in a pie: slices around a point make 360°.",
+  "goal_one": "Which slice fills the gap?",
+  "goal_two": "Which two slices fill the gap together?",
+  "slice": "slice of {d} degrees",
+  "over": "Too big: the slices overlap. All slices make 360°.",
+  "crack": "There is a crack left. All slices make 360°."
 }

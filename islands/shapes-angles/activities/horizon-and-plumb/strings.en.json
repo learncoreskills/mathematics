@@ -1,3 +1,19 @@
 {
-  "label": "Horizon and Plumb"
+  "label": "Level and Plumb",
+  "intro": "Help Kubo decorate. Tilt each thing until it is straight, then say how it lies.",
+  "description": "Make things horizontal or vertical and name the direction.",
+  "goal": "Make it straight with the bubble, then tag it.",
+  "goal_ramp": "Straighten what you can with the bubble, then tag all three. The ramp stays as it is.",
+  "shelf": "shelf",
+  "rod": "curtain pole",
+  "frame": "picture edge",
+  "post": "lamp post",
+  "door": "door edge",
+  "window": "window bar",
+  "ramp": "ramp",
+  "horizontal": "horizontal",
+  "vertical": "vertical",
+  "neither": "neither",
+  "tilt": "Tilt the {name}",
+  "why": "Blue is the water line and red is the plumb line. Compare each thing with them."
 }

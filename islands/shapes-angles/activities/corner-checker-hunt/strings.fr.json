@@ -1,3 +1,20 @@
 {
-  "label": "Corner checker hunt"
+  "label": "Le tour des quarts",
+  "intro": "Pip, le pingouin en papier, tourne sur place. Donne les cartes pour qu’il regarde chaque lieu dans l’ordre.",
+  "description": "Fais des quarts, des demis et des trois quarts de tour sur une carte.",
+  "goal_1": "Tourne Pip vers {a}.",
+  "goal_2": "Tourne Pip vers {a}, puis vers {b}.",
+  "goal_3": "Tourne Pip vers {a}, puis vers {b}, puis vers {c}.",
+  "once": "Chaque carte ne sert qu’une fois.",
+  "tree": "l’arbre",
+  "house": "la maison",
+  "boat": "le bateau",
+  "flag": "le drapeau",
+  "L": "quart à gauche",
+  "R": "quart à droite",
+  "H": "demi-tour",
+  "T": "trois quarts à droite",
+  "cards": "Cartes pour tourner",
+  "route": "Tes virages. Touche-en un pour l’enlever.",
+  "why": "Regarde Pip tourner : chaque part est un de tes virages."
 }

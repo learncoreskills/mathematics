@@ -1,4 +1,18 @@
 {
-  "label": "La forme mystère",
-  "description": "Associe des indices sur les côtés, les parallèles et les angles droits à la forme mystère."
+  "label": "Interroge le sphinx",
+  "intro": "Le sphinx de papier cache une forme à quatre côtés. Pose des questions, replie les autres, puis nomme-la.",
+  "goal": "Quelle forme le sphinx cache-t-il ? Questionne jusqu’à ce qu’une seule convienne.",
+  "q_par1": "Une paire de côtés parallèles ?",
+  "q_par2": "2 paires de côtés parallèles ?",
+  "q_ra4": "4 angles droits ?",
+  "q_eq4": "4 côtés égaux ?",
+  "q_adj": "2 paires de côtés voisins égaux ?",
+  "yesw": "oui",
+  "now": "non",
+  "name": "La nommer",
+  "fold": "Replier",
+  "said": "Tu as choisi le {s}. Le sphinx a répondu « {a} » à : {q}",
+  "ask": "Compare chaque réponse avec ta forme.",
+  "solution": "C’était le {s}.",
+  "description": "Le sphinx de papier cache une forme à quatre côtés. Pose des questions, replie les autres, puis nomme-la."
 }

@@ -1,4 +1,18 @@
 {
-  "label": "Construis le triangle",
-  "description": "Mets dans l'ordre les étapes pour tracer un triangle à partir d'un côté et de deux angles."
+  "label": "L'angle puis le côté",
+  "intro": "Kubo commande un toit. Construis-le exactement !",
+  "description": "Règle une base, un angle et une longueur pour construire le triangle demandé.",
+  "goal_right": "Commande : base de {b} cm, un angle droit en A, puis {s} cm sur la demi-droite.",
+  "goal_any": "Commande : base de {b} cm, un angle de {a} en A, puis {s} cm sur la demi-droite.",
+  "goal_two": "Commande : base de {b} cm, un angle de {a} en A et un angle de {c} en B.",
+  "base": "Base (cm)",
+  "angleA": "Angle en A",
+  "angleB": "Angle en B",
+  "side": "Côté (cm)",
+  "roof": "Ton triangle",
+  "close": "Le toit en pointillés est la commande. Vérifie : {w}.",
+  "w_base": "la base",
+  "w_angle": "l'angle en A",
+  "w_angleB": "l'angle en B",
+  "w_side": "la longueur du côté"
 }

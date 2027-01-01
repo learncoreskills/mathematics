@@ -1,3 +1,9 @@
 {
-  "label": "Protractor Arm"
+  "label": "Small or Big Angle",
+  "intro": "Two numbers confuse Kubo. Decide how big the angle is, then pick the right reading.",
+  "description": "Choose the right scale of a protractor by estimating the angle first.",
+  "goal": "Smaller or bigger than a square corner? Then tap the reading.",
+  "smaller": "smaller",
+  "bigger": "bigger",
+  "why": "Start at the zero that sits on an arm, and count along that scale."
 }

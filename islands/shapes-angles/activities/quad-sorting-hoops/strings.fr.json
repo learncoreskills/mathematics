@@ -1,3 +1,17 @@
 {
-  "label": "Quad sorting hoops"
+  "label": "La zone mystère des cerceaux",
+  "intro": "Kubo montre une zone qui brille dans les cerceaux. Quelle forme y vit ?",
+  "description": "Trouve le quadrilatère qui va dans une zone de cerceaux croisés.",
+  "goal_one": "Quelle forme va à l’étoile ★ ? Dans un cerceau, elle suit la règle.",
+  "goal_two": "Remplis les places 1 et 2. Dans un cerceau, la forme suit la règle.",
+  "maybe": "Une zone peut être impossible.",
+  "venn": "Cerceaux qui se croisent",
+  "rule_right": "4 angles droits",
+  "rule_equal": "4 côtés égaux",
+  "rule_par": "2 paires de côtés parallèles",
+  "none": "Rien ne va",
+  "spot": "Place {n}",
+  "solution": "Dans l’ordre : {list}.",
+  "praise": "Les cerceaux tournent !",
+  "look": "Vérifie chaque règle sur la forme."
 }

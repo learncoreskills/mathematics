@@ -1,3 +1,16 @@
 {
-  "label": "Build and View"
+  "label": "Build from Views",
+  "intro": "Kubo lost the model but kept three photos. Build it again with cubes.",
+  "description": "Build a block model that matches its top, front and side views.",
+  "goal": "Build a model that gives these three photos.",
+  "top": "from above",
+  "front": "from the front",
+  "side": "from the right",
+  "add": "+ add a cube",
+  "remove": "− take a cube",
+  "mat": "Building mat, front at the bottom",
+  "cell": "Square {c} of row {r}: {h} cubes",
+  "frontLabel": "▲ front",
+  "yours": "Your photos",
+  "why": "Compare your dotted photos with Kubo's photos."
 }

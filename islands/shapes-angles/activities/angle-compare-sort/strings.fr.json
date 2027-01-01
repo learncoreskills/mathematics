@@ -1,3 +1,15 @@
 {
-  "label": "Comparer les angles"
+  "label": "La parade des ouvertures",
+  "intro": "Range les portillons de Kubo du moins ouvert au plus ouvert, puis compare chacun à un coin carré.",
+  "description": "Range des ouvertures et compare-les à un angle droit.",
+  "goal": "Range les portillons du moins ouvert au plus ouvert. Puis étiquette chacun.",
+  "small": "le moins ouvert",
+  "wide": "le plus ouvert",
+  "none": "étiquette",
+  "less": "plus petit que l’angle droit",
+  "eq": "angle droit",
+  "more": "plus grand que l’angle droit",
+  "gate": "Portillon {n}. Touche deux portillons pour les échanger.",
+  "tag": "Étiquette du portillon {n}",
+  "why": "Le coin carré en pointillés montre un angle droit. Regarde le portillon entouré."
 }

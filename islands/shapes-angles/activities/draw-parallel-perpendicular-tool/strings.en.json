@@ -1,3 +1,17 @@
 {
-  "label": "Draw Parallel Perpendicular Tool"
+  "label": "Slide the Set Square",
+  "intro": "Kubo drafts the harbour. Put an edge of the set square on the ruler, slide, then draw.",
+  "description": "Draw parallel and perpendicular lines through a point with a set square.",
+  "goal_par": "Draw the line through P parallel to d.",
+  "goal_perp": "Draw the line through P perpendicular to d.",
+  "goal_two": "Two lines: through P parallel to d, through Q perpendicular to d.",
+  "line1": "Line through P",
+  "line2": "Line through Q",
+  "edge": "edge {n} of the set square",
+  "slide": "slide",
+  "why_dir": "Compare the directions: parallel goes the same way as d, perpendicular makes a square corner with d.",
+  "why_miss": "The direction is right, but the line misses the point. Slide more.",
+  "solpar": "same direction as d, through the point",
+  "solperp": "a square corner with d, through the point",
+  "soltwo": "a parallel through P and a square corner through Q"
 }

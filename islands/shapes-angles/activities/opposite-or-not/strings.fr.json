@@ -1,4 +1,14 @@
 {
-  "label": "Opposés ou pas",
-  "description": "Trie des paires d'angles d'un croisement : opposés (égaux) et voisins (font 180°)."
+  "label": "Détecteur d’opposés",
+  "intro": "Le détecteur de Kubo sonne pour les angles opposés par le sommet. Teste trois figures et dis pourquoi.",
+  "description": "Décide si deux angles sont opposés par le sommet et donne la raison.",
+  "goal": "Les deux angles orange sont-ils opposés par le sommet ? Pour chaque figure, réponds et touche la carte raison.",
+  "yes": "Opposés",
+  "no": "Pas opposés",
+  "why": "Pourquoi ? ↻",
+  "w_x": "les deux côtés se prolongent tout droit",
+  "w_side": "ils ont un côté commun",
+  "w_bend": "les côtés ne se prolongent pas tout droit",
+  "w_two": "deux sommets différents",
+  "trace": "Suis les pointillés par le sommet : des angles opposés sont formés par les deux mêmes droites, de part et d’autre d’un seul point."
 }

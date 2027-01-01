@@ -1,3 +1,19 @@
 {
-  "label": "Solides et vues"
+  "label": "Le tour du photographe",
+  "intro": "Kubo veut une photo. Place l’appareil au bon endroit, puis appuie sur Vérifier pour la prendre.",
+  "description": "Trouve d’où la photo d’un solide a été prise.",
+  "goal": "Kubo veut cette photo. Où placer l’appareil ?",
+  "goal_which": "Kubo veut cette photo. Quel solide est-ce, et où placer l’appareil ?",
+  "wanted": "photo voulue",
+  "mine": "ta photo",
+  "hidden": "à prendre",
+  "front": "devant",
+  "back": "derrière",
+  "left": "à gauche",
+  "right": "à droite",
+  "top": "dessus",
+  "camera": "Places de l’appareil",
+  "solids": "Solides",
+  "stack": "La tour de blocs, l’avant en bas",
+  "why": "Compare les deux photos, côte à côte."
 }

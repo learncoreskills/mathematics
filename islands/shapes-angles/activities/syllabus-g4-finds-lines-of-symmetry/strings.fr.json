@@ -1,3 +1,13 @@
 {
-  "label": "Axes de symétrie"
+  "label": "Les étagères aux miroirs",
+  "intro": "Kubo range la boutique. Pose chaque forme sur l’étagère de son nombre d’axes.",
+  "description": "Compte les axes de symétrie de formes et range chacune sur la bonne étagère.",
+  "goal": "Combien d’axes de symétrie ? Touche une carte, puis son étagère.",
+  "card": "Carte {n}, étagère {shelf}",
+  "none": "aucune encore",
+  "shelf": "Étagère des {n} axes",
+  "mirrors": "axes",
+  "more": "5 ou plus",
+  "look": "Regarde les plis en pointillés sur les cartes mal rangées.",
+  "praise": "Les étagères brillent !"
 }

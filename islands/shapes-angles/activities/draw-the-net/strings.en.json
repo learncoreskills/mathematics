@@ -1,3 +1,19 @@
 {
-  "label": "Draw the Net"
+  "label": "Fold-Out Builder",
+  "intro": "Kubo wants a box. Build its flat net!",
+  "description": "Place faces to build a net that folds into a cube, cuboid, pyramid or prism.",
+  "goal_cube": "Finish the net of this cube: add the faces that are missing, then fold.",
+  "goal_cuboid": "Finish the net of this cuboid, {d}, then fold.",
+  "goal_pyramid": "Build the net of this square pyramid, base {b}, then fold.",
+  "goal_triprism": "Build the net of this triangular prism, {l} long, then fold.",
+  "faces": "Face to add",
+  "add": "Add the face here",
+  "first": "Put the first face",
+  "remove": "Take this face away",
+  "net": "Your net",
+  "square": "square",
+  "triangle": "triangle",
+  "rect": "rectangle {s}",
+  "missing": "Some faces of the solid are still missing.",
+  "clash": "The dashed face does not fit when folded: it lands on a taken side or has the wrong size."
 }

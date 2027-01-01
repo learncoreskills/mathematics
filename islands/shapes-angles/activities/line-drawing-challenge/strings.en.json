@@ -1,3 +1,13 @@
 {
-  "label": "Line Drawing Challenge"
+  "label": "Road Planner",
+  "intro": "Kubo delivers the post. Draw new roads: tap two points for each road.",
+  "description": "Draw parallel and perpendicular roads on a town grid.",
+  "goal_par": "Draw a road through the red house, parallel to the grey road.",
+  "goal_perp": "Draw a road through the red house, perpendicular to the grey road.",
+  "goal_two": "First road: through the red house, parallel to the grey road. Second road: through the blue house, perpendicular to it.",
+  "first": "● road 1: red house",
+  "second": "■ road 2: blue house",
+  "undo": "Undo",
+  "town": "Town grid",
+  "why": "Follow the dotted lines to the grey road. Parallel keeps the same gap; perpendicular makes a square corner."
 }

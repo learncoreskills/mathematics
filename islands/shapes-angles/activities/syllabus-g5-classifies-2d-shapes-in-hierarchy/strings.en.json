@@ -1,3 +1,20 @@
 {
-  "label": "Shape Families"
+  "label": "Who Belongs?",
+  "intro": "Kubo hosts a family reunion. Tap every shape that belongs to the family.",
+  "goal": "Invite every member of the {f} family.",
+  "f_rectangle": "rectangle",
+  "f_parallelogram": "parallelogram",
+  "f_rhombus": "rhombus",
+  "f_trapezoid": "trapezoid",
+  "f_kite": "kite",
+  "f_rectnotsq": "rectangle but not square",
+  "r_rectangle": "4 right angles",
+  "r_parallelogram": "two pairs of parallel sides",
+  "r_rhombus": "4 equal sides",
+  "r_trapezoid": "at least one pair of parallel sides",
+  "r_kite": "two pairs of equal sides next to each other",
+  "r_rectnotsq": "4 right angles, but not 4 equal sides",
+  "guest": "Shape {n}",
+  "rule": "The family rule: {r}. Test each shape.",
+  "description": "Kubo hosts a family reunion. Tap every shape that belongs to the family."
 }

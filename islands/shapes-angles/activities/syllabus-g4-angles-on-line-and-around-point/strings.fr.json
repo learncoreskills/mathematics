@@ -1,3 +1,9 @@
 {
-  "label": "Angles sur une droite et autour d'un point"
+  "label": "Ligne ou tour complet ?",
+  "intro": "Kubo répare un moulin. Choisis 180° ou 360°, puis écris l'angle manquant.",
+  "description": "Trouve l'angle manquant sur une droite ou autour d'un point.",
+  "goal": "Que font les angles ensemble ? Trouve celui qui manque.",
+  "half": "180° droite",
+  "full": "360° tour complet",
+  "why": "Tous les angles ensemble : {sum}"
 }

@@ -1,3 +1,16 @@
 {
-  "label": "Square is a Rectangle"
+  "label": "Many Names",
+  "intro": "Kubo hosts a show: one shape can have many names.",
+  "description": "Pick every name that fits the shape in the spotlight.",
+  "goal": "Tap every name that fits this shape.",
+  "shape": "Shape in the spotlight",
+  "solution": "Its names are: {list}.",
+  "praise": "Every true name!",
+  "missing": "Every name you lit is true, but one or more are missing.",
+  "no_square": "Not a square: a square needs 4 equal sides and 4 right angles.",
+  "no_rectangle": "Not a rectangle: it does not have 4 right angles.",
+  "no_rhombus": "Not a rhombus: its 4 sides are not all equal.",
+  "no_parallelogram": "Not a parallelogram: it does not have 2 pairs of parallel sides.",
+  "no_kite": "Not a kite: it does not have two pairs of equal sides that touch.",
+  "no_quadrilateral": "A quadrilateral has 4 sides."
 }

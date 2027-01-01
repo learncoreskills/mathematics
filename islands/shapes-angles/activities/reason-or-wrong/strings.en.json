@@ -1,4 +1,16 @@
 {
-  "label": "Reason or Wrong",
-  "description": "Hunt the wrong reasons: sort angle statements into valid and invalid."
+  "label": "Wrong Reason Detective",
+  "intro": "Kubo suspects a slip. Check each step against its drawing and fix the bad ones.",
+  "description": "Find the wrong reasons or sums in angle steps and fix them.",
+  "goal_one": "One reason is wrong. Tap that step and fix it.",
+  "goal_two": "Fix every wrong reason. There may be none, one or two.",
+  "goal_three": "Fix wrong reasons and wrong sums. There may be none, one or two.",
+  "allgood": "All good",
+  "praise": "Case closed!",
+  "wrong": "Look again at the drawing of step {n}.",
+  "r_line": "straight line",
+  "r_point": "round a point",
+  "r_tri": "in a triangle",
+  "r_vert": "vertically opposite",
+  "r_co": "co-interior"
 }

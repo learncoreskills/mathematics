@@ -1,3 +1,19 @@
 {
-  "label": "Droites, demi-droites et segments"
+  "label": "Dessine le nom",
+  "intro": "Kubo lit un nom. Dessine-le entre les piquets, avec les bons bouts.",
+  "description": "Dessine des segments, des droites et des demi-droites d'après leur nom, puis des parallèles et des perpendiculaires.",
+  "goal_segment": "Trace le segment {a}{b}.",
+  "goal_line": "Trace la droite {a}{b}.",
+  "goal_ray": "Trace la demi-droite {a}{b}.",
+  "goal_par": "Trace un segment partant de {e}, parallèle à {a}{b}.",
+  "goal_perp": "Trace un segment partant de {e}, perpendiculaire à {a}{b}.",
+  "end": "Bout en {p}",
+  "dot": "point",
+  "arrow": "flèche",
+  "tap": "Touche deux piquets.",
+  "why": "Tu as dessiné : {what}.",
+  "w_segment": "le segment {p}",
+  "w_line": "la droite {p}",
+  "w_ray": "la demi-droite {p}",
+  "w_none": "un dessin inachevé"
 }

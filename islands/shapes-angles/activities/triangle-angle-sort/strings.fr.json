@@ -1,3 +1,14 @@
 {
-  "label": "Triangle angle sort"
+  "label": "Devine le triangle",
+  "intro": "Kubo parie des haricots en papier. Devine chaque triangle, teste-le avec l’équerre, puis retourne les cartes.",
+  "description": "Trie des triangles acutangles, rectangles et obtusangles avec une équerre.",
+  "goal": "Acutangle, rectangle ou obtusangle ? Touche une carte pour y poser l’équerre.",
+  "tool": "Carte {n} : poser l’équerre sur l’angle suivant",
+  "tag": "Carte {n} : {type}",
+  "none": "?",
+  "acute": "acutangle",
+  "right": "rectangle",
+  "obtuse": "obtusangle",
+  "look": "Regarde le plus grand angle sur les cartes retournées.",
+  "praise": "Toutes les cartes tombent juste !"
 }

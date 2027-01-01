@@ -1,4 +1,9 @@
 {
-  "label": "Explorer les parallèles",
-  "description": "Deux parallèles sont coupées par une sécante : complète les angles qui restent égaux."
+  "label": "Remplis les huit",
+  "intro": "Deux voies parallèles et une route qui les coupe forment huit angles. Remplis-les tous et le train pourra passer.",
+  "description": "Remplis les huit angles formés par une route qui coupe deux voies parallèles.",
+  "goal": "Les voies sont parallèles. Touche une mesure, puis les places où elle va. Remplis les huit.",
+  "goal_words": "Les voies sont parallèles. Chaque grand angle mesure {d}° de plus que chaque petit angle. Remplis les huit places.",
+  "s": "Petits angles : {a}°. Grands angles : {b}°.",
+  "why": "Fais glisser un croisement sur l’autre : les angles qui se superposent sont égaux, et les voisins sur une droite font 180° en tout."
 }

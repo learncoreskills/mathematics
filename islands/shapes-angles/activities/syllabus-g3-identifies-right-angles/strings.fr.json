@@ -1,3 +1,13 @@
 {
-  "label": "Reconnaître les angles droits"
+  "label": "L’aiguille au coin",
+  "intro": "Tourne la grande aiguille de l’horloge, puis dis quelles minutes elle montre.",
+  "description": "Fais des quarts, des demis et des trois quarts de tour sur l’horloge.",
+  "goal_q": "Tourne la grande aiguille d’un quart de tour {way}. Quelles minutes montre-t-elle ?",
+  "goal_h": "Tourne la grande aiguille d’un demi-tour {way}. Quelles minutes montre-t-elle ?",
+  "goal_t": "Tourne la grande aiguille de trois quarts de tour {way}. Quelles minutes montre-t-elle ?",
+  "cw": "dans le sens des aiguilles",
+  "ccw": "à l’envers (sens inverse des aiguilles)",
+  "hand": "grande aiguille",
+  "pick": "Minutes",
+  "why": "Chaque coin carré est un quart de tour. Compte-les depuis l’aiguille en pointillés."
 }

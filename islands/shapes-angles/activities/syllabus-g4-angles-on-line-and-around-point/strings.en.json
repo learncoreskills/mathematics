@@ -1,3 +1,9 @@
 {
-  "label": "Angles on a Line & Around a Point"
+  "label": "Line or Circle?",
+  "intro": "Kubo mends a windmill. Choose 180° or 360°, then type the missing angle.",
+  "description": "Find a missing angle on a straight line or around a point.",
+  "goal": "What do the angles make together? Find the missing one.",
+  "half": "180° line",
+  "full": "360° full turn",
+  "why": "All the angles together: {sum}"
 }

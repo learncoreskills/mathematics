@@ -1,4 +1,14 @@
 {
-  "label": "Opposite or Not",
-  "description": "Sort pairs of angles at a crossing into opposite (equal) and beside (add to 180°)."
+  "label": "Opposite Detector",
+  "intro": "Kubo’s detector beeps for vertically opposite angles. Test three figures and say why.",
+  "description": "Decide whether two angles are vertically opposite and give the reason.",
+  "goal": "Are the two orange angles vertically opposite? For each figure, answer and tap the reason card.",
+  "yes": "Opposite",
+  "no": "Not opposite",
+  "why": "Why? ↻",
+  "w_x": "both sides carry straight on",
+  "w_side": "they share a side",
+  "w_bend": "the sides do not carry straight on",
+  "w_two": "two different vertices",
+  "trace": "Follow the dashed lines through the vertex: opposite angles are made by the same two lines, on both sides of one point."
 }

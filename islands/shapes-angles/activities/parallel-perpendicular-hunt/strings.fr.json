@@ -1,3 +1,14 @@
 {
-  "label": "Parallèles ou perpendiculaires ?"
+  "label": "Le traceur de lettres",
+  "intro": "Kubo peint des panneaux. Choisis un pinceau, puis deux traits qui forment la paire.",
+  "description": "Repère les traits parallèles et perpendiculaires dans de grandes lettres de papier.",
+  "goal_par": "Trouve toutes les paires de traits parallèles.",
+  "goal_perp": "Trouve toutes les paires de traits perpendiculaires.",
+  "goal_both": "Trouve toutes les paires parallèles et toutes les paires perpendiculaires.",
+  "par": "∥ pinceau parallèle",
+  "perp": "⊥ pinceau perpendiculaire",
+  "stroke": "trait {n}",
+  "remove": "Retirer la paire {p}",
+  "none": "Pas encore de paire.",
+  "why": "Des traits parallèles ne se croisent jamais, même prolongés. Des traits perpendiculaires se coupent à angle droit. Les paires rouges ne vont pas ; il en manque peut-être."
 }

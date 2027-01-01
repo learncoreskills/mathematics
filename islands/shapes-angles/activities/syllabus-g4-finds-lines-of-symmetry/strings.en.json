@@ -1,3 +1,13 @@
 {
-  "label": "Lines of Symmetry"
+  "label": "Mirror Count Shelves",
+  "intro": "Kubo tidies the shop. Put each shape on the shelf with its number of mirror lines.",
+  "description": "Count the lines of symmetry of shapes and put each on the right shelf.",
+  "goal": "How many mirror lines? Tap a card, then its shelf.",
+  "card": "Card {n}, shelf {shelf}",
+  "none": "none yet",
+  "shelf": "Shelf for {n} mirror lines",
+  "mirrors": "mirrors",
+  "more": "5 or more",
+  "look": "Watch the dotted folds on the cards that are on the wrong shelf.",
+  "praise": "The shelves sparkle!"
 }

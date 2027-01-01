@@ -1,4 +1,21 @@
 {
   "label": "Longest Side Limit",
-  "description": "Find the smallest and the largest whole third side that still closes a triangle."
+  "intro": "Kubo builds a bridge from two beams. How long can the third side be?",
+  "description": "Find the shortest and longest whole third side that closes a triangle.",
+  "goal_max": "Beams of {a} cm and {b} cm. Lock the longest whole third side that still makes a triangle.",
+  "goal_both": "Beams of {a} cm and {b} cm. Lock the shortest and the longest whole third side.",
+  "goal_count": "Beams of {a} cm and {b} cm. How many whole third sides make a triangle?",
+  "third": "third side: {c} cm",
+  "slide": "Third side",
+  "howmany": "Number of whole lengths",
+  "lockmin": "Lock shortest: {c}",
+  "lockmax": "Lock longest: {c}",
+  "praise": "The bridge stands!",
+  "sol_max": "The longest is {n} cm.",
+  "sol_both": "Shortest {a} cm, longest {b} cm.",
+  "sol_count": "{n} lengths, from {a} to {b} cm.",
+  "rule": "The third side must be less than {s} and more than {d}, with {a} and {b}.",
+  "flat": "With {c} cm the beams cannot make a triangle.",
+  "longer": "An even longer third side still closes.",
+  "shorter": "An even shorter third side still closes."
 }

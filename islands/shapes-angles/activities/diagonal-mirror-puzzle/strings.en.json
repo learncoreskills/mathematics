@@ -1,3 +1,10 @@
 {
-  "label": "Diagonal Mirror"
+  "label": "Corner Reflections",
+  "intro": "Kubo wants the twin shore. Tap the mirrored dot of every corner.",
+  "description": "Reflect a figure on a dot grid in a straight or slanted mirror line.",
+  "goal": "Tap the mirrored dot of each corner across the blue mirror.",
+  "count_v": "Count the steps from each corner to the mirror, then the same number on the other side.",
+  "count_d": "Count the steps across to the mirror, then turn and count as many up or down.",
+  "praise": "The water shimmers!",
+  "solution": "the twin figure"
 }

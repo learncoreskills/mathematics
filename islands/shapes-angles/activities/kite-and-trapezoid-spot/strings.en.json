@@ -1,3 +1,20 @@
 {
-  "label": "Kite and Trapezoid Spot"
+  "label": "Stick Builder",
+  "intro": "Kubo orders a shape made of sticks. Build it!",
+  "description": "Pick four sticks and a hinge to build a named quadrilateral.",
+  "goal_kite": "Build a kite: tap 4 sticks into the ring, in order, and choose the hinge.",
+  "goal_trapezoid": "Build a trapezoid whose parallel sides have different lengths.",
+  "goal_rhombus": "Build a rhombus: 4 sticks and a hinge.",
+  "goal_parallelogram": "Build a parallelogram: 4 sticks and a hinge.",
+  "place": "Side {n}",
+  "hinge_parallel": "Parallel sides",
+  "hinge_touch": "Touching pairs",
+  "rule_kite": "A kite has two pairs of equal sides, and the equal sides touch.",
+  "rule_trapezoid": "Use the parallel hinge. Opposite sides must differ, and the other two sticks must be long enough to close it.",
+  "rule_rhombus": "A rhombus has 4 equal sides.",
+  "rule_parallelogram": "A parallelogram: parallel sides, and opposite sides equal.",
+  "praise_kite": "It flies!",
+  "praise_trapezoid": "It stands like a table!",
+  "praise_rhombus": "A sparkling rhombus!",
+  "praise_parallelogram": "It slides perfectly!"
 }

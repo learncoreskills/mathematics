@@ -1,4 +1,17 @@
 {
-  "label": "Shape Family Tree",
-  "description": "Sort shapes into the families they belong to: every square is also a rectangle and a rhombus."
+  "label": "Family Tree Orchard",
+  "intro": "Kubo draws the shape family. Put the general shape high and the special ones below.",
+  "goal": "Hang each shape on the tree: general high, special below.",
+  "tree": "Family tree",
+  "branch": "branch {n}",
+  "r_quadrilateral": "4 sides",
+  "r_trapezoid": "at least one pair of parallel sides",
+  "r_parallelogram": "two pairs of parallel sides",
+  "r_rectangle": "4 right angles",
+  "r_rhombus": "4 equal sides",
+  "r_kite": "two pairs of equal sides next to each other",
+  "r_square": "4 right angles and 4 equal sides",
+  "bad": "What hangs under the {p} must have {r}. Does the {c}?",
+  "solution": "Follow each branch down: every child keeps its parent’s rule.",
+  "description": "Kubo draws the shape family. Put the general shape high and the special ones below."
 }

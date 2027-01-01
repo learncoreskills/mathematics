@@ -1,4 +1,15 @@
 {
-  "label": "Will It Close",
-  "description": "Sort stick sets by whether they close into a triangle, lie flat or fall short."
+  "label": "Shortcut Hunt",
+  "intro": "Kubo wants a shortcut. Move town C to try, then sort the road lengths.",
+  "description": "Decide which sets of three road lengths can make a triangle of towns.",
+  "goal": "Try to beat the straight road. Then sort every set of three road lengths.",
+  "meter": "Straight road: {a}. Through C: {b}.",
+  "across": "Move town C sideways",
+  "up": "Move town C up or down",
+  "sol": "Triangles: {list}.",
+  "yesbin": "Triangle of towns",
+  "nobin": "No triangle",
+  "praise": "The map folds up neatly!",
+  "longer": "{a} + {b} = {s}, more than {c}: the towns make a triangle.",
+  "short": "{a} + {b} = {s}, not more than {c}: the two short roads cannot make a corner."
 }

@@ -1,4 +1,16 @@
 {
-  "label": "Labo des baguettes",
-  "description": "Place des baguettes sur la base et les deux côtés pour faire un triangle aux côtés donnés."
+  "label": "Le labo des baguettes",
+  "intro": "Kubo fait des essais. Devine quels trios de baguettes se referment en triangle.",
+  "description": "Choisis trois baguettes et prévois si elles forment un triangle.",
+  "goal_c": "Fais un triangle qui se referme.",
+  "goal_cc": "Fais 2 trios différents qui se referment en triangle.",
+  "goal_co": "Fais un trio qui se referme et un trio qui ne peut pas se refermer.",
+  "goal_icf": "Fais un triangle avec 2 baguettes égales, un autre triangle et un trio qui reste exactement à plat.",
+  "hint": "Touche 3 baguettes, puis un tas.",
+  "closed": "Se referme ({n})",
+  "open": "Reste ouvert ({n})",
+  "praise": "Les triangles fermés deviennent des fanions !",
+  "didclose": "{a} + {b} = {s}, plus que {c} : ces baguettes se referment.",
+  "fellflat": "{a} + {b} = {s}, pas plus que {c} : les petites baguettes restent à plat.",
+  "ask": "Vérifie combien de trios va dans chaque tas, et de quelle sorte."
 }

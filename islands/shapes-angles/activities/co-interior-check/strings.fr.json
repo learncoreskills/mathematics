@@ -1,4 +1,13 @@
 {
-  "label": "Vérifier les co-internes",
-  "description": "Prédis le partenaire co-interne de chaque angle, puis associe-le à sa mesure."
+  "label": "Le test des routes parallèles",
+  "intro": "Kubo certifie les routes. Vérifie les angles et tamponne les routes vraiment parallèles.",
+  "description": "Utilise les angles pour décider si deux routes sont parallèles.",
+  "goal": "Pour chaque paire de routes, écris la somme des deux angles intérieurs, puis tamponne : parallèles ou non.",
+  "goal_mix": "Angles intérieurs du même côté : écris leur somme. Paires en F ou en Z : écris leur différence. Puis tamponne.",
+  "sum": "Somme",
+  "diff": "Différence",
+  "stamp": "Tampon ✎",
+  "yes": "∥ parallèles",
+  "no": "✗ pas parallèles",
+  "why": "En pointillés : les routes se coupent, sauf si les angles intérieurs du même côté font 180° en tout, ou si les angles en F ou en Z sont égaux."
 }

@@ -1,4 +1,15 @@
 {
-  "label": "Arc Triangle Builder",
-  "description": "Order the compass-arc steps that build a triangle from its three sides."
+  "label": "Slipped Arc",
+  "intro": "Kubo’s cousin drew the triangle from an order, and something slipped. Mend it.",
+  "description": "Find the arc or base that slipped and set it to the right length.",
+  "goal": "Something slipped. Fix the drawing so it matches the order.",
+  "order": "AB = {c} cm, AC = {a} cm, BC = {b} cm",
+  "drawing": "Compass construction with a mark every centimetre",
+  "base": "Base AB",
+  "fromA": "Arc from A",
+  "fromB": "Arc from B",
+  "opening": "Opening",
+  "praise": "The corner lands just right!",
+  "measure": "Your drawing measures AB = {c}, AC = {a}, BC = {b} cm. Compare with the order.",
+  "nomeet": "The two arcs are too short to meet."
 }

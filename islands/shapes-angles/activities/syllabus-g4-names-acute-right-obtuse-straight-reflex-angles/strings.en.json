@@ -1,3 +1,24 @@
 {
-  "label": "Naming Angles"
+  "label": "Swing the Arm",
+  "intro": "A paper crane waits on the cliff. Swing its arm to make the angle Kubo names.",
+  "description": "Build acute, right, obtuse, straight and reflex angles with a swinging arm.",
+  "goal_acute": "Make an acute angle.",
+  "goal_right": "Make a right angle.",
+  "goal_obtuse": "Make an obtuse angle.",
+  "goal_straight": "Make a straight angle.",
+  "goal_reflex": "Make a reflex angle.",
+  "goal_less": "Make an obtuse angle smaller than Kubo's.",
+  "goal_more": "Make a reflex angle bigger than Kubo's.",
+  "goal_pair": "Angle 1: {a}. Angle 2: {b}.",
+  "acute": "acute",
+  "right": "right",
+  "obtuse": "obtuse",
+  "straight": "straight",
+  "reflex": "reflex",
+  "one": "Angle 1",
+  "two": "Angle 2",
+  "open": "open",
+  "close": "close",
+  "kubo": "Kubo's angle",
+  "why": "Compare your arm with the square corner (90°) and the straight line (180°)."
 }

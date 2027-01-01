@@ -1,4 +1,13 @@
 {
   "label": "Same Triangle Sorter",
-  "description": "Sort triangles by their three sides: same triangle, different, or impossible."
+  "intro": "Kubo checks copies. A copy can be turned or flipped, but its sides stay the same.",
+  "description": "Sort cut-out triangles into exact copies of the model and different ones.",
+  "goal": "Sort each cut-out: exact copy of the model, or different?",
+  "model": "Model",
+  "same": "Same copy",
+  "other": "Different",
+  "praise": "The copies stack up perfectly!",
+  "solution": "The exact copies are: {n}.",
+  "match": "Cut-out {n} has sides {a}, the model has {b}: it is a copy, even turned or flipped.",
+  "differ": "Cut-out {n} has sides {a}, the model has {b}: they do not match."
 }

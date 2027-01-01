@@ -1,4 +1,14 @@
 {
-  "label": "Rayon et diamètre",
-  "description": "Passe du rayon au diamètre en doublant ou en prenant la moitié."
+  "label": "Doubler ou diviser par deux",
+  "intro": "Les commandes de roues arrivent. Actionne le bon levier, puis tape la mesure.",
+  "goal_r": "Commande : rayon {v} cm. Quel diamètre faut-il fabriquer ?",
+  "goal_d": "Commande : diamètre {v} cm. Quel rayon faut-il fabriquer ?",
+  "goal_box": "La roue doit tout juste entrer dans une boîte carrée de {v} cm de côté. Quel rayon ?",
+  "double": "× 2 doubler",
+  "halve": "÷ 2 diviser",
+  "wheel": "La roue commandée",
+  "why": "Un diamètre vaut deux rayons bout à bout.",
+  "lever": "Vérifie le levier : vas-tu vers la longueur la plus grande ou la plus petite ?",
+  "solution": "La réponse est {v} cm.",
+  "description": "Les commandes de roues arrivent. Actionne le bon levier, puis tape la mesure."
 }

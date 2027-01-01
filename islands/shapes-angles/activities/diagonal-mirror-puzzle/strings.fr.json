@@ -1,3 +1,10 @@
 {
-  "label": "Diagonal mirror puzzle"
+  "label": "Reflets des sommets",
+  "intro": "Kubo veut la rive jumelle. Touche le point symétrique de chaque sommet.",
+  "description": "Construis le symétrique d’une figure sur quadrillage par rapport à un axe droit ou oblique.",
+  "goal": "Touche le symétrique de chaque sommet par rapport à l’axe bleu.",
+  "count_v": "Compte les pas de chaque sommet jusqu’à l’axe, puis autant de l’autre côté.",
+  "count_d": "Compte les pas jusqu’à l’axe, puis tourne et compte autant vers le haut ou le bas.",
+  "praise": "L’eau scintille !",
+  "solution": "la figure jumelle"
 }

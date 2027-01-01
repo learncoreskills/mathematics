@@ -1,3 +1,18 @@
 {
-  "label": "Même aire, nouvelle forme"
+  "label": "Une autre moitié",
+  "intro": "Kubo veut un nouveau sol avec autant de couleur.",
+  "description": "Colorie la même aire qu’un modèle avec un autre motif.",
+  "goal": "Colorie {f} du sol, comme le modèle, mais avec un autre motif.",
+  "goal_turn": "Colorie {f} du sol. Pas le modèle, même tourné ou retourné.",
+  "model": "Sol modèle",
+  "yours": "Ton sol",
+  "cycle": "Touche encore une dalle pour une demi-dalle.",
+  "tile": "Dalle {n}",
+  "state0": "vide",
+  "state1": "coloriée",
+  "state2": "à moitié coloriée",
+  "solution": "Il faut {n} carreaux coloriés sur {total}.",
+  "praise": "Deux sols, la même fraction : {f} !",
+  "same": "La quantité est juste, mais c’est encore le motif du modèle.",
+  "count": "Tu as colorié {a} carreaux. Il en faut {n} sur {total}."
 }

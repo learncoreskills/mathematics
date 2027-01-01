@@ -1,3 +1,8 @@
 {
-  "label": "Construire un angle"
+  "label": "Le constructeur d'angles",
+  "intro": "Kubo construit une rampe. Déplace le second côté en lisant le rapporteur, puis construis.",
+  "description": "Construis un angle de mesure donnée avec un rapporteur.",
+  "goal": "Construis un angle de {d}°.",
+  "move": "déplacer le côté",
+  "why": "Pars du zéro sur le côté de départ et compte sur cette graduation, maintenant éclairée."
 }

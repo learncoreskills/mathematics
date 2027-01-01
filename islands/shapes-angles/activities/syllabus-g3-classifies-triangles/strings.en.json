@@ -1,3 +1,20 @@
 {
-  "label": "Classifying Triangles"
+  "label": "Roaming Apex",
+  "intro": "Kubo pushes the top corner along its rail. Stop it where the triangle is the one asked for.",
+  "description": "Slide a triangle's top corner to make acute, right and obtuse triangles.",
+  "goal_acute": "Make an acute triangle: every angle smaller than a square corner.",
+  "goal_obtuse": "Make an obtuse triangle: one angle wider than a square corner.",
+  "goal_right": "Make a right triangle.",
+  "goal_two": "Find two different places where the triangle has a right angle.",
+  "goal_iso": "Make a right isosceles triangle.",
+  "slide": "Move the top corner",
+  "paint": "Paint here",
+  "unpaint": "Wipe this one",
+  "painted": "Painted spot {n}",
+  "scene": "A triangle whose top corner slides on a rail",
+  "look": "Look at the widest corner, marked with a square corner.",
+  "looktwo": "I need two places, both with a right angle.",
+  "sides": "Right angle, yes. Now make two sides the same length.",
+  "praise": "The peak turns into a tent!",
+  "solution": "the painted spots"
 }

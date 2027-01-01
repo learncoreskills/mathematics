@@ -1,4 +1,10 @@
 {
-  "label": "Chasse aux angles",
-  "description": "Poursuis l'angle manquant sur une droite et autour d'un point avec 180° et 360°."
+  "label": "Dominos d’angles",
+  "intro": "Kubo fait tomber le premier domino. Trouve un angle à la fois jusqu’à faire tomber l’angle étoilé.",
+  "description": "Trouve des angles étape par étape jusqu’à l’angle étoilé.",
+  "goal": "Touche un domino, écris son angle en degrés, et continue jusqu’à connaître l’angle {a} (★).",
+  "r_line": "les angles sur une droite font 180° en tout.",
+  "r_vert": "les angles opposés par le sommet sont égaux.",
+  "r_corr": "les angles correspondants de droites parallèles sont égaux.",
+  "r_tri": "les angles d’un triangle font 180° en tout."
 }

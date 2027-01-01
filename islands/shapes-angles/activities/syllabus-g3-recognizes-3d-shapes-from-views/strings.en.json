@@ -1,3 +1,19 @@
 {
-  "label": "3D Shapes & Views"
+  "label": "Camera Tour",
+  "intro": "Kubo wants one photo. Put the camera in the right place, then press Check to snap.",
+  "description": "Find where a camera stood to take a photo of a solid.",
+  "goal": "Kubo wants this photo. Where must the camera stand?",
+  "goal_which": "Kubo wants this photo. Which solid is it, and where must the camera stand?",
+  "wanted": "wanted photo",
+  "mine": "your photo",
+  "hidden": "snap to see",
+  "front": "front",
+  "back": "behind",
+  "left": "left side",
+  "right": "right side",
+  "top": "from above",
+  "camera": "Camera places",
+  "solids": "Solids",
+  "stack": "The block stack, front at the bottom",
+  "why": "Compare the two photos, side by side."
 }

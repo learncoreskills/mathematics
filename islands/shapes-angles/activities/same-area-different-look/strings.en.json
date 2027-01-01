@@ -1,3 +1,18 @@
 {
-  "label": "Same Area, New Look"
+  "label": "Another Half",
+  "intro": "Kubo wants a new floor with just as much colour.",
+  "description": "Shade the same area as a model floor in a different pattern.",
+  "goal": "Shade {f} of the floor, like the model, but make a different pattern.",
+  "goal_turn": "Shade {f} of the floor. Not the model, even turned or flipped.",
+  "model": "Model floor",
+  "yours": "Your floor",
+  "cycle": "Tap a tile again for a half tile.",
+  "tile": "Tile {n}",
+  "state0": "empty",
+  "state1": "shaded",
+  "state2": "half shaded",
+  "solution": "You need {n} shaded squares out of {total}.",
+  "praise": "Two floors, the same {f}!",
+  "same": "The amount is right, but the pattern is the model again.",
+  "count": "You shaded {a} squares. You need {n} out of {total}."
 }

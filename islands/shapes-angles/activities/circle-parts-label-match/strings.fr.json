@@ -1,3 +1,19 @@
 {
-  "label": "Associer les parties du cercle"
+  "label": "Les étiquettes de la roue",
+  "intro": "Kubo fabrique une charrette. Pose chaque étiquette sur la bonne partie de la roue.",
+  "description": "Associe centre, rayon, diamètre et corde aux parties d’une roue.",
+  "goal_match": "Touche une étiquette, puis le numéro de cette partie de la roue.",
+  "goal_radii": "Touche tous les numéros qui désignent un rayon.",
+  "centre": "centre",
+  "radius": "rayon",
+  "diameter": "diamètre",
+  "chord": "corde (hors centre)",
+  "part": "Partie {n}",
+  "wheel": "Une roue aux parties numérotées",
+  "see_centre": "La partie {n} est le point du milieu.",
+  "see_radius": "La partie {n} va du centre au bord.",
+  "see_diameter": "La partie {n} va d’un bord à l’autre en passant par le centre.",
+  "see_chord": "La partie {n} va d’un bord à l’autre, sans passer par le centre.",
+  "missing": "Un rayon se cache encore : cherche du centre vers le bord.",
+  "praise": "La roue roule !"
 }

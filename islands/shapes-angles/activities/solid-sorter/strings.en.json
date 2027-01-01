@@ -1,3 +1,16 @@
 {
-  "label": "Solid Counter"
+  "label": "Same Base, Two Solids",
+  "intro": "Kubo wants both built. Count the faces, edges and vertices of the prism and of the pyramid.",
+  "description": "Count faces, edges and vertices of the prism and the pyramid standing on the same base.",
+  "goal": "Both stand on this base. Tap a box, then type the number.",
+  "prism": "Prism",
+  "pyramid": "Pyramid",
+  "faces": "faces",
+  "edges": "edges",
+  "vertices": "vertices",
+  "base": "base",
+  "cell": "{solid}: {what}",
+  "how_prism": "Prism: faces = 2 bases + {n} sides. Edges = {n} round each base + {n} between. Vertices = {n} below + {n} above.",
+  "how_pyramid": "Pyramid: faces = 1 base + {n} sides. Edges = {n} round the base + {n} to the tip. Vertices = {n} below + 1 tip.",
+  "praise": "Both solids rise!"
 }

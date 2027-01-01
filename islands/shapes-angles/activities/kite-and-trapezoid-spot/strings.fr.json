@@ -1,3 +1,20 @@
 {
-  "label": "Repérer le cerf-volant et le trapèze"
+  "label": "Le constructeur à baguettes",
+  "intro": "Kubo commande une forme en baguettes. Construis-la !",
+  "description": "Choisis quatre baguettes et une charnière pour construire un quadrilatère.",
+  "goal_kite": "Construis un cerf-volant : place 4 baguettes dans le cadre, dans l’ordre, et choisis la charnière.",
+  "goal_trapezoid": "Construis un trapèze dont les côtés parallèles ont des longueurs différentes.",
+  "goal_rhombus": "Construis un losange : 4 baguettes et une charnière.",
+  "goal_parallelogram": "Construis un parallélogramme : 4 baguettes et une charnière.",
+  "place": "Côté {n}",
+  "hinge_parallel": "Côtés parallèles",
+  "hinge_touch": "Paires voisines",
+  "rule_kite": "Un cerf-volant a deux paires de côtés égaux, et les côtés égaux se touchent.",
+  "rule_trapezoid": "Prends la charnière parallèle. Deux côtés opposés doivent être différents, et les deux autres assez longs pour fermer.",
+  "rule_rhombus": "Un losange a 4 côtés égaux.",
+  "rule_parallelogram": "Un parallélogramme : côtés parallèles, et côtés opposés égaux.",
+  "praise_kite": "Il vole !",
+  "praise_trapezoid": "Il tient comme une table !",
+  "praise_rhombus": "Un beau losange !",
+  "praise_parallelogram": "Il glisse parfaitement !"
 }

@@ -1,3 +1,12 @@
 {
-  "label": "Les types d'angles"
+  "label": "Les cartes des degrés",
+  "intro": "Kubo trie le courrier. Glisse chaque carte dans le bac de son angle.",
+  "description": "Classe des mesures d'angles : aigu, droit, obtus, plat, rentrant.",
+  "goal": "Trie les cartes : touche une carte, puis son bac.",
+  "acute": "aigu",
+  "right": "droit",
+  "obtuse": "obtus",
+  "straight": "plat",
+  "reflex": "rentrant",
+  "why": "{d}° est un angle {k}. Compare avec le coin carré (90°) et la ligne droite (180°)."
 }

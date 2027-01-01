@@ -1,3 +1,14 @@
 {
-  "label": "Triangles by Angles"
+  "label": "Guess the Triangle",
+  "intro": "Kubo bets paper beans. Guess each triangle, test it with the square corner, then flip the cards.",
+  "description": "Sort triangles into acute, right and obtuse with a square-corner tool.",
+  "goal": "Acute, right or obtuse? Tap a card to try the square corner on it.",
+  "tool": "Card {n}: lay the square corner on the next angle",
+  "tag": "Card {n}: {type}",
+  "none": "?",
+  "acute": "acute",
+  "right": "right",
+  "obtuse": "obtuse",
+  "look": "Look at the widest angle on the flipped cards.",
+  "praise": "Every card flips to a match!"
 }

@@ -1,3 +1,20 @@
 {
-  "label": "Parts of a Circle"
+  "label": "String Across the Circle",
+  "intro": "Kubo asks for a part of the circle. Stretch a string between two pegs.",
+  "description": "Make a radius, a diameter or a chord with string and pegs on a circle.",
+  "goal_radius": "Stretch a radius that ends on the starred peg.",
+  "goal_diameter": "Stretch a diameter that starts at the starred peg.",
+  "goal_chord": "Stretch a chord that is not a diameter, starting at the starred peg.",
+  "goal_perp": "Stretch a diameter at right angles to the red one.",
+  "centre": "Centre peg",
+  "peg": "Peg {n}",
+  "star": "Peg {n}, starred",
+  "radius": "a radius",
+  "diameter": "a diameter",
+  "chord": "a chord that is not a diameter",
+  "got": "You stretched {got}. I asked for {want}.",
+  "notperp": "That is a diameter, but it does not cross the red one at a right angle.",
+  "notstar": "Good kind of string, but it must touch the starred peg.",
+  "praise": "The string hums!",
+  "perp": "the perpendicular diameter"
 }

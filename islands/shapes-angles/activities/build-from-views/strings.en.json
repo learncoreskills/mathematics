@@ -1,4 +1,13 @@
 {
-  "label": "Build from the Plan",
-  "description": "Read a top plan of stacked cubes to find the front view and the total."
+  "label": "Draw the Three Views",
+  "intro": "Kubo draws plans. Draw what each side sees!",
+  "description": "Draw the top, front and side views of a model made of cubes.",
+  "goal": "Colour the squares to draw the top, front and side views of this model.",
+  "model": "Block model",
+  "turn": "Turn the model",
+  "top": "Top",
+  "front": "Front",
+  "side": "Side",
+  "look": "The model turns to show the {v} view. Check that grid.",
+  "stamp": "Blueprint stamped!"
 }

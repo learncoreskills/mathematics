@@ -1,3 +1,14 @@
 {
-  "label": "Parallel or Perpendicular?"
+  "label": "Letter Line Tracer",
+  "intro": "Kubo paints signs. Pick a brush, then two strokes that make the pair.",
+  "description": "Find the parallel and perpendicular strokes in big paper letters.",
+  "goal_par": "Find every pair of parallel strokes.",
+  "goal_perp": "Find every pair of perpendicular strokes.",
+  "goal_both": "Find every parallel pair and every perpendicular pair.",
+  "par": "∥ parallel brush",
+  "perp": "⊥ perpendicular brush",
+  "stroke": "stroke {n}",
+  "remove": "Remove pair {p}",
+  "none": "No pair yet.",
+  "why": "Parallel strokes never meet, even made longer. Perpendicular strokes cross at a square corner. Red pairs do not fit; some may be missing."
 }

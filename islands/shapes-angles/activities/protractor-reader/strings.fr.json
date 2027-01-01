@@ -1,3 +1,9 @@
 {
-  "label": "Le bras du rapporteur"
+  "label": "Petit ou grand angle",
+  "intro": "Deux nombres embrouillent Kubo. Estime l'angle, puis choisis la bonne lecture.",
+  "description": "Choisis la bonne graduation du rapporteur en estimant d'abord l'angle.",
+  "goal": "Plus petit ou plus grand qu'un angle droit ? Puis touche la mesure.",
+  "smaller": "plus petit",
+  "bigger": "plus grand",
+  "why": "Pars du zéro posé sur un côté et compte sur cette graduation."
 }

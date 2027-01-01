@@ -1,4 +1,18 @@
 {
-  "label": "Mystery Shape",
-  "description": "Match clues about sides, parallels and right angles to the mystery shape."
+  "label": "Ask the Sphinx",
+  "intro": "The paper sphinx hides a four-sided shape. Ask questions, fold away the others, then name it.",
+  "goal": "Which shape is the sphinx hiding? Ask until only one fits.",
+  "q_par1": "A pair of parallel sides?",
+  "q_par2": "2 pairs of parallel sides?",
+  "q_ra4": "4 right angles?",
+  "q_eq4": "4 equal sides?",
+  "q_adj": "2 pairs of equal neighbour sides?",
+  "yesw": "yes",
+  "now": "no",
+  "name": "Name it",
+  "fold": "Fold away",
+  "said": "You picked the {s}. The sphinx said “{a}” to: {q}",
+  "ask": "Compare each answer with your shape.",
+  "solution": "It was the {s}.",
+  "description": "The paper sphinx hides a four-sided shape. Ask questions, fold away the others, then name it."
 }

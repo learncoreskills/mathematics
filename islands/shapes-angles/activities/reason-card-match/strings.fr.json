@@ -1,4 +1,18 @@
 {
-  "label": "Cartes de raisons",
-  "description": "Associe chaque situation d'angle à la raison qui l'explique."
+  "label": "Bâtisseur de raisons",
+  "intro": "Kubo demande pourquoi. Construis la raison de chaque étape avec les étiquettes.",
+  "description": "Construis avec des étiquettes la raison qui justifie chaque calcul d’angle.",
+  "goal": "Pourquoi est-ce vrai ? Construis la raison : « Angles … ».",
+  "blank": "Case",
+  "w_line": "sur une droite",
+  "w_point": "autour d’un point",
+  "w_tri": "dans un triangle",
+  "w_vert": "opposés par le sommet",
+  "w_co": "co-intérieurs",
+  "w_alt": "alternes",
+  "w_corr": "correspondants",
+  "w_s180": "font 180° en tout",
+  "w_s360": "font 360° en tout",
+  "w_eq": "sont égaux",
+  "why": "Regarde les angles coloriés. Les mots clés sont : « {w} »."
 }

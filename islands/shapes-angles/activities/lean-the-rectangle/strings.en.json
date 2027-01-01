@@ -1,3 +1,20 @@
 {
-  "label": "Lean the Rectangle"
+  "label": "Lean the Frame",
+  "intro": "Kubo pushes a hinged frame. Change it, then name it.",
+  "description": "Lean or stretch a stick frame and see which names still fit.",
+  "goal_lean": "Lean the frame so it loses its right angles. Then tap every name that fits.",
+  "goal_par": "Make a frame with no right angle and sides of two lengths. Then tap every name that fits.",
+  "goal_rhombus": "Make a rhombus that is not a square. Then tap every name that fits.",
+  "goal_rect": "Make a rectangle that is not a square. Then tap every name that fits.",
+  "goal_square": "Make a square. Then tap every name that fits.",
+  "frame": "Hinged frame with its side lengths",
+  "lean": "Lean",
+  "stretch": "Stretch",
+  "solution": "For example, the names are: {list}.",
+  "praise": "It holds!",
+  "shape_wrong": "The frame is not yet what the card asks.",
+  "right": "Here the corners are right angles. Check which sides are equal.",
+  "right_equal": "Right angles and 4 equal sides: many names fit.",
+  "no_right": "The right angles are gone. Opposite sides stay parallel.",
+  "no_right_equal": "The right angles are gone, but the 4 sides stay equal."
 }

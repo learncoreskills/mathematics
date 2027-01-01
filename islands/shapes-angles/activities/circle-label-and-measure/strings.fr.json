@@ -1,4 +1,22 @@
 {
-  "label": "Les parties du cercle",
-  "description": "Associe chaque description au centre, au rayon, au diamètre ou à la circonférence."
+  "label": "Fais rouler la roue",
+  "intro": "Kubo mesure le tour d’une roue. Trouve où finit un tour complet, puis nomme les parties.",
+  "goal_roll": "Jusqu’où va un tour complet ? Puis nomme A, B et C.",
+  "goal_d": "Diamètre {d} cm : un tour mesure environ combien ? Puis nomme A, B et C.",
+  "goal_r": "Rayon {r} cm : un tour mesure environ combien ? Puis nomme A, B et C.",
+  "roll": "Rouler",
+  "one": "1 diamètre",
+  "two": "2 diamètres",
+  "three": "un peu plus de 3",
+  "four": "4 diamètres",
+  "cm": "{v} cm",
+  "radius": "rayon",
+  "diameter": "diamètre",
+  "circumference": "circonférence",
+  "ribbon": "Roue sur un ruban gradué en diamètres",
+  "wheel": "Roue avec les parties A, B et C",
+  "long": "Regarde le ruban : un tour fait un peu plus de 3 diamètres.",
+  "names": "Le tour est juste. Vérifie les noms : A, B, C.",
+  "solution": "Un tour fait environ 3,14 diamètres.",
+  "description": "Kubo mesure le tour d’une roue. Trouve où finit un tour complet, puis nomme les parties."
 }

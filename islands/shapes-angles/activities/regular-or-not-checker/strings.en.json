@@ -1,3 +1,17 @@
 {
-  "label": "Regular or Not?"
+  "label": "Equal-Check Stamps",
+  "intro": "Kubo checks the quality. Compare sides and corners, then stamp each shape.",
+  "description": "Compare a polygon's sides and angles and stamp it regular or irregular.",
+  "goal": "Regular or irregular? Tap two sides or two corners to compare them.",
+  "side": "Side {n}",
+  "corner": "Corner {n}",
+  "bench": "A polygon on the workbench",
+  "regular": "Regular ✔",
+  "irregular": "Irregular ✖",
+  "why": "Why irregular?",
+  "sides": "sides differ",
+  "angles": "angles differ",
+  "both": "both differ",
+  "strip": "All sides laid in a row, all corners stacked.",
+  "praise": "Gold stamp!"
 }

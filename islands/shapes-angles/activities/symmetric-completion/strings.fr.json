@@ -1,3 +1,13 @@
 {
-  "label": "Complète le dessin"
+  "label": "La mosaïque à réparer",
+  "intro": "Les carreaux de Kubo ont glissé. Repeins ceux qui sont faux pour que la mosaïque soit symétrique.",
+  "description": "Répare une mosaïque pour qu’elle soit symétrique par rapport à un ou deux axes.",
+  "goal_v": "Répare : la gauche et la droite doivent être symétriques. Au plus {n} carreaux sont faux.",
+  "goal_h": "Répare : le haut et le bas doivent être symétriques. Au plus {n} carreaux sont faux.",
+  "goal_two": "Répare : la mosaïque doit être symétrique par rapport aux deux axes bleus. Au plus {n} carreaux sont faux.",
+  "tile": "Ligne {r}, colonne {c} : {colour}",
+  "look": "Plie selon l’axe bleu : les carreaux entourés ne se rejoignent pas.",
+  "toomany": "C’est symétrique, mais tu as repeint trop de carreaux.",
+  "praise": "La mosaïque brille !",
+  "solution": "la mosaïque symétrique"
 }

@@ -1,3 +1,15 @@
 {
-  "label": "Angles manquants"
+  "label": "La balance des angles",
+  "intro": "Kubo pèse les coins. Équilibre la balance !",
+  "description": "Trouve un angle manquant en équilibrant les coins d'un triangle ou d'un quadrilatère.",
+  "goal_tri": "Équilibre la balance : combien mesure le coin x de ce triangle ?",
+  "goal_quad": "Équilibre la balance : combien mesure le coin x de ce quadrilatère ?",
+  "goal_iso": "Les deux coins x sont égaux. Combien mesure x ?",
+  "goal_par": "C'est un parallélogramme. Combien mesure le coin x ?",
+  "total": "Autre plateau",
+  "pick": "Choisis 180° ou 360° pour l'autre plateau.",
+  "add": "Ajoute un poids",
+  "remove": "Reprendre un poids de {n}°",
+  "corners": "Coins",
+  "tip": "La balance penche : {sum} n'est pas égal à {total}."
 }

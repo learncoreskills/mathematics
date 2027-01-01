@@ -1,3 +1,12 @@
 {
-  "label": "Measuring Angles with a Protractor"
+  "label": "Protractor Parking",
+  "intro": "Kubo asks how wide the path is. Park the protractor on the angle, then type its size.",
+  "description": "Place a protractor on an angle and read its measure.",
+  "goal": "Move and turn the protractor, then type the angle.",
+  "left": "move left",
+  "right": "move right",
+  "up": "move up",
+  "down": "move down",
+  "turn": "turn",
+  "why": "Put the centre on the corner and zero on one arm, then count from zero."
 }

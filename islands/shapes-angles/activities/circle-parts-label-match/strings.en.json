@@ -1,3 +1,19 @@
 {
-  "label": "Circle Parts Label Match"
+  "label": "Wheel Label Drop",
+  "intro": "Kubo builds a cart. Drop each label on the right part of the wheel.",
+  "description": "Match centre, radius, diameter and chord to the parts of a wheel.",
+  "goal_match": "Tap a label, then the number of that part of the wheel.",
+  "goal_radii": "Tap every number that marks a radius.",
+  "centre": "centre",
+  "radius": "radius",
+  "diameter": "diameter",
+  "chord": "chord (off centre)",
+  "part": "Part {n}",
+  "wheel": "A wheel with numbered parts",
+  "see_centre": "Part {n} is the point in the middle.",
+  "see_radius": "Part {n} goes from the centre to the edge.",
+  "see_diameter": "Part {n} goes edge to edge through the centre.",
+  "see_chord": "Part {n} goes edge to edge, away from the centre.",
+  "missing": "One radius is still hiding: look from the centre to the edge.",
+  "praise": "The wheel rolls!"
 }

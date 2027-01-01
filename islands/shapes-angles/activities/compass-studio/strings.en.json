@@ -1,4 +1,23 @@
 {
   "label": "Compass Studio",
-  "description": "Put the steps of a bisector construction in order with compass and ruler."
+  "intro": "Kubo wants a fair split. Draw arcs with the compass, then rule the line through them.",
+  "description": "Build a perpendicular bisector or an angle bisector with compass arcs.",
+  "goal_seg": "Cut the {n} cm segment AB into two equal halves with a line at a right angle.",
+  "goal_ang": "Cut the {n}° angle into two equal angles.",
+  "radius": "radius {r} cm",
+  "compass": "Compass",
+  "ruler": "Ruler",
+  "smaller": "Smaller radius",
+  "wider": "Wider radius",
+  "point": "Point {p}",
+  "cross": "Crossing point {n}",
+  "start": "Start with an arc from V.",
+  "noline": "Draw arcs, choose the ruler and tap two points to rule the line.",
+  "nocut": "The line does not cut the segment in two.",
+  "halves_seg": "The halves measure {a} cm and {b} cm.",
+  "halves_ang": "The two angles measure {a}° and {b}°.",
+  "novertex": "The line must start at the corner V and stay inside the angle.",
+  "how_seg": "Same radius from A and from B, then rule through both crossings.",
+  "how_ang": "An arc from V, then the same radius from P and Q, then rule from V to the crossing.",
+  "praise": "The two halves fold onto each other!"
 }

@@ -1,3 +1,8 @@
 {
-  "label": "Angle Builder"
+  "label": "Angle Builder",
+  "intro": "Kubo builds a ramp. Move the second arm, reading the protractor, then build.",
+  "description": "Draw an angle of a given size with a protractor.",
+  "goal": "Build an angle of {d}°.",
+  "move": "move the arm",
+  "why": "Start at zero on your base arm and count along that scale, which is now lit."
 }

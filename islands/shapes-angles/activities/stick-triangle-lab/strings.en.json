@@ -1,4 +1,16 @@
 {
   "label": "Stick Triangle Lab",
-  "description": "Lay sticks along the base and the two sides to make a triangle of given sides."
+  "intro": "Kubo experiments with sticks. Predict which threes close into a triangle.",
+  "description": "Choose three sticks and predict whether they close into a triangle.",
+  "goal_c": "Make one triangle that closes.",
+  "goal_cc": "Make 2 different sets that close into a triangle.",
+  "goal_co": "Make one set that closes and one set that cannot close.",
+  "goal_icf": "Make a triangle with 2 equal sticks, another triangle, and a set that lies exactly flat.",
+  "hint": "Tap 3 sticks, then tap a pile.",
+  "closed": "Closes ({n})",
+  "open": "Stays open ({n})",
+  "praise": "The closed ones become flags!",
+  "didclose": "{a} + {b} = {s}, more than {c}: these sticks do close.",
+  "fellflat": "{a} + {b} = {s}, not more than {c}: the short sticks fall flat.",
+  "ask": "Check how many sets each pile needs, and what kind."
 }

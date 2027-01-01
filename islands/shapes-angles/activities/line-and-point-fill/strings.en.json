@@ -1,4 +1,8 @@
 {
-  "label": "Line and Point Fill",
-  "description": "Sort sets of angles by what they add to: a straight line, a full turn or neither."
+  "label": "Highlight and Fill",
+  "intro": "Kubo shades the angles that go with x. Pick them, then find x.",
+  "description": "Pick the angles that complete a straight line or a full turn with x, then find x.",
+  "goal_line": "x is on the straight line. Tap the angles that complete the line with x, then type x.",
+  "goal_turn": "x is in a full turn. Tap the angles that complete the turn with x, then type x.",
+  "why": "Your angles and x make {s}°, but they should make {t}°."
 }

@@ -1,3 +1,13 @@
 {
-  "label": "Le compas et le cercle"
+  "label": "Le compas tournant",
+  "intro": "Kubo veut une fenêtre ronde. Ouvre le compas juste comme il faut, puis fais-le tourner.",
+  "description": "Règle un compas sur une règle pour tracer un cercle de la taille demandée.",
+  "goal_r": "Trace une fenêtre autour du point {c} de rayon {v} cm.",
+  "goal_d": "Trace une fenêtre autour du point {c} de diamètre {v} cm.",
+  "goal_p": "Trace le cercle de centre {c} qui passe par le point P.",
+  "open": "Ouvrir le compas",
+  "paper": "Un compas planté sur un point, avec une règle",
+  "got": "Ton cercle a un rayon de {r} cm. Relis la commande.",
+  "praise": "La fenêtre s’ouvre !",
+  "solution": "rayon {r} cm"
 }

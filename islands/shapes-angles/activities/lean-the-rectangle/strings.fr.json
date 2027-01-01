@@ -1,3 +1,20 @@
 {
-  "label": "Incliner le rectangle"
+  "label": "Penche le cadre",
+  "intro": "Kubo pousse un cadre à charnières. Change-le, puis nomme-le.",
+  "description": "Penche ou étire un cadre et trouve les noms qui restent vrais.",
+  "goal_lean": "Penche le cadre pour qu’il n’ait plus d’angle droit. Puis touche tous les noms qui vont.",
+  "goal_par": "Fais un cadre sans angle droit, avec des côtés de deux longueurs. Puis touche tous les noms qui vont.",
+  "goal_rhombus": "Fais un losange qui n’est pas un carré. Puis touche tous les noms qui vont.",
+  "goal_rect": "Fais un rectangle qui n’est pas un carré. Puis touche tous les noms qui vont.",
+  "goal_square": "Fais un carré. Puis touche tous les noms qui vont.",
+  "frame": "Cadre à charnières avec les longueurs des côtés",
+  "lean": "Pencher",
+  "stretch": "Étirer",
+  "solution": "Par exemple, les noms sont : {list}.",
+  "praise": "Ça tient !",
+  "shape_wrong": "Le cadre n’est pas encore celui demandé.",
+  "right": "Ici les coins sont des angles droits. Regarde quels côtés sont égaux.",
+  "right_equal": "Des angles droits et 4 côtés égaux : beaucoup de noms vont.",
+  "no_right": "Les angles droits ont disparu. Les côtés opposés restent parallèles.",
+  "no_right_equal": "Les angles droits ont disparu, mais les 4 côtés restent égaux."
 }

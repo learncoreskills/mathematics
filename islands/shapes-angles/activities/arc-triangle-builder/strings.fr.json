@@ -1,4 +1,15 @@
 {
-  "label": "Triangle aux arcs",
-  "description": "Mets dans l'ordre les arcs de compas qui construisent un triangle à partir de ses trois côtés."
+  "label": "L’arc qui a glissé",
+  "intro": "Le cousin de Kubo a dessiné le triangle d’après une commande, et quelque chose a glissé. Répare-le.",
+  "description": "Trouve l’arc ou la base qui a glissé et règle la bonne longueur.",
+  "goal": "Quelque chose a glissé. Répare le dessin pour qu’il suive la commande.",
+  "order": "AB = {c} cm, AC = {a} cm, BC = {b} cm",
+  "drawing": "Construction au compas avec un repère à chaque centimètre",
+  "base": "Base AB",
+  "fromA": "Arc depuis A",
+  "fromB": "Arc depuis B",
+  "opening": "Ouverture",
+  "praise": "Le sommet tombe juste !",
+  "measure": "Ton dessin mesure AB = {c}, AC = {a}, BC = {b} cm. Compare avec la commande.",
+  "nomeet": "Les deux arcs sont trop courts pour se rencontrer."
 }

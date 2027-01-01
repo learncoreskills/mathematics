@@ -1,3 +1,21 @@
 {
-  "label": "Parts of a Circle"
+  "label": "Wagon Wheel Workshop",
+  "intro": "Kubo is the wheelwright. Read each job card and fit the part: pick a card, then tap the pegs. For the whole way round, tap one peg twice.",
+  "goal": "Fit every part on the wheel. Where a ★ matters, use the ★ peg.",
+  "p_centre": "centre",
+  "p_radius": "radius to ★",
+  "p_diameter": "diameter at ★",
+  "p_chord": "chord from ★, not a diameter",
+  "d_circumference": "all the way round, from ★",
+  "d_arc": "a piece of the rim, from ★",
+  "d_sector": "a pie slice with one side to ★",
+  "line": "straight",
+  "curve": "along the rim",
+  "slice": "slice",
+  "hub": "hub",
+  "peg": "peg {n}",
+  "star": "star peg {n}",
+  "bad": "It wobbles at: {p}.",
+  "solution": "Each part now sits in its place.",
+  "description": "Kubo is the wheelwright. Read each job card and fit the part: pick a card, then tap the pegs. For the whole way round, tap one peg twice."
 }

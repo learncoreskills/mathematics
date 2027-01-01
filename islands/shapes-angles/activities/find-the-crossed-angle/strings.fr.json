@@ -1,4 +1,14 @@
 {
-  "label": "Trouve l'angle",
-  "description": "Trouve un angle inconnu à un croisement ou sur une droite."
+  "label": "Les ciseaux réglables",
+  "intro": "Kubo découpe du papier. Ouvre les ciseaux comme il faut !",
+  "description": "Utilise les angles opposés et voisins pour ouvrir des ciseaux de papier à la bonne taille.",
+  "goal_opp": "Le coin du fond doit mesurer {v}. Règle le coin de devant à la valeur qu'il a alors, puis coupe.",
+  "goal_side": "Le coin du haut, à côté des lames, doit mesurer {v}. Règle le coin de devant, puis coupe.",
+  "goal_sum": "Les coins de devant et du fond doivent faire {v} à eux deux. Règle le coin de devant, puis coupe.",
+  "turn": "Ouvre les ciseaux",
+  "scissors": "Ciseaux de papier avec une échelle",
+  "far": "fond",
+  "opp": "Les coins opposés sont égaux. Regarde de l'autre côté du croisement.",
+  "side": "Deux coins voisins sur une lame droite font 180° ensemble.",
+  "sum": "Les deux coins opposés sont égaux : chacun vaut la moitié."
 }

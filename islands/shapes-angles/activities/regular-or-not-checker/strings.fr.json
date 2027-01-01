@@ -1,3 +1,17 @@
 {
-  "label": "Régulier ou pas ?"
+  "label": "Le contrôle des égalités",
+  "intro": "Kubo contrôle la qualité. Compare les côtés et les coins, puis tamponne chaque forme.",
+  "description": "Compare les côtés et les angles d’un polygone et tamponne-le régulier ou irrégulier.",
+  "goal": "Régulier ou irrégulier ? Touche deux côtés ou deux coins pour les comparer.",
+  "side": "Côté {n}",
+  "corner": "Coin {n}",
+  "bench": "Un polygone sur l’établi",
+  "regular": "Régulier ✔",
+  "irregular": "Irrégulier ✖",
+  "why": "Pourquoi irrégulier ?",
+  "sides": "côtés inégaux",
+  "angles": "angles inégaux",
+  "both": "les deux",
+  "strip": "Tous les côtés alignés, tous les coins superposés.",
+  "praise": "Tampon d’or !"
 }

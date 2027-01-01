@@ -1,4 +1,12 @@
 {
-  "label": "Missing Triangle Angle",
-  "description": "Find the missing angle of a triangle: the three angles make 180°."
+  "label": "Smallest Corner First",
+  "intro": "Kubo builds roofs. Find each hidden angle, then number the roofs from the smallest hidden angle to the largest.",
+  "goal": "Type each “?” angle, then number the roofs: 1 for the smallest.",
+  "roof": "Roof {n}",
+  "rank": "Roof {n} place",
+  "order": "place {v}",
+  "half": "Roof {n}: the three corners make a half turn, 180°.",
+  "sort": "The angles are right. Now order them from smallest to largest.",
+  "solution": "Hidden angles: {v}.",
+  "description": "Kubo builds roofs. Find each hidden angle, then number the roofs from the smallest hidden angle to the largest."
 }

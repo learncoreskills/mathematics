@@ -1,3 +1,13 @@
 {
-  "label": "Identifying Right Angles"
+  "label": "Clock Hand Corner",
+  "intro": "Turn the long hand of the town clock, then say which minutes it points to.",
+  "description": "Make quarter, half and three-quarter turns on the town clock.",
+  "goal_q": "Turn the long hand a quarter turn {way}. Which minutes does it point to?",
+  "goal_h": "Turn the long hand a half turn {way}. Which minutes does it point to?",
+  "goal_t": "Turn the long hand a three-quarter turn {way}. Which minutes does it point to?",
+  "cw": "the clock way",
+  "ccw": "backwards (anticlockwise)",
+  "hand": "long hand",
+  "pick": "Minutes",
+  "why": "Each square corner is a quarter turn. Count them from the dotted hand."
 }

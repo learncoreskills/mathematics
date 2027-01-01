@@ -1,4 +1,10 @@
 {
-  "label": "Circle in a Box",
-  "description": "A circle fits a box exactly: read the box to find its diameter and radius."
+  "label": "Snug Circle Box",
+  "intro": "Kubo wants a round lid that fits the box snugly. Work out its radius and type it.",
+  "goal_one": "A square box is {s} cm wide. What radius makes a lid that just fits?",
+  "goal_two": "Two equal lids just fill a box {s} cm long, side by side. What is one radius?",
+  "box": "Box {s} cm wide",
+  "close": "Your lid: radius {r} cm, so {d} cm across.",
+  "solution": "The radius is {r} cm.",
+  "description": "Kubo wants a round lid that fits the box snugly. Work out its radius and type it."
 }

@@ -1,4 +1,13 @@
 {
-  "label": "Co-interior Check",
-  "description": "Predict the co-interior partner of each angle, then match it to its measure."
+  "label": "Parallel Roads Test",
+  "intro": "Kubo certifies roads. Check the angles and stamp which roads are really parallel.",
+  "description": "Use the angles to decide whether two roads are parallel.",
+  "goal": "For each pair of roads, type the sum of the two inside angles, then stamp: parallel or not.",
+  "goal_mix": "Inside angles on the same side: type their sum. F or Z pairs: type their difference. Then stamp parallel or not.",
+  "sum": "Sum",
+  "diff": "Difference",
+  "stamp": "Stamp ✎",
+  "yes": "∥ parallel",
+  "no": "✗ not parallel",
+  "why": "Extended (dashed): roads meet unless same-side inside angles add to 180°, or F and Z angles are equal."
 }

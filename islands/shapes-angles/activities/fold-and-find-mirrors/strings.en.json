@@ -1,3 +1,16 @@
 {
-  "label": "Find the Mirrors"
+  "label": "Mirror Line Hunt",
+  "intro": "Kubo looks for every fold. Draw each mirror line on the paper shape.",
+  "description": "Draw all the lines of symmetry of a shape, or say there are none.",
+  "goal": "Draw every mirror line: tap two dots. Then fold all with Check.",
+  "point": "Dot {n}",
+  "line": "Line {n} ✕",
+  "remove": "Remove line {n}",
+  "none": "No mirror line",
+  "sheet": "A paper shape with dots",
+  "total": "mirror lines: {n}",
+  "bad": "That fold sticks out: the red part does not cover the paper.",
+  "missing": "Those folds work, but some are missing: {n}.",
+  "isnone": "Fold it another way: is there really a mirror line?",
+  "praise": "It folds into a fan!"
 }

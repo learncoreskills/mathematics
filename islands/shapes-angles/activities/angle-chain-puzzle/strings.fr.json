@@ -1,4 +1,19 @@
 {
-  "label": "Chaîne d'angles",
-  "description": "Saute d'un angle à l'autre sur des parallèles, avec une règle différente à chaque pas."
+  "label": "Rembobine les rails",
+  "intro": "Kubo fait reculer le train. En partant du dernier signal, trouve chaque angle d’avant et la règle qui les relie.",
+  "description": "Remonte une chaîne d’angles en nommant la règle de chaque maillon.",
+  "goal": "Le signal {n} indique {a}°. Rembobine : pour chaque maillon, choisis la règle et règle l’angle précédent.",
+  "signal": "Signal",
+  "pick": "Règle {a} → {b} ↻",
+  "k_vert": "opposés par le sommet",
+  "k_line": "angle plat",
+  "k_corr": "correspondants",
+  "k_alt": "alternes",
+  "k_co": "co-intérieurs",
+  "s_vert": "ils sont opposés par le sommet, donc égaux",
+  "s_line": "ils forment un angle plat, donc 180° en tout",
+  "s_corr": "ce sont des angles correspondants, donc égaux",
+  "s_alt": "ce sont des angles alternes, donc égaux",
+  "s_co": "ce sont des angles co-intérieurs, donc 180° en tout",
+  "broken": "Le train déraille entre les signaux {a} et {b} : {r}."
 }

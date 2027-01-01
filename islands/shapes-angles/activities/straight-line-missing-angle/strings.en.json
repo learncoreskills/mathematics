@@ -1,3 +1,12 @@
 {
-  "label": "Missing Angle"
+  "label": "Swing the Signpost",
+  "intro": "A signpost stands on a straight road. Swing it until it matches, then type the other angle.",
+  "description": "Find the other angle on a straight line.",
+  "goal_right": "Set the right-hand angle to {a}°. What is the left-hand angle?",
+  "goal_left": "Set the left-hand angle to {a}°. What is the right-hand angle?",
+  "goal_two": "Right angle side: {a}°. Left side: {b}°. Set both arms, then type the middle angle.",
+  "one": "Right arm",
+  "two": "Left arm",
+  "move": "swing",
+  "why": "Together the angles fill the half disc: {sum}"
 }

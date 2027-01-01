@@ -1,3 +1,15 @@
 {
-  "label": "Angle Compare Sort"
+  "label": "Open Wider Lineup",
+  "intro": "Line up Kubo's gates from the narrowest to the widest, then compare each one with a square corner.",
+  "description": "Put gate openings in order and compare them with a right angle.",
+  "goal": "Put the gates from smallest to widest opening. Then tag each one.",
+  "small": "smallest",
+  "wide": "widest",
+  "none": "tag it",
+  "less": "smaller than a right angle",
+  "eq": "right angle",
+  "more": "bigger than a right angle",
+  "gate": "Gate {n}. Tap two gates to swap them.",
+  "tag": "Tag of gate {n}",
+  "why": "The dotted square corner shows a right angle. Look at the ringed gate."
 }

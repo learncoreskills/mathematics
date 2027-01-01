@@ -1,4 +1,14 @@
 {
-  "label": "Quadrilateral Angles",
-  "description": "Fit the angles of a quadrilateral round a point: they make 360°."
+  "label": "Cut It in Two",
+  "intro": "Kubo only has triangle tools. Cut the four-sided sail into two triangles, then find the missing angle.",
+  "goal": "Cut the sail, say what each triangle gives, then find “?”.",
+  "goal_two": "The two “?” angles are equal. Cut the sail, then find one.",
+  "sail": "Four-sided sail with corners A, B, C and D",
+  "corner": "Corner {c}",
+  "tri": "Triangle {n}",
+  "cut": "Cut between two opposite corners.",
+  "half": "Each triangle gives a half turn, 180°. Two halves make 360°.",
+  "sum": "Take the known angles away from 360°.",
+  "solution": "The missing angle is {v}°.",
+  "description": "Kubo only has triangle tools. Cut the four-sided sail into two triangles, then find the missing angle."
 }

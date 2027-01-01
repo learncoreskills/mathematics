@@ -1,3 +1,12 @@
 {
-  "label": "Mesurer un angle au rapporteur"
+  "label": "Garer le rapporteur",
+  "intro": "Kubo demande l'ouverture du chemin. Gare le rapporteur sur l'angle, puis écris sa mesure.",
+  "description": "Place un rapporteur sur un angle et lis sa mesure.",
+  "goal": "Déplace et tourne le rapporteur, puis écris l'angle.",
+  "left": "vers la gauche",
+  "right": "vers la droite",
+  "up": "vers le haut",
+  "down": "vers le bas",
+  "turn": "tourner",
+  "why": "Mets le centre sur le sommet et le zéro sur un côté, puis compte à partir de zéro."
 }

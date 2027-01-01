@@ -1,3 +1,11 @@
 {
-  "label": "Line Family"
+  "label": "Line Family Photos",
+  "intro": "Kubo makes a family album. Give every figure its family and its name.",
+  "description": "Tell segments, rays and lines apart and name them with their points.",
+  "goal": "Frame every photo: tap a figure, then its family, then its name.",
+  "segment": "segment",
+  "ray": "ray",
+  "line": "line",
+  "fig": "Figure {n}",
+  "why": "Look at the ends: a dot stops, an arrow goes on. A ray is named from its starting point."
 }

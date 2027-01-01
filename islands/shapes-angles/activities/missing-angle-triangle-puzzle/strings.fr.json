@@ -1,4 +1,12 @@
 {
-  "label": "L'angle manquant",
-  "description": "Trouve l'angle manquant d'un triangle : les trois angles font 180°."
+  "label": "Le plus petit coin d’abord",
+  "intro": "Kubo construit des toits. Trouve chaque angle caché, puis numérote les toits du plus petit angle caché au plus grand.",
+  "goal": "Tape chaque angle « ? », puis numérote les toits : 1 pour le plus petit.",
+  "roof": "Toit {n}",
+  "rank": "Rang du toit {n}",
+  "order": "rang {v}",
+  "half": "Toit {n} : les trois coins font un demi-tour, 180°.",
+  "sort": "Les angles sont justes. Classe-les maintenant du plus petit au plus grand.",
+  "solution": "Angles cachés : {v}.",
+  "description": "Kubo construit des toits. Trouve chaque angle caché, puis numérote les toits du plus petit angle caché au plus grand."
 }

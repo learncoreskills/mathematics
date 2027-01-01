@@ -1,3 +1,12 @@
 {
-  "label": "L'angle manquant"
+  "label": "Oriente le panneau",
+  "intro": "Un panneau se dresse sur une route droite. Tourne-le jusqu'à la bonne mesure, puis écris l'autre angle.",
+  "description": "Trouve l'autre angle sur une droite.",
+  "goal_right": "Règle l'angle de droite à {a}°. Combien mesure l'angle de gauche ?",
+  "goal_left": "Règle l'angle de gauche à {a}°. Combien mesure l'angle de droite ?",
+  "goal_two": "Angle de droite : {a}°. Angle de gauche : {b}°. Place les deux bras, puis écris l'angle du milieu.",
+  "one": "Bras de droite",
+  "two": "Bras de gauche",
+  "move": "tourner",
+  "why": "Ensemble, les angles remplissent le demi-disque : {sum}"
 }

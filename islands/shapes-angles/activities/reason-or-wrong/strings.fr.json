@@ -1,4 +1,16 @@
 {
-  "label": "Raison ou erreur",
-  "description": "Chasse les raisons fausses : trie des phrases sur les angles en valables et invalides."
+  "label": "Le détective des raisons",
+  "intro": "Kubo flaire une erreur. Vérifie chaque étape avec son dessin et corrige les mauvaises.",
+  "description": "Trouve les raisons ou les calculs faux sur les angles et corrige-les.",
+  "goal_one": "Une raison est fausse. Touche cette étape et corrige-la.",
+  "goal_two": "Corrige chaque raison fausse. Il peut y en avoir zéro, une ou deux.",
+  "goal_three": "Corrige les raisons et les calculs faux. Il peut y en avoir zéro, un ou deux.",
+  "allgood": "Tout est juste",
+  "praise": "Affaire classée !",
+  "wrong": "Regarde encore le dessin de l’étape {n}.",
+  "r_line": "sur une droite",
+  "r_point": "autour d’un point",
+  "r_tri": "dans un triangle",
+  "r_vert": "opposés par le sommet",
+  "r_co": "intérieurs du même côté"
 }

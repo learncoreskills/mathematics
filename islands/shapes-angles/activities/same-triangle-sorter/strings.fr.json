@@ -1,4 +1,13 @@
 {
-  "label": "Triangles superposables",
-  "description": "Trie des triangles selon leurs trois côtés : même triangle, autre triangle ou impossible."
+  "label": "Le tri des triangles",
+  "intro": "Kubo vérifie des copies. Une copie peut être tournée ou retournée, mais ses côtés restent les mêmes.",
+  "description": "Trie des triangles découpés : copies exactes du modèle ou triangles différents.",
+  "goal": "Trie chaque découpage : copie exacte du modèle, ou différent ?",
+  "model": "Modèle",
+  "same": "Copie exacte",
+  "other": "Différent",
+  "praise": "Les copies s’empilent parfaitement !",
+  "solution": "Les copies exactes sont : {n}.",
+  "match": "Le découpage {n} a les côtés {a}, le modèle {b} : c’est une copie, même tournée ou retournée.",
+  "differ": "Le découpage {n} a les côtés {a}, le modèle {b} : ils ne correspondent pas."
 }

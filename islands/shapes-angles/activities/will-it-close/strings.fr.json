@@ -1,4 +1,15 @@
 {
-  "label": "Ça se referme ?",
-  "description": "Trie des jeux de baguettes : ils se referment en triangle, s'aplatissent ou sont trop courts."
+  "label": "La chasse au raccourci",
+  "intro": "Kubo veut un raccourci. Déplace la ville C pour essayer, puis trie les longueurs.",
+  "description": "Décide quels trios de longueurs de routes peuvent former un triangle de villes.",
+  "goal": "Essaie de battre la route droite. Puis trie chaque trio de longueurs.",
+  "meter": "Route droite : {a}. Par C : {b}.",
+  "across": "Déplacer la ville C sur le côté",
+  "up": "Déplacer la ville C en haut ou en bas",
+  "sol": "Triangles : {list}.",
+  "yesbin": "Triangle de villes",
+  "nobin": "Pas de triangle",
+  "praise": "La carte se replie bien !",
+  "longer": "{a} + {b} = {s}, plus que {c} : les villes forment un triangle.",
+  "short": "{a} + {b} = {s}, pas plus que {c} : les deux petites routes ne peuvent pas faire un sommet."
 }

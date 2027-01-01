@@ -1,4 +1,13 @@
 {
-  "label": "Net Fold Test",
-  "description": "Read the faces of a net and sort it under the solid it folds into."
+  "label": "Will It Fold?",
+  "intro": "Kubo tests the flat nets. Which ones close?",
+  "description": "Decide which flat nets fold up into the target solid.",
+  "goal": "Which nets fold into this solid ({s})? Sort all three.",
+  "yes": "Folds",
+  "no": "Does not",
+  "net": "Net {n}",
+  "target": "Target solid",
+  "doubled": "The dashed face folds onto a face that is already there.",
+  "size": "The dashed face has the wrong size: the edges do not meet.",
+  "look": "Fold each net in your head, one face after another."
 }

@@ -1,4 +1,12 @@
 {
-  "label": "Crossing Lines",
-  "description": "Two lines cross: find the opposite angle and the angles beside it."
+  "label": "Matching Wedges",
+  "intro": "Kubo matches the wedges where the roads cross.",
+  "description": "Pair the opposite angles where lines cross and find the unknown ones.",
+  "goal_pair": "One wedge is {v}. Tap two wedges at a time to pair the equal ones.",
+  "goal_fill": "Pair the equal wedges, then type the three unknown angles.",
+  "goal_three": "Three roads cross. Pair the equal wedges and type the unknown angles.",
+  "wedge": "Wedge {n}",
+  "value": "Angle of wedge {n}",
+  "fold": "Folding shows a mismatch. Opposite wedges are equal.",
+  "sum": "Opposite wedges are equal, and neighbours on a line add up to 180°."
 }

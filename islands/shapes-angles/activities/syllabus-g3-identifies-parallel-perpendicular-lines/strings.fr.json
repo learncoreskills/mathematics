@@ -1,3 +1,12 @@
 {
-  "label": "Droites parallèles et perpendiculaires"
+  "label": "Les étiquettes du plan",
+  "intro": "Kubo construit une maison. Colle une étiquette sur chaque paire de murs.",
+  "description": "Dis si des murs sont parallèles, perpendiculaires ou ni l’un ni l’autre.",
+  "goal": "Colle une étiquette sur chaque paire de murs.",
+  "par": "∥ parallèles",
+  "perp": "⊥ perpendi­culaires",
+  "no": "✕ ni l’un ni l’autre",
+  "pair": "Murs {n}",
+  "plan": "Plan de maison avec quatre paires de murs",
+  "why": "Suis les murs en pointillés : les parallèles ne se croisent jamais, les perpendiculaires font un coin carré."
 }

@@ -1,3 +1,19 @@
 {
-  "label": "Construire avec pailles et pâte"
+  "label": "Pailles et pâte",
+  "intro": "Kubo veut le squelette d’un solide. Prends juste les boules de pâte et les pailles qu’il faut, puis construis-le.",
+  "description": "Compte les sommets et les arêtes d’un solide et construis son squelette.",
+  "goal": "Construis ce solide : {name}. Combien de boules de pâte et de pailles te faut-il ?",
+  "balls": "Boules",
+  "straws": "Pailles",
+  "long": "Pailles longues",
+  "middle": "Pailles moyennes",
+  "short": "Pailles courtes",
+  "build": "Construire avec ça",
+  "back": "Changer mon tas",
+  "frame": "La charpente vue de dessus",
+  "corner": "Sommet {n}",
+  "edge": "Arête {n}",
+  "left": "Reste : {b} boules, {s} pailles",
+  "why": "La charpente complète demande {v} boules et {e} pailles.",
+  "whyCuboid": "La charpente complète demande {v} boules et 4 pailles de chaque longueur."
 }

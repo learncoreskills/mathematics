@@ -1,3 +1,15 @@
 {
-  "label": "Missing Angles"
+  "label": "Angle Scales",
+  "intro": "Kubo weighs corners. Level the beam!",
+  "description": "Find a missing angle by balancing the corners of a triangle or quadrilateral.",
+  "goal_tri": "Level the scales: how big is corner x of this triangle?",
+  "goal_quad": "Level the scales: how big is corner x of this quadrilateral?",
+  "goal_iso": "Two corners x are equal. How big is x?",
+  "goal_par": "This is a parallelogram. How big is corner x?",
+  "total": "Other pan",
+  "pick": "Choose 180° or 360° for the other pan.",
+  "add": "Add a weight",
+  "remove": "Take back a {n}° weight",
+  "corners": "Corners",
+  "tip": "The beam tips: {sum} is not {total}."
 }

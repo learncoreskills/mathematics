@@ -1,3 +1,10 @@
 {
-  "label": "Les angles des parts de pizza"
+  "label": "La dernière part",
+  "intro": "Kubo a faim. Trouve la ou les parts qui remplissent le trou de la tarte.",
+  "description": "Trouve l'angle manquant d'une tarte : les parts autour d'un point font 360°.",
+  "goal_one": "Quelle part remplit le trou ?",
+  "goal_two": "Quelles deux parts remplissent ensemble le trou ?",
+  "slice": "part de {d} degrés",
+  "over": "Trop grand : les parts se chevauchent. Toutes les parts font 360°.",
+  "crack": "Il reste une fente. Toutes les parts font 360°."
 }

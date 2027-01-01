@@ -1,3 +1,20 @@
 {
-  "label": "Parties du cercle"
+  "label": "La ficelle du cercle",
+  "intro": "Kubo demande une partie du cercle. Tends une ficelle entre deux clous.",
+  "description": "Forme un rayon, un diamètre ou une corde avec de la ficelle et des clous sur un cercle.",
+  "goal_radius": "Tends un rayon qui arrive au clou étoilé.",
+  "goal_diameter": "Tends un diamètre qui part du clou étoilé.",
+  "goal_chord": "Tends une corde qui n’est pas un diamètre, à partir du clou étoilé.",
+  "goal_perp": "Tends un diamètre perpendiculaire au rouge.",
+  "centre": "Clou du centre",
+  "peg": "Clou {n}",
+  "star": "Clou {n}, étoilé",
+  "radius": "un rayon",
+  "diameter": "un diamètre",
+  "chord": "une corde qui n’est pas un diamètre",
+  "got": "Tu as tendu {got}. J’ai demandé {want}.",
+  "notperp": "C’est bien un diamètre, mais il ne coupe pas le rouge à angle droit.",
+  "notstar": "Bonne sorte de ficelle, mais elle doit toucher le clou étoilé.",
+  "praise": "La ficelle chante !",
+  "perp": "le diamètre perpendiculaire"
 }

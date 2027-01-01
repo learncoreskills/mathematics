@@ -1,3 +1,19 @@
 {
-  "label": "Straws and Clay Build"
+  "label": "Straws and Clay",
+  "intro": "Kubo wants a skeleton solid. Take just the clay balls and straws you need, then build it.",
+  "description": "Count the corners and edges of a solid and build its skeleton.",
+  "goal": "Build a {name}. How many clay balls and straws do you need?",
+  "balls": "Clay balls",
+  "straws": "Straws",
+  "long": "Long straws",
+  "middle": "Middle straws",
+  "short": "Short straws",
+  "build": "Build with these",
+  "back": "Change my pile",
+  "frame": "The frame seen from above",
+  "corner": "Corner {n}",
+  "edge": "Edge {n}",
+  "left": "Left: {b} balls, {s} straws",
+  "why": "The whole frame needs {v} balls and {e} straws.",
+  "whyCuboid": "The whole frame needs {v} balls and 4 straws of each length."
 }

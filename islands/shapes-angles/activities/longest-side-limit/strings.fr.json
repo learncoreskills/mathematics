@@ -1,4 +1,21 @@
 {
-  "label": "Limite du troisième côté",
-  "description": "Trouve le plus petit et le plus grand troisième côté entier qui ferme encore un triangle."
+  "label": "La limite du troisième côté",
+  "intro": "Kubo construit un pont avec deux poutres. Jusqu’où peut aller le troisième côté ?",
+  "description": "Trouve le plus petit et le plus grand troisième côté entier qui ferme un triangle.",
+  "goal_max": "Poutres de {a} cm et {b} cm. Bloque le plus long troisième côté entier qui fait encore un triangle.",
+  "goal_both": "Poutres de {a} cm et {b} cm. Bloque le plus court et le plus long troisième côté entier.",
+  "goal_count": "Poutres de {a} cm et {b} cm. Combien de troisièmes côtés entiers font un triangle ?",
+  "third": "troisième côté : {c} cm",
+  "slide": "Troisième côté",
+  "howmany": "Nombre de longueurs entières",
+  "lockmin": "Plus court : {c}",
+  "lockmax": "Plus long : {c}",
+  "praise": "Le pont tient !",
+  "sol_max": "Le plus long mesure {n} cm.",
+  "sol_both": "Le plus court : {a} cm, le plus long : {b} cm.",
+  "sol_count": "{n} longueurs, de {a} à {b} cm.",
+  "rule": "Le troisième côté doit être plus petit que {s} et plus grand que {d}, avec {a} et {b}.",
+  "flat": "Avec {c} cm, les poutres ne font pas un triangle.",
+  "longer": "Un troisième côté encore plus long ferme quand même.",
+  "shorter": "Un troisième côté encore plus court ferme quand même."
 }

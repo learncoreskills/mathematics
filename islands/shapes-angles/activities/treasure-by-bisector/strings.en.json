@@ -1,4 +1,18 @@
 {
   "label": "Treasure by Bisector",
-  "description": "Paint every square the same distance from two marks and watch the bisector appear."
+  "intro": "Kubo digs for treasure. Use compass arcs, rule the lines, then dig where they meet.",
+  "description": "Find treasure with a perpendicular bisector and an angle bisector on a map.",
+  "goal_pathpalm": "Dig on the dashed path, equally far from palm A and palm B.",
+  "goal_pathcoast": "Dig on the dashed path, equally far from the two coasts.",
+  "goal_two": "Dig equally far from both palms and equally far from both coasts.",
+  "goal_near": "Dig equally far from both coasts, and nearer palm A than palm B.",
+  "palms": "Palm arcs",
+  "coasts": "Coast arcs",
+  "ruler": "Ruler",
+  "dig": "Dig",
+  "praise": "A treasure chest!",
+  "solution": "Column {x}, row {y}.",
+  "palmdist": "To palm A: {a}. To palm B: {b}.",
+  "coastdist": "To the coasts: {a} and {b}.",
+  "offpath": "That spot is off the path."
 }

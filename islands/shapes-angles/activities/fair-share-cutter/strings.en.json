@@ -1,3 +1,14 @@
 {
-  "label": "Fair Share Cutter"
+  "label": "Zigzag Halves",
+  "intro": "Kubo and his cousin share a cake. Draw a fair bendy cut.",
+  "description": "Draw a bendy cut on a grid cake so that both shares have the same area.",
+  "goal": "Cut the cake in two halves, from the ★ edge to another edge. Tap dot after dot.",
+  "goal_bend": "Cut two halves from the ★ to another edge, with {n} bends or more.",
+  "wipe": "Start again",
+  "solution": "Each share must have {n} squares.",
+  "praise": "The scales are level: {n} squares each!",
+  "open": "The cut must go from edge to edge, through the inside, without crossing itself.",
+  "star": "Start or finish the cut at the star.",
+  "tips": "The scales tip: {a} squares against {b}.",
+  "bend": "Equal halves, but the cut needs {n} bends or more."
 }

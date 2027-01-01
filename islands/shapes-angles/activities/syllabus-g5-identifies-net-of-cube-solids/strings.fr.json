@@ -1,3 +1,11 @@
 {
-  "label": "Patrons de solides"
+  "label": "La poste des patrons",
+  "intro": "Kubo tient la poste. Envoie chaque patron vers son solide !",
+  "description": "Associe chaque patron au solide qu'il forme en se pliant.",
+  "goal": "Envoie chaque patron vers le solide qu'il forme.",
+  "goal_none": "Envoie chaque patron vers son solide. L'un ne va nulle part : Aucun.",
+  "none": "Aucun",
+  "net": "Patron {n}",
+  "count": "Compte les faces et leurs formes : ce patron a {f}.",
+  "faces": "{s} carrés ou rectangles, {t} triangles, {p} pentagones"
 }

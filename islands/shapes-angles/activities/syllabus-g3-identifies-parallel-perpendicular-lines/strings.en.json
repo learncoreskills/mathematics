@@ -1,3 +1,12 @@
 {
-  "label": "Parallel & Perpendicular Lines"
+  "label": "Floor Plan Stickers",
+  "intro": "Kubo is building a house. Put a sticker on each pair of walls.",
+  "description": "Decide if walls are parallel, perpendicular or neither.",
+  "goal": "Stick a label on each pair of walls.",
+  "par": "∥ parallel",
+  "perp": "⊥ perpendicular",
+  "no": "✕ neither",
+  "pair": "Walls {n}",
+  "plan": "Floor plan with four pairs of walls",
+  "why": "Follow the dotted walls: parallel ones never meet, perpendicular ones meet in a square corner."
 }

@@ -1,3 +1,16 @@
 {
-  "label": "Le carré est un rectangle"
+  "label": "Plusieurs noms",
+  "intro": "Kubo présente un spectacle : une forme peut avoir plusieurs noms.",
+  "description": "Choisis tous les noms qui vont à la forme sous le projecteur.",
+  "goal": "Touche tous les noms qui vont à cette forme.",
+  "shape": "Forme sous le projecteur",
+  "solution": "Ses noms sont : {list}.",
+  "praise": "Tous les bons noms !",
+  "missing": "Les noms choisis sont justes, mais il en manque.",
+  "no_square": "Pas un carré : un carré a 4 côtés égaux et 4 angles droits.",
+  "no_rectangle": "Pas un rectangle : il n’a pas 4 angles droits.",
+  "no_rhombus": "Pas un losange : ses 4 côtés ne sont pas tous égaux.",
+  "no_parallelogram": "Pas un parallélogramme : il n’a pas 2 paires de côtés parallèles.",
+  "no_kite": "Pas un cerf-volant : il n’a pas deux paires de côtés égaux qui se touchent.",
+  "no_quadrilateral": "Un quadrilatère a 4 côtés."
 }

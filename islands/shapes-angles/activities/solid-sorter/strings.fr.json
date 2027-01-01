@@ -1,3 +1,16 @@
 {
-  "label": "Compter les solides"
+  "label": "Même base, deux solides",
+  "intro": "Kubo veut les deux construits. Compte les faces, les arêtes et les sommets du prisme et de la pyramide.",
+  "description": "Compte les faces, les arêtes et les sommets du prisme et de la pyramide posés sur la même base.",
+  "goal": "Les deux ont cette base. Touche une case, puis tape le nombre.",
+  "prism": "Prisme",
+  "pyramid": "Pyramide",
+  "faces": "faces",
+  "edges": "arêtes",
+  "vertices": "sommets",
+  "base": "base",
+  "cell": "{solid} : {what}",
+  "how_prism": "Prisme : faces = 2 bases + {n} côtés. Arêtes = {n} par base + {n} entre les deux. Sommets = {n} en bas + {n} en haut.",
+  "how_pyramid": "Pyramide : faces = 1 base + {n} côtés. Arêtes = {n} à la base + {n} vers la pointe. Sommets = {n} en bas + 1 pointe.",
+  "praise": "Les deux solides se dressent !"
 }

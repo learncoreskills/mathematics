@@ -1,4 +1,14 @@
 {
-  "label": "Angles du quadrilatère",
-  "description": "Rassemble les angles d'un quadrilatère autour d'un point : ils font 360°."
+  "label": "Coupe-la en deux",
+  "intro": "Kubo n’a que des outils à triangles. Coupe la voile à quatre côtés en deux triangles, puis trouve l’angle qui manque.",
+  "goal": "Coupe la voile, dis ce que vaut chaque triangle, puis trouve « ? ».",
+  "goal_two": "Les deux angles « ? » sont égaux. Coupe la voile, puis trouves-en un.",
+  "sail": "Voile à quatre côtés avec les coins A, B, C et D",
+  "corner": "Coin {c}",
+  "tri": "Triangle {n}",
+  "cut": "Coupe entre deux coins opposés.",
+  "half": "Chaque triangle fait un demi-tour, 180°. Deux moitiés font 360°.",
+  "sum": "Retire de 360° les angles connus.",
+  "solution": "L’angle qui manque mesure {v}°.",
+  "description": "Kubo n’a que des outils à triangles. Coupe la voile à quatre côtés en deux triangles, puis trouve l’angle qui manque."
 }

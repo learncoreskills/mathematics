@@ -1,3 +1,16 @@
 {
-  "label": "Plier et trouver les miroirs"
+  "label": "Chasse aux axes",
+  "intro": "Kubo cherche tous les plis. Trace chaque axe de symétrie sur la forme en papier.",
+  "description": "Trace tous les axes de symétrie d’une forme, ou dis qu’il n’y en a aucun.",
+  "goal": "Trace tous les axes : touche deux points. Puis plie avec Vérifier.",
+  "point": "Point {n}",
+  "line": "Axe {n} ✕",
+  "remove": "Enlever l’axe {n}",
+  "none": "Aucun axe",
+  "sheet": "Une forme en papier avec des points",
+  "total": "axes : {n}",
+  "bad": "Ce pli dépasse : la partie rouge ne recouvre pas le papier.",
+  "missing": "Ces plis sont bons, mais il en manque : {n}.",
+  "isnone": "Essaie de plier autrement : y a-t-il vraiment un axe ?",
+  "praise": "La forme se plie en éventail !"
 }

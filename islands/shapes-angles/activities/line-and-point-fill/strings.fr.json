@@ -1,4 +1,8 @@
 {
-  "label": "Droite ou point",
-  "description": "Trie des angles selon leur somme : une droite, un tour complet ou ni l'un ni l'autre."
+  "label": "Surligne et complète",
+  "intro": "Kubo colorie les angles qui vont avec x. Choisis-les, puis trouve x.",
+  "description": "Choisis les angles qui complètent un angle plat ou un tour complet avec x, puis trouve x.",
+  "goal_line": "x est sur la droite épaisse. Touche les angles qui complètent l’angle plat avec x, puis écris x.",
+  "goal_turn": "x est dans un tour complet. Touche les angles qui complètent le tour avec x, puis écris x.",
+  "why": "Tes angles et x font {s}°, mais ils devraient faire {t}°."
 }

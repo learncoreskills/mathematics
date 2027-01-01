@@ -1,4 +1,18 @@
 {
-  "label": "Reason Card Match",
-  "description": "Match each angle situation to the reason that explains it."
+  "label": "Reason Builder",
+  "intro": "Kubo asks why. Build the reason for each step with word tiles.",
+  "description": "Build the reason that justifies each angle calculation from word tiles.",
+  "goal": "Why is each line true? Build the reason: “Angles …”.",
+  "blank": "Blank",
+  "w_line": "on a straight line",
+  "w_point": "around a point",
+  "w_tri": "in a triangle",
+  "w_vert": "vertically opposite",
+  "w_co": "co-interior",
+  "w_alt": "alternate",
+  "w_corr": "corresponding",
+  "w_s180": "add to 180°",
+  "w_s360": "add to 360°",
+  "w_eq": "are equal",
+  "why": "Look at the coloured angles. The key words are: “{w}”."
 }

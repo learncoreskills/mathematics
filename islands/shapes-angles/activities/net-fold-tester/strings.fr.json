@@ -1,4 +1,13 @@
 {
-  "label": "Patron et solide",
-  "description": "Lis les faces d'un patron et trie-le sous le solide qu'il forme."
+  "label": "Ça se plie ?",
+  "intro": "Kubo teste les patrons. Lesquels se referment ?",
+  "description": "Décide quels patrons se plient pour former le solide demandé.",
+  "goal": "Quels patrons se plient pour former ce solide ({s}) ? Trie les trois.",
+  "yes": "Se plie",
+  "no": "Non",
+  "net": "Patron {n}",
+  "target": "Solide à obtenir",
+  "doubled": "La face en pointillés se plie sur une face déjà là.",
+  "size": "La face en pointillés n'a pas la bonne taille : les arêtes ne se rejoignent pas.",
+  "look": "Plie chaque patron dans ta tête, face après face."
 }

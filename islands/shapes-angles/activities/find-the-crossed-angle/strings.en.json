@@ -1,4 +1,14 @@
 {
-  "label": "Find the Angle",
-  "description": "Find an unknown angle at a crossing or on a straight line."
+  "label": "Scissor Setter",
+  "intro": "Kubo cuts paper. Open the scissors just right!",
+  "description": "Use opposite and neighbouring angles to open paper scissors to the right size.",
+  "goal_opp": "The far wedge must be {v}. Open the near wedge to the angle it then has, and snip.",
+  "goal_side": "The top wedge beside the blades must be {v}. Set the near wedge, then snip.",
+  "goal_sum": "The near and far wedges must add up to {v}. Set the near wedge, then snip.",
+  "turn": "Open the scissors",
+  "scissors": "Paper scissors with a scale",
+  "far": "far",
+  "opp": "Opposite wedges are equal. Look across the crossing.",
+  "side": "Neighbouring wedges on a straight blade add up to 180°.",
+  "sum": "The two opposite wedges are equal: each one is half."
 }

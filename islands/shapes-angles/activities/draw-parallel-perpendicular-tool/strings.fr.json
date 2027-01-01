@@ -1,3 +1,17 @@
 {
-  "label": "Tracer parallèles et perpendiculaires"
+  "label": "Fais glisser l'équerre",
+  "intro": "Kubo dessine le port. Pose un côté de l'équerre sur la règle, fais-la glisser, puis trace.",
+  "description": "Trace des droites parallèles et perpendiculaires passant par un point avec une équerre.",
+  "goal_par": "Trace la parallèle à d passant par P.",
+  "goal_perp": "Trace la perpendiculaire à d passant par P.",
+  "goal_two": "Deux droites : par P la parallèle à d, par Q la perpendiculaire à d.",
+  "line1": "Droite passant par P",
+  "line2": "Droite passant par Q",
+  "edge": "côté {n} de l'équerre",
+  "slide": "glisser",
+  "why_dir": "Compare les directions : la parallèle va dans le même sens que d, la perpendiculaire fait un angle droit avec d.",
+  "why_miss": "La direction est bonne, mais la droite ne passe pas par le point. Fais glisser encore.",
+  "solpar": "même direction que d, par le point",
+  "solperp": "un angle droit avec d, par le point",
+  "soltwo": "une parallèle par P et un angle droit par Q"
 }

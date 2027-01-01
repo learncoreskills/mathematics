@@ -1,3 +1,14 @@
 {
-  "label": "Triangle sides sort"
+  "label": "Les toboggans des côtés",
+  "intro": "Kubo attend en bas des toboggans. Envoie chaque triangle dans le toboggan qui convient à ses côtés.",
+  "description": "Classe les triangles selon leurs côtés : équilatéral, isocèle ou scalène.",
+  "goal": "Touche un triangle, puis son toboggan.",
+  "equilateral": "3 côtés égaux : équilatéral",
+  "isosceles": "2 égaux seulement : isocèle",
+  "scalene": "aucun égal : scalène",
+  "card": "triangle {n}",
+  "s_equilateral": "équilatéral",
+  "s_isosceles": "isocèle",
+  "s_scalene": "scalène",
+  "why": "Pose les côtés l'un à côté de l'autre comme des baguettes et cherche les longueurs égales."
 }

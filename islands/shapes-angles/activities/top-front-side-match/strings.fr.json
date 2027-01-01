@@ -1,4 +1,17 @@
 {
-  "label": "Les trois vues",
-  "description": "Associe chaque solide à ses vues de dessus, de face et de côté."
+  "label": "Quel solide convient ?",
+  "intro": "Kubo compare des plans. Trouve le modèle qui convient !",
+  "description": "Tourne les modèles en cubes et trouve celui qui correspond aux plans de dessus, de face et de côté.",
+  "goal": "Quel modèle correspond aux trois plans ?",
+  "goal_why": "Quel modèle correspond aux trois plans ? Puis touche un plan qui montre que le modèle {m} est faux.",
+  "model": "Modèle {m}",
+  "pick": "Choisir {m}",
+  "turn": "Tourner le modèle {m}",
+  "plan": "Plan : {v}",
+  "top": "Dessus",
+  "front": "Face",
+  "side": "Côté",
+  "differ": "Le modèle {m} ne correspond pas au plan « {v} ».",
+  "proof": "Le plan « {v} » n'élimine pas le modèle {m}. Touche un plan où il diffère.",
+  "tapview": "Touche aussi un plan."
 }

@@ -1,3 +1,14 @@
 {
-  "label": "Polygones réguliers ou non ?"
+  "label": "Pourquoi pas régulier ?",
+  "intro": "Le massicot de Kubo est cassé. Dis ce qui ne va pas sur chaque badge.",
+  "description": "Lis les codages des côtés et des angles de chaque badge et dis pourquoi il est régulier ou non.",
+  "goal": "Touche un badge, puis sa raison. Mêmes traits : même longueur. Mêmes arcs : même angle.",
+  "badge": "Badge {n} : {reason}",
+  "regular": "Il est régulier",
+  "sides": "Côtés inégaux",
+  "angles": "Angles inégaux",
+  "both": "Les deux",
+  "none": "pas encore de raison",
+  "look": "Badge {n} : compare ses traits, puis ses arcs.",
+  "praise": "Tous les badges sont épinglés !"
 }

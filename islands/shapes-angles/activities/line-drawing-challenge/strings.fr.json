@@ -1,3 +1,13 @@
 {
-  "label": "Défi du tracé de droites"
+  "label": "Le plan des routes",
+  "intro": "Kubo distribue le courrier. Trace de nouvelles routes : touche deux points pour chaque route.",
+  "description": "Trace des routes parallèles et perpendiculaires sur un quadrillage.",
+  "goal_par": "Trace une route qui passe par la maison rouge, parallèle à la route grise.",
+  "goal_perp": "Trace une route qui passe par la maison rouge, perpendiculaire à la route grise.",
+  "goal_two": "Route 1 : par la maison rouge, parallèle à la route grise. Route 2 : par la maison bleue, perpendiculaire à elle.",
+  "first": "● route 1 : maison rouge",
+  "second": "■ route 2 : maison bleue",
+  "undo": "Annuler",
+  "town": "Quadrillage de la ville",
+  "why": "Suis les pointillés jusqu’à la route grise. Parallèle : le même écart. Perpendiculaire : un coin carré."
 }

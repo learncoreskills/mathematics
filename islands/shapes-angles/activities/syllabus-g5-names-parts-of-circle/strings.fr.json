@@ -1,3 +1,21 @@
 {
-  "label": "Parties du cercle"
+  "label": "L’atelier des roues",
+  "intro": "Kubo est le charron. Lis chaque fiche et pose la pièce : choisis une fiche, puis touche les chevilles. Pour faire tout le tour, touche deux fois la même.",
+  "goal": "Pose chaque pièce sur la roue. Quand il le faut, utilise la cheville ★.",
+  "p_centre": "centre",
+  "p_radius": "rayon jusqu’à ★",
+  "p_diameter": "diamètre passant par ★",
+  "p_chord": "corde partant de ★, pas un diamètre",
+  "d_circumference": "tout le tour, depuis ★",
+  "d_arc": "un morceau du bord, depuis ★",
+  "d_sector": "une part de tarte avec un côté vers ★",
+  "line": "droit",
+  "curve": "sur le bord",
+  "slice": "part",
+  "hub": "moyeu",
+  "peg": "cheville {n}",
+  "star": "cheville étoile {n}",
+  "bad": "Ça branle ici : {p}.",
+  "solution": "Chaque pièce est maintenant à sa place.",
+  "description": "Kubo est le charron. Lis chaque fiche et pose la pièce : choisis une fiche, puis touche les chevilles. Pour faire tout le tour, touche deux fois la même."
 }

@@ -1,3 +1,13 @@
 {
-  "label": "Triangle Angle Sum"
+  "label": "Tear and Line Up",
+  "intro": "Kubo tears off the corners and lines them up. Find the missing angle.",
+  "goal": "Tear the corners onto the line. How big is the angle marked “?”",
+  "goal_iso": "The two marked sides are equal. How big is the angle marked “?”",
+  "tear": "Tear {c}",
+  "tri": "Paper triangle with corners A, B and C",
+  "line": "The straight line",
+  "gap": "Your angle leaves a gap: the line is not closed.",
+  "over": "Your angle overlaps: it goes past the line.",
+  "solution": "The missing angle is {v}°.",
+  "description": "Kubo tears off the corners and lines them up. Find the missing angle."
 }

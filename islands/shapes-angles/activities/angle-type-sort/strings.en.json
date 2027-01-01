@@ -1,3 +1,12 @@
 {
-  "label": "Angle Types"
+  "label": "Degree Cards",
+  "intro": "Kubo sorts the post. Slide each degree card into its angle bin.",
+  "description": "Sort angle measures into acute, right, obtuse, straight and reflex.",
+  "goal": "Sort the cards: tap a card, then its bin.",
+  "acute": "acute",
+  "right": "right",
+  "obtuse": "obtuse",
+  "straight": "straight",
+  "reflex": "reflex",
+  "why": "{d}° is {k}. Compare it with the square corner (90°) and the straight line (180°)."
 }

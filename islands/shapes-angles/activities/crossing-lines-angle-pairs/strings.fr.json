@@ -1,4 +1,12 @@
 {
-  "label": "Droites qui se croisent",
-  "description": "Deux droites se croisent : trouve l'angle opposé et les angles voisins."
+  "label": "Les coins jumeaux",
+  "intro": "Kubo associe les coins là où les routes se croisent.",
+  "description": "Associe les angles opposés au croisement et trouve les angles inconnus.",
+  "goal_pair": "Un coin mesure {v}. Touche les coins deux par deux pour associer les coins égaux.",
+  "goal_fill": "Associe les coins égaux, puis écris les trois angles inconnus.",
+  "goal_three": "Trois routes se croisent. Associe les coins égaux et écris les angles inconnus.",
+  "wedge": "Coin {n}",
+  "value": "Angle du coin {n}",
+  "fold": "Le pliage montre que ça ne correspond pas. Les coins opposés sont égaux.",
+  "sum": "Les coins opposés sont égaux, et les voisins sur une droite font 180° ensemble."
 }

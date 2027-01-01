@@ -1,4 +1,21 @@
 {
-  "label": "F or Z Hunt",
-  "description": "Spot the F, Z and C shapes of parallel lines and sort the angle pairs."
+  "label": "Trace the Letter",
+  "intro": "Kubo’s stencils: find the F, Z or C hiding in the lines, and the two angles it joins.",
+  "description": "Trace the F, Z or C on parallel lines and say how its two angles compare.",
+  "goal_F1": "Trace an F: tap its pieces (squares), its two corresponding angles, F, and how they compare.",
+  "goal_Z1": "Trace a Z: tap its pieces (squares), its two alternate angles, Z, and how they compare.",
+  "goal_C1": "Trace a C: tap its pieces (squares), its two co-interior angles, C, and how they compare.",
+  "goal_F": "Trace two corresponding angles: the pieces (squares), the angles, the letter and how they compare.",
+  "goal_Z": "Trace two alternate angles: the pieces (squares), the angles, the letter and how they compare.",
+  "goal_C": "Trace two co-interior angles: the pieces (squares), the angles, the letter and how they compare.",
+  "piece": "Line piece",
+  "angle": "Angle",
+  "eq": "equal",
+  "sum": "add to 180°",
+  "s_F": "F: corresponding angles are equal.",
+  "s_Z": "Z: alternate angles are equal.",
+  "s_C": "C: co-interior angles add to 180°.",
+  "why_F": "Dashed: an F has two arms on the same side, and its angles sit in the same place at each crossing. They are equal.",
+  "why_Z": "Dashed: a Z has arms on opposite sides, with both angles between the parallels. They are equal.",
+  "why_C": "Dashed: a C has both arms on the same side, with both angles between the parallels. They add to 180°."
 }

@@ -1,3 +1,13 @@
 {
-  "label": "Complete the Picture"
+  "label": "Mirror Mend",
+  "intro": "Kubo's tiles slipped. Repaint the wrong ones so the mosaic mirrors itself.",
+  "description": "Repair a mosaic so it is symmetric about one or two axes.",
+  "goal_v": "Mend the mosaic: left and right must mirror. At most {n} tiles are wrong.",
+  "goal_h": "Mend the mosaic: above and below must mirror. At most {n} tiles are wrong.",
+  "goal_two": "Mend the mosaic: it must mirror across both blue lines. At most {n} tiles are wrong.",
+  "tile": "Row {r}, column {c}: {colour}",
+  "look": "Fold it along the blue line: the ringed tiles do not meet.",
+  "toomany": "It mirrors, but you repainted too many tiles.",
+  "praise": "The mosaic gleams!",
+  "solution": "the mirrored mosaic"
 }

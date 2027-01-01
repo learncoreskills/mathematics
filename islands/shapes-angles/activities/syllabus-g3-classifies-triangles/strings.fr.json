@@ -1,3 +1,20 @@
 {
-  "label": "Classer les triangles"
+  "label": "Sommet voyageur",
+  "intro": "Kubo pousse le sommet sur son rail. Arrête-le là où le triangle est celui demandé.",
+  "description": "Fais glisser le sommet d’un triangle pour obtenir des triangles acutangles, rectangles et obtusangles.",
+  "goal_acute": "Fais un triangle acutangle : tous les angles plus petits qu’un angle droit.",
+  "goal_obtuse": "Fais un triangle obtusangle : un angle plus ouvert qu’un angle droit.",
+  "goal_right": "Fais un triangle rectangle.",
+  "goal_two": "Trouve deux places différentes où le triangle a un angle droit.",
+  "goal_iso": "Fais un triangle rectangle isocèle.",
+  "slide": "Déplacer le sommet",
+  "paint": "Peindre ici",
+  "unpaint": "Effacer ici",
+  "painted": "Place peinte {n}",
+  "scene": "Un triangle dont le sommet glisse sur un rail",
+  "look": "Regarde le coin le plus ouvert, marqué d’une équerre.",
+  "looktwo": "Il me faut deux places, toutes les deux avec un angle droit.",
+  "sides": "L’angle droit y est. Il faut maintenant deux côtés de même longueur.",
+  "praise": "Le sommet devient une tente !",
+  "solution": "les places peintes"
 }

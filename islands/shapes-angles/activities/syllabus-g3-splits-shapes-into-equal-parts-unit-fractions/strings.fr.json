@@ -1,3 +1,19 @@
 {
-  "label": "Parts égales des formes"
+  "label": "Tamponne la part",
+  "intro": "Kubo fait des gâteaux. Refais le gâteau entier avec une part.",
+  "description": "Tamponne des parts égales pour remplir un gâteau et nomme la fraction.",
+  "goal": "Tourne la part et tamponne jusqu’à remplir le gâteau. Puis dis quelle fraction vaut une part.",
+  "goal_which": "Quelle part vaut {f} du gâteau ?",
+  "one": "Une part",
+  "cake": "Contour du gâteau",
+  "stamp": "Tamponner",
+  "lift": "Enlever",
+  "turn": "Tourner",
+  "ask": "Une part vaut…",
+  "choice": "Part {n}",
+  "solution": "{n} parts égales remplissent le gâteau : une part, c’est 1 sur {n}.",
+  "solution_which": "{f} veut dire que la part rentre exactement {n} fois dans le gâteau.",
+  "praise": "Le gâteau est entier : {n} parts égales !",
+  "gaps": "Cherche les trous et les chevauchements : les parts doivent remplir le gâteau exactement.",
+  "count": "Le gâteau est plein. Compte maintenant les parts."
 }

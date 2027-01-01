@@ -1,3 +1,19 @@
 {
-  "label": "L'horizon et le fil à plomb"
+  "label": "Niveau et fil à plomb",
+  "intro": "Aide Kubo à décorer. Incline chaque objet pour qu’il soit bien droit, puis dis comment il est placé.",
+  "description": "Place des objets à l’horizontale ou à la verticale et nomme la direction.",
+  "goal": "Mets-le bien droit avec la bulle, puis étiquette-le.",
+  "goal_ramp": "Redresse ce qui peut l’être avec la bulle, puis étiquette les trois. La rampe reste comme elle est.",
+  "shelf": "étagère",
+  "rod": "tringle",
+  "frame": "bord du cadre",
+  "post": "lampadaire",
+  "door": "montant de porte",
+  "window": "barre de fenêtre",
+  "ramp": "rampe",
+  "horizontal": "horizontal",
+  "vertical": "vertical",
+  "neither": "ni l’un ni l’autre",
+  "tilt": "Incliner : {name}",
+  "why": "La ligne bleue est la surface de l’eau, la rouge le fil à plomb. Compare chaque objet avec elles."
 }

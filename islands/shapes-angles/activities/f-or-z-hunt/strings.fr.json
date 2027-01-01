@@ -1,4 +1,21 @@
 {
-  "label": "Chasse aux F et aux Z",
-  "description": "Repère les formes en F, en Z et en C des parallèles et trie les paires d'angles."
+  "label": "Trace la lettre",
+  "intro": "Les pochoirs de Kubo : trouve le F, le Z ou le C caché dans les droites, et les deux angles qu’il relie.",
+  "description": "Trace le F, le Z ou le C sur des droites parallèles et compare ses deux angles.",
+  "goal_F1": "Trace un F : touche ses morceaux (carrés), ses deux angles correspondants, F, puis compare-les.",
+  "goal_Z1": "Trace un Z : touche ses morceaux (carrés), ses deux angles alternes, Z, puis compare-les.",
+  "goal_C1": "Trace un C : touche ses morceaux (carrés), ses deux angles co-intérieurs, C, puis compare-les.",
+  "goal_F": "Trace deux angles correspondants : les morceaux (carrés), les angles, la lettre et leur comparaison.",
+  "goal_Z": "Trace deux angles alternes : les morceaux (carrés), les angles, la lettre et leur comparaison.",
+  "goal_C": "Trace deux angles co-intérieurs : les morceaux (carrés), les angles, la lettre et leur comparaison.",
+  "piece": "Morceau de droite",
+  "angle": "Angle",
+  "eq": "égaux",
+  "sum": "180° en tout",
+  "s_F": "F : les angles correspondants sont égaux.",
+  "s_Z": "Z : les angles alternes sont égaux.",
+  "s_C": "C : les angles co-intérieurs font 180° en tout.",
+  "why_F": "En pointillés : un F a deux branches du même côté, et ses angles sont à la même place à chaque croisement. Ils sont égaux.",
+  "why_Z": "En pointillés : un Z a des branches de côtés opposés, avec les deux angles entre les parallèles. Ils sont égaux.",
+  "why_C": "En pointillés : un C a ses deux branches du même côté, avec les deux angles entre les parallèles. Ils font 180° en tout."
 }

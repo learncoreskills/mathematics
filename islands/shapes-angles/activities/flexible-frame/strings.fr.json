@@ -1,4 +1,18 @@
 {
-  "label": "Cadre souple",
-  "description": "Trie des cadres avec barres en rigides et souples : les triangles gardent leur forme."
+  "label": "Le cadre qui bouge",
+  "intro": "La barrière de Kubo s’affaisse. Ajoute des barres pour que tout garde sa forme.",
+  "description": "Renforce des cadres de baguettes avec des diagonales pour les rendre rigides.",
+  "goal_one": "Rends la barrière rigide avec 1 barre de plus. Touche deux coins pour l’ajouter.",
+  "goal_build": "Rends la barrière rigide avec {n} barres de plus. Touche deux coins pour en ajouter une.",
+  "goal_pick": "Touche tous les cadres rigides.",
+  "corner": "Coin {p}",
+  "struts": "Barres : {a} sur {b}",
+  "frame": "Cadre {n}",
+  "praise": "La barrière tient bon !",
+  "solution": "Rigides : {n}.",
+  "firm": "Le cadre {n} est rigide : ses barres tiennent tous les coins.",
+  "sags": "Le cadre {n} bouge encore quelque part.",
+  "more": "La barrière bouge encore : il reste une barre à ajouter.",
+  "hole": "Elle bouge encore au trou rouge, qui a plus de 3 côtés.",
+  "loose": "Une partie a trop de barres et une autre peut encore bouger."
 }

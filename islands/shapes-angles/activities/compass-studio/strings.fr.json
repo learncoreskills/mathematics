@@ -1,4 +1,23 @@
 {
-  "label": "Atelier du compas",
-  "description": "Mets dans l'ordre les étapes d'une construction de médiatrice ou de bissectrice au compas."
+  "label": "L’atelier du compas",
+  "intro": "Kubo veut un partage juste. Trace des arcs au compas, puis la droite qui passe par eux.",
+  "description": "Construis une médiatrice ou une bissectrice avec des arcs de compas.",
+  "goal_seg": "Partage le segment AB de {n} cm en deux moitiés égales avec une droite perpendiculaire.",
+  "goal_ang": "Partage l’angle de {n}° en deux angles égaux.",
+  "radius": "rayon {r} cm",
+  "compass": "Compas",
+  "ruler": "Règle",
+  "smaller": "Rayon plus petit",
+  "wider": "Rayon plus grand",
+  "point": "Point {p}",
+  "cross": "Point d’intersection {n}",
+  "start": "Commence par un arc depuis V.",
+  "noline": "Trace des arcs, prends la règle et touche deux points pour tracer la droite.",
+  "nocut": "La droite ne coupe pas le segment en deux.",
+  "halves_seg": "Les moitiés mesurent {a} cm et {b} cm.",
+  "halves_ang": "Les deux angles mesurent {a}° et {b}°.",
+  "novertex": "La droite doit partir du sommet V et rester dans l’angle.",
+  "how_seg": "Le même rayon depuis A et depuis B, puis trace par les deux intersections.",
+  "how_ang": "Un arc depuis V, puis le même rayon depuis P et Q, puis trace de V à l’intersection.",
+  "praise": "Les deux moitiés se replient l’une sur l’autre !"
 }

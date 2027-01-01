@@ -1,4 +1,22 @@
 {
-  "label": "Parts of a Circle",
-  "description": "Match each description to centre, radius, diameter or circumference."
+  "label": "Roll the Wheel",
+  "intro": "Kubo measures the way around a wheel. Find where one full turn ends, then name the parts.",
+  "goal_roll": "How far does one full turn go? Then name A, B and C.",
+  "goal_d": "Diameter {d} cm: about how far is one turn? Then name A, B and C.",
+  "goal_r": "Radius {r} cm: about how far is one turn? Then name A, B and C.",
+  "roll": "Roll",
+  "one": "1 diameter",
+  "two": "2 diameters",
+  "three": "just over 3",
+  "four": "4 diameters",
+  "cm": "{v} cm",
+  "radius": "radius",
+  "diameter": "diameter",
+  "circumference": "circumference",
+  "ribbon": "Wheel on a ribbon marked in diameters",
+  "wheel": "Wheel with parts A, B and C",
+  "long": "Watch the ribbon: one turn is a bit more than 3 diameters.",
+  "names": "The turn is right. Check the names: A, B, C.",
+  "solution": "One turn is about 3.14 diameters.",
+  "description": "Kubo measures the way around a wheel. Find where one full turn ends, then name the parts."
 }

@@ -1,3 +1,15 @@
 {
-  "label": "Classer les triangles"
+  "label": "Les erreurs de la galerie",
+  "intro": "Kubo a écrit les plaques, et certaines sont fausses. Corrige chaque erreur.",
+  "description": "Nomme les triangles selon leurs côtés et leurs angles et corrige les erreurs.",
+  "goal": "Touche chaque plaque fausse et choisis le bon nom.",
+  "equilateral": "équilatéral",
+  "isosceles": "isocèle",
+  "scalene": "scalène",
+  "acute": "acutangle",
+  "right": "rectangle",
+  "obtuse": "obtusangle",
+  "both": "{side} {ang}",
+  "frame": "cadre {n}",
+  "why": "Les côtés égaux portent les mêmes marques. Un carré marque un angle droit ; un angle obtus est plus ouvert qu'un coin carré."
 }

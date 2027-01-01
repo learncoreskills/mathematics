@@ -1,3 +1,14 @@
 {
-  "label": "Nommer la pièce"
+  "label": "Le découpeur de parts",
+  "intro": "Kubo veut des morceaux de papier égaux. Découpe-les !",
+  "description": "Découpe un carré quadrillé en parts égales et nomme une fraction.",
+  "goal": "Découpe en {n} parts égales (touche 2 points du bord). Colorie-en {k}, puis touche la fraction.",
+  "goal_star": "Découpe en {n} parts égales, avec un trait partant de l’★. Colorie-en {k}, puis touche la fraction.",
+  "undo": "Annuler",
+  "colour": "Colorie la part {n}",
+  "solution": "{n} parts égales ; la partie coloriée est {f}.",
+  "praise": "Les parts se superposent exactement : {f}.",
+  "star": "Un trait doit partir de l’étoile.",
+  "unequal": "Compte les carreaux de chaque part : {list}.",
+  "count": "Les parts sont égales. Colories-en {k} sur {n}, puis choisis la fraction."
 }

@@ -1,3 +1,17 @@
 {
-  "label": "Quad Sorting Hoops"
+  "label": "Mystery Hoop Zone",
+  "intro": "Kubo points to a glowing spot in the hoops. Which shape lives there?",
+  "description": "Find the quadrilateral that belongs in a region of overlapping hoops.",
+  "goal_one": "Which shape goes in the ★ spot? Inside a hoop means it follows that rule.",
+  "goal_two": "Fill spots 1 and 2. Inside a hoop means the shape follows that rule.",
+  "maybe": "A spot may be impossible.",
+  "venn": "Overlapping hoops",
+  "rule_right": "4 right angles",
+  "rule_equal": "4 equal sides",
+  "rule_par": "2 pairs of parallel sides",
+  "none": "Nothing fits",
+  "spot": "Spot {n}",
+  "solution": "In order: {list}.",
+  "praise": "The hoops spin!",
+  "look": "Test each hoop rule on the shape."
 }

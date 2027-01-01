@@ -1,4 +1,9 @@
 {
-  "label": "Parallel Lines Explorer",
-  "description": "Two parallel lines are cut by a third: fill in the angles that stay equal."
+  "label": "Fill the Eight",
+  "intro": "Two parallel tracks and a crossing road make eight angles. Fill them all and the train can pass.",
+  "description": "Fill the eight angles made by a road crossing two parallel tracks.",
+  "goal": "The tracks are parallel. Tap an angle value, then the spots where it goes. Fill all eight.",
+  "goal_words": "The tracks are parallel. Each big angle is {d}° more than each small angle. Fill all eight spots.",
+  "s": "Small angles: {a}°. Big angles: {b}°.",
+  "why": "Slide one crossing onto the other: matching angles are equal, and neighbours on a line add to 180°."
 }

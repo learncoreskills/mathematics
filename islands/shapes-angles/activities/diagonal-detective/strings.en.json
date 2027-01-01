@@ -1,4 +1,23 @@
 {
-  "label": "Diagonal Detective",
-  "description": "Sort shapes by what their diagonals do: equal, crossing at right angles, both or neither."
+  "label": "Crossing Sticks",
+  "intro": "Two sticks cross like the diagonals of a kite. Set them, then Kubo stretches paper over them.",
+  "goal_square": "Make a square with two {d} cm sticks.",
+  "goal_rectangle": "Make a rectangle, not a square, with {d} cm sticks.",
+  "goal_rhombus": "Make a rhombus, not a square. Blue stick: {d} cm.",
+  "goal_parallelogram": "Make a parallelogram, not a rectangle or rhombus. Blue {d} cm, red {e} cm.",
+  "goal_kite": "Make a kite, not a rhombus. Blue stick: {d} cm.",
+  "goal_name": "What will these sticks make? Give the most exact name.",
+  "blue": "Blue {v} cm",
+  "red_": "Red {v} cm",
+  "ang": "Angle {v}°",
+  "c1": "Blue cut {v}",
+  "c2": "Red cut {v}",
+  "other": "other quadrilateral",
+  "sticks": "Two crossed sticks: blue {a} cm, red {b} cm, angle {g}°",
+  "cmp": "You get: {s}. Equal sticks: {a}. Right angle: {b}. Blue halved: {c}. Red halved: {d}.",
+  "clue": "Equal sticks: {a}. Right angle: {b}. Blue halved: {c}. Red halved: {d}.",
+  "yesw": "yes",
+  "now": "no",
+  "solution": "It makes: {s}.",
+  "description": "Two sticks cross like the diagonals of a kite. Set them, then Kubo stretches paper over them."
 }

@@ -1,3 +1,14 @@
 {
-  "label": "Le partage équitable"
+  "label": "Moitiés en zigzag",
+  "intro": "Kubo et son cousin partagent un gâteau. Trace une coupe en zigzag juste.",
+  "description": "Trace une coupe sur un gâteau quadrillé pour obtenir deux parts de même aire.",
+  "goal": "Coupe le gâteau en deux moitiés, du ★ jusqu’à un autre bord. Touche les points un à un.",
+  "goal_bend": "Coupe en deux moitiés du ★ jusqu’à un autre bord, avec au moins {n} virages.",
+  "wipe": "Recommencer",
+  "solution": "Chaque part doit avoir {n} carreaux.",
+  "praise": "La balance est droite : {n} carreaux chacun !",
+  "open": "La coupe doit aller d’un bord à l’autre, par l’intérieur, sans se croiser.",
+  "star": "Commence ou termine la coupe à l’étoile.",
+  "tips": "La balance penche : {a} carreaux contre {b}.",
+  "bend": "Les moitiés sont égales, mais il faut au moins {n} virages."
 }

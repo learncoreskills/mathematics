@@ -1,3 +1,20 @@
 {
-  "label": "Les familles de formes"
+  "label": "Qui fait partie de la famille ?",
+  "intro": "Kubo organise une réunion de famille. Touche toutes les formes qui en font partie.",
+  "goal": "Invite tous les membres de la famille des {f}.",
+  "f_rectangle": "rectangles",
+  "f_parallelogram": "parallélogrammes",
+  "f_rhombus": "losanges",
+  "f_trapezoid": "trapèzes",
+  "f_kite": "cerfs-volants",
+  "f_rectnotsq": "rectangles qui ne sont pas des carrés",
+  "r_rectangle": "4 angles droits",
+  "r_parallelogram": "deux paires de côtés parallèles",
+  "r_rhombus": "4 côtés égaux",
+  "r_trapezoid": "au moins une paire de côtés parallèles",
+  "r_kite": "deux paires de côtés égaux côte à côte",
+  "r_rectnotsq": "4 angles droits, mais pas 4 côtés égaux",
+  "guest": "Forme {n}",
+  "rule": "La règle de la famille : {r}. Teste chaque forme.",
+  "description": "Kubo organise une réunion de famille. Touche toutes les formes qui en font partie."
 }

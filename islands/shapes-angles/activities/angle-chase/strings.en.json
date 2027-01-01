@@ -1,4 +1,10 @@
 {
-  "label": "Angle Chase",
-  "description": "Chase the missing angle on a straight line and round a point, using 180° and 360°."
+  "label": "Domino Angles",
+  "intro": "Kubo tips the first domino. Work out one angle at a time until the starred one falls.",
+  "description": "Work out angles one step at a time to reach the starred angle.",
+  "goal": "Tap a domino, type its angle in degrees, and go on until you know angle {a} (★).",
+  "r_line": "angles on a straight line add to 180°.",
+  "r_vert": "vertically opposite angles are equal.",
+  "r_corr": "corresponding angles on parallel lines are equal.",
+  "r_tri": "the angles of a triangle add to 180°."
 }

@@ -1,4 +1,14 @@
 {
-  "label": "Radius and Diameter",
-  "description": "Flip between radius and diameter by doubling or halving."
+  "label": "Double or Halve",
+  "intro": "Wheel orders roll in. Pull the right lever on the machine, then type the size.",
+  "goal_r": "Order: radius {v} cm. What diameter should the machine make?",
+  "goal_d": "Order: diameter {v} cm. What radius should the machine make?",
+  "goal_box": "The wheel must just fit a square box of side {v} cm. What radius?",
+  "double": "× 2 double",
+  "halve": "÷ 2 halve",
+  "wheel": "The ordered wheel",
+  "why": "One diameter is two radii, end to end.",
+  "lever": "Check the lever: are you going to the longer or the shorter length?",
+  "solution": "The answer is {v} cm.",
+  "description": "Wheel orders roll in. Pull the right lever on the machine, then type the size."
 }

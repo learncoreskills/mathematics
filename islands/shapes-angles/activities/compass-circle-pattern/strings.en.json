@@ -1,3 +1,16 @@
 {
-  "label": "Compass Circle Pattern"
+  "label": "Two Arcs Meet",
+  "intro": "Kubo marks a roof truss with a compass.",
+  "description": "Set two compass radii so the arcs cross and build the triangle.",
+  "goal_iso": "Build the triangle: AC = BC = {a} cm on the base AB = {b} cm.",
+  "goal_sca": "Build the triangle: AC = {a} cm and BC = {c} cm on the base AB = {b} cm.",
+  "goal_equi": "Build an equilateral triangle of side {b} cm on the base AB.",
+  "goal_legs": "Build an isosceles triangle on AB = {b} cm whose two equal sides are {a} cm.",
+  "radius": "Radius from {p}",
+  "swing": "Swing from {p}",
+  "crossing": "Tap the crossing",
+  "drawing": "Base AB with compass arcs",
+  "tap": "Swing both arcs, then tap a crossing.",
+  "measure": "Measured: AC = {a} cm, BC = {c} cm. Each radius is one side.",
+  "apart": "The arcs do not meet. Each radius is one side."
 }

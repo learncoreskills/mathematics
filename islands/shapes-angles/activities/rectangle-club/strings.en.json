@@ -1,3 +1,12 @@
 {
-  "label": "Rectangle Club"
+  "label": "Rectangle Club Door",
+  "intro": "Kubo guards the door of the rectangle club. Help him!",
+  "description": "Let rectangles into the club and send the other shapes away.",
+  "goal": "Only rectangles may come in. For each shape, tap “In” or “Out”.",
+  "door": "Rectangle club",
+  "out": "Out",
+  "shape": "Shape {n}",
+  "rule": "A rectangle has 4 right angles. A square is a rectangle too.",
+  "praise": "The music starts: every guest is a rectangle!",
+  "in": "In"
 }

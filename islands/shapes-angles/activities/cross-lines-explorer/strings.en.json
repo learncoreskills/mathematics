@@ -1,4 +1,19 @@
 {
-  "label": "Cross Lines Explorer",
-  "description": "Two lines cross: drop each angle on the opposite or beside place it belongs to."
+  "label": "Spin the Crossroads",
+  "intro": "Turn the road, write the four angles in Kubo’s log, then find the rule that always holds.",
+  "description": "Turn one of two crossing roads, fill the log and find the rule for the angles.",
+  "goal": "Turn the road: ① = {a}°, then {b}°. Fill each ? and tap the rule that always holds.",
+  "turn": "Turn",
+  "k_opp": "Opposite angles are equal",
+  "k_all": "All four angles are equal",
+  "k_next": "Neighbour angles are equal",
+  "k_sum": "Opposite angles add to 180°",
+  "k_both": "Opposite: equal. Neighbours: add to 180°",
+  "k_swap": "Opposite: add to 180°. Neighbours: equal",
+  "k_same": "Opposite and neighbour angles are all equal",
+  "s_opp": "Opposite angles are equal.",
+  "s_both": "Opposite angles are equal and neighbours add to 180°.",
+  "unseen": "Turn the road to {a}° first.",
+  "w_value": "Look at this row: opposite angles are equal, and neighbours on a line add to 180°.",
+  "w_rule": "Look at this row: {a}°, {b}°, {a}°, {b}°. Does your rule fit?"
 }

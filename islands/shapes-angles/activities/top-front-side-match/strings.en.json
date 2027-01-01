@@ -1,4 +1,17 @@
 {
-  "label": "Three Views",
-  "description": "Match each solid to its top, front and side views."
+  "label": "Which Solid Fits?",
+  "intro": "Kubo matches plans. Find the model that fits!",
+  "description": "Turn block models and find the one that matches the top, front and side plans.",
+  "goal": "Which model matches all three plans?",
+  "goal_why": "Which model matches all three plans? Then tap a plan that shows model {m} is wrong.",
+  "model": "Model {m}",
+  "pick": "Choose {m}",
+  "turn": "Turn model {m}",
+  "plan": "{v} plan",
+  "top": "Top",
+  "front": "Front",
+  "side": "Side",
+  "differ": "Model {m} does not match the {v} plan.",
+  "proof": "The {v} plan does not rule out model {m}. Tap a plan where it differs.",
+  "tapview": "Tap a plan too."
 }

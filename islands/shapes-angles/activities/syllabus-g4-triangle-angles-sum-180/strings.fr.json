@@ -1,3 +1,13 @@
 {
-  "label": "Somme des angles d'un triangle"
+  "label": "Déchire et aligne",
+  "intro": "Kubo déchire les coins et les aligne. Trouve l’angle qui manque.",
+  "goal": "Déchire les coins et pose-les sur la ligne. Combien mesure l’angle « ? » ?",
+  "goal_iso": "Les deux côtés marqués sont égaux. Combien mesure l’angle « ? » ?",
+  "tear": "Déchirer {c}",
+  "tri": "Triangle de papier avec les coins A, B et C",
+  "line": "La ligne droite",
+  "gap": "Ton angle laisse un trou : la ligne n’est pas fermée.",
+  "over": "Ton angle déborde : il dépasse la ligne.",
+  "solution": "L’angle qui manque mesure {v}°.",
+  "description": "Kubo déchire les coins et les aligne. Trouve l’angle qui manque."
 }

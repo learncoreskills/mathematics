@@ -1,4 +1,13 @@
 {
-  "label": "Construis avec le plan",
-  "description": "Lis un plan de dessus de piles de cubes pour trouver la vue de face et le total."
+  "label": "Les trois vues à dessiner",
+  "intro": "Kubo dessine des plans. Dessine ce qu'on voit de chaque côté !",
+  "description": "Dessine les vues de dessus, de face et de côté d'un modèle en cubes.",
+  "goal": "Colorie les cases pour dessiner les vues de dessus, de face et de côté de ce modèle.",
+  "model": "Modèle en cubes",
+  "turn": "Tourne le modèle",
+  "top": "Dessus",
+  "front": "Face",
+  "side": "Côté",
+  "look": "Le modèle tourne pour montrer la vue « {v} ». Vérifie cette grille.",
+  "stamp": "Plan tamponné !"
 }

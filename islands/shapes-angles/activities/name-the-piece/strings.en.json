@@ -1,3 +1,14 @@
 {
-  "label": "Name the Piece"
+  "label": "Quarter Cutter",
+  "intro": "Kubo needs equal pieces of paper. Cut them!",
+  "description": "Cut a square on a grid into equal pieces and name a fraction of it.",
+  "goal": "Cut into {n} equal pieces (tap 2 edge dots). Colour {k}, then tap the fraction.",
+  "goal_star": "Cut into {n} equal pieces, with a cut from the ★. Colour {k}, then tap the fraction.",
+  "undo": "Undo",
+  "colour": "Colour piece {n}",
+  "solution": "{n} equal pieces; the coloured part is {f}.",
+  "praise": "The pieces stack exactly: {f}.",
+  "star": "One cut must start at the star.",
+  "unequal": "Count the grid squares in each piece: {list}.",
+  "count": "The pieces are equal. Colour {k} of the {n}, then pick the fraction."
 }

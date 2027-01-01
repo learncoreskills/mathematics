@@ -1,4 +1,23 @@
 {
-  "label": "Détective des diagonales",
-  "description": "Trie des formes selon leurs diagonales : égales, perpendiculaires, les deux ou aucune."
+  "label": "Bâtons croisés",
+  "intro": "Deux bâtons se croisent comme les diagonales d’un cerf-volant. Règle-les, puis Kubo tend le papier.",
+  "goal_square": "Fais un carré avec deux bâtons de {d} cm.",
+  "goal_rectangle": "Fais un rectangle qui n’est pas un carré, avec des bâtons de {d} cm.",
+  "goal_rhombus": "Fais un losange qui n’est pas un carré. Bâton bleu : {d} cm.",
+  "goal_parallelogram": "Fais un parallélogramme, ni rectangle ni losange. Bleu : {d} cm, rouge : {e} cm.",
+  "goal_kite": "Fais un cerf-volant qui n’est pas un losange. Bâton bleu : {d} cm.",
+  "goal_name": "Que vont former ces bâtons ? Donne le nom le plus précis.",
+  "blue": "Bleu {v} cm",
+  "red_": "Rouge {v} cm",
+  "ang": "Angle {v}°",
+  "c1": "Coupe bleue {v}",
+  "c2": "Coupe rouge {v}",
+  "other": "autre quadrilatère",
+  "sticks": "Deux bâtons croisés : bleu {a} cm, rouge {b} cm, angle {g}°",
+  "cmp": "Tu obtiens : {s}. Bâtons égaux : {a}. Angle droit : {b}. Bleu coupé en deux : {c}. Rouge : {d}.",
+  "clue": "Bâtons égaux : {a}. Angle droit : {b}. Bleu coupé en deux : {c}. Rouge : {d}.",
+  "yesw": "oui",
+  "now": "non",
+  "solution": "On obtient : {s}.",
+  "description": "Deux bâtons se croisent comme les diagonales d’un cerf-volant. Règle-les, puis Kubo tend le papier."
 }

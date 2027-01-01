@@ -1,3 +1,13 @@
 {
-  "label": "Compass and Circle"
+  "label": "Compass Spinner",
+  "intro": "Kubo wants a round window. Open the compass just right, then spin it.",
+  "description": "Set a compass on a ruler to draw a circle of the asked size.",
+  "goal_r": "Draw a window around dot {c} with radius {v} cm.",
+  "goal_d": "Draw a window around dot {c} with diameter {v} cm.",
+  "goal_p": "Draw the circle with centre {c} that goes through point P.",
+  "open": "Open the compass",
+  "paper": "A compass standing on a dot, with a ruler",
+  "got": "Your circle has a radius of {r} cm. Look at the order again.",
+  "praise": "The window opens!",
+  "solution": "radius {r} cm"
 }

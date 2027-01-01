@@ -1,4 +1,18 @@
 {
-  "label": "Trésor et médiatrice",
-  "description": "Colorie toutes les cases à égale distance de deux repères et vois apparaître la médiatrice."
+  "label": "Le trésor et la médiatrice",
+  "intro": "Kubo cherche un trésor. Trace des arcs au compas et des droites, puis creuse où elles se croisent.",
+  "description": "Trouve le trésor avec une médiatrice et une bissectrice sur une carte.",
+  "goal_pathpalm": "Creuse sur le chemin en pointillés, à égale distance des palmiers A et B.",
+  "goal_pathcoast": "Creuse sur le chemin en pointillés, à égale distance des deux côtes.",
+  "goal_two": "Creuse à égale distance des deux palmiers et à égale distance des deux côtes.",
+  "goal_near": "Creuse à égale distance des deux côtes, et plus près du palmier A que du palmier B.",
+  "palms": "Arcs des palmiers",
+  "coasts": "Arcs des côtes",
+  "ruler": "Règle",
+  "dig": "Creuser",
+  "praise": "Un coffre au trésor !",
+  "solution": "Colonne {x}, ligne {y}.",
+  "palmdist": "Jusqu’au palmier A : {a}. Jusqu’au palmier B : {b}.",
+  "coastdist": "Jusqu’aux côtes : {a} et {b}.",
+  "offpath": "Cet endroit n’est pas sur le chemin."
 }

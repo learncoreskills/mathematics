@@ -1,3 +1,24 @@
 {
-  "label": "Nommer les angles"
+  "label": "Fais tourner le bras",
+  "intro": "Une grue de papier attend sur la falaise. Fais tourner son bras pour faire l'angle que Kubo nomme.",
+  "description": "Construis des angles aigus, droits, obtus, plats et rentrants avec un bras qui tourne.",
+  "goal_acute": "Fais un angle aigu.",
+  "goal_right": "Fais un angle droit.",
+  "goal_obtuse": "Fais un angle obtus.",
+  "goal_straight": "Fais un angle plat.",
+  "goal_reflex": "Fais un angle rentrant.",
+  "goal_less": "Fais un angle obtus plus petit que celui de Kubo.",
+  "goal_more": "Fais un angle rentrant plus grand que celui de Kubo.",
+  "goal_pair": "Angle 1 : {a}. Angle 2 : {b}.",
+  "acute": "aigu",
+  "right": "droit",
+  "obtuse": "obtus",
+  "straight": "plat",
+  "reflex": "rentrant",
+  "one": "Angle 1",
+  "two": "Angle 2",
+  "open": "ouvrir",
+  "close": "fermer",
+  "kubo": "L'angle de Kubo",
+  "why": "Compare ton bras avec le coin carré (90°) et la ligne droite (180°)."
 }

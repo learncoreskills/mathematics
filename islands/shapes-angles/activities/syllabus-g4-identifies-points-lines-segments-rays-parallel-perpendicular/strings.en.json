@@ -1,3 +1,19 @@
 {
-  "label": "Lines, Rays and Segments"
+  "label": "Draw the Name",
+  "intro": "Kubo reads a name. Draw it between the pegs, with the right ends.",
+  "description": "Draw segments, lines and rays from their names, then parallels and perpendiculars.",
+  "goal_segment": "Draw the segment {a}{b}.",
+  "goal_line": "Draw the line {a}{b}.",
+  "goal_ray": "Draw the ray {a}{b}.",
+  "goal_par": "Draw a segment from {e} that is parallel to {a}{b}.",
+  "goal_perp": "Draw a segment from {e} that is perpendicular to {a}{b}.",
+  "end": "End at {p}",
+  "dot": "dot",
+  "arrow": "arrow",
+  "tap": "Tap two pegs.",
+  "why": "You drew {what}.",
+  "w_segment": "segment {p}",
+  "w_line": "line {p}",
+  "w_ray": "ray {p}",
+  "w_none": "an unfinished drawing"
 }

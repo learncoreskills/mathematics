@@ -1,4 +1,17 @@
 {
-  "label": "L'arbre des formes",
-  "description": "Trie des formes dans les familles auxquelles elles appartiennent : tout carré est aussi un rectangle et un losange."
+  "label": "Le verger généalogique",
+  "intro": "Kubo dessine la famille des formes. Mets la forme générale en haut et les cas particuliers en dessous.",
+  "goal": "Accroche chaque forme à l’arbre : le général en haut, le particulier en bas.",
+  "tree": "Arbre des formes",
+  "branch": "branche {n}",
+  "r_quadrilateral": "4 côtés",
+  "r_trapezoid": "au moins une paire de côtés parallèles",
+  "r_parallelogram": "deux paires de côtés parallèles",
+  "r_rectangle": "4 angles droits",
+  "r_rhombus": "4 côtés égaux",
+  "r_kite": "deux paires de côtés égaux côte à côte",
+  "r_square": "4 angles droits et 4 côtés égaux",
+  "bad": "Ce qui pend sous le {p} doit avoir {r}. Est-ce le cas du {c} ?",
+  "solution": "Descends chaque branche : chaque enfant garde la règle de son parent.",
+  "description": "Kubo dessine la famille des formes. Mets la forme générale en haut et les cas particuliers en dessous."
 }

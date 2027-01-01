@@ -1,4 +1,19 @@
 {
-  "label": "Angle Chain Puzzle",
-  "description": "Hop from angle to angle on parallel lines, using a different rule at each step."
+  "label": "Rewind the Rails",
+  "intro": "Kubo runs the line backwards. From the last signal, find each earlier angle and the rule that links them.",
+  "description": "Work backwards along a chain of angles, naming the rule at each link.",
+  "goal": "Signal {n} shows {a}°. Rewind: for each link, choose the rule and dial the earlier angle.",
+  "signal": "Signal",
+  "pick": "Rule {a} → {b} ↻",
+  "k_vert": "vertically opposite",
+  "k_line": "straight line",
+  "k_corr": "corresponding",
+  "k_alt": "alternate",
+  "k_co": "co-interior",
+  "s_vert": "they are vertically opposite, so equal",
+  "s_line": "they sit on a straight line, so they add to 180°",
+  "s_corr": "they are corresponding angles, so equal",
+  "s_alt": "they are alternate angles, so equal",
+  "s_co": "they are co-interior angles, so they add to 180°",
+  "broken": "The train derails between signals {a} and {b}: {r}."
 }

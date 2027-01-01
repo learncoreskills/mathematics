@@ -1,4 +1,19 @@
 {
-  "label": "Droites qui se croisent",
-  "description": "Deux droites se croisent : dépose chaque angle à sa place d'angle opposé ou voisin."
+  "label": "Le carrefour qui tourne",
+  "intro": "Fais tourner la route, note les quatre angles dans le carnet de Kubo, puis trouve la règle toujours vraie.",
+  "description": "Fais tourner une route, remplis le carnet et trouve la règle des angles.",
+  "goal": "Tourne la route : ① = {a}°, puis {b}°. Remplis les ? et touche la règle toujours vraie.",
+  "turn": "Tourner",
+  "k_opp": "Les angles opposés sont égaux",
+  "k_all": "Les quatre angles sont égaux",
+  "k_next": "Les angles voisins sont égaux",
+  "k_sum": "Les angles opposés font 180° en tout",
+  "k_both": "Opposés : égaux. Voisins : 180° en tout",
+  "k_swap": "Opposés : 180° en tout. Voisins : égaux",
+  "k_same": "Opposés et voisins sont tous égaux",
+  "s_opp": "Les angles opposés sont égaux.",
+  "s_both": "Les angles opposés sont égaux et les voisins font 180° en tout.",
+  "unseen": "Tourne d’abord la route jusqu’à {a}°.",
+  "w_value": "Regarde cette ligne : les angles opposés sont égaux, et les voisins sur une droite font 180° en tout.",
+  "w_rule": "Regarde cette ligne : {a}°, {b}°, {a}°, {b}°. Ta règle convient-elle ?"
 }

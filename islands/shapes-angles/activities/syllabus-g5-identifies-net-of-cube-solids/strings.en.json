@@ -1,3 +1,11 @@
 {
-  "label": "Nets of Solids"
+  "label": "Net Matchmaker",
+  "intro": "Kubo runs the post office. Send every net to its solid!",
+  "description": "Match each flat net to the solid it folds into.",
+  "goal": "Send each net to the solid it folds into.",
+  "goal_none": "Send each net to its solid. One fits nowhere: None.",
+  "none": "None",
+  "net": "Net {n}",
+  "count": "Count the faces and their shapes: this net has {f}.",
+  "faces": "{s} squares or rectangles, {t} triangles, {p} pentagons"
 }

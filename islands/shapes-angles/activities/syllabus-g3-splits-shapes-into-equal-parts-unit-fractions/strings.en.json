@@ -1,3 +1,19 @@
 {
-  "label": "Equal Parts of Shapes"
+  "label": "Stamp the Slice",
+  "intro": "Kubo bakes. Rebuild the whole cake with one slice.",
+  "description": "Stamp equal slices to fill a cake and name the unit fraction.",
+  "goal": "Turn the slice and stamp until the cake is full. Then say what fraction one slice is.",
+  "goal_which": "Which slice is {f} of the cake?",
+  "one": "One slice",
+  "cake": "Cake outline",
+  "stamp": "Stamp",
+  "lift": "Lift",
+  "turn": "Turn",
+  "ask": "One slice is…",
+  "choice": "Slice {n}",
+  "solution": "{n} equal slices fill the cake, so one slice is 1 out of {n}.",
+  "solution_which": "{f} means the slice fits exactly {n} times in the cake.",
+  "praise": "The whole cake is back: {n} equal parts!",
+  "gaps": "Look for gaps and overlaps: the slices must fill the cake exactly.",
+  "count": "The cake is full. Now count the slices."
 }

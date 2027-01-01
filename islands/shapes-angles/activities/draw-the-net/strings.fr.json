@@ -1,3 +1,19 @@
 {
-  "label": "Dessiner le patron"
+  "label": "Le patron à plier",
+  "intro": "Kubo veut une boîte. Construis son patron !",
+  "description": "Place des faces pour construire le patron d'un cube, d'un pavé, d'une pyramide ou d'un prisme.",
+  "goal_cube": "Termine le patron de ce cube : ajoute les faces qui manquent, puis plie.",
+  "goal_cuboid": "Termine le patron de ce pavé droit, {d}, puis plie.",
+  "goal_pyramid": "Construis le patron de cette pyramide à base carrée de côté {b}, puis plie.",
+  "goal_triprism": "Construis le patron de ce prisme triangulaire de longueur {l}, puis plie.",
+  "faces": "Face à ajouter",
+  "add": "Ajouter la face ici",
+  "first": "Poser la première face",
+  "remove": "Enlever cette face",
+  "net": "Ton patron",
+  "square": "carré",
+  "triangle": "triangle",
+  "rect": "rectangle {s}",
+  "missing": "Il manque encore des faces du solide.",
+  "clash": "La face en pointillés ne va pas au pliage : elle tombe sur une face prise ou n'a pas la bonne taille."
 }

@@ -1,4 +1,10 @@
 {
-  "label": "Le cercle dans la boîte",
-  "description": "Un cercle remplit exactement une boîte : lis la boîte pour trouver son diamètre et son rayon."
+  "label": "La boîte bien ajustée",
+  "intro": "Kubo veut un couvercle rond tout juste ajusté à la boîte. Calcule son rayon et tape-le.",
+  "goal_one": "Une boîte carrée mesure {s} cm de large. Quel rayon pour un couvercle tout juste ajusté ?",
+  "goal_two": "Deux couvercles égaux remplissent juste une boîte de {s} cm de long, côte à côte. Quel est le rayon d’un seul ?",
+  "box": "Boîte de {s} cm de large",
+  "close": "Ton couvercle : rayon {r} cm, donc {d} cm de large.",
+  "solution": "Le rayon est de {r} cm.",
+  "description": "Kubo veut un couvercle rond tout juste ajusté à la boîte. Calcule son rayon et tape-le."
 }

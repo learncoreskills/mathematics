@@ -1,3 +1,20 @@
 {
-  "label": "Corner Checker Hunt"
+  "label": "Quarter Turn Tour",
+  "intro": "Pip the paper penguin only turns on the spot. Give turn cards so Pip faces each place in order.",
+  "description": "Use quarter, half and three-quarter turns to face places on a map.",
+  "goal_1": "Turn Pip to face {a}.",
+  "goal_2": "Turn Pip to face {a}, then {b}.",
+  "goal_3": "Turn Pip to face {a}, then {b}, then {c}.",
+  "once": "Each card can be used only once.",
+  "tree": "the tree",
+  "house": "the house",
+  "boat": "the boat",
+  "flag": "the flag",
+  "L": "quarter left",
+  "R": "quarter right",
+  "H": "half turn",
+  "T": "three quarters right",
+  "cards": "Turn cards",
+  "route": "Your turns. Tap one to remove it.",
+  "why": "Watch Pip turn: each wedge is one of your turns."
 }

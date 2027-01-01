@@ -1,3 +1,14 @@
 {
-  "label": "Regular or Irregular?"
+  "label": "Why Not Regular?",
+  "intro": "Kubo's cutter is broken. Say what is wrong with each badge.",
+  "description": "Read the side and angle marks of each badge and say why it is or is not regular.",
+  "goal": "Tap a badge, then its reason. Same ticks: same length. Same arcs: same angle.",
+  "badge": "Badge {n}: {reason}",
+  "regular": "It is regular",
+  "sides": "Sides differ",
+  "angles": "Angles differ",
+  "both": "Both differ",
+  "none": "no reason yet",
+  "look": "Badge {n}: compare its ticks, then its arcs.",
+  "praise": "All the badges are pinned!"
 }

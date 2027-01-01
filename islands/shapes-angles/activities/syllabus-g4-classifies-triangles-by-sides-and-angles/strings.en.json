@@ -1,3 +1,15 @@
 {
-  "label": "Classifying Triangles"
+  "label": "Gallery Slip-ups",
+  "intro": "Kubo wrote the plaques, and some are wrong. Fix every wrong one.",
+  "description": "Name triangles by their sides and angles and correct wrong labels.",
+  "goal": "Tap each wrong plaque and choose the right name.",
+  "equilateral": "equilateral",
+  "isosceles": "isosceles",
+  "scalene": "scalene",
+  "acute": "acute",
+  "right": "right",
+  "obtuse": "obtuse",
+  "both": "{ang} {side}",
+  "frame": "frame {n}",
+  "why": "Equal sides have the same marks. A square mark is a right angle; an obtuse angle is wider than a square corner."
 }

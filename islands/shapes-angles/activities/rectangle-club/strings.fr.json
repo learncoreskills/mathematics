@@ -1,3 +1,12 @@
 {
-  "label": "Le club des rectangles"
+  "label": "La porte du club rectangle",
+  "intro": "Kubo garde la porte du club des rectangles. Aide-le !",
+  "description": "Fais entrer les rectangles au club et renvoie les autres formes.",
+  "goal": "Seuls les rectangles peuvent entrer. Pour chaque forme, touche « Oui » ou « Non ».",
+  "door": "Club des rectangles",
+  "out": "Non",
+  "shape": "Forme {n}",
+  "rule": "Un rectangle a 4 angles droits. Un carré est aussi un rectangle.",
+  "praise": "La musique démarre : tous les invités sont des rectangles !",
+  "in": "Oui"
 }

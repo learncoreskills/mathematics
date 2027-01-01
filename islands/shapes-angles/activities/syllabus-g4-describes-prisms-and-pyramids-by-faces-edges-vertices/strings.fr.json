@@ -1,3 +1,25 @@
 {
-  "label": "Prismes et pyramides"
+  "label": "Détective des solides",
+  "intro": "Kubo a perdu un solide. Lis les indices, tourne les suspects et retrouve-le.",
+  "description": "Trouve le solide qui correspond aux indices sur ses faces, ses arêtes et ses sommets.",
+  "goal": "Trouve le solide qui respecte tous les indices.",
+  "turn": "Tourner le solide {n}",
+  "pick": "Suspect {n}",
+  "faces": "{n} faces",
+  "edges": "{n} arêtes",
+  "vertices": "{n} sommets",
+  "has3": "a une face triangulaire",
+  "has4": "a une face à quatre côtés",
+  "has5": "a une face pentagonale",
+  "has6": "a une face hexagonale",
+  "count3": "{n} faces triangulaires",
+  "count4": "{n} faces à quatre côtés",
+  "count5": "{n} faces pentagonales",
+  "count6": "{n} faces hexagonales",
+  "one3": "{n} face triangulaire",
+  "one4": "{n} face à quatre côtés",
+  "one5": "{n} face pentagonale",
+  "one6": "{n} face hexagonale",
+  "yours": "Le tien a {f} faces, {e} arêtes et {v} sommets. Vérifie chaque indice.",
+  "praise": "Affaire classée !"
 }

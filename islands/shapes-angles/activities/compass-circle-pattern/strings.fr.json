@@ -1,3 +1,16 @@
 {
-  "label": "Motif au compas"
+  "label": "Deux arcs se croisent",
+  "intro": "Kubo trace une charpente au compas.",
+  "description": "Règle deux rayons du compas pour que les arcs se croisent et forment le triangle.",
+  "goal_iso": "Construis le triangle : AC = BC = {a} cm sur la base AB = {b} cm.",
+  "goal_sca": "Construis le triangle : AC = {a} cm et BC = {c} cm sur la base AB = {b} cm.",
+  "goal_equi": "Construis un triangle équilatéral de côté {b} cm sur la base AB.",
+  "goal_legs": "Construis sur AB = {b} cm un triangle isocèle dont les deux côtés égaux mesurent {a} cm.",
+  "radius": "Rayon depuis {p}",
+  "swing": "Tracer depuis {p}",
+  "crossing": "Touche le croisement",
+  "drawing": "Base AB avec les arcs du compas",
+  "tap": "Trace les deux arcs, puis touche un croisement.",
+  "measure": "Mesuré : AC = {a} cm, BC = {c} cm. Chaque rayon est un côté.",
+  "apart": "Les arcs ne se touchent pas. Chaque rayon est un côté."
 }

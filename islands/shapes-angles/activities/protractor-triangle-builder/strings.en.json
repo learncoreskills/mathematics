@@ -1,4 +1,18 @@
 {
-  "label": "Build the Triangle",
-  "description": "Put the steps of drawing a triangle from a side and two angles in the right order."
+  "label": "Angle then Side",
+  "intro": "Kubo orders a roof. Build it exactly!",
+  "description": "Set a base, an angle and a length to build the triangle that was ordered.",
+  "goal_right": "Order: base {b} cm, a right angle at A, then {s} cm along the ray.",
+  "goal_any": "Order: base {b} cm, an angle of {a} at A, then {s} cm along the ray.",
+  "goal_two": "Order: base {b} cm, an angle of {a} at A and an angle of {c} at B.",
+  "base": "Base (cm)",
+  "angleA": "Angle at A",
+  "angleB": "Angle at B",
+  "side": "Side (cm)",
+  "roof": "Your triangle",
+  "close": "The dotted roof is the order. Check: {w}.",
+  "w_base": "the base",
+  "w_angle": "the angle at A",
+  "w_angleB": "the angle at B",
+  "w_side": "the side length"
 }

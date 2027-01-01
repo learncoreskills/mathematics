@@ -1,3 +1,14 @@
 {
-  "label": "Triangles by Sides"
+  "label": "Side Sorting Slides",
+  "intro": "Kubo waits below the slides. Send each triangle down the chute that fits its sides.",
+  "description": "Sort triangles by their sides: equilateral, isosceles or scalene.",
+  "goal": "Tap a triangle, then its slide.",
+  "equilateral": "3 equal sides: equilateral",
+  "isosceles": "exactly 2 equal: isosceles",
+  "scalene": "no equal sides: scalene",
+  "card": "triangle {n}",
+  "s_equilateral": "equilateral",
+  "s_isosceles": "isosceles",
+  "s_scalene": "scalene",
+  "why": "Lay the sides side by side like sticks and look for equal lengths."
 }

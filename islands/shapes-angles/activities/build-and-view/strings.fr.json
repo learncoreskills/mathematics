@@ -1,3 +1,16 @@
 {
-  "label": "Construire et observer"
+  "label": "Construire d’après les vues",
+  "intro": "Kubo a perdu la maquette mais gardé trois photos. Reconstruis-la avec des cubes.",
+  "description": "Construis un assemblage de cubes qui correspond aux vues de dessus, de face et de côté.",
+  "goal": "Construis un modèle qui donne ces trois photos.",
+  "top": "de dessus",
+  "front": "de face",
+  "side": "de droite",
+  "add": "+ poser un cube",
+  "remove": "− enlever un cube",
+  "mat": "Tapis de construction, l’avant en bas",
+  "cell": "Case {c} de la rangée {r} : {h} cubes",
+  "frontLabel": "▲ avant",
+  "yours": "Tes photos",
+  "why": "Compare tes photos en pointillés avec celles de Kubo."
 }

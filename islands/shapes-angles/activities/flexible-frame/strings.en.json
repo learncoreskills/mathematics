@@ -1,4 +1,18 @@
 {
   "label": "Flexible Frame",
-  "description": "Sort braced frames into rigid and wobbly: triangles hold their shape."
+  "intro": "Kubo’s gate sags. Add struts until every part holds its shape.",
+  "description": "Brace stick frames with diagonal struts so that they stay rigid.",
+  "goal_one": "Make the gate firm with 1 more strut. Tap two corners to add it.",
+  "goal_build": "Make the gate firm with {n} more struts. Tap two corners to add one.",
+  "goal_pick": "Tap every frame that is firm.",
+  "corner": "Corner {p}",
+  "struts": "Struts: {a} of {b}",
+  "frame": "Frame {n}",
+  "praise": "The gate swings firm!",
+  "solution": "Firm: {n}.",
+  "firm": "Frame {n} is firm: its struts hold every corner.",
+  "sags": "Frame {n} still sags somewhere.",
+  "more": "The gate still sags: there is a strut to add.",
+  "hole": "It still sags at the red hole, which has more than 3 sides.",
+  "loose": "One part has too many struts and another can still move."
 }

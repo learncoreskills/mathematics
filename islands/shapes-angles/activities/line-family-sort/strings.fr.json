@@ -1,3 +1,11 @@
 {
-  "label": "La famille des droites"
+  "label": "Les photos de famille des droites",
+  "intro": "Kubo fait un album de famille. Donne à chaque figure sa famille et son nom.",
+  "description": "Distingue segments, demi-droites et droites et nomme-les avec leurs points.",
+  "goal": "Encadre chaque photo : touche une figure, sa famille, puis son nom.",
+  "segment": "segment",
+  "ray": "demi-droite",
+  "line": "droite",
+  "fig": "Figure {n}",
+  "why": "Regarde les bouts : un point arrête, une flèche continue. Une demi-droite se nomme à partir de son origine."
 }

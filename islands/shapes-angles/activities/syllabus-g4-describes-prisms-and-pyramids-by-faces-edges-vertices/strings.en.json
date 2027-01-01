@@ -1,3 +1,25 @@
 {
-  "label": "Prisms and Pyramids"
+  "label": "Solid Detective",
+  "intro": "Kubo lost a solid. Read the clues, turn the suspects and find it.",
+  "description": "Find the solid that matches clues about its faces, edges and vertices.",
+  "goal": "Find the solid that matches every clue.",
+  "turn": "Turn solid {n}",
+  "pick": "Suspect {n}",
+  "faces": "{n} faces",
+  "edges": "{n} edges",
+  "vertices": "{n} vertices",
+  "has3": "has a triangle face",
+  "has4": "has a four-sided face",
+  "has5": "has a pentagon face",
+  "has6": "has a hexagon face",
+  "count3": "{n} triangle faces",
+  "count4": "{n} four-sided faces",
+  "count5": "{n} pentagon faces",
+  "count6": "{n} hexagon faces",
+  "one3": "{n} triangle face",
+  "one4": "{n} four-sided face",
+  "one5": "{n} pentagon face",
+  "one6": "{n} hexagon face",
+  "yours": "Yours has {f} faces, {e} edges and {v} vertices. Check each clue.",
+  "praise": "Case closed!"
 }
