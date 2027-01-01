@@ -1,3 +1,10 @@
 {
-  "label": "Brackets First"
+  "label": "Bubble First",
+  "intro": "Brackets are done first. Compare with no brackets.",
+  "description": "Brackets are done first. Compare with no brackets.",
+  "goal": "Tap the sign you do first. Then fill the three boxes.",
+  "sign": "Do {s} first",
+  "inner": "In the bubble: {v}",
+  "first": "The bubble is done first. Look at the crates.",
+  "count": "Count the crates group by group."
 }

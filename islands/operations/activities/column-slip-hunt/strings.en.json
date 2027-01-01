@@ -1,4 +1,9 @@
 {
-  "label": "Column Slip Hunt",
-  "description": "Sort worked decimal sums into the ones that are right and the ones with a slip."
+  "label": "Fill the Gauge",
+  "intro": "Fill the holes in the tide gauge sum.",
+  "description": "Fill the holes in the tide gauge sum.",
+  "goal": "Fill every hole so the column is right.",
+  "hole": "Hole",
+  "carry": "Carry, column",
+  "total": "Check the lit columns, from the right."
 }

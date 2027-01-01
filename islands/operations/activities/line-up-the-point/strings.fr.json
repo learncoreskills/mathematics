@@ -1,3 +1,10 @@
 {
-  "label": "Aligner le point"
+  "label": "Les zéros de remplissage",
+  "intro": "Glisse les nombres pour aligner les rangs sur la virgule, puis calcule.",
+  "description": "Aligne les décimaux avant d'additionner ou de soustraire.",
+  "goal": "{e} : aligne les rangs, puis écris le résultat.",
+  "left": "Glisser le nombre {n} à gauche",
+  "right": "Glisser le nombre {n} à droite",
+  "zero": "Ajouter un zéro au nombre {n}",
+  "clue": "Les unités sous les unités, les dixièmes sous les dixièmes. La virgule reste sur le pont."
 }

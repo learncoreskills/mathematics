@@ -1,3 +1,10 @@
 {
-  "label": "Chunking"
+  "label": "Fill the Plot",
+  "intro": "Plant strips in the garden, then say how wide it is.",
+  "description": "Divide by building a width with strips of ten, two and one.",
+  "goal": "A garden of {area} squares is {h} squares high. How wide is it?",
+  "remove": "Remove a strip",
+  "width": "Width:",
+  "garden": "The garden",
+  "used": "{h} × {w} = {used}. The garden is {area}."
 }

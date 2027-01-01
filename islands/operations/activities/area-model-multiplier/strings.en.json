@@ -1,3 +1,13 @@
 {
-  "label": "Area Model Multiplier"
+  "label": "Cut the Island",
+  "intro": "Cut the island at the tens, then work out each field.",
+  "description": "Cut the island at the tens, then work out each field.",
+  "goal": "Mossu's island is {a} by {b}. Cut both sides at the tens, type each field, then the whole.",
+  "field": "Field {n}",
+  "total": "Whole island: {v}",
+  "cut_x": "Move the cut across",
+  "cut_y": "Move the cut down",
+  "tens": "Move each cut so one part is a full number of tens.",
+  "sum": "The fields are right. Add them again.",
+  "rows": "Count the dashed field in rows: {r} rows of {c}."
 }

@@ -1,3 +1,10 @@
 {
-  "label": "Regroup the Factors"
+  "label": "Break and Regroup",
+  "intro": "Break tiles and fuse them to make round numbers.",
+  "description": "Regroup factors to multiply the easy way.",
+  "goal": "What is {expr}? Break and fuse the tiles to make it easy.",
+  "tap": "Tap a tile to break it, or tap two tiles to fuse them.",
+  "product": "Product:",
+  "reset": "Start again",
+  "hint": "Make a round number first: {a} × {b} = {c}."
 }

@@ -1,3 +1,11 @@
 {
-  "label": "Inverse Detective"
+  "label": "Two Suspects",
+  "intro": "Two sailors give different answers. Estimate, rule one out, then check the other by working backwards.",
+  "description": "Check answers by rounding and with the opposite operation.",
+  "goal": "{e} = ? Tap the sailor who must be wrong. Then check the other answer: type (that answer {c}).",
+  "a": "Ana",
+  "b": "Bo",
+  "ra": "First rounded",
+  "rb": "Second rounded",
+  "clue": "Estimate: about {e}. Work backwards: {w}."
 }

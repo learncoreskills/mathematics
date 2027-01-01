@@ -1,3 +1,10 @@
 {
-  "label": "Partial Products Sum"
+  "label": "Boat Race Totals",
+  "intro": "Send each boat to its parts, then add them all.",
+  "description": "Send each boat to its parts, then add them all.",
+  "goal": "For {a} × {b}: tap a boat, then its pair of parts. Then type the total.",
+  "goal_blank": "For {a} × {b}: one boat is empty, type its number. Dock every boat, then type the total.",
+  "total": "Total: {v}",
+  "sum": "Every boat is home. Add the four again.",
+  "array": "Look at the dashed dock: {r} rows of {c}."
 }

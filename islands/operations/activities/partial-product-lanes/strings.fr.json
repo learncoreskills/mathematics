@@ -1,3 +1,13 @@
 {
-  "label": "Couloirs des produits partiels"
+  "label": "Décale la voie",
+  "intro": "Deux voies de cargaison : les unités et les dizaines. Remplis-les, puis additionne.",
+  "description": "Multiplie par un nombre à deux chiffres avec deux produits partiels.",
+  "goal": "{e} : remplis la voie des unités, remplis et décale celle des dizaines, puis écris le total.",
+  "l1": "× {d}",
+  "l2": "× dizaines",
+  "l3": "Total",
+  "more": "Ajouter un zéro à la voie des dizaines",
+  "less": "Enlever un zéro à la voie des dizaines",
+  "zeros": "Zéros de la voie des dizaines : {z}",
+  "clue": "La voie des dizaines, c'est × {t} et non × {d} : il faut un zéro à la fin."
 }

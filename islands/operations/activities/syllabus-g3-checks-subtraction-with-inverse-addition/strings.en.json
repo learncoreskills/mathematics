@@ -1,3 +1,9 @@
 {
-  "label": "Checking Subtraction with Addition"
+  "label": "Round and Judge",
+  "intro": "Round to hundreds to spot the true claim.",
+  "description": "Round to hundreds to spot the true claim.",
+  "goal": "{e}: round both numbers to hundreds, take away, then tap the close flag.",
+  "quick": "Quick difference:",
+  "close": "Which rumour is close?",
+  "rounded": "{a} is near {ra} and {b} is near {rb}."
 }

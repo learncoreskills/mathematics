@@ -1,3 +1,11 @@
 {
-  "label": "Division longue et restes"
+  "label": "Essaie le chiffre",
+  "intro": "Construis l'échelle des multiples, puis écris le quotient chiffre par chiffre.",
+  "description": "Construis l'échelle des multiples, puis écris le quotient chiffre par chiffre.",
+  "goal": "Calcule {e}. Écris chaque chiffre du quotient et le reste.",
+  "q": "Chiffre du quotient",
+  "r": "Reste",
+  "row": "Ajouter un barreau",
+  "big": "{e} est trop grand : cela dépasse {t}.",
+  "small": "Un autre groupe de {d} rentre encore."
 }

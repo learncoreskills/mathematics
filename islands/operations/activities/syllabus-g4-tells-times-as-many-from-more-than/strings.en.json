@@ -1,3 +1,14 @@
 {
-  "label": "Times As Many or More Than?"
+  "label": "Bar Builder",
+  "intro": "Build two block bars that match the story.",
+  "description": "Build bars for times as many and for more than.",
+  "goal": "Build the bars that match the story.",
+  "times_total": "{a} has {k} times as many shells as {b}. Together they have {t}.",
+  "more_total": "{a} has {d} more shells than {b}. Together they have {t}.",
+  "times_one": "{b} has {s} shells. {a} has {k} times as many.",
+  "more_one": "{b} has {s} shells. {a} has {d} more than {b}.",
+  "names": "Mia,Leo|Noa,Sam|Ana,Tom|Lina,Eli|Zoe,Max|Iris,Paul",
+  "shells": "{name}",
+  "copies": "Copy {b}'s bar {k} times along {a}'s bar.",
+  "gap": "{a}'s bar is {b}'s bar and {d} more."
 }

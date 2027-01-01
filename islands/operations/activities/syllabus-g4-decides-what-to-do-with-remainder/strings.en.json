@@ -1,3 +1,21 @@
 {
-  "label": "What About the Remainder?"
+  "label": "Stranded on the Pier",
+  "intro": "Decide how many boats or boxes you need.",
+  "description": "Decide what to do with the remainder: one more, or only the full ones.",
+  "goal": "Add or take away containers, then press Check.",
+  "all_boats": "{n} children cross. A boat holds {d}. Everyone must go. How many boats?",
+  "all_vans": "{n} children go to the beach. A van holds {d}. Nobody stays behind. How many vans?",
+  "all_tables": "{n} sailors eat. A table seats {d}. Everyone sits. How many tables?",
+  "all_crates": "{n} shells must be packed. A crate holds {d}. Every shell goes in. How many crates?",
+  "full_eggs": "{n} eggs, {d} to a box. How many boxes can be filled?",
+  "full_apples": "{n} apples, {d} to a bag. How many full bags?",
+  "full_flowers": "{n} flowers, {d} to a bunch. How many whole bunches?",
+  "full_ropes": "A rope of {n} metres is cut into pieces of {d} metres. How many full pieces?",
+  "last_boats": "{n} children cross. A boat holds {d}. Everyone goes. How many boats, and how many children in the last boat?",
+  "last_vans": "{n} children ride. A van holds {d}. How many vans, and how many in the last van?",
+  "last_crates": "{n} shells are packed, {d} to a crate. How many crates, and how many shells in the last crate?",
+  "last_tables": "{n} sailors sit, {d} to a table. How many tables, and how many at the last table?",
+  "containers": "Containers",
+  "lastq": "In the last one:",
+  "load": "Loaded: {shown}. Look at who is left, or which one is not full."
 }

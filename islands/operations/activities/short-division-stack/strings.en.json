@@ -1,3 +1,9 @@
 {
-  "label": "Short Division Stack"
+  "label": "Multiply It Back",
+  "intro": "Three islanders give an answer to a division. Multiply an answer back to see if it rebuilds the number.",
+  "description": "Check a division by multiplying the answer back.",
+  "goal": "{n} ÷ {d}: tap an islander, type their answer × {d}. Choose the one that rebuilds {n}.",
+  "isle": "Islander {i}",
+  "sum": "{q} × {d} = {v}, not {n}.",
+  "calc": "{q} × {d} = {v}. Check your multiplication."
 }

@@ -1,4 +1,10 @@
 {
-  "label": "Puzzle des puissances",
-  "description": "Les mêmes nombres avec des parenthèses ailleurs : associe chaque expression à sa valeur."
+  "label": "Duel de puissances",
+  "intro": "Deux drapeaux s'affrontent. Calcule les deux, puis dis lequel est le plus grand.",
+  "description": "Deux drapeaux s'affrontent. Calcule les deux, puis dis lequel est le plus grand.",
+  "goal": "Calcule le drapeau A et le drapeau B. Lequel est le plus grand ?",
+  "a": "A est plus grand",
+  "b": "B est plus grand",
+  "eq": "Égaux",
+  "first": "Premiers calculs : {a} et {b}."
 }

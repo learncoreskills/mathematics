@@ -1,4 +1,13 @@
 {
-  "label": "Index Law Slip Hunt",
-  "description": "Hunt the slips among products of powers with the same base."
+  "label": "Split the Power",
+  "intro": "Crack the rock: find every way to split its power into two powers.",
+  "description": "Crack the rock: find every way to split its power into two powers.",
+  "goal": "Find every way to write {e} as two powers multiplied. Swapped pairs count once.",
+  "goal_false": "One split of {e} in the list is wrong. Remove it and find every right one.",
+  "first": "First power",
+  "second": "Second power",
+  "add": "Add split",
+  "remove": "Remove",
+  "count": "{s} holds {n} factors, not {e}.",
+  "missing": "An empty slot shows each split still missing."
 }

@@ -1,4 +1,12 @@
 {
-  "label": "Scaling Machine",
-  "description": "Scale decimals into whole numbers, multiply, then scale back to find a decimal product."
+  "label": "Scale Gates",
+  "intro": "Push decimals through the ×10 gates, multiply, then come back.",
+  "description": "Push decimals through the ×10 gates, multiply, then come back.",
+  "goal": "Find {e}. Open ×10 gates, then shrink back with ÷10.",
+  "prod": "Whole product",
+  "res": "Result",
+  "back": "÷10 gates",
+  "undo": "Undo",
+  "gates": "{g} gates went in, so {g} gates must come out.",
+  "mult": "First make {e} right, then shrink it."
 }

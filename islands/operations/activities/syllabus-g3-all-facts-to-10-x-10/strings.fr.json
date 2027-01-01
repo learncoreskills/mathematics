@@ -1,3 +1,8 @@
 {
-  "label": "Toutes les tables jusqu'à 10 x 10"
+  "label": "Complète la grille",
+  "intro": "Remplis les trois cases cachées de la table.",
+  "description": "Remplis les trois cases cachées de la table.",
+  "goal": "Remplis les trois cases cachées de Mossu. Touche une case pleine pour voir le pas.",
+  "step": "{e} = {v}. Une rangée de plus ajoute {c}.",
+  "more": "{e} = {v}, puis encore une rangée de {c}."
 }

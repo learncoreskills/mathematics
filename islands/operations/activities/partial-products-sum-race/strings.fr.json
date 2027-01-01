@@ -1,3 +1,10 @@
 {
-  "label": "Course des produits partiels"
+  "label": "La course des bateaux",
+  "intro": "Envoie chaque bateau vers ses parties, puis additionne tout.",
+  "description": "Envoie chaque bateau vers ses parties, puis additionne tout.",
+  "goal": "Pour {a} × {b} : touche un bateau, puis sa paire. Puis écris le total.",
+  "goal_blank": "Pour {a} × {b} : un bateau est vide, écris son nombre. Amarre chaque bateau, puis écris le total.",
+  "total": "Total : {v}",
+  "sum": "Tous les bateaux sont arrivés. Additionne les quatre encore.",
+  "array": "Regarde le quai en pointillés : {r} rangées de {c}."
 }

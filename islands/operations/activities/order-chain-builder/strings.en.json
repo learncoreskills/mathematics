@@ -1,4 +1,7 @@
 {
-  "label": "Order Chain Builder",
-  "description": "Put the steps of a calculation in the order you would do them."
+  "label": "Missing Link",
+  "intro": "The anchor chain lost a link. Find the missing number so the anchor holds.",
+  "description": "The anchor chain lost a link. Find the missing number so the anchor holds.",
+  "goal": "Which number is the missing link in {e}?",
+  "with": "With your link, {c} makes {v}, not {t}."
 }

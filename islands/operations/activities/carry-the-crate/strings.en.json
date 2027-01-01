@@ -1,3 +1,12 @@
 {
-  "label": "Carry the Crate"
+  "label": "Carry the Crate",
+  "intro": "Add the two crate stacks, column by column. Use the small boxes for the crates you carry.",
+  "description": "Add big numbers in columns and carry from one column to the next.",
+  "goal": "Add the two stacks. Fill each column, then press Check.",
+  "col": "Column {p}: {sum} = {total}. Write {d}, carry {c}.",
+  "col0": "Column {p}: {sum} = {total}. Write {d}.",
+  "u1": "of ones",
+  "u10": "of tens",
+  "u100": "of hundreds",
+  "u1000": "of thousands"
 }

@@ -1,3 +1,7 @@
 {
-  "label": "3-Digit by 1-Digit Multiplication"
+  "label": "Carry Up the Column",
+  "intro": "Multiply column by column and carry on the crane board.",
+  "description": "Multiply a big number by one digit in columns.",
+  "goal": "Lift the load: {e}. Write the answer, and the carries above.",
+  "clue": "Start at the ones. {w}"
 }

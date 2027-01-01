@@ -1,3 +1,13 @@
 {
-  "label": "Partial Product Lanes"
+  "label": "Shift the Lane",
+  "intro": "Two cargo lanes: the ones lane and the tens lane. Fill them, then add.",
+  "description": "Multiply by a two-digit number with two partial products.",
+  "goal": "{e}: fill the ones lane, fill and shift the tens lane, then type the total.",
+  "l1": "× {d}",
+  "l2": "× tens",
+  "l3": "Total",
+  "more": "Add a placeholder zero to the tens lane",
+  "less": "Remove a zero from the tens lane",
+  "zeros": "Tens lane zeros: {z}",
+  "clue": "The tens lane is × {t}, not × {d}: it needs a zero at the end."
 }

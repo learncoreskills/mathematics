@@ -1,3 +1,9 @@
 {
-  "label": "Bracket Bonanza"
+  "label": "Bracket Placer",
+  "intro": "Carry the brackets to the right place.",
+  "description": "Place brackets to reach the target.",
+  "goal": "Put brackets so that it makes {target}. Tap the first number inside, then the last.",
+  "number": "Number",
+  "worked": "Your brackets make {v}.",
+  "broken": "Those brackets give a step that is not a whole number of 0 or more."
 }

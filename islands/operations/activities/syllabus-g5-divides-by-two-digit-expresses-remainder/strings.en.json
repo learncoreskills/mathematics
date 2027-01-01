@@ -1,3 +1,11 @@
 {
-  "label": "Long Division & Remainders"
+  "label": "Test the Digit",
+  "intro": "Build the times ladder, then write the quotient one digit at a time.",
+  "description": "Build the times ladder, then write the quotient one digit at a time.",
+  "goal": "Divide {e}. Write each quotient digit and the remainder.",
+  "q": "Quotient digit",
+  "r": "Remainder",
+  "row": "Add a ladder step",
+  "big": "{e} is too big: it goes over {t}.",
+  "small": "Another group of {d} still fits."
 }

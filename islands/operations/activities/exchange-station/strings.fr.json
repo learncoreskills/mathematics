@@ -1,3 +1,7 @@
 {
-  "label": "La station d'échange"
+  "label": "Nouveaux chiffres",
+  "intro": "Soustrais colonne par colonne. Quand un chiffre est trop petit, échange avec la colonne voisine et écris les nouveaux chiffres dans les petites cases.",
+  "description": "Soustrais de grands nombres en colonnes avec des échanges.",
+  "goal": "Soustrais. Écris tes nouveaux chiffres dans les petites cases, puis la réponse.",
+  "same": "Après les échanges, {a} vaut toujours {parts}."
 }

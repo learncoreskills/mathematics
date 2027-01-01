@@ -1,4 +1,13 @@
 {
-  "label": "Binomial Area Lab",
-  "description": "Build the rectangle of (x + p)(x + q) and read its four area parts."
+  "label": "Tile Rectangle Lab",
+  "intro": "Tile the beacon floor, then count the tiles of each kind.",
+  "description": "Tile the beacon floor, then count the tiles of each kind.",
+  "goal": "The floor is x + {a} by x + {b}. How many of each tile does it need?",
+  "goal_back": "The tiles make {t}. What are the two sides?",
+  "tool_sq": "Square tile x squared",
+  "tool_bar": "Strip tile x",
+  "tool_one": "Small tile 1",
+  "tool_off": "Remove a tile",
+  "look": "Count the big square, the strips and the small squares.",
+  "makes": "Your sides make {v}."
 }

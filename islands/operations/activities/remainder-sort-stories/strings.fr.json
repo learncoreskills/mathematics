@@ -1,3 +1,22 @@
 {
-  "label": "Histoires de restes"
+  "label": "Un de plus ou on laisse",
+  "intro": "Embarque chaque histoire sur le bon bateau : un de plus, ou on laisse le reste. Puis donne la réponse.",
+  "description": "Décide quoi faire du reste dans trois histoires.",
+  "goal": "Trois histoires : choisis le bateau et écris la réponse de chacune.",
+  "up": "⛵ un de plus",
+  "down": "🛶 on laisse",
+  "story": "Histoire {n}",
+  "clue": "Histoire {k} : {n} ÷ {d} = {q}, reste {r}. Le reste a-t-il besoin de sa propre place ?",
+  "u1": "{n} enfants, {d} par table. Combien de tables faut-il ?",
+  "u2": "{n} œufs, {d} par boîte. Combien de boîtes pour tous les ranger ?",
+  "u3": "{n} marins, {d} par barque. Combien de barques faut-il ?",
+  "u4": "{n} colis, le camion en prend {d}. Combien de voyages faut-il ?",
+  "u5": "{n} autocollants, {d} par page. Combien de pages faut-il ?",
+  "u6": "{n} campeurs, {d} par tente. Combien de tentes faut-il ?",
+  "d1": "{n} pommes, {d} par sac. Combien de sacs pleins ?",
+  "d2": "{n} œufs, {d} par boîte. Combien de boîtes pleines ?",
+  "d3": "{n} pièces, un billet coûte {d} pièces. Combien de billets peux-tu acheter ?",
+  "d4": "{n} joueurs, des équipes d'exactement {d}. Combien d'équipes ?",
+  "d5": "{n} m de corde, coupés en bouts de {d} m. Combien de bouts entiers ?",
+  "d6": "{n} perles, un bracelet en prend {d}. Combien de bracelets peut-on finir ?"
 }

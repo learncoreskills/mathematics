@@ -1,3 +1,15 @@
 {
-  "label": "Subtraction Error Hunt"
+  "label": "Bead Rail Trader",
+  "intro": "Sell beads from the rails. Unpack one bead into ten when a rail runs short.",
+  "description": "Subtract with bead rails, trading across zeros.",
+  "goal": "The rails hold {a}. Take off {b} beads, then type what is left.",
+  "off": "Take one off the {p} rail",
+  "unpack": "Unpack one of the {p} into ten",
+  "p3": "thousands",
+  "p2": "hundreds",
+  "p1": "tens",
+  "p0": "ones",
+  "left": "Left:",
+  "reset": "Start the rails again",
+  "col": "Column by column: {c}."
 }

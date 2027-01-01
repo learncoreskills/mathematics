@@ -1,4 +1,12 @@
 {
-  "label": "Le bandit des parenthèses",
-  "description": "Attrape l'erreur dans un calcul résolu avec des négatifs et des parenthèses."
+  "label": "Les sacs du bandit",
+  "intro": "Ouvre les sacs du crabe voleur : calcule la parenthèse, puis multiplie.",
+  "description": "Ouvre les sacs du crabe voleur : calcule la parenthèse, puis multiplie.",
+  "goal": "Combien vaut le butin {e} ? Donne le sac dans la parenthèse, puis le butin.",
+  "goal_two": "Combien vaut le butin {e} ? Donne chaque sac, puis tout le butin.",
+  "bag": "Sac",
+  "loot": "Butin",
+  "inside": "Calcule d'abord la parenthèse. Un signe moins montre une valeur sous zéro.",
+  "jump": "{n} sauts de {v}. Un moins devant la parenthèse retourne les sauts.",
+  "sum": "Calcule chaque série de sauts, puis ajoute les deux butins."
 }

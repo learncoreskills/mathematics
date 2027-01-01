@@ -1,3 +1,9 @@
 {
-  "label": "Course de l'ordre des opérations"
+  "label": "Les cases à signes",
+  "intro": "Mets des signes dans les cases pour ouvrir la porte.",
+  "description": "Choisis les signes pour atteindre le nombre visé.",
+  "goal": "Mets un signe dans chaque case pour faire {target}. × et ÷ d'abord.",
+  "slot": "Case à signe",
+  "worked": "× et ÷ d'abord : tes signes font {v}, pas {target}.",
+  "broken": "Avec ces signes, une étape ne donne pas un nombre entier positif ou nul."
 }

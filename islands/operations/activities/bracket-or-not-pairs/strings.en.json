@@ -1,3 +1,9 @@
 {
-  "label": "Bracket or Not?"
+  "label": "Same or Different?",
+  "intro": "Do the brackets change the answer?",
+  "description": "Do the brackets change the answer?",
+  "goal": "Put each pair in Same value or Different value.",
+  "same": "Same",
+  "diff": "Different",
+  "work": "Look at each step, then move the cards."
 }

@@ -1,3 +1,7 @@
 {
-  "label": "Multiplier un nombre à trois chiffres"
+  "label": "Retenue dans la colonne",
+  "intro": "Multiplie colonne par colonne et pose les retenues sur la grue.",
+  "description": "Multiplie un grand nombre par un chiffre en colonnes.",
+  "goal": "Soulève la charge : {e}. Écris la réponse et les retenues au-dessus.",
+  "clue": "Commence par les unités. {w}"
 }

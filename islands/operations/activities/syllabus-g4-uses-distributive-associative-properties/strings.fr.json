@@ -1,3 +1,12 @@
 {
-  "label": "Multiplier astucieusement"
+  "label": "Nomme l'astuce",
+  "intro": "Mossu montre ses raccourcis. Nomme chaque astuce.",
+  "description": "Nomme les raccourcis : échanger, décomposer, regrouper.",
+  "goal": "Nomme l'astuce de A et de B, puis écris le résultat de A.",
+  "goal_two": "Nomme l'astuce de A et de B (l'une en utilise deux : touche les deux), puis écris le résultat de A.",
+  "swap": "⇄ Échanger",
+  "split": "✂ Décomposer",
+  "regroup": "( ) Regrouper",
+  "result": "Résultat de A :",
+  "look": "Regarde ce qui bouge : des nombres qui changent de place, un nombre coupé en deux, ou des parenthèses qui se déplacent."
 }

@@ -1,3 +1,12 @@
 {
-  "label": "Avec parenthèses ou non ?"
+  "label": "Toutes les parenthèses",
+  "intro": "Note toutes les valeurs qu'une paire de parenthèses peut donner.",
+  "description": "Trouve toutes les valeurs possibles avec des parenthèses.",
+  "goal": "Note chaque valeur différente, avec une paire de parenthèses ou sans. Touche deux nombres pour les mettre entre parenthèses.",
+  "number": "Nombre",
+  "work": "Noter",
+  "empty": "Le carnet est vide.",
+  "remove": "Enlever",
+  "missing": "Il en manque une. Essaie {e}.",
+  "wrong": "Une des valeurs notées est impossible. Recalcule-les."
 }

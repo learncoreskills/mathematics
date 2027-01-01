@@ -1,3 +1,10 @@
 {
-  "label": "Les parenthèses d'abord"
+  "label": "La bulle d'abord",
+  "intro": "Les parenthèses d'abord. Compare avec le calcul sans parenthèses.",
+  "description": "Les parenthèses d'abord. Compare avec le calcul sans parenthèses.",
+  "goal": "Touche le signe à faire en premier. Puis remplis les trois cases.",
+  "sign": "Faire {s} en premier",
+  "inner": "Dans la bulle : {v}",
+  "first": "La bulle se fait en premier. Regarde les caisses.",
+  "count": "Compte les caisses groupe par groupe."
 }

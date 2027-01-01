@@ -1,3 +1,10 @@
 {
-  "label": "Zero Bridge Subtract"
+  "label": "Hop Up the Bridge",
+  "intro": "Find the difference by hopping from the small number up to the big one. Tap the posts where Mossu stops, type each hop, then the total.",
+  "description": "Subtract across zeros by hopping up to the big number.",
+  "goal": "How far is it from {b} to {a}? Tap posts to stop at, fill the hops, then the total.",
+  "posts": "Posts",
+  "hop": "Hop {i}",
+  "total": "Total",
+  "laid": "The hops end to end: {hops} = {total}."
 }

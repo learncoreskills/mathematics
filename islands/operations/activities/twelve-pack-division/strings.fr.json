@@ -1,3 +1,13 @@
 {
-  "label": "Division par boîtes de douze"
+  "label": "Le tri des quais",
+  "intro": "Envoie chaque cargaison au quai qui peut l'emballer sans reste, et dis combien de paquets. Si aucun quai ne va, envoie-la au récif.",
+  "description": "Partage des cargaisons en paquets de 11 ou de 12.",
+  "goal_two": "Envoie chaque cargaison au quai de 11 ou de 12, puis écris le nombre de paquets.",
+  "goal_reef": "Envoie chaque cargaison : quai de 11, quai de 12, ou le récif si aucun ne va. Écris le nombre de paquets.",
+  "cargo": "Cargaison {t}",
+  "dock": "Quai de {d}",
+  "reef": "Récif",
+  "packs": "Paquets pour la cargaison {t}",
+  "over": "Paquets de {d} : {a} puis {b}, c'est trop.",
+  "fits": "Paquets de {d} : {list}."
 }

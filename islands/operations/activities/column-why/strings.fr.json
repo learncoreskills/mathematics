@@ -1,4 +1,13 @@
 {
-  "label": "Pourquoi la colonne",
-  "description": "Associe chaque morceau d'un modèle d'aire à un produit partiel de la multiplication posée."
+  "label": "Pourquoi le zéro",
+  "intro": "Trouve la ligne de la multiplication posée qui finit par des zéros, et dis pourquoi.",
+  "description": "Trouve la ligne de la multiplication posée qui finit par des zéros, et dis pourquoi.",
+  "goal": "{a} × {b} : touche la bande des dizaines, écris sa ligne, puis dis pourquoi.",
+  "goal_h": "{a} × {b} : touche la bande des centaines, écris sa ligne, puis dis pourquoi.",
+  "r_ten": "Le chiffre compte des dizaines, donc la ligne est dix fois plus grande.",
+  "r_hundred": "Le chiffre compte des centaines, donc la ligne est cent fois plus grande.",
+  "r_neat": "Les zéros servent seulement à aligner les colonnes.",
+  "strip": "Le chiffre {d} vaut {v}. Touche cette bande.",
+  "count": "{a} × {d} dizaines font {p} dizaines, soit {v}.",
+  "count_h": "{a} × {d} centaines font {p} centaines, soit {v}."
 }

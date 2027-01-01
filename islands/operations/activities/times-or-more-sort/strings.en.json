@@ -1,3 +1,17 @@
 {
-  "label": "Times or More?"
+  "label": "Stretch or Stack",
+  "intro": "Pull the right lever for each tower: times, or more?",
+  "description": "Tell times as many from more than.",
+  "goal": "For each tower, pick × or + and set the number.",
+  "goal_two": "Each card shows two towers that grew by one shared rule. Pick × or + and the number.",
+  "times_words": "{s} → {t}: times as many",
+  "more_words": "{s} → {t}: more than",
+  "times_q": "{a} has {s} blocks, {b} has {t}. How many times as many has {b}?",
+  "more_q": "{a} has {s} blocks, {b} has {t}. How many more has {b}?",
+  "two": "{s} → {t}   and   {u} → {v}",
+  "names": "Mia,Leo|Noa,Sam|Ana,Tom|Lina,Eli|Zoe,Max",
+  "lever": "Lever",
+  "less": "Less",
+  "more": "More",
+  "miss": "Apply your rule: it must land on every tall tower."
 }

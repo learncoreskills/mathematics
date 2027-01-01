@@ -1,4 +1,14 @@
 {
-  "label": "How Many Fit?",
-  "description": "Scale both numbers to whole numbers to count how many small glasses fill a jug."
+  "label": "How Many Planks Fit?",
+  "intro": "Lay short planks along Mossu's jetty.",
+  "description": "Lay short planks along Mossu's jetty.",
+  "goal": "The jetty is {j} m, each plank {u} m. Scale both to whole numbers. How many planks?",
+  "find": "{k} planks of {u} m fill the jetty. How long is it? Then scale both to whole numbers.",
+  "jetty": "Jetty",
+  "plank": "Plank",
+  "count": "Planks",
+  "both": "Both numbers",
+  "gap": "There is a gap at the end.",
+  "over": "The planks stick out past the end.",
+  "whole": "Make both numbers whole first."
 }

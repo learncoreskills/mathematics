@@ -1,3 +1,12 @@
 {
-  "label": "Bracket or Not?"
+  "label": "Every Bracket Home",
+  "intro": "Log every value one pair of brackets can make.",
+  "description": "Find all the values that brackets can make.",
+  "goal": "Log every different value: with one pair of brackets, or none. Tap two numbers to bracket them.",
+  "number": "Number",
+  "work": "Log it",
+  "empty": "The log is empty.",
+  "remove": "Remove",
+  "missing": "One is missing. Try {e}.",
+  "wrong": "One logged value cannot be made. Work each one again."
 }

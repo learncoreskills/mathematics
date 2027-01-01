@@ -1,3 +1,12 @@
 {
-  "label": "Décimal fois entier"
+  "label": "Colorie les grilles",
+  "intro": "Chaque grille vaut un entier. Peins des carreaux pour voir la quantité, puis écris le résultat.",
+  "description": "Multiplie et divise des décimaux avec des grilles de cent.",
+  "goal": "{e} : peins si ça t'aide, puis écris le résultat.",
+  "g": "+ grille",
+  "r": "+ rangée",
+  "s": "+ carreau",
+  "undo": "Annuler",
+  "times": "Ce sont {n} copies de {a} : peins chacune.",
+  "share": "Partage {a} en {n} tas égaux. Un tas donne la réponse."
 }

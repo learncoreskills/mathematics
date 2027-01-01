@@ -1,3 +1,11 @@
 {
-  "label": "Share out leftovers"
+  "label": "Le drapeau du reste",
+  "intro": "Amarre le drapeau sur le dernier multiple qui rentre, puis dis ce qu'il reste.",
+  "description": "Divise et trouve le reste.",
+  "goal": "{n} caisses par groupes de {d}. Place le drapeau sur le plus grand multiple de {d} qui rentre, puis écris le reste.",
+  "flag": "Drapeau",
+  "left": "Reste",
+  "gap": "Du drapeau {f} à {n} : il reste {g}, un groupe entier de {d} rentre encore.",
+  "past": "Le drapeau {f} dépasse le tas de {n}.",
+  "not": "Du drapeau {f} à {n}, il reste {g}."
 }

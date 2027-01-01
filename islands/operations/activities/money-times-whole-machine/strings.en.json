@@ -1,4 +1,13 @@
 {
-  "label": "Money Machine",
-  "description": "Buy several items with a decimal price, or share a bill, and drag the exact amount into place."
+  "label": "Coin Machine",
+  "intro": "Help Mossu pay the yard with whole coins and cents.",
+  "description": "Help Mossu pay the yard with whole coins and cents.",
+  "goal": "{n} planks cost {p} each. How much in all?",
+  "share": "{n} sailors share {p} equally. How much does each one get?",
+  "whole": "Dollars",
+  "cents": "Cents",
+  "amount": "Answer",
+  "trade": "100 c → 1 $",
+  "stack": "Dollars: {d}. Cents: {c}. Put them together.",
+  "deal": "{t} is {c} cents. Share the cents among {n}."
 }

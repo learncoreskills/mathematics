@@ -1,3 +1,7 @@
 {
-  "label": "Addition et soustraction posées de décimaux"
+  "label": "Le décimal disparu",
+  "intro": "Le registre de Mossu est taché. Retrouve le nombre manquant.",
+  "description": "Trouve le décimal manquant dans une opération posée.",
+  "goal": "Trouve le nombre taché : {e}",
+  "clue": "Avec ton nombre : {w}. Il faudrait obtenir {c}."
 }

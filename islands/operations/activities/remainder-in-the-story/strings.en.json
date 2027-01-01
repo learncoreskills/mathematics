@@ -1,4 +1,18 @@
 {
-  "label": "Remainder in the Story",
-  "description": "Decide whether a story needs a remainder, a fraction or a decimal for its leftover."
+  "label": "Pick the Answer Form",
+  "intro": "Paint the right answer on each of Mossu's signs and say why.",
+  "description": "Paint the right answer on each of Mossu's signs and say why.",
+  "goal": "Two signs. For each, pick the answer and the reason.",
+  "sign": "Sign",
+  "s_down": "{t} shells fill bags of {d}. How many full bags?",
+  "s_up": "{t} sailors ride in boats of {d}. How many boats are needed?",
+  "s_left": "{t} shells are shared by {d} crabs. How many each, and how many stay?",
+  "s_cut": "A {t} m rope is cut into {d} equal pieces. How long is each?",
+  "s_coins": "{d} friends share {t} dollars equally. How much each?",
+  "down": "Full only",
+  "up": "One more",
+  "left": "Rest stays",
+  "cut": "Cut it",
+  "coins": "Cents",
+  "try": "Sign {n}: put your answer in the story. Does it work?"
 }

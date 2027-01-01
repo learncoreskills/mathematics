@@ -1,3 +1,10 @@
 {
-  "label": "Area Model"
+  "label": "Read the Map",
+  "intro": "Mossu lost the side lengths. Read the areas and find them.",
+  "description": "Find the two factors and the product from an area model.",
+  "goal": "The short side is {b}. Each part shows its area. Type both sides and the total area.",
+  "s1": "Long side",
+  "s2": "Short side",
+  "s3": "Total",
+  "clue": "Your sides give {p}. Each part ÷ {b} gives a piece of the long side."
 }

@@ -1,3 +1,13 @@
 {
-  "label": "Twelve Pack Division"
+  "label": "Dock Sorter",
+  "intro": "Send each cargo to the dock that can pack it with nothing left over, and say how many packs. If neither dock can, send it to the reef.",
+  "description": "Share cargo into packs of 11 or 12.",
+  "goal_two": "Send each cargo to the 11 dock or the 12 dock, then type the number of packs.",
+  "goal_reef": "Send each cargo: 11 dock, 12 dock, or the reef if neither fits. Type the number of packs.",
+  "cargo": "Cargo {t}",
+  "dock": "Dock of {d}",
+  "reef": "Reef",
+  "packs": "Packs for cargo {t}",
+  "over": "Packs of {d}: {a} then {b} is too many.",
+  "fits": "Packs of {d}: {list}."
 }

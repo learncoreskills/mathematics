@@ -1,3 +1,12 @@
 {
-  "label": "Multiplication posée à deux chiffres"
+  "label": "Atterris dans la zone",
+  "intro": "Arrondis les deux nombres pour viser, puis calcule le produit exact et atterris.",
+  "description": "Estime, puis multiplie par un nombre à deux chiffres.",
+  "goal": "{e} : arrondis chaque nombre à son premier chiffre, remplis les deux parts, puis le produit.",
+  "ra": "Premier arrondi",
+  "rb": "Deuxième arrondi",
+  "l1": "× {d}",
+  "l2": "× {d}",
+  "l3": "Produit",
+  "clue": "Arrondis : {r}. Part par part : {p} et {q}."
 }

@@ -1,4 +1,10 @@
 {
-  "label": "Détective de la distributivité",
-  "description": "Trie des astuces de calcul mental : celles qui marchent et celles qui sont cassées."
+  "label": "L'inspecteur d'astuces",
+  "intro": "Inspecte chaque astuce. Trouve l'étape cassée et répare-la.",
+  "description": "Inspecte chaque astuce. Trouve l'étape cassée et répare-la.",
+  "goal": "Une astuce pour {e}. Touche la première étape fausse, puis répare-la.",
+  "goal_maybe": "Une astuce pour {e}. Touche la première étape fausse et répare-la, ou dis que tout est juste.",
+  "all_good": "Tout est juste",
+  "fine": "Cette astuce n'a aucune erreur.",
+  "both": "{m} doit multiplier les deux parties de la décomposition."
 }

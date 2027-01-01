@@ -1,3 +1,11 @@
 {
-  "label": "Checking Your Answer"
+  "label": "Catch the Slip",
+  "intro": "Look through two lenses to catch the slips.",
+  "description": "Check results by rounding and by adding back.",
+  "goal": "For each sum, which checks show a mistake? Round to the nearest {unit}.",
+  "est": "≈ Estimate",
+  "back": "↩ Add back",
+  "both": "Both",
+  "add": "Only add back",
+  "none": "Neither"
 }

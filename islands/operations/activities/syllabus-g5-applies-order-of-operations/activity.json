@@ -1,15 +1,29 @@
 {
   "id": "syllabus-g5-applies-order-of-operations",
-  "version": "2.0.0",
+  "version": "3.0.0",
   "interfaceVersion": 1,
-  "format": "choice",
+  "format": "game",
   "grade": "G5",
   "competencyIds": [
     "math.mathematical-reasoning.applies-order-of-operations"
   ],
   "tiers": [
     1,
-    2
+    2,
+    3
   ],
-  "icon": "🧩"
+  "icon": "🧩",
+  "defaults": {
+    "questionCount": 10
+  },
+  "estimatedMinutes": 7,
+  "game": {
+    "protocol": 1,
+    "world": "operon-isles",
+    "variant": "g5",
+    "languages": [
+      "en",
+      "fr"
+    ]
+  }
 }

@@ -1,3 +1,15 @@
 {
-  "label": "La chasse aux erreurs de soustraction"
+  "label": "Le marchand de perles",
+  "intro": "Vends des perles des tringles. Échange une perle contre dix quand une tringle n'en a pas assez.",
+  "description": "Soustrais avec des perles en échangeant à travers les zéros.",
+  "goal": "Les tringles portent {a}. Retire {b} perles, puis écris ce qui reste.",
+  "off": "Retirer une perle de la tringle des {p}",
+  "unpack": "Échanger une des {p} contre dix",
+  "p3": "milliers",
+  "p2": "centaines",
+  "p1": "dizaines",
+  "p0": "unités",
+  "left": "Reste :",
+  "reset": "Recommencer les tringles",
+  "col": "Colonne par colonne : {c}."
 }

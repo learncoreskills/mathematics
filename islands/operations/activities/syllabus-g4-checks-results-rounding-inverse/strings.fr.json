@@ -1,3 +1,11 @@
 {
-  "label": "Vérifier son résultat"
+  "label": "Attrape l'erreur",
+  "intro": "Regarde avec deux loupes pour attraper les erreurs.",
+  "description": "Vérifie un résultat en arrondissant et en additionnant.",
+  "goal": "Pour chaque calcul, quelles vérifications montrent une erreur ? Arrondis à {unit} près.",
+  "est": "≈ Estimation",
+  "back": "↩ Addition",
+  "both": "Les deux",
+  "add": "Addition seule",
+  "none": "Aucune"
 }

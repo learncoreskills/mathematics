@@ -1,4 +1,13 @@
 {
-  "label": "Division Error Hunt",
-  "description": "Sort the steps of a long division into correct steps and slips."
+  "label": "Division Detective",
+  "intro": "One step in the long division is wrong. Find it and fix it.",
+  "description": "One step in the long division is wrong. Find it and fix it.",
+  "goal": "{e}: tap the first wrong box, then type what it should be.",
+  "digit": "digit",
+  "prod": "times",
+  "diff": "left",
+  "fix": "Correct value",
+  "cdigit": "What is left must be smaller than {d}.",
+  "cprod": "Check each product: {d} times the digit.",
+  "cdiff": "Check each take-away."
 }

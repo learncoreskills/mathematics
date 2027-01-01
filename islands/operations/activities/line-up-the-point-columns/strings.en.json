@@ -1,4 +1,8 @@
 {
-  "label": "Line Up the Point",
-  "description": "Add and subtract decimals of different lengths in columns, with the place of every digit named."
+  "label": "Bridge the Point",
+  "intro": "Line up the points and cross the bridge column by column.",
+  "description": "Line up the points and cross the bridge column by column.",
+  "goal": "Work out {e} in columns, from right to left.",
+  "add": "Go column by column. Ten of one place makes one of the next.",
+  "sub": "An empty place counts as 0. Trade one from the left when you need it."
 }

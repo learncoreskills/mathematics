@@ -1,3 +1,11 @@
 {
-  "label": "Le raccourci des trois facteurs"
+  "label": "Tourne la caisse",
+  "intro": "Tourne la caisse pour compter les noix de coco facilement.",
+  "description": "Tourne la caisse pour compter les noix de coco facilement.",
+  "goal": "Combien de noix de coco dans {e} ? Tourne la caisse pour trouver le plus facile.",
+  "goal_pick": "{e} : choisis la paire la plus facile, puis écris combien de noix de coco.",
+  "turn": "Tourner",
+  "face": "Cette face : {face}. Couches derrière : {d}.",
+  "easiest": "La paire la plus facile d'abord :",
+  "layers": "Une couche : {e} = {p}. Il y a {d} couches."
 }

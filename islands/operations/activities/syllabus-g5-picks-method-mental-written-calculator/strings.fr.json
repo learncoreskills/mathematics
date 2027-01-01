@@ -1,3 +1,13 @@
 {
-  "label": "Choisir sa méthode"
+  "label": "La porte de l'estimation",
+  "intro": "Utilise une estimation pour choisir les réponses qui passent l'écluse.",
+  "description": "Utilise une estimation pour choisir les réponses qui passent l'écluse.",
+  "goal": "Arrondis le premier calcul et estime-le. Puis ouvre ou ferme pour chaque écran.",
+  "open": "Ouvrir",
+  "shut": "Fermer",
+  "r1": "Premier nombre arrondi",
+  "r2": "Deuxième nombre arrondi",
+  "est": "Estimation",
+  "near": "environ {v}",
+  "compare": "Compare chaque écran avec son estimation."
 }

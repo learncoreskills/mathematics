@@ -1,3 +1,9 @@
 {
-  "label": "Order Error Hunt"
+  "label": "Fix the Order",
+  "intro": "Tap the steps in the right order, then type the answer.",
+  "description": "Put the steps of a calculation in order.",
+  "goal": "Tap the steps of {expr} in order, then type the answer.",
+  "goal_trap": "One step of {expr} is wrong: leave it out. Tap the others in order, then type the answer.",
+  "answer": "Answer:",
+  "bad": "Look at the marked step: brackets first, then × and ÷, then + and −."
 }

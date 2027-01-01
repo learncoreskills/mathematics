@@ -1,3 +1,8 @@
 {
-  "label": "Construire la méthode en grille"
+  "label": "La case cachée",
+  "intro": "La grille découpe une multiplication en parties. Une case est cachée : trouve ce qu'il y a sous le couvercle.",
+  "description": "Trouve la case cachée d'une grille de multiplication.",
+  "goal": "{a} × {b} = {t}. Quel nombre est sous le couvercle ?",
+  "grid": "Grille de multiplication",
+  "add": "Les parties font le total : {parts} = {total}."
 }

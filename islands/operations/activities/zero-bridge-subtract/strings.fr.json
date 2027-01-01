@@ -1,3 +1,10 @@
 {
-  "label": "Zero bridge subtract"
+  "label": "Les bonds du pont",
+  "intro": "Trouve la différence en bondissant du petit nombre jusqu'au grand. Touche les poteaux où Mossu s'arrête, écris chaque bond, puis le total.",
+  "description": "Soustrais à travers les zéros en bondissant jusqu'au grand nombre.",
+  "goal": "Quelle distance de {b} à {a} ? Touche les poteaux d'arrêt, écris les bonds, puis le total.",
+  "posts": "Poteaux",
+  "hop": "Bond {i}",
+  "total": "Total",
+  "laid": "Les bonds bout à bout : {hops} = {total}."
 }

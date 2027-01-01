@@ -1,3 +1,21 @@
 {
-  "label": "Que faire du reste ?"
+  "label": "Coincés sur le quai",
+  "intro": "Décide combien de bateaux ou de boîtes il faut.",
+  "description": "Décide quoi faire du reste : un de plus, ou seulement les pleins.",
+  "goal": "Ajoute ou enlève des contenants, puis appuie sur Vérifier.",
+  "all_boats": "{n} enfants traversent. Un bateau en prend {d}. Tout le monde doit partir. Combien de bateaux ?",
+  "all_vans": "{n} enfants vont à la plage. Une camionnette en prend {d}. Personne ne reste. Combien de camionnettes ?",
+  "all_tables": "{n} marins mangent. Une table a {d} places. Tous s'assoient. Combien de tables ?",
+  "all_crates": "Il faut emballer {n} coquillages. Une caisse en contient {d}. Tous doivent entrer. Combien de caisses ?",
+  "full_eggs": "{n} œufs, {d} par boîte. Combien de boîtes peut-on remplir ?",
+  "full_apples": "{n} pommes, {d} par sac. Combien de sacs pleins ?",
+  "full_flowers": "{n} fleurs, {d} par bouquet. Combien de bouquets complets ?",
+  "full_ropes": "Une corde de {n} mètres est coupée en morceaux de {d} mètres. Combien de morceaux entiers ?",
+  "last_boats": "{n} enfants traversent. Un bateau en prend {d}. Tous partent. Combien de bateaux, et combien d'enfants dans le dernier ?",
+  "last_vans": "{n} enfants voyagent. Une camionnette en prend {d}. Combien de camionnettes, et combien dans la dernière ?",
+  "last_crates": "On emballe {n} coquillages, {d} par caisse. Combien de caisses, et combien dans la dernière ?",
+  "last_tables": "{n} marins s'assoient, {d} par table. Combien de tables, et combien à la dernière ?",
+  "containers": "Contenants",
+  "lastq": "Dans le dernier :",
+  "load": "Chargement : {shown}. Regarde qui reste, ou lequel n'est pas plein."
 }

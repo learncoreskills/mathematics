@@ -1,4 +1,13 @@
 {
-  "label": "Column Why",
-  "description": "Match each piece of an area model to a partial product of the column method."
+  "label": "Why the Zero",
+  "intro": "Find the row of the column product that starts with zeros, and say why.",
+  "description": "Find the row of the column product that starts with zeros, and say why.",
+  "goal": "{a} × {b}: tap the tens strip, type its row, then say why.",
+  "goal_h": "{a} × {b}: tap the hundreds strip, type its row, then say why.",
+  "r_ten": "The digit counts tens, so the row is ten times bigger.",
+  "r_hundred": "The digit counts hundreds, so the row is a hundred times bigger.",
+  "r_neat": "The zeros only keep the columns neat.",
+  "strip": "The digit {d} is worth {v}. Tap that strip.",
+  "count": "{a} × {d} tens makes {p} tens, which is {v}.",
+  "count_h": "{a} × {d} hundreds makes {p} hundreds, which is {v}."
 }

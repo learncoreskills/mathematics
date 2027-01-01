@@ -1,3 +1,10 @@
 {
-  "label": "L'escalier de la division"
+  "label": "Partager ou grouper",
+  "intro": "Descends l'escalier des chiffres : partage maintenant ou prends le chiffre suivant.",
+  "description": "La division posée, marche par marche.",
+  "goal": "{e} : à chaque marche, écris le chiffre partagé ou touche grouper.",
+  "join": "grouper ➜",
+  "step": "Marche {n}",
+  "can": "{h} se partage en {d} : écris {q}.",
+  "cannot": "{h} est trop petit pour {d} : au milieu, écris 0, puis groupe."
 }

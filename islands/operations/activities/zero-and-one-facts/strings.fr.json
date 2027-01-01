@@ -1,3 +1,9 @@
 {
-  "label": "Zero and one facts"
+  "label": "La cabane du nombre caché",
+  "intro": "Trouve le nombre caché derrière chaque porte.",
+  "description": "Trouve le nombre caché derrière chaque porte.",
+  "goal": "Trouve le nombre caché sur chacune des trois portes.",
+  "why_one": "Un groupe de {k} fait {k}, et {k} groupes de 1 font {k}.",
+  "why_zero": "{k} groupes vides font 0.",
+  "why_div1": "{k} partagé en 1 seul groupe reste {k}."
 }

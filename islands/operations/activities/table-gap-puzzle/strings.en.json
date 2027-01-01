@@ -1,3 +1,10 @@
 {
-  "label": "Table Gap Puzzle"
+  "label": "Stepping Stone Gaps",
+  "intro": "The stones follow the 11 or 12 times table. Tap each empty stone and type its number.",
+  "description": "Fill the gaps in the 11 and 12 times tables.",
+  "goal_up": "Count up in {s}s. Tap each empty stone and type its number.",
+  "goal_down": "Count back in {s}s. Tap each empty stone and type its number.",
+  "stone": "Stone {i}",
+  "hop_up": "Each hop adds {s}.",
+  "hop_down": "Each hop takes away {s}."
 }

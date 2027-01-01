@@ -1,3 +1,13 @@
 {
-  "label": "Split and Multiply Builder"
+  "label": "Nearly Round Shortcut",
+  "intro": "Use a round number, then trim or add.",
+  "description": "Multiply by a nearly round number with a shortcut.",
+  "goal": "Work out {expr}: choose a round number, then take away or add.",
+  "round": "Round number",
+  "adjust": "Take away (−) or add (+)",
+  "first": "Round:",
+  "second": "Extra:",
+  "result": "Result:",
+  "picture": "Tile strips",
+  "hang": "The round number and the extra must make {b} exactly. Then check each part."
 }

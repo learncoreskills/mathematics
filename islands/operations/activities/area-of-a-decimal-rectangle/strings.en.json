@@ -1,4 +1,12 @@
 {
-  "label": "Decimal Rectangle",
-  "description": "Shade a rectangle on a 100-square to see a decimal times a decimal as an area."
+  "label": "Stretch the Pool",
+  "intro": "Set the edges of Mossu's pool and find its area.",
+  "description": "Set the edges of Mossu's pool and find its area.",
+  "goal": "Make a pool {a} by {b}. What is its area?",
+  "find": "A pool has area {s}. One edge is {a}. Set both edges.",
+  "w": "Width",
+  "h": "Length",
+  "area": "Area",
+  "count": "Each small square is one hundredth. Count {n} hundredths.",
+  "edges": "Set the edges first: {a} and {b}."
 }

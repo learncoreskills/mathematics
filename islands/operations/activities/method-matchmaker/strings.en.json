@@ -1,4 +1,13 @@
 {
-  "label": "Method Matchmaker",
-  "description": "Send each calculation to the tool that suits it: head, paper or calculator."
+  "label": "Tool Dock",
+  "intro": "Dock each calculation at the tool that suits it.",
+  "description": "Dock each calculation at the tool that suits it.",
+  "goal": "Dock the 3 calculations. Then solve the head one.",
+  "head": "🧠 Head",
+  "paper": "✏️ Paper",
+  "calc": "🔢 Calculator",
+  "value": "Head answer",
+  "about": "about, to the nearest thousand: {e}",
+  "trick": "Head trick: round to {r}, then adjust.",
+  "dock": "Think: is it round or nearly round? Long decimals need the calculator."
 }

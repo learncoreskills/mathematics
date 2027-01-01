@@ -1,3 +1,8 @@
 {
-  "label": "Split and Multiply"
+  "label": "Balance the Split",
+  "intro": "Split a number to multiply, and balance the seesaw.",
+  "description": "Split a number to multiply, and balance the seesaw.",
+  "goal": "Make both sides equal to {e}. Set the missing ones with plus and minus.",
+  "goal_tens": "Make both sides equal to {e}. Set the missing tens with plus and minus.",
+  "tips": "Left side: {l}. Right side: {r}. The seesaw tips."
 }

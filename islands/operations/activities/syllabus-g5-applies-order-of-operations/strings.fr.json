@@ -1,3 +1,10 @@
 {
-  "label": "Ordre des opérations"
+  "label": "Noue la corde",
+  "intro": "Noue les tuiles sur la corde de Mossu, un signe à la fois.",
+  "description": "Noue les tuiles sur la corde de Mossu, un signe à la fois.",
+  "goal": "Touche le signe à faire d'abord, écris son résultat, puis noue. Continue jusqu'à une seule tuile.",
+  "tie": "Nouer",
+  "again": "Recommencer",
+  "result": "Résultat",
+  "tight": "Le signe allumé passe avant : fais-le d'abord."
 }

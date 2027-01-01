@@ -1,3 +1,9 @@
 {
-  "label": "Zero and One Facts"
+  "label": "Hidden Factor Hut",
+  "intro": "Find the hidden number behind each door.",
+  "description": "Find the hidden number behind each door.",
+  "goal": "Find the hidden number on each of the three doors.",
+  "why_one": "One group of {k} is {k}, and {k} groups of 1 make {k}.",
+  "why_zero": "{k} groups with nothing in them make 0.",
+  "why_div1": "{k} shared into 1 group stays {k}."
 }

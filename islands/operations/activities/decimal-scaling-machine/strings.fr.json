@@ -1,4 +1,12 @@
 {
-  "label": "La machine à échelle",
-  "description": "Transforme des décimaux en entiers, multiplie, puis remets à l'échelle pour trouver un produit décimal."
+  "label": "Les portes à échelle",
+  "intro": "Fais passer les décimaux par les portes ×10, multiplie, puis reviens.",
+  "description": "Fais passer les décimaux par les portes ×10, multiplie, puis reviens.",
+  "goal": "Calcule {e}. Passe des portes ×10, puis reviens avec ÷10.",
+  "prod": "Produit entier",
+  "res": "Résultat",
+  "back": "Portes ÷10",
+  "undo": "Annuler",
+  "gates": "{g} portes à l'aller, donc {g} portes au retour.",
+  "mult": "Trouve d'abord {e}, puis réduis-le."
 }

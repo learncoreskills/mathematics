@@ -1,4 +1,12 @@
 {
-  "label": "Bracket Bandit",
-  "description": "Catch the slip in a worked calculation with negatives and brackets."
+  "label": "Bandit Bags",
+  "intro": "Open the bandit crab's loot bags: work inside the bracket, then multiply.",
+  "description": "Open the bandit crab's loot bags: work inside the bracket, then multiply.",
+  "goal": "How much is the loot {e}? Give the bag inside the bracket, then the loot.",
+  "goal_two": "How much is the loot {e}? Give each bag, then all the loot together.",
+  "bag": "Bag",
+  "loot": "Loot",
+  "inside": "Look inside the bracket first. A minus sign shows a value below zero.",
+  "jump": "{n} jumps of {v}. A minus before the bracket turns the jumps the other way.",
+  "sum": "Work out each bag of jumps, then add the two loots."
 }

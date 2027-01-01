@@ -1,3 +1,10 @@
 {
-  "label": "Partager : division posée"
+  "label": "Le partage parfait",
+  "intro": "Tourne les roues libres pour former un nombre que les îlots partagent sans reste.",
+  "description": "Forme un nombre divisible, puis divise-le.",
+  "goal": "{d} îlots : forme un nombre à partager sans reste, puis écris la part d'un îlot.",
+  "wheel": "Roue {n}",
+  "share": "Une part :",
+  "clue": "{x} ÷ {d} laisse un reste de {r}. Tourne une roue.",
+  "exact": "{x} se partage bien. Vérifie la part rang par rang."
 }

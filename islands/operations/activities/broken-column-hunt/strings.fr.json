@@ -1,3 +1,8 @@
 {
-  "label": "La chasse à la colonne cassée"
+  "label": "Répare la colonne",
+  "intro": "Cette soustraction a un chiffre faux. Touche la colonne cassée, puis le bon chiffre.",
+  "description": "Trouve l'erreur dans une soustraction et répare-la.",
+  "goal": "Un chiffre du résultat est faux. Touche-le, puis choisis le bon chiffre.",
+  "answer": "Chiffre du résultat, colonne {c}",
+  "back": "On vérifie : {r} + {b} = {sum}, mais on est parti de {a}."
 }

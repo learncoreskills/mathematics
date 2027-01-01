@@ -1,4 +1,11 @@
 {
-  "label": "Qui passe en premier",
-  "description": "Trie les opérations d'une expression : en premier, en deuxième et en dernier."
+  "label": "Les bacs du premier pas",
+  "intro": "Dépose chaque calcul dans le bac de l'étape faite en premier.",
+  "description": "Dépose chaque calcul dans le bac de l'étape faite en premier.",
+  "goal": "Que fais-tu en premier ? Range chaque carte dans son bac.",
+  "br": "( ) Parenthèses",
+  "pw": "x² Puissances",
+  "md": "× ÷ Multiplier, diviser",
+  "as": "+ − Ajouter, retirer",
+  "look": "Regarde la première étape des cartes mal rangées."
 }

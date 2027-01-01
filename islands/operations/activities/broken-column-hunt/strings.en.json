@@ -1,3 +1,8 @@
 {
-  "label": "Broken Column Hunt"
+  "label": "Fix the Faulty Column",
+  "intro": "This subtraction has one wrong digit. Tap the broken column, then tap the digit that belongs there.",
+  "description": "Find the mistake in a subtraction and fix it.",
+  "goal": "One digit of the answer is wrong. Tap it, then choose the right digit.",
+  "answer": "Answer digit, column {c}",
+  "back": "Add back: {r} + {b} = {sum}, but we started with {a}."
 }

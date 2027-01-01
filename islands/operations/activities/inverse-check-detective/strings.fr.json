@@ -1,3 +1,11 @@
 {
-  "label": "L'enquêteur de l'opération inverse"
+  "label": "Deux suspects",
+  "intro": "Deux marins donnent des réponses différentes. Estime, élimine-en un, puis vérifie l'autre à rebours.",
+  "description": "Vérifie des réponses par arrondi et avec l'opération inverse.",
+  "goal": "{e} = ? Touche le marin qui a forcément tort. Puis vérifie l'autre réponse : écris (cette réponse {c}).",
+  "a": "Ana",
+  "b": "Bo",
+  "ra": "Premier arrondi",
+  "rb": "Deuxième arrondi",
+  "clue": "Estimation : environ {e}. À rebours : {w}."
 }

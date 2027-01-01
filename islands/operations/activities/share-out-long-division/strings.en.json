@@ -1,3 +1,10 @@
 {
-  "label": "Share Out"
+  "label": "Perfect Share Maker",
+  "intro": "Turn the free wheels to make a number the islets can share with nothing left.",
+  "description": "Build a number that divides exactly, then divide it.",
+  "goal": "{d} islets: make a number they can share exactly, then type one share.",
+  "wheel": "Wheel {n}",
+  "share": "One share:",
+  "clue": "{x} ÷ {d} leaves {r}. Turn a wheel.",
+  "exact": "{x} shares exactly. Check the share place by place."
 }

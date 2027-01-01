@@ -1,4 +1,11 @@
 {
-  "label": "Casse-tête de parenthèses",
-  "description": "Place les parenthèses pour que le calcul atteigne le but."
+  "label": "Histoires à parenthèses",
+  "intro": "Écris l'histoire des caisses de Mossu avec des tuiles.",
+  "description": "Écris l'histoire des caisses de Mossu avec des tuiles.",
+  "goal": "{c} caisses. Chacune contient {r} coquillages rouges et {b} bleus. Écris le calcul de tous les coquillages.",
+  "minus": "{c} caisses de {r} coquillages. On en retire {b} de chaque caisse. Écris le calcul de ce qui reste.",
+  "square": "{c} caisses carrées, {r} rangées de {r} coquillages. Puis {b} coquillages en plus. Écris le calcul.",
+  "erase": "Effacer",
+  "yours": "Le tien fait {a}. L'histoire fait {b}.",
+  "broken": "Ce calcul n'est pas complet."
 }

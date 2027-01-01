@@ -1,3 +1,11 @@
 {
-  "label": "Division with Remainders"
+  "label": "Bus-Stop Writer",
+  "intro": "Write the division under the bus shelter: answer digits, carried leftovers and the remainder.",
+  "description": "Written division by one digit with a remainder.",
+  "goal": "{e}: write the answer on the roof, then the remainder.",
+  "q": "Answer digit {n}",
+  "c": "Leftover carried to digit {n}",
+  "r": "Remainder",
+  "erase": "Erase",
+  "clue": "{h} ÷ {d} = {q}, leftover {l}."
 }

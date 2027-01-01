@@ -1,3 +1,12 @@
 {
-  "label": "Smart Multiplying"
+  "label": "Name the Trick",
+  "intro": "Mossu shows off shortcuts. Name each trick.",
+  "description": "Name the swap, split and regroup shortcuts.",
+  "goal": "Name the trick used in A and in B, then type the result of A.",
+  "goal_two": "Name the trick used in A and in B (one uses two: tap both), then type the result of A.",
+  "swap": "⇄ Swap",
+  "split": "✂ Split",
+  "regroup": "( ) Regroup",
+  "result": "Result of A:",
+  "look": "Watch what moves: numbers that change places, a number cut in two, or brackets that move."
 }

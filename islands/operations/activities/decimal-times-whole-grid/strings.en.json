@@ -1,3 +1,12 @@
 {
-  "label": "Decimal Times Whole"
+  "label": "Shade the Grids",
+  "intro": "Each grid is one whole. Paint tiles to see the amount, then type the result.",
+  "description": "Multiply and divide decimals with hundred grids.",
+  "goal": "{e}: paint if it helps, then type the result.",
+  "g": "+ grid",
+  "r": "+ row",
+  "s": "+ square",
+  "undo": "Undo",
+  "times": "That is {n} copies of {a}: paint each one.",
+  "share": "Deal {a} into {n} equal piles. One pile is the answer."
 }

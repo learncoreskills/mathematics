@@ -1,3 +1,12 @@
 {
-  "label": "Box Method"
+  "label": "Two Strips",
+  "intro": "Cut the island at the tens and measure both fields.",
+  "description": "Multiply two-digit numbers with two strips.",
+  "goal": "{expr}: move the cut to the tens, then type both strips and the total.",
+  "cut": "Move the cut",
+  "tens": "Tens:",
+  "ones": "Ones:",
+  "total": "Total:",
+  "picture": "The island",
+  "boxes": "Tens strip: {p} + {q}. Ones strip: {r} + {s}."
 }

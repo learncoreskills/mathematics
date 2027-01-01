@@ -1,4 +1,14 @@
 {
-  "label": "Partage ce qui reste",
-  "description": "Divise, puis transforme le reste en fraction de la part."
+  "label": "Coupe ce qui reste",
+  "intro": "Nourris les marins : distribue les pains entiers, puis coupe le reste.",
+  "description": "Nourris les marins : distribue les pains entiers, puis coupe le reste.",
+  "goal": "{s} marins se partagent {n} pains. Écris la part de chacun.",
+  "deal": "Donner 1 à chacun",
+  "undo": "Reprendre",
+  "cut": "Tranches",
+  "each": "Chacun reçoit",
+  "top": "Tranches chacun",
+  "bottom": "Tranches par pain",
+  "dec": "En décimal",
+  "side": "Côte à côte : chaque marin reçoit pareil, et les {n} pains sont utilisés."
 }

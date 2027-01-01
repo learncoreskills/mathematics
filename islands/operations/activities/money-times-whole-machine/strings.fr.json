@@ -1,4 +1,13 @@
 {
-  "label": "La machine à monnaie",
-  "description": "Achète plusieurs articles à prix décimal, ou partage une addition, et glisse le montant exact à sa place."
+  "label": "La machine à pièces",
+  "intro": "Aide Mossu à payer le chantier avec des pièces et des centimes.",
+  "description": "Aide Mossu à payer le chantier avec des pièces et des centimes.",
+  "goal": "{n} planches coûtent {p} chacune. Combien en tout ?",
+  "share": "{n} marins se partagent {p} en parts égales. Combien chacun ?",
+  "whole": "Dollars",
+  "cents": "Cents",
+  "amount": "Réponse",
+  "trade": "100 c → 1 $",
+  "stack": "Dollars : {d}. Cents : {c}. Mets-les ensemble.",
+  "deal": "{t} font {c} cents. Partage les cents entre {n}."
 }

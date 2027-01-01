@@ -1,3 +1,13 @@
 {
-  "label": "Construire : décomposer et multiplier"
+  "label": "Le raccourci presque rond",
+  "intro": "Prends un nombre rond, puis enlève ou ajoute.",
+  "description": "Multiplie par un nombre presque rond avec un raccourci.",
+  "goal": "Calcule {expr} : choisis un nombre rond, puis enlève ou ajoute.",
+  "round": "Nombre rond",
+  "adjust": "Enlever (−) ou ajouter (+)",
+  "first": "Rond :",
+  "second": "Reste :",
+  "result": "Résultat :",
+  "picture": "Bandes de tuiles",
+  "hang": "Le nombre rond et ce qu'on ajoute ou enlève doivent faire exactement {b}. Vérifie ensuite chaque partie."
 }

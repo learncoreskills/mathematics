@@ -1,3 +1,9 @@
 {
-  "label": "La fête des parenthèses"
+  "label": "Place les parenthèses",
+  "intro": "Porte les parenthèses au bon endroit.",
+  "description": "Place les parenthèses pour atteindre le nombre visé.",
+  "goal": "Place les parenthèses pour obtenir {target}. Touche le premier nombre dedans, puis le dernier.",
+  "number": "Nombre",
+  "worked": "Tes parenthèses donnent {v}.",
+  "broken": "Avec ces parenthèses, une étape ne donne pas un nombre entier positif ou nul."
 }

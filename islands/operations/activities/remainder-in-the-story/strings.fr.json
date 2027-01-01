@@ -1,4 +1,18 @@
 {
-  "label": "Le reste dans l'histoire",
-  "description": "Décide si une histoire demande un reste, une fraction ou un décimal pour ce qui reste."
+  "label": "Quelle forme de réponse ?",
+  "intro": "Peins la bonne réponse sur chaque panneau de Mossu et dis pourquoi.",
+  "description": "Peins la bonne réponse sur chaque panneau de Mossu et dis pourquoi.",
+  "goal": "Deux panneaux. Pour chacun, choisis la réponse et la raison.",
+  "sign": "Panneau",
+  "s_down": "{t} coquillages vont dans des sacs de {d}. Combien de sacs pleins ?",
+  "s_up": "{t} marins montent dans des barques de {d}. Combien de barques faut-il ?",
+  "s_left": "{d} crabes se partagent {t} coquillages. Combien chacun, et combien restent ?",
+  "s_cut": "Une corde de {t} m est coupée en {d} morceaux égaux. Quelle longueur chacun ?",
+  "s_coins": "{d} amis se partagent {t} dollars. Combien chacun ?",
+  "down": "Pleins seuls",
+  "up": "Un de plus",
+  "left": "Il en reste",
+  "cut": "On coupe",
+  "coins": "Centimes",
+  "try": "Panneau {n} : mets ta réponse dans l'histoire. Est-ce que ça marche ?"
 }

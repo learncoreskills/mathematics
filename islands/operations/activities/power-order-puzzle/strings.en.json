@@ -1,4 +1,10 @@
 {
-  "label": "Power Order Puzzle",
-  "description": "The same numbers with brackets in different places: match each expression to its value."
+  "label": "Power Duel",
+  "intro": "Two flags duel. Work out both, then say which is bigger.",
+  "description": "Two flags duel. Work out both, then say which is bigger.",
+  "goal": "Work out flag A and flag B. Which is bigger?",
+  "a": "A is bigger",
+  "b": "B is bigger",
+  "eq": "Equal",
+  "first": "First steps: {a} and {b}."
 }

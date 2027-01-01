@@ -1,3 +1,10 @@
 {
-  "label": "Course des facteurs regroupés"
+  "label": "Casser et regrouper",
+  "intro": "Casse des tuiles et colle-les pour faire des nombres ronds.",
+  "description": "Regroupe les facteurs pour multiplier facilement.",
+  "goal": "Combien font {expr} ? Casse et colle les tuiles pour que ce soit facile.",
+  "tap": "Touche une tuile pour la casser, ou deux tuiles pour les coller.",
+  "product": "Produit :",
+  "reset": "Recommencer",
+  "hint": "Fais d'abord un nombre rond : {a} × {b} = {c}."
 }

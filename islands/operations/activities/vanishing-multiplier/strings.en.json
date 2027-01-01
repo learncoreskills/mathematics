@@ -1,3 +1,9 @@
 {
-  "label": "Vanishing Multiplier"
+  "label": "Gate Chain",
+  "intro": "Send coconuts through the gates × 1, × 0 and ÷.",
+  "description": "Send coconuts through the gates × 1, × 0 and ÷.",
+  "goal": "How many coconuts come out of the last gate?",
+  "goal_each": "How many coconuts come out of each gate?",
+  "goal_gate": "One gate is hidden. Tap the gate that fits.",
+  "travel": "Gate by gate: {s}"
 }

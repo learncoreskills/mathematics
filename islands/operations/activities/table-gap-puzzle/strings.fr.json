@@ -1,3 +1,10 @@
 {
-  "label": "Le trou du tableau"
+  "label": "Les pierres manquantes",
+  "intro": "Les pierres suivent la table de 11 ou de 12. Touche chaque pierre vide et écris son nombre.",
+  "description": "Complète les trous des tables de 11 et de 12.",
+  "goal_up": "Compte par bonds de {s}. Touche chaque pierre vide et écris son nombre.",
+  "goal_down": "Compte à rebours par bonds de {s}. Touche chaque pierre vide et écris son nombre.",
+  "stone": "Pierre {i}",
+  "hop_up": "Chaque bond ajoute {s}.",
+  "hop_down": "Chaque bond enlève {s}."
 }

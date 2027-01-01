@@ -1,4 +1,9 @@
 {
-  "label": "Chasse aux erreurs en colonnes",
-  "description": "Trie des calculs de décimaux en ceux qui sont justes et ceux qui contiennent une erreur."
+  "label": "Remplis la jauge",
+  "intro": "Remplis les trous du calcul de la jauge des marées.",
+  "description": "Remplis les trous du calcul de la jauge des marées.",
+  "goal": "Remplis chaque trou pour que le calcul soit juste.",
+  "hole": "Trou",
+  "carry": "Retenue, colonne",
+  "total": "Regarde les colonnes allumées, en partant de la droite."
 }

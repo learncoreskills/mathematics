@@ -1,4 +1,7 @@
 {
-  "label": "La chaîne des priorités",
-  "description": "Mets les étapes d'un calcul dans l'ordre où tu les ferais."
+  "label": "Le maillon manquant",
+  "intro": "La chaîne de l'ancre a perdu un maillon. Trouve le nombre manquant pour qu'elle tienne.",
+  "description": "La chaîne de l'ancre a perdu un maillon. Trouve le nombre manquant pour qu'elle tienne.",
+  "goal": "Quel nombre est le maillon manquant dans {e} ?",
+  "with": "Avec ton maillon, {c} fait {v}, pas {t}."
 }

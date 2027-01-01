@@ -1,3 +1,10 @@
 {
-  "label": "Column Regroup"
+  "label": "Trade Count Challenge",
+  "intro": "Build the number to take away so that the subtraction needs just the right number of trades.",
+  "description": "Make a subtraction with a chosen number of trades, then solve it.",
+  "goal": "{a} − ???? : make a subtraction that needs exactly {k} trade(s). Then type the difference.",
+  "wheel": "Digit {n} of the number to take away",
+  "diff": "Difference:",
+  "count": "Your number {b} needs {c} trade(s). Each time a column borrows, that is one trade.",
+  "sum": "The trades are right. Subtract again column by column."
 }

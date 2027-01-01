@@ -1,4 +1,13 @@
 {
-  "label": "Le bon outil",
-  "description": "Envoie chaque calcul vers l'outil qui lui convient : tête, papier ou calculatrice."
+  "label": "Le quai des outils",
+  "intro": "Amarre chaque calcul à l'outil qui lui convient.",
+  "description": "Amarre chaque calcul à l'outil qui lui convient.",
+  "goal": "Amarre les 3 calculs. Puis résous celui de tête.",
+  "head": "🧠 Tête",
+  "paper": "✏️ Papier",
+  "calc": "🔢 Calculatrice",
+  "value": "Réponse de tête",
+  "about": "environ, au millier près : {e}",
+  "trick": "Astuce de tête : arrondis à {r}, puis ajuste.",
+  "dock": "Pense : est-ce rond ou presque ? Les longs décimaux vont à la calculatrice."
 }

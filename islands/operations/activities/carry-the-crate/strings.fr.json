@@ -1,3 +1,12 @@
 {
-  "label": "Porter la caisse"
+  "label": "Porte la caisse",
+  "intro": "Additionne les deux piles de caisses, colonne par colonne. Les petites cases servent aux retenues.",
+  "description": "Additionne de grands nombres en colonnes avec des retenues.",
+  "goal": "Additionne les deux piles. Remplis chaque colonne, puis appuie sur Vérifier.",
+  "col": "Colonne {p} : {sum} = {total}. Écris {d}, retiens {c}.",
+  "col0": "Colonne {p} : {sum} = {total}. Écris {d}.",
+  "u1": "des unités",
+  "u10": "des dizaines",
+  "u100": "des centaines",
+  "u1000": "des milliers"
 }

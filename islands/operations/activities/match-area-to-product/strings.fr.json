@@ -1,4 +1,7 @@
 {
-  "label": "Aire et produit",
-  "description": "Associe chaque produit de deux parenthèses à la somme de ses quatre aires."
+  "label": "Les pièces et le produit",
+  "intro": "Trouve les côtés du rectangle formé par les pièces, puis choisis son produit.",
+  "description": "Trouve les côtés du rectangle formé par les pièces, puis choisis son produit.",
+  "goal": "Ces quatre pièces forment un rectangle. Règle ses deux côtés, puis touche son produit.",
+  "drawn": "Voici le rectangle de {p}. Ses pièces vont-elles, et tes côtés aussi ?"
 }

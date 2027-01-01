@@ -1,3 +1,9 @@
 {
-  "label": "La pile de division"
+  "label": "Remultiplie",
+  "intro": "Trois habitants proposent un résultat de division. Remultiplie un résultat pour voir s'il redonne le nombre.",
+  "description": "Vérifie une division en remultipliant le résultat.",
+  "goal": "{n} ÷ {d} : touche un habitant, écris son résultat × {d}. Garde celui qui redonne {n}.",
+  "isle": "Habitant {i}",
+  "sum": "{q} × {d} = {v}, pas {n}.",
+  "calc": "{q} × {d} = {v}. Vérifie ta multiplication."
 }

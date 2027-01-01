@@ -1,4 +1,13 @@
 {
-  "label": "Chasse aux erreurs de division",
-  "description": "Trie les étapes d'une division posée en étapes justes et en erreurs."
+  "label": "Le détective des divisions",
+  "intro": "Une étape de la division est fausse. Trouve-la et corrige-la.",
+  "description": "Une étape de la division est fausse. Trouve-la et corrige-la.",
+  "goal": "{e} : touche la première case fausse, puis écris la bonne valeur.",
+  "digit": "chiffre",
+  "prod": "produit",
+  "diff": "reste",
+  "fix": "Bonne valeur",
+  "cdigit": "Le reste doit être plus petit que {d}.",
+  "cprod": "Vérifie chaque produit : {d} fois le chiffre.",
+  "cdiff": "Vérifie chaque soustraction."
 }

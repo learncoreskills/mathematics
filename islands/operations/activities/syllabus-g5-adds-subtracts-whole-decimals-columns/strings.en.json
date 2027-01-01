@@ -1,3 +1,7 @@
 {
-  "label": "Column Addition & Subtraction with Decimals"
+  "label": "Missing Decimal",
+  "intro": "Mossu's ledger is smudged. Find the missing number.",
+  "description": "Find the missing decimal in a column sum.",
+  "goal": "Find the smudged number: {e}",
+  "clue": "With your number: {w}. It should give {c}."
 }

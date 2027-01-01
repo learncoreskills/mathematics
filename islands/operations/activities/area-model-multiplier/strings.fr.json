@@ -1,3 +1,13 @@
 {
-  "label": "Multiplier avec l'aire"
+  "label": "Découpe l'île",
+  "intro": "Découpe l'île aux dizaines, puis calcule chaque champ.",
+  "description": "Découpe l'île aux dizaines, puis calcule chaque champ.",
+  "goal": "L'île de Mossu mesure {a} sur {b}. Coupe chaque côté à la dizaine, écris chaque champ, puis le tout.",
+  "field": "Champ {n}",
+  "total": "Toute l'île : {v}",
+  "cut_x": "Déplacer la coupe en largeur",
+  "cut_y": "Déplacer la coupe en hauteur",
+  "tens": "Place chaque coupe pour qu'une partie soit un nombre entier de dizaines.",
+  "sum": "Les champs sont justes. Additionne-les encore.",
+  "rows": "Compte le champ en pointillés par rangées : {r} rangées de {c}."
 }

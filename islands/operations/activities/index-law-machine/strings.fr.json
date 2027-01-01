@@ -1,4 +1,11 @@
 {
-  "label": "La machine à puissances",
-  "description": "Écris les facteurs, puis dépose la puissance que la machine fabrique."
+  "label": "La machine à réunir les puissances",
+  "intro": "Charge les cartes de puissances dans la machine, compte les perles et fabrique une carte.",
+  "description": "Charge les cartes de puissances dans la machine, compte les perles et fabrique une carte.",
+  "goal": "Réunis {e} en une seule puissance. Règle sa base et son exposant.",
+  "goal_miss": "Il manque une carte : {e}. Règle sa base et son exposant.",
+  "base": "Base",
+  "power": "Exposant",
+  "rows": "Compte les perles par rangées : {r}. La base ne change pas.",
+  "rows_miss": "La machine veut {t} perles et {k} sont chargées. Les perles pâles manquent."
 }

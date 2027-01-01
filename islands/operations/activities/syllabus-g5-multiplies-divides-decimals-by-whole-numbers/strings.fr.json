@@ -1,3 +1,10 @@
 {
-  "label": "Multiplier et diviser des décimaux"
+  "label": "Pose la virgule",
+  "intro": "Les chiffres sont prêts. Pose le caillou-virgule au bon endroit.",
+  "description": "Les chiffres sont prêts. Pose le caillou-virgule au bon endroit.",
+  "goal": "Place la virgule pour obtenir le résultat de {e}. Ajoute des zéros s'il le faut.",
+  "gap": "Virgule ici, place",
+  "zero": "Ajouter un 0 devant",
+  "less": "Enlever un 0",
+  "size": "Estime d'abord : le résultat vaut environ {v}."
 }

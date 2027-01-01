@@ -1,4 +1,10 @@
 {
-  "label": "Distribute Detective",
-  "description": "Sort mental maths tricks into the ones that work and the broken ones."
+  "label": "Trick Inspector",
+  "intro": "Inspect each trick. Find the broken step and repair it.",
+  "description": "Inspect each trick. Find the broken step and repair it.",
+  "goal": "A trick for {e}. Tap the first wrong step, then repair it.",
+  "goal_maybe": "A trick for {e}. Tap the first wrong step and repair it, or say it is all good.",
+  "all_good": "All good",
+  "fine": "This trick has no mistake.",
+  "both": "{m} must multiply both parts of the split."
 }

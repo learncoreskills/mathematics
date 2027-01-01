@@ -1,3 +1,8 @@
 {
-  "label": "All Times Tables to 10 x 10"
+  "label": "Fill the Gaps Grid",
+  "intro": "Fill the three covered slots of the times grid.",
+  "description": "Fill the three covered slots of the times grid.",
+  "goal": "Fill Mossu's three covered slots. Tap a filled one to see the step.",
+  "step": "{e} = {v}. One row more adds {c}.",
+  "more": "{e} = {v}, then one more row of {c}."
 }

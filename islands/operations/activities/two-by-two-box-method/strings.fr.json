@@ -1,3 +1,12 @@
 {
-  "label": "Two by two box method"
+  "label": "Les deux bandes",
+  "intro": "Coupe l'île aux dizaines et mesure les deux champs.",
+  "description": "Multiplie deux nombres à deux chiffres avec deux bandes.",
+  "goal": "{expr} : place la coupe aux dizaines, puis écris les deux bandes et le total.",
+  "cut": "Déplacer la coupe",
+  "tens": "Dizaines :",
+  "ones": "Unités :",
+  "total": "Total :",
+  "picture": "L'île",
+  "boxes": "Bande des dizaines : {p} + {q}. Bande des unités : {r} + {s}."
 }

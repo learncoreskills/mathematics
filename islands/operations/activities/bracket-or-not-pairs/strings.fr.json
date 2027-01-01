@@ -1,3 +1,9 @@
 {
-  "label": "Avec parenthèses ou non ?"
+  "label": "Pareil ou différent ?",
+  "intro": "Les parenthèses changent-elles le résultat ?",
+  "description": "Les parenthèses changent-elles le résultat ?",
+  "goal": "Range chaque paire : même valeur ou valeur différente.",
+  "same": "Pareil",
+  "diff": "Différent",
+  "work": "Regarde chaque étape, puis déplace les cartes."
 }

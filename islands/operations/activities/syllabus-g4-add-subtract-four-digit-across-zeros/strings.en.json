@@ -1,3 +1,11 @@
 {
-  "label": "Adding & Subtracting Across Zeros"
+  "label": "Shift Both",
+  "intro": "Tow both buoys together to make the subtraction easy.",
+  "description": "Subtract across zeros by shifting both numbers.",
+  "goal": "{expr}: shift both numbers until the top one has no zero, then type the difference.",
+  "down": "Both minus one",
+  "up": "Both plus one",
+  "diff": "Difference:",
+  "line": "Two buoys tied by a rope",
+  "gap": "The gap between the buoys stays the same. Shift until {a} has no zero, then subtract again."
 }

@@ -1,3 +1,13 @@
 {
-  "label": "Choose Your Method"
+  "label": "Estimate Gate",
+  "intro": "Use an estimate to decide which calculator answers may pass the lock.",
+  "description": "Use an estimate to decide which calculator answers may pass the lock.",
+  "goal": "Round the first sum and estimate it. Then open or shut for each screen.",
+  "open": "Open",
+  "shut": "Shut",
+  "r1": "First rounded number",
+  "r2": "Second rounded number",
+  "est": "Estimate",
+  "near": "about {v}",
+  "compare": "Compare each screen with its estimate."
 }

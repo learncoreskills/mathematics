@@ -1,3 +1,11 @@
 {
-  "label": "Divise un nombre à trois chiffres par un chiffre avec reste"
+  "label": "La potence à l'arrêt de bus",
+  "intro": "Pose la division sous l'abribus : chiffres du quotient, restes reportés et reste final.",
+  "description": "Division posée par un chiffre, avec reste.",
+  "goal": "{e} : écris le quotient sur le toit, puis le reste.",
+  "q": "Chiffre {n} du quotient",
+  "c": "Reste reporté au chiffre {n}",
+  "r": "Reste",
+  "erase": "Effacer",
+  "clue": "{h} ÷ {d} = {q}, il reste {l}."
 }

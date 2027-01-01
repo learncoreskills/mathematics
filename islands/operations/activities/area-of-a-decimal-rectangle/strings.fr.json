@@ -1,4 +1,12 @@
 {
-  "label": "Rectangle décimal",
-  "description": "Colorie un rectangle sur un carré de 100 pour voir un décimal fois un décimal comme une aire."
+  "label": "Agrandis la piscine",
+  "intro": "Règle les côtés de la piscine de Mossu et trouve son aire.",
+  "description": "Règle les côtés de la piscine de Mossu et trouve son aire.",
+  "goal": "Fais une piscine de {a} sur {b}. Quelle est son aire ?",
+  "find": "Une piscine a une aire de {s}. Un côté mesure {a}. Règle les deux côtés.",
+  "w": "Largeur",
+  "h": "Longueur",
+  "area": "Aire",
+  "count": "Chaque petit carré est un centième. Compte {n} centièmes.",
+  "edges": "Règle d'abord les côtés : {a} et {b}."
 }

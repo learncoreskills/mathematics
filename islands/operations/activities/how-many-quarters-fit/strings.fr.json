@@ -1,4 +1,14 @@
 {
-  "label": "Combien y entrent ?",
-  "description": "Transforme les deux nombres en entiers pour compter combien de petits verres remplissent une carafe."
+  "label": "Combien de planches ?",
+  "intro": "Pose de petites planches le long du ponton de Mossu.",
+  "description": "Pose de petites planches le long du ponton de Mossu.",
+  "goal": "Le ponton mesure {j} m, chaque planche {u} m. Rends les deux nombres entiers. Combien de planches ?",
+  "find": "{k} planches de {u} m remplissent le ponton. Quelle est sa longueur ? Puis rends les deux nombres entiers.",
+  "jetty": "Ponton",
+  "plank": "Planche",
+  "count": "Planches",
+  "both": "Les deux nombres",
+  "gap": "Il reste un trou au bout.",
+  "over": "Les planches dépassent.",
+  "whole": "Rends d'abord les deux nombres entiers."
 }

@@ -1,4 +1,8 @@
 {
-  "label": "Aligne la virgule",
-  "description": "Additionne et soustrais des décimaux de longueurs différentes en colonnes, avec le nom de chaque position."
+  "label": "Le pont de la virgule",
+  "intro": "Aligne les virgules et traverse le pont colonne par colonne.",
+  "description": "Aligne les virgules et traverse le pont colonne par colonne.",
+  "goal": "Calcule {e} en colonnes, de droite à gauche.",
+  "add": "Avance colonne par colonne. Dix d'un rang font un du rang suivant.",
+  "sub": "Une place vide vaut 0. Échange une unité à gauche quand il le faut."
 }

@@ -1,4 +1,13 @@
 {
-  "label": "Chasse aux erreurs de puissances",
-  "description": "Chasse les erreurs parmi des produits de puissances de même base."
+  "label": "Casse la puissance",
+  "intro": "Casse le rocher : trouve toutes les façons de séparer sa puissance en deux puissances.",
+  "description": "Casse le rocher : trouve toutes les façons de séparer sa puissance en deux puissances.",
+  "goal": "Trouve toutes les façons d'écrire {e} comme produit de deux puissances. Un couple inversé compte une fois.",
+  "goal_false": "Une séparation de {e} dans la liste est fausse. Enlève-la et trouve toutes les bonnes.",
+  "first": "Première puissance",
+  "second": "Deuxième puissance",
+  "add": "Ajouter",
+  "remove": "Enlever",
+  "count": "{s} contient {n} facteurs, pas {e}.",
+  "missing": "Une case vide montre chaque séparation qui manque."
 }

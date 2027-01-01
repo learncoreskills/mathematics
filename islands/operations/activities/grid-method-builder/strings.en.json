@@ -1,3 +1,8 @@
 {
-  "label": "Grid Method Builder"
+  "label": "Peek-a-Box Grid",
+  "intro": "The grid splits a multiplication into parts. One box is hidden: work out what is under the lid.",
+  "description": "Find the hidden box in a multiplication grid.",
+  "goal": "{a} × {b} = {t}. What number is under the lid?",
+  "grid": "Multiplication grid",
+  "add": "The parts make the total: {parts} = {total}."
 }

@@ -1,3 +1,17 @@
 {
-  "label": "Times or more sort"
+  "label": "Étirer ou empiler",
+  "intro": "Tire le bon levier pour chaque tour : fois, ou de plus ?",
+  "description": "Distingue « fois plus » et « de plus ».",
+  "goal": "Pour chaque tour, choisis × ou + et règle le nombre.",
+  "goal_two": "Chaque carte montre deux tours qui ont grandi avec la même règle. Choisis × ou + et le nombre.",
+  "times_words": "{s} → {t} : fois plus",
+  "more_words": "{s} → {t} : de plus",
+  "times_q": "{a} a {s} blocs, {b} en a {t}. {b} en a combien de fois plus ?",
+  "more_q": "{a} a {s} blocs, {b} en a {t}. {b} en a combien de plus ?",
+  "two": "{s} → {t}   et   {u} → {v}",
+  "names": "Mia,Léo|Noa,Sam|Ana,Tom|Lina,Éli|Zoé,Max",
+  "lever": "Levier",
+  "less": "Moins",
+  "more": "Plus",
+  "miss": "Applique ta règle : elle doit arriver sur chaque grande tour."
 }

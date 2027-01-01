@@ -1,3 +1,10 @@
 {
-  "label": "Regrouper en colonne"
+  "label": "Le défi des échanges",
+  "intro": "Choisis le nombre à retirer pour que la soustraction demande juste le bon nombre d'échanges.",
+  "description": "Crée une soustraction avec un nombre d'échanges choisi, puis calcule-la.",
+  "goal": "{a} − ???? : fais une soustraction qui demande exactement {k} échange(s). Puis écris la différence.",
+  "wheel": "Chiffre {n} du nombre à retirer",
+  "diff": "Différence :",
+  "count": "Ton nombre {b} demande {c} échange(s). Chaque emprunt d'une colonne compte pour un échange.",
+  "sum": "Le nombre d'échanges est bon. Refais la soustraction colonne par colonne."
 }

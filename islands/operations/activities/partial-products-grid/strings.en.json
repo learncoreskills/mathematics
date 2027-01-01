@@ -1,4 +1,10 @@
 {
-  "label": "Partial Products",
-  "description": "Multiply by the ones, then by the tens, drag each partial product into its row and add them up."
+  "label": "Fill the Worked Grid",
+  "intro": "Fill the holes in Mossu's blueprint grid, then add all the parts.",
+  "description": "Fill the holes in Mossu's blueprint grid, then add all the parts.",
+  "goal": "Work out {e} with the grid. Fill every box.",
+  "total": "Total",
+  "box": "Box",
+  "cell": "Each box is its row number times its column number. Check the lit row and column.",
+  "sum": "Now add every box of the grid again."
 }

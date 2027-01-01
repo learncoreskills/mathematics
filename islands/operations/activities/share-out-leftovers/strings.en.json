@@ -1,3 +1,11 @@
 {
-  "label": "Share Out Leftovers"
+  "label": "Leftover Flag",
+  "intro": "Moor the flag on the last multiple that fits, then say what is left over.",
+  "description": "Divide and find what is left over.",
+  "goal": "{n} crates in groups of {d}. Move the flag to the biggest multiple of {d} that fits, then type what is left.",
+  "flag": "Flag",
+  "left": "Left over",
+  "gap": "From the flag {f} to {n}: {g} left, and a whole group of {d} still fits.",
+  "past": "The flag {f} is past the pile of {n}.",
+  "not": "From the flag {f} to {n} there are {g} left."
 }

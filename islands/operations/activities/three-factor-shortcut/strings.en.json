@@ -1,3 +1,11 @@
 {
-  "label": "Three-Factor Shortcut"
+  "label": "Turn the Crate",
+  "intro": "Turn the crate to count its coconuts the easy way.",
+  "description": "Turn the crate to count its coconuts the easy way.",
+  "goal": "How many coconuts in {e}? Turn the crate to find an easy way.",
+  "goal_pick": "{e}: pick the easiest pair, then type how many coconuts.",
+  "turn": "Turn",
+  "face": "This face: {face}. Layers behind it: {d}.",
+  "easiest": "Easiest pair first:",
+  "layers": "One layer is {e} = {p}. There are {d} layers."
 }

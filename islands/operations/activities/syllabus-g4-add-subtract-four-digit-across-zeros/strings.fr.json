@@ -1,3 +1,11 @@
 {
-  "label": "Additions et soustractions avec des zéros"
+  "label": "Décale les deux",
+  "intro": "Remorque les deux bouées pour rendre la soustraction facile.",
+  "description": "Soustrais à travers les zéros en décalant les deux nombres.",
+  "goal": "{expr} : décale les deux nombres jusqu'à ce que le premier n'ait plus de zéro, puis écris la différence.",
+  "down": "Les deux moins un",
+  "up": "Les deux plus un",
+  "diff": "Différence :",
+  "line": "Deux bouées reliées par une corde",
+  "gap": "L'écart entre les bouées ne change pas. Décale jusqu'à ce que {a} n'ait plus de zéro, puis soustrais."
 }

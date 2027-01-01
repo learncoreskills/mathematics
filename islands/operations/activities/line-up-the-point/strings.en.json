@@ -1,3 +1,10 @@
 {
-  "label": "Line Up the Point"
+  "label": "Zero Padding",
+  "intro": "Slide the numbers so the places line up over the point, then solve.",
+  "description": "Line up decimals before adding or subtracting.",
+  "goal": "{e}: line up the places, then type the result.",
+  "left": "Move number {n} left",
+  "right": "Move number {n} right",
+  "zero": "Add a zero to number {n}",
+  "clue": "Ones must sit under ones, tenths under tenths. The point stays on the bridge."
 }

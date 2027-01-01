@@ -1,4 +1,10 @@
 {
-  "label": "Qui passe en premier ?",
-  "description": "Mets les étapes d'une expression avec parenthèses et puissances dans l'ordre où on les fait."
+  "label": "La portée de la puissance",
+  "intro": "Tends le filet de Mossu sur ce que chaque puissance couvre.",
+  "description": "Tends le filet de Mossu sur ce que chaque puissance couvre.",
+  "goal": "Touche le début et la fin de ce que couvre la puissance, puis écris la valeur.",
+  "two": "Deux puissances ! Marque la première partie, puis la seconde, puis écris la valeur.",
+  "value": "Valeur",
+  "blocks": "La partie couverte se multiplie par elle-même : {e}",
+  "rest": "Le filet est juste. Recalcule la valeur."
 }

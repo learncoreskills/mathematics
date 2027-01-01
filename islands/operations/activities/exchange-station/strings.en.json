@@ -1,3 +1,7 @@
 {
-  "label": "Exchange Station"
+  "label": "New Digits",
+  "intro": "Take away column by column. When a digit is too small, trade with the next column and write the new digits in the small boxes.",
+  "description": "Subtract big numbers in columns by exchanging.",
+  "goal": "Take away. Use the small boxes for your new digits, then fill the answer.",
+  "same": "After the trades, {a} is still {parts}."
 }

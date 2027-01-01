@@ -1,3 +1,10 @@
 {
-  "label": "Regrouper par dizaines"
+  "label": "Remplis le jardin",
+  "intro": "Plante des bandes dans le jardin, puis trouve sa largeur.",
+  "description": "Divise en construisant la largeur avec des bandes de dix, de deux et de un.",
+  "goal": "Un jardin de {area} carrés a une hauteur de {h} carrés. Quelle est sa largeur ?",
+  "remove": "Enlever une bande",
+  "width": "Largeur :",
+  "garden": "Le jardin",
+  "used": "{h} × {w} = {used}. Le jardin a {area} carrés."
 }

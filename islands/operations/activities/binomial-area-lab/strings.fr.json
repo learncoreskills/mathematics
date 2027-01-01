@@ -1,4 +1,13 @@
 {
-  "label": "Labo d'aires de binômes",
-  "description": "Construis le rectangle de (x + p)(x + q) et lis ses quatre aires."
+  "label": "Le labo des carreaux",
+  "intro": "Carrele le sol du phare, puis compte les carreaux de chaque sorte.",
+  "description": "Carrele le sol du phare, puis compte les carreaux de chaque sorte.",
+  "goal": "Le sol mesure x + {a} sur x + {b}. Combien faut-il de carreaux de chaque sorte ?",
+  "goal_back": "Les carreaux font {t}. Quels sont les deux côtés ?",
+  "tool_sq": "Grand carreau x au carré",
+  "tool_bar": "Bande x",
+  "tool_one": "Petit carreau 1",
+  "tool_off": "Enlever un carreau",
+  "look": "Compte le grand carré, les bandes et les petits carrés.",
+  "makes": "Tes côtés donnent {v}."
 }

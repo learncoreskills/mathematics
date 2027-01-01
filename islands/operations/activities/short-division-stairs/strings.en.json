@@ -1,3 +1,10 @@
 {
-  "label": "Short Division Stairs"
+  "label": "Share or Join",
+  "intro": "Step down the digit staircase: share now, or join the next digit.",
+  "description": "Short division, one step at a time.",
+  "goal": "{e}: at each step type the shared digit, or tap join.",
+  "join": "join ➜",
+  "step": "Step {n}",
+  "can": "{h} can be shared by {d}: write {q}.",
+  "cannot": "{h} is too small for {d}: in the middle, write 0, then join."
 }

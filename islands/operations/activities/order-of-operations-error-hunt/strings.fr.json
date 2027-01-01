@@ -1,3 +1,9 @@
 {
-  "label": "Chasse aux erreurs de priorité"
+  "label": "Remets dans l'ordre",
+  "intro": "Touche les étapes dans le bon ordre, puis écris le résultat.",
+  "description": "Remets les étapes d'un calcul dans l'ordre.",
+  "goal": "Touche les étapes de {expr} dans l'ordre, puis écris le résultat.",
+  "goal_trap": "Une étape de {expr} est fausse : laisse-la. Touche les autres dans l'ordre, puis écris le résultat.",
+  "answer": "Résultat :",
+  "bad": "Regarde l'étape marquée : les parenthèses d'abord, puis × et ÷, puis + et −."
 }

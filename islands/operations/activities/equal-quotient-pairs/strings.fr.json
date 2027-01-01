@@ -1,4 +1,7 @@
 {
-  "label": "Quotients égaux",
-  "description": "Associe des divisions de décimaux aux divisions d'entiers qui donnent la même réponse."
+  "label": "Les divisions jumelles",
+  "intro": "Attache par deux les divisions qui ont la même réponse.",
+  "description": "Attache par deux les divisions qui ont la même réponse.",
+  "goal": "Fais 3 paires avec la même réponse. Touche deux cartes.",
+  "scale": "Rends les deux nombres entiers de la même façon : {e}"
 }

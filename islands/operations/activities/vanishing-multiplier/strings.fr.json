@@ -1,3 +1,9 @@
 {
-  "label": "Vanishing multiplier"
+  "label": "La chaîne des portes",
+  "intro": "Fais passer les noix de coco par les portes × 1, × 0 et ÷.",
+  "description": "Fais passer les noix de coco par les portes × 1, × 0 et ÷.",
+  "goal": "Combien de noix de coco sortent de la dernière porte ?",
+  "goal_each": "Combien de noix de coco sortent de chaque porte ?",
+  "goal_gate": "Une porte est cachée. Touche la porte qui convient.",
+  "travel": "Porte après porte : {s}"
 }

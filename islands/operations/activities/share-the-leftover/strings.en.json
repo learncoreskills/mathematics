@@ -1,4 +1,14 @@
 {
-  "label": "Share the Leftover",
-  "description": "Divide, then turn the remainder into a fraction of the share."
+  "label": "Slice the Leftover",
+  "intro": "Feed the sailors: deal whole loaves, then slice the rest.",
+  "description": "Feed the sailors: deal whole loaves, then slice the rest.",
+  "goal": "{s} sailors share {n} loaves. Write each share.",
+  "deal": "Deal 1 each",
+  "undo": "Take back",
+  "cut": "Slices",
+  "each": "Each gets",
+  "top": "Slices each",
+  "bottom": "Slices in a loaf",
+  "dec": "As a decimal",
+  "side": "Side by side: every sailor gets the same, and {n} loaves are used up."
 }

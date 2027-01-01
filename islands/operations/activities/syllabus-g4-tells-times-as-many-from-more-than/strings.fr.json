@@ -1,3 +1,14 @@
 {
-  "label": "Combien de fois plus ?"
+  "label": "Les barres de blocs",
+  "intro": "Construis deux barres de blocs qui racontent l'histoire.",
+  "description": "Construis des barres pour « fois plus » et « de plus que ».",
+  "goal": "Construis les barres de l'histoire.",
+  "times_total": "{a} a {k} fois plus de coquillages que {b}. Ensemble, ils en ont {t}.",
+  "more_total": "{a} a {d} coquillages de plus que {b}. Ensemble, ils en ont {t}.",
+  "times_one": "{b} a {s} coquillages. {a} en a {k} fois plus.",
+  "more_one": "{b} a {s} coquillages. {a} en a {d} de plus que {b}.",
+  "names": "Mia,Léo|Noa,Sam|Ana,Tom|Lina,Éli|Zoé,Max|Iris,Paul",
+  "shells": "{name}",
+  "copies": "Recopie la barre de {b} {k} fois le long de celle de {a}.",
+  "gap": "La barre de {a}, c'est celle de {b} et {d} de plus."
 }

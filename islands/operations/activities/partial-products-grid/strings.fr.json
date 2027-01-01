@@ -1,4 +1,10 @@
 {
-  "label": "Produits partiels",
-  "description": "Multiplie par les unités, puis par les dizaines, glisse chaque produit partiel dans sa ligne et additionne."
+  "label": "La grille de la coque",
+  "intro": "Remplis les cases vides du plan de Mossu, puis additionne toutes les parties.",
+  "description": "Remplis les cases vides du plan de Mossu, puis additionne toutes les parties.",
+  "goal": "Calcule {e} avec la grille. Remplis chaque case.",
+  "total": "Total",
+  "box": "Case",
+  "cell": "Chaque case vaut le nombre de sa ligne fois celui de sa colonne. Regarde la ligne et la colonne allumées.",
+  "sum": "Additionne de nouveau toutes les cases de la grille."
 }

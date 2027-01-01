@@ -1,3 +1,14 @@
 {
-  "label": "Tables jusqu'à 12 x 12"
+  "label": "Dix et encore",
+  "intro": "Calcule les grandes tables avec un bloc de 10 rangées, puis ajoute ou enlève des rangées.",
+  "description": "Utilise la table de 10 pour trouver les tables de 9, 11 et 12.",
+  "goal_add": "{m} × {n} : pose {m} rangées de {n} caisses. Écris les deux parties et le total.",
+  "goal_nine": "9 × {n} : pose 10 rangées, enlève-en une. Écris les deux parties, le total, puis {t} ÷ 9.",
+  "block": "Bloc de 10 rangées",
+  "row": "Rangée",
+  "ten": "10 rangées",
+  "extra": "Rangées en plus",
+  "less": "Rangée enlevée",
+  "total": "Total",
+  "count": "Compte les rangées : {sum}."
 }

@@ -1,3 +1,22 @@
 {
-  "label": "Remainder Stories"
+  "label": "Add One or Leave It",
+  "intro": "Board each story on the right boat: one more, or leave the rest out. Then give the answer.",
+  "description": "Decide what to do with the remainder in three stories.",
+  "goal": "Three stories: pick the boat and type the answer for each.",
+  "up": "⛵ one more",
+  "down": "🛶 leave out",
+  "story": "Story {n}",
+  "clue": "Story {k}: {n} ÷ {d} = {q}, leftover {r}. Does the leftover need a place of its own?",
+  "u1": "{n} children, {d} at each table. How many tables are needed?",
+  "u2": "{n} eggs, {d} in a box. How many boxes hold them all?",
+  "u3": "{n} sailors, {d} in a boat. How many boats are needed?",
+  "u4": "{n} parcels, a van takes {d}. How many trips are needed?",
+  "u5": "{n} stickers, {d} on a page. How many pages are needed?",
+  "u6": "{n} campers, {d} in a tent. How many tents are needed?",
+  "d1": "{n} apples, {d} in a bag. How many full bags?",
+  "d2": "{n} eggs, {d} in a box. How many full boxes?",
+  "d3": "{n} coins, a ticket costs {d}. How many tickets can you buy?",
+  "d4": "{n} players, teams of exactly {d}. How many teams?",
+  "d5": "{n} m of rope, cut into {d} m pieces. How many whole pieces?",
+  "d6": "{n} beads, a bracelet uses {d}. How many bracelets can be finished?"
 }

@@ -1,3 +1,9 @@
 {
-  "label": "Order of Operations Race"
+  "label": "Sign Slots",
+  "intro": "Put signs in the slots to open the gate.",
+  "description": "Choose signs so the calculation reaches the target.",
+  "goal": "Put a sign in every slot to make {target}. × and ÷ go first.",
+  "slot": "Sign slot",
+  "worked": "× and ÷ first: your signs make {v}, not {target}.",
+  "broken": "With these signs a step is not a whole number of 0 or more."
 }

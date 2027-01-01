@@ -1,3 +1,12 @@
 {
-  "label": "Long Multiplication"
+  "label": "Land in the Zone",
+  "intro": "Round both numbers to aim, then work out the exact product and land.",
+  "description": "Estimate, then multiply by a two-digit number.",
+  "goal": "{e}: round both numbers to their first figure, fill the two parts, then the product.",
+  "ra": "First, rounded",
+  "rb": "Second, rounded",
+  "l1": "× {d}",
+  "l2": "× {d}",
+  "l3": "Product",
+  "clue": "Rounded: {r}. Part by part: {p} and {q}."
 }

@@ -1,4 +1,7 @@
 {
-  "label": "Equal Quotients",
-  "description": "Match divisions with decimals to the whole-number divisions that give the same answer."
+  "label": "Twin Divisions",
+  "intro": "Tie the floating divisions in pairs with the same answer.",
+  "description": "Tie the floating divisions in pairs with the same answer.",
+  "goal": "Make 3 pairs with the same answer. Tap two cards.",
+  "scale": "Make both numbers whole in the same way: {e}"
 }

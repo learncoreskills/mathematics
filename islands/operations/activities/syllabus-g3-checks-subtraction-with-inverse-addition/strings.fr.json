@@ -1,3 +1,9 @@
 {
-  "label": "Vérifier une soustraction par l'addition"
+  "label": "Arrondis et juge",
+  "intro": "Arrondis à la centaine pour repérer la bonne réponse.",
+  "description": "Arrondis à la centaine pour repérer la bonne réponse.",
+  "goal": "{e} : arrondis les deux nombres à la centaine, soustrais, puis touche le drapeau proche.",
+  "quick": "Différence rapide :",
+  "close": "Quelle rumeur est proche ?",
+  "rounded": "{a} est près de {ra} et {b} est près de {rb}."
 }

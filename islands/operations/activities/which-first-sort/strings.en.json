@@ -1,4 +1,11 @@
 {
-  "label": "Which First Sort",
-  "description": "Sort the operations of an expression into what is done first, second and last."
+  "label": "First Step Bins",
+  "intro": "Drop each calculation in the bin of the step you do first.",
+  "description": "Drop each calculation in the bin of the step you do first.",
+  "goal": "What do you do first? Put each card in its bin.",
+  "br": "( ) Brackets",
+  "pw": "x² Powers",
+  "md": "× ÷ Times, divide",
+  "as": "+ − Add, take away",
+  "look": "Look at the first step of the cards that moved wrong."
 }

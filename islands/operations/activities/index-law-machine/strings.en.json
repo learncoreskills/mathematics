@@ -1,4 +1,11 @@
 {
-  "label": "Index Law Machine",
-  "description": "Write out the factors, then drop in the power the machine makes."
+  "label": "Power Merge Machine",
+  "intro": "Load power cards into the machine, count the beads and stamp one card.",
+  "description": "Load power cards into the machine, count the beads and stamp one card.",
+  "goal": "Merge {e} into one power card. Set its base and its power.",
+  "goal_miss": "A card is missing: {e}. Set its base and its power.",
+  "base": "Base",
+  "power": "Power",
+  "rows": "Count the beads in rows: {r}. The base stays the same.",
+  "rows_miss": "The machine needs {t} beads and {k} are loaded. The faded beads are missing."
 }

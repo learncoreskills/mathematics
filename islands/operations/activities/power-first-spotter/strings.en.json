@@ -1,4 +1,10 @@
 {
-  "label": "What Comes First?",
-  "description": "Put the steps of an expression with brackets and powers in the order you would do them."
+  "label": "Power Reach",
+  "intro": "Stretch Mossu's net over what each power covers.",
+  "description": "Stretch Mossu's net over what each power covers.",
+  "goal": "Tap where the part under the power starts and ends, then type the value.",
+  "two": "Two powers! Mark the first part, then the second, then type the value.",
+  "value": "Value",
+  "blocks": "The covered part is multiplied by itself: {e}",
+  "rest": "The net is right. Now work out the value again."
 }

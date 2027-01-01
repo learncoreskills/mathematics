@@ -1,3 +1,10 @@
 {
-  "label": "Order of Operations"
+  "label": "Merge the Rope",
+  "intro": "Knot the tiles on Mossu's rope, one sign at a time.",
+  "description": "Knot the tiles on Mossu's rope, one sign at a time.",
+  "goal": "Tap the sign to do first, type its result, then tie. Go on to one tile.",
+  "tie": "Tie",
+  "again": "Start again",
+  "result": "Result",
+  "tight": "The lit sign binds tighter: do it first."
 }

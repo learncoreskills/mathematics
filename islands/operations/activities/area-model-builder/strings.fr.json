@@ -1,3 +1,10 @@
 {
-  "label": "Construire le modèle d'aire"
+  "label": "Lis le plan",
+  "intro": "Mossu a perdu les longueurs. Lis les aires et retrouve-les.",
+  "description": "Retrouve les deux facteurs et le produit d'un modèle d'aire.",
+  "goal": "Le petit côté est {b}. Chaque partie montre son aire. Écris les deux côtés et l'aire totale.",
+  "s1": "Grand côté",
+  "s2": "Petit côté",
+  "s3": "Total",
+  "clue": "Tes côtés donnent {p}. Chaque partie ÷ {b} donne un morceau du grand côté."
 }

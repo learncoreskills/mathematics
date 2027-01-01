@@ -1,3 +1,8 @@
 {
-  "label": "Décomposer et multiplier"
+  "label": "Équilibre le partage",
+  "intro": "Décompose un nombre pour multiplier et équilibre la bascule.",
+  "description": "Décompose un nombre pour multiplier et équilibre la bascule.",
+  "goal": "Rends les deux côtés égaux à {e}. Règle les unités manquantes avec plus et moins.",
+  "goal_tens": "Rends les deux côtés égaux à {e}. Règle les dizaines manquantes avec plus et moins.",
+  "tips": "À gauche : {l}. À droite : {r}. La bascule penche."
 }

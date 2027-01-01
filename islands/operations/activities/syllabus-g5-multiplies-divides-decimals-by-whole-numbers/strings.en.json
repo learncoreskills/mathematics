@@ -1,3 +1,10 @@
 {
-  "label": "Multiplying & Dividing Decimals"
+  "label": "Point Placer",
+  "intro": "The digits are ready. Drop Mossu's point pebble in the right place.",
+  "description": "The digits are ready. Drop Mossu's point pebble in the right place.",
+  "goal": "Put the point to get the result of {e}. Add zeros if you need them.",
+  "gap": "Point here, place",
+  "zero": "Add a 0 in front",
+  "less": "Take a 0 away",
+  "size": "Estimate first: the result is about {v}."
 }

@@ -1,4 +1,7 @@
 {
-  "label": "Match Area to Product",
-  "description": "Match each product of two brackets to the sum of its four area pieces."
+  "label": "Tile Pile Match",
+  "intro": "Find the sides of the rectangle made by the pieces, then pick its product.",
+  "description": "Find the sides of the rectangle made by the pieces, then pick its product.",
+  "goal": "These four pieces make one rectangle. Set its two sides, then tap its product.",
+  "drawn": "This is the rectangle of {p}. Do its pieces match, and do your dials match it?"
 }

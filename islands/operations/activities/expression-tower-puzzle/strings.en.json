@@ -1,4 +1,11 @@
 {
-  "label": "Bracket Puzzle",
-  "description": "Place the brackets so the calculation reaches the target."
+  "label": "Story Brackets",
+  "intro": "Write the story of Mossu's crates with number tiles.",
+  "description": "Write the story of Mossu's crates with number tiles.",
+  "goal": "{c} crates. Each holds {r} red and {b} blue shells. Write the calculation for all the shells.",
+  "minus": "{c} crates each hold {r} shells. {b} shells are taken from every crate. Write the calculation for what is left.",
+  "square": "{c} square crates, {r} rows of {r} shells. Then {b} more shells. Write the calculation.",
+  "erase": "Erase",
+  "yours": "Yours makes {a}. The story makes {b}.",
+  "broken": "This calculation is not finished yet."
 }
