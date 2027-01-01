@@ -1,3 +1,10 @@
 {
-  "label": "Common multiple hopper"
+  "label": "Les deux sauteuses",
+  "intro": "Trouve où les deux grenouilles atterrissent.",
+  "description": "Trouve les multiples communs à deux nombres.",
+  "goal": "Les grenouilles partent de 0. L'une fait des bonds de {a}, l'autre de {b}. Touche tous les nombres jusqu'à {end} où les deux atterrissent.",
+  "goalFirst": "Les grenouilles partent de 0. L'une fait des bonds de {a}, l'autre de {b}. Touche seulement le premier nombre où les deux atterrissent.",
+  "wrong": "Regarde : une case commune a un rond et un carré.",
+  "wrongFirst": "Trouve la plus petite case avec un rond et un carré.",
+  "solution": "Elles se retrouvent sur {list}."
 }

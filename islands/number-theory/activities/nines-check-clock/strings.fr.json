@@ -1,4 +1,15 @@
 {
-  "label": "La preuve par neuf",
-  "description": "Additionne les chiffres encore et encore pour trouver la racine numérique d'un nombre."
+  "label": "L'horloge de la preuve par neuf",
+  "intro": "Vérifie le registre des gemmes avec l'horloge des neuf.",
+  "description": "Utilise la preuve par neuf pour repérer une multiplication fausse.",
+  "goal": "Trouve la ligne forcément fausse. Touche les nombres pour voir leur racine numérique. Si elle concorde, c'est peut-être juste, sans plus.",
+  "none": "Aucune n'est prouvée fausse",
+  "isWrong": "La ligne {n} est fausse",
+  "clock": "Horloge à neuf pierres",
+  "tapNumber": "Touche un nombre.",
+  "compare": "Ligne {n} : {a} × {b} → {p}, mais le résultat → {c}",
+  "look": "Les racines de la ligne {n} ne concordent pas.",
+  "allMatch": "Toutes les racines concordent : aucune ligne n'est prouvée fausse.",
+  "solLine": "La ligne {n} est forcément fausse.",
+  "solNone": "Aucune ligne n'est prouvée fausse : toutes peuvent être justes."
 }

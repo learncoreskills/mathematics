@@ -1,4 +1,16 @@
 {
-  "label": "Divisible or Not",
-  "description": "Slide numbers into the right bins using the divisibility tests, without dividing."
+  "label": "Shuffle the Digits",
+  "intro": "Rearrange the digits of the lock.",
+  "description": "Rearrange the digits of the lock.",
+  "goal": "Swap the gems: make a number that {rule}. Then answer the question.",
+  "by": "divides by {d}",
+  "notBy": "does not divide by {d}",
+  "and": "divides by {a} but not by {b}",
+  "ask": "Can swapping ever change the ÷3 and ÷9 lamps?",
+  "yes": "Yes",
+  "no": "No",
+  "zero": "A number cannot start with 0.",
+  "endBad": "Check {n}: look at its last digits.",
+  "sumSame": "The digits always add to {s}, so ÷3 and ÷9 never change.",
+  "solution": "For example {n}, and swapping never changes ÷3 or ÷9."
 }

@@ -1,3 +1,14 @@
 {
-  "label": "Divisibility Tests"
+  "label": "Missing Digit",
+  "intro": "Fix the vault code so that it passes.",
+  "description": "Fix the vault code so that it passes.",
+  "goal": "One digit is dark. Tap every digit that makes the code pass, then check.",
+  "pass": "Must divide by {list}",
+  "and": "and",
+  "last": "{n}: look at the last digit, {d}.",
+  "two": "{n}: look at the last two digits, {d}.",
+  "sum": "{n}: the digits add to {d}.",
+  "passes": "Digit {g} passes too: it is missing.",
+  "fails": "Digit {g} fails.",
+  "solution": "The digits that pass: {list}."
 }

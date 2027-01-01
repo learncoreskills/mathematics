@@ -1,3 +1,9 @@
 {
-  "label": "Multiple ou pas ? Bingo"
+  "label": "Bingo des multiples",
+  "intro": "Krista annonce une table. Tamponne les nombres !",
+  "goal": "Tamponne tous les nombres de la table de {k}, puis vérifie.",
+  "goalNot": "Tamponne tous les nombres qui ne sont PAS dans la table de {k}, puis vérifie.",
+  "solution": "La table de {k} : {list}.",
+  "count": "Récite la table de {k} : {list}. Regarde les cases en pointillés.",
+  "description": "Krista annonce une table. Tamponne les nombres !"
 }

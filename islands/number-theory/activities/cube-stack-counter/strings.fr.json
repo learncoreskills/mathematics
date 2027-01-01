@@ -1,3 +1,15 @@
 {
-  "label": "Compter la pile de cubes"
+  "label": "La pile de cubes",
+  "intro": "Compte les blocs cachés dans l'ombre.",
+  "description": "Calcule les blocs d'un grand cube.",
+  "both": "Voici un grand cube de blocs. Combien dans une couche, et dans tout le cube ? Puis vérifie.",
+  "hidden": "Combien de blocs sont cachés derrière la couche de devant ? Puis vérifie.",
+  "gone": "On enlève une couche entière. Combien de blocs reste-t-il ? Puis vérifie.",
+  "edge": "Un cube est fait de {n} blocs. Combien de blocs mesure une arête ? Puis vérifie.",
+  "picture": "Cube, {n} blocs sur chaque arête",
+  "layer": "Une couche",
+  "blocks": "Blocs",
+  "side": "Arête",
+  "count": "Chaque couche fait {s} × {s} = {l}. Compte les couches.",
+  "solution": "{s} couches de {l} font {n}."
 }

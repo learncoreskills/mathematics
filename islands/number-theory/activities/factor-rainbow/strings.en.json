@@ -1,3 +1,9 @@
 {
-  "label": "Factor Rainbow"
+  "label": "Factor Rainbow",
+  "intro": "Finish the rainbow of partner factors.",
+  "description": "Join the factors that make a number.",
+  "goal": "Each arch joins two factors that multiply to {n}. Fill every blank foot, then check.",
+  "blank": "Blank foot, arch {n}",
+  "wrong": "Every arch must make {n}. Read each product.",
+  "solution": "The factors of {n} are {list}."
 }

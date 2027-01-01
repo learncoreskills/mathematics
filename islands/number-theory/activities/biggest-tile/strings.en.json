@@ -1,4 +1,11 @@
 {
-  "label": "Biggest Tile",
-  "description": "Sort tile sizes: the biggest square tile that covers a floor exactly, the ones that fit but are smaller, and the ones that do not fit."
+  "label": "Trim the Towers",
+  "intro": "Keep only the prime blocks two numbers share to find the biggest tile.",
+  "description": "Keep only the prime blocks two numbers share to find the biggest tile.",
+  "goal": "Trim the taller towers until each pair matches. Then type the biggest block both numbers share.",
+  "trim": "Take a {p} off {n}",
+  "again": "Rebuild the towers",
+  "hcf": "Biggest shared block",
+  "pair": "{p}: {a} in one, {b} in the other, so keep {m}",
+  "solution": "The biggest shared block was {h}."
 }

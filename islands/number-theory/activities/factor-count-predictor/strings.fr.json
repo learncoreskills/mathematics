@@ -1,4 +1,11 @@
 {
-  "label": "Prédire le nombre de diviseurs",
-  "description": "Ajoute 1 à chaque exposant et multiplie pour prédire combien de diviseurs a un nombre."
+  "label": "Prédire les casiers",
+  "intro": "Donne un casier à chaque diviseur.",
+  "description": "Utilise les exposants pour prédire le nombre de diviseurs.",
+  "goal": "Un casier par diviseur. Règle les choix de chaque nombre premier, puis le nombre total de casiers.",
+  "choices": "Choix de {p}",
+  "total": "Casiers",
+  "missing": "Des diviseurs n'ont pas de casier. On peut aussi ne pas prendre un nombre premier : compte ce choix.",
+  "spare": "Les casiers sombres restent vides.",
+  "solution": "{list} = {n} casiers."
 }

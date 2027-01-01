@@ -1,3 +1,10 @@
 {
-  "label": "Divisibility Chutes"
+  "label": "Divisibility Chutes",
+  "intro": "Load the carts down the right chutes.",
+  "description": "Sort numbers by what divides them.",
+  "goal": "For each number, tap every chute that fits, or none. Then check.",
+  "none": "none",
+  "tens": "{t} tens + {o} ones",
+  "wrong": "Look at the last digit of {n}: it is {d}.",
+  "solution": "The last digit decides for 2, 5 and 10."
 }

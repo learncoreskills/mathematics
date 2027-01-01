@@ -1,4 +1,18 @@
 {
   "label": "Coincer la racine",
-  "description": "Coince une racine entre deux entiers voisins, puis entre deux dixièmes."
+  "intro": "Coince une racine carrée entre deux nombres entiers.",
+  "description": "Coince une racine carrée entre deux nombres entiers.",
+  "goal": "Krista est entre deux murs. Pousse-les sur les carrés qui entourent {n}, puis place √{n}.",
+  "left": "Mur gauche",
+  "right": "Mur droit",
+  "between": "√{n} est entre {a} et {b}",
+  "near": "Il est plus près",
+  "low": "du plus petit",
+  "high": "du plus grand",
+  "lower": "Baisser",
+  "higher": "Monter",
+  "sq": "{k} × {k} = {p}",
+  "pointer": "Les murs sont justes. À quels nombres entiers correspondent-ils ?",
+  "side": "Compare √{n} au milieu : calcule {m} au carré.",
+  "solution": "{a}² < {n} < {b}²."
 }

@@ -1,4 +1,15 @@
 {
-  "label": "Euclid Rectangles",
-  "description": "Tile a rectangle with the biggest squares again and again to find the HCF."
+  "label": "Cut the Squares",
+  "intro": "Cut the slab into the biggest squares, with no waste.",
+  "description": "Cut squares from a slab to find the highest common factor.",
+  "goal": "Cut the {a} by {b} slab into squares, always the biggest. Then dial the shared factor.",
+  "side": "Square side",
+  "cut": "Cut",
+  "factor": "Shared factor",
+  "nothing": "Nothing is left to cut.",
+  "tooBig": "A side of {s} is too big: it does not fit.",
+  "tooSmall": "A bigger square still fits.",
+  "rest": "{n} ÷ {v} leaves {r}.",
+  "bigger": "{v} fits both sides, but a bigger tile does too.",
+  "solution": "{g} is the biggest tile for {a} and {b}."
 }

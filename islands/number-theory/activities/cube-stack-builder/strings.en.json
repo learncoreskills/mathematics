@@ -1,4 +1,21 @@
 {
-  "label": "Cube Stack Builder",
-  "description": "Build a cube from unit blocks and read the cube root as the length of its edge."
+  "label": "Pack the Crate",
+  "intro": "Build perfect cube crates and read the cube root as the edge.",
+  "description": "Build perfect cube crates and read the cube root as the edge.",
+  "goal": "Krista ships {n} blocks. Set the three edges of a cube crate that holds them all.",
+  "goalSpare": "Krista has {n} blocks. Find the edge of the biggest cube crate, and how many blocks are spare.",
+  "l": "Length",
+  "w": "Width",
+  "h": "Height",
+  "side": "Edge",
+  "spare": "Spare blocks",
+  "blocks": "{n} blocks",
+  "notCube": "This box is not a cube: the three edges must match.",
+  "over": "{p} places: {d} stay empty.",
+  "under": "{p} places: {d} blocks are left outside.",
+  "big": "This cube needs {p} blocks. That is too many.",
+  "small": "A bigger cube still fits.",
+  "count": "The edge is right. Take the cube away from the blocks to find the spares.",
+  "solution": "Edge {r}: {r} × {r} × {r} = {p}.",
+  "solSpare": "Edge {r} and {s} spare."
 }

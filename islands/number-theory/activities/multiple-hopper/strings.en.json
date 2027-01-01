@@ -1,3 +1,10 @@
 {
-  "label": "Multiple Hopper"
+  "label": "Whose Table Is It?",
+  "intro": "Find the times tables that hold the lanterns.",
+  "description": "Find the tables that hold every lantern number.",
+  "goal": "Whose family are these lanterns? Tap every table that holds all of them, then check.",
+  "stone": "Table of {n}",
+  "miss": "The {k} table jumps past {n}.",
+  "more": "The {k} table reaches every lantern too.",
+  "solution": "The tables were {list}."
 }

@@ -1,4 +1,14 @@
 {
-  "label": "La fête des paires",
-  "description": "Forme des paires de danse, trouve qui reste seul, puis range les nombres sur la piste des pairs et des impairs."
+  "label": "L'erreur de la fête",
+  "intro": "Vérifie la carte de l'hôte et attache les invités deux par deux.",
+  "description": "Vérifie la carte de l'hôte et attache les invités deux par deux.",
+  "goal": "L'hôte a-t-il raison ? Répare les rubans ou la carte, ou touche « L'hôte a raison ».",
+  "claimAll": "Chacun a un partenaire",
+  "claimOne": "Un invité reste seul",
+  "host": "L'hôte a raison",
+  "tied": "invité {n}, attaché",
+  "loose": "invité {n}, seul",
+  "why": "Chaque ruban doit tenir 2 invités, un seul invité peut rester seul, et la carte doit dire ce que tu vois.",
+  "notRight": "Regarde encore les rubans et les invités seuls. Quelque chose ne va pas.",
+  "solution": "{n} invités font {p} paires, et il en reste {a}."
 }

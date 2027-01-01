@@ -1,4 +1,13 @@
 {
-  "label": "Se retrouver",
-  "description": "Trie les minutes où deux bus ou deux lumières reviennent, pour trouver quand ils se retrouvent."
+  "label": "Les deux carillons",
+  "intro": "Compte les fois où les deux cloches sonnent ensemble.",
+  "description": "Compte les fois où les deux cloches sonnent ensemble.",
+  "goal": "Les deux cloches ont sonné à 0. Touche chaque minute jusqu'à 60 où elles sonnent encore ensemble.",
+  "countGoal": "Les deux cloches ont sonné à 0. Combien de fois sonnent-elles encore ensemble, jusqu'à la minute 60 ?",
+  "red": "● toutes les {n} min",
+  "blue": "■ toutes les {n} min",
+  "count": "Fois",
+  "bad": "Regarde les sonneries de chaque cloche.",
+  "solution": "Elles sonnent ensemble aux minutes {list}.",
+  "times": "Elles sonnent ensemble {n} fois."
 }

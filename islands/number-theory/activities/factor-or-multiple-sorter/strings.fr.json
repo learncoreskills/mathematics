@@ -1,3 +1,14 @@
 {
-  "label": "Diviseur ou multiple ?"
+  "label": "Diviseur ou multiple ?",
+  "intro": "Trie la livraison de gemmes de Krista.",
+  "description": "Trie les nombres : diviseurs, multiples ou aucun des deux.",
+  "goal": "Range chaque nombre : diviseur de {t}, multiple de {t} ou aucun des deux. Puis vérifie.",
+  "factor": "Diviseur",
+  "multiple": "Multiple",
+  "neither": "Aucun",
+  "self": "{t} est à la fois un diviseur et un multiple de {t}.",
+  "isFactor": "{x} × {q} = {t}, donc {x} est un diviseur de {t}.",
+  "isMultiple": "{t} × {q} = {x}, donc {x} est un multiple de {t}.",
+  "isNeither": "{x} et {t} : aucune multiplication entière ne les relie.",
+  "solution": "Diviseurs de {t} : {f}. Multiples : {m}."
 }

@@ -1,3 +1,9 @@
 {
-  "label": "L'arc-en-ciel des diviseurs"
+  "label": "L'arc-en-ciel des diviseurs",
+  "intro": "Termine l'arc-en-ciel des diviseurs.",
+  "description": "Relie les diviseurs qui fabriquent un nombre.",
+  "goal": "Chaque arche relie deux diviseurs dont le produit est {n}. Remplis chaque pied vide, puis vérifie.",
+  "blank": "Pied vide, arche {n}",
+  "wrong": "Chaque arche doit faire {n}. Lis chaque produit.",
+  "solution": "Les diviseurs de {n} sont {list}."
 }

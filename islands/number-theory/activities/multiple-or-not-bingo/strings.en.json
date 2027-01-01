@@ -1,3 +1,9 @@
 {
-  "label": "Multiple or Not?"
+  "label": "Multiple Bingo",
+  "intro": "Krista calls a table. Stamp the numbers!",
+  "goal": "Stamp every number in the {k} table, then check.",
+  "goalNot": "Stamp every number that is NOT in the {k} table, then check.",
+  "solution": "The {k} table: {list}.",
+  "count": "Count the {k} table: {list}. Look at the dashed tiles.",
+  "description": "Krista calls a table. Stamp the numbers!"
 }

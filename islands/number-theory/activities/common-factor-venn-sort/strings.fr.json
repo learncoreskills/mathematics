@@ -1,3 +1,11 @@
 {
-  "label": "Diagramme de Venn des diviseurs"
+  "label": "Le Venn des diviseurs",
+  "intro": "Partage les gemmes diviseurs entre deux portes.",
+  "description": "Classe les diviseurs de deux nombres.",
+  "goal": "Partage les gemmes des diviseurs de {a} et {b}. Touche une gemme, puis son bassin, puis vérifie.",
+  "only": "Seul {n}",
+  "both": "Les deux",
+  "no": "{f} ne divise pas {n}.",
+  "wrong": "Essaie {f} sur les deux nombres.",
+  "solution": "Les diviseurs communs étaient {list}."
 }

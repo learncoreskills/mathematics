@@ -1,4 +1,15 @@
 {
-  "label": "Cercles communs : PGCD",
-  "description": "Mets les nombres premiers communs dans la zone commune de deux cercles et multiplie-les pour obtenir le PGCD."
+  "label": "La forge à PGCD",
+  "intro": "Forge deux nombres avec des gemmes premières pour qu’ils aient le PGCD demandé.",
+  "description": "Forge deux nombres avec des gemmes premières pour qu’ils aient le PGCD demandé.",
+  "goal": "Forge deux nombres différents dont le PGCD est {t}.",
+  "goalAbove": "Forge deux nombres différents, plus grands que {b}, dont le PGCD est {t}.",
+  "mould": "Moule {m}",
+  "gem": "Ajouter un {p}",
+  "undo": "Retirer la dernière gemme du moule {m}",
+  "full": "6 gemmes au plus",
+  "same": "Les deux nombres doivent être différents.",
+  "bound": "Les deux nombres doivent dépasser {b}.",
+  "share": "{a} et {b} ont en commun {s} : leur PGCD est {h}, pas {t}.",
+  "solution": "Par exemple {a} et {b}."
 }

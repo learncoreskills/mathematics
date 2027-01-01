@@ -1,4 +1,16 @@
 {
-  "label": "Square Garden",
-  "description": "Lay square tiles as one big square and read the root as the length of its side."
+  "label": "Stretch the Garden",
+  "intro": "Find the side of a square crystal garden from its area.",
+  "description": "Find the side of a square crystal garden from its area.",
+  "goal": "Krista has {n} slabs for a square bed. How long is one side?",
+  "goalFence": "Krista has {n} slabs for a square bed. How long is one side, and how long is the fence around it?",
+  "goalArea": "A square bed has a fence {n} long. How many slabs cover it?",
+  "side": "Side",
+  "fence": "Fence",
+  "area": "Slabs",
+  "spare": "{s} × {s} = {p}. {d} slabs are left over.",
+  "short": "{s} × {s} = {p}. {d} slabs are missing.",
+  "fenceBad": "The side is right. The fence goes along all 4 sides.",
+  "areaBad": "The 4 sides are equal: share the fence into 4, then fill the square.",
+  "solution": "Side {s}, fence {f}, slabs {a}."
 }

@@ -1,4 +1,11 @@
 {
-  "label": "Le train pair-impair",
-  "description": "Assieds les passagers deux par deux et regarde s'il en reste un debout : le nombre est alors impair."
+  "label": "Accroche les deux trains",
+  "intro": "Accroche deux trains et vois s'il reste un wagon tout seul.",
+  "description": "Accroche deux trains et vois s'il reste un wagon tout seul.",
+  "goal": "Krista accroche les trains deux par deux. Restera-t-il un wagon seul ? Réponds pour les trois.",
+  "none": "aucun seul",
+  "one": "un seul",
+  "cars": "train de {n} wagons",
+  "why": "Les wagons se mettent par deux depuis l'avant. Un wagon éteint n'a pas de partenaire.",
+  "solution": "Les trains accrochés : {list}."
 }

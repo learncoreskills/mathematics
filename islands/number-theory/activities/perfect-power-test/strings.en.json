@@ -1,4 +1,14 @@
 {
-  "label": "Perfect Power Test",
-  "description": "Look at the exponents of a factorised number and sort it: square, cube, both or neither."
+  "label": "Perfect Power Lab",
+  "intro": "Put each tower of primes in the right crate.",
+  "description": "Use exponents to spot squares and cubes.",
+  "goal": "Label the crates: tap a number, then square, cube, both or neither.",
+  "square": "square",
+  "cube": "cube",
+  "both": "both",
+  "neither": "neither",
+  "pairs": "in 2s",
+  "threes": "in 3s",
+  "hint": "A square needs every exponent to pair off. A cube needs groups of three.",
+  "solution": "{list}"
 }

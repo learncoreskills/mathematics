@@ -1,4 +1,12 @@
 {
   "label": "Essayer et élever au carré",
-  "description": "Élève ton essai au carré et décide de le monter ou de le baisser, pour approcher une racine."
+  "intro": "Élève ton essai au carré pour approcher une racine carrée.",
+  "description": "Élève ton essai au carré pour approcher une racine carrée.",
+  "goal": "Trouve le côté, au dixième près, dont le carré est le plus proche de {n}.",
+  "x": "Côté",
+  "sq": "Au carré",
+  "small": "{x} × {x} = {p} : trop petit",
+  "big": "{x} × {x} = {p} : trop grand",
+  "gap": "{x}² = {p}, écart avec {n} : {d}",
+  "solution": "Le dixième le plus proche est {x}."
 }

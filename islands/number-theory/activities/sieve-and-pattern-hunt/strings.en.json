@@ -1,4 +1,16 @@
 {
-  "label": "Sieve and Pattern Hunt",
-  "description": "Paint the numbers that leave a given remainder and spot the pattern they make on the chart."
+  "label": "Pattern Family Hunt",
+  "intro": "Read the secret of the glowing floor.",
+  "description": "Recognise triangle, square, cube and Fibonacci numbers.",
+  "goal": "Pick the family of the lit numbers, then tap the next two tiles.",
+  "goalOne": "Pick the family of the lit numbers, then tap the next tile.",
+  "goalOdd": "One lit tile is a mistake: tap it. Pick the family, then tap the next tiles.",
+  "tri": "Triangle",
+  "sq": "Square",
+  "cube": "Cube",
+  "fib": "Fibonacci",
+  "steps": "Steps between the lit numbers: {list}.",
+  "oddHint": "Leave out the mistake.",
+  "solution": "{f} numbers, then {list}.",
+  "was": "The mistake was {n}."
 }

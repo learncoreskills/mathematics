@@ -1,3 +1,10 @@
 {
-  "label": "Facteurs et multiples communs"
+  "label": "Le nombre partenaire",
+  "intro": "Trouve la deuxième moitié de la clé.",
+  "description": "Trouve la deuxième moitié de la clé.",
+  "goal": "Règle un nombre partenaire pour le cristal, puis vérifie.",
+  "card": "Avec {g}, il partage exactement : {list}",
+  "over": "Il doit être plus grand que {n}.",
+  "bad": "Regarde les diviseurs allumés : ils ne correspondent pas à la carte.",
+  "solution": "Un partenaire est {n}."
 }

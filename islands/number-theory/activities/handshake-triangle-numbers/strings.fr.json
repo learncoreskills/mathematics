@@ -1,4 +1,15 @@
 {
-  "label": "Poignées de main",
-  "description": "Associe la taille d'un groupe à son nombre de poignées de main et repère les nombres triangulaires."
+  "label": "La fête des poignées de main",
+  "intro": "Salue les invités et compte les poignées de main.",
+  "description": "Salue les invités et compte les poignées de main.",
+  "goal": "{n} invités se serrent tous la main une fois. Règle le total, puis les nouvelles si un de plus arrive.",
+  "guestsGoal": "{n} poignées de main, une par paire. Combien y a-t-il d'invités ?",
+  "draw": "Touche deux invités pour tracer une poignée de main.",
+  "guest": "Invité {n}",
+  "total": "Poignées",
+  "more": "Nouvelles",
+  "guests": "Invités",
+  "one": "Un par un : {list}.",
+  "solution": "{t} poignées de main, et {m} nouvelles.",
+  "people": "Il y a {n} invités."
 }

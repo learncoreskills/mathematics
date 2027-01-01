@@ -1,3 +1,12 @@
 {
-  "label": "Balayage du crible"
+  "label": "Le grand coup de balai",
+  "intro": "Balaie le sol jusqu'à ne garder que les nombres premiers.",
+  "description": "Trouve les nombres premiers en balayant les multiples.",
+  "goal": "Touche un nombre, puis balaie ses multiples. Vérifie quand il ne reste que des nombres premiers.",
+  "goalStones": "Choisis des pierres pour balayer leurs multiples. Vérifie quand il ne reste que des nombres premiers.",
+  "sweep": "Choisis un nombre",
+  "sweepOf": "Balayer les multiples de {n}",
+  "one": "1 n'est ni premier ni composé.",
+  "stays": "{n} est encore par terre, et on peut le partager.",
+  "solution": "Les nombres premiers étaient {list}."
 }

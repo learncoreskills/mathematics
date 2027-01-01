@@ -1,3 +1,17 @@
 {
-  "label": "Predict the Product"
+  "label": "Product Prophecy",
+  "intro": "Even or odd? Guess before the cloth lifts.",
+  "goal": "For each plinth, say if the hidden answer is even or odd.",
+  "goalCard": "Say even or odd, and pick a card that makes the last plinth true.",
+  "even": "■ even",
+  "odd": "▲ odd",
+  "isEven": "? × {m} is even",
+  "isOdd": "? × {m} is odd",
+  "card": "Card {n}",
+  "solution": "{list}",
+  "pairs": "{a} × {b} = {p}. Pair them off: {left}.",
+  "none": "none left over, so it is even",
+  "one": "one is left over, so it is odd",
+  "trycard": "{a} × {m} = {p}. Try another card.",
+  "description": "Even or odd? Guess before the cloth lifts."
 }

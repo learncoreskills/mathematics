@@ -1,0 +1,60 @@
+{
+  "id": "primoria",
+  "name": {
+    "en": "Primoria",
+    "fr": "Primoria"
+  },
+  "subjectArea": "number-theory",
+  "mood": "Glowing crystal caves where numbers pair up, split into teams and open stone doors.",
+  "mascot": "💎",
+  "props": [
+    "💎",
+    "🏮",
+    "🔑",
+    "🚪",
+    "🪨"
+  ],
+  "voice": "Krista the crystal friend needs a door opened with the right crystals. Bright and curious. Celebrate trying.",
+  "rules": [
+    "Use only the theme tokens (var(--...)) for colour; never write a colour literal.",
+    "Every colour also carries a shape, so colour alone never matters.",
+    "Pairing, splitting and grouping are the maths."
+  ],
+  "variants": {
+    "k": {
+      "--bg-top": "#d9c8ff",
+      "--bg-mid": "#f3edff",
+      "--ground": "#a9c98f"
+    },
+    "g1": {
+      "--bg-top": "#b9d4ff",
+      "--bg-mid": "#e6f0ff",
+      "--ground": "#8fb4c4"
+    },
+    "g2": {
+      "--bg-top": "#c7b8f4",
+      "--bg-mid": "#ebe5ff",
+      "--ground": "#a58fb8"
+    },
+    "g3": {
+      "--bg-top": "#f0c4ee",
+      "--bg-mid": "#fde9fb",
+      "--ground": "#c0a184"
+    },
+    "g4": {
+      "--bg-top": "#ffd3a6",
+      "--bg-mid": "#fff0dc",
+      "--ground": "#9c86a8"
+    },
+    "g5": {
+      "--bg-top": "#b3a4ee",
+      "--bg-mid": "#e2dcfd",
+      "--ground": "#8a86a8"
+    },
+    "g6": {
+      "--bg-top": "#a89ae0",
+      "--bg-mid": "#d9d2f5",
+      "--ground": "#7e6c99"
+    }
+  }
+}

@@ -1,4 +1,12 @@
 {
-  "label": "Overlap Circles LCM",
-  "description": "Build the LCM from the prime factors of both numbers, shared primes counted once."
+  "label": "Double-Count Doctor",
+  "intro": "Heal the Venn: count each shared prime once.",
+  "description": "Remove spare primes to find the lowest common multiple.",
+  "goal": "Some shared primes may be counted twice. Remove the spares, then dial the product of the rest.",
+  "both": "both",
+  "token": "Prime {p}",
+  "product": "Product",
+  "notIn": "{n} is not in the {t} table.",
+  "smaller": "{n} is in both tables, but a smaller number is too.",
+  "solution": "The smallest number in the {a} and {b} tables is {n}."
 }

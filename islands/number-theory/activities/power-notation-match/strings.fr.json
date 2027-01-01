@@ -1,3 +1,9 @@
 {
-  "label": "Associer les puissances"
+  "label": "Le grimoire des puissances",
+  "intro": "Répare le grimoire déchiré.",
+  "description": "Associe puissances, produits et valeurs.",
+  "goal": "Touche une carte par rangée pour réunir une puissance, son produit et sa valeur. Fais 3 trios, puis vérifie.",
+  "undo": "Annuler",
+  "wrong": "{p} veut dire {b} écrit {e} fois et multiplié. Annule et corrige le trio.",
+  "solution": "{list}."
 }

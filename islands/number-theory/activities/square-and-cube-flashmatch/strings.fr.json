@@ -1,4 +1,9 @@
 {
-  "label": "Puissances à associer",
-  "description": "Associe chaque carte carré ou cube à sa valeur."
+  "label": "La puissance manquante",
+  "intro": "Polis les gravures aux nombres manquants.",
+  "description": "Polis les gravures aux nombres manquants.",
+  "goal": "Règle un cadran pour chaque trou, puis vérifie.",
+  "hole": "Trou {n}",
+  "bad": "Déroule la puissance et multiplie.",
+  "solution": "Les trous étaient {a} et {b}."
 }

@@ -1,4 +1,14 @@
 {
-  "label": "Escalier triangulaire",
-  "description": "Empile des points en triangles et utilise la régularité pour trouver les nombres triangulaires."
+  "label": "Retourne les escaliers",
+  "intro": "Construis des carrés avec deux escaliers.",
+  "description": "Construis des carrés avec deux escaliers.",
+  "goal": "Retourne et assemble les deux escaliers. Règle les points du carré, puis l'escalier suivant.",
+  "twoGoal": "Deux escaliers de tailles voisines font ce carré. Règle les points de chacun.",
+  "flip": "Retourner et assembler",
+  "square": "Points du carré",
+  "next": "Points de l'escalier suivant",
+  "small": "Petit escalier",
+  "big": "Grand escalier",
+  "bad": "Compte rangée par rangée : {list}.",
+  "solution": "La réponse était {a} et {b}."
 }

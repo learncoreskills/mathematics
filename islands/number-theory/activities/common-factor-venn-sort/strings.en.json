@@ -1,3 +1,11 @@
 {
-  "label": "Factor Venn"
+  "label": "Factor Venn",
+  "intro": "Share the factor gems between two doors.",
+  "description": "Sort the factors of two numbers.",
+  "goal": "Share the factor gems of {a} and {b}. Tap a gem, then its pool, then check.",
+  "only": "Only {n}",
+  "both": "Both",
+  "no": "{f} does not go into {n}.",
+  "wrong": "Try {f} on both numbers.",
+  "solution": "The shared factors were {list}."
 }

@@ -1,4 +1,12 @@
 {
-  "label": "Les motifs du tableau de 100",
-  "description": "Colorie les nombres pairs ou impairs sur un tableau de nombres et regarde les bandes apparaître."
+  "label": "Le peintre de rayures",
+  "intro": "Peins les nombres pairs et impairs pour tisser un rideau rayé.",
+  "description": "Peins les nombres pairs et impairs pour tisser un rideau rayé.",
+  "goal": "Krista tisse un rideau. Peins chaque case vide en pair ou impair.",
+  "even": "pair",
+  "odd": "impair",
+  "why": "{n} par deux : cherche une gemme sans partenaire.",
+  "whyTens": "{n} : les dizaines vont toujours par deux. Regarde ces {d} par deux.",
+  "missing": "Peins toutes les cases vides.",
+  "solution": "Les rayures se répètent : les nombres pairs finissent par 0, 2, 4, 6 ou 8."
 }

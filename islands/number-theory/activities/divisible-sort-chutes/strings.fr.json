@@ -1,3 +1,10 @@
 {
-  "label": "Les glissières de divisibilité"
+  "label": "Les toboggans de la divisibilité",
+  "intro": "Envoie les chariots dans les bons toboggans.",
+  "description": "Classe les nombres selon ce qui les divise.",
+  "goal": "Pour chaque nombre, touche tous les toboggans qui conviennent, ou aucun. Puis vérifie.",
+  "none": "aucun",
+  "tens": "{t} dizaines + {o} unités",
+  "wrong": "Regarde le dernier chiffre de {n} : c'est {d}.",
+  "solution": "Le dernier chiffre décide pour 2, 5 et 10."
 }

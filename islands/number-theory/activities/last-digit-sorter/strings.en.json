@@ -1,4 +1,17 @@
 {
-  "label": "Last-Digit Sorter",
-  "description": "Look only at the last digit to send each number to the even or the odd bin."
+  "label": "Door Number Dials",
+  "intro": "Turn the dials so each house gets the right number.",
+  "description": "Turn the dials so each house gets the right number.",
+  "goal": "Krista brings a door plate. Turn the dials so the number fits the sign.",
+  "even": "Even side of the street",
+  "odd": "Odd side of the street",
+  "more": "bigger than {a}",
+  "less": "smaller than {a}",
+  "tens": "tens digit {a}",
+  "between": "between {a} and {b}",
+  "tensDial": "tens",
+  "onesDial": "ones",
+  "wrongSide": "Look at the ones digit, {d}. The tens pair up by themselves.",
+  "wrongRule": "{n} is on the right side, but the sign also says: {rule}.",
+  "solution": "One plate that works: {n}."
 }

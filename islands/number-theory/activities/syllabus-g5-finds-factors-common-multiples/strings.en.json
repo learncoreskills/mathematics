@@ -1,3 +1,10 @@
 {
-  "label": "Factors & Common Multiples"
+  "label": "Partner Number",
+  "intro": "Find the second half of the key.",
+  "description": "Find the second half of the key.",
+  "goal": "Dial a partner number for the crystal, then check.",
+  "card": "With {g}, it shares exactly: {list}",
+  "over": "It must be bigger than {n}.",
+  "bad": "Look at the lit factors: they do not match the card.",
+  "solution": "One partner is {n}."
 }

@@ -1,3 +1,14 @@
 {
-  "label": "Factor or Multiple?"
+  "label": "Factor or Multiple?",
+  "intro": "Sort Krista's gem delivery.",
+  "description": "Sort numbers into factors, multiples and neither.",
+  "goal": "Sort each number: factor of {t}, multiple of {t}, or neither. Then check.",
+  "factor": "Factor",
+  "multiple": "Multiple",
+  "neither": "Neither",
+  "self": "{t} is both a factor and a multiple of {t}.",
+  "isFactor": "{x} × {q} = {t}, so {x} is a factor of {t}.",
+  "isMultiple": "{t} × {q} = {x}, so {x} is a multiple of {t}.",
+  "isNeither": "{x} and {t}: no whole times sentence links them.",
+  "solution": "Factors of {t}: {f}. Multiples: {m}."
 }

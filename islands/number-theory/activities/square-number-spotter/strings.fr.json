@@ -1,3 +1,11 @@
 {
-  "label": "Repérer les carrés"
+  "label": "Repérer les carrés",
+  "intro": "Trouve les étoiles qui portent un nombre carré.",
+  "description": "Trouve les nombres carrés dans un ciel étoilé.",
+  "goal": "Krista dessine la carte des étoiles carrées. Touche tous les nombres carrés, puis vérifie.",
+  "over": "{n} en trop",
+  "gap": "il en manque {n}",
+  "notSquare": "{n} carreaux ne font pas un carré.",
+  "missing": "Une étoile carrée est encore éteinte. Quel autre nombre de carreaux fait un carré ?",
+  "solution": "Les nombres carrés étaient {list}."
 }

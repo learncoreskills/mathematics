@@ -1,4 +1,13 @@
 {
-  "label": "Prime or Break",
-  "description": "Decide for each branch of a factor tree: it is prime so stop, or it splits again."
+  "label": "Break the Fake Factorisation",
+  "intro": "Catch fake prime factorisations and write the true one.",
+  "description": "Catch fake prime factorisations and write the true one.",
+  "goal": "A forger may have written this sign. Set the true powers, or leave it if it is right.",
+  "leave": "Leave it: the sign is right",
+  "up": "Power of {p}: up",
+  "down": "Power of {p}: down",
+  "composite": "The sign uses a number that is not prime. Break it up.",
+  "product": "Your powers make {v}, not {n}.",
+  "sign": "Multiply the sign out: it makes {v}, not {n}.",
+  "solution": "{n} = {list}."
 }

@@ -1,4 +1,12 @@
 {
-  "label": "L'arbre des facteurs",
-  "description": "Coupe un nombre le long de l'arbre et écris ses facteurs premiers du plus petit au plus grand."
+  "label": "L'arbre des diviseurs",
+  "intro": "Fais pousser l'arbre jusqu'aux gemmes premières.",
+  "description": "Fais pousser l'arbre jusqu'aux gemmes premières.",
+  "goal": "Touche un nombre, puis une pierre diviseur. Coupe jusqu'aux gemmes, puis vérifie.",
+  "gemsGoal": "Quel nombre font ces gemmes ? Règle-le, puis vérifie.",
+  "no": "{f} ne coupe pas {n}.",
+  "leaf": "{n} peut encore se couper.",
+  "grown": "Le produit de ces gemmes donne un autre nombre.",
+  "solution": "Les facteurs premiers sont {list}.",
+  "number": "Le nombre est {n}."
 }

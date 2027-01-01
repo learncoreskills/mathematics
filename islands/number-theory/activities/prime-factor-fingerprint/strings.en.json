@@ -1,4 +1,12 @@
 {
   "label": "Prime Fingerprint",
-  "description": "Match each number to its prime-factor fingerprint."
+  "intro": "Open the box that matches the fingerprint.",
+  "description": "Open the box that matches the fingerprint.",
+  "goal": "These prime gems are the fingerprint. Dial the box number, then check.",
+  "pickGoal": "Tap the prime gems that multiply to {n}, then check.",
+  "back": "Tap a gem to take it back.",
+  "gem": "Add a {p}",
+  "bad": "Follow the gems as they multiply.",
+  "solution": "The box number is {n}.",
+  "gemsAre": "The gems are {list}."
 }

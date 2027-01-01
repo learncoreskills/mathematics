@@ -1,4 +1,10 @@
 {
-  "label": "Carrelage du sol",
-  "description": "Trouve le plus grand carreau carré qui couvre exactement un sol : le plus grand facteur commun."
+  "label": "Carreler la salle",
+  "intro": "Carrelle le coffre sans rien couper.",
+  "description": "Carrelle le coffre sans rien couper.",
+  "goal": "Le sol mesure {w} sur {h}. Règle le plus grand carreau carré qui ne demande aucune coupe.",
+  "side": "Côté du carreau",
+  "cut": "Il faut couper une bande.",
+  "small": "Ce carreau convient, mais un plus grand convient aussi.",
+  "solution": "Le plus grand carreau a un côté de {n}."
 }

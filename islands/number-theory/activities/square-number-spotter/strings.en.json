@@ -1,3 +1,11 @@
 {
-  "label": "Square Spotter"
+  "label": "Square Spotter",
+  "intro": "Map the stars that hold a square number.",
+  "description": "Find the square numbers in a starry sky.",
+  "goal": "Krista is mapping the square stars. Tap every square number, then check.",
+  "over": "{n} left over",
+  "gap": "{n} missing",
+  "notSquare": "{n} tiles cannot make a square.",
+  "missing": "A square star is still dark. Which other number of tiles makes a square?",
+  "solution": "The square numbers were {list}."
 }

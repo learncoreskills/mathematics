@@ -1,4 +1,16 @@
 {
-  "label": "Crible et chasse aux régularités",
-  "description": "Colorie les nombres qui laissent un reste donné et repère la régularité qu'ils dessinent sur la grille."
+  "label": "Chasse aux familles",
+  "intro": "Perce le secret du sol lumineux.",
+  "description": "Reconnais les nombres triangulaires, carrés, cubes et de Fibonacci.",
+  "goal": "Choisis la famille des nombres allumés, puis touche les deux dalles suivantes.",
+  "goalOne": "Choisis la famille des nombres allumés, puis touche la dalle suivante.",
+  "goalOdd": "Une dalle allumée est une erreur : touche-la. Choisis la famille, puis les dalles suivantes.",
+  "tri": "Triangle",
+  "sq": "Carré",
+  "cube": "Cube",
+  "fib": "Fibonacci",
+  "steps": "Écarts entre les nombres allumés : {list}.",
+  "oddHint": "Ne compte pas l'erreur.",
+  "solution": "Nombres : {f}, puis {list}.",
+  "was": "L'erreur était {n}."
 }

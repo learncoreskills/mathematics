@@ -1,4 +1,13 @@
 {
-  "label": "Premier ou composé",
-  "description": "Trie des nombres en premiers et composés, et vois un facteur de chaque nombre composé."
+  "label": "La fabrique de clés premières",
+  "intro": "Taille les clés premières du coffre.",
+  "description": "Taille les clés premières du coffre.",
+  "goal": "Fais toutes les clés premières possibles avec ces cartes. Vérifie quand il n'y en a plus.",
+  "try": "Essayer la clé",
+  "clear": "Effacer",
+  "stays": "{n} est premier : la clé reste !",
+  "jams": "{n} se bloque : {n} = {a} × {b}.",
+  "missed": "Il reste une clé première à trouver.",
+  "untried": "Clés pas essayées : {list}",
+  "solution": "Les clés premières sont {list}."
 }

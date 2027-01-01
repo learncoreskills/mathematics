@@ -1,4 +1,13 @@
 {
-  "label": "Root by Factors",
-  "description": "Group the prime factors in pairs or threes and take one of each group to find a root."
+  "label": "Share the Prime Piles",
+  "intro": "Share prime blocks equally to find a root.",
+  "description": "Share the prime factors into equal trays to find a square or cube root.",
+  "goal": "Share the blocks equally into the two trays. Then dial the product of one tray.",
+  "goal3": "Share the blocks equally into the three trays. Then dial the product of one tray.",
+  "one": "One tray",
+  "pile": "Take a {p} block, {n} left",
+  "tray": "Put it in tray {n}",
+  "unequal": "The trays are not equal: {list}.",
+  "test": "{line}, but we need {n}.",
+  "solution": "{sign} = {r}."
 }

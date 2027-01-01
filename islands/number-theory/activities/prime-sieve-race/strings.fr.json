@@ -1,4 +1,11 @@
 {
-  "label": "Le crible des premiers",
-  "description": "Barre les multiples des petits nombres premiers, ou colorie les nombres premiers de moins de 100, sur une grille."
+  "label": "La patrouille des premiers",
+  "intro": "Patrouille sur la route et trouve les nombres premiers.",
+  "description": "Patrouille sur la route et trouve les nombres premiers.",
+  "goal": "Touche toutes les pierres premières. Pose une lampe sur une pierre pour la tester.",
+  "lamps": "Lampes",
+  "rows": "{n} en rangées de {d} : {q} rangées, reste {r}.",
+  "split": "{n} = {a} × {b}, donc il n'est pas premier.",
+  "missed": "Une pierre première est encore éteinte.",
+  "solution": "Les nombres premiers sont {list}."
 }

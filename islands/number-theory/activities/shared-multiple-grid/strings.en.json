@@ -1,3 +1,11 @@
 {
-  "label": "Lowest Common Multiple"
+  "label": "Balance the Scales",
+  "intro": "Level the scale to open the gate.",
+  "description": "Find the smallest shared multiple on a scale.",
+  "goal": "Left stacks weigh {a}, right stacks weigh {b}. Level the scale with as few stacks as you can.",
+  "stacks": "stacks of {n}",
+  "scale": "Two-pan scale",
+  "smaller": "It is level, but there is a smaller one.",
+  "tips": "The scale tips. Compare the two totals.",
+  "solution": "{m} stacks of {a} and {n} stacks of {b} both weigh {l}."
 }

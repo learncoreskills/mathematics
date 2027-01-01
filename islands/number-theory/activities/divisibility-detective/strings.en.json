@@ -1,4 +1,16 @@
 {
   "label": "Divisibility Detective",
-  "description": "Use divisibility clues to name the mystery number among the suspects."
+  "intro": "Close the cases about 8 and 11.",
+  "description": "Close the cases about 8 and 11.",
+  "goal": "Pick a tool, set its result, give your verdict, then check.",
+  "case8": "Does 8 divide {n}?",
+  "case11": "Does 11 divide {n}?",
+  "both": "Do 8 and 11 divide {n}? Use both tools.",
+  "tail": "Last three digits",
+  "alt": "Alternating sum",
+  "yes": "Yes, it divides",
+  "no": "No",
+  "tailWork": "Last three digits: {t}. {t} = 8 × {q} + {r}.",
+  "altWork": "From the units: {sum} = {v}.",
+  "solution": "Case solved: {list}."
 }

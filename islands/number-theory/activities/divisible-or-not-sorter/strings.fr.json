@@ -1,4 +1,16 @@
 {
-  "label": "Divisible ou non",
-  "description": "Fais glisser les nombres dans les bonnes cases avec les critères de divisibilité, sans diviser."
+  "label": "Mélange les chiffres",
+  "intro": "Déplace les chiffres de la serrure.",
+  "description": "Déplace les chiffres de la serrure.",
+  "goal": "Échange les gemmes : fais un nombre qui {rule}. Puis réponds à la question.",
+  "by": "se divise par {d}",
+  "notBy": "ne se divise pas par {d}",
+  "and": "se divise par {a} mais pas par {b}",
+  "ask": "Échanger des chiffres peut-il changer les lampes ÷3 et ÷9 ?",
+  "yes": "Oui",
+  "no": "Non",
+  "zero": "Un nombre ne commence pas par 0.",
+  "endBad": "Vérifie {n} : regarde ses derniers chiffres.",
+  "sumSame": "La somme des chiffres reste {s}, donc ÷3 et ÷9 ne changent jamais.",
+  "solution": "Par exemple {n}, et échanger ne change jamais ÷3 ni ÷9."
 }

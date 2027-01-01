@@ -1,4 +1,13 @@
 {
-  "label": "Racine par les facteurs",
-  "description": "Groupe les facteurs premiers par deux ou par trois et prends-en un de chaque groupe pour trouver une racine."
+  "label": "Partager les tas premiers",
+  "intro": "Partage les blocs premiers à parts égales pour trouver une racine.",
+  "description": "Répartis les facteurs premiers dans des plateaux égaux pour trouver une racine.",
+  "goal": "Partage les blocs à parts égales dans les deux plateaux. Puis règle le produit d'un plateau.",
+  "goal3": "Partage les blocs à parts égales dans les trois plateaux. Puis règle le produit d'un plateau.",
+  "one": "Un plateau",
+  "pile": "Prendre un bloc {p}, il en reste {n}",
+  "tray": "Le mettre dans le plateau {n}",
+  "unequal": "Les plateaux ne sont pas égaux : {list}.",
+  "test": "{line}, mais il faut {n}.",
+  "solution": "{sign} = {r}."
 }

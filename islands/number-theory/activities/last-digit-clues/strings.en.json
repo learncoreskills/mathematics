@@ -1,3 +1,11 @@
 {
-  "label": "Last Digit Clues"
+  "label": "Mystery Number",
+  "intro": "Read the clues and find the stone that hides Krista's key.",
+  "goal": "Tap the one stone that fits every clue, then check.",
+  "table": "It is in the {k} table.",
+  "ends": "It ends in {d}.",
+  "more": "It is bigger than {x}.",
+  "solution": "The key was behind {n}.",
+  "broken": "{n} breaks a clue marked ✘.",
+  "description": "Read the clues and find the stone that hides Krista's key."
 }

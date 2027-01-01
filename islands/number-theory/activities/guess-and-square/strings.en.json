@@ -1,4 +1,12 @@
 {
   "label": "Guess and Square",
-  "description": "Square your guess and decide whether to raise it or lower it, closing in on a root."
+  "intro": "Square your guess and close in on a square root.",
+  "description": "Square your guess and close in on a square root.",
+  "goal": "Find the side, to one decimal, whose square is closest to {n}.",
+  "x": "Side",
+  "sq": "Square it",
+  "small": "{x} × {x} = {p}: too small",
+  "big": "{x} × {x} = {p}: too big",
+  "gap": "{x}² = {p}, {d} away from {n}",
+  "solution": "The closest tenth is {x}."
 }

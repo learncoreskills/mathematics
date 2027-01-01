@@ -1,3 +1,12 @@
 {
-  "label": "La grenouille atterrit sur les multiples"
+  "label": "Les bonds de la grenouille",
+  "intro": "Aide la grenouille de cristal à trouver ses nénuphars.",
+  "goal": "La grenouille part de {s} et fait des bonds de {k}. Touche ses {m} prochains nénuphars.",
+  "goalTreasure": "Le trésor est sur le nénuphar {t}. La grenouille part de 0. Choisis une longueur de bond qui tombe dessus, puis touche chaque nénuphar où elle se pose.",
+  "hop": "Bond",
+  "start": "Grenouille sur {s}",
+  "solution": "La grenouille se pose sur {list}.",
+  "miss": "Avec des bonds de {k}, elle saute par-dessus {t}. Choisis un autre bond.",
+  "path": "Suis la grenouille : {list}.",
+  "description": "Aide la grenouille de cristal à trouver ses nénuphars."
 }

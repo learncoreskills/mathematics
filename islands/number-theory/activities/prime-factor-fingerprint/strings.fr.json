@@ -1,4 +1,12 @@
 {
   "label": "L'empreinte première",
-  "description": "Associe chaque nombre à son empreinte de facteurs premiers."
+  "intro": "Ouvre la boîte qui a cette empreinte.",
+  "description": "Ouvre la boîte qui a cette empreinte.",
+  "goal": "Ces gemmes premières sont l'empreinte. Règle le numéro de la boîte, puis vérifie.",
+  "pickGoal": "Touche les gemmes premières dont le produit est {n}, puis vérifie.",
+  "back": "Touche une gemme pour la retirer.",
+  "gem": "Ajouter un {p}",
+  "bad": "Suis les gemmes qui se multiplient.",
+  "solution": "Le numéro de la boîte est {n}.",
+  "gemsAre": "Les gemmes sont {list}."
 }

@@ -1,4 +1,11 @@
 {
-  "label": "Factor Count Predictor",
-  "description": "Add 1 to each exponent and multiply to predict how many factors a number has."
+  "label": "Locker Count Predictor",
+  "intro": "Give every factor its own locker.",
+  "description": "Use the exponents to predict how many factors a number has.",
+  "goal": "One locker for each factor. Set the choices for each prime, then the total number of lockers.",
+  "choices": "Choices from {p}",
+  "total": "Lockers",
+  "missing": "Some factors have no locker. A prime may also be left out: count that choice.",
+  "spare": "The dark lockers stay empty.",
+  "solution": "{list} = {n} lockers."
 }

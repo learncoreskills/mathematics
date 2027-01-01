@@ -1,4 +1,16 @@
 {
-  "label": "La forêt des facteurs",
-  "description": "Fais pousser un arbre de facteurs et écris le nombre avec ses facteurs premiers et exposants, comme 2³ × 3² × 5."
+  "label": "Les tours de premiers",
+  "intro": "Empile des gemmes premières en tours et écris le nombre avec des puissances.",
+  "description": "Empile des gemmes premières en tours et écris le nombre avec des puissances.",
+  "goal": "Mets chaque sorte de gemme sur sa tour et règle l’exposant de chaque tour.",
+  "goalNumber": "Construis les tours de {n} : règle l’exposant de chaque nombre premier.",
+  "gem": "Gemme {p}",
+  "base": "Tour {n}",
+  "up": "Augmenter l’exposant, tour {n}",
+  "down": "Baisser l’exposant, tour {n}",
+  "loose": "Des gemmes sont encore par terre.",
+  "mixed": "Une tour porte deux sortes de gemmes. Une puissance n’a qu’une base.",
+  "count": "Tour de {p} : recompte ses gemmes. L’étiquette dit {e}.",
+  "product": "Tes tours font {v}, pas {n}.",
+  "solution": "Les tours étaient {list}."
 }

@@ -1,4 +1,13 @@
 {
-  "label": "Premier ou on coupe",
-  "description": "Pour chaque branche d'un arbre de facteurs : elle est première et on s'arrête, ou on la coupe encore."
+  "label": "Casser la fausse décomposition",
+  "intro": "Démasque les fausses décompositions en facteurs premiers.",
+  "description": "Démasque les fausses décompositions en facteurs premiers.",
+  "goal": "Un faussaire a peut-être écrit ce panneau. Règle les vrais exposants, ou garde-le s’il est juste.",
+  "leave": "Garder : le panneau est juste",
+  "up": "Exposant de {p} : monter",
+  "down": "Exposant de {p} : baisser",
+  "composite": "Le panneau utilise un nombre qui n’est pas premier. Décompose-le.",
+  "product": "Tes exposants font {v}, pas {n}.",
+  "sign": "Calcule le panneau : il fait {v}, pas {n}.",
+  "solution": "{n} = {list}."
 }

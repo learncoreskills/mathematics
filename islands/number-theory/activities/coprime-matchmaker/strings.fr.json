@@ -1,4 +1,8 @@
 {
-  "label": "Les nombres premiers entre eux",
-  "description": "Associe chaque nombre au partenaire avec qui il n'a aucun facteur commun autre que 1."
+  "label": "L'agence des premiers entre eux",
+  "intro": "Mets les gardiens des portes deux par deux.",
+  "description": "Mets les gardiens des portes deux par deux.",
+  "goal": "Fais 3 paires sans diviseur commun autre que 1. Touche deux créatures pour les unir.",
+  "stuck": "{a} et {b} sont coincés : les deux se divisent par {d}.",
+  "solution": "Une bonne solution : {list}."
 }

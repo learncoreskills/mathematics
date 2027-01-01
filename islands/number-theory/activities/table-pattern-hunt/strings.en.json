@@ -1,3 +1,14 @@
 {
-  "label": "Table Pattern Hunt"
+  "label": "Pattern Rule Pick",
+  "intro": "Which rules fit the whole string of lanterns?",
+  "goal": "Tap every rule stone that is true for all the lanterns.",
+  "z": "Ends in 0",
+  "f": "Ends in 0 or 5",
+  "e": "Always even",
+  "u": "Goes up by {n}",
+  "d": "Digits add to a number in the 3 table",
+  "solution": "The true rules: {list}.",
+  "broken": "“{rule}” breaks on a lantern marked ✘.",
+  "missing": "A true rule is still dark. Test each stone on every lantern.",
+  "description": "Which rules fit the whole string of lanterns?"
 }

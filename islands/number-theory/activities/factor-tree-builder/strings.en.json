@@ -1,4 +1,12 @@
 {
   "label": "Factor Tree",
-  "description": "Split a number down the tree and write its prime factors from smallest to biggest."
+  "intro": "Grow the root tree down to prime gems.",
+  "description": "Grow the root tree down to prime gems.",
+  "goal": "Tap a number, then a factor stone. Split until every leaf is a gem, then check.",
+  "gemsGoal": "Which number do these gems make? Dial it, then check.",
+  "no": "{f} does not split {n}.",
+  "leaf": "{n} can still be split.",
+  "grown": "These gems multiply to another number.",
+  "solution": "The prime factors are {list}.",
+  "number": "The number is {n}."
 }

@@ -1,3 +1,12 @@
 {
-  "label": "Frog Lands on Multiples"
+  "label": "Frog Hops",
+  "intro": "Help the crystal frog find its lily pads.",
+  "goal": "The frog starts on {s} and hops by {k}. Tap its next {m} landings.",
+  "goalTreasure": "The treasure is on pad {t}. The frog starts on 0. Choose a hop size that lands on it, then tap every landing.",
+  "hop": "Hop size",
+  "start": "Frog on {s}",
+  "solution": "The frog lands on {list}.",
+  "miss": "A hop of {k} jumps past {t}. Pick another hop size.",
+  "path": "Follow the frog: {list}.",
+  "description": "Help the crystal frog find its lily pads."
 }

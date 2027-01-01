@@ -1,3 +1,14 @@
 {
-  "label": "Pairs, impairs et doubles"
+  "label": "La machine à doubler",
+  "intro": "La presse a doublé un nombre. Trouve le nombre entré.",
+  "description": "La presse a doublé un nombre. Trouve le nombre entré.",
+  "goal": "Krista a perdu son papier. Quel nombre est entré dans la presse ?",
+  "goalChain": "La presse a doublé, puis encore doublé. Quel nombre est entré au début ?",
+  "in": "Nombre entré",
+  "once": "doublé :",
+  "twice": "doublé, puis encore doublé :",
+  "yours": "Ton nombre donne {n}",
+  "wanted": "La presse de Krista a donné {n}",
+  "low": "Il sort un nombre trop petit. Essaie un plus grand.",
+  "high": "Il sort un nombre trop grand. Essaie un plus petit."
 }

@@ -1,3 +1,15 @@
 {
-  "label": "Tile Rectangles"
+  "label": "Tile Rectangles",
+  "intro": "Help Krista find every floor shape.",
+  "description": "Find every rectangle made with the tiles.",
+  "goal": "Lay every rectangle that uses exactly {n} tiles. When you have them all, press Check.",
+  "rows": "Rows",
+  "cols": "Columns",
+  "lay": "Lay the floor",
+  "empty": "{n} tiles are waiting.",
+  "spare": "{n} tiles left over",
+  "missingTiles": "{n} tiles missing",
+  "already": "That shape is already on the shelf.",
+  "stop": "A shape is missing. Look, this number of rows works: {n}.",
+  "solution": "All the shapes: {list}."
 }

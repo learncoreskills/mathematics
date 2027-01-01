@@ -1,3 +1,15 @@
 {
-  "label": "Cube Stack"
+  "label": "Cube Stack",
+  "intro": "Count the blocks hiding in the dark.",
+  "description": "Work out the blocks in a big cube.",
+  "both": "This is a big cube of blocks. How many are in one layer, and in the whole cube? Then check.",
+  "hidden": "How many blocks are hidden behind the front layer? Then check.",
+  "gone": "One whole layer is taken away. How many blocks are left? Then check.",
+  "edge": "A cube is made of {n} blocks. How many blocks long is one edge? Then check.",
+  "picture": "Cube, {n} blocks along each edge",
+  "layer": "One layer",
+  "blocks": "Blocks",
+  "side": "Edge",
+  "count": "Each layer is {s} × {s} = {l}. Count the layers.",
+  "solution": "{s} layers of {l} make {n}."
 }

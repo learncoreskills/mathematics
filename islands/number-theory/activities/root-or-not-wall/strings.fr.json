@@ -1,4 +1,13 @@
 {
-  "label": "Le mur des racines",
-  "description": "Trie des nombres en carrés parfaits, cubes parfaits, les deux ou aucun."
+  "label": "Casser les fausses racines",
+  "intro": "Répare le mur : trouve les fausses racines carrées et corrige-les.",
+  "description": "Répare le mur : trouve les fausses racines carrées et corrige-les.",
+  "goal": "Élève au carré pour tester. Casse chaque fausse racine et mets la bonne.",
+  "sq": "au carré",
+  "smash": "Casser",
+  "back": "Remettre",
+  "more": "Racine + 1",
+  "less": "Racine − 1",
+  "bad": "{c} × {c} = {p}, mais la brique dit {a}.",
+  "solution": "Les racines étaient : {list}."
 }

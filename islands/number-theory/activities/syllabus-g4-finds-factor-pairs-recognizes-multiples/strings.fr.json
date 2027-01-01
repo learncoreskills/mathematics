@@ -1,3 +1,14 @@
 {
-  "label": "Couples de diviseurs et multiples"
+  "label": "La formule aux diviseurs",
+  "intro": "Fabrique un nombre qui obéit à la formule.",
+  "description": "Trouve un nombre qui respecte tous les indices.",
+  "goal": "Krista cherche un nombre qui obéit à toutes les lignes de la formule. Règle-le, puis vérifie.",
+  "number": "Nombre",
+  "table": "Il est dans la table de {n}.",
+  "above": "Il est plus grand que {n}.",
+  "pairs": "Il a exactement {n} paires de diviseurs.",
+  "square": "C'est un nombre carré.",
+  "factors": "Il a exactement {n} diviseurs.",
+  "broken": "{n} ne respecte pas la ligne éteinte de la formule. Voici ses paires de diviseurs.",
+  "solution": "{n} obéit à la formule."
 }

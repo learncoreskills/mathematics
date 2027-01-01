@@ -1,4 +1,12 @@
 {
-  "label": "Hundred-Square Patterns",
-  "description": "Paint the even or odd numbers on a number chart and watch the stripes appear."
+  "label": "Stripe Painter",
+  "intro": "Paint even and odd numbers to weave a striped curtain.",
+  "description": "Paint even and odd numbers to weave a striped curtain.",
+  "goal": "Krista is weaving a curtain. Paint every blank cell even or odd.",
+  "even": "even",
+  "odd": "odd",
+  "why": "{n} in twos: look for a gem with no partner.",
+  "whyTens": "{n}: the tens pair up by themselves. Look at these {d} in twos.",
+  "missing": "Paint every blank cell.",
+  "solution": "The stripes repeat: even numbers end in 0, 2, 4, 6 or 8."
 }

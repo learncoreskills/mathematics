@@ -1,4 +1,13 @@
 {
-  "label": "Meet Again",
-  "description": "Sort the minutes when two buses or lights come back to find when they meet again."
+  "label": "Double Chime Count",
+  "intro": "Count the times both bells ring together.",
+  "description": "Count the times both bells ring together.",
+  "goal": "Both bells rang at 0. Tap every minute up to 60 when they ring together again.",
+  "countGoal": "Both bells rang at 0. How many times do they ring together again, up to minute 60?",
+  "red": "● every {n} min",
+  "blue": "■ every {n} min",
+  "count": "Times",
+  "bad": "Look at each bell's own chimes.",
+  "solution": "They ring together at {list}.",
+  "times": "They ring together {n} times."
 }

@@ -1,4 +1,21 @@
 {
-  "label": "Construire un cube",
-  "description": "Construis un cube avec des blocs et lis la racine cubique comme la longueur de son arête."
+  "label": "Remplir la caisse",
+  "intro": "Construis des caisses cubiques et lis la racine cubique comme l’arête.",
+  "description": "Construis des caisses cubiques et lis la racine cubique comme l’arête.",
+  "goal": "Krista expédie {n} blocs. Règle les trois arêtes d’une caisse cubique qui les contient tous.",
+  "goalSpare": "Krista a {n} blocs. Trouve l’arête de la plus grande caisse cubique et le nombre de blocs en trop.",
+  "l": "Longueur",
+  "w": "Largeur",
+  "h": "Hauteur",
+  "side": "Arête",
+  "spare": "Blocs en trop",
+  "blocks": "{n} blocs",
+  "notCube": "Cette boîte n’est pas un cube : les trois arêtes doivent être égales.",
+  "over": "{p} places : {d} restent vides.",
+  "under": "{p} places : {d} blocs restent dehors.",
+  "big": "Ce cube demande {p} blocs. C’est trop.",
+  "small": "Un cube plus grand entre encore.",
+  "count": "L’arête est juste. Retire le cube des blocs pour trouver le reste.",
+  "solution": "Arête {r} : {r} × {r} × {r} = {p}.",
+  "solSpare": "Arête {r} et {s} blocs en trop."
 }

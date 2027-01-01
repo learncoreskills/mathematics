@@ -1,4 +1,16 @@
 {
-  "label": "Détective de la divisibilité",
-  "description": "Utilise des indices de divisibilité pour nommer le nombre mystère parmi les suspects."
+  "label": "Le détective des restes",
+  "intro": "Boucle les enquêtes sur 8 et 11.",
+  "description": "Boucle les enquêtes sur 8 et 11.",
+  "goal": "Choisis un outil, règle son résultat, donne ton verdict, puis vérifie.",
+  "case8": "Est-ce que 8 divise {n} ?",
+  "case11": "Est-ce que 11 divise {n} ?",
+  "both": "Est-ce que 8 et 11 divisent {n} ? Utilise les deux outils.",
+  "tail": "Les trois derniers chiffres",
+  "alt": "La somme alternée",
+  "yes": "Oui, ça divise",
+  "no": "Non",
+  "tailWork": "Trois derniers chiffres : {t}. {t} = 8 × {q} + {r}.",
+  "altWork": "Depuis les unités : {sum} = {v}.",
+  "solution": "Enquête résolue : {list}."
 }

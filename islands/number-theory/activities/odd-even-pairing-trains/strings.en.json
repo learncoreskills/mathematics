@@ -1,4 +1,11 @@
 {
-  "label": "Odd-Even Pairing Train",
-  "description": "Sit passengers in pairs and see if one is left standing: that makes the number odd."
+  "label": "Link the Two Trains",
+  "intro": "Join two trains and see if a car is left alone.",
+  "description": "Join two trains and see if a car is left alone.",
+  "goal": "Krista links each pair of trains. Will a car be left alone? Answer all three.",
+  "none": "none left",
+  "one": "one left",
+  "cars": "train of {n} cars",
+  "why": "Cars pair off from the front. A dark car has no partner.",
+  "solution": "The joined trains: {list}."
 }

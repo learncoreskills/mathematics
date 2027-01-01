@@ -1,4 +1,14 @@
 {
-  "label": "Pair-Up Party",
-  "description": "Make dance pairs, find who is left out, then sort numbers onto the even and odd floors."
+  "label": "Spot the Party Mix-Up",
+  "intro": "Check the host's card and tie the guests in pairs.",
+  "description": "Check the host's card and tie the guests in pairs.",
+  "goal": "Is the host right? Fix the ribbons or the card, or tap “The host is right”.",
+  "claimAll": "Everyone has a partner",
+  "claimOne": "One guest is left over",
+  "host": "The host is right",
+  "tied": "guest {n}, tied",
+  "loose": "guest {n}, alone",
+  "why": "Each ribbon must hold 2 guests, only one guest may stay alone, and the card must say what you see.",
+  "notRight": "Look at the ribbons and the lonely guests again. Something does not match.",
+  "solution": "{n} guests make {p} pairs, with {a} left over."
 }

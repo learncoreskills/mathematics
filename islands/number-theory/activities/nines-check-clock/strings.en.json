@@ -1,4 +1,15 @@
 {
   "label": "Nines Check Clock",
-  "description": "Add the digits again and again to find the digital root of a number."
+  "intro": "Audit the gem ledger with the nines clock.",
+  "description": "Use digit roots to catch a wrong multiplication.",
+  "goal": "Find the line that must be wrong. Tap numbers to see their digit root. A matching root only means it could be right.",
+  "none": "None is shown wrong",
+  "isWrong": "Line {n} is wrong",
+  "clock": "Nine-stone clock",
+  "tapNumber": "Tap a number.",
+  "compare": "Line {n}: {a} × {b} → {p}, but the answer → {c}",
+  "look": "The roots of line {n} do not match.",
+  "allMatch": "Every root matches: no line is shown wrong.",
+  "solLine": "Line {n} must be wrong.",
+  "solNone": "No line is shown wrong: all could be right."
 }

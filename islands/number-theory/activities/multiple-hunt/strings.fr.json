@@ -1,3 +1,18 @@
 {
-  "label": "La chasse aux multiples"
+  "label": "Les barreaux manquants",
+  "intro": "Replace les barreaux pour que Krista puisse grimper.",
+  "description": "Reconstruis une échelle de multiples.",
+  "goal": "Cette échelle compte par {k}. Replace les barreaux, réponds pour le trésor, puis vérifie.",
+  "goalLong": "Cette échelle compte par {k}. Replace les barreaux. Une échelle plus longue atteindrait-elle le trésor ? Vérifie.",
+  "rung": "barreau {n} :",
+  "ask": "Le trésor {t} est-il sur l’échelle ?",
+  "askLong": "Plus longue, atteint-elle {t} ?",
+  "on": "Oui, c’est une marche",
+  "off": "Non, jamais",
+  "loot": "trésor",
+  "steps": "Chaque marche ajoute {k}. Regarde le barreau fendu.",
+  "table": "Les barreaux sont justes. {t} est-il dans la table de {k} ?",
+  "solution": "Les barreaux étaient {list}. {t} {on}.",
+  "solOn": "est une marche",
+  "solOff": "n’est pas une marche"
 }

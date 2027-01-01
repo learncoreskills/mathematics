@@ -1,4 +1,14 @@
 {
-  "label": "Les critères de 8 et 11",
-  "description": "Un labo guidé pour deux nouveaux critères : les trois derniers chiffres pour 8 et la somme alternée pour 11."
+  "label": "La balançoire des chiffres",
+  "intro": "Équilibre les chiffres pour tester 11.",
+  "description": "Équilibre les chiffres pour tester 11.",
+  "goal": "Touche chaque chiffre pour l'asseoir, unités sur +. Règle la différence, puis réponds.",
+  "holeGoal": "Quel chiffre fait donner 0 à la balançoire ? Touche-le, puis vérifie.",
+  "diff": "Différence",
+  "ask": "11 le divise-t-il ?",
+  "yes": "Oui",
+  "no": "Non",
+  "work": "Depuis les unités : {sum} = {v}.",
+  "solution": "La balançoire donne {v}.",
+  "digit": "Le chiffre est {d}."
 }

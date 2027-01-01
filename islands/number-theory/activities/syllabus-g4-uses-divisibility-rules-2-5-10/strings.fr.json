@@ -1,3 +1,11 @@
 {
-  "label": "Critères de divisibilité 2, 5, 10"
+  "label": "Le contrôle des tampons",
+  "intro": "Corrige les tampons du robot sur les caisses.",
+  "description": "Vérifie quels nombres se divisent par 2, 5 et 10.",
+  "goal": "Le robot s'est trompé. Touche les tampons pour les ajouter ou les enlever, puis vérifie.",
+  "rule2": "÷2 : le dernier chiffre est 0, 2, 4, 6 ou 8.",
+  "rule5": "÷5 : le dernier chiffre est 0 ou 5.",
+  "rule10": "÷10 : le dernier chiffre est 0.",
+  "wrong": "Regarde le tampon qui clignote. Le dernier chiffre de {n} est {d}.",
+  "solution": "Chaque tampon suit le dernier chiffre."
 }

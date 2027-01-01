@@ -1,4 +1,12 @@
 {
-  "label": "Cercles communs : PPCM",
-  "description": "Construis le PPCM avec les facteurs premiers des deux nombres, les nombres communs comptés une seule fois."
+  "label": "Docteur double compte",
+  "intro": "Soigne le diagramme : compte chaque facteur commun une seule fois.",
+  "description": "Retire les facteurs en trop pour trouver le PPCM.",
+  "goal": "Des facteurs communs sont peut-être comptés deux fois. Retire ceux en trop, puis règle le produit des autres.",
+  "both": "les deux",
+  "token": "Facteur {p}",
+  "product": "Produit",
+  "notIn": "{n} n'est pas dans la table de {t}.",
+  "smaller": "{n} est dans les deux tables, mais un nombre plus petit aussi.",
+  "solution": "Le plus petit nombre des tables de {a} et de {b} est {n}."
 }

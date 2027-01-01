@@ -1,4 +1,13 @@
 {
-  "label": "Root or Not Wall",
-  "description": "Sort numbers into perfect squares, perfect cubes, both or neither."
+  "label": "Smash the False Roots",
+  "intro": "Mend the wall: find the false square roots and fix them.",
+  "description": "Mend the wall: find the false square roots and fix them.",
+  "goal": "Square a brick to test it. Smash every false root and set the right one.",
+  "sq": "square it",
+  "smash": "Smash",
+  "back": "Put back",
+  "more": "Root + 1",
+  "less": "Root − 1",
+  "bad": "{c} × {c} = {p}, but the brick says {a}.",
+  "solution": "The roots were: {list}."
 }

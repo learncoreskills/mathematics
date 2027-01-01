@@ -1,3 +1,15 @@
 {
-  "label": "Balayage des couples de diviseurs"
+  "label": "La lanterne des diviseurs",
+  "intro": "Porte la lanterne et trouve tous les couples de diviseurs.",
+  "description": "Essaie 1, 2, 3 et trouve tous les couples de diviseurs.",
+  "goal": "Trouve tous les couples de diviseurs de {n}. Essaie 1, 2, 3, etc. Quand les couples se répètent, appuie sur Vérifier.",
+  "split": "{d} partage-t-il {n} sans reste ?",
+  "partner": "{d} × combien font {n} ?",
+  "yesSplit": "Il partage",
+  "noSplit": "Non",
+  "keep": "Garder le couple",
+  "back": "Retour",
+  "left": "{n} en {d} rangées : {q} chacune et il reste {r}.",
+  "exact": "{n} en {d} rangées : {q} chacune, sans reste.",
+  "solution": "Les couples étaient {list}."
 }

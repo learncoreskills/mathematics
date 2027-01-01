@@ -1,3 +1,11 @@
 {
-  "label": "Le plus petit multiple commun"
+  "label": "La balance en équilibre",
+  "intro": "Équilibre la balance pour ouvrir la porte.",
+  "description": "Trouve le plus petit multiple commun avec une balance.",
+  "goal": "Les piles de gauche pèsent {a}, celles de droite {b}. Équilibre la balance avec le moins de piles possible.",
+  "stacks": "piles de {n}",
+  "scale": "Balance à deux plateaux",
+  "smaller": "C'est équilibré, mais il y a plus petit.",
+  "tips": "La balance penche. Compare les deux totaux.",
+  "solution": "{m} piles de {a} et {n} piles de {b} pèsent {l}."
 }

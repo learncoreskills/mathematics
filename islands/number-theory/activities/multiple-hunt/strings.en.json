@@ -1,3 +1,18 @@
 {
-  "label": "Multiple Hunt"
+  "label": "Missing Rungs",
+  "intro": "Put the rungs back so Krista can climb.",
+  "description": "Rebuild a ladder of multiples.",
+  "goal": "This ladder counts by {k}. Put the missing rungs back, answer the treasure question, then check.",
+  "goalLong": "This ladder counts by {k}. Put the rungs back. Would a longer ladder reach the treasure? Then check.",
+  "rung": "rung {n}:",
+  "ask": "Is the treasure {t} on the ladder?",
+  "askLong": "Would a longer ladder reach {t}?",
+  "on": "Yes, it is a step",
+  "off": "No, never",
+  "loot": "treasure",
+  "steps": "Every step adds {k}. Look at the cracked rung.",
+  "table": "The rungs are right. Is {t} in the {k} times table?",
+  "solution": "The rungs were {list}. {t} {on}.",
+  "solOn": "is a step",
+  "solOff": "is not a step"
 }

@@ -1,4 +1,12 @@
 {
-  "label": "Les lumières clignotent",
-  "description": "Deux lumières clignotent à des rythmes différents : colorie les secondes où elles clignotent ensemble."
+  "label": "Les lampes qui clignotent",
+  "intro": "Envoie un signal avec deux lampes.",
+  "description": "Envoie un signal avec deux lampes.",
+  "goal": "Règle la lampe B pour que les deux lampes clignotent ensemble la première fois au temps {t}.",
+  "a": "● Lampe A : tous les {n} temps",
+  "b": "■ Lampe B : tous les ?",
+  "dial": "Lampe B",
+  "notSelf": "La lampe B ne peut pas être {n}.",
+  "bad": "Elles clignotent ensemble la première fois au temps {n}.",
+  "solution": "La lampe B peut clignoter tous les {n} temps."
 }

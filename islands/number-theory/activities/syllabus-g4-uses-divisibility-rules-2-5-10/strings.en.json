@@ -1,3 +1,11 @@
 {
-  "label": "Divisibility Rules 2, 5, 10"
+  "label": "Stamp Checker",
+  "intro": "Fix the robot's stamps on the crates.",
+  "description": "Check which numbers divide by 2, 5 and 10.",
+  "goal": "The robot made mistakes. Tap stamps to add or remove them, then check.",
+  "rule2": "÷2: the last digit is 0, 2, 4, 6 or 8.",
+  "rule5": "÷5: the last digit is 0 or 5.",
+  "rule10": "÷10: the last digit is 0.",
+  "wrong": "Look at the blinking stamp. The last digit of {n} is {d}.",
+  "solution": "Each stamp follows the last digit."
 }

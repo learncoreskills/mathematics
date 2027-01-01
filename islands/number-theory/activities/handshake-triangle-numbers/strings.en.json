@@ -1,4 +1,15 @@
 {
-  "label": "Handshakes",
-  "description": "Match a group size to its number of handshakes and spot the triangular numbers."
+  "label": "Handshake Party",
+  "intro": "Greet the guests and count the handshakes.",
+  "description": "Greet the guests and count the handshakes.",
+  "goal": "{n} guests all shake hands once. Dial the total, and the new ones if one more comes.",
+  "guestsGoal": "{n} handshakes, each pair once. How many guests are there?",
+  "draw": "Tap two guests to draw a handshake.",
+  "guest": "Guest {n}",
+  "total": "Handshakes",
+  "more": "New ones",
+  "guests": "Guests",
+  "one": "One by one: {list}.",
+  "solution": "{t} handshakes, and {m} new ones.",
+  "people": "There are {n} guests."
 }

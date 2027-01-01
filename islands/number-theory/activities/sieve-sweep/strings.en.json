@@ -1,3 +1,12 @@
 {
-  "label": "Sieve Sweep"
+  "label": "Sieve Sweep",
+  "intro": "Sweep the floor until only primes are left.",
+  "description": "Find the prime numbers by sweeping multiples.",
+  "goal": "Tap a number, then sweep its multiples. Check when only primes are left.",
+  "goalStones": "Choose stones to sweep their multiples. Check when only primes are left.",
+  "sweep": "Pick a number",
+  "sweepOf": "Sweep the multiples of {n}",
+  "one": "1 is not prime and not composite.",
+  "stays": "{n} is still on the floor, and it can be split.",
+  "solution": "The primes were {list}."
 }

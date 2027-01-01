@@ -1,4 +1,15 @@
 {
-  "label": "Les rectangles d'Euclide",
-  "description": "Pave un rectangle avec les plus grands carrés, encore et encore, pour trouver le PGCD."
+  "label": "Découper les carrés",
+  "intro": "Découpe la dalle en carrés les plus grands, sans perte.",
+  "description": "Découpe des carrés dans une dalle pour trouver le PGCD.",
+  "goal": "Découpe la dalle de {a} sur {b} en carrés, toujours le plus grand. Puis règle le facteur commun.",
+  "side": "Côté du carré",
+  "cut": "Couper",
+  "factor": "Facteur commun",
+  "nothing": "Il ne reste rien à découper.",
+  "tooBig": "Un côté de {s} est trop grand : il ne rentre pas.",
+  "tooSmall": "Un carré plus grand rentre encore.",
+  "rest": "{n} ÷ {v} laisse un reste de {r}.",
+  "bigger": "{v} va pour les deux côtés, mais un plus grand carreau aussi.",
+  "solution": "{g} est le plus grand carreau pour {a} et {b}."
 }

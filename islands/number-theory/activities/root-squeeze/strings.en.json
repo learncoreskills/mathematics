@@ -1,4 +1,18 @@
 {
-  "label": "Root Squeeze",
-  "description": "Trap a root between two neighbouring whole numbers, then between two tenths."
+  "label": "Squeeze the Root",
+  "intro": "Trap a square root between two whole numbers.",
+  "description": "Trap a square root between two whole numbers.",
+  "goal": "Krista is between two walls. Move them to the squares around {n}, then place √{n}.",
+  "left": "Left wall",
+  "right": "Right wall",
+  "between": "√{n} is between {a} and {b}",
+  "near": "It is nearer to",
+  "low": "the smaller",
+  "high": "the larger",
+  "lower": "Lower",
+  "higher": "Higher",
+  "sq": "{k} × {k} = {p}",
+  "pointer": "The walls are right. Which whole numbers do they stand for?",
+  "side": "Compare √{n} with the middle: square {m}.",
+  "solution": "{a}² < {n} < {b}²."
 }

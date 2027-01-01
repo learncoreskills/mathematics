@@ -1,3 +1,15 @@
 {
-  "label": "Factor pair rectangles"
+  "label": "Les rectangles de carreaux",
+  "intro": "Aide Krista à trouver toutes les formes de sol.",
+  "description": "Trouve tous les rectangles faits avec les carreaux.",
+  "goal": "Pose tous les rectangles qui utilisent exactement {n} carreaux. Quand tu les as tous, appuie sur Vérifier.",
+  "rows": "Rangées",
+  "cols": "Colonnes",
+  "lay": "Poser le sol",
+  "empty": "{n} carreaux attendent.",
+  "spare": "{n} carreaux en trop",
+  "missingTiles": "il manque {n} carreaux",
+  "already": "Cette forme est déjà sur l’étagère.",
+  "stop": "Il manque une forme. Regarde, avec ce nombre de rangées ça marche : {n}.",
+  "solution": "Toutes les formes : {list}."
 }

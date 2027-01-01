@@ -1,4 +1,16 @@
 {
-  "label": "Le jardin carré",
-  "description": "Dispose des carreaux en un grand carré et lis la racine comme la longueur de son côté."
+  "label": "Agrandir le jardin",
+  "intro": "Trouve le côté d’un jardin carré à partir de son aire.",
+  "description": "Trouve le côté d’un jardin carré à partir de son aire.",
+  "goal": "Krista a {n} dalles pour un massif carré. Combien mesure un côté ?",
+  "goalFence": "Krista a {n} dalles pour un massif carré. Combien mesure un côté, et la clôture tout autour ?",
+  "goalArea": "Un massif carré a une clôture de {n}. Combien de dalles le couvrent ?",
+  "side": "Côté",
+  "fence": "Clôture",
+  "area": "Dalles",
+  "spare": "{s} × {s} = {p}. Il reste {d} dalles.",
+  "short": "{s} × {s} = {p}. Il manque {d} dalles.",
+  "fenceBad": "Le côté est juste. La clôture longe les 4 côtés.",
+  "areaBad": "Les 4 côtés sont égaux : partage la clôture en 4, puis remplis le carré.",
+  "solution": "Côté {s}, clôture {f}, dalles {a}."
 }

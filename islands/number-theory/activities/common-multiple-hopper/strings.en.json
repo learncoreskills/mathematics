@@ -1,3 +1,10 @@
 {
-  "label": "Two Hoppers"
+  "label": "Two Hoppers",
+  "intro": "Find where both frogs land.",
+  "description": "Find the shared multiples of two numbers.",
+  "goal": "Both frogs start at 0. One hops by {a}, one by {b}. Tap every number up to {end} where both land.",
+  "goalFirst": "Both frogs start at 0. One hops by {a}, one by {b}. Tap only the first number where both land.",
+  "wrong": "Look: a shared spot has a circle and a square.",
+  "wrongFirst": "Find the smallest spot with a circle and a square.",
+  "solution": "They meet on {list}."
 }

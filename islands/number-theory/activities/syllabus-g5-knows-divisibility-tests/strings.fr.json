@@ -1,3 +1,14 @@
 {
-  "label": "Critères de divisibilité"
+  "label": "Le chiffre manquant",
+  "intro": "Répare le code du coffre pour qu'il passe.",
+  "description": "Répare le code du coffre pour qu'il passe.",
+  "goal": "Un chiffre est éteint. Touche tous les chiffres qui font passer le code, puis vérifie.",
+  "pass": "Doit se diviser par {list}",
+  "and": "et",
+  "last": "{n} : regarde le dernier chiffre, {d}.",
+  "two": "{n} : regarde les deux derniers chiffres, {d}.",
+  "sum": "{n} : la somme des chiffres est {d}.",
+  "passes": "Le chiffre {g} passe aussi : il manque.",
+  "fails": "Le chiffre {g} ne passe pas.",
+  "solution": "Les chiffres qui passent : {list}."
 }

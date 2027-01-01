@@ -1,3 +1,10 @@
 {
-  "label": "Le sauteur de multiples"
+  "label": "C'est quelle table ?",
+  "intro": "Trouve les tables qui contiennent les lanternes.",
+  "description": "Trouve les tables qui contiennent tous les nombres des lanternes.",
+  "goal": "De quelle famille sont ces lanternes ? Touche toutes les tables qui les contiennent toutes, puis vérifie.",
+  "stone": "Table de {n}",
+  "miss": "La table de {k} saute par-dessus {n}.",
+  "more": "La table de {k} atteint aussi toutes les lanternes.",
+  "solution": "Les tables étaient {list}."
 }

@@ -1,3 +1,14 @@
 {
-  "label": "Square and Cube Builder"
+  "label": "Square and Cube Builder",
+  "intro": "Build the crystal Krista orders.",
+  "description": "Build squares and cubes of the ordered size.",
+  "goal": "Krista orders a crystal. Choose square or cube, set the side and the total, then check.",
+  "square": "Square",
+  "cube": "Cube",
+  "side": "Side",
+  "tiles": "Total",
+  "total": "{n} in all",
+  "both": "64: a square and a cube",
+  "built": "Your shape is {p} = {n}. You set the total to {t}. Compare with the card.",
+  "solution": "{p} = {n}."
 }

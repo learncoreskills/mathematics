@@ -1,4 +1,10 @@
 {
-  "label": "Carrés et cubes",
-  "description": "Construis des carrés et des cubes avec leurs facteurs et lis le nombre obtenu."
+  "label": "L'escalier des puissances",
+  "intro": "Grimpe jusqu'à la fenêtre du coffre.",
+  "description": "Grimpe jusqu'à la fenêtre du coffre.",
+  "goal": "Touche une carte, puis une marche. La plus petite en bas, puis vérifie.",
+  "step": "Marche {n}",
+  "bad": "Regarde la valeur de chaque carte.",
+  "bottom": "La marche du bas est la plus petite.",
+  "solution": "En partant du bas : {list}."
 }

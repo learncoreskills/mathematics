@@ -1,3 +1,10 @@
 {
-  "label": "Multiples Chart"
+  "label": "Two Tables Overlap",
+  "intro": "Light two tables and find the tiles that get both lights.",
+  "goal": "Light every tile of the {a} table with ● and of the {b} table with ■. Then set how many tiles got both.",
+  "both": "Both",
+  "solution": "{a} table: {listA}. {b} table: {listB}. Both: {c}.",
+  "shown": "Here are both tables on the floor. Dashed tiles were not right.",
+  "count": "The lights are right. Count the tiles that show ● and ■.",
+  "description": "Light two tables and find the tiles that get both lights."
 }

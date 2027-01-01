@@ -1,3 +1,15 @@
 {
-  "label": "Factor Pair Sweep"
+  "label": "Factor Pair Sweep",
+  "intro": "Carry the lantern and find every factor pair.",
+  "description": "Try 1, 2, 3 and find every factor pair.",
+  "goal": "Find every factor pair of {n}. Try 1, 2, 3 and so on. When the pairs repeat, press Check.",
+  "split": "Does {d} split {n} with nothing left over?",
+  "partner": "{d} × what makes {n}?",
+  "yesSplit": "It splits",
+  "noSplit": "No",
+  "keep": "Keep the pair",
+  "back": "Back",
+  "left": "{n} in {d} rows: {q} each and {r} left over.",
+  "exact": "{n} in {d} rows: {q} each, nothing left over.",
+  "solution": "The pairs were {list}."
 }

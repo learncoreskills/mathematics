@@ -1,4 +1,12 @@
 {
   "label": "Lights Flash",
-  "description": "Two lights flash at different rates: paint the seconds when they flash together."
+  "intro": "Signal across the vault with two lamps.",
+  "description": "Signal across the vault with two lamps.",
+  "goal": "Set lamp B so both lamps first flash together on beat {t}.",
+  "a": "● Lamp A: every {n} beats",
+  "b": "■ Lamp B: every ?",
+  "dial": "Lamp B",
+  "notSelf": "Lamp B may not be {n}.",
+  "bad": "They first flash together on beat {n}.",
+  "solution": "Lamp B can flash every {n} beats."
 }

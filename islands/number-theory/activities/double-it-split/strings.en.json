@@ -1,4 +1,16 @@
 {
-  "label": "Double It, Split It",
-  "description": "Split counters into two equal groups, and see that an odd number always leaves one over."
+  "label": "Split in Two",
+  "intro": "Share the gems fairly between two mine carts.",
+  "description": "Share the gems fairly between two mine carts.",
+  "goal": "Share {n} gems: both carts must hold the same. A gem that cannot be shared goes on the ledge.",
+  "heap": "Heap",
+  "left": "Left cart",
+  "right": "Right cart",
+  "ledge": "Ledge",
+  "heapLeft": "Gems are still in the heap.",
+  "uneven": "The carts are not equal. Dark gems have no partner.",
+  "useLedge": "One gem cannot be shared. Put it on the ledge.",
+  "noLedge": "Every gem has a partner here. Leave the ledge empty.",
+  "solution": "{n} = {h} + {h}",
+  "solutionOdd": "{n} = {h} + {h} + 1"
 }

@@ -1,4 +1,14 @@
 {
-  "label": "Dents qui se retrouvent",
-  "description": "Deux engrenages avec un nombre de dents différent : trouve après combien de dents leurs repères se retouchent, le PPCM."
+  "label": "Constructeur d'engrenages",
+  "intro": "Construis un engrenage qui porte les picots des deux autres.",
+  "description": "Rassemble des picots premiers pour trouver le PPCM.",
+  "goal": "Construis le plus petit engrenage qui porte les deux jeux de picots. Ajoute des picots, puis règle son nombre.",
+  "teeth": "Nouvel engrenage",
+  "addPeg": "Ajouter un picot {p}",
+  "remove": "Enlever le picot {p}",
+  "empty": "Aucun picot",
+  "noFit": "L'engrenage {n} ne rentre pas : il manque un picot {p}.",
+  "spare": "Les picots sombres sont en trop : un engrenage plus petit suffit.",
+  "number": "Les picots vont. Multiplie-les tous pour avoir le nombre.",
+  "solution": "Picots {pegs} : le nombre est {n}."
 }

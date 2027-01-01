@@ -1,4 +1,12 @@
 {
-  "label": "Root Match Up",
-  "description": "Match each square root or cube root card with the number it comes from."
+  "label": "Backwards Cube Machine",
+  "intro": "Work the cube machine backwards to find what went in.",
+  "description": "Work the cube machine backwards to find what went in.",
+  "goal": "Each machine cubes a number. Set what went in, then check.",
+  "goalForward": "Each machine cubes a number. Find what is missing, then check.",
+  "in": "In",
+  "out": "Out",
+  "step": "{a} × {a} × {a} = {p}",
+  "hint": "{a} × {a} = {q}. Multiply once more by {a}.",
+  "solution": "The machines were {list}."
 }

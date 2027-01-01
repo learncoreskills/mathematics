@@ -1,4 +1,17 @@
 {
-  "label": "Le trieur de dernier chiffre",
-  "description": "Regarde seulement le dernier chiffre pour ranger chaque nombre chez les pairs ou les impairs."
+  "label": "Les molettes des portes",
+  "intro": "Tourne les molettes pour donner le bon numéro à chaque maison.",
+  "description": "Tourne les molettes pour donner le bon numéro à chaque maison.",
+  "goal": "Krista apporte une plaque. Tourne les molettes pour que le numéro suive le panneau.",
+  "even": "Côté pair de la rue",
+  "odd": "Côté impair de la rue",
+  "more": "plus grand que {a}",
+  "less": "plus petit que {a}",
+  "tens": "chiffre des dizaines : {a}",
+  "between": "entre {a} et {b}",
+  "tensDial": "diz.",
+  "onesDial": "unités",
+  "wrongSide": "Regarde le chiffre des unités, {d}. Les dizaines vont toujours par deux.",
+  "wrongRule": "{n} est du bon côté, mais le panneau dit aussi : {rule}.",
+  "solution": "Une plaque qui marche : {n}."
 }

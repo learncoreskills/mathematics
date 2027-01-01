@@ -1,3 +1,14 @@
 {
-  "label": "Facteur commun"
+  "label": "Les clés à double serrure",
+  "intro": "Trouve les clés qui ouvrent les deux portes.",
+  "description": "Trouve les diviseurs communs à deux nombres.",
+  "goal": "Une clé ouvre une porte si elle divise le nombre. Accroche toutes les clés qui ouvrent {a} et {b}, puis vérifie.",
+  "goalCrown": "Accroche toutes les clés qui ouvrent {a} et {b}. Puis règle la couronne sur la plus grande, et vérifie.",
+  "key": "Clé {n}",
+  "crown": "La plus grande",
+  "one": "La clé {k} ouvre {y} mais pas {x}.",
+  "none": "La clé {k} n'ouvre aucune porte.",
+  "missing": "Il manque une clé. Elle brille.",
+  "crownWrong": "Les clés sont bonnes. La couronne n'est pas sur la plus grande.",
+  "solution": "Les clés étaient {list}."
 }

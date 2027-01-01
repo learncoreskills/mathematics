@@ -1,3 +1,13 @@
 {
-  "label": "Which word fits"
+  "label": "Répare le panneau",
+  "intro": "Les panneaux sont mélangés. Répare-les pour Krista.",
+  "description": "Répare des panneaux sur les diviseurs et les multiples.",
+  "goal": "Touche le mot de chaque panneau jusqu’à ce que les trois soient vrais. Puis vérifie.",
+  "goalThree": "Touche les mots jusqu’à ce que les trois panneaux soient vrais. Certains nombres ne sont ni l’un ni l’autre. Puis vérifie.",
+  "noTimes": "Aucune multiplication entière ne relie {a} et {b}.",
+  "solution": "Lis les multiplications sur les panneaux.",
+  "is": "{a} est",
+  "f": "un diviseur de",
+  "m": "un multiple de",
+  "n": "sans lien de table avec"
 }

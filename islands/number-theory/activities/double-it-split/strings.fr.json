@@ -1,4 +1,16 @@
 {
-  "label": "Double et partage",
-  "description": "Partage des jetons en deux groupes égaux et vois qu'un nombre impair laisse toujours un reste."
+  "label": "Coupe en deux",
+  "intro": "Partage les gemmes entre deux wagonnets.",
+  "description": "Partage les gemmes entre deux wagonnets.",
+  "goal": "Partage {n} gemmes : les deux wagonnets doivent en avoir autant. La gemme impossible à partager va sur le rebord.",
+  "heap": "Tas",
+  "left": "Wagonnet gauche",
+  "right": "Wagonnet droit",
+  "ledge": "Rebord",
+  "heapLeft": "Il reste des gemmes dans le tas.",
+  "uneven": "Les wagonnets ne sont pas égaux. Les gemmes éteintes n'ont pas de partenaire.",
+  "useLedge": "Une gemme ne peut pas être partagée. Pose-la sur le rebord.",
+  "noLedge": "Ici, chaque gemme a un partenaire. Laisse le rebord vide.",
+  "solution": "{n} = {h} + {h}",
+  "solutionOdd": "{n} = {h} + {h} + 1"
 }

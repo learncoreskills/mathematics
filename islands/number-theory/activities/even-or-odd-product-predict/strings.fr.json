@@ -1,3 +1,17 @@
 {
-  "label": "Prédire le produit"
+  "label": "La prophétie des produits",
+  "intro": "Pair ou impair ? Devine avant que le voile se lève.",
+  "goal": "Sur chaque socle, dis si le résultat caché est pair ou impair.",
+  "goalCard": "Dis pair ou impair, et choisis une carte qui rend le dernier socle vrai.",
+  "even": "■ pair",
+  "odd": "▲ impair",
+  "isEven": "? × {m} est pair",
+  "isOdd": "? × {m} est impair",
+  "card": "Carte {n}",
+  "solution": "{list}",
+  "pairs": "{a} × {b} = {p}. Fais des paires : {left}.",
+  "none": "rien ne reste, donc c'est pair",
+  "one": "il en reste un, donc c'est impair",
+  "trycard": "{a} × {m} = {p}. Essaie une autre carte.",
+  "description": "Pair ou impair ? Devine avant que le voile se lève."
 }

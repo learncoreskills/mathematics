@@ -1,3 +1,14 @@
 {
-  "label": "Shared Factor"
+  "label": "Double Lock Keys",
+  "intro": "Find the keys that open both doors.",
+  "description": "Find the factors two numbers share.",
+  "goal": "A key opens a door when it divides the number. Hang every key that opens both {a} and {b}, then check.",
+  "goalCrown": "Hang every key that opens both {a} and {b}. Then set the crown to the biggest one, and check.",
+  "key": "Key {n}",
+  "crown": "Biggest key",
+  "one": "Key {k} opens {y} but not {x}.",
+  "none": "Key {k} opens neither door.",
+  "missing": "A key is still missing. It glints.",
+  "crownWrong": "The keys are right. The crown is not on the biggest one.",
+  "solution": "The keys were {list}."
 }

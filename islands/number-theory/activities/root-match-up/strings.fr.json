@@ -1,4 +1,12 @@
 {
-  "label": "Racines à associer",
-  "description": "Associe chaque carte de racine carrée ou cubique au nombre dont elle vient."
+  "label": "La machine à cubes à l’envers",
+  "intro": "Fais tourner la machine à cubes à l’envers pour trouver ce qui est entré.",
+  "description": "Fais tourner la machine à cubes à l’envers pour trouver ce qui est entré.",
+  "goal": "Chaque machine met un nombre au cube. Règle ce qui est entré, puis vérifie.",
+  "goalForward": "Chaque machine met un nombre au cube. Trouve ce qui manque, puis vérifie.",
+  "in": "Entrée",
+  "out": "Sortie",
+  "step": "{a} × {a} × {a} = {p}",
+  "hint": "{a} × {a} = {q}. Multiplie encore une fois par {a}.",
+  "solution": "Les machines étaient {list}."
 }

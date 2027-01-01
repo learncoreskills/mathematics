@@ -1,4 +1,16 @@
 {
-  "label": "Factor Tree Forest",
-  "description": "Grow a factor tree and write the number with prime factors and indices, like 2³ × 3² × 5."
+  "label": "Tower the Primes",
+  "intro": "Stack prime gems into towers and write the number with powers.",
+  "description": "Stack prime gems into towers and write the number with powers.",
+  "goal": "Put each kind of gem on its own tower and set each power tag.",
+  "goalNumber": "Build the towers of {n}: set the power of each prime.",
+  "gem": "Gem {p}",
+  "base": "Tower {n}",
+  "up": "Power up, tower {n}",
+  "down": "Power down, tower {n}",
+  "loose": "Some gems are still on the floor.",
+  "mixed": "One tower holds two kinds of gem. A power has only one base.",
+  "count": "Tower of {p}: count its gems again. The tag says {e}.",
+  "product": "Your towers make {v}, not {n}.",
+  "solution": "The towers were {list}."
 }

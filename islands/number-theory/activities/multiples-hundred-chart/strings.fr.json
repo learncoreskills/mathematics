@@ -1,3 +1,10 @@
 {
-  "label": "Les multiples sur la table de cent"
+  "label": "Deux tables se croisent",
+  "intro": "Éclaire deux tables et trouve les dalles qui reçoivent les deux lumières.",
+  "goal": "Éclaire avec ● chaque dalle de la table de {a}, et avec ■ chaque dalle de la table de {b}. Puis indique combien de dalles ont les deux.",
+  "both": "Les deux",
+  "solution": "Table de {a} : {listA}. Table de {b} : {listB}. Les deux : {c}.",
+  "shown": "Voici les deux tables sur le sol. Les dalles en pointillés n'étaient pas justes.",
+  "count": "Les lumières sont justes. Compte les dalles qui portent ● et ■.",
+  "description": "Éclaire deux tables et trouve les dalles qui reçoivent les deux lumières."
 }

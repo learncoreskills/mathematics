@@ -1,3 +1,14 @@
 {
-  "label": "La chasse aux motifs du tableau"
+  "label": "Choisis la règle",
+  "intro": "Quelles règles marchent pour toute la guirlande de lanternes ?",
+  "goal": "Touche toutes les pierres dont la règle est vraie pour toutes les lanternes.",
+  "z": "Finit par 0",
+  "f": "Finit par 0 ou 5",
+  "e": "Toujours pair",
+  "u": "Augmente de {n}",
+  "d": "La somme des chiffres est dans la table de 3",
+  "solution": "Les règles vraies : {list}.",
+  "broken": "« {rule} » ne marche pas sur une lanterne marquée ✘.",
+  "missing": "Une règle vraie est encore éteinte. Essaie chaque pierre sur chaque lanterne.",
+  "description": "Quelles règles marchent pour toute la guirlande de lanternes ?"
 }

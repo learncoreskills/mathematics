@@ -1,4 +1,14 @@
 {
-  "label": "Tests for 8 and 11",
-  "description": "A guided lab for two new tests: the last three digits for 8 and the alternating sum for 11."
+  "label": "Seesaw Digits",
+  "intro": "Balance the digits to test 11.",
+  "description": "Balance the digits to test 11.",
+  "goal": "Tap each digit onto its side, units on +. Dial plus minus minus, then answer.",
+  "holeGoal": "Which digit makes the seesaw give 0? Tap it, then check.",
+  "diff": "Difference",
+  "ask": "Does 11 divide it?",
+  "yes": "Yes",
+  "no": "No",
+  "work": "From the units: {sum} = {v}.",
+  "solution": "The seesaw gives {v}.",
+  "digit": "The digit is {d}."
 }

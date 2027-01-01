@@ -1,3 +1,9 @@
 {
-  "label": "Power Notation Match"
+  "label": "Power Notation Match",
+  "intro": "Mend the torn spell book.",
+  "description": "Match powers, products and values.",
+  "goal": "Tap one card in each row to join a power, its product and its value. Make 3 trios, then check.",
+  "undo": "Undo",
+  "wrong": "{p} means {b} written {e} times and multiplied. Undo and fix the trio.",
+  "solution": "{list}."
 }

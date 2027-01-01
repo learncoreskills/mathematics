@@ -1,3 +1,14 @@
 {
-  "label": "Odd, Even & Doubles"
+  "label": "Double Machine",
+  "intro": "The press doubled a number. Find the number that went in.",
+  "description": "The press doubled a number. Find the number that went in.",
+  "goal": "Krista lost her slip. Which number went into the press?",
+  "goalChain": "The press doubled, then doubled again. Which number went in first?",
+  "in": "Number in",
+  "once": "doubled:",
+  "twice": "doubled, then doubled again:",
+  "yours": "Your number gives {n}",
+  "wanted": "Krista's press gave {n}",
+  "low": "That comes out too small. Try a bigger number.",
+  "high": "That comes out too big. Try a smaller number."
 }

@@ -1,3 +1,13 @@
 {
-  "label": "Which Word Fits?"
+  "label": "Fix the Sign",
+  "intro": "The signposts are mixed up. Fix them for Krista.",
+  "description": "Fix signposts about factors and multiples.",
+  "goal": "Tap the word on each sign until all three signs are true. Then check.",
+  "goalThree": "Tap the words until all three signs are true. Some pairs are neither. Then check.",
+  "noTimes": "No whole times sentence links {a} and {b}.",
+  "solution": "Read the times sentences on the signs.",
+  "is": "{a} is",
+  "f": "a factor of",
+  "m": "a multiple of",
+  "n": "not linked by a table to"
 }

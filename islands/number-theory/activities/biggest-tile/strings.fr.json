@@ -1,4 +1,11 @@
 {
-  "label": "Le plus grand carreau",
-  "description": "Trie des tailles de carreaux : le plus grand qui couvre exactement un sol, ceux qui conviennent en plus petit, et ceux qui ne conviennent pas."
+  "label": "Tailler les tours",
+  "intro": "Garde les blocs premiers communs à deux nombres pour trouver le plus grand carreau.",
+  "description": "Garde les blocs premiers communs à deux nombres pour trouver le plus grand carreau.",
+  "goal": "Taille les tours les plus hautes jusqu’à égaliser chaque paire. Puis tape le plus grand bloc commun aux deux nombres.",
+  "trim": "Retirer un {p} de {n}",
+  "again": "Reconstruire les tours",
+  "hcf": "Plus grand bloc commun",
+  "pair": "{p} : {a} dans l’un, {b} dans l’autre, on en garde {m}",
+  "solution": "Le plus grand bloc commun était {h}."
 }

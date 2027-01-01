@@ -1,3 +1,14 @@
 {
-  "label": "Construire carrés et cubes"
+  "label": "Bâtir carrés et cubes",
+  "intro": "Construis le cristal que Krista commande.",
+  "description": "Construis des carrés et des cubes de la bonne taille.",
+  "goal": "Krista commande un cristal. Choisis carré ou cube, règle le côté et le total, puis vérifie.",
+  "square": "Carré",
+  "cube": "Cube",
+  "side": "Côté",
+  "tiles": "Total",
+  "total": "{n} en tout",
+  "both": "64 : un carré et un cube",
+  "built": "Ta forme vaut {p} = {n}. Tu as réglé le total sur {t}. Compare avec la carte.",
+  "solution": "{p} = {n}."
 }

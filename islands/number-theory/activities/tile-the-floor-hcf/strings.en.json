@@ -1,4 +1,10 @@
 {
   "label": "Tile the Floor",
-  "description": "Find the biggest square tile that fits a floor exactly, the highest common factor."
+  "intro": "Tile the vault with no cuts.",
+  "description": "Tile the vault with no cuts.",
+  "goal": "The floor is {w} by {h}. Set the biggest square tile that needs no cut.",
+  "side": "Tile side",
+  "cut": "A strip has to be cut.",
+  "small": "That tile fits, but a bigger one fits too.",
+  "solution": "The biggest tile has side {n}."
 }

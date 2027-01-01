@@ -1,3 +1,13 @@
 {
-  "label": "Prime or Composite?"
+  "label": "Prime Gate",
+  "intro": "Guard the gate: prime or composite?",
+  "description": "Decide which numbers are prime.",
+  "goal": "For each knocker, tap a card that splits the number, or tap prime. Then check.",
+  "prime": "prime",
+  "isPrime": "{n} is prime",
+  "rows": "{n} in rows of {k}",
+  "splits": "{n} can be split. Find the card.",
+  "leftover": "Rows of {k} leave some dots out of {n}.",
+  "itself": "{k} is the number itself. That is not a split.",
+  "solution": "{list}."
 }

@@ -1,4 +1,9 @@
 {
-  "label": "Power Match",
-  "description": "Match each square or cube card to its value."
+  "label": "Missing Power",
+  "intro": "Polish the carvings with missing numbers.",
+  "description": "Polish the carvings with missing numbers.",
+  "goal": "Turn a dial for each hole, then check.",
+  "hole": "Hole {n}",
+  "bad": "Unroll the power and multiply it out.",
+  "solution": "The holes were {a} and {b}."
 }

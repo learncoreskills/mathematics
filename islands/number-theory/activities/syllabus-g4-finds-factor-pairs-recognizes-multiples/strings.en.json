@@ -1,3 +1,14 @@
 {
-  "label": "Factor Pairs and Multiples"
+  "label": "Factor Spell Maker",
+  "intro": "Make a number that obeys the spell.",
+  "description": "Find a number that fits every clue.",
+  "goal": "Krista needs a number that obeys every line of the spell. Dial it, then check.",
+  "number": "Number",
+  "table": "It is in the {n} times table.",
+  "above": "It is more than {n}.",
+  "pairs": "It has exactly {n} factor pairs.",
+  "square": "It is a square number.",
+  "factors": "It has exactly {n} factors.",
+  "broken": "{n} breaks the dark line of the spell. Its factor pairs are shown.",
+  "solution": "{n} obeys the spell."
 }

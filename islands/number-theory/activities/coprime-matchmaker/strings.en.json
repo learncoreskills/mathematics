@@ -1,4 +1,8 @@
 {
   "label": "Co-prime Matchmaker",
-  "description": "Pair each number with the partner that shares no factor with it except 1."
+  "intro": "Pair up the door keepers.",
+  "description": "Pair up the door keepers.",
+  "goal": "Make 3 pairs that share no factor except 1. Tap two creatures to pair them.",
+  "stuck": "{a} and {b} are stuck: both divide by {d}.",
+  "solution": "A good match: {list}."
 }

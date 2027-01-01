@@ -1,4 +1,13 @@
 {
-  "label": "Prime or Composite",
-  "description": "Sort numbers into prime and composite, and see a factor of every composite."
+  "label": "Prime Key Maker",
+  "intro": "Cut prime keys for the vault.",
+  "description": "Cut prime keys for the vault.",
+  "goal": "Make every prime key you can from these cards. Check when there are no more.",
+  "try": "Try the key",
+  "clear": "Clear",
+  "stays": "{n} is prime: it stays!",
+  "jams": "{n} jams: {n} = {a} × {b}.",
+  "missed": "There is still a prime key to find.",
+  "untried": "Untried keys: {list}",
+  "solution": "The prime keys are {list}."
 }

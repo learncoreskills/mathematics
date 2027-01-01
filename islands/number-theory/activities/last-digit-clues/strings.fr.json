@@ -1,3 +1,11 @@
 {
-  "label": "Indices du chiffre des unités"
+  "label": "Le nombre mystère",
+  "intro": "Lis les indices et trouve la pierre qui cache la clé de Krista.",
+  "goal": "Touche la seule pierre qui respecte tous les indices, puis vérifie.",
+  "table": "Il est dans la table de {k}.",
+  "ends": "Il finit par {d}.",
+  "more": "Il est plus grand que {x}.",
+  "solution": "La clé était derrière le {n}.",
+  "broken": "Le {n} ne respecte pas un indice marqué ✘.",
+  "description": "Lis les indices et trouve la pierre qui cache la clé de Krista."
 }

@@ -1,4 +1,14 @@
 {
-  "label": "Triangle Stairs",
-  "description": "Stack dots in triangles and use the pattern to find triangular numbers."
+  "label": "Flip the Stairs",
+  "intro": "Build squares from two stairs.",
+  "description": "Build squares from two stairs.",
+  "goal": "Flip and join the two stairs. Dial the dots in the square, then the next stair.",
+  "twoGoal": "Two stairs, side by side in size, make this square. Dial the dots in each one.",
+  "flip": "Flip and join",
+  "square": "Dots in the square",
+  "next": "Dots in the next stair",
+  "small": "Smaller stair",
+  "big": "Bigger stair",
+  "bad": "Count row by row: {list}.",
+  "solution": "The answer was {a} and {b}."
 }

@@ -1,4 +1,15 @@
 {
-  "label": "Overlap Circles HCF",
-  "description": "Put the shared primes in the overlap of two circles and multiply them to get the HCF."
+  "label": "HCF Number Forge",
+  "intro": "Forge two numbers from prime gems so they share a chosen HCF.",
+  "description": "Forge two numbers from prime gems so they share a chosen HCF.",
+  "goal": "Forge two different numbers whose HCF is {t}.",
+  "goalAbove": "Forge two different numbers, both above {b}, whose HCF is {t}.",
+  "mould": "Mould {m}",
+  "gem": "Add a {p}",
+  "undo": "Remove the last gem of mould {m}",
+  "full": "6 gems at most",
+  "same": "The two numbers must be different.",
+  "bound": "Both numbers must be above {b}.",
+  "share": "{a} and {b} share {s}: their HCF is {h}, not {t}.",
+  "solution": "For example {a} and {b}."
 }

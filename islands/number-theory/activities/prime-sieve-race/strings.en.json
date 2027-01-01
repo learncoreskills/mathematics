@@ -1,4 +1,11 @@
 {
-  "label": "Prime Sieve",
-  "description": "Strike out the multiples of small primes, or paint the primes below 100, on a number chart."
+  "label": "Prime Patrol",
+  "intro": "Patrol the road and find the primes.",
+  "description": "Patrol the road and find the primes.",
+  "goal": "Tap every prime stone. Hold a lamp on a stone to test it.",
+  "lamps": "Lamps",
+  "rows": "{n} in rows of {d}: {q} rows, {r} left over.",
+  "split": "{n} = {a} × {b}, so it is not prime.",
+  "missed": "A prime stone is still dark.",
+  "solution": "The primes are {list}."
 }

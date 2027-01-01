@@ -1,4 +1,14 @@
 {
-  "label": "Gear Meet",
-  "description": "Two gears with different teeth: find after how many teeth their marks touch again, the LCM."
+  "label": "Gear Builder",
+  "intro": "Build a gear that holds the pegs of two others.",
+  "description": "Gather prime pegs to find the lowest common multiple.",
+  "goal": "Build the smallest new gear that holds both peg sets. Add pegs, then set its number.",
+  "teeth": "New gear",
+  "addPeg": "Add a {p} peg",
+  "remove": "Take off the {p} peg",
+  "empty": "No pegs yet",
+  "noFit": "Gear {n} does not fit: a peg {p} is missing.",
+  "spare": "The dark pegs are spare: a smaller gear works.",
+  "number": "The pegs fit. Multiply them all to get the number.",
+  "solution": "Pegs {pegs}: the number is {n}."
 }

@@ -1,3 +1,13 @@
 {
-  "label": "Premier ou composé ?"
+  "label": "La porte des nombres premiers",
+  "intro": "Garde la porte : premier ou composé ?",
+  "description": "Décide quels nombres sont premiers.",
+  "goal": "Pour chaque visiteur, touche une carte qui partage le nombre, ou premier. Puis vérifie.",
+  "prime": "premier",
+  "isPrime": "{n} est premier",
+  "rows": "{n} en rangées de {k}",
+  "splits": "{n} peut se partager. Trouve la carte.",
+  "leftover": "Des rangées de {k} laissent des points de {n} de côté.",
+  "itself": "{k} est le nombre lui-même. Ce n'est pas un partage.",
+  "solution": "{list}."
 }

@@ -1,4 +1,10 @@
 {
-  "label": "Squares and Cubes",
-  "description": "Build squares and cubes from their factors and read off the number."
+  "label": "Power Staircase",
+  "intro": "Climb to the vault window.",
+  "description": "Climb to the vault window.",
+  "goal": "Tap a card, then a step. Put the smallest at the bottom, then check.",
+  "step": "Step {n}",
+  "bad": "Look at the value of each card.",
+  "bottom": "Bottom step is the smallest.",
+  "solution": "From the bottom: {list}."
 }
