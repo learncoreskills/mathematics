@@ -1,3 +1,12 @@
 {
-  "label": "Curseur des puissances de dix"
+  "label": "Chasse à la virgule",
+  "intro": "L'eau descend quatre bassins. Une étape a glissé !",
+  "goal": "Une étape de l'écluse a glissé. Touche-la, puis écris le bon nombre final.",
+  "start": "Départ : {n}",
+  "pool": "Étape {i} : {op} donne {v}",
+  "praise": "Oui ! Plouf ! L'écluse se vide.",
+  "step": "Vérifie chaque étape : multiplier pousse les chiffres à gauche, diviser les pousse à droite.",
+  "final": "Tu as trouvé la bonne étape. Refais chaque étape pour le nombre final.",
+  "solution": "L'étape {i} a glissé. Le nombre final est {v}.",
+  "description": "L'eau descend quatre bassins. Une étape a glissé !"
 }

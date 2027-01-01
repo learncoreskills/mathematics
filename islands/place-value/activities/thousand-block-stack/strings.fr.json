@@ -1,3 +1,12 @@
 {
-  "label": "La pile de blocs de mille"
+  "label": "Les tours en ordre",
+  "description": "Range les tours de blocs du plus petit nombre au plus grand.",
+  "intro": "Plouf veut les tours de la plus petite à la plus grande. Regarde d'abord les cubes de mille !",
+  "goal": "Touche les tours du plus petit nombre au plus grand.",
+  "tower": "Tour {n}",
+  "key": "Touche à nouveau une tour pour la retirer.",
+  "praise": "Oui ! L'eau monte tour après tour.",
+  "all": "Touche toutes les tours, de la plus petite à la plus grande.",
+  "compare": "Compare d'abord les plus gros blocs. La première colonne différente est celle des {col}.",
+  "solution": "Dans l'ordre : {list}."
 }

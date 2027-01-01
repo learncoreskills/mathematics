@@ -1,3 +1,14 @@
 {
-  "label": "Partition Puzzle"
+  "label": "Slice the Number",
+  "description": "Cut the brick wall and write what each slice is worth.",
+  "intro": "Plouf has a saw. Cut the wall, then write each slice's worth!",
+  "goalStd": "Cut {n} into its places and write each worth.",
+  "goalHO": "Cut {n} into hundreds and ones. Write each worth.",
+  "goalTO": "Cut {n} into thousands and ones. Write each worth.",
+  "cut": "Cut here",
+  "hole": "Worth of slice {s}",
+  "why": "Count the blocks of slice {s}: is that what you wrote?",
+  "how": "Check where you cut the wall.",
+  "solution": "{s}.",
+  "praise": "Yes! Splash! The slices float into a sum."
 }

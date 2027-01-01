@@ -1,3 +1,12 @@
 {
-  "label": "Number Hop"
+  "label": "Number Hop",
+  "description": "Hop by 1, 10, 100 and 1000 from the start to the goal.",
+  "intro": "Plouf rides the frog. Choose hops to reach the goal flag!",
+  "goal": "Hop from {a} to {b}.",
+  "start": "Start {n}",
+  "end": "Goal {n}",
+  "undo": "Undo a hop",
+  "why": "Read the totals under your hops: you landed on {v}.",
+  "solution": "Hops: {s}.",
+  "praise": "Yes! Splash! The frog reaches the flag."
 }

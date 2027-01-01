@@ -1,3 +1,15 @@
 {
-  "label": "Arrondir au repère"
+  "label": "Le bon phare",
+  "description": "Le bateau de Plouf est sur le canal. Quel phare, et pourquoi ?",
+  "intro": "Le bateau de Plouf est sur le canal. Quel phare, et pourquoi ?",
+  "goal": "Arrondis au rang : {u}. Touche un phare, le chiffre qui décide, puis la raison.",
+  "hi": "5 ou plus",
+  "lo": "moins de 5",
+  "rule": "5 monte",
+  "lighthouse": "Phare {n}",
+  "praise": "Oui ! Le bateau accoste.",
+  "why": "Le milieu est {m}. Le bateau est {side}, donc il va à {r}. Le chiffre juste à droite du rang ({place}) décide.",
+  "below": "avant",
+  "above": "au milieu ou après",
+  "solution": "{r}, car le chiffre qui décide est {d}."
 }

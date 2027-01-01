@@ -1,3 +1,21 @@
 {
-  "label": "Quelle précision suffit ?"
+  "label": "Le cadran de précision",
+  "intro": "Arrondis le plus grossièrement possible tout en réussissant le travail.",
+  "goal": "Tourne le cadran sur l'arrondi le plus grossier qui reste dans l'erreur permise, puis écris le nombre arrondi.",
+  "length": "Une planche de {v} m",
+  "crowd": "Une foule de {v} personnes",
+  "money": "Un change donne {v} €",
+  "time": "Un temps de course de {v} s",
+  "within": "Erreur permise : {t}",
+  "nearest": "à {u} près",
+  "rougher": "Plus grossier",
+  "finer": "Plus fin",
+  "your": "Ton erreur : {e}",
+  "allowed": "Permis : {t}",
+  "praise": "Oui ! Plouf ! La planche rentre.",
+  "rough": "Ton arrondi est trop grossier : l'erreur dépasse ce qui est permis.",
+  "fine": "Ça rentre, mais un arrondi plus grossier reste aussi dans l'erreur permise.",
+  "value": "Le cadran est bon. Arrondis maintenant le nombre à ce rang.",
+  "solution": "À {u} près : {v}.",
+  "description": "Arrondis le plus grossièrement possible tout en réussissant le travail."
 }

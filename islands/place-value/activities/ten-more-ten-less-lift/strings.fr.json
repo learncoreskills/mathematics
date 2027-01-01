@@ -1,4 +1,10 @@
 {
   "label": "L'ascenseur : dix de plus, dix de moins",
-  "description": "Monte ou descends l'ascenseur de dix étages et lis le nouveau nombre."
+  "description": "Complète les étages manquants en comptant de dix en dix.",
+  "intro": "Plouf prend l'ascenseur du port. Il manque des numéros d'étage !",
+  "up": "L'ascenseur monte de 10 à chaque étage. Complète les panneaux vides.",
+  "down": "L'ascenseur descend de 10 à chaque étage. Complète les panneaux vides.",
+  "sign": "panneau",
+  "stops": "L'ascenseur s'arrête : {list}.",
+  "solution": "Les étages sont {list}."
 }

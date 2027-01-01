@@ -1,4 +1,14 @@
 {
   "label": "Digit Value Detective",
-  "description": "Drag a digit onto what it is worth where it stands: 4 in the tens place is 40."
+  "intro": "Plouf has a magnifying glass. Find the digits!",
+  "description": "Find every digit that is worth the clue.",
+  "goal": "Tap every digit worth {w}.",
+  "tens": "{d} tens",
+  "ones": "{d} ones",
+  "leftDigit": "Left digit {d} of {n}",
+  "rightDigit": "Right digit {d} of {n}",
+  "solution": "The green digits are the ones.",
+  "praise": "Yes! Splash! The huts light up.",
+  "why": "In {n}, that {d} is worth {v}.",
+  "missing": "Good so far. There is another one."
 }

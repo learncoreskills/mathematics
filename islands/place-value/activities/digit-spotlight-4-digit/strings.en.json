@@ -1,3 +1,16 @@
 {
-  "label": "Digit Spotlight"
+  "label": "Thousand Tower Spotlight",
+  "description": "Put digit crates in the right tower column to make each worth.",
+  "intro": "Plouf calls a worth. Tap a crate, then tap a column!",
+  "goal": "Make {a}.",
+  "goal2": "Make {a} and {b}.",
+  "p0": "{d} ones",
+  "p1": "{d} tens",
+  "p2": "{d} hundreds",
+  "p3": "{d} thousands",
+  "built": "You built {v}. Look at the column for each digit.",
+  "yours": "You built",
+  "want": "Plouf wants",
+  "solution": "{s}.",
+  "praise": "Yes! Splash! The tower is full."
 }

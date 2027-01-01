@@ -1,4 +1,16 @@
 {
   "label": "Fais des fagots",
-  "description": "Glisse les bâtonnets seuls dans le lien pour faire un fagot de dix. Le lien ne tient que dix bâtonnets."
+  "intro": "Plouf a de la corde. Attache les bâtons par dix !",
+  "description": "Attache les bâtons par fagots de dix et compte-les.",
+  "goal": "Fais des fagots de dix. Puis dis combien de fagots et de bâtons seuls.",
+  "stick": "Bâton",
+  "bundle": "Fagot de dix",
+  "pick": "Prends 10",
+  "tie": "Attache 10",
+  "bundles": "Fagots",
+  "loose": "Seuls",
+  "solution": "Fagots : {t}. Seuls : {o}.",
+  "praise": "Oui ! Plouf ! Les fagots font un radeau.",
+  "why": "Compte par rangées de dix : {n} bâtons en tout.",
+  "more": "Il y a bien {n} bâtons, mais 10 bâtons seuls font un fagot de plus."
 }

@@ -1,4 +1,14 @@
 {
   "label": "Odometer 100 More",
-  "description": "Turn the odometer one hundred up or down and read the number."
+  "description": "Turn the wheels to make the number one hundred more or less.",
+  "intro": "Plouf steers the boat. Turn the log wheels!",
+  "more": "Make the log show {k} more.",
+  "less": "Make the log show {k} less.",
+  "back": "The boat sailed 100 too far. Turn the log back to before.",
+  "h": "hundreds",
+  "t": "tens",
+  "o": "ones",
+  "wrong": "Only the hundreds wheel needs to turn. One hundred is one flat.",
+  "turned": "You turned the {p} wheel. A hundred is one flat: turn the hundreds wheel.",
+  "solution": "The log shows {v}."
 }

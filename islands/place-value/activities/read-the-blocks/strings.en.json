@@ -1,4 +1,10 @@
 {
   "label": "Read the Blocks",
-  "description": "Look at the ten-rods and the cubes on the mat. Say the number the blocks show."
+  "intro": "Plouf delivers number plates. Find each house its door!",
+  "description": "Match each block house with its number.",
+  "goal": "Tap a house, then the door with its number.",
+  "house": "House {n}",
+  "solution": "Each house now has its number.",
+  "praise": "Yes! Splash! The doors open.",
+  "why": "Count house {n} rod by rod: {list}."
 }

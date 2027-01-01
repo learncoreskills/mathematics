@@ -1,3 +1,12 @@
 {
-  "label": "Which Hundred Snap"
+  "label": "Which Hundred Snap",
+  "description": "Place the float on the rope, then snap it to the nearer hundred.",
+  "intro": "Plouf throws the float. Put it in its place, then choose the nearer post!",
+  "goal": "Move the float to {n}, then tap the nearer post.",
+  "post": "Nearer post:",
+  "half": "Halfway: go up.",
+  "praise": "Yes! Snap!",
+  "place": "The float is not at {n} yet. The rope goes from {a} to {b}.",
+  "far": "From {a} it is {x} steps; to {b} it is {y} steps. The shorter way wins.",
+  "solution": "{n} is nearest to {r}."
 }

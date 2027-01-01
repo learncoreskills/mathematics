@@ -1,3 +1,8 @@
 {
-  "label": "Exponent Match-Up"
+  "label": "Tiny Power Pairs",
+  "description": "Match each power of ten with its number.",
+  "intro": "Plouf pops matching bubbles. Pair each power with its number!",
+  "goal": "Tap a power, then tap its number.",
+  "unroll": "10 to the power {e} means 1 divided by 10, {k} times: {v}.",
+  "solution": "{list}."
 }

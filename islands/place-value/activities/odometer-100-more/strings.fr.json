@@ -1,4 +1,14 @@
 {
   "label": "Le compteur : cent de plus",
-  "description": "Fais monter ou descendre le compteur de cent et lis le nombre."
+  "description": "Tourne les molettes pour faire cent de plus ou de moins.",
+  "intro": "Plouf tient la barre. Tourne les molettes du compteur !",
+  "more": "Fais afficher {k} de plus au compteur.",
+  "less": "Fais afficher {k} de moins au compteur.",
+  "back": "Le bateau a avancé de 100 de trop. Remets le compteur comme avant.",
+  "h": "centaines",
+  "t": "dizaines",
+  "o": "unités",
+  "wrong": "Seule la molette des centaines doit tourner. Cent, c'est une plaque.",
+  "turned": "Tu as tourné la molette des {p}. Cent, c'est une plaque : tourne celle des centaines.",
+  "solution": "Le compteur affiche {v}."
 }

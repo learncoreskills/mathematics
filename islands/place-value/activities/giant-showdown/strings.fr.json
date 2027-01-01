@@ -1,3 +1,9 @@
 {
-  "label": "Duel de géants"
+  "label": "Rends-le vrai",
+  "description": "Choisis l'exposant qui rend la comparaison vraie.",
+  "intro": "Deux statues géantes, un exposant manque. Rends le panneau vrai !",
+  "small": "Trouve le plus petit exposant qui rend le panneau vrai.",
+  "big": "Trouve le plus grand exposant qui rend le panneau vrai.",
+  "dial": "Exposant",
+  "solution": "L'exposant est {n}."
 }

@@ -1,0 +1,60 @@
+{
+  "id": "blockopolis",
+  "name": {
+    "en": "Blockopolis",
+    "fr": "Blockopolis"
+  },
+  "subjectArea": "place-value",
+  "mood": "A splashy building city on the water, made of cubes, rods, flats and big blocks, growing with the child.",
+  "mascot": "💧",
+  "props": [
+    "🧱",
+    "🏗️",
+    "🧊",
+    "🪣",
+    "⛵"
+  ],
+  "voice": "Plouf the water friend is building and needs the right blocks. Splashy and cheerful. Celebrate trying.",
+  "rules": [
+    "Use only the theme tokens (var(--...)) for colour; never write a colour literal.",
+    "Every colour also carries a shape, so colour alone never matters.",
+    "Bundling, trading and moving places are the maths."
+  ],
+  "variants": {
+    "k": {
+      "--bg-top": "#a8dcff",
+      "--bg-mid": "#e6f6ff",
+      "--ground": "#8fd0e8"
+    },
+    "g1": {
+      "--bg-top": "#ffd59a",
+      "--bg-mid": "#fff0d4",
+      "--ground": "#e3c27f"
+    },
+    "g2": {
+      "--bg-top": "#9fd0f0",
+      "--bg-mid": "#dff1fb",
+      "--ground": "#7fb8d0"
+    },
+    "g3": {
+      "--bg-top": "#ffc08a",
+      "--bg-mid": "#ffe7d0",
+      "--ground": "#c99a6a"
+    },
+    "g4": {
+      "--bg-top": "#c6b8f2",
+      "--bg-mid": "#eee9ff",
+      "--ground": "#8fa8b8"
+    },
+    "g5": {
+      "--bg-top": "#9ad8d0",
+      "--bg-mid": "#e0f6f2",
+      "--ground": "#6fae9f"
+    },
+    "g6": {
+      "--bg-top": "#8aa0e0",
+      "--bg-mid": "#d4defa",
+      "--ground": "#7c86a8"
+    }
+  }
+}

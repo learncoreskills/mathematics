@@ -1,4 +1,17 @@
 {
   "label": "Plusieurs façons de construire",
-  "description": "Construis le même nombre avec différents tas de centaines, dizaines et unités."
+  "description": "Construis le même nombre de plusieurs façons avec des plaques, des barres et des cubes.",
+  "intro": "Plouf veut des maisons différentes pour le même nombre. Construis et accroche-les !",
+  "two": "Construis {n} de 2 façons différentes. Accroche chacune.",
+  "three": "Construis {n} de 3 façons différentes. Accroche chacune.",
+  "norods": "Construis {n} de 3 façons. L'une doit être sans barres de dix.",
+  "many": "Construis {n} de 3 façons. L'une doit avoir plus de 10 cubes.",
+  "hang": "🖼 Accrocher",
+  "frame": "Cadre {k}",
+  "value": "Tes cadres valent {list}.",
+  "twin": "Deux cadres sont jumeaux : change-en un.",
+  "count": "Accroche {k} constructions.",
+  "rule": "Relis la demande : une construction est spéciale.",
+  "solution": "Par exemple : {list}.",
+  "build": "plaques {h} + barres {t} + cubes {o}"
 }

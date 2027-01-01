@@ -1,4 +1,11 @@
 {
   "label": "Which Frame Is Right?",
-  "description": "A number is shown. Find the ten-frame that has exactly that many counters."
+  "intro": "Plouf waves a number. Find the right rafts!",
+  "description": "Tap every ten-window raft that shows the number.",
+  "goal": "Tap every raft with {n} lit windows.",
+  "goalDark": "Tap every raft with {n} dark windows.",
+  "raft": "Raft {n}",
+  "solution": "Look at the green rafts.",
+  "praise": "Yes! Splash! The rafts sail.",
+  "why": "Count with me. We need {n}. There may be one or two rafts."
 }

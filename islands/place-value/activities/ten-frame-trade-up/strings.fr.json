@@ -1,4 +1,11 @@
 {
   "label": "Échange pour une dizaine",
-  "description": "Remplis un cadre de dix en touchant les cases vides, puis échange le cadre plein contre une barre de dix."
+  "intro": "Plouf fait des échanges au marché. Trouve les bons paniers !",
+  "description": "Touche chaque panier qui vaut autant que les blocs de Plouf.",
+  "goal": "Touche chaque panier qui vaut autant que les blocs de Plouf.",
+  "basket": "Panier {n}",
+  "solution": "Les paniers verts valent {n}.",
+  "praise": "Oui ! Plouf ! Un échange juste.",
+  "why": "Le panier {n} contient {v}. Plouf a {t}.",
+  "missing": "C'est bien. Un autre panier convient aussi."
 }

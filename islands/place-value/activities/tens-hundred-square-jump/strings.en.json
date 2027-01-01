@@ -1,4 +1,13 @@
 {
   "label": "Jump by Tens",
-  "description": "Tap each jump of ten down the hundred square, then say which number you land on."
+  "intro": "Plouf rides a frog over the stones. Jump by tens!",
+  "description": "Jump by tens on the hundred square.",
+  "goal": "The frog is on {s}. Tap where it lands after {k} jumps of ten.",
+  "goalBack": "The frog is on {s}. Tap where it lands after {k} jumps of ten back.",
+  "goalCount": "How many jumps of ten take the frog from {s} to {g}?",
+  "frog": "Frog on",
+  "jumps": "Jumps",
+  "solution": "The answer is {n}.",
+  "praise": "Yes! Splash! The frog lands.",
+  "why": "Hop one row each time: {list}."
 }

@@ -1,3 +1,10 @@
 {
-  "label": "Measure to Sensible Accuracy"
+  "label": "Quick Estimate Check",
+  "description": "Round each factor to 1 significant figure and estimate the answer.",
+  "intro": "Plouf needs a fast guess before buying tiles. Round, then estimate!",
+  "goal": "Round each number to 1 significant figure, then estimate.",
+  "estimate": "Estimate",
+  "line": "{x} is between {a} and {b}: nearer {r}.",
+  "exact": "Exact: {v}",
+  "solution": "{a} {op} {b} = {v}."
 }

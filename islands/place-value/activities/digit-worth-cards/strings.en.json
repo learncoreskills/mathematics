@@ -1,3 +1,10 @@
 {
-  "label": "Digit Worth Cards"
+  "label": "Digit Worth Cards",
+  "description": "Order the containers by what their painted digit is worth.",
+  "intro": "Plouf wants the heaviest first. Tap the containers in order!",
+  "goal": "Tap the containers by the worth of the painted digit, biggest first.",
+  "why": "Look at the place of each painted digit. Its blocks show its worth.",
+  "solution": "Painted worths, biggest first: {s}.",
+  "praise": "Yes! Splash! The cranes lift them in turn.",
+  "aria": "Container {n}, painted digit {d} in the {p}"
 }

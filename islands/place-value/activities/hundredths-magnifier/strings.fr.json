@@ -1,3 +1,22 @@
 {
-  "label": "La loupe des centièmes"
+  "label": "Coupe le bloc",
+  "description": "Plouf a un couteau à eau. Coupe le bloc, prends des morceaux et nomme-les !",
+  "intro": "Plouf a un couteau à eau. Coupe le bloc, prends des morceaux et nomme-les !",
+  "goal": "Plouf veut {ask}. Coupe, prends des morceaux, puis nomme-les.",
+  "goalHow": "Combien de centièmes dans {ask} ? Coupe, prends, puis nomme.",
+  "tenths": "{n} dixièmes",
+  "tenth1": "1 dixième",
+  "hundredths": "{n} centièmes",
+  "hundredth1": "1 centième",
+  "buckets": "{n} d'un bloc",
+  "cut": "✂ Couper en dix",
+  "join": "Recoller",
+  "piece": "un morceau",
+  "whole": "unité",
+  "tenth": "dixième",
+  "hundredth": "centième",
+  "praise": "Oui ! Les morceaux flottent.",
+  "join10": "Dix centièmes font 1 dixième, dix dixièmes font 1 unité. Tes morceaux font {v} unité(s).",
+  "name": "Regarde la taille du morceau : après tes coupes, ce n'est pas : {name}.",
+  "solution": "Coupe {c} fois, prends-en {k}."
 }

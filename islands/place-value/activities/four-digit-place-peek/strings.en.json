@@ -1,3 +1,12 @@
 {
-  "label": "Four-Digit Place Peek"
+  "label": "Curtain Column Peek",
+  "description": "Fill the hidden bay so the warehouse matches the number on the door.",
+  "intro": "Plouf pulls a curtain over one bay. Which blocks are hiding there?",
+  "goal": "The warehouse holds {n}. Fill the bay behind the curtain.",
+  "goalTwo": "The warehouse holds {n}. Fill both bays behind the curtains.",
+  "empty": "empty",
+  "praise": "Yes! The curtain rises.",
+  "more": "With your blocks the warehouse holds {v}: that is {d} too many for {n}.",
+  "less": "With your blocks the warehouse holds {v}: {d} are missing to make {n}.",
+  "solution": "Behind the curtain: {list}."
 }

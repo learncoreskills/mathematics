@@ -1,3 +1,9 @@
 {
-  "label": "Round or Wrong"
+  "label": "Same Rounding Twins",
+  "description": "Find the pairs of numbers that round to the same value.",
+  "intro": "Plouf ties twin buoys together. Twins round to the same value!",
+  "goal": "Tap every twin pair, then type the value one pair rounds to.",
+  "flag": "Flag: {k} s.f.",
+  "value": "Twins round to",
+  "solution": "Twins: {list}."
 }

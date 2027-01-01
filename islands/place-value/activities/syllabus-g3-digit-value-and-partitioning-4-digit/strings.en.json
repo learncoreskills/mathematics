@@ -1,3 +1,15 @@
 {
-  "label": "Digit Values & Partitioning"
+  "label": "Expand the Number",
+  "description": "Lay worth planks to build the number as a sum.",
+  "intro": "Plouf needs to cross. Lay the planks that add up to the number!",
+  "goal": "Lay planks that add up to {n}.",
+  "p0": "{d} ones",
+  "p1": "{d} tens",
+  "p2": "{d} hundreds",
+  "p3": "{d} thousands",
+  "why": "Your planks make {v}, not {n}. Compare the blocks.",
+  "yours": "Your planks",
+  "want": "The number",
+  "solution": "{s}.",
+  "praise": "Yes! Splash! Plouf crosses the bridge."
 }

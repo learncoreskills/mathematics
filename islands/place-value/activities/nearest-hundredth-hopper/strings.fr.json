@@ -1,3 +1,13 @@
 {
-  "label": "Sauter au centième le plus proche"
+  "label": "Les sauts de la grenouille",
+  "intro": "Aide la grenouille à traverser : arrondis le nombre sur chaque nénuphar.",
+  "goal": "Arrondis {v} sur chaque nénuphar. Pars toujours de {v}.",
+  "note": "Arrondis toujours le premier nombre, jamais un nombre déjà arrondi.",
+  "p0": "à l'unité",
+  "p1": "au dixième",
+  "p2": "au centième",
+  "praise": "Oui ! Plouf ! La grenouille a traversé.",
+  "look": "Arrondi {place} : {v} est entre {a} et {b}. Lequel est le plus proche ?",
+  "solution": "{a}, puis {b}, puis {c}.",
+  "description": "Aide la grenouille à traverser : arrondis le nombre sur chaque nénuphar."
 }

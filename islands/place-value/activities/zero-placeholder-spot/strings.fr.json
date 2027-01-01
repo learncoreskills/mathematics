@@ -1,3 +1,15 @@
 {
-  "label": "La place du zéro"
+  "label": "La place du zéro",
+  "description": "Trouve la maison au bon zéro et vois ce qui arrive sans lui.",
+  "intro": "Plouf distribue le courrier. Touche la bonne maison, puis écris son numéro sans ce zéro !",
+  "goal0": "Quelle maison n'a pas d'unités ? Touche-la, puis écris son numéro sans ce zéro.",
+  "goal1": "Quelle maison n'a pas de dizaines ? Touche-la, puis écris son numéro sans ce zéro.",
+  "goal2": "Quelle maison n'a pas de centaines ? Touche-la, puis écris son numéro sans ce zéro.",
+  "goalLead": "Quelle maison a un zéro qu'on peut enlever sans changer le nombre ? Touche-la, puis écris le nombre.",
+  "why": "Regarde les colonnes : la vide est foncée.",
+  "whyLead": "Un zéro devant ne garde la place d'aucun autre chiffre.",
+  "gone": "Sans le zéro, les chiffres à sa gauche descendent d'un rang.",
+  "solution": "Maison {h}, puis {v}.",
+  "praise": "Oui ! Plouf ! La lettre tombe dans la boîte.",
+  "house": "Maison {h}"
 }

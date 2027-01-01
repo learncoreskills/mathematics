@@ -1,3 +1,9 @@
 {
-  "label": "Le plus grand exposant"
+  "label": "Les étagères des exposants",
+  "description": "Range les bocaux de nombres du plus petit au plus grand.",
+  "intro": "Plouf range la tour à étagères. Touche les bocaux du plus petit au plus grand !",
+  "goal": "Touche les bocaux du plus petit au plus grand.",
+  "rule": "Compare d'abord les exposants. Sur la même étagère, compare les premiers nombres.",
+  "shelf": "Étagère {n} : {list}",
+  "solution": "Du plus petit au plus grand : {list}."
 }

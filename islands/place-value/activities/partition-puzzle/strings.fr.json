@@ -1,3 +1,14 @@
 {
-  "label": "Puzzle de décomposition"
+  "label": "Découpe le nombre",
+  "description": "Découpe le mur de briques et écris la valeur de chaque tranche.",
+  "intro": "Plouf a une scie. Découpe le mur, puis écris la valeur de chaque tranche !",
+  "goalStd": "Découpe {n} selon ses rangs et écris chaque valeur.",
+  "goalHO": "Découpe {n} en centaines et en unités. Écris chaque valeur.",
+  "goalTO": "Découpe {n} en milliers et en unités. Écris chaque valeur.",
+  "cut": "Couper ici",
+  "hole": "Valeur de la tranche {s}",
+  "why": "Compte les blocs de la tranche {s} : est-ce ce que tu as écrit ?",
+  "how": "Vérifie où tu as coupé le mur.",
+  "solution": "{s}.",
+  "praise": "Oui ! Plouf ! Les tranches flottent en une somme."
 }

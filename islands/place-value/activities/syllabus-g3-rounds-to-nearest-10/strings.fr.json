@@ -1,3 +1,12 @@
 {
-  "label": "Arrondir à la dizaine"
+  "label": "La règle de l'arrondi",
+  "description": "Trouve le chiffre qui décide, choisis monter ou rester, et arrondis à la dizaine.",
+  "intro": "Aide Plouf à lever le signal : arrondis chaque nombre à la dizaine !",
+  "goal": "Arrondis {n} à la dizaine. Touche le chiffre qui décide, choisis monter ou rester, puis écris le nombre arrondi.",
+  "up": "Monter",
+  "stay": "Rester",
+  "praise": "Oui ! Le signal monte.",
+  "whichDigit": "C'est le chiffre des unités qui décide. Touche le dernier chiffre.",
+  "between": "{n} se trouve entre {a} et {b}. Quelle dizaine est la plus proche ? Avec 5 unités, on monte.",
+  "solution": "Le chiffre des unités est {d} : {way}. La réponse est {r}."
 }

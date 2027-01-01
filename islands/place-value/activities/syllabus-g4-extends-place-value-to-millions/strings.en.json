@@ -1,3 +1,16 @@
 {
-  "label": "Place Value to Millions"
+  "label": "Million Number Words",
+  "description": "Plouf announces the big numbers on the tower. Name them, or write them!",
+  "intro": "Plouf announces the big numbers on the tower. Name them, or write them!",
+  "goal": "Name the number on the sign. Tap the word barges in order.",
+  "goalType": "Plouf announces a number. Type it on the pad.",
+  "praise": "Yes! The big sign lights up.",
+  "split": "Split the number into groups: each barge goes under its group.",
+  "typed": "Fill each group: millions, thousands, ones. An empty group needs zeros.",
+  "millions": "millions",
+  "thousands": "thousands",
+  "ones": "ones",
+  "yours": "yours",
+  "sign": "sign",
+  "solution": "The number is {n}."
 }

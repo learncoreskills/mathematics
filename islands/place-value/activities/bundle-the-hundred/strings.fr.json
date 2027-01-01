@@ -1,4 +1,12 @@
 {
   "label": "Regrouper la centaine",
-  "description": "Regroupe des bâtonnets en dizaines, puis dix dizaines en une centaine."
+  "description": "Ajoute des barres sur le tapis jusqu'à faire exactement la commande.",
+  "intro": "Plouf tient la presse à emballer. Envoie exactement la commande !",
+  "goal": "Commande : {n}. Ajoute des barres de dix jusqu'à faire exactement {n}, puis emballe.",
+  "ui_check": "Emballer !",
+  "add": "+1 barre",
+  "back": "reprendre",
+  "over": "En comptant par dix : {list}. Cela fait {v} : il y en a trop.",
+  "under": "En comptant par dix : {list}. Cela fait {v} : il en manque.",
+  "solution": "Barres de dix à ajouter : {k}."
 }

@@ -1,3 +1,10 @@
 {
-  "label": "Times and Divide by 10, 100, 1000"
+  "label": "Double Machine Combo",
+  "description": "Two water mills can become one. Plouf wants to save a mill!",
+  "intro": "Two water mills can become one. Plouf wants to save a mill!",
+  "goal": "Make one mill do the work of these. Then type what {n} comes out as.",
+  "praise": "Yes! One mill does the work.",
+  "output": "Output",
+  "run": "Run {n} through the mills: {a}. Through yours: {b}.",
+  "solution": "One mill: {m}. Output: {o}."
 }

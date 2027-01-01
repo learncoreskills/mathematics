@@ -1,3 +1,13 @@
 {
-  "label": "Nearest Hundredth Hopper"
+  "label": "Place Ladder Hop",
+  "intro": "Help the frog cross: round the number to each lily pad.",
+  "goal": "Round {v} to each pad. Always start from {v} itself.",
+  "note": "Always round the first number, never a rounded one.",
+  "p0": "nearest one",
+  "p1": "nearest tenth",
+  "p2": "nearest hundredth",
+  "praise": "Yes! Splash! The frog is across.",
+  "look": "For the {place}: {v} sits between {a} and {b}. Which is nearer?",
+  "solution": "{a}, then {b}, then {c}.",
+  "description": "Help the frog cross: round the number to each lily pad."
 }

@@ -1,3 +1,18 @@
 {
-  "label": "Digit Value Sort"
+  "label": "Skyline Makeover",
+  "description": "Plouf wants the tower changed by moving just one digit.",
+  "intro": "Plouf wants the tower changed by moving just one digit.",
+  "goal": "Make the sign {d} more. Tap one digit, then turn it with − and +.",
+  "goalFall": "Make the sign {d} less. Tap one digit, then turn it with − and +.",
+  "goalWords": "Make the sign {k} {place} more. Change one digit.",
+  "goalWordsFall": "Make the sign {k} {place} less. Change one digit.",
+  "up": "rise by {d}",
+  "down": "fall by {d}",
+  "upW": "rise by {k} {place}",
+  "downW": "fall by {k} {place}",
+  "praise": "Yes! The floors slide into place.",
+  "diff": "Your sign is {g} away from the old one, but it should be {d}.",
+  "old": "old",
+  "mine": "yours",
+  "solution": "The new sign reads {n}."
 }

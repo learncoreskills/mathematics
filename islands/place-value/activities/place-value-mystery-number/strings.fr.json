@@ -1,4 +1,22 @@
 {
   "label": "Le nombre mystère de la numération",
-  "description": "Utilise les indices sur ses chiffres pour trouver le nombre caché."
+  "description": "Lis les bouteilles à indices et règle les trois molettes sur le nombre caché.",
+  "intro": "Plouf a repêché trois indices. Ouvre le coffre au trésor !",
+  "goal": "Ouvre les bouteilles, puis règle les molettes sur le nombre caché.",
+  "bottle": "Indice {k} : touche pour lire",
+  "worth_h": "Le chiffre des centaines vaut {v}.",
+  "worth_t": "Le chiffre des dizaines vaut {v}.",
+  "worth_o": "Le chiffre des unités vaut {v}.",
+  "count_h": "Plaques de cent nécessaires : {c}.",
+  "count_t": "Barres de dix nécessaires : {c}.",
+  "count_o": "Cubes nécessaires : {c}.",
+  "zero_h": "Il n'y a pas de centaines.",
+  "zero_t": "La place des dizaines contient un zéro.",
+  "zero_o": "La place des unités contient un zéro.",
+  "more": "Le chiffre des unités est celui des dizaines plus {k}.",
+  "less": "Le chiffre des unités est celui des dizaines moins {k}.",
+  "same": "Les chiffres des unités et des dizaines sont pareils.",
+  "sum": "Le chiffre des unités et celui des centaines font {k} à eux deux.",
+  "fails": "Cet indice ne va pas encore : tes molettes disent {v}.",
+  "solution": "Le nombre est {n}."
 }

@@ -1,3 +1,13 @@
 {
-  "label": "Standard Form or Not"
+  "label": "Standard Form Sorter",
+  "description": "Sort numbers into standard form or not, then repair one.",
+  "intro": "Plouf sorts crates. Which are in standard form? Then repair one that is not!",
+  "goal": "Sort the crates, then write one 'Not yet' crate in standard form.",
+  "yes": "✓ Standard",
+  "no": "✗ Not yet",
+  "repair": "Repair one:",
+  "times": "× 10 power",
+  "rule": "Standard form: A × a power of ten, with 1 ≤ A < 10.",
+  "solution": "Standard: {yes}. For example {a} becomes {b}.",
+  "none": "none"
 }

@@ -1,3 +1,12 @@
 {
-  "label": "Rounding to 10"
+  "label": "Round Rule Check",
+  "description": "Find the digit that decides, choose up or stay, and round to the nearest ten.",
+  "intro": "Help Plouf raise the signal: round each number to the nearest ten!",
+  "goal": "Round {n} to the nearest ten. Tap the digit that decides, choose up or stay, then type the rounded number.",
+  "up": "Up",
+  "stay": "Stay",
+  "praise": "Yes! Up goes the signal.",
+  "whichDigit": "The ones digit decides. Tap the last digit.",
+  "between": "{n} sits between {a} and {b}. Which ten is nearer? With 5 ones we go up.",
+  "solution": "The ones digit is {d}: {way}. The answer is {r}."
 }

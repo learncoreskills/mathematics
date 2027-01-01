@@ -1,3 +1,9 @@
 {
-  "label": "Quel chiffre change ? (4 chiffres)"
+  "label": "Quel chiffre change ?",
+  "description": "Touche chaque molette qui va changer après le saut.",
+  "intro": "Plouf ouvre l'écluse. Touche chaque molette qui va changer !",
+  "goal": "{n} {j} : touche chaque molette qui va changer.",
+  "why": "Compare les deux nombres, colonne par colonne : {n} et {r}.",
+  "solution": "Le nouveau nombre est {r}.",
+  "praise": "Oui ! Plouf ! La porte s'ouvre."
 }

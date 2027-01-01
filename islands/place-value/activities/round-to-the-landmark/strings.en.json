@@ -1,3 +1,15 @@
 {
-  "label": "Round to the Landmark"
+  "label": "Because Landmark",
+  "description": "Plouf's boat is on the canal. Which lighthouse, and why?",
+  "intro": "Plouf's boat is on the canal. Which lighthouse, and why?",
+  "goal": "Round to the nearest {u}. Tap a lighthouse, the deciding digit, then why.",
+  "hi": "5 or more",
+  "lo": "less than 5",
+  "rule": "5 rounds up",
+  "lighthouse": "Lighthouse {n}",
+  "praise": "Yes! The boat docks.",
+  "why": "Halfway is {m}. The boat is {side} it, so it goes to {r}. The digit just right of the {place} decides.",
+  "below": "below",
+  "above": "at or above",
+  "solution": "{r}, because the deciding digit is {d}."
 }

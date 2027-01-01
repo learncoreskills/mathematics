@@ -1,4 +1,11 @@
 {
-  "label": "Dix et plus",
-  "description": "Vois dix et quelques-uns de plus, et choisis le nombre de 11 à 19."
+  "label": "Le budget de la grue",
+  "intro": "Plouf manœuvre la grue. Elle ne soulève que quelques pièces !",
+  "description": "Construis un nombre avec un nombre limité de blocs.",
+  "goal": "Construis {n} avec {k} pièces au maximum.",
+  "plate": "{k} pièces au maximum",
+  "solution": "Barres de dix : {t}. Cubes : {o}.",
+  "praise": "Oui ! Plouf ! L'étage est posé.",
+  "value": "Tes blocs font {v}, pas {n}.",
+  "pieces": "La valeur est juste, mais {got} pièces, c'est plus que {k}. Échange 10 cubes contre une barre de dix."
 }

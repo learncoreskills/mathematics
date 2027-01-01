@@ -1,3 +1,9 @@
 {
-  "label": "Biggest by Exponent"
+  "label": "Exponent Shelves",
+  "description": "Put the number jars in order from smallest to biggest.",
+  "intro": "Plouf tidies the shelf tower. Tap the jars from smallest to biggest!",
+  "goal": "Tap the jars from smallest to biggest.",
+  "rule": "Compare the exponents first. On the same shelf, compare the first numbers.",
+  "shelf": "Shelf {n}: {list}",
+  "solution": "Smallest to biggest: {list}."
 }

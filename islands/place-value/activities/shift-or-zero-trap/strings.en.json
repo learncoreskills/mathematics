@@ -1,3 +1,11 @@
 {
-  "label": "Shift or Zero Trap"
+  "label": "Whole or Point?",
+  "description": "Plouf drops cards into two chutes: whole cubes, or split cubes with a point.",
+  "intro": "Plouf drops cards into two chutes: whole cubes, or split cubes with a point.",
+  "goal": "Sort the cards. Whole number, or a number with a decimal point?",
+  "whole": "▇ Whole",
+  "point": "◪ With a point",
+  "praise": "Yes! The water runs.",
+  "slid": "Move the digits: {list}.",
+  "solution": "{list}."
 }

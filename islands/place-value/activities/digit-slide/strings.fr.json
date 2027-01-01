@@ -1,3 +1,17 @@
 {
-  "label": "Glisser les chiffres"
+  "label": "Glisse les chiffres",
+  "description": "Fais glisser les bateaux-chiffres pour multiplier ou diviser par 10 et 100.",
+  "intro": "Plouf pousse le levier. Fais glisser les bateaux-chiffres vers leurs nouveaux quais !",
+  "goal": "Calcule {n} {op} {f}. Fais glisser les chiffres et ajoute une bouée zéro là où un quai est vide.",
+  "left": "vers la gauche",
+  "right": "vers la droite",
+  "zero": "bouée 0",
+  "reset": "recommencer",
+  "praise": "Oui ! Les bateaux sont amarrés.",
+  "gap": "Un quai est vide. Il lui faut une bouée zéro.",
+  "one": "d'un rang",
+  "two": "de deux rangs",
+  "times": "Fois {f} : chaque chiffre se déplace {k} vers la gauche. Chaque cube devient {f}.",
+  "share": "Divisé par {f} : chaque chiffre se déplace {k} vers la droite.",
+  "solution": "{n} {op} {f} = {r}."
 }

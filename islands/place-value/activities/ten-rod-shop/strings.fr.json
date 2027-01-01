@@ -1,4 +1,13 @@
 {
   "label": "Barres de dix",
-  "description": "Glisse des barres de dix dans le panier jusqu'à ce que la commande corresponde. On ne vend que des dizaines entières."
+  "intro": "Plouf tient la boutique de la plage. Paie avec des barres de dix !",
+  "description": "Paie des objets de plage avec des barres de dix.",
+  "pay": "Cet objet coûte {a}. Pose les barres pour payer.",
+  "part": "Cet objet coûte {a}. Tu as déjà payé {p}. Ajoute le reste.",
+  "two": "Achète les deux : {a} et {b}. Pose les barres pour payer.",
+  "change": "Cet objet coûte {a}. Tu donnes 100. Pose la monnaie à rendre.",
+  "paid": "Déjà payé :",
+  "solution": "Barres de dix : {n}.",
+  "praise": "Oui ! Plouf ! C'est emballé.",
+  "why": "Tes blocs se comptent {list}. Il faut {n}."
 }

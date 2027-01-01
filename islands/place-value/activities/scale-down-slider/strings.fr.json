@@ -1,3 +1,10 @@
 {
-  "label": "Curseur de réduction"
+  "label": "Le jumeau",
+  "intro": "Trouve un engrenage qui fait le même travail avec 10 ou 100, puis donne sa valeur.",
+  "goal": "Trouve le jumeau de {e} : choisis le signe et 10 ou 100, puis écris la valeur.",
+  "praise": "Oui ! Plouf ! Les engrenages s'emboîtent.",
+  "job": "{e} fait le même travail que {n} {op} {k}.",
+  "value": "Le jumeau est le bon. Calcule maintenant sa valeur.",
+  "solution": "{n} {op} {k} = {v}.",
+  "description": "Trouve un engrenage qui fait le même travail avec 10 ou 100, puis donne sa valeur."
 }

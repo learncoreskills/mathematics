@@ -1,4 +1,13 @@
 {
   "label": "Hundred Tower Builder",
-  "description": "Add or remove a tower of one hundred and read the new total."
+  "description": "Put a hundred flat on or take it off, then type the new number.",
+  "intro": "Plouf's barge brings and takes hundred flats. What is the tower now?",
+  "add1": "The barge brings 1 hundred flat. What is the new number?",
+  "take1": "The barge takes 1 hundred flat away. What is the new number?",
+  "add": "The barge brings {k} hundred flats. What is the new number?",
+  "take": "The barge takes {k} hundred flats away. What is the new number?",
+  "on": "+ flat",
+  "off": "− flat",
+  "read": "Count the hundreds, then the rest: {h} and {r} make {v}.",
+  "solution": "The new number is {v}."
 }

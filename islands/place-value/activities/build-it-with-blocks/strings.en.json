@@ -1,4 +1,12 @@
 {
   "label": "Build It with Blocks",
-  "description": "Drag ten-rods and cubes onto the tens and ones mats to build the number."
+  "description": "Put ten-rods and cubes on the building plot to make the number.",
+  "intro": "Plouf calls a number. Build it with ten-rods and cubes!",
+  "goal": "Plouf needs {n}. Build it with ten-rods and cubes.",
+  "goalPieces": "Plouf needs {n}. Use exactly {k} pieces.",
+  "sign": "Crane sign",
+  "praise": "Yes! Splash! The house stands.",
+  "value": "Your blocks count {list}: that is {v}, not {n}.",
+  "pieces": "Your blocks make {n}, but with {got} pieces, not {k}. Try trading a ten-rod for 10 cubes.",
+  "solution": "Ten-rods: {t}. Cubes: {o}."
 }

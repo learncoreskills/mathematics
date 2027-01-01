@@ -1,3 +1,15 @@
 {
-  "label": "Duel de rangement des décimaux"
+  "label": "Duel de décimaux",
+  "intro": "Deux réservoirs, sans chrono. Trouve où les nombres diffèrent d'abord.",
+  "goalBig": "Touche la première colonne où ils diffèrent, puis couronne le plus grand nombre.",
+  "goalSmall": "Touche la première colonne où ils diffèrent, puis couronne le PLUS PETIT nombre.",
+  "none": "Aucune colonne ne diffère",
+  "same": "Égaux",
+  "tank": "Réservoir {t}",
+  "praise": "Oui ! Plouf ! Le gagnant jaillit.",
+  "look": "Compare colonne par colonne en partant de la gauche. Une colonne vide vaut 0.",
+  "solution": "{a} et {b} : {why}.",
+  "first": "ils diffèrent d'abord dans la colonne {col}",
+  "equal": "ils sont égaux",
+  "description": "Deux réservoirs, sans chrono. Trouve où les nombres diffèrent d'abord."
 }

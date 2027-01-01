@@ -1,3 +1,13 @@
 {
-  "label": "Planet Scale Cards"
+  "label": "Planet Distance Writer",
+  "description": "Write giant distances in standard form, and back again.",
+  "intro": "Plouf keeps the telescope log. Write each giant distance in standard form!",
+  "goal": "Write the distance to {name} in standard form.",
+  "goalFull": "Write the distance to {name} as a full number.",
+  "times": "× 10 to the power",
+  "yours": "Yours:  {v}",
+  "real": "Log:  {v}",
+  "range": "The first number must be at least 1 and less than 10.",
+  "solution": "{a} × 10 to the power {n} = {v} km.",
+  "names": "moon Nuvia|probe Zephyr|moon Orla|planet Kestra|probe Lumen|comet Pavo|moon Tindra|planet Vesh|probe Marlin"
 }

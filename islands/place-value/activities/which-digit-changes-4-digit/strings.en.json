@@ -1,3 +1,9 @@
 {
-  "label": "Which Digit Changes?"
+  "label": "Which Digit Changes?",
+  "description": "Tap every dial that will change after the jump.",
+  "intro": "Plouf opens the lock. Tap every dial that will change!",
+  "goal": "{n} {j}: tap every dial that will change.",
+  "why": "Compare the two numbers, column by column: {n} and {r}.",
+  "solution": "The new number is {r}.",
+  "praise": "Yes! Splash! The gate opens."
 }

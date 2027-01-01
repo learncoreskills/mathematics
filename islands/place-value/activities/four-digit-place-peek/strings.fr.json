@@ -1,3 +1,12 @@
 {
-  "label": "Regarder les rangs à quatre chiffres"
+  "label": "Derrière le rideau",
+  "description": "Remplis la case cachée pour que l'entrepôt corresponde au nombre sur la porte.",
+  "intro": "Plouf tire un rideau devant une case. Quels blocs s'y cachent ?",
+  "goal": "L'entrepôt contient {n}. Remplis la case derrière le rideau.",
+  "goalTwo": "L'entrepôt contient {n}. Remplis les deux cases derrière les rideaux.",
+  "empty": "vide",
+  "praise": "Oui ! Le rideau se lève.",
+  "more": "Avec tes blocs, l'entrepôt contient {v} : c'est {d} de trop pour {n}.",
+  "less": "Avec tes blocs, l'entrepôt contient {v} : il manque {d} pour faire {n}.",
+  "solution": "Derrière le rideau : {list}."
 }

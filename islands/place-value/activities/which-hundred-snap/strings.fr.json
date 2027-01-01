@@ -1,3 +1,12 @@
 {
-  "label": "Quelle centaine est la plus proche ?"
+  "label": "Quelle centaine ?",
+  "description": "Place le flotteur sur la corde, puis accroche-le à la centaine la plus proche.",
+  "intro": "Plouf lance le flotteur. Mets-le à sa place, puis choisis le poteau le plus proche !",
+  "goal": "Amène le flotteur à {n}, puis touche le poteau le plus proche.",
+  "post": "Poteau le plus proche :",
+  "half": "À la moitié : on monte.",
+  "praise": "Oui ! Accroché !",
+  "place": "Le flotteur n'est pas encore à {n}. La corde va de {a} à {b}.",
+  "far": "Depuis {a}, il y a {x} pas ; jusqu'à {b}, il y a {y} pas. Le plus court chemin gagne.",
+  "solution": "{n} est le plus proche de {r}."
 }

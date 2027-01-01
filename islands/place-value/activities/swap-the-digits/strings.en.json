@@ -1,4 +1,16 @@
 {
   "label": "Swap the Digits",
-  "description": "Swap the tens and ones cards and see that the number changes. Then predict bigger or smaller."
+  "intro": "Plouf pulls the lever. The digits swap places!",
+  "description": "Swap the digits, build the new number and compare.",
+  "goal": "Pull the lever. Build the new number. Tap the bigger number.",
+  "goalSmall": "Pull the lever. Build the new number. Tap the smaller number.",
+  "goalRods": "Swap, build, tap the bigger number. How many more rods has it?",
+  "lever": "Lever",
+  "more": "More rods",
+  "solution": "The new number is {n}. Tap {c}.",
+  "rods": "It has {k} more rods.",
+  "praise": "Yes! Splash! The tower gets a flag.",
+  "build": "Your blocks make {v}. The new number is {n}.",
+  "compare": "Compare the rods first: {a} and {b}. Then the cubes.",
+  "whyRods": "Count the rods: {a} and {b}. How far apart are they?"
 }

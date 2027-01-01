@@ -1,3 +1,9 @@
 {
-  "label": "Ajouter et retirer 1, 10, 100, 1 000"
+  "label": "La course des grands sauts",
+  "description": "Range les bateaux selon l'arrivée de leurs sauts.",
+  "intro": "Plouf lance la course à la bouée. Touche les bateaux, du plus petit résultat au plus grand !",
+  "goal": "Tous les bateaux partent de {n}. Touche-les du plus petit résultat au plus grand.",
+  "why": "Compare les résultats rang par rang.",
+  "solution": "Dans l'ordre : {s}.",
+  "praise": "Oui ! Plouf ! Les drapeaux se lèvent dans l'ordre."
 }

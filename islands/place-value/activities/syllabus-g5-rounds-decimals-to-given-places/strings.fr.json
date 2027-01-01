@@ -1,3 +1,16 @@
 {
-  "label": "Arrondir des décimaux"
+  "label": "Double cible",
+  "intro": "Compose un nombre qui convient aux deux drapeaux à la fois.",
+  "goal": "Fais un nombre qui s'arrondit aux deux drapeaux. Touche chaque colonne pour choisir son chiffre.",
+  "goalSmall": "Fais le PLUS PETIT nombre à trois décimales qui convient aux deux drapeaux.",
+  "goalBig": "Fais le PLUS GRAND nombre à trois décimales qui convient aux deux drapeaux.",
+  "d1": "à 1 décimale",
+  "d2": "à 2 décimales",
+  "half": "Un 5 fait arrondir au-dessus.",
+  "praise": "Oui ! Plouf ! Les deux drapeaux montent.",
+  "fill": "Remplis d'abord les colonnes.",
+  "fail": "{v} s'arrondit à {a} (1 décimale) et {b} (2 décimales).",
+  "edge": "{v} convient aux deux drapeaux, mais ce n'est pas celui demandé.",
+  "solution": "Par exemple {v}.",
+  "description": "Compose un nombre qui convient aux deux drapeaux à la fois."
 }

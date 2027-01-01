@@ -1,4 +1,15 @@
 {
-  "label": "Valeur des chiffres d'un nombre à trois chiffres",
-  "description": "Dis ce que vaut chaque chiffre d'un nombre à 3 chiffres."
+  "label": "Le bâtisseur du plus grand nombre",
+  "description": "Place les caisses de chiffres dans les centaines, dizaines et unités pour faire le nombre demandé.",
+  "intro": "La grue de Plouf soulève des caisses de chiffres. Construis le nombre demandé !",
+  "big": "Construis le plus grand nombre possible.",
+  "small": "Construis le plus petit nombre à 3 chiffres. Le zéro ne peut pas être en premier.",
+  "near": "Utilise trois caisses. Construis le nombre le plus proche de {n}.",
+  "h": "centaines",
+  "t": "dizaines",
+  "o": "unités",
+  "yours": "Le tien : {n}",
+  "best": "Le meilleur : {n}",
+  "look": "Compare les deux tours, en commençant par les centaines.",
+  "solution": "C'est {n}."
 }

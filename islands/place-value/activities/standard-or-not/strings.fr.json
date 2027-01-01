@@ -1,3 +1,13 @@
 {
-  "label": "Notation scientifique ou pas ?"
+  "label": "Le tri des notations scientifiques",
+  "description": "Trie les écritures en notation scientifique ou non, puis répare-en une.",
+  "intro": "Plouf trie des caisses. Lesquelles sont en notation scientifique ? Puis répares-en une qui ne l'est pas !",
+  "goal": "Trie les caisses, puis écris en notation scientifique une caisse « Pas encore ».",
+  "yes": "✓ Correcte",
+  "no": "✗ Pas encore",
+  "repair": "Répares-en une :",
+  "times": "× 10 puissance",
+  "rule": "Notation scientifique : A × une puissance de dix, avec 1 ≤ A < 10.",
+  "solution": "Correctes : {yes}. Par exemple {a} devient {b}.",
+  "none": "aucune"
 }

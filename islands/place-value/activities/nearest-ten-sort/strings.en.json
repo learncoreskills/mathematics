@@ -1,3 +1,12 @@
 {
-  "label": "Nearest Ten Sort"
+  "label": "Nearest Ten Sort",
+  "description": "Pump each bucket into the tank of its nearest ten.",
+  "intro": "Plouf pumps. Tap a bucket, then the tank with the nearest ten!",
+  "goal": "Put each bucket in the tank of its nearest ten.",
+  "half": "Halfway goes up",
+  "bucket": "Bucket {n}",
+  "tank": "Tank {n}",
+  "why": "See where {n} sits between the two tens.",
+  "solution": "{s}.",
+  "praise": "Yes! Splash! The tanks fill up."
 }

@@ -1,4 +1,10 @@
 {
   "label": "Lis les blocs",
-  "description": "Regarde les barres de dix et les cubes sur le tapis. Dis le nombre que montrent les blocs."
+  "intro": "Plouf livre les numéros. Trouve la porte de chaque maison !",
+  "description": "Associe chaque maison de blocs à son nombre.",
+  "goal": "Touche une maison, puis la porte avec son nombre.",
+  "house": "Maison {n}",
+  "solution": "Chaque maison a maintenant son nombre.",
+  "praise": "Oui ! Plouf ! Les portes s'ouvrent.",
+  "why": "Compte la maison {n} barre par barre : {list}."
 }

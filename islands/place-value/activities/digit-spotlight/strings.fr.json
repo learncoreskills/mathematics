@@ -1,4 +1,12 @@
 {
   "label": "Projecteur sur les chiffres",
-  "description": "Touche le chiffre qui vaut la valeur demandée."
+  "description": "Construis ce que vaut le chiffre éclairé avec des plaques, des barres et des cubes.",
+  "intro": "Plouf braque sa lampe sur un chiffre. Construis ce qu'il vaut !",
+  "goal": "Nombre {n} : construis ce que vaut le {d} éclairé.",
+  "goalTwo": "Nombre {n} : construis ce que valent les deux chiffres éclairés ensemble.",
+  "h": "centaines",
+  "t": "dizaines",
+  "o": "unités",
+  "place": "Le {d} est à la place des {p} : il vaut {v}.",
+  "solution": "Construis {v}."
 }

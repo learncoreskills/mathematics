@@ -1,4 +1,13 @@
 {
-  "label": "Partitioning 3-Digit Numbers",
-  "description": "Read the blocks and pick the 3-digit number they show."
+  "label": "Slice the Skyscraper",
+  "description": "Say what each slice of the tower is worth: hundreds, tens and ones.",
+  "intro": "Plouf sawed the tower into slices. What is each slice worth?",
+  "goal": "Tower {n}: type what each slice is worth.",
+  "goalBack": "The slices are {a}, {b} and {c}. Which tower was it?",
+  "h": "hundreds",
+  "t": "tens",
+  "o": "ones",
+  "count": "Count each slice: {a}, {b}, {c}.",
+  "together": "Put them together: {a} + {b} + {c} = {n}.",
+  "solution": "{a}, {b}, {c}: {n}."
 }

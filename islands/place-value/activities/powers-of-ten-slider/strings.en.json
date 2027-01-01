@@ -1,3 +1,12 @@
 {
-  "label": "Powers of Ten Slider"
+  "label": "Point Slip Hunt",
+  "intro": "The water goes down four pools. One step slipped!",
+  "goal": "One step of the lock slipped. Tap it, then type the right final number.",
+  "start": "Start: {n}",
+  "pool": "Step {i}: {op} gives {v}",
+  "praise": "Yes! Splash! The lock drains.",
+  "step": "Check each step: multiplying moves the digits left, dividing moves them right.",
+  "final": "That step is right to spot. Now work every step again for the final number.",
+  "solution": "Step {i} slipped. The final number is {v}.",
+  "description": "The water goes down four pools. One step slipped!"
 }

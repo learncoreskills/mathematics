@@ -1,4 +1,10 @@
 {
   "label": "Ten More, Ten Less Lift",
-  "description": "Ride the lift ten levels up or down and read the new number."
+  "description": "Fill the missing floor signs, counting up or down by tens.",
+  "intro": "Plouf rides the harbour lift. Some floor signs are missing!",
+  "up": "The lift goes up 10 at each floor. Fill the empty signs.",
+  "down": "The lift goes down 10 at each floor. Fill the empty signs.",
+  "sign": "sign",
+  "stops": "The lift stops: {list}.",
+  "solution": "The floors are {list}."
 }

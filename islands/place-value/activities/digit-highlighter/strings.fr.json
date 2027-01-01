@@ -1,3 +1,9 @@
 {
-  "label": "Surligneur de chiffres"
+  "label": "Allume les vrais chiffres",
+  "description": "Touche chaque chiffre significatif du nombre.",
+  "intro": "Le panneau du phare montre un nombre. Allume ses chiffres significatifs !",
+  "goal": "Touche chaque chiffre significatif, puis appuie sur Vérifier.",
+  "first": "Pars du premier chiffre différent de zéro : {d}. Tous les chiffres à partir de là comptent.",
+  "solution": "{n} a {k} chiffres significatifs.",
+  "digit": "Chiffre {d}"
 }

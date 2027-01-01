@@ -1,3 +1,9 @@
 {
-  "label": "Arrondi juste ou faux ?"
+  "label": "Les jumeaux d'arrondi",
+  "description": "Trouve les paires de nombres qui s'arrondissent à la même valeur.",
+  "intro": "Plouf attache les bouées jumelles. Des jumeaux ont le même arrondi !",
+  "goal": "Touche chaque paire de jumeaux, puis tape l'arrondi d'une paire.",
+  "flag": "Drapeau : {k} c.s.",
+  "value": "Les jumeaux donnent",
+  "solution": "Jumeaux : {list}."
 }

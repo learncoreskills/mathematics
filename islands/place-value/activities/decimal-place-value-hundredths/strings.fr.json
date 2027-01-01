@@ -1,3 +1,17 @@
 {
-  "label": "Les centièmes"
+  "label": "Colorie la grille",
+  "description": "Plouf remplit les bassins. Verse des unités, des bandes et des petits carrés !",
+  "intro": "Plouf remplit les bassins. Verse des unités, des bandes et des petits carrés !",
+  "goal": "Plouf demande {n} seaux. Remplis les bassins.",
+  "tenths": "{n} dixièmes",
+  "hundredths": "{n} centièmes",
+  "mixed": "{w} unités et {h} centièmes",
+  "one": "1 unité et {h} centièmes",
+  "whole": "unités",
+  "strip": "bandes",
+  "square": "petits carrés",
+  "basin": "Bassins de la fontaine",
+  "praise": "Oui ! La fontaine coule.",
+  "read": "Lis rang par rang : unités {w}, dixièmes {s}, centièmes {c}. Cela fait {v}, pas {n}.",
+  "solution": "C'est {n}."
 }

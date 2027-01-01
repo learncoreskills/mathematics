@@ -1,4 +1,13 @@
 {
   "label": "Construire la tour de cent",
-  "description": "Ajoute ou retire une tour de cent et lis le nouveau total."
+  "description": "Ajoute ou retire une plaque de cent, puis tape le nouveau nombre.",
+  "intro": "La péniche de Plouf apporte et emporte des plaques de cent. Que vaut la tour ?",
+  "add1": "La péniche apporte 1 plaque de cent. Quel est le nouveau nombre ?",
+  "take1": "La péniche emporte 1 plaque de cent. Quel est le nouveau nombre ?",
+  "add": "La péniche apporte {k} plaques de cent. Quel est le nouveau nombre ?",
+  "take": "La péniche emporte {k} plaques de cent. Quel est le nouveau nombre ?",
+  "on": "+ plaque",
+  "off": "− plaque",
+  "read": "Compte les centaines, puis le reste : {h} et {r} font {v}.",
+  "solution": "Le nouveau nombre est {v}."
 }

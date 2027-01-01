@@ -1,4 +1,13 @@
 {
-  "label": "Décomposer des nombres à trois chiffres",
-  "description": "Lis les blocs et choisis le nombre à 3 chiffres qu'ils montrent."
+  "label": "Découpe le gratte-ciel",
+  "description": "Dis ce que vaut chaque tranche de la tour : centaines, dizaines et unités.",
+  "intro": "Plouf a découpé la tour en tranches. Que vaut chaque tranche ?",
+  "goal": "Tour {n} : tape ce que vaut chaque tranche.",
+  "goalBack": "Les tranches sont {a}, {b} et {c}. Quelle était la tour ?",
+  "h": "centaines",
+  "t": "dizaines",
+  "o": "unités",
+  "count": "Compte chaque tranche : {a}, {b}, {c}.",
+  "together": "Remets-les ensemble : {a} + {b} + {c} = {n}.",
+  "solution": "{a}, {b}, {c} : {n}."
 }

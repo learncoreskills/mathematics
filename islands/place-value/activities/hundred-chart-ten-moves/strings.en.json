@@ -1,4 +1,9 @@
 {
   "label": "Hundred Chart Ten Moves",
-  "description": "Move up or down the hundred chart: one row is ten more or ten less."
+  "description": "Move the duck ten more or ten less on the number chart.",
+  "intro": "Plouf calls the moves. Tap the lily pad where the duck goes!",
+  "more": "The duck is on {n}. Tap the pad that is {k} more.",
+  "less": "The duck is on {n}. Tap the pad that is {k} less.",
+  "steps": "Ten single steps from {a}: you land on {b}. That is one row.",
+  "solution": "The duck goes to {n}."
 }

@@ -1,4 +1,15 @@
 {
   "label": "Swap the Zero",
-  "description": "See what happens to a number when its zero moves to another place."
+  "description": "Swap the tiles until they show the number asked for.",
+  "intro": "Plouf mixed up the tiles. Swap two at a time to fix them!",
+  "pic": "Swap the tiles to make the number in the block picture.",
+  "word": "Swap the tiles to make: {w}.",
+  "big_t": "Make the biggest number with an empty tens place.",
+  "small_t": "Make the smallest number with an empty tens place.",
+  "big_o": "Make the biggest number with an empty ones place.",
+  "small_o": "Make the smallest number with an empty ones place.",
+  "yours": "Your tiles: {n}",
+  "want": "Wanted",
+  "look": "Your tiles make {n}. Look where the zero is.",
+  "solution": "The tiles read {s}."
 }

@@ -1,3 +1,18 @@
 {
-  "label": "Trier par valeur des chiffres"
+  "label": "Le gratte-ciel rénové",
+  "description": "Plouf veut changer la tour en ne touchant qu'un seul chiffre.",
+  "intro": "Plouf veut changer la tour en ne touchant qu'un seul chiffre.",
+  "goal": "Fais monter le panneau de {d}. Touche un chiffre, puis tourne-le avec − et +.",
+  "goalFall": "Fais descendre le panneau de {d}. Touche un chiffre, puis tourne-le avec − et +.",
+  "goalWords": "Fais monter le panneau de {k} {place}. Change un seul chiffre.",
+  "goalWordsFall": "Fais descendre le panneau de {k} {place}. Change un seul chiffre.",
+  "up": "monter de {d}",
+  "down": "descendre de {d}",
+  "upW": "monter de {k} {place}",
+  "downW": "descendre de {k} {place}",
+  "praise": "Oui ! Les étages glissent à leur place.",
+  "diff": "Ton panneau est à {g} de l'ancien, mais il faut {d}.",
+  "old": "avant",
+  "mine": "toi",
+  "solution": "Le nouveau panneau indique {n}."
 }

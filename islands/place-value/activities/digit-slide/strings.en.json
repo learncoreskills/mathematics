@@ -1,3 +1,17 @@
 {
-  "label": "Digit Slide"
+  "label": "Digit Slide",
+  "description": "Slide the digit boats to multiply or divide by 10 and 100.",
+  "intro": "Plouf pushes the lever. Slide the digit boats to their new docks!",
+  "goal": "Work out {n} {op} {f}. Slide the digits, and add a zero buoy where a dock is empty.",
+  "left": "slide left",
+  "right": "slide right",
+  "zero": "0 buoy",
+  "reset": "start over",
+  "praise": "Yes! The boats are moored.",
+  "gap": "A dock is empty. It needs a zero buoy.",
+  "one": "one column",
+  "two": "two columns",
+  "times": "Times {f}: every digit moves {k} to the left. Each cube becomes {f}.",
+  "share": "Divided by {f}: every digit moves {k} to the right.",
+  "solution": "{n} {op} {f} = {r}."
 }

@@ -1,3 +1,12 @@
 {
-  "label": "Powers of Ten Zoom"
+  "label": "Zoom Step Counter",
+  "description": "Zoom in on a tiny shell and write its size with a power of ten.",
+  "intro": "Plouf found a tiny shell. Zoom in, then write its size as a number times a power of ten!",
+  "goal": "Zoom to see the shell, then write its size in standard form.",
+  "zoomIn": "Zoom x10",
+  "zoomOut": "Zoom out",
+  "zooms": "Zooms: {z}",
+  "times": "× 10 power",
+  "level": "Zoom {z}: one tick is {v}",
+  "solution": "{v} = {k} × 10 to the power {e}."
 }

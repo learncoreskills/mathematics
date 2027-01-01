@@ -1,4 +1,12 @@
 {
   "label": "Construis avec les blocs",
-  "description": "Glisse des barres de dix et des cubes sur les tapis des dizaines et des unités pour construire le nombre."
+  "description": "Pose des barres de dix et des cubes sur le chantier pour faire le nombre.",
+  "intro": "Plouf annonce un nombre. Construis-le avec des barres de dix et des cubes !",
+  "goal": "Plouf a besoin de {n}. Construis-le avec des barres de dix et des cubes.",
+  "goalPieces": "Plouf a besoin de {n}. Utilise exactement {k} pièces.",
+  "sign": "Panneau de la grue",
+  "praise": "Oui ! Plouf ! La maison tient debout.",
+  "value": "Tes blocs se comptent {list} : cela fait {v}, pas {n}.",
+  "pieces": "Tes blocs font bien {n}, mais avec {got} pièces, pas {k}. Essaie d'échanger une barre de dix contre 10 cubes.",
+  "solution": "Barres de dix : {t}. Cubes : {o}."
 }

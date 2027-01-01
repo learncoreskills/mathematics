@@ -1,4 +1,13 @@
 {
   "label": "Le tapis d'échange de blocs",
-  "description": "Construis le nombre avec des blocs sur le tapis, en échangeant dix dizaines contre une centaine."
+  "description": "Échange dix contre un jusqu'à avoir le moins de blocs, puis tape le nombre.",
+  "intro": "Plouf veut le moins de blocs possible. Échange dix contre un, puis dis-lui le nombre !",
+  "goal": "Fais le moins de blocs possible, puis tape le nombre.",
+  "toFlat": "10 barres → 1 plaque",
+  "toRods": "1 plaque → 10 barres",
+  "toRod": "10 cubes → 1 barre",
+  "toCubes": "1 barre → 10 cubes",
+  "ten": "Il en reste dix pareils. Échange-les !",
+  "read": "Compte les colonnes. Centaines {h}, dizaines {t}, unités {o} : cela fait {v}.",
+  "solution": "Le nombre est {n}."
 }

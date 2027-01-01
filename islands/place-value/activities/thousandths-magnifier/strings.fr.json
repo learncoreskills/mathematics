@@ -1,3 +1,13 @@
 {
-  "label": "La loupe des millièmes"
+  "label": "Même chiffre, en ligne",
+  "intro": "Le même chiffre, des colonnes différentes. Range les bouées de la plus petite à la plus grande.",
+  "goal": "Touche les bouées de la plus petite à la plus grande. Touche encore pour en retirer une.",
+  "p0": "{d} unités",
+  "p1": "{d} dixièmes",
+  "p2": "{d} centièmes",
+  "p3": "{d} millièmes",
+  "praise": "Oui ! Plouf ! Les bouées s'allument en rang.",
+  "look": "Sous la loupe : {list}.",
+  "solution": "De la plus petite à la plus grande : {list}.",
+  "description": "Le même chiffre, des colonnes différentes. Range les bouées de la plus petite à la plus grande."
 }

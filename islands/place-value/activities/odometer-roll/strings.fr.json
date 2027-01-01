@@ -1,3 +1,13 @@
 {
-  "label": "Le compteur qui tourne"
+  "label": "Rembobine le compteur",
+  "description": "Remets le compteur d'eau à sa valeur d'avant le saut.",
+  "intro": "Le compteur a sauté. Plouf rembobine : retrouve la valeur d'avant !",
+  "goal": "Le compteur affiche {n}, après {j}. Règle la valeur d'avant.",
+  "now": "Maintenant : {n}",
+  "then": "puis",
+  "up": "Monter la roue : {p}",
+  "downw": "Descendre la roue : {p}",
+  "why": "Ta valeur {v} puis {j} donne {r}, mais le compteur affiche {n}.",
+  "solution": "Avant : {v}.",
+  "praise": "Oui ! Plouf ! Le ruban revient en arrière."
 }

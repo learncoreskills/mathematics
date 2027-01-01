@@ -1,4 +1,13 @@
 {
-  "label": "Zero keeper game",
-  "description": "Décide quand un zéro doit rester pour garder une place vide."
+  "label": "Le gardien du zéro",
+  "description": "Écris le nombre en gardant un zéro à chaque place vide.",
+  "intro": "Plouf garde la bouée zéro. Écris chaque nombre avec les bouées !",
+  "mat": "Écris le nombre montré sur le tapis de blocs.",
+  "mixed": "Les colonnes ont bougé ! Écris le nombre du tapis.",
+  "word": "Écris : {w}.",
+  "h": "centaines",
+  "t": "dizaines",
+  "o": "unités",
+  "built": "Tu as écrit {v}. Une place vide a besoin d'un zéro, sinon les chiffres glissent.",
+  "solution": "Cela s'écrit {s}."
 }

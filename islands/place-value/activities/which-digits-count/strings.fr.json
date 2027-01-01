@@ -1,3 +1,8 @@
 {
-  "label": "Quels chiffres comptent ?"
+  "label": "Les bacs à chiffres significatifs",
+  "description": "Range chaque caisse selon son nombre de chiffres significatifs.",
+  "intro": "Plouf empile des caisses. Mets chaque nombre dans le bac qui compte ses chiffres significatifs !",
+  "goal": "Combien de chiffres significatifs ? Touche une caisse, puis son bac.",
+  "count": "{n} : on compte à partir de {d}, donc {k}.",
+  "solution": "{list}."
 }

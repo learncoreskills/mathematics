@@ -1,3 +1,9 @@
 {
-  "label": "Giant Showdown"
+  "label": "Make It True",
+  "description": "Choose the exponent that makes the comparison true.",
+  "intro": "Two giant statues, one missing exponent. Make the sign true!",
+  "small": "Find the smallest exponent that makes the sign true.",
+  "big": "Find the biggest exponent that makes the sign true.",
+  "dial": "Exponent",
+  "solution": "The exponent is {n}."
 }

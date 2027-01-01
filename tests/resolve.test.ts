@@ -87,7 +87,7 @@ describe("resolveExercises", () => {
     const out = resolveExercises(found, allCompetencies, new Map(), order);
     const pre = out.find((e) => e.pluginId === "preschool-count-in-order-5")!;
     expect(pre.createSession("P", 1).questions.length).toBeGreaterThan(0);
-    const g6 = out.find((e) => e.pluginId === "which-digits-count")!;
+    const g6 = out.find((e) => e.pluginId === "mental-addition")!;
     expect(g6.createSession(6, 1).grade).toBe(5);
     const multi = out.find((e) => e.pluginId === "baseline-counting-quantities")!;
     expect(multi.competencyLabels).toBeDefined();

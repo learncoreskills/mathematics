@@ -1,3 +1,10 @@
 {
-  "label": "La colline des dizaines"
+  "label": "La colline des dizaines",
+  "description": "Choisis les galets qui font rouler la boule vers la bonne dizaine.",
+  "intro": "Plouf veut que chaque boule roule vers sa dizaine. Choisis les chiffres manquants !",
+  "goal": "Fais arrondir {b} à {r}. Touche tous les galets qui conviennent.",
+  "praise": "Oui ! Les boules roulent au bon endroit.",
+  "extra": "{n} roule vers {r} : ce galet ne convient pas.",
+  "missed": "Il en manque un : {n} roule aussi vers {r}.",
+  "solution": "Les galets qui conviennent : {list}."
 }

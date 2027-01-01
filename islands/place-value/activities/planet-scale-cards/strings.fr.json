@@ -1,3 +1,13 @@
 {
-  "label": "Cartes à l'échelle des planètes"
+  "label": "Le carnet des planètes",
+  "description": "Écris des distances géantes en notation scientifique, et l'inverse.",
+  "intro": "Plouf tient le carnet du télescope. Écris chaque distance géante en notation scientifique !",
+  "goal": "Écris la distance jusqu'à {name} en notation scientifique.",
+  "goalFull": "Écris la distance jusqu'à {name} comme un nombre entier.",
+  "times": "× 10 puissance",
+  "yours": "Le tien : {v}",
+  "real": "Carnet : {v}",
+  "range": "Le premier nombre doit être au moins 1 et plus petit que 10.",
+  "solution": "{a} × 10 puissance {n} = {v} km.",
+  "names": "la lune Nuvia|la sonde Zéphyr|la lune Orla|la planète Kestra|la sonde Lumen|la comète Pavo|la lune Tindra|la planète Vesh|la sonde Marlin"
 }

@@ -1,3 +1,16 @@
 {
-  "label": "Arrondir à la centaine"
+  "label": "La fabrique d'arrondis",
+  "description": "Tourne les molettes pour faire un nombre qui s'arrondit à la centaine du pont.",
+  "intro": "Plouf a besoin d'une planche pour le pont. Fais un nombre qui s'arrondit à sa centaine !",
+  "bridge": "S'arrondit à {r}",
+  "goal_any": "Fais un nombre qui s'arrondit à {r}.",
+  "goal_min": "Fais le plus petit nombre qui s'arrondit à {r}.",
+  "goal_max": "Fais le plus grand nombre qui s'arrondit à {r}.",
+  "goal_tens": "Fais un nombre avec {d} comme chiffre des dizaines qui s'arrondit à {r}.",
+  "praise": "Oui ! La planche tombe en place.",
+  "rounds": "{n} s'arrondit à {r}, pas à {t}.",
+  "cond_min": "{n} convient, mais un nombre plus petit aussi.",
+  "cond_max": "{n} convient, mais un nombre plus grand aussi.",
+  "cond_tens": "{n} s'arrondit bien, mais son chiffre des dizaines n'est pas {d}.",
+  "solution": "Par exemple : {n}."
 }

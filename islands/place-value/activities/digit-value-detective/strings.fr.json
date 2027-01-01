@@ -1,4 +1,14 @@
 {
   "label": "Le détective des chiffres",
-  "description": "Glisse un chiffre vers sa valeur à sa place : un 4 à la place des dizaines vaut 40."
+  "intro": "Plouf a une loupe. Trouve les chiffres !",
+  "description": "Trouve chaque chiffre qui a la valeur de l'indice.",
+  "goal": "Touche chaque chiffre qui vaut {w}.",
+  "tens": "{d} dizaines",
+  "ones": "{d} unités",
+  "leftDigit": "Chiffre de gauche {d} de {n}",
+  "rightDigit": "Chiffre de droite {d} de {n}",
+  "solution": "Les bons chiffres sont en vert.",
+  "praise": "Oui ! Plouf ! Les cabanes s'allument.",
+  "why": "Dans {n}, ce {d} vaut {v}.",
+  "missing": "C'est bien. Il y en a encore un."
 }

@@ -1,3 +1,11 @@
 {
-  "label": "Choisir le rang d'arrondi"
+  "label": "Quel rang a été arrondi ?",
+  "description": "Les nombres entrent dans le tunnel de Plouf et ressortent arrondis. À quel rang ?",
+  "intro": "Les nombres entrent dans le tunnel de Plouf et ressortent arrondis. À quel rang ?",
+  "goal": "Le nombre est ressorti arrondi. À quel rang ?",
+  "goalBoth": "Les deux nombres sont arrondis au même rang. Lequel ?",
+  "out": "ressort",
+  "praise": "Oui ! Le tunnel s'allume.",
+  "would": "Au rang {u} : {list}.",
+  "solution": "C'est arrondi au rang : {u}."
 }

@@ -1,3 +1,14 @@
 {
-  "label": "Undo the Shift"
+  "label": "Crate Packer",
+  "description": "Plouf packs the barge's bricks into crates.",
+  "intro": "Plouf packs the barge's bricks into crates.",
+  "goal": "Pack {load} bricks into crates of {s}. How many crates?",
+  "goalMissing": "? crates of {s} = {load}. Pick the crates and type how many.",
+  "bricks": "{load} bricks",
+  "crate": "Crate of {s}",
+  "crates": "Crates",
+  "praise": "Yes! The barge is empty.",
+  "total": "{k} crates of {s} hold {got}. The barge has {load}.",
+  "size": "Use the crates of {s} bricks.",
+  "solution": "{k} crates of {s}."
 }

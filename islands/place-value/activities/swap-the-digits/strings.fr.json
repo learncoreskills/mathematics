@@ -1,4 +1,16 @@
 {
   "label": "Échange les chiffres",
-  "description": "Échange les cartes des dizaines et des unités et vois que le nombre change. Puis devine plus grand ou plus petit."
+  "intro": "Plouf tire le levier. Les chiffres changent de place !",
+  "description": "Échange les chiffres, construis le nouveau nombre et compare.",
+  "goal": "Tire le levier. Construis le nouveau nombre. Touche le plus grand.",
+  "goalSmall": "Tire le levier. Construis le nouveau nombre. Touche le plus petit.",
+  "goalRods": "Échange, construis, touche le plus grand. Combien de barres a-t-il en plus ?",
+  "lever": "Levier",
+  "more": "Barres en plus",
+  "solution": "Le nouveau nombre est {n}. Touche {c}.",
+  "rods": "Il a {k} barres de plus.",
+  "praise": "Oui ! Plouf ! La tour reçoit un drapeau.",
+  "build": "Tes blocs font {v}. Le nouveau nombre est {n}.",
+  "compare": "Compare d'abord les barres : {a} et {b}. Puis les cubes.",
+  "whyRods": "Compte les barres : {a} et {b}. Quel est l'écart ?"
 }

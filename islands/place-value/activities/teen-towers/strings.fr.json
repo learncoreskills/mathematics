@@ -1,4 +1,13 @@
 {
-  "label": "Les tours des nombres en -ze",
-  "description": "Empile une barre de dix et ajoute des cubes seuls. La tour annonce son nombre, de 11 à 19."
+  "label": "Les tours des dizaines",
+  "intro": "Plouf inspecte les tours. Une est fausse !",
+  "description": "Trouve la tour de blocs fausse et répare-la.",
+  "goal": "Une tour ne va pas avec son drapeau. Touche-la et répare-la.",
+  "tower": "Tour au drapeau {n}",
+  "rod": "Barre de dix",
+  "cube": "Cube",
+  "solution": "La tour fausse doit faire {n}.",
+  "praise": "Oui ! Plouf ! Tous les drapeaux flottent.",
+  "fine": "Cette tour fait déjà {n}. Cherches-en une autre.",
+  "why": "Elle montrait {s}. Maintenant elle fait {v}, et le drapeau dit {n}."
 }

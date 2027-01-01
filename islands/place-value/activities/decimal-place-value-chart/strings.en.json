@@ -1,3 +1,17 @@
 {
-  "label": "Decimal Place Value Chart"
+  "label": "Worth Row Writer",
+  "intro": "Write what each pearl digit is worth as a fraction.",
+  "goal": "Under each digit of {v}, write its worth: a top number, then tap the bottom number.",
+  "goalBack": "Read the worth row. Type the decimal number it makes.",
+  "den": "Bottom number",
+  "top": "Top number",
+  "h0": "ones",
+  "h1": "tenths",
+  "h2": "hundredths",
+  "h3": "thousandths",
+  "praise": "Yes! Splash! The pearls string together.",
+  "look": "Look at the {place}: the digit {d} there is worth {f}.",
+  "back": "Each fraction fills its own column: {list}.",
+  "solution": "{list}.",
+  "description": "Write what each pearl digit is worth as a fraction."
 }

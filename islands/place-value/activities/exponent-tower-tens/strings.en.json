@@ -1,3 +1,14 @@
 {
-  "label": "Exponent Tower Tens"
+  "label": "Stack the Tens",
+  "intro": "Stack one × 10 floor for each power of ten, then give the value at the top.",
+  "goal": "Stack the floors for {e}, then type the value of the top.",
+  "goalTimes": "Stack the floors for {e}, then type the value of the top.",
+  "goalValue": "The top is worth {v}. Stack the floors that reach it from {k}.",
+  "add": "Add a × 10 floor",
+  "remove": "Remove a floor",
+  "praise": "Yes! Splash! The tower lights up.",
+  "floors": "Each floor multiplies by 10. Going up: {list}.",
+  "value": "Your floors are right. Count up by × 10: {list}.",
+  "solution": "{f} floors: {v}.",
+  "description": "Stack one × 10 floor for each power of ten, then give the value at the top."
 }

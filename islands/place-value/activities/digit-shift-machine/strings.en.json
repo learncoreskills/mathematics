@@ -1,3 +1,16 @@
 {
-  "label": "Digit Shift Machine"
+  "label": "Twin Totals",
+  "intro": "Some rafts are worth the same. Put twins on the same platform!",
+  "goal": "Put rafts with the same value on the same platform.",
+  "goalOdd": "Put twins on the same platform. One raft has no twin: it goes on the odd platform.",
+  "p0": "Platform A",
+  "p1": "Platform B",
+  "p2": "Platform C",
+  "odd": "Odd one",
+  "raft": "Raft",
+  "value": "Value",
+  "praise": "Yes! Splash! Every twin is home.",
+  "look": "Here is what each raft is worth. Equal values share a platform.",
+  "solution": "Twins: {list}.",
+  "description": "Some rafts are worth the same. Put twins on the same platform!"
 }

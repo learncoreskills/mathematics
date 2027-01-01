@@ -1,3 +1,9 @@
 {
-  "label": "Digit Highlighter"
+  "label": "Light the Real Digits",
+  "description": "Tap every significant digit of the number.",
+  "intro": "The lighthouse sign shows a number. Light up its significant digits!",
+  "goal": "Tap every significant digit, then press Check.",
+  "first": "Start at the first digit that is not zero: {d}. Every digit from there counts.",
+  "solution": "{n} has {k} significant figures.",
+  "digit": "Digit {d}"
 }

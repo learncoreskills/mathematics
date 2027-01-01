@@ -1,3 +1,13 @@
 {
-  "label": "Thousandths Magnifier"
+  "label": "Same Digit Lineup",
+  "intro": "The same digit, different columns. Line the buoys up from least to most.",
+  "goal": "Tap the buoys from the least to the most. Tap again to take one back.",
+  "p0": "{d} ones",
+  "p1": "{d} tenths",
+  "p2": "{d} hundredths",
+  "p3": "{d} thousandths",
+  "praise": "Yes! Splash! The buoys light up in a row.",
+  "look": "Under the magnifier: {list}.",
+  "solution": "From least to most: {list}.",
+  "description": "The same digit, different columns. Line the buoys up from least to most."
 }

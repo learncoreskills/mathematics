@@ -1,3 +1,13 @@
 {
-  "label": "Odometer Roll"
+  "label": "Rewind the Tape",
+  "description": "Turn the water meter back to its reading before the jump.",
+  "intro": "The meter jumped. Plouf rewinds: set the reading from before!",
+  "goal": "The meter now shows {n}, after {j}. Set the reading before.",
+  "now": "Now: {n}",
+  "then": "then",
+  "up": "Wheel up: {p}",
+  "downw": "Wheel down: {p}",
+  "why": "Your reading {v} then {j} gives {r}, but the meter shows {n}.",
+  "solution": "Before: {v}.",
+  "praise": "Yes! Splash! The tape whirs back."
 }

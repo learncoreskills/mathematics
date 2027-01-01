@@ -1,3 +1,12 @@
 {
-  "label": "Où est passé le zéro ?"
+  "label": "Combien de casiers ?",
+  "description": "Prévois le nombre de casiers à chiffres de la réponse, puis remplis-les.",
+  "intro": "Plouf construit les casiers avant la marée. Combien de chiffres aura la réponse ?",
+  "goal": "{n} × {f} : choisis le nombre de casiers, puis écris la réponse.",
+  "goalMissing": "Quel nombre fois {f} donne {p} ? Choisis le nombre de casiers, puis écris-le.",
+  "lockers": "Casiers",
+  "praise": "Oui ! Les zéros arrivent en flottant.",
+  "count": "Recompte les casiers. Fois {f} déplace chaque chiffre de {z} rangs vers la gauche.",
+  "digits": "Le nombre de casiers est bon. Fois {f} déplace chaque chiffre de {z} rangs vers la gauche.",
+  "solution": "{n} × {f} = {p}."
 }

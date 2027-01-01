@@ -1,3 +1,16 @@
 {
-  "label": "Projecteur sur les chiffres"
+  "label": "Le projecteur des mille tours",
+  "description": "Pose les caisses de chiffres dans la bonne colonne pour faire chaque valeur.",
+  "intro": "Plouf annonce une valeur. Touche une caisse, puis une colonne !",
+  "goal": "Fais {a}.",
+  "goal2": "Fais {a} et {b}.",
+  "p0": "{d} unités",
+  "p1": "{d} dizaines",
+  "p2": "{d} centaines",
+  "p3": "{d} milliers",
+  "built": "Tu as construit {v}. Regarde la colonne de chaque chiffre.",
+  "yours": "Tu as construit",
+  "want": "Plouf veut",
+  "solution": "{s}.",
+  "praise": "Oui ! Plouf ! La tour est pleine."
 }

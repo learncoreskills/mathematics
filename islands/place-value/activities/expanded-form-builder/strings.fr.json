@@ -1,3 +1,11 @@
 {
-  "label": "Constructeur de forme développée"
+  "label": "La presse à nombres",
+  "description": "Plouf actionne la presse. Écrase les planches en une seule plaque !",
+  "intro": "Plouf actionne la presse. Écrase les planches en une seule plaque !",
+  "goal": "Écrase les planches en un seul nombre. Écris-le avec le pavé.",
+  "praise": "Oui ! La plaque est frappée.",
+  "lineup": "Aligne par colonne : compare tes chiffres avec les planches.",
+  "planks": "planches",
+  "mine": "toi",
+  "solution": "La plaque indique {n}."
 }

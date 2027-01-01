@@ -1,4 +1,14 @@
 {
   "label": "Regrouper en mélangeant",
-  "description": "Change une dizaine en unités sans changer le nombre."
+  "description": "Casse des barres en cubes sans changer le nombre.",
+  "intro": "Plouf veut un autre tas pour le même nombre. Casse et attache !",
+  "goal": "Montre {n} avec {k} dizaines. Puis tape le nombre de cubes.",
+  "goalOne": "Montre {n} avec 1 dizaine. Puis tape le nombre de cubes.",
+  "goalBare": "{n} = {k} dizaines et combien d'unités ?",
+  "goalBareOne": "{n} = 1 dizaine et combien d'unités ?",
+  "brk": "Casser une barre",
+  "tie": "Attacher 10 cubes",
+  "rods": "Dizaines à utiliser : {k}.",
+  "value": "Dizaines : {k}, donc {a}. {a} et {c} font {v}, pas {n}.",
+  "solution": "Dizaines : {k}, unités : {o}."
 }

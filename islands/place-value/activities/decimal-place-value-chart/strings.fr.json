@@ -1,3 +1,17 @@
 {
-  "label": "Tableau des décimales"
+  "label": "La rangée des valeurs",
+  "intro": "Écris ce que vaut chaque chiffre perle avec une fraction.",
+  "goal": "Sous chaque chiffre de {v}, écris sa valeur : le nombre du haut, puis touche celui du bas.",
+  "goalBack": "Lis la rangée des valeurs. Écris le nombre décimal qu'elle forme.",
+  "den": "Nombre du bas",
+  "top": "Nombre du haut",
+  "h0": "unités",
+  "h1": "dixièmes",
+  "h2": "centièmes",
+  "h3": "millièmes",
+  "praise": "Oui ! Plouf ! Les perles s'enfilent.",
+  "look": "Regarde les {place} : le chiffre {d} y vaut {f}.",
+  "back": "Chaque fraction remplit sa colonne : {list}.",
+  "solution": "{list}.",
+  "description": "Écris ce que vaut chaque chiffre perle avec une fraction."
 }

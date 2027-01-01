@@ -1,4 +1,13 @@
 {
   "label": "Block Builder Trade Mat",
-  "description": "Build the number with blocks on a mat, trading ten tens for one hundred."
+  "description": "Trade ten for one until you have the fewest blocks, then type the number.",
+  "intro": "Plouf wants the fewest blocks. Trade ten for one, then tell him the number!",
+  "goal": "Make the fewest blocks, then type the number.",
+  "toFlat": "10 rods → 1 flat",
+  "toRods": "1 flat → 10 rods",
+  "toRod": "10 cubes → 1 rod",
+  "toCubes": "1 rod → 10 cubes",
+  "ten": "There are still ten alike. Trade them!",
+  "read": "Count the columns. Hundreds {h}, tens {t}, ones {o}: that makes {v}.",
+  "solution": "The number is {n}."
 }

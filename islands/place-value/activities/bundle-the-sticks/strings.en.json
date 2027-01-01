@@ -1,4 +1,16 @@
 {
   "label": "Bundle the Sticks",
-  "description": "Drag loose sticks into the band to make a bundle of ten. The band only holds ten."
+  "intro": "Plouf has rope. Tie the sticks in tens!",
+  "description": "Tie loose sticks into bundles of ten and count them.",
+  "goal": "Tie bundles of ten. Then tell how many bundles and loose sticks.",
+  "stick": "Stick",
+  "bundle": "Bundle of ten",
+  "pick": "Pick 10",
+  "tie": "Tie 10",
+  "bundles": "Bundles",
+  "loose": "Loose",
+  "solution": "Bundles: {t}. Loose: {o}.",
+  "praise": "Yes! Splash! The bundles make a raft.",
+  "why": "Count in rows of ten: {n} sticks in all.",
+  "more": "That is {n} sticks, but 10 loose sticks make one more bundle."
 }

@@ -1,3 +1,12 @@
 {
-  "label": "Ten-Times Ladder"
+  "label": "Rung Multiplier",
+  "description": "Two lamps show the same digit. How many times more is one worth?",
+  "intro": "Two lamps show the same digit. How many times more is one worth?",
+  "goal": "The left {d} is worth how many times the right {d}?",
+  "goalDiv": "The right {d} is the left {d} divided by what?",
+  "climb": "Climb one rung",
+  "down": "Go down one rung",
+  "praise": "Yes! The lamp shines.",
+  "worth": "Left {d} is worth {a}. Right {d} is worth {b}. Each column to the left is 10 times more.",
+  "solution": "The answer is {f}."
 }

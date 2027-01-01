@@ -1,3 +1,10 @@
 {
-  "label": "Scale Down Slider"
+  "label": "Same Job Twin",
+  "intro": "Find a gear that does the same job with 10 or 100, then give its value.",
+  "goal": "Find the twin of {e}: choose the sign and 10 or 100, then type the value.",
+  "praise": "Yes! Splash! The gears mesh.",
+  "job": "{e} does the same job as {n} {op} {k}.",
+  "value": "The twin gear is right. Now work out its value.",
+  "solution": "{n} {op} {k} = {v}.",
+  "description": "Find a gear that does the same job with 10 or 100, then give its value."
 }

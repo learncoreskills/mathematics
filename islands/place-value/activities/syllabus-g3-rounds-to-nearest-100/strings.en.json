@@ -1,3 +1,16 @@
 {
-  "label": "Rounding to 100"
+  "label": "Round-To Maker",
+  "description": "Turn the dials to make a number that rounds to the bridge's hundred.",
+  "intro": "Plouf needs a plank that fits the bridge. Make a number that rounds to it!",
+  "bridge": "Rounds to {r}",
+  "goal_any": "Make a number that rounds to {r}.",
+  "goal_min": "Make the smallest number that rounds to {r}.",
+  "goal_max": "Make the biggest number that rounds to {r}.",
+  "goal_tens": "Make a number with tens digit {d} that rounds to {r}.",
+  "praise": "Yes! The plank drops in.",
+  "rounds": "{n} rounds to {r}, not {t}.",
+  "cond_min": "{n} fits, but a smaller number also does.",
+  "cond_max": "{n} fits, but a bigger number also does.",
+  "cond_tens": "{n} rounds correctly, but its tens digit is not {d}.",
+  "solution": "For example: {n}."
 }

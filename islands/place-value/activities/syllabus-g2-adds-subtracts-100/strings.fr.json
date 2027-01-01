@@ -1,4 +1,9 @@
 {
-  "label": "Ajouter et retirer 100",
-  "description": "Ajoute ou retire 100 de tête : seul le chiffre des centaines change."
+  "label": "Trouve l'erreur",
+  "description": "Trouve les calculs faux du panneau et tape les bons nombres.",
+  "intro": "Plouf a peint le panneau trop vite. Corrige ses erreurs !",
+  "one": "Un calcul est faux. Touche-le et tape le bon nombre dans la case.",
+  "some": "Trouve tous les calculs faux. Touche-les et tape le bon nombre dans la case.",
+  "check": "Regarde les plaques : 100 de plus ou de moins ne change que les centaines.",
+  "solution": "Les bons nombres : {list}."
 }

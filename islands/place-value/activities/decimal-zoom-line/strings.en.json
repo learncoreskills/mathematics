@@ -1,3 +1,13 @@
 {
-  "label": "Decimal Zoom Line"
+  "label": "Zoom and Drop",
+  "intro": "Zoom into the line, move the anchor and drop it on the number.",
+  "goal": "Drop the anchor on {v}. Tap 🔍 under a part to zoom in, then move the anchor.",
+  "zoom": "Zoom into part {i}",
+  "out": "Zoom out",
+  "left": "Anchor left",
+  "right": "Anchor right",
+  "praise": "Yes! Splash! The anchor holds.",
+  "look": "Here is the part of the line that holds {v}.",
+  "solution": "The anchor belongs on {v}.",
+  "description": "Zoom into the line, move the anchor and drop it on the number."
 }

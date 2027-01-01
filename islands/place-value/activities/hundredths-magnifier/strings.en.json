@@ -1,3 +1,22 @@
 {
-  "label": "Hundredths Magnifier"
+  "label": "Split the Block",
+  "description": "Plouf has a water cutter. Cut the block, take pieces, and name them!",
+  "intro": "Plouf has a water cutter. Cut the block, take pieces, and name them!",
+  "goal": "Plouf wants {ask}. Cut, take pieces, then name them.",
+  "goalHow": "How many hundredths are in {ask}? Cut, take, then name.",
+  "tenths": "{n} tenths",
+  "tenth1": "1 tenth",
+  "hundredths": "{n} hundredths",
+  "hundredth1": "1 hundredth",
+  "buckets": "{n} of a block",
+  "cut": "✂ Cut in ten",
+  "join": "Join back",
+  "piece": "one piece",
+  "whole": "whole",
+  "tenth": "tenth",
+  "hundredth": "hundredth",
+  "praise": "Yes! The pieces float.",
+  "join10": "Ten hundredths make 1 tenth, ten tenths make 1 whole. Your pieces make {v} wholes.",
+  "name": "Look at the piece's size: after your cuts it is not a {name}.",
+  "solution": "Cut {c} time(s), take {k}."
 }

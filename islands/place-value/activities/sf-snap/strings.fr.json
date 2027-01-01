@@ -1,3 +1,11 @@
 {
-  "label": "Arrondi en chiffres significatifs"
+  "label": "Coupe et arrondis",
+  "description": "Coupe la planche après le bon chiffre, puis tape le nombre arrondi.",
+  "intro": "Plouf coupe les longs nombres. Choisis où couper, puis tape le nombre arrondi !",
+  "goal": "Arrondis {n} à {k} chiffres significatifs. Touche la coupe, puis tape.",
+  "goal1": "Arrondis {n} à 1 chiffre significatif. Touche la coupe, puis tape.",
+  "up": "Le chiffre suivant est {d} : 5 ou plus, on monte.",
+  "down": "Le chiffre suivant est {d} : moins de 5, on ne change pas.",
+  "cut": "Couper après le chiffre {d}",
+  "solution": "Coupe après {k} chiffres significatifs : {v}."
 }

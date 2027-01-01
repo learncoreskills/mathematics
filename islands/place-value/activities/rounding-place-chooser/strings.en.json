@@ -1,3 +1,11 @@
 {
-  "label": "Rounding Place Chooser"
+  "label": "Which Place Was Rounded?",
+  "description": "Numbers go into Plouf's tunnel and come out rounded. To which place?",
+  "intro": "Numbers go into Plouf's tunnel and come out rounded. To which place?",
+  "goal": "The number came out rounded. To which place?",
+  "goalBoth": "Both numbers were rounded to the same place. Which one?",
+  "out": "comes out",
+  "praise": "Yes! The tunnel lights up.",
+  "would": "To the nearest {u}: {list}.",
+  "solution": "They were rounded to the nearest {u}."
 }

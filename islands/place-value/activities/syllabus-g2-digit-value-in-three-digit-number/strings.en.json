@@ -1,4 +1,15 @@
 {
-  "label": "Digit Value in a 3-Digit Number",
-  "description": "Say how much each digit of a 3-digit number is worth."
+  "label": "Biggest Number Builder",
+  "description": "Put the digit crates in the hundreds, tens and ones slots to make the number asked.",
+  "intro": "Plouf's crane lifts digit crates. Build the number he asks for!",
+  "big": "Build the biggest number you can.",
+  "small": "Build the smallest 3-digit number. Zero cannot go first.",
+  "near": "Use three crates. Build the number closest to {n}.",
+  "h": "hundreds",
+  "t": "tens",
+  "o": "ones",
+  "yours": "Yours: {n}",
+  "best": "Best: {n}",
+  "look": "Compare the two towers, starting with the hundreds.",
+  "solution": "It is {n}."
 }

@@ -1,4 +1,16 @@
 {
-  "label": "Partitioning in Different Ways",
-  "description": "Fill in the blank to split a number into tens and ones in a new way."
+  "label": "Same Number Sorter",
+  "description": "Sort the crates: which ones make the number and which do not?",
+  "intro": "Plouf pushes crates onto two barges. Does each one make the number?",
+  "goal": "Put every crate on the right barge: does it make {n}?",
+  "yes": "✔ makes {n}",
+  "no": "✖ does not",
+  "tens": "{v} tens",
+  "tens1": "1 ten",
+  "ones": "{v} ones",
+  "ones1": "1 one",
+  "pile": "{a} {b}",
+  "back": "{b} and {a}",
+  "open": "Open the crates: {list}.",
+  "solution": "The crates that make it: {list}."
 }

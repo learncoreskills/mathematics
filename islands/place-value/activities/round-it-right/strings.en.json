@@ -1,3 +1,10 @@
 {
-  "label": "Round It Right"
+  "label": "Round It Right",
+  "description": "Spot the wrongly rounded number on the tide board and fix it.",
+  "intro": "Plouf checks the tide board. One rounding is wrong: find it and fix it!",
+  "goal": "One line is wrong. Tap it, then type its nearest hundred.",
+  "praise": "Yes! The tide settles.",
+  "fine": "That line is right: {n} is nearest to its hundred. Look at the others.",
+  "fix": "{n} is between {a} and {b}. Which is nearer? Halfway goes up.",
+  "solution": "{n} rounds to {r}."
 }

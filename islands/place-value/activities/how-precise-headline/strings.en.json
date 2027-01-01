@@ -1,3 +1,23 @@
 {
-  "label": "How Precise Is the Headline?"
+  "label": "Too Exact Headline",
+  "description": "Find the headlines that claim more figures than their source knows.",
+  "intro": "Plouf is the editor. A headline must not claim more figures than its source knows. Zeros at the end of a whole number only hold places.",
+  "goal": "Tap each headline that is too exact, then type its trimmed number.",
+  "lens": "Source good to {k} figures",
+  "lens1": "Source good to 1 figure",
+  "smudge": "The extra figures are smudged out: count only the figures the source knows.",
+  "solution": "Too exact: {list}.",
+  "h0": "{n} people watched the parade",
+  "h1": "The new bridge is {n} m long",
+  "h2": "{n} fish counted in the harbour",
+  "h3": "The old crane weighs {n} kg",
+  "h4": "{n} tiles cover the square",
+  "h5": "The race was won in {n} s",
+  "h6": "{n} visitors climbed the tower",
+  "h7": "The lighthouse is {n} m tall",
+  "h8": "The city drank {n} L of juice",
+  "h9": "{n} boats passed the lock",
+  "h10": "The giant melon weighs {n} kg",
+  "h11": "The ferry sailed {n} km",
+  "h12": "{n} seagulls live on the pier"
 }

@@ -1,3 +1,11 @@
 {
-  "label": "Le piège du décalage ou du zéro"
+  "label": "Entier ou à virgule ?",
+  "description": "Plouf lâche des cartes dans deux toboggans : cubes entiers, ou cubes coupés avec une virgule.",
+  "intro": "Plouf lâche des cartes dans deux toboggans : cubes entiers, ou cubes coupés avec une virgule.",
+  "goal": "Trie les cartes. Nombre entier, ou nombre à virgule ?",
+  "whole": "▇ Entier",
+  "point": "◪ À virgule",
+  "praise": "Oui ! L'eau coule.",
+  "slid": "Déplace les chiffres : {list}.",
+  "solution": "{list}."
 }

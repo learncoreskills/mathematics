@@ -1,3 +1,10 @@
 {
-  "label": "Cartes de valeur des chiffres"
+  "label": "Cartes de valeur des chiffres",
+  "description": "Range les conteneurs selon la valeur de leur chiffre peint.",
+  "intro": "Plouf veut d'abord le plus lourd. Touche les conteneurs dans l'ordre !",
+  "goal": "Touche les conteneurs selon la valeur du chiffre peint, de la plus grande à la plus petite.",
+  "why": "Regarde la place de chaque chiffre peint. Ses blocs montrent sa valeur.",
+  "solution": "Valeurs peintes, de la plus grande à la plus petite : {s}.",
+  "praise": "Oui ! Plouf ! Les grues les soulèvent à tour de rôle.",
+  "aria": "Conteneur {n}, chiffre peint {d} à la place des {p}"
 }

@@ -1,3 +1,13 @@
 {
-  "label": "Zoom sur la droite des décimaux"
+  "label": "Zoom et ancre",
+  "intro": "Zoome sur la droite, déplace l'ancre et pose-la sur le nombre.",
+  "goal": "Pose l'ancre sur {v}. Touche 🔍 sous une partie pour zoomer, puis déplace l'ancre.",
+  "zoom": "Zoomer sur la partie {i}",
+  "out": "Dézoomer",
+  "left": "Ancre à gauche",
+  "right": "Ancre à droite",
+  "praise": "Oui ! Plouf ! L'ancre tient.",
+  "look": "Voici la partie de la droite qui contient {v}.",
+  "solution": "L'ancre va sur {v}.",
+  "description": "Zoome sur la droite, déplace l'ancre et pose-la sur le nombre."
 }

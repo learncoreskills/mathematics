@@ -1,3 +1,15 @@
 {
-  "label": "Digit Slider Machine"
+  "label": "Fill the Machine Log",
+  "description": "The mill follows one rule. Plouf needs the log filled in!",
+  "intro": "The mill follows one rule. Plouf needs the log filled in!",
+  "goal": "The mill does {r}. Tap a blank and fill the log.",
+  "input": "Input",
+  "output": "Output",
+  "praise": "Yes! The log is closed.",
+  "slide": "{r} moves every digit {k} column(s) to the {side}. Zeros only fill empty places.",
+  "left": "left",
+  "right": "right",
+  "before": "in",
+  "after": "out",
+  "solution": "Blanks: {list}."
 }

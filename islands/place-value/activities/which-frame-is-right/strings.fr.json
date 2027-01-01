@@ -1,4 +1,11 @@
 {
   "label": "Quel cadre est le bon ?",
-  "description": "On te montre un nombre. Trouve le cadre de dix qui a exactement ce nombre de jetons."
+  "intro": "Plouf montre un nombre. Trouve les bons radeaux !",
+  "description": "Touche chaque radeau de dix fenêtres qui montre le nombre.",
+  "goal": "Touche chaque radeau avec {n} fenêtres allumées.",
+  "goalDark": "Touche chaque radeau avec {n} fenêtres éteintes.",
+  "raft": "Radeau {n}",
+  "solution": "Regarde les radeaux entourés en vert.",
+  "praise": "Oui ! Plouf ! Les radeaux naviguent.",
+  "why": "Compte avec moi. Il en faut {n}. Il peut y avoir un ou deux radeaux."
 }

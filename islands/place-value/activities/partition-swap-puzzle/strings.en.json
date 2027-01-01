@@ -1,4 +1,15 @@
 {
   "label": "Partition Swap Puzzle",
-  "description": "Trade a hundred or a ten to match the target pieces."
+  "description": "Find the missing plank that makes the split match the number.",
+  "intro": "A plank is missing on the jetty. Bring Plouf the right one!",
+  "goal": "Which plank fills the gap to make {n}?",
+  "h": "{v} hundreds",
+  "t": "{v} tens",
+  "o": "{v} ones",
+  "h1": "{v} hundred",
+  "t1": "{v} ten",
+  "o1": "{v} one",
+  "short": "Your split makes {v}: short of {n}.",
+  "over": "Your split makes {v}: over {n}.",
+  "solution": "The missing plank is {v}."
 }

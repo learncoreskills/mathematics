@@ -1,4 +1,12 @@
 {
   "label": "Bundle the Hundred",
-  "description": "Bundle loose sticks into tens, then ten tens into a hundred."
+  "description": "Add rods on the belt until the load is exactly the order.",
+  "intro": "Plouf runs the wrapping press. Send exactly what the order says!",
+  "goal": "Order: {n}. Add ten-rods until the load is exactly {n}, then wrap it.",
+  "ui_check": "Wrap it!",
+  "add": "+1 rod",
+  "back": "take back",
+  "over": "Counting by tens: {list}. That is {v}: too many.",
+  "under": "Counting by tens: {list}. That is {v}: not enough yet.",
+  "solution": "Ten-rods to add: {k}."
 }

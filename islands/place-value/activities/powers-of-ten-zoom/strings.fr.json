@@ -1,3 +1,12 @@
 {
-  "label": "Zoom sur les puissances de dix"
+  "label": "Le compteur de zooms",
+  "description": "Zoome sur un minuscule coquillage et écris sa taille avec une puissance de dix.",
+  "intro": "Plouf a trouvé un minuscule coquillage. Zoome, puis écris sa taille : un nombre fois une puissance de dix !",
+  "goal": "Zoome pour voir le coquillage, puis écris sa taille en notation scientifique.",
+  "zoomIn": "Zoom x10",
+  "zoomOut": "Dézoomer",
+  "zooms": "Zooms : {z}",
+  "times": "× 10 puissance",
+  "level": "Zoom {z} : une graduation vaut {v}",
+  "solution": "{v} = {k} × 10 puissance {e}."
 }

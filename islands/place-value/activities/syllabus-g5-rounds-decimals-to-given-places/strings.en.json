@@ -1,3 +1,16 @@
 {
-  "label": "Rounding Decimals"
+  "label": "Double Target Maker",
+  "intro": "Dial one number that fits both flags at once.",
+  "goal": "Make a number that rounds to both flags. Tap each column to set its digit.",
+  "goalSmall": "Make the SMALLEST number with three decimals that fits both flags.",
+  "goalBig": "Make the BIGGEST number with three decimals that fits both flags.",
+  "d1": "to 1 decimal place",
+  "d2": "to 2 decimal places",
+  "half": "A 5 rounds up.",
+  "praise": "Yes! Splash! Both flags rise.",
+  "fill": "Fill the columns first.",
+  "fail": "{v} rounds to {a} (1 place) and {b} (2 places).",
+  "edge": "{v} fits both flags, but it is not the one asked for.",
+  "solution": "For example {v}.",
+  "description": "Dial one number that fits both flags at once."
 }

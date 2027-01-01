@@ -1,3 +1,10 @@
 {
-  "label": "Round to Ten Hill"
+  "label": "Tip the Hill",
+  "description": "Pick the pebbles that make the ball roll to the right ten.",
+  "intro": "Plouf wants every ball to roll to his ten. Choose the missing digits!",
+  "goal": "Make {b} round to {r}. Tap every pebble that works.",
+  "praise": "Yes! The balls roll in.",
+  "extra": "{n} rolls to {r}, so that pebble does not work.",
+  "missed": "You missed one: {n} also rolls to {r}.",
+  "solution": "The pebbles that work: {list}."
 }

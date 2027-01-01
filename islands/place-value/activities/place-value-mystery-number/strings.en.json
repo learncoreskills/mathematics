@@ -1,4 +1,22 @@
 {
   "label": "Place Value Mystery Number",
-  "description": "Use the clues about its digits to find the hidden number."
+  "description": "Read the clue bottles and set the three dials to the hidden number.",
+  "intro": "Plouf fished out three clues. Open the treasure chest!",
+  "goal": "Open the bottles, then set the dials to the hidden number.",
+  "bottle": "Clue {k}: tap to read",
+  "worth_h": "The hundreds digit is worth {v}.",
+  "worth_t": "The tens digit is worth {v}.",
+  "worth_o": "The ones digit is worth {v}.",
+  "count_h": "Hundred flats needed: {c}.",
+  "count_t": "Ten-rods needed: {c}.",
+  "count_o": "Cubes needed: {c}.",
+  "zero_h": "There are no hundreds.",
+  "zero_t": "The tens place holds a zero.",
+  "zero_o": "The ones place holds a zero.",
+  "more": "The ones digit is the tens digit plus {k}.",
+  "less": "The ones digit is the tens digit minus {k}.",
+  "same": "The ones digit and the tens digit are the same.",
+  "sum": "The ones digit and the hundreds digit make {k} together.",
+  "fails": "This clue does not fit yet: your dials say {v}.",
+  "solution": "The number is {n}."
 }

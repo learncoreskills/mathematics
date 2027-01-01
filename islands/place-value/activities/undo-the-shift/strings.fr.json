@@ -1,3 +1,14 @@
 {
-  "label": "Annule le décalage"
+  "label": "Le chargeur de caisses",
+  "description": "Plouf range les briques de la péniche dans des caisses.",
+  "intro": "Plouf range les briques de la péniche dans des caisses.",
+  "goal": "Range {load} briques dans des caisses de {s}. Combien de caisses ?",
+  "goalMissing": "? caisses de {s} = {load}. Choisis la caisse et écris combien.",
+  "bricks": "{load} briques",
+  "crate": "Caisse de {s}",
+  "crates": "Caisses",
+  "praise": "Oui ! La péniche est vide.",
+  "total": "{k} caisses de {s} contiennent {got}. La péniche a {load}.",
+  "size": "Prends les caisses de {s} briques.",
+  "solution": "{k} caisses de {s}."
 }

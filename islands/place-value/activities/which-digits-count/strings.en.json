@@ -1,3 +1,8 @@
 {
-  "label": "Which Digits Count"
+  "label": "Sig Fig Bins",
+  "description": "Sort each number crate by how many significant figures it has.",
+  "intro": "Plouf stacks crates. Put each number in the bin that counts its significant figures!",
+  "goal": "How many significant figures? Tap a crate, then its bin.",
+  "count": "{n}: count from {d}, so {k}.",
+  "solution": "{list}."
 }

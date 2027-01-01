@@ -1,3 +1,11 @@
 {
-  "label": "Significant Figures Snap"
+  "label": "Cut and Snap",
+  "description": "Cut the plank after the right figure, then type the rounded number.",
+  "intro": "Plouf cuts long numbers. Choose where to cut, then type the rounded number!",
+  "goal": "Round {n} to {k} significant figures. Tap the cut, then type.",
+  "goal1": "Round {n} to 1 significant figure. Tap the cut, then type.",
+  "up": "The next digit is {d}: 5 or more goes up.",
+  "down": "The next digit is {d}: less than 5 stays.",
+  "cut": "Cut after digit {d}",
+  "solution": "Cut after {k} significant figures: {v}."
 }

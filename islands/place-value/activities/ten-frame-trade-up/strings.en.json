@@ -1,4 +1,11 @@
 {
   "label": "Trade Up for a Ten",
-  "description": "Fill a ten-frame by tapping the empty squares, then trade the full frame for a ten-rod."
+  "intro": "Plouf trades at the market. Find fair baskets!",
+  "description": "Tap every basket worth the same as Plouf's blocks.",
+  "goal": "Tap every basket worth the same as Plouf's blocks.",
+  "basket": "Basket {n}",
+  "solution": "The green baskets are worth {n}.",
+  "praise": "Yes! Splash! A fair trade.",
+  "why": "Basket {n} has {v}. Plouf holds {t}.",
+  "missing": "Good so far. Another basket is fair too."
 }

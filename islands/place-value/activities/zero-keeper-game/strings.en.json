@@ -1,4 +1,13 @@
 {
   "label": "Zero Keeper",
-  "description": "Decide when a zero must stay to hold an empty place."
+  "description": "Write the number and keep a zero in every empty place.",
+  "intro": "Plouf guards the zero buoy. Write each number with the buoys!",
+  "mat": "Write the number shown on the block mat.",
+  "mixed": "The columns moved! Write the number on the mat.",
+  "word": "Write: {w}.",
+  "h": "hundreds",
+  "t": "tens",
+  "o": "ones",
+  "built": "You wrote {v}. An empty place needs a zero, or the digits slide.",
+  "solution": "It is written {s}."
 }

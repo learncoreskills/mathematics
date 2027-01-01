@@ -1,3 +1,11 @@
 {
-  "label": "Expanded Form Builder"
+  "label": "Squash the Sum",
+  "description": "Plouf works the press. Squash the planks into one number plate!",
+  "intro": "Plouf works the press. Squash the planks into one number plate!",
+  "goal": "Squash the planks into one number. Type it on the pad.",
+  "praise": "Yes! The plate stamps.",
+  "lineup": "Line up by column: compare your digits with the planks.",
+  "planks": "planks",
+  "mine": "yours",
+  "solution": "The plate reads {n}."
 }

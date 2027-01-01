@@ -1,3 +1,17 @@
 {
-  "label": "Decimal Place Value Hundredths"
+  "label": "Shade the Grid",
+  "description": "Plouf fills the fountain basins. Pour in wholes, strips and small squares!",
+  "intro": "Plouf fills the fountain basins. Pour in wholes, strips and small squares!",
+  "goal": "Plouf asks for {n} buckets. Fill the basins.",
+  "tenths": "{n} tenths",
+  "hundredths": "{n} hundredths",
+  "mixed": "{w} wholes and {h} hundredths",
+  "one": "1 whole and {h} hundredths",
+  "whole": "wholes",
+  "strip": "strips",
+  "square": "small squares",
+  "basin": "Fountain basins",
+  "praise": "Yes! The fountain plays.",
+  "read": "Read it by place: wholes {w}, tenths {s}, hundredths {c}. That is {v}, not {n}.",
+  "solution": "It is {n}."
 }

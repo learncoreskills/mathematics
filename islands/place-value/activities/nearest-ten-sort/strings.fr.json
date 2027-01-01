@@ -1,3 +1,12 @@
 {
-  "label": "Trier à la dizaine la plus proche"
+  "label": "Trier à la dizaine la plus proche",
+  "description": "Verse chaque seau dans la cuve de la dizaine la plus proche.",
+  "intro": "Plouf pompe. Touche un seau, puis la cuve de la dizaine la plus proche !",
+  "goal": "Mets chaque seau dans la cuve de sa dizaine la plus proche.",
+  "half": "La moitié va vers le haut",
+  "bucket": "Seau {n}",
+  "tank": "Cuve {n}",
+  "why": "Regarde où se place {n} entre les deux dizaines.",
+  "solution": "{s}.",
+  "praise": "Oui ! Plouf ! Les cuves se remplissent."
 }

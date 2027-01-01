@@ -1,3 +1,23 @@
 {
-  "label": "Ten Power Match"
+  "label": "Zero Counter Wall",
+  "intro": "Count the zeros on the harbour wall and tie on the right power buoy.",
+  "goal": "Which power of ten matches the wall? Tap the zeros to count them if you like.",
+  "goalTimes": "Write the wall as a number times a power of ten.",
+  "lead": "Number in front",
+  "praise": "Yes! Splash! The buoy ties on.",
+  "unroll": "{p} means {list}, which is {v}.",
+  "one": "{p} means no × 10 at all: it is 1.",
+  "front": "Check the number in front of the × sign.",
+  "solution": "The wall is {p}.",
+  "w0": "one",
+  "w1": "ten",
+  "w2": "one hundred",
+  "w3": "one thousand",
+  "w4": "ten thousand",
+  "w5": "one hundred thousand",
+  "w6": "one million",
+  "w7": "ten million",
+  "w8": "one hundred million",
+  "w9": "one billion",
+  "description": "Count the zeros on the harbour wall and tie on the right power buoy."
 }

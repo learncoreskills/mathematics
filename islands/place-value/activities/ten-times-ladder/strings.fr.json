@@ -1,3 +1,12 @@
 {
-  "label": "L'échelle des fois dix"
+  "label": "L'échelle des multiples",
+  "description": "Deux lampes montrent le même chiffre. Combien de fois plus vaut l'une ?",
+  "intro": "Deux lampes montrent le même chiffre. Combien de fois plus vaut l'une ?",
+  "goal": "Le {d} de gauche vaut combien de fois le {d} de droite ?",
+  "goalDiv": "Le {d} de droite, c'est le {d} de gauche divisé par combien ?",
+  "climb": "Monter d'un barreau",
+  "down": "Descendre d'un barreau",
+  "praise": "Oui ! La lampe brille.",
+  "worth": "Le {d} de gauche vaut {a}. Le {d} de droite vaut {b}. Chaque colonne vers la gauche vaut 10 fois plus.",
+  "solution": "La réponse est {f}."
 }

@@ -1,3 +1,10 @@
 {
-  "label": "Mesure et chiffres significatifs"
+  "label": "Estimation express",
+  "description": "Arrondis chaque nombre à 1 chiffre significatif et estime le résultat.",
+  "intro": "Plouf veut une estimation rapide avant d'acheter des tuiles. Arrondis, puis estime !",
+  "goal": "Arrondis chaque nombre à 1 chiffre significatif, puis estime.",
+  "estimate": "Estimation",
+  "line": "{x} est entre {a} et {b} : plus près de {r}.",
+  "exact": "Exact : {v}",
+  "solution": "{a} {op} {b} = {v}."
 }

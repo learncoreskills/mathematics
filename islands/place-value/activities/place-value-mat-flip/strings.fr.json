@@ -1,4 +1,10 @@
 {
   "label": "Retourne le tableau",
-  "description": "Glisse des cartes-chiffres ou des blocs vers les dizaines et les unités du tapis."
+  "intro": "Plouf cache les panneaux des chiffres. Règle-les bien !",
+  "description": "Règle les dizaines et les unités selon les blocs.",
+  "goal": "Règle les deux panneaux pour écrire le nombre des blocs.",
+  "solution": "Le nombre est {n}.",
+  "praise": "Oui ! Plouf ! Les panneaux brillent.",
+  "why": "Les barres font {t} et les cubes font {o}.",
+  "whyTen": "Les barres font {t} et les cubes font {o}. 10 cubes font une barre de dix."
 }

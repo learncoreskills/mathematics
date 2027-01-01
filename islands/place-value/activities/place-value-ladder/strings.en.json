@@ -1,3 +1,10 @@
 {
-  "label": "Place-Value Ladder"
+  "label": "Label the Columns",
+  "description": "Hang the right power of ten on each place-value column.",
+  "intro": "Plouf hangs plates on the crane boom. Label every column!",
+  "goal": "Tap a tag, then a column. One plate is already hung.",
+  "goalDigit": "Here {d} is worth {v}. Tap a tag, then its column, for all columns.",
+  "column": "Column {n}",
+  "ten": "Each column is ten times the one on its right.",
+  "solution": "Left to right, powers of ten: {list}."
 }

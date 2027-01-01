@@ -1,4 +1,11 @@
 {
-  "label": "Ten and More",
-  "description": "See ten and some more, and pick the number from 11 to 19."
+  "label": "Crane Budget",
+  "intro": "Plouf works the crane. It can only lift a few pieces!",
+  "description": "Build a number with a limited number of blocks.",
+  "goal": "Build {n} with no more than {k} pieces.",
+  "plate": "No more than {k} pieces",
+  "solution": "Ten-rods: {t}. Cubes: {o}.",
+  "praise": "Yes! Splash! The floor is set.",
+  "value": "Your blocks make {v}, not {n}.",
+  "pieces": "The value is right, but {got} pieces is more than {k}. Trade 10 cubes for a ten-rod."
 }

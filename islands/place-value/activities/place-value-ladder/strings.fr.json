@@ -1,3 +1,10 @@
 {
-  "label": "L'échelle de la valeur de position"
+  "label": "Nomme les colonnes",
+  "description": "Accroche la bonne puissance de dix à chaque colonne.",
+  "intro": "Plouf accroche des plaques à la grue. Nomme chaque colonne !",
+  "goal": "Touche une étiquette, puis une colonne. Une plaque est déjà posée.",
+  "goalDigit": "Ici {d} vaut {v}. Touche une étiquette puis une colonne, pour toutes.",
+  "column": "Colonne {n}",
+  "ten": "Chaque colonne vaut dix fois celle de sa droite.",
+  "solution": "De gauche à droite, puissances de dix : {list}."
 }

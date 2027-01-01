@@ -1,3 +1,14 @@
 {
-  "label": "Decimal Place Value"
+  "label": "Fix the Decimal Sum",
+  "description": "One plank of the walk is rotten. Find it and build the right one!",
+  "intro": "One plank of the walk is rotten. Find it and build the right one!",
+  "goal": "One plank is wrong. Tap it, then build the right one.",
+  "top": "top",
+  "bottom": "Bottom number:",
+  "praise": "Yes! The walk holds.",
+  "plank": "That plank was fine. Check each place of the number.",
+  "value": "This place is worth {a}, but you built {b}.",
+  "right": "right",
+  "yours": "yours",
+  "solution": "The right plank is {p}."
 }

@@ -1,3 +1,23 @@
 {
-  "label": "Quelle précision pour un titre ?"
+  "label": "Des titres trop précis",
+  "description": "Trouve les titres plus précis que leur source.",
+  "intro": "Plouf dirige le journal. Un titre ne doit pas annoncer plus de chiffres que sa source n'en connaît. Les zéros à la fin d'un entier ne font que tenir la place.",
+  "goal": "Touche chaque titre trop précis, puis tape le nombre raccourci.",
+  "lens": "Source sûre à {k} chiffres",
+  "lens1": "Source sûre à 1 chiffre",
+  "smudge": "Les chiffres en trop sont effacés : ne garde que ceux que la source connaît.",
+  "solution": "Trop précis : {list}.",
+  "h0": "{n} personnes ont vu le défilé",
+  "h1": "Le nouveau pont mesure {n} m",
+  "h2": "{n} poissons comptés dans le port",
+  "h3": "La vieille grue pèse {n} kg",
+  "h4": "{n} dalles couvrent la place",
+  "h5": "La course a été gagnée en {n} s",
+  "h6": "{n} visiteurs sont montés à la tour",
+  "h7": "Le phare mesure {n} m de haut",
+  "h8": "La ville a bu {n} L de jus",
+  "h9": "{n} bateaux ont franchi l'écluse",
+  "h10": "Le melon géant pèse {n} kg",
+  "h11": "Le bac a parcouru {n} km",
+  "h12": "{n} mouettes vivent sur la jetée"
 }

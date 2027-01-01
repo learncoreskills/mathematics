@@ -1,3 +1,15 @@
 {
-  "label": "Zero Placeholder Spot"
+  "label": "Zero Placeholder Spot",
+  "description": "Find the house with the asked zero and see what happens without it.",
+  "intro": "Plouf delivers post. Tap the right house, then type its number without that zero!",
+  "goal0": "Which house has no ones? Tap it, then type its number without that zero.",
+  "goal1": "Which house has no tens? Tap it, then type its number without that zero.",
+  "goal2": "Which house has no hundreds? Tap it, then type its number without that zero.",
+  "goalLead": "Which house has a zero you can remove without changing the number? Tap it, then type the number.",
+  "why": "Look at the columns: the empty one is dark.",
+  "whyLead": "A zero in front holds no place for any other digit.",
+  "gone": "Without the zero, digits on its left move down one place.",
+  "solution": "House {h}, then {v}.",
+  "praise": "Yes! Splash! The letter drops in.",
+  "house": "House {h}"
 }

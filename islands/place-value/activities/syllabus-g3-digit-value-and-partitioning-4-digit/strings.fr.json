@@ -1,3 +1,15 @@
 {
-  "label": "Valeur des chiffres et décomposition"
+  "label": "Décompose le nombre",
+  "description": "Pose des planches pour écrire le nombre comme une somme.",
+  "intro": "Plouf veut traverser. Pose les planches dont la somme fait le nombre !",
+  "goal": "Pose des planches dont la somme fait {n}.",
+  "p0": "{d} unités",
+  "p1": "{d} dizaines",
+  "p2": "{d} centaines",
+  "p3": "{d} milliers",
+  "why": "Tes planches font {v}, pas {n}. Compare les blocs.",
+  "yours": "Tes planches",
+  "want": "Le nombre",
+  "solution": "{s}.",
+  "praise": "Oui ! Plouf ! Plouf traverse le pont."
 }

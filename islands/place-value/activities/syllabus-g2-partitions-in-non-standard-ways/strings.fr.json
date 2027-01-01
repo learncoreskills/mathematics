@@ -1,4 +1,16 @@
 {
-  "label": "Décomposer de différentes façons",
-  "description": "Complète pour décomposer un nombre en dizaines et unités d'une autre façon."
+  "label": "Le trieur de nombres égaux",
+  "description": "Trie les caisses : lesquelles font le nombre et lesquelles non ?",
+  "intro": "Plouf pousse des caisses sur deux péniches. Chacune fait-elle le nombre ?",
+  "goal": "Mets chaque caisse sur la bonne péniche : fait-elle {n} ?",
+  "yes": "✔ fait {n}",
+  "no": "✖ ne fait pas",
+  "tens": "{v} dizaines",
+  "tens1": "1 dizaine",
+  "ones": "{v} unités",
+  "ones1": "1 unité",
+  "pile": "{a} {b}",
+  "back": "{b} et {a}",
+  "open": "Ouvre les caisses : {list}.",
+  "solution": "Les caisses qui le font : {list}."
 }

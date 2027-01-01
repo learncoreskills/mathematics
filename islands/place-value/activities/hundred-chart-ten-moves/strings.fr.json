@@ -1,4 +1,9 @@
 {
   "label": "Dix déplacements sur la table de cent",
-  "description": "Déplace-toi dans le tableau de 100 : une ligne fait dix de plus ou de moins."
+  "description": "Déplace le canard de dix de plus ou de moins sur le tableau.",
+  "intro": "Plouf annonce les déplacements. Touche le nénuphar où va le canard !",
+  "more": "Le canard est sur {n}. Touche le nénuphar qui vaut {k} de plus.",
+  "less": "Le canard est sur {n}. Touche le nénuphar qui vaut {k} de moins.",
+  "steps": "Dix petits pas depuis {a} : tu arrives à {b}. C'est une ligne.",
+  "solution": "Le canard va sur {n}."
 }

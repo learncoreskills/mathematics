@@ -1,3 +1,9 @@
 {
-  "label": "Adding & Subtracting 1, 10, 100, 1000"
+  "label": "Biggest Jump Race",
+  "description": "Order the boats by where their jumps take them.",
+  "intro": "Plouf starts the race from the buoy. Tap the boats, smallest result first!",
+  "goal": "All boats start at {n}. Tap them from the smallest result to the biggest.",
+  "why": "Compare the results place by place.",
+  "solution": "In order: {s}.",
+  "praise": "Yes! Splash! The flags go up in order."
 }

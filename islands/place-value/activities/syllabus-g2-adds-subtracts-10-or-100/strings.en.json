@@ -1,4 +1,9 @@
 {
-  "label": "Add & Subtract 10 or 100",
-  "description": "Add or subtract 10 in your head and notice which digit changes."
+  "label": "Mystery Number Machine",
+  "description": "Find the machine's rule, then use it: 10 or 100 more or less.",
+  "intro": "Plouf turns the water wheel. What does the machine do?",
+  "goal": "Find the rule, then type what comes out for {n}.",
+  "goalBack": "Find the rule. {n} came out: type what went in.",
+  "run": "With {r}, {a} gives {b}.",
+  "solution": "Rule {r}: {a} → {b}."
 }

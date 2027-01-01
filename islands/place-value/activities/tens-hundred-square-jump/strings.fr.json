@@ -1,4 +1,13 @@
 {
   "label": "Sauts de dix",
-  "description": "Touche chaque saut de dix sur le tableau de cent, puis dis sur quel nombre tu atterris."
+  "intro": "Plouf chevauche une grenouille sur les pierres. Saute de dix en dix !",
+  "description": "Saute de dix en dix sur le tableau de cent.",
+  "goal": "La grenouille est sur {s}. Touche la pierre d'arrivée après {k} sauts de dix.",
+  "goalBack": "La grenouille est sur {s}. Touche la pierre d'arrivée après {k} sauts de dix en arrière.",
+  "goalCount": "Combien de sauts de dix mènent la grenouille de {s} à {g} ?",
+  "frog": "Grenouille sur",
+  "jumps": "Sauts",
+  "solution": "La réponse est {n}.",
+  "praise": "Oui ! Plouf ! La grenouille arrive.",
+  "why": "Un saut par rangée : {list}."
 }

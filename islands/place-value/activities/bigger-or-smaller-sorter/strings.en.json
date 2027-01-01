@@ -1,3 +1,15 @@
 {
-  "label": "Bigger or Smaller Sorter"
+  "label": "Grow or Shrink?",
+  "intro": "Will the tide rise or fall? Sort each calculation without a calculator!",
+  "goal": "Is the answer bigger or smaller than the first number? Put each card on a boat.",
+  "goalSame": "Bigger, smaller or the same size as the first number? Put each card on a boat.",
+  "up": "▲ Bigger",
+  "down": "▼ Smaller",
+  "same": "= Same",
+  "calc": "Card",
+  "result": "Result",
+  "praise": "Yes! Splash! The tide follows you.",
+  "look": "Work each one: × 0.1 is the same as ÷ 10, and ÷ 0.1 is the same as × 10.",
+  "solution": "{list}.",
+  "description": "Will the tide rise or fall? Sort each calculation without a calculator!"
 }

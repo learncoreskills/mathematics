@@ -1,4 +1,9 @@
 {
-  "label": "Ajouter ou retirer 10 ou 100",
-  "description": "Ajoute ou retire 10 de tête et remarque quel chiffre change."
+  "label": "La machine à nombres mystère",
+  "description": "Trouve la règle de la machine, puis sers-t'en : 10 ou 100 de plus ou de moins.",
+  "intro": "Plouf tourne la roue à eau. Que fait la machine ?",
+  "goal": "Trouve la règle, puis tape ce qui sort pour {n}.",
+  "goalBack": "Trouve la règle. {n} est sorti : tape ce qui est entré.",
+  "run": "Avec {r}, {a} donne {b}.",
+  "solution": "Règle {r} : {a} → {b}."
 }

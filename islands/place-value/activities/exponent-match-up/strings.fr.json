@@ -1,3 +1,8 @@
 {
-  "label": "Associer les exposants"
+  "label": "Les paires de puissances",
+  "description": "Associe chaque puissance de dix à son nombre.",
+  "intro": "Plouf éclate les bulles jumelles. Associe chaque puissance à son nombre !",
+  "goal": "Touche une puissance, puis son nombre.",
+  "unroll": "10 puissance {e}, c'est 1 divisé par 10, {k} fois : {v}.",
+  "solution": "{list}."
 }

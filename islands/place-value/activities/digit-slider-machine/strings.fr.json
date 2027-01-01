@@ -1,3 +1,15 @@
 {
-  "label": "La machine à curseurs"
+  "label": "Le carnet du moulin",
+  "description": "Le moulin suit une règle. Plouf a besoin d'un carnet complet !",
+  "intro": "Le moulin suit une règle. Plouf a besoin d'un carnet complet !",
+  "goal": "Le moulin fait {r}. Touche une case vide et remplis le carnet.",
+  "input": "Entrée",
+  "output": "Sortie",
+  "praise": "Oui ! Le carnet est rempli.",
+  "slide": "{r} déplace chaque chiffre de {k} rang(s) vers la {side}. Les zéros ne remplissent que les rangs vides.",
+  "left": "gauche",
+  "right": "droite",
+  "before": "entrée",
+  "after": "sortie",
+  "solution": "Les cases : {list}."
 }

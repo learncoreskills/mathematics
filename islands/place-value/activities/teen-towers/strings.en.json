@@ -1,4 +1,13 @@
 {
   "label": "Teen Towers",
-  "description": "Stack a ten-rod and add loose cubes. The tower says its number, from 11 to 19."
+  "intro": "Plouf checks the towers. One is wrong!",
+  "description": "Find the wrong block tower and fix it.",
+  "goal": "One tower does not match its flag. Tap it and fix it.",
+  "tower": "Tower with flag {n}",
+  "rod": "Ten-rod",
+  "cube": "Cube",
+  "solution": "The wrong tower must make {n}.",
+  "praise": "Yes! Splash! All the flags flutter.",
+  "fine": "That tower already matches {n}. Look for another.",
+  "why": "It was built as {s}. Now it makes {v}, and the flag says {n}."
 }

@@ -1,3 +1,15 @@
 {
-  "label": "Plus grand ou plus petit"
+  "label": "Plus grand ou plus petit ?",
+  "intro": "La marée va-t-elle monter ou descendre ? Trie chaque calcul sans calculatrice !",
+  "goal": "Le résultat est-il plus grand ou plus petit que le premier nombre ? Pose chaque carte sur un bateau.",
+  "goalSame": "Plus grand, plus petit ou pareil que le premier nombre ? Pose chaque carte sur un bateau.",
+  "up": "▲ Plus grand",
+  "down": "▼ Plus petit",
+  "same": "= Pareil",
+  "calc": "Carte",
+  "result": "Résultat",
+  "praise": "Oui ! Plouf ! La marée te suit.",
+  "look": "Calcule : × 0,1 revient à ÷ 10, et ÷ 0,1 revient à × 10.",
+  "solution": "{list}.",
+  "description": "La marée va-t-elle monter ou descendre ? Trie chaque calcul sans calculatrice !"
 }

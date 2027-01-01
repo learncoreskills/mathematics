@@ -1,3 +1,15 @@
 {
-  "label": "Decimal Order Duel"
+  "label": "Decimal Duel",
+  "intro": "Two water tanks, no clock. Find where the numbers first differ.",
+  "goalBig": "Tap the first column where they differ, then crown the bigger number.",
+  "goalSmall": "Tap the first column where they differ, then crown the SMALLER number.",
+  "none": "No column differs",
+  "same": "Same",
+  "tank": "Tank {t}",
+  "praise": "Yes! Splash! The winner spouts.",
+  "look": "Compare column by column from the left. An empty column counts as 0.",
+  "solution": "{a} and {b}: {why}.",
+  "first": "they first differ in the {col} column",
+  "equal": "they are equal",
+  "description": "Two water tanks, no clock. Find where the numbers first differ."
 }

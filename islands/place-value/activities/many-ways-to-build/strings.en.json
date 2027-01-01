@@ -1,4 +1,17 @@
 {
   "label": "Many Ways to Build",
-  "description": "Build the same number with different piles of hundreds, tens and ones."
+  "description": "Build the same number in different ways with flats, rods and cubes.",
+  "intro": "Plouf wants different houses for the same number. Build and hang them!",
+  "two": "Build {n} in 2 different ways. Hang each one.",
+  "three": "Build {n} in 3 different ways. Hang each one.",
+  "norods": "Build {n} in 3 ways. One must have no ten-rods.",
+  "many": "Build {n} in 3 ways. One must have more than 10 cubes.",
+  "hang": "🖼 Hang it",
+  "frame": "Frame {k}",
+  "value": "Your frames are worth {list}.",
+  "twin": "Two frames are twins: change one.",
+  "count": "Hang {k} builds.",
+  "rule": "Look at the request again: one build is special.",
+  "solution": "For example: {list}.",
+  "build": "flats {h} + rods {t} + cubes {o}"
 }

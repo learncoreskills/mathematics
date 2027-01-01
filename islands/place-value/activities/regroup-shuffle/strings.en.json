@@ -1,4 +1,14 @@
 {
   "label": "Regroup Shuffle",
-  "description": "Change a ten into ones and keep the number the same."
+  "description": "Break rods into cubes and keep the number the same.",
+  "intro": "Plouf wants a new pile for the same number. Break and tie!",
+  "goal": "Show {n} with {k} tens. Then type how many cubes.",
+  "goalOne": "Show {n} with 1 ten. Then type how many cubes.",
+  "goalBare": "{n} = {k} tens and how many ones?",
+  "goalBareOne": "{n} = 1 ten and how many ones?",
+  "brk": "Break a rod",
+  "tie": "Tie 10 cubes",
+  "rods": "Tens to use: {k}.",
+  "value": "Tens: {k}, so {a}. {a} and {c} make {v}, not {n}.",
+  "solution": "Tens: {k}, ones: {o}."
 }

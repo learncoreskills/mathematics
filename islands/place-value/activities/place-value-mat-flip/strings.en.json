@@ -1,4 +1,10 @@
 {
   "label": "Place-Value Mat Flip",
-  "description": "Drag digit cards or blocks to the tens and ones slots of the mat."
+  "intro": "Plouf covers the digit boards. Set them right!",
+  "description": "Set the tens and ones boards to match the blocks.",
+  "goal": "Set the two boards to write the number of blocks.",
+  "solution": "The number is {n}.",
+  "praise": "Yes! Splash! The boards glow.",
+  "why": "The rods make {t} and the cubes make {o}.",
+  "whyTen": "The rods make {t} and the cubes make {o}. 10 cubes make a ten-rod."
 }

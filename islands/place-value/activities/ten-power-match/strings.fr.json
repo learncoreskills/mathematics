@@ -1,3 +1,23 @@
 {
-  "label": "Association des puissances de dix"
+  "label": "Le mur des zéros",
+  "intro": "Compte les zéros du mur du port et accroche la bonne bouée puissance.",
+  "goal": "Quelle puissance de dix correspond au mur ? Touche les zéros pour les compter si tu veux.",
+  "goalTimes": "Écris le mur comme un nombre multiplié par une puissance de dix.",
+  "lead": "Nombre devant",
+  "praise": "Oui ! Plouf ! La bouée est accrochée.",
+  "unroll": "{p} veut dire {list}, soit {v}.",
+  "one": "{p} veut dire aucun × 10 : cela vaut 1.",
+  "front": "Vérifie le nombre devant le signe ×.",
+  "solution": "Le mur vaut {p}.",
+  "w0": "un",
+  "w1": "dix",
+  "w2": "cent",
+  "w3": "mille",
+  "w4": "dix mille",
+  "w5": "cent mille",
+  "w6": "un million",
+  "w7": "dix millions",
+  "w8": "cent millions",
+  "w9": "un milliard",
+  "description": "Compte les zéros du mur du port et accroche la bonne bouée puissance."
 }

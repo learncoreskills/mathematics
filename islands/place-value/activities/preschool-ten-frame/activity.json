@@ -1,8 +1,8 @@
 {
   "id": "preschool-ten-frame",
-  "version": "3.0.0",
+  "version": "4.0.0",
   "interfaceVersion": 1,
-  "format": "choice",
+  "format": "game",
   "grade": "K",
   "competencyIds": [
     "math.number-sense.preschool-ten-frame"
@@ -10,9 +10,20 @@
   "tiers": [
     1,
     2,
-    3,
-    4,
-    5
+    3
   ],
-  "icon": "🟦"
+  "icon": "🟦",
+  "defaults": {
+    "questionCount": 10
+  },
+  "estimatedMinutes": 7,
+  "game": {
+    "protocol": 1,
+    "world": "blockopolis",
+    "variant": "k",
+    "languages": [
+      "en",
+      "fr"
+    ]
+  }
 }

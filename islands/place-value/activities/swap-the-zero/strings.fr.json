@@ -1,4 +1,15 @@
 {
-  "label": "Échanger le zéro",
-  "description": "Vois ce qui arrive à un nombre quand son zéro change de place."
+  "label": "Échange le zéro",
+  "description": "Échange les tuiles jusqu'à montrer le nombre demandé.",
+  "intro": "Plouf a mélangé les tuiles. Échange-les deux par deux !",
+  "pic": "Échange les tuiles pour faire le nombre des blocs.",
+  "word": "Échange les tuiles pour faire : {w}.",
+  "big_t": "Fais le plus grand nombre avec la place des dizaines vide.",
+  "small_t": "Fais le plus petit nombre avec la place des dizaines vide.",
+  "big_o": "Fais le plus grand nombre avec la place des unités vide.",
+  "small_o": "Fais le plus petit nombre avec la place des unités vide.",
+  "yours": "Tes tuiles : {n}",
+  "want": "Demandé",
+  "look": "Tes tuiles font {n}. Regarde où est le zéro.",
+  "solution": "Les tuiles affichent {s}."
 }

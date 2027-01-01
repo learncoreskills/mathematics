@@ -1,3 +1,12 @@
 {
-  "label": "Thousand Block Stack"
+  "label": "Tallest Tower Rank",
+  "description": "Put the block towers in order from the smallest number to the largest.",
+  "intro": "Plouf wants the towers from smallest to largest. Look at the thousand blocks first!",
+  "goal": "Tap the towers from the smallest number to the largest.",
+  "tower": "Tower {n}",
+  "key": "Tap a tower again to take it back.",
+  "praise": "Yes! The water rises tower by tower.",
+  "all": "Tap every tower, from smallest to largest.",
+  "compare": "Compare the biggest blocks first. The first column that differs is the {col}.",
+  "solution": "In order: {list}."
 }

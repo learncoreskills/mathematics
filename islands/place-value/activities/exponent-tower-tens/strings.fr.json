@@ -1,3 +1,14 @@
 {
-  "label": "La tour des puissances de dix"
+  "label": "Empile les dizaines",
+  "intro": "Empile un étage × 10 pour chaque puissance de dix, puis donne la valeur en haut.",
+  "goal": "Empile les étages pour {e}, puis écris la valeur du sommet.",
+  "goalTimes": "Empile les étages pour {e}, puis écris la valeur du sommet.",
+  "goalValue": "Le sommet vaut {v}. Empile les étages qui y mènent depuis {k}.",
+  "add": "Ajouter un étage × 10",
+  "remove": "Enlever un étage",
+  "praise": "Oui ! Plouf ! La tour s'allume.",
+  "floors": "Chaque étage multiplie par 10. En montant : {list}.",
+  "value": "Tes étages sont bons. Compte en × 10 : {list}.",
+  "solution": "{f} étages : {v}.",
+  "description": "Empile un étage × 10 pour chaque puissance de dix, puis donne la valeur en haut."
 }

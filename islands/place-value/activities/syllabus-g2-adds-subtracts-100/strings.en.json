@@ -1,4 +1,9 @@
 {
-  "label": "Add & Subtract 100",
-  "description": "Add or subtract 100 in your head: only the hundreds digit changes."
+  "label": "Spot the Slip",
+  "description": "Find the wrong sums on the board and type the right numbers.",
+  "intro": "Plouf painted the board too fast. Fix his slips!",
+  "one": "One sum is wrong. Tap it and type the right number in the box.",
+  "some": "Find every wrong sum. Tap it and type the right number in the box.",
+  "check": "Look at the flats: 100 more or less changes only the hundreds.",
+  "solution": "Right numbers: {list}."
 }

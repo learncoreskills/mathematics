@@ -1,3 +1,16 @@
 {
-  "label": "Numération jusqu'au million"
+  "label": "Les nombres en millions",
+  "description": "Plouf annonce les grands nombres de la tour. Nomme-les ou écris-les !",
+  "intro": "Plouf annonce les grands nombres de la tour. Nomme-les ou écris-les !",
+  "goal": "Nomme le nombre du panneau. Touche les barques de mots dans l'ordre.",
+  "goalType": "Plouf annonce un nombre. Écris-le avec le pavé.",
+  "praise": "Oui ! Le grand panneau s'allume.",
+  "split": "Découpe le nombre en groupes : chaque barque va sous son groupe.",
+  "typed": "Remplis chaque groupe : millions, mille, unités. Un groupe vide demande des zéros.",
+  "millions": "millions",
+  "thousands": "mille",
+  "ones": "unités",
+  "yours": "toi",
+  "sign": "panneau",
+  "solution": "Le nombre est {n}."
 }

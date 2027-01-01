@@ -1,4 +1,13 @@
 {
   "label": "Ten-Rod Shop",
-  "description": "Drag ten-rods into the basket until the order matches. Only whole tens are sold."
+  "intro": "Plouf runs the beach shop. Pay with ten-rods!",
+  "description": "Pay for beach things with ten-rods.",
+  "pay": "This costs {a}. Put down the rods to pay.",
+  "part": "This costs {a}. You paid {p} already. Add the rest.",
+  "two": "Buy both: {a} and {b}. Put down the rods to pay.",
+  "change": "This costs {a}. You give 100. Put down the change.",
+  "paid": "Paid:",
+  "solution": "Ten-rods: {n}.",
+  "praise": "Yes! Splash! It is wrapped.",
+  "why": "Your blocks count {list}. We need {n}."
 }

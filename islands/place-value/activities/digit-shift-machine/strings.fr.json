@@ -1,3 +1,16 @@
 {
-  "label": "La machine à décaler"
+  "label": "Totaux jumeaux",
+  "intro": "Certains radeaux valent pareil. Mets les jumeaux sur la même plateforme !",
+  "goal": "Mets les radeaux de même valeur sur la même plateforme.",
+  "goalOdd": "Mets les jumeaux sur la même plateforme. Un radeau n'a pas de jumeau : il va sur la plateforme « intrus ».",
+  "p0": "Plateforme A",
+  "p1": "Plateforme B",
+  "p2": "Plateforme C",
+  "odd": "Intrus",
+  "raft": "Radeau",
+  "value": "Valeur",
+  "praise": "Oui ! Plouf ! Tous les jumeaux sont à l'abri.",
+  "look": "Voici ce que vaut chaque radeau. Les valeurs égales partagent une plateforme.",
+  "solution": "Jumeaux : {list}.",
+  "description": "Certains radeaux valent pareil. Mets les jumeaux sur la même plateforme !"
 }

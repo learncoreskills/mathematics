@@ -1,4 +1,15 @@
 {
   "label": "Puzzle de décomposition permutée",
-  "description": "Échange une centaine ou une dizaine pour obtenir les morceaux demandés."
+  "description": "Trouve la planche qui manque pour que le découpage fasse le nombre.",
+  "intro": "Il manque une planche au ponton. Apporte la bonne à Plouf !",
+  "goal": "Quelle planche bouche le trou pour faire {n} ?",
+  "h": "{v} centaines",
+  "t": "{v} dizaines",
+  "o": "{v} unités",
+  "h1": "{v} centaine",
+  "t1": "{v} dizaine",
+  "o1": "{v} unité",
+  "short": "Ton découpage fait {v} : il manque pour {n}.",
+  "over": "Ton découpage fait {v} : c'est plus que {n}.",
+  "solution": "La planche manquante est {v}."
 }

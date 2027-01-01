@@ -1,3 +1,10 @@
 {
-  "label": "Multiplier et diviser par 10, 100, 1 000"
+  "label": "Deux moulins en un",
+  "description": "Deux moulins à eau peuvent n'en faire qu'un. Plouf veut économiser un moulin !",
+  "intro": "Deux moulins à eau peuvent n'en faire qu'un. Plouf veut économiser un moulin !",
+  "goal": "Un seul moulin doit faire le même travail. Puis écris ce que devient {n}.",
+  "praise": "Oui ! Un seul moulin suffit.",
+  "output": "Sortie",
+  "run": "Passe {n} dans les moulins : {a}. Dans le tien : {b}.",
+  "solution": "Un moulin : {m}. Sortie : {o}."
 }

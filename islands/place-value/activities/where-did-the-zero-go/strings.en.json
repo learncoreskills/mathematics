@@ -1,3 +1,12 @@
 {
-  "label": "Where Did the Zero Go?"
+  "label": "Zero Count Forecast",
+  "description": "Guess how many digit lockers the answer needs, then fill them.",
+  "intro": "Plouf builds lockers before the tide. How many digits will the answer have?",
+  "goal": "{n} × {f}: choose the number of lockers, then fill in the answer.",
+  "goalMissing": "What number times {f} makes {p}? Choose the number of lockers, then fill it in.",
+  "lockers": "Lockers",
+  "praise": "Yes! The zeros float in.",
+  "count": "Count the lockers again. Times {f} moves every digit {z} columns to the left.",
+  "digits": "Right number of lockers. Times {f} moves every digit {z} columns to the left.",
+  "solution": "{n} × {f} = {p}."
 }

@@ -1,3 +1,21 @@
 {
-  "label": "How Precise Is Enough"
+  "label": "Precision Dial",
+  "intro": "Round as roughly as you can while still doing the job.",
+  "goal": "Turn the dial to the roughest rounding that stays within the allowed error, then type the rounded number.",
+  "length": "A plank of {v} m",
+  "crowd": "A crowd of {v} people",
+  "money": "An exchange gives €{v}",
+  "time": "A race time of {v} s",
+  "within": "Allowed error: {t}",
+  "nearest": "nearest {u}",
+  "rougher": "Rougher",
+  "finer": "Finer",
+  "your": "Your error: {e}",
+  "allowed": "Allowed: {t}",
+  "praise": "Yes! Splash! The plank fits.",
+  "rough": "Your rounding is too rough: the error is bigger than allowed.",
+  "fine": "That fits, but a rougher place also stays within the allowed error.",
+  "value": "The dial is right. Now round the number to that place.",
+  "solution": "Nearest {u}: {v}.",
+  "description": "Round as roughly as you can while still doing the job."
 }

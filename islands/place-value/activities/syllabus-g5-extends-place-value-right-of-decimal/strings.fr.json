@@ -1,3 +1,14 @@
 {
-  "label": "Numération après la virgule"
+  "label": "Répare la somme décimale",
+  "description": "Une planche du ponton est pourrie. Trouve-la et construis la bonne !",
+  "intro": "Une planche du ponton est pourrie. Trouve-la et construis la bonne !",
+  "goal": "Une planche est fausse. Touche-la, puis construis la bonne.",
+  "top": "haut",
+  "bottom": "Nombre du bas :",
+  "praise": "Oui ! Le ponton tient.",
+  "plank": "Cette planche était bonne. Vérifie chaque rang du nombre.",
+  "value": "Ce rang vaut {a}, mais tu as construit {b}.",
+  "right": "juste",
+  "yours": "toi",
+  "solution": "La bonne planche est {p}."
 }

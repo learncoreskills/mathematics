@@ -1,4 +1,12 @@
 {
   "label": "Digit Spotlight",
-  "description": "Tap the digit that is worth the amount you are asked for."
+  "description": "Build what the lit digit is worth with flats, rods and cubes.",
+  "intro": "Plouf aims his lamp at a digit. Build what it is worth!",
+  "goal": "Number {n}: build what the lit {d} is worth.",
+  "goalTwo": "Number {n}: build what both lit digits are worth together.",
+  "h": "hundreds",
+  "t": "tens",
+  "o": "ones",
+  "place": "The {d} is in the {p} place: it is worth {v}.",
+  "solution": "Build {v}."
 }

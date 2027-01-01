@@ -1,3 +1,10 @@
 {
-  "label": "Arrondis bien"
+  "label": "Arrondis bien",
+  "description": "Repère le nombre mal arrondi sur le panneau des marées et corrige-le.",
+  "intro": "Plouf vérifie le panneau des marées. Un arrondi est faux : trouve-le et corrige-le !",
+  "goal": "Une ligne est fausse. Touche-la, puis écris sa centaine la plus proche.",
+  "praise": "Oui ! La marée se calme.",
+  "fine": "Cette ligne est juste : {n} est bien arrondi à la centaine. Regarde les autres.",
+  "fix": "{n} est entre {a} et {b}. Quelle centaine est la plus proche ? À la moitié, on monte.",
+  "solution": "{n} s'arrondit à {r}."
 }
