@@ -1,4 +1,14 @@
 {
   "label": "Think of a Number",
-  "description": "Match each think-of-a-number riddle to the equation that hides inside it."
+  "intro": "Trilli reads minds! Turn the riddle into an equation and find the number.",
+  "description": "Turn a number riddle into an equation and solve it.",
+  "goal": "Build the equation with the tiles, then set n to the number.",
+  "c_start": "I think of a number n.",
+  "c_mul": "I multiply by {m}.",
+  "c_add": "I add {a}.",
+  "c_sub": "I take away {a}.",
+  "c_end": "I get {t}.",
+  "sol": "{e}, and n = {x}.",
+  "why_eq": "The number works. Write the clues in order in your equation.",
+  "why_n": "With {n}: {a}, then {b}. The riddle gets {t}."
 }

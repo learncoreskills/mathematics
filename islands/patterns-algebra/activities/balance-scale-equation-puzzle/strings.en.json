@@ -1,4 +1,12 @@
 {
-  "label": "Balance the Equation",
-  "description": "Keep the scale level by doing the opposite operation on both sides, then find n."
+  "label": "Table Scan",
+  "intro": "Turn the roller, open rows and find the n that gives the target.",
+  "goal": "In each table, open rows and choose the n that fits the equation. Tap an open row to choose it.",
+  "goal_few": "Open only 3 rows in each table, then tap a row to choose n.",
+  "up": "Up",
+  "down": "Down",
+  "left": "Rows to open: {n}",
+  "why_high": "n = {n} gives {v}, higher than {t}.",
+  "why_low": "n = {n} gives {v}, lower than {t}.",
+  "description": "Turn the roller, open rows and find the n that gives the target."
 }

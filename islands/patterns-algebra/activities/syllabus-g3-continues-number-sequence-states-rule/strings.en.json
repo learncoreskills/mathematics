@@ -1,3 +1,14 @@
 {
-  "label": "Number Sequences & Rules"
+  "label": "Number Sequences & Rules",
+  "intro": "Light the lanterns all the way to the glowing target.",
+  "goal": "Fill the lanterns up to the target {t}. Do they land on it or jump over it?",
+  "guess": "Your guess:",
+  "yes_": "yes",
+  "no_": "no",
+  "lands": "lands on it",
+  "over": "jumps over it",
+  "rule_up": "Add {d} each time.",
+  "rule_down": "Take away {d} each time.",
+  "look": "Your last lantern is {a}. Compare it with {t}.",
+  "description": "Light the lanterns all the way to the glowing target."
 }

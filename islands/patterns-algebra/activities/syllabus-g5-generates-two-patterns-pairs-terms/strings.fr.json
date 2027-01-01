@@ -1,3 +1,9 @@
 {
-  "label": "Deux suites, termes appariés"
+  "label": "Les deux allées",
+  "intro": "Trilli et un oiseau d'ombre sautent côte à côte, chacun avec sa règle.",
+  "goal": "Tape les trois couples suivants, jusqu'au 6e.",
+  "trilli": "Trilli",
+  "bird": "Ombre",
+  "why": "Cette allée ajoute {s} à chaque saut. Regarde le saut {n}.",
+  "description": "Trilli et un oiseau d'ombre sautent côte à côte, chacun avec sa règle."
 }

@@ -1,3 +1,14 @@
 {
-  "label": "Suites de nombres et règles"
+  "label": "Suites de nombres et règles",
+  "intro": "Allume les lanternes jusqu'à la cible qui brille.",
+  "goal": "Remplis les lanternes jusqu'à la cible {t}. Tombent-elles dessus ou sautent-elles par-dessus ?",
+  "guess": "Ton avis :",
+  "yes_": "oui",
+  "no_": "non",
+  "lands": "tombe dessus",
+  "over": "saute par-dessus",
+  "rule_up": "Ajoute {d} à chaque fois.",
+  "rule_down": "Enlève {d} à chaque fois.",
+  "look": "Ta dernière lanterne est {a}. Compare-la avec {t}.",
+  "description": "Allume les lanternes jusqu'à la cible qui brille."
 }

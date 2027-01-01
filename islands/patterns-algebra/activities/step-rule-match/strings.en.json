@@ -1,3 +1,7 @@
 {
-  "label": "Step Rule Match"
+  "label": "Step Rule Match",
+  "intro": "Each leaf has a number strip. Float it to the post with its rule.",
+  "description": "Match each number strip with its jumping rule.",
+  "goal": "Tap a strip, then tap the post with its rule.",
+  "look": "Look at the jumps of {strip}."
 }

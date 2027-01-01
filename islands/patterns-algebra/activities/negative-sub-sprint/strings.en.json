@@ -1,4 +1,14 @@
 {
-  "label": "Negative Sub Sprint",
-  "description": "Put negative numbers into expressions and fill in each step with the right signs."
+  "label": "Number Line Walker",
+  "intro": "Trilli guides the walker along the organ keys. Walk to the result of each step and mark it.",
+  "description": "Walk a number line to the result of each step with negative numbers.",
+  "goal": "Walk to each step's result and press Mark.",
+  "step": "Step {n}",
+  "mark": "Mark",
+  "undo": "Remove mark",
+  "at": "Walker at {v}",
+  "why": "{how}",
+  "jumps": "{m} jumps of {a} from 0 land on {r}.",
+  "add": "From {from}, {op} lands on {r}.",
+  "solution": "The marks are {list}."
 }

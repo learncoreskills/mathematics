@@ -1,3 +1,15 @@
 {
-  "label": "Balance the Scale"
+  "label": "Mystery Weight",
+  "intro": "A sack hides a weight. Take matching weights off both pans and find it.",
+  "description": "Find the weight hidden in the sack on a balance scale.",
+  "goal": "How heavy is the sack? Lift matching weights from both pans, then type its weight.",
+  "goal_lost": "The sack lost some weight. Tap the take-away tag to put it back on the other side, then type the sack's weight.",
+  "left": "Left weight",
+  "right": "Right weight",
+  "split": "Break a big weight",
+  "differ": "Lift two weights that are the same. Break a big one first.",
+  "no_split": "There is nothing to break.",
+  "heavy": "A sack of {v} is too heavy. The scale tips.",
+  "light": "A sack of {v} is too light. The scale tips.",
+  "solution": "The sack weighs {x}."
 }

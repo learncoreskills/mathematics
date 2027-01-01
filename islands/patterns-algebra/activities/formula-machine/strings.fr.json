@@ -1,4 +1,8 @@
 {
   "label": "La machine à formules",
-  "description": "Mets des valeurs dans une formule comme P = 2 × (l + w) et lis le résultat."
+  "intro": "Mets les valeurs dans la machine à formules, puis calcule chaque étape.",
+  "goal": "Remplis les cases des lettres, puis tape chaque étape.",
+  "why_slot": "Chaque lettre prend sa propre valeur.",
+  "why": "Compte le dessin pour {s}.",
+  "description": "Mets les valeurs dans la machine à formules, puis calcule chaque étape."
 }

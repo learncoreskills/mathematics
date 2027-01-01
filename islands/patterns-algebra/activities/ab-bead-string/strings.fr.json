@@ -1,15 +1,11 @@
 {
   "label": "Le collier de perles AB",
-  "ui.title.alg.beads": "Le rythme des perles",
-  "q.beads": "Continue le rythme. Enfile encore {n} perles.",
-  "beads.string": "Le collier",
-  "beads.bowl": "Le bol de perles",
-  "beads.spot": "place vide",
-  "reason.same-twice": "Les perles AB jouent chacune leur tour. Une sorte, puis l'autre.",
-  "reason.wrong-start": "Regarde la dernière perle du collier. C'est au tour de l'autre.",
-  "reason.other-bead": "Ce collier a seulement deux sortes de perles. Trouve-les sur le fil.",
-  "hint.1": "Nomme chaque perle à voix haute, depuis le début.",
-  "hint.2": "Tape le rythme : deux perles, puis les deux mêmes encore.",
-  "hint.3": "Montre la dernière perle. Prends l'autre du duo. Continue chacune son tour.",
-  "description": "Enfile les perles qui manquent pour continuer la suite."
+  "intro": "Trilli fait un collier. Les perles se relaient.",
+  "description": "Enfile les perles qui manquent pour continuer la suite.",
+  "goal": "Continue le rythme. Enfile les perles.",
+  "bead": "perle {shape} {color} {size}",
+  "size_big": "grande",
+  "size_small": "petite",
+  "why": "Regarde les perles déjà là. Elles se relaient.",
+  "solution": "Les deux perles se relaient."
 }

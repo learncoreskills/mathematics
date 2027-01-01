@@ -1,4 +1,9 @@
 {
-  "label": "Machine in Reverse",
-  "description": "Read the output of a machine and work back to the input by undoing each step."
+  "label": "Return Track",
+  "intro": "The parcel went through the machine. Build the track that brings it home.",
+  "description": "Undo each step of a machine to find the input.",
+  "goal": "Put the opposite steps on the return track, then type the number that went in.",
+  "sol": "Back: {back}. The number was {x}.",
+  "why_miss": "Your number goes {path}, not {out}.",
+  "why_ops": "Undo the last step first, with the opposite operation."
 }

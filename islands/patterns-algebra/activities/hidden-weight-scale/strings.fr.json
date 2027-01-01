@@ -1,3 +1,15 @@
 {
-  "label": "Hidden weight scale"
+  "label": "Le poids mystère",
+  "intro": "Un sac cache un poids. Enlève les mêmes poids des deux côtés et trouve-le.",
+  "description": "Trouve le poids caché dans le sac sur une balance.",
+  "goal": "Combien pèse le sac ? Enlève les mêmes poids des deux plateaux, puis écris son poids.",
+  "goal_lost": "Le sac a perdu du poids. Touche l'étiquette « moins » pour le remettre de l'autre côté, puis écris le poids du sac.",
+  "left": "Poids de gauche",
+  "right": "Poids de droite",
+  "split": "Casser un gros poids",
+  "differ": "Enlève deux poids pareils. Casse d'abord un gros poids.",
+  "no_split": "Il n'y a rien à casser.",
+  "heavy": "Un sac de {v} est trop lourd. La balance penche.",
+  "light": "Un sac de {v} est trop léger. La balance penche.",
+  "solution": "Le sac pèse {x}."
 }

@@ -1,3 +1,13 @@
 {
-  "label": "Pattern Machine"
+  "label": "Machine Duel",
+  "intro": "Two machines race to the flag. Who gets there first?",
+  "description": "Count the turns of two machines and find the winner.",
+  "goal": "How many turns to reach or pass {f}? Then pick who is first.",
+  "card": "starts at {a}, adds {d}",
+  "turns": "turns",
+  "first_a": "A first",
+  "first_b": "B first",
+  "tie": "Tie",
+  "why": "Look at the printed strips and count the numbers.",
+  "solution": "A needs {a} turns, B needs {b}."
 }

@@ -1,3 +1,9 @@
 {
-  "label": "Rule Detective"
+  "label": "Rule Detective",
+  "intro": "Six chime stones, and one is carved wrong. Find it and fix it.",
+  "description": "Find the broken number in the pattern, fix it and name the rule.",
+  "goal": "Tap the wrong stone, type its right number and pick the rule.",
+  "rule": "The rule",
+  "right_number": "The right number",
+  "uneven": "Look at the jumps: two of them are not like the others. Check the stone, the number and the rule."
 }

@@ -1,3 +1,13 @@
 {
-  "label": "Machines à fonctions"
+  "label": "Machines à fonctions",
+  "intro": "Trilli met des boules de fruits dans la machine. Dis ce qui sort.",
+  "goal": "La machine fait {s}. Touche chaque case vide et écris le nombre.",
+  "goal_back": "La machine fait {s}. Remplis chaque case. L'une demande ce qui est ENTRÉ.",
+  "in": "Entrée",
+  "out": "Sortie",
+  "times": "Repasse {x} : {k} paquets de {x}.",
+  "back_times": "{k} paquets égaux font {o}. Combien dans un paquet ?",
+  "other": "Repasse {x} : pars de {x}, puis {s}.",
+  "back_other": "Un nombre {s} donne {o}. Fais le chemin à l'envers.",
+  "description": "Trilli met des boules de fruits dans la machine. Dis ce qui sort."
 }

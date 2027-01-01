@@ -1,4 +1,15 @@
 {
-  "label": "Des mots aux lettres",
-  "description": "Associe une phrase comme « 5 de plus qu'un nombre » à l'expression avec une lettre."
+  "label": "Les sacs de billes",
+  "intro": "Un sac marqué n cache des billes. Construis ce que dit chaque phrase.",
+  "goal": "Construis la phrase avec le sac n, les billes et les signes.",
+  "p_more": "{k} de plus qu'un nombre",
+  "p_times": "{k} fois un nombre",
+  "p_less": "{k} de moins qu'un nombre",
+  "p_shared": "un nombre partagé en {k}",
+  "p_twice": "{k} de plus que le double d'un nombre",
+  "p_under": "{k} de moins que le double d'un nombre",
+  "words": "La phrase",
+  "yours": "Ton plateau",
+  "why": "Avec {n} billes dans le sac, les deux ne donnent pas pareil.",
+  "description": "Un sac marqué n cache des billes. Construis ce que dit chaque phrase."
 }

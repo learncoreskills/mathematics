@@ -1,3 +1,13 @@
 {
-  "label": "Équilibrer la boîte mystère"
+  "label": "La boîte à barres",
+  "intro": "Construis la phrase avec des barres, puis trouve la valeur d'une boîte.",
+  "description": "Recopie une phrase à trou avec des barres et trouve la valeur de la boîte.",
+  "goal": "Construis la phrase sous la barre du total, puis écris la valeur de la boîte.",
+  "ask": "Une boîte □ =",
+  "remove": "Enlever {p}",
+  "why_copy": "Ta barre ne dit pas encore la même phrase.",
+  "why_empty": "Écris aussi la valeur de la boîte.",
+  "why_long": "Avec cette valeur, ta barre est trop longue.",
+  "why_short": "Avec cette valeur, ta barre est trop courte.",
+  "solution": "{s}, donc □ = {x}."
 }

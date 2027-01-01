@@ -1,3 +1,12 @@
 {
-  "label": "One-Step Equations"
+  "label": "Mend the Working",
+  "intro": "A page of working has a mistake. Find the broken line and mend it.",
+  "goal": "Tap the first wrong line, then choose the right sign, x and the check.",
+  "answer": "answer",
+  "check": "check",
+  "why_line": "Read from the top: which line is the first one that is wrong?",
+  "why_op": "To undo the sign, use the opposite one.",
+  "why_x": "Put x = {x} back: {s} = {v}, not {b}.",
+  "why_check": "Work out the left side with your x for the check.",
+  "description": "A page of working has a mistake. Find the broken line and mend it."
 }

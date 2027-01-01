@@ -1,3 +1,9 @@
 {
-  "label": "Algebraic Substitution"
+  "label": "Fence the Field",
+  "intro": "Read the sign, set the two sides of the garden and find the fence length.",
+  "goal": "Set the sides from the sign, then type the fence total P.",
+  "plot": "Garden plot",
+  "why_side": "Look at the sign again: one side has the wrong length.",
+  "why_sum": "Walk all four sides: {l} + {w} + {l} + {w}.",
+  "description": "Read the sign, set the two sides of the garden and find the fence length."
 }

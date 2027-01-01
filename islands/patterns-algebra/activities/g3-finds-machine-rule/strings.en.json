@@ -1,3 +1,12 @@
 {
-  "label": "Find the Machine Rule"
+  "label": "Find the Machine Rule",
+  "intro": "The machine is covered. Work out its rule from what goes in and out.",
+  "goal": "Set the sign and the number of the rule. Then type what {x} gives.",
+  "in": "In",
+  "out": "Out",
+  "yours": "Yours",
+  "nosign": "Pick a sign for the rule.",
+  "rule_ok": "The rule fits. Now run {x} through it.",
+  "rule_bad": "Your rule does not give that. Look at the circled number.",
+  "description": "The machine is covered. Work out its rule from what goes in and out."
 }

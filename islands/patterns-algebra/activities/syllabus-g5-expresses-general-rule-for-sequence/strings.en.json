@@ -1,3 +1,9 @@
 {
-  "label": "General Rule for a Sequence"
+  "label": "Two Windows Rule",
+  "intro": "Two windows show their numbers. Find the rule that lights the whole wall.",
+  "goal": "Set the rule □ × position + □, then find lamp {r}.",
+  "ask": "Lamp {r} shows:",
+  "why_rule": "Your rule gives {v} at window {k}, but it shows {t}.",
+  "why_value": "The rule fits. Now use it for lamp {r}.",
+  "description": "Two windows show their numbers. Find the rule that lights the whole wall."
 }

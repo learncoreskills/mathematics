@@ -1,3 +1,12 @@
 {
-  "label": "Raisonner avec la balance"
+  "label": "Déplace un bloc",
+  "intro": "Deux plateaux de blocs. Déplace des blocs pour les comparer sans tout compter.",
+  "description": "Compare deux additions sur une balance en déplaçant des blocs.",
+  "goal": "Déplace des blocs dans un plateau si cela aide. Le côté gauche a-t-il plus, autant ou moins ?",
+  "left_stack": "Pile de gauche de {v}",
+  "right_stack": "Pile de droite de {v}",
+  "more": "> Plus à gauche",
+  "same": "= Pareil",
+  "less": "< Moins à gauche",
+  "leftovers": "Associe les blocs un à un. Regarde ceux qui restent."
 }

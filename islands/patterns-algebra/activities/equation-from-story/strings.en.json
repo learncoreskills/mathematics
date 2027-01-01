@@ -1,4 +1,23 @@
 {
-  "label": "Equation from a Story",
-  "description": "Build the equation a story describes, then solve it for n."
+  "label": "Receipt Equations",
+  "intro": "Trilli is at the till. Find the equation that matches each receipt, then the price.",
+  "description": "Write the equation a shop receipt shows and solve it.",
+  "goal": "p is the price of one {item}. Tap the equation, then type p.",
+  "price": "Price p",
+  "total": "Total",
+  "coupon": "Coupon",
+  "one_1": "pen",
+  "other_1": "ruler",
+  "one_2": "apple",
+  "other_2": "basket",
+  "one_3": "ticket",
+  "other_3": "popcorn",
+  "one_4": "book",
+  "other_4": "bag",
+  "one_5": "juice",
+  "other_5": "cake",
+  "sol": "{e}, so one costs {p}.",
+  "why_card": "Read the receipt line by line: how many, what is added or taken off, and the total.",
+  "why_price": "Type the price of one.",
+  "why_total": "At {p} each the till says {s}, not {t}."
 }

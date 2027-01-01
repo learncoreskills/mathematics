@@ -1,3 +1,9 @@
 {
-  "label": "Règle générale d'une suite"
+  "label": "La règle des deux fenêtres",
+  "intro": "Deux fenêtres montrent leur nombre. Trouve la règle qui allume tout le mur.",
+  "goal": "Règle □ × position + □, puis trouve la lampe {r}.",
+  "ask": "La lampe {r} affiche :",
+  "why_rule": "Ta règle donne {v} à la fenêtre {k}, mais elle affiche {t}.",
+  "why_value": "La règle convient. Utilise-la pour la lampe {r}.",
+  "description": "Deux fenêtres montrent leur nombre. Trouve la règle qui allume tout le mur."
 }

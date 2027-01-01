@@ -1,3 +1,13 @@
 {
-  "label": "Motifs d'allumettes qui grandissent"
+  "label": "L'erreur d'allumettes",
+  "intro": "Le robot en fer a compté les allumettes et s'est trompé une fois.",
+  "description": "Trouve le compte faux du robot et corrige-le.",
+  "goal": "Touche la colonne fausse, puis règle le bon nombre d'allumettes.",
+  "shape": "Forme {n}",
+  "row": "Forme {n} : {c} allumettes",
+  "less": "− groupe",
+  "more_group": "+ groupe",
+  "sticks": "allumettes",
+  "why": "Chaque nouveau groupe ajoute {d} allumettes. Suis les couleurs.",
+  "solution": "La forme {n} a {c} allumettes."
 }

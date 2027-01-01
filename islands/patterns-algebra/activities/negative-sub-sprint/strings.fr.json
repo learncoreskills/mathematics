@@ -1,4 +1,14 @@
 {
-  "label": "Sprint des négatifs",
-  "description": "Mets des nombres négatifs dans des expressions et remplis chaque étape avec les bons signes."
+  "label": "La marche sur la droite",
+  "intro": "Trilli guide le marcheur sur les touches d'orgue. Va au résultat de chaque étape et marque-le.",
+  "description": "Avance sur une droite graduée jusqu'au résultat de chaque étape avec des négatifs.",
+  "goal": "Va au résultat de chaque étape et appuie sur Marquer.",
+  "step": "Étape {n}",
+  "mark": "Marquer",
+  "undo": "Enlever la marque",
+  "at": "Marcheur sur {v}",
+  "why": "{how}",
+  "jumps": "{m} bonds de {a} depuis 0 arrivent sur {r}.",
+  "add": "Depuis {from}, {op} arrive sur {r}.",
+  "solution": "Les marques sont {list}."
 }

@@ -1,4 +1,12 @@
 {
   "label": "Mystery Box Sums",
-  "description": "Fill the mystery box with the missing part so the sum comes out right."
+  "intro": "Drop shells in the music box until it holds the number on its lid.",
+  "description": "Fill the mystery box with the missing part so the sum comes out right.",
+  "goal": "Put in the shells that are missing. Then turn the key with Check.",
+  "add": "Add a shell",
+  "back": "Take one shell back",
+  "short": "The box needs more shells.",
+  "long": "There are too many shells.",
+  "copied": "That is the number on the lid. Count the counters already inside.",
+  "solution": "The missing number was {n}."
 }

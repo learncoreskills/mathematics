@@ -1,4 +1,11 @@
 {
-  "label": "Tile Collector",
-  "description": "Collect matching tiles together and let opposite tiles cancel to simplify an expression."
+  "label": "Tile Stacker",
+  "intro": "Sweep away opposite pairs, then set how many of each tile are left.",
+  "description": "Cancel opposite tiles and write the simplified expression.",
+  "goal": "What is left? Set the dials.",
+  "ones": "ones",
+  "yours": "Your tiles:",
+  "none": "no tiles",
+  "why": "Your tiles do not match. Cancel one + with one − of the same kind, then count.",
+  "solution": "It simplifies to {r}."
 }

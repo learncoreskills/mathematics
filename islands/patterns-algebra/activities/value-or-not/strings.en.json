@@ -1,4 +1,9 @@
 {
-  "label": "Value or Not",
-  "description": "Match each expression, with its value of x, to the number it gives."
+  "label": "Value Ladder",
+  "intro": "Trilli climbs the organ ladder. Put the smallest value at the bottom and the biggest at the top.",
+  "description": "Work out each expression and order the values on a ladder.",
+  "goal": "Order the cards: smallest at the bottom.",
+  "why": "{a} is {x}, but {b} is {y}: {b} must be lower.",
+  "more": "Fill every rung.",
+  "solution": "From the bottom: {list}."
 }

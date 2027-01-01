@@ -1,3 +1,16 @@
 {
-  "label": "Rangées cachées"
+  "label": "Les rangées cachées",
+  "intro": "Des graines poussent en rangées égales. Fais les rangées qui correspondent à la pancarte.",
+  "description": "Trouve le nombre caché de rangées de graines.",
+  "goal_rows": "{total} graines, {k} par rangée. Ajoute des rangées avec + jusqu'à toutes les avoir.",
+  "goal_cols": "{total} graines en {k} rangées. Ajoute des colonnes avec + pour trouver combien il y en a par rangée.",
+  "total": "{total} graines",
+  "less_row": "Une rangée de moins",
+  "more_row": "Une rangée de plus",
+  "less_col": "Une colonne de moins",
+  "more_col": "Une colonne de plus",
+  "few": "Cela fait {got} graines, pas assez pour {total}.",
+  "many": "Cela fait {got} graines, plus que {total}.",
+  "sol_rows": "{x} rangées de {k} font {total}.",
+  "sol_cols": "{k} rangées de {x} font {total}."
 }

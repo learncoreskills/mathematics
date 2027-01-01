@@ -1,4 +1,16 @@
 {
-  "label": "Place les paires",
-  "description": "Place les paires de deux motifs en points et regarde-les s'aligner."
+  "label": "Le treillis des couples",
+  "intro": "Place chaque couple sur le treillis, puis dis comment les deux nombres sont liés.",
+  "goal": "Pose un point pour chaque couple (x ; y), puis choisis le lien.",
+  "goal_more": "Trouve le nombre manquant, place tous les couples, puis choisis le lien.",
+  "grid": "Grille du treillis",
+  "drop": "Poser / ôter",
+  "s_x2": "y = 2 × x",
+  "s_x3": "y = 3 × x",
+  "s_p2": "y = x + 2",
+  "s_half": "y = la moitié de x",
+  "why_dot": "Un point est mal placé : lis son couple.",
+  "why_gap": "Un couple n'a pas encore de point.",
+  "why_rel": "Tes points sont justes. Essaie le lien sur chaque couple.",
+  "description": "Place chaque couple sur le treillis, puis dis comment les deux nombres sont liés."
 }

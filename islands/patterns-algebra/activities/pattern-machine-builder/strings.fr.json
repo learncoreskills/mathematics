@@ -1,3 +1,13 @@
 {
-  "label": "La machine à motifs"
+  "label": "Le duel des machines",
+  "intro": "Deux machines font la course vers le drapeau. Laquelle arrive la première ?",
+  "description": "Compte les tours de deux machines et trouve la gagnante.",
+  "goal": "Combien de tours pour atteindre ou dépasser {f} ? Puis choisis qui arrive en premier.",
+  "card": "part de {a}, ajoute {d}",
+  "turns": "tours",
+  "first_a": "A d'abord",
+  "first_b": "B d'abord",
+  "tie": "Égalité",
+  "why": "Regarde les bandes imprimées et compte les nombres.",
+  "solution": "A a besoin de {a} tours, B de {b}."
 }

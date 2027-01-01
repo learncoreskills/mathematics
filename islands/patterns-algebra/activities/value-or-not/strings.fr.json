@@ -1,4 +1,9 @@
 {
-  "label": "Bonne valeur ou non",
-  "description": "Associe chaque expression, avec sa valeur de x, au nombre qu'elle donne."
+  "label": "L'échelle des valeurs",
+  "intro": "Trilli grimpe à l'échelle d'orgue. Mets la plus petite valeur en bas et la plus grande en haut.",
+  "description": "Calcule chaque expression et range les valeurs sur une échelle.",
+  "goal": "Range les cartes : la plus petite en bas.",
+  "why": "{a} vaut {x}, mais {b} vaut {y} : {b} doit être plus bas.",
+  "more": "Remplis chaque barreau.",
+  "solution": "De bas en haut : {list}."
 }

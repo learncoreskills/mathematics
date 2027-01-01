@@ -1,3 +1,21 @@
 {
-  "label": "Repérer les motifs du tableau"
+  "label": "Repérer les motifs du tableau",
+  "intro": "Un filet cache la table de multiplication. Trouve les bandes sans regarder.",
+  "goal_even": "Touche chaque ligne où toutes les réponses sont paires. Puis dis pourquoi.",
+  "goal_fives": "Touche chaque ligne où toutes les réponses finissent par 0 ou 5. Puis dis pourquoi.",
+  "goal_tens": "Touche chaque ligne où toutes les réponses finissent par 0. Puis dis pourquoi.",
+  "goal3_even": "Touche chaque ligne ET colonne où toutes les réponses sont paires. Puis dis pourquoi.",
+  "goal3_fives": "Touche chaque ligne et colonne où toutes les réponses finissent par 0 ou 5. Puis dis pourquoi.",
+  "goal3_tens": "Touche chaque ligne et colonne où toutes les réponses finissent par 0. Puis dis pourquoi.",
+  "row": "ligne {n}",
+  "col": "colonne {n}",
+  "r_even": "Son titre est pair.",
+  "r_odd": "Son titre est impair.",
+  "r_big": "Son titre est plus grand que 4.",
+  "r_five": "Son titre est 5 ou 10.",
+  "r_ten": "Son titre est 10.",
+  "fails": "Regarde sous le filet : {v} casse cette bande.",
+  "left": "Il reste une bande à trouver.",
+  "pick": "Les bandes sont justes. Choisis pourquoi.",
+  "description": "Un filet cache la table de multiplication. Trouve les bandes sans regarder."
 }

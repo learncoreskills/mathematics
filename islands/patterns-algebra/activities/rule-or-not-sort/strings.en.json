@@ -1,3 +1,23 @@
 {
-  "label": "Rule or Not?"
+  "label": "Said or Secret",
+  "intro": "Trilli brings claims. Does the rule say it, is it a true secret, or is it false?",
+  "description": "Sort claims about a pattern: said, true but not said, or false.",
+  "goal": "Put each card in its pot. Tap a card, then a pot.",
+  "rule": "Start at {a}, add {d}",
+  "unroll": "Unroll",
+  "pot_said": "The rule says it",
+  "pot_secret": "True, not said",
+  "pot_false": "False",
+  "c_start": "It starts at {a}.",
+  "c_step": "It goes up by {d} each time.",
+  "c_third": "The 3rd number is {a}.",
+  "c_bigger": "The numbers keep getting bigger.",
+  "c_even": "Every number is even.",
+  "c_odd": "Every number is odd.",
+  "c_alt": "Even and odd numbers take turns.",
+  "c_mult": "All are in the {k} times table.",
+  "c_under": "Every number is less than {a}.",
+  "why_said": "Read the scroll again: “{c}” is written in the rule.",
+  "why_secret": "“{c}” is true on the strip, but the rule does not say it.",
+  "why_false": "Check the whole strip: “{c}” is not true."
 }

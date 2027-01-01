@@ -1,3 +1,13 @@
 {
-  "label": "Function Machine"
+  "label": "Odd Row Out",
+  "intro": "The machine jammed: one number in its table is wrong.",
+  "description": "Find the wrong column, name the rule and fix it.",
+  "goal": "Tap the wrong column, pick the rule, type the right output.",
+  "in": "in",
+  "out": "out",
+  "rule": "Rule",
+  "fix": "Right output",
+  "why_rule": "Pick a rule too.",
+  "why_run": "With {r}: {l}",
+  "solution": "The rule is {r}: {x} gives {y}."
 }

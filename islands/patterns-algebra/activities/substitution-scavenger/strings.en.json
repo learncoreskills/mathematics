@@ -1,4 +1,16 @@
 {
-  "label": "Substitution Scavenger",
-  "description": "Plug real measures into a formula such as P = 2l + 2w and fill in each step."
+  "label": "Scavenger Coins",
+  "intro": "Trilli dug up coins in the attic. Put the right ones into the formula, then type the value.",
+  "description": "Pick the right measures, put them in a formula and work it out.",
+  "goal": "Fill the formula and work it out.",
+  "length": "length of the box",
+  "width": "width of the box",
+  "height": "height of the box",
+  "lidl": "length of the lid",
+  "doorw": "width of the door",
+  "boxes": "number of boxes",
+  "shelfh": "height of the shelf",
+  "why_slot": "Read the labels: {l} stands for the {what}.",
+  "why_value": "Step by step: {steps} = {value}.",
+  "solution": "{steps} = {value}"
 }

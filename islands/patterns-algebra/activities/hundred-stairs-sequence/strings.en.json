@@ -1,3 +1,8 @@
 {
-  "label": "Hundred Stairs"
+  "label": "Hundred Stairs",
+  "intro": "Climb the waterfall stairs. Every step is one hundred more.",
+  "description": "Climb the stairs, adding one hundred on each step.",
+  "goal": "Start at the bottom. Tap one number on each step: one hundred more each time.",
+  "wrong_step": "From {from} to {to} is not one hundred more.",
+  "top_missing": "Keep climbing up to the top step."
 }

@@ -1,4 +1,11 @@
 {
-  "label": "Le 50e terme",
-  "description": "Utilise une règle pour aller droit au 50e (ou au 100e) terme d'un motif."
+  "label": "Devine le 50e tuyau",
+  "intro": "Devine la hauteur d'un tuyau lointain, puis calcule-la exactement.",
+  "goal": "Place ton estimation, puis tape exactement le terme numéro {n}.",
+  "terms": "Regarde les premiers tuyaux.",
+  "pipes": "Les cinq premiers tuyaux",
+  "guess": "Estimation",
+  "why": "Chaque pas ajoute {a}. Depuis le terme 1, il y a moins de {n} pas : compte-les.",
+  "gap": "Ton estimation était à {g} près.",
+  "description": "Devine la hauteur d'un tuyau lointain, puis calcule-la exactement."
 }

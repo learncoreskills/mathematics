@@ -1,8 +1,8 @@
 {
   "id": "syllabus-g2-finds-missing-number-in-equation",
-  "version": "3.0.0",
+  "version": "4.0.0",
   "interfaceVersion": 1,
-  "format": "choice",
+  "format": "game",
   "grade": "G2",
   "competencyIds": [
     "math.mathematical-reasoning.finds-missing-number-in-equation"
@@ -12,5 +12,18 @@
     2,
     3
   ],
-  "icon": "🗝️"
+  "icon": "🗝️",
+  "defaults": {
+    "questionCount": 10
+  },
+  "estimatedMinutes": 7,
+  "game": {
+    "protocol": 1,
+    "world": "patternia",
+    "variant": "g2",
+    "languages": [
+      "en",
+      "fr"
+    ]
+  }
 }

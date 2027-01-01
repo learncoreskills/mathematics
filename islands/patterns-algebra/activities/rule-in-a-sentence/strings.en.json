@@ -1,3 +1,15 @@
 {
-  "label": "Rule in a Sentence"
+  "label": "Rule in a Sentence",
+  "intro": "Tell the little robot the rule, so it can build the same row.",
+  "goal": "Build the sentence that makes this row.",
+  "goal_hidden": "The first number is hidden. Build the sentence that makes the whole row.",
+  "start": "Start at",
+  "then": "then",
+  "add": "add",
+  "sub": "take away",
+  "sentence_add": "Start at {s}, then add {d} each time.",
+  "sentence_sub": "Start at {s}, then take away {d} each time.",
+  "unfinished": "The sentence still has a gap.",
+  "differs": "The robot built this row. Look where it differs.",
+  "description": "Tell the little robot the rule, so it can build the same row."
 }

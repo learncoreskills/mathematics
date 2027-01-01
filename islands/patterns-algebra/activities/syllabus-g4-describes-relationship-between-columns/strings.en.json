@@ -1,3 +1,11 @@
 {
-  "label": "Table Rules"
+  "label": "Rule Shelves",
+  "intro": "Trilli files table cards on rule shelves.",
+  "description": "Sort tables by their rule and set the rule of one.",
+  "goal": "Shelve each card, then set the rule of the ★ card.",
+  "shelf_add": "Add",
+  "shelf_times": "Times",
+  "shelf_two": "Times, then add",
+  "why_shelf": "This card is on the wrong shelf: {r}",
+  "why_rule": "For {x} your rule gives {y}, but the card says {z}."
 }

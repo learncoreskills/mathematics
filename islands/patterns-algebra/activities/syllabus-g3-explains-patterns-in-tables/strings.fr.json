@@ -1,3 +1,20 @@
 {
-  "label": "Motifs dans les tableaux de nombres"
+  "label": "Motifs dans les tableaux de nombres",
+  "intro": "Colorie le sol du verger et trouve ce que les nombres ont en commun.",
+  "goal_4": "Colorie les {n} multiples suivants de {k}. Puis touche ce qu'ils ont en commun.",
+  "goal_n": "Colorie les {n} multiples suivants de {k}. Puis touche ce qu'ils ont en commun.",
+  "say_even": "Ils sont tous pairs.",
+  "say_fives": "Ils finissent tous par 0 ou 5.",
+  "say_tens": "Ils finissent tous par 0.",
+  "say_nine": "Leurs chiffres font 9 ou 18.",
+  "say_three": "Leurs chiffres font un nombre de la table de 3.",
+  "say_six": "Pairs, et les chiffres font un nombre de la table de 3.",
+  "say_twin": "Les deux chiffres sont pareils.",
+  "say_four": "La moitié de chacun est paire.",
+  "say_turn": "Ils font impair, pair, impair, pair.",
+  "extra": "{m} n'est pas un multiple de {k}.",
+  "skipped": "{m} est aussi un multiple de {k}.",
+  "pick": "Les couleurs sont justes. Choisis ce qu'ils ont en commun.",
+  "test": "Essaie avec {m} : la phrase n'est pas vraie.",
+  "description": "Colorie le sol du verger et trouve ce que les nombres ont en commun."
 }

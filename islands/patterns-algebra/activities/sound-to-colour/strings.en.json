@@ -1,21 +1,9 @@
 {
   "label": "Sound to Colour",
-  "ui.title.alg.lantern": "Lantern Concert",
-  "q.lantern": "Look at the key. Play the right sound for each lantern.",
-  "q.lanternBack": "Look at the key. Pick the right lantern colour for each sound.",
-  "lantern.lane.colour": "The lanterns",
-  "lantern.lane.sound": "The sounds",
-  "lantern.key": "The key",
-  "lantern.means": "goes with",
-  "lantern.pads": "Your pads",
-  "lantern.spot": "empty",
-  "lantern.listen": "Play the row",
-  "reason.swapped": "Each one got the wrong partner. Find it in the key and take the one beside it.",
-  "reason.one-sound": "Every spot got the same partner. Different ones have different partners in the key.",
-  "reason.key-order": "That follows the key. Go along the row instead, and look up each one.",
-  "reason.one-slip": "So close! One is wrong. Check each one against the key.",
-  "hint.1": "Start with the first one. Find it in the key. What is its partner?",
-  "hint.2": "Do one at a time. Find it in the key, then tap its partner.",
-  "hint.3": "The same one always has the same partner. A different one has a different partner.",
-  "description": "Look at the sounds and place a red or blue tile under each one."
+  "intro": "Trilli lights the lanterns. The key says what goes together.",
+  "description": "Read the key and match each lantern colour with its sound.",
+  "goal": "Look at the key. Play the right sound for each lantern.",
+  "goal_back": "Look at the key. Pick the right lantern colour for each sound.",
+  "why": "Look at the key again, here.",
+  "solution": "The key tells what goes with what."
 }

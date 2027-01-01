@@ -1,4 +1,12 @@
 {
   "label": "Les sommes mystère",
-  "description": "Remplis la boîte mystère avec la partie qui manque pour que la somme soit juste."
+  "intro": "Mets des coquillages dans la boîte à musique jusqu'au nombre écrit sur le couvercle.",
+  "description": "Remplis la boîte mystère avec la partie qui manque pour que la somme soit juste.",
+  "goal": "Mets les coquillages qui manquent. Puis vérifie pour tourner la clé.",
+  "add": "Ajouter un coquillage",
+  "back": "Reprendre un coquillage",
+  "short": "Il manque des coquillages.",
+  "long": "Il y a trop de coquillages.",
+  "copied": "C'est le nombre du couvercle. Compte les jetons déjà dans la boîte.",
+  "solution": "Le nombre qui manquait était {n}."
 }

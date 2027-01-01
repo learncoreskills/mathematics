@@ -1,3 +1,8 @@
 {
-  "label": "Fill the Gap Sequence"
+  "label": "Fill the Gap Sequence",
+  "intro": "Trilli cannot hop over a bare stone. Write the missing numbers.",
+  "description": "Fill the missing numbers in the pattern.",
+  "goal": "Tap a bare stone and type its number. Every hop is the same size.",
+  "stone": "Stone {n}",
+  "equal_jumps": "Every hop is the same size. Look at two neighbours."
 }

@@ -1,3 +1,15 @@
 {
-  "label": "Pattern Hunt"
+  "label": "Highlighter Hunt",
+  "intro": "The strip hides a secret. Colour the numbers to find it.",
+  "description": "Colour a number strip and find its hidden feature.",
+  "goal": "Colour numbers if you like, then pick the sentence that is true.",
+  "pen": "Highlighter",
+  "f_even": "Every number is even.",
+  "f_odd": "Every number is odd.",
+  "f_alt": "Even and odd numbers take turns.",
+  "f_endtwo": "The last digit comes back every 2 numbers.",
+  "f_endfive": "The last digit comes back every 5 numbers.",
+  "f_mult": "Every number is in the {k} times table.",
+  "f_sum": "Add two neighbours: these sums go up by {k}.",
+  "why": "The sentence stops being true at {n}."
 }

@@ -1,3 +1,20 @@
 {
-  "label": "Patterns in Number Tables"
+  "label": "Patterns in Number Tables",
+  "intro": "Colour the orchard floor and find what the numbers share.",
+  "goal_4": "Colour the next {n} multiples of {k}. Then tap what they all share.",
+  "goal_n": "Colour the next {n} multiples of {k}. Then tap what they all share.",
+  "say_even": "They are all even.",
+  "say_fives": "They all end in 0 or 5.",
+  "say_tens": "They all end in 0.",
+  "say_nine": "Their digits add to 9 or 18.",
+  "say_three": "Their digits add to a number in the 3s.",
+  "say_six": "Even, and digits add to a number in the 3s.",
+  "say_twin": "Both digits are the same.",
+  "say_four": "Half of each one is even.",
+  "say_turn": "They go odd, even, odd, even.",
+  "extra": "{m} is not a multiple of {k}.",
+  "skipped": "{m} is a multiple of {k} too.",
+  "pick": "The colours are right. Now pick what they all share.",
+  "test": "Test it on {m}: that sentence is not true there.",
+  "description": "Colour the orchard floor and find what the numbers share."
 }

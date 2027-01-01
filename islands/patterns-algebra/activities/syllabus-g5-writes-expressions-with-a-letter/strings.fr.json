@@ -1,3 +1,15 @@
 {
-  "label": "Expressions avec une lettre"
+  "label": "Les erreurs du traducteur",
+  "intro": "Le traducteur en fer a fait des erreurs. Trouve chaque fiche fausse et reconstruis-la.",
+  "goal": "Des fiches sont fausses. Touche chacune et reconstruis-la.",
+  "tap": "Touche une fiche fausse.",
+  "p_more": "{k} de plus que n",
+  "p_times": "{k} fois n",
+  "p_less": "{k} de moins que n",
+  "p_shared": "n partagé en {k}",
+  "p_after": "ajouter {k} à n, puis doubler",
+  "p_twice": "doubler n, puis ajouter {k}",
+  "why": "Essaie n = {n} : « {p} » donne {w}, mais la fiche donne {g}.",
+  "solution": "Les fiches fausses se reconstruisent à partir des mots.",
+  "description": "Le traducteur en fer a fait des erreurs. Trouve chaque fiche fausse et reconstruis-la."
 }

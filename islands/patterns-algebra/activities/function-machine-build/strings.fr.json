@@ -1,4 +1,16 @@
 {
-  "label": "Construis la machine",
-  "description": "Glisse les étapes dans une machine pour qu'elle transforme x en l'expression donnée."
+  "label": "Découpe la phrase",
+  "intro": "Découpe la phrase, puis mets les étapes dans la machine, dans l'ordre.",
+  "description": "Découpe une phrase en étapes et construis la machine qui les fait.",
+  "goal": "Construis la machine pour cette phrase.",
+  "p_ma": "{a} de plus que {m} fois n",
+  "p_twice": "{a} de plus que le double de n",
+  "p_less": "{a} de moins que {m} fois n",
+  "p_twicesum": "le double de la somme de n et {a}",
+  "p_sum": "{m} fois la somme de n et {a}",
+  "p_div": "{a} de plus que n divisé par {m}",
+  "cut": "Couper ici",
+  "machine": "Machine",
+  "why": "Avec n = {n}, la phrase donne {want} mais ta machine donne {got}.",
+  "solution": "La machine fait : {ops}."
 }

@@ -1,4 +1,8 @@
 {
-  "label": "Pairs Grid",
-  "description": "Paint every pair of numbers on a grid that fits a rule like a + b = 10."
+  "label": "Diagonal Hunt",
+  "intro": "Tap every tile on the glass floor whose pair fits the rule.",
+  "goal": "Tap every cell that fits: a down the side, b across the top.",
+  "why_wrong": "A circled tile does not fit: look at its number.",
+  "why_gap": "The line is still broken: some tiles are missing.",
+  "description": "Tap every tile on the glass floor whose pair fits the rule."
 }

@@ -1,3 +1,12 @@
 {
-  "label": "Trouver la règle de la machine"
+  "label": "Trouver la règle de la machine",
+  "intro": "La machine est couverte. Trouve sa règle avec ce qui entre et ce qui sort.",
+  "goal": "Règle le signe et le nombre de la règle. Puis écris ce que donne {x}.",
+  "in": "Entrée",
+  "out": "Sortie",
+  "yours": "La tienne",
+  "nosign": "Choisis un signe pour la règle.",
+  "rule_ok": "La règle marche. Maintenant fais passer {x}.",
+  "rule_bad": "Ta règle ne donne pas ça. Regarde le nombre entouré.",
+  "description": "La machine est couverte. Trouve sa règle avec ce qui entre et ce qui sort."
 }

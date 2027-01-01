@@ -1,3 +1,13 @@
 {
-  "label": "Undo the steps solver"
+  "label": "Déballe le colis",
+  "intro": "Une boîte à musique est emballée deux fois. Défais les couches pour trouver le nombre.",
+  "description": "Défais deux étapes dans le bon ordre pour trouver le nombre caché.",
+  "goal": "Touche la couche à défaire en premier, puis écris l'étiquette après chaque étape.",
+  "tag": "Étiquette : {n}",
+  "after": "Après 1 étape",
+  "box": "□ à la fin",
+  "why_empty": "Remplis les deux étiquettes.",
+  "why_tag": "En partant de ton nombre, on n'obtient pas {n}.",
+  "why_mid": "Ton nombre marche. Vérifie la première couche et l'étiquette d'après.",
+  "solution": "Défais {s}, puis {t} : □ = {x}."
 }

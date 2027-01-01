@@ -1,3 +1,15 @@
 {
-  "label": "La règle en une phrase"
+  "label": "La règle en une phrase",
+  "intro": "Dis la règle au petit robot pour qu'il fasse la même suite.",
+  "goal": "Construis la phrase qui fait cette suite.",
+  "goal_hidden": "Le premier nombre est caché. Construis la phrase qui fait toute la suite.",
+  "start": "Pars de",
+  "then": "puis",
+  "add": "ajoute",
+  "sub": "enlève",
+  "sentence_add": "Pars de {s}, puis ajoute {d} à chaque fois.",
+  "sentence_sub": "Pars de {s}, puis enlève {d} à chaque fois.",
+  "unfinished": "Il manque encore un mot à la phrase.",
+  "differs": "Le robot a fait cette suite. Regarde où elle change.",
+  "description": "Dis la règle au petit robot pour qu'il fasse la même suite."
 }

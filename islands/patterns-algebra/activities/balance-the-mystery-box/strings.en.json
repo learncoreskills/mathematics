@@ -1,3 +1,13 @@
 {
-  "label": "Mystery Box Balance"
+  "label": "Bar Box",
+  "intro": "Build the sentence with bars, then find what one box is worth.",
+  "description": "Copy a box sentence with bars and find the box value.",
+  "goal": "Build the sentence under the total bar, then type the box value.",
+  "ask": "One box □ =",
+  "remove": "Take away {p}",
+  "why_copy": "Your bar does not say the same sentence yet.",
+  "why_empty": "Type the box value too.",
+  "why_long": "With that value your bar is too long.",
+  "why_short": "With that value your bar is too short.",
+  "solution": "{s}, so □ = {x}."
 }

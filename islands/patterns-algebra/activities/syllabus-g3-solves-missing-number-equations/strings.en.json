@@ -1,3 +1,11 @@
 {
-  "label": "Missing Number Equations"
+  "label": "Table Drawers",
+  "intro": "Each seed label belongs in one times-table drawer.",
+  "goal": "Give each label its drawer, then fill each hole.",
+  "drawer": "drawer",
+  "table": "{k} times table",
+  "nodrawer": "This label still needs a drawer.",
+  "list": "The {k} times table: {list}. Check your number.",
+  "missing": "The {k} times table ({list}) does not have this line.",
+  "description": "Each seed label belongs in one times-table drawer."
 }

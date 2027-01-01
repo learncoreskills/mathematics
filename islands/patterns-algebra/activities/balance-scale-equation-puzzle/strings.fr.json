@@ -1,4 +1,12 @@
 {
-  "label": "Équilibre l'équation",
-  "description": "Garde la balance en équilibre en faisant l'opération contraire des deux côtés, puis trouve n."
+  "label": "Le rouleau des nombres",
+  "intro": "Tourne le rouleau, ouvre des lignes et trouve le n qui donne le résultat voulu.",
+  "goal": "Dans chaque tableau, ouvre des lignes et choisis le n de l'équation. Touche une ligne ouverte pour la choisir.",
+  "goal_few": "N'ouvre que 3 lignes par tableau, puis touche une ligne pour choisir n.",
+  "up": "Monter",
+  "down": "Descendre",
+  "left": "Lignes à ouvrir : {n}",
+  "why_high": "n = {n} donne {v}, c'est plus que {t}.",
+  "why_low": "n = {n} donne {v}, c'est moins que {t}.",
+  "description": "Tourne le rouleau, ouvre des lignes et trouve le n qui donne le résultat voulu."
 }

@@ -1,4 +1,10 @@
 {
-  "label": "De la règle au terme",
-  "description": "Mets une position dans une règle et associe-la au terme obtenu."
+  "label": "Plus fort que le compteur",
+  "intro": "Le robot de fer compte un par un. Utilise la machine raccourci pour sauter devant.",
+  "goal": "Quel est le terme numéro {n} ? Tape-le.",
+  "robot": "Robot : 1 pas",
+  "put": "Mettre {n}",
+  "why_rule": "Essaie la machine sur 1, 2, 3 : elle doit donner la suite.",
+  "why_term": "La machine convient. Fais-la tourner avec {n}.",
+  "description": "Le robot de fer compte un par un. Utilise la machine raccourci pour sauter devant."
 }

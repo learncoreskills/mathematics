@@ -1,3 +1,11 @@
 {
-  "label": "Équations à nombre manquant"
+  "label": "Les tiroirs des tables",
+  "intro": "Chaque étiquette de graines va dans un tiroir de table de multiplication.",
+  "goal": "Donne un tiroir à chaque étiquette, puis remplis chaque trou.",
+  "drawer": "tiroir",
+  "table": "table de {k}",
+  "nodrawer": "Cette étiquette n'a pas encore de tiroir.",
+  "list": "La table de {k} : {list}. Vérifie ton nombre.",
+  "missing": "La table de {k} ({list}) n'a pas cette ligne.",
+  "description": "Chaque étiquette de graines va dans un tiroir de table de multiplication."
 }

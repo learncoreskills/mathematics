@@ -1,3 +1,13 @@
 {
-  "label": "Function Machines"
+  "label": "Function Machines",
+  "intro": "Trilli drops fruit balls into the machine. Say what comes out.",
+  "goal": "The machine does {s}. Tap each empty box and type the number.",
+  "goal_back": "The machine does {s}. Fill every box. One asks what went IN.",
+  "in": "In",
+  "out": "Out",
+  "times": "Put {x} through again: {k} groups of {x}.",
+  "back_times": "{k} equal groups make {o}. How many in one group?",
+  "other": "Put {x} through again: start with {x}, then {s}.",
+  "back_other": "Something {s} gives {o}. Go back the other way.",
+  "description": "Trilli drops fruit balls into the machine. Say what comes out."
 }

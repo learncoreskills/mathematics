@@ -1,3 +1,11 @@
 {
-  "label": "Number Patterns & Rules"
+  "label": "Backwards Trail",
+  "intro": "Trilli wants to hop back to the bank. Find the rule and the two first stones.",
+  "description": "Find the rule and the numbers that come before.",
+  "goal": "Pick the rule that goes forward, then type the two bare stones.",
+  "stone": "Stone {n}",
+  "rule": "Forward rule",
+  "all": "Pick a rule and fill both stones.",
+  "rule_wrong": "Your stones follow {rule}, but the numbers on the trail do not.",
+  "misses": "{from} {rule} makes {made}, not {want}."
 }

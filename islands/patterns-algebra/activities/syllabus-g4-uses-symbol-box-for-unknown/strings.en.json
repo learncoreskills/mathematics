@@ -1,3 +1,15 @@
 {
-  "label": "Solving for an Unknown Box"
+  "label": "Riddle Match",
+  "intro": "The gate shows a box sentence. Find the riddle that says it.",
+  "description": "Match a riddle to a box sentence and find the number.",
+  "goal": "Tap the riddle that matches the gate, then type the number.",
+  "hear": "Hear the riddle",
+  "r_add": "I think of a number. I add {a}. I get {b}.",
+  "r_from": "I start with {a}. I take away my number. {b} are left.",
+  "r_take": "I think of a number. I take away {a}. I get {b}.",
+  "r_times": "{a} times my number makes {b}.",
+  "r_share": "I share my number into {a} equal parts. Each part is {b}.",
+  "why_leaf": "That riddle does not say the same thing as the gate. Check the order.",
+  "why_empty": "Type the number too.",
+  "why_num": "Try it: {s} is not true."
 }

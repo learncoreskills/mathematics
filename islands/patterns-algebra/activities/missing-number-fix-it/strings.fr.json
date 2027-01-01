@@ -1,3 +1,9 @@
 {
-  "label": "Réparer le nombre manquant"
+  "label": "Répare le nombre manquant",
+  "intro": "Le robot en métal a écrit le mauvais nombre. Teste-le et répare-le.",
+  "description": "Teste le nombre du robot, puis écris le bon.",
+  "goal": "Le robot a mis un mauvais nombre dans la case. Teste-le, puis écris le bon nombre.",
+  "robot": "La réponse du robot",
+  "test": "Tester",
+  "gives": "{sum} fait {made}, pas {want}."
 }

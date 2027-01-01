@@ -1,3 +1,9 @@
 {
-  "label": "Sequence Detective"
+  "label": "Sequence Detective",
+  "intro": "Shake the branch and catch the fruit that carry the line on.",
+  "goal": "Catch the next {n} numbers of the line, in order.",
+  "drop": "put back {v}",
+  "odd": "One jump is not like the others. Look at the circled fruit.",
+  "short": "The line needs more fruit.",
+  "description": "Shake the branch and catch the fruit that carry the line on."
 }

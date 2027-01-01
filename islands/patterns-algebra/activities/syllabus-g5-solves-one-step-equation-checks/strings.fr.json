@@ -1,3 +1,12 @@
 {
-  "label": "Équations à une étape"
+  "label": "Répare le calcul",
+  "intro": "Une page de calcul contient une erreur. Trouve la ligne cassée et répare-la.",
+  "goal": "Touche la première ligne fausse, puis choisis le bon signe, x et la vérification.",
+  "answer": "réponse",
+  "check": "vérification",
+  "why_line": "Lis depuis le haut : quelle est la première ligne fausse ?",
+  "why_op": "Pour défaire le signe, utilise le signe contraire.",
+  "why_x": "Remets x = {x} : {s} = {v}, pas {b}.",
+  "why_check": "Calcule le côté gauche avec ton x pour vérifier.",
+  "description": "Une page de calcul contient une erreur. Trouve la ligne cassée et répare-la."
 }

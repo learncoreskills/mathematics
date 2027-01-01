@@ -1,4 +1,8 @@
 {
-  "label": "Formula Machine",
-  "description": "Put values into a formula like P = 2 × (l + w) and read the output."
+  "label": "Formula Stages",
+  "intro": "Put the values into the formula machine, then work out each stage.",
+  "goal": "Fill the letter slots, then type each stage.",
+  "why_slot": "Each letter takes its own value.",
+  "why": "Count the picture for {s}.",
+  "description": "Put the values into the formula machine, then work out each stage."
 }

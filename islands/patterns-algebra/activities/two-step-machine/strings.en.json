@@ -1,3 +1,13 @@
 {
-  "label": "Two-Step Machine"
+  "label": "Middle Column",
+  "intro": "The machine has two rooms. Trilli looks in the window.",
+  "description": "Find the hidden middle numbers and the second step.",
+  "goal": "Fill the middle, then set the second step.",
+  "goal_both": "Set both steps and fill the middle.",
+  "in": "in",
+  "mid": "middle",
+  "out": "out",
+  "first": "Step 1",
+  "second": "Step 2",
+  "why": "{x} then {a} gives {v}, then {b} gives {w}. Compare with the table."
 }

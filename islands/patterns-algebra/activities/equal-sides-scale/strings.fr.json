@@ -1,3 +1,8 @@
 {
-  "label": "Côtés égaux"
+  "label": "Les côtés égaux",
+  "intro": "Règle le nombre de la case pour que la bascule reste droite.",
+  "description": "Trouve le nombre qui rend les deux côtés égaux.",
+  "goal": "Choisis le nombre de la case pour que les deux côtés soient égaux.",
+  "box": "Case",
+  "tips": "Le côté gauche vaut {left} et le côté droit vaut {right}. La bascule penche."
 }

@@ -1,3 +1,10 @@
 {
-  "label": "Times mystery box"
+  "label": "La boîte mystère des fois",
+  "intro": "Trilli traverse le ruisseau par bonds égaux. Combien de bonds pour atteindre le drapeau ?",
+  "description": "Trouve combien de bonds égaux mènent au drapeau.",
+  "goal": "Chaque bond vaut {jump}. Combien de bonds pour atteindre {total} ? Saute si cela aide, puis écris le nombre.",
+  "line": "Des pierres avec un drapeau",
+  "hop": "Sauter",
+  "back": "Reculer",
+  "lands": "{n} bonds arrivent à {at}, pas à {total}."
 }

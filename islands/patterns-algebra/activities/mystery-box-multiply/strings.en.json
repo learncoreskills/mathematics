@@ -1,3 +1,9 @@
 {
-  "label": "Mystery Box Multiply"
+  "label": "Mystery Box Multiply",
+  "intro": "The fruit press is locked. Find how many crates fill it.",
+  "goal": "Each crate holds {k}. The press needs {t}. How many crates?",
+  "crates": "Crates",
+  "less": "Not enough juice yet. Add crates.",
+  "more": "That is too much juice. Take crates away.",
+  "description": "The fruit press is locked. Find how many crates fill it."
 }

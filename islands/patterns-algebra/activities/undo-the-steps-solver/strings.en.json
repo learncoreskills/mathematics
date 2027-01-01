@@ -1,3 +1,13 @@
 {
-  "label": "Undo the Steps"
+  "label": "Peel the Parcel",
+  "intro": "A music box is wrapped in two layers. Undo them to find the number.",
+  "description": "Undo two steps in the right order to find the hidden number.",
+  "goal": "Tap the layer to peel first, then type the tag after each peel.",
+  "tag": "Tag: {n}",
+  "after": "After 1 peel",
+  "box": "□ at the end",
+  "why_empty": "Fill both tags.",
+  "why_tag": "Forward from your number, you do not get {n}.",
+  "why_mid": "Your number works. Check which layer you peel first and the tag after it.",
+  "solution": "Undo {s}, then {t}: □ = {x}."
 }

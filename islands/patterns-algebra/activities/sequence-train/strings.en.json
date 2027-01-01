@@ -1,3 +1,8 @@
 {
-  "label": "Sequence Train"
+  "label": "Sequence Train",
+  "intro": "Three wagons are empty. Load the crates with the numbers that fit.",
+  "description": "Load the train wagons with the missing numbers of the pattern.",
+  "goal": "Tap a crate, then an empty wagon. Every jump must be the same.",
+  "empty_wagon": "A wagon is still empty.",
+  "uneven": "This jump is not like the others. Every jump is +{step}."
 }

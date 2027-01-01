@@ -1,4 +1,8 @@
 {
-  "label": "Bracket Boxes",
-  "description": "Expand a bracket by multiplying every term inside, box by box."
+  "label": "Area Boxes",
+  "intro": "Each garden bed is split in two boxes. Plant the right area in every box.",
+  "description": "Expand a bracket by finding the area of each box.",
+  "goal": "Pick the area of each box.",
+  "why": "The number box holds {k} rows of {c} squares.",
+  "why_square": "Each box is height times width: x rows. The second box is x by {c}."
 }

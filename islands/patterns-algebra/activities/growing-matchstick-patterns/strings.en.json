@@ -1,3 +1,13 @@
 {
-  "label": "Growing Matchsticks"
+  "label": "Match Mistake",
+  "intro": "The tin robot counted matchsticks and got one wrong.",
+  "description": "Find the robot's wrong count and fix it.",
+  "goal": "Tap the wrong column, then set the right number of sticks.",
+  "shape": "Shape {n}",
+  "row": "Shape {n}: {c} sticks",
+  "less": "− group",
+  "more_group": "+ group",
+  "sticks": "sticks",
+  "why": "Each new group adds {d} sticks. Follow the colours.",
+  "solution": "Shape {n} has {c} sticks."
 }

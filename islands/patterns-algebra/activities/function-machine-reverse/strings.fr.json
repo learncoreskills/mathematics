@@ -1,4 +1,9 @@
 {
-  "label": "La machine à l'envers",
-  "description": "Lis la sortie d'une machine et remonte jusqu'à l'entrée en défaisant chaque étape."
+  "label": "La voie du retour",
+  "intro": "Le colis est passé dans la machine. Construis la voie qui le ramène.",
+  "description": "Défais chaque étape d'une machine pour trouver l'entrée.",
+  "goal": "Mets les étapes opposées sur la voie du retour, puis tape le nombre entré.",
+  "sol": "Retour : {back}. Le nombre était {x}.",
+  "why_miss": "Ton nombre donne {path}, pas {out}.",
+  "why_ops": "Défais d'abord la dernière étape, avec l'opération contraire."
 }

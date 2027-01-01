@@ -1,3 +1,12 @@
 {
-  "label": "Pairs for Two Unknowns"
+  "label": "Ten-Bead Splitter",
+  "intro": "Slide the divider and stamp every split that fits the rule.",
+  "goal": "Stamp every pair a, b that fits. Tap a stamp to remove it.",
+  "string": "Bead string",
+  "left": "Move the divider left",
+  "right": "Move the divider right",
+  "stamp": "Stamp",
+  "why_wrong": "A circled stamp does not fit {c}.",
+  "why_gap": "The sheet still has a silent gap: some splits are missing.",
+  "description": "Slide the divider and stamp every split that fits the rule."
 }

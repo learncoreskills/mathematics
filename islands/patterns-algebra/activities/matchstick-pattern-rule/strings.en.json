@@ -1,4 +1,9 @@
 {
-  "label": "Matchstick Rule",
-  "description": "Find the rule that gives the number of sticks in any figure of a pattern."
+  "label": "Sticks in Two Colours",
+  "intro": "Dye the groups that repeat, then write the rule for the sticks.",
+  "goal": "Shape n uses how many sticks? Fill the rule. Tap sticks of shape 3 to dye them.",
+  "group": "sticks for each step",
+  "fixed": "fixed sticks",
+  "why": "Your rule gives {v} sticks for shape 3, but it has {t}.",
+  "description": "Dye the groups that repeat, then write the rule for the sticks."
 }

@@ -1,4 +1,9 @@
 {
-  "label": "Like Terms Sorter",
-  "description": "Sort term tiles into the bag of their family: same letters, same powers."
+  "label": "Magnet Mat",
+  "intro": "Help Trilli's magnet: put every term tile on the pile with the same letters.",
+  "description": "Sort term tiles into piles of like terms.",
+  "goal": "Put each tile on its pile.",
+  "plain": "plain number",
+  "why": "{tile} does not belong with {pile}: the letters are not the same.",
+  "solution": "A pile holds one letter part only; ab and ba are the same."
 }

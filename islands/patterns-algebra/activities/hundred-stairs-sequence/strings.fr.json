@@ -1,3 +1,8 @@
 {
-  "label": "L'escalier de cent"
+  "label": "L'escalier de cent",
+  "intro": "Monte l'escalier de la cascade. Chaque marche vaut cent de plus.",
+  "description": "Monte l'escalier en ajoutant cent à chaque marche.",
+  "goal": "Commence en bas. Touche un nombre sur chaque marche : cent de plus à chaque fois.",
+  "wrong_step": "De {from} à {to}, ce n'est pas cent de plus.",
+  "top_missing": "Continue de monter jusqu'en haut."
 }

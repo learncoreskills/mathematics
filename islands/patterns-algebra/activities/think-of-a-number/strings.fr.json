@@ -1,4 +1,14 @@
 {
   "label": "Pense à un nombre",
-  "description": "Associe chaque énigme « je pense à un nombre » à l'équation qu'elle cache."
+  "intro": "Trilli lit dans les pensées ! Transforme l'énigme en équation et trouve le nombre.",
+  "description": "Transforme une énigme en équation et résous-la.",
+  "goal": "Construis l'équation avec les tuiles, puis règle n sur le nombre.",
+  "c_start": "Je pense à un nombre n.",
+  "c_mul": "Je multiplie par {m}.",
+  "c_add": "J'ajoute {a}.",
+  "c_sub": "J'enlève {a}.",
+  "c_end": "Je trouve {t}.",
+  "sol": "{e}, et n = {x}.",
+  "why_eq": "Le nombre est bon. Écris les indices dans l'ordre dans ton équation.",
+  "why_n": "Avec {n} : {a}, puis {b}. L'énigme donne {t}."
 }

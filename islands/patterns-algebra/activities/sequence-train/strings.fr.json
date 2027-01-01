@@ -1,3 +1,8 @@
 {
-  "label": "Le train des suites"
+  "label": "Le train des suites",
+  "intro": "Trois wagons sont vides. Charge les caisses avec les bons nombres.",
+  "description": "Charge les wagons avec les nombres manquants de la suite.",
+  "goal": "Touche une caisse, puis un wagon vide. Tous les bonds doivent être égaux.",
+  "empty_wagon": "Un wagon est encore vide.",
+  "uneven": "Ce bond n'est pas comme les autres. Chaque bond est de +{step}."
 }

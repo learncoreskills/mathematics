@@ -1,4 +1,10 @@
 {
-  "label": "Défais la machine",
-  "description": "Mets les étapes contraires dans le bon ordre pour faire marcher une machine à nombres à l'envers."
+  "label": "Quel sens d'abord ?",
+  "intro": "Deux scarabées veulent faire marcher la machine à l'envers. Teste-les, puis trouve x.",
+  "goal": "Teste les scarabées, choisis le bon ordre et tape x.",
+  "beetle": "Scarabée {id}",
+  "test": "Essai",
+  "why_order": "Envoie le fruit d'essai : le bon scarabée le ramène tel quel. Défais d'abord la dernière étape.",
+  "why_x": "x = {x} passe dans la machine et donne {v}, pas {y}.",
+  "description": "Deux scarabées veulent faire marcher la machine à l'envers. Teste-les, puis trouve x."
 }

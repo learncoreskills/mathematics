@@ -1,4 +1,16 @@
 {
   "label": "Le détective des différences",
-  "description": "Trouve le pas d d'une suite et son terme zéro, les deux indices du terme général."
+  "intro": "Les tuyaux cachent une règle. Accorde la rangée fantôme des multiples pour qu'elle leur ressemble.",
+  "description": "Trouve la règle d'une suite et un terme lointain.",
+  "goal": "Accorde la rangée fantôme aux tuyaux, puis tape le terme {n}.",
+  "step": "Pas",
+  "slide": "Décalage",
+  "pipes": "Tuyaux",
+  "ghost": "Fantôme",
+  "gap": "Écart",
+  "far": "Terme {n}",
+  "sol": "La règle est {r} : le terme {n} vaut {v}.",
+  "why_step": "Le pas est ce qui change d'un tuyau au suivant.",
+  "why_slide": "Les écarts sont tous égaux : décale la rangée d'autant.",
+  "why_far": "Les rangées concordent. Utilise {r} avec n = {n}."
 }

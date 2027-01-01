@@ -1,3 +1,14 @@
 {
-  "label": "Prédire le motif de formes"
+  "label": "Quelle règle grandit ?",
+  "intro": "Deux scarabées devinent la règle des points. Trilli est juge.",
+  "description": "Choisis la bonne règle et prédis une forme lointaine.",
+  "goal": "Choisis le bon scarabée, puis compte les points de la forme {n}.",
+  "shape": "Forme {n}",
+  "grow": "Faire grandir",
+  "ask": "Points de la forme {n}",
+  "r_add": "{a} au début, puis {d} de plus à chaque fois",
+  "r_double": "{a} au début, puis le double à chaque fois",
+  "r_times": "{a} fois le numéro de la forme",
+  "why": "Essaie les deux règles sous les formes. Chaque nouvelle forme ajoute {d} points.",
+  "solution": "{r} : la forme {n} a {c} points."
 }

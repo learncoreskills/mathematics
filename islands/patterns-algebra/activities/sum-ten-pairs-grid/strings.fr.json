@@ -1,4 +1,8 @@
 {
-  "label": "La grille des paires",
-  "description": "Colorie sur une grille toutes les paires de nombres qui respectent une règle comme a + b = 10."
+  "label": "La chasse aux diagonales",
+  "intro": "Touche toutes les dalles dont le couple suit la règle.",
+  "goal": "Touche toutes les cases qui conviennent : a sur le côté, b en haut.",
+  "why_wrong": "Une dalle entourée ne convient pas : regarde son nombre.",
+  "why_gap": "La ligne est encore coupée : il manque des dalles.",
+  "description": "Touche toutes les dalles dont le couple suit la règle."
 }

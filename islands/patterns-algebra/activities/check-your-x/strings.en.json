@@ -1,4 +1,18 @@
 {
-  "label": "Check Your X",
-  "description": "Test values in an equation and sort them into solutions and non-solutions."
+  "label": "Check Ledger",
+  "intro": "Trilli is the auditor. Put a value for x in the ledger and prove it works, or not.",
+  "description": "Check a value of x by working out one side of the equation.",
+  "goal_solve": "Find x, fill each row, then say if it matches.",
+  "goal_given": "Someone says x is this number. Fill each row, then say if it matches.",
+  "plus": "+ {a} =",
+  "take": "- {a} =",
+  "all": "sum + {a} =",
+  "matches": "Makes {r}",
+  "differs": "No match",
+  "sol_yes": "x = {x} gives {v}: it matches.",
+  "sol_no": "x = {x} gives {v}, not {r}.",
+  "why_empty": "Write a value for x.",
+  "why_row": "Work out this row again: {w}.",
+  "why_same": "Your last row is {v}, the same as {r}.",
+  "why_differs": "Your last row is {v}, not {r}."
 }

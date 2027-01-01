@@ -1,4 +1,15 @@
 {
-  "label": "Words to Letters",
-  "description": "Match a sentence like '5 more than a number' to the expression with a letter."
+  "label": "Bag Builder",
+  "intro": "A bag marked n hides some marbles. Build what each phrase says.",
+  "goal": "Build the phrase with the bag n, marbles and signs.",
+  "p_more": "{k} more than a number",
+  "p_times": "{k} times a number",
+  "p_less": "{k} less than a number",
+  "p_shared": "a number shared by {k}",
+  "p_twice": "{k} more than twice a number",
+  "p_under": "{k} less than twice a number",
+  "words": "The phrase",
+  "yours": "Your tray",
+  "why": "With {n} marbles in the bag, the two do not match.",
+  "description": "A bag marked n hides some marbles. Build what each phrase says."
 }

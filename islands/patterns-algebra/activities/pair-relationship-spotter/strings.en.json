@@ -1,4 +1,10 @@
 {
-  "label": "Spot the Link",
-  "description": "Name the link between two patterns, such as times 2 or plus 3."
+  "label": "Bar Partners",
+  "intro": "Compare each pair of towers and find the sentence that fits them all.",
+  "goal": "Build with copies if you like, then choose the sentence true for all three pairs.",
+  "s_times": "second = {k} times the first",
+  "s_plus": "second = {k} more than the first",
+  "s_half": "second = half of the first",
+  "why": "Try it on {a} and {b}: it does not work there.",
+  "description": "Compare each pair of towers and find the sentence that fits them all."
 }

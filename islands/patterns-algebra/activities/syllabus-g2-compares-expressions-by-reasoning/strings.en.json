@@ -1,3 +1,15 @@
 {
-  "label": "Compare Without Calculating"
+  "label": "Why Is It Bigger?",
+  "intro": "A heron says which side is bigger. Is it right? Say why.",
+  "description": "Compare two sums without working them out and say why.",
+  "goal": "Tap the true sign, then tap the reason why.",
+  "claim_gt": "Heron: “The left is bigger!”",
+  "claim_eq": "Heron: “They are the same!”",
+  "claim_lt": "Heron: “The right is bigger!”",
+  "part": "One part is the same, the other is bigger",
+  "shift": "One more here, one less there",
+  "both": "Both parts are bigger",
+  "swap": "Same parts, swapped",
+  "take": "Taking away more leaves less",
+  "link": "Compare the parts one by one."
 }

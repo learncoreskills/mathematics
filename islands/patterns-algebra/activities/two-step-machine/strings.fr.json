@@ -1,3 +1,13 @@
 {
-  "label": "Two step machine"
+  "label": "La colonne du milieu",
+  "intro": "La machine a deux chambres. Trilli regarde par la fenêtre.",
+  "description": "Trouve les nombres cachés du milieu et la deuxième étape.",
+  "goal": "Remplis le milieu, puis règle la deuxième étape.",
+  "goal_both": "Règle les deux étapes et remplis le milieu.",
+  "in": "entrée",
+  "mid": "milieu",
+  "out": "sortie",
+  "first": "Étape 1",
+  "second": "Étape 2",
+  "why": "{x} puis {a} donne {v}, puis {b} donne {w}. Compare avec le tableau."
 }

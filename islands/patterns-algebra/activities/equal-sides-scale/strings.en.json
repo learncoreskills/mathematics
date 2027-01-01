@@ -1,3 +1,8 @@
 {
-  "label": "Equal Sides"
+  "label": "Equal Sides",
+  "intro": "Set the number in the box so the seesaw stays level.",
+  "description": "Find the number that makes both sides equal.",
+  "goal": "Choose the number for the box so both sides are equal.",
+  "box": "Box",
+  "tips": "The left side is {left} and the right side is {right}. The seesaw tips."
 }

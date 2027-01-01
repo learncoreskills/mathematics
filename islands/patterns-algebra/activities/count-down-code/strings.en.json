@@ -1,3 +1,11 @@
 {
-  "label": "Count Down Code"
+  "label": "Count Down Code",
+  "intro": "The stone safe opens with the next number of the countdown.",
+  "description": "Continue the countdown to open the safe.",
+  "goal": "Turn the wheels to the next number of the countdown.",
+  "goal_two": "Turn the wheels to the next two numbers of the countdown.",
+  "d0": "Hundreds",
+  "d1": "Tens",
+  "d2": "Ones",
+  "drop": "From {from} to {to} is {d}, but each drop is {want}."
 }

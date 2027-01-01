@@ -1,3 +1,11 @@
 {
-  "label": "Suites de nombres et règles"
+  "label": "Le sentier à rebours",
+  "intro": "Trilli veut revenir à la rive en sautant. Trouve la règle et les deux premières pierres.",
+  "description": "Trouve la règle et les nombres qui viennent avant.",
+  "goal": "Choisis la règle qui avance, puis écris les deux pierres vides.",
+  "stone": "Pierre {n}",
+  "rule": "Règle vers l'avant",
+  "all": "Choisis une règle et remplis les deux pierres.",
+  "rule_wrong": "Tes pierres suivent {rule}, mais pas les nombres du sentier.",
+  "misses": "{from} {rule} fait {made}, pas {want}."
 }

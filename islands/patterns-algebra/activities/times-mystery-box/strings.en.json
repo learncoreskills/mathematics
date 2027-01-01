@@ -1,3 +1,10 @@
 {
-  "label": "Times Mystery Box"
+  "label": "Times Mystery Box",
+  "intro": "Trilli hops across the stream in equal jumps. How many jumps reach the flag?",
+  "description": "Find how many equal jumps reach the flag.",
+  "goal": "Each jump is {jump}. How many jumps reach {total}? Hop if it helps, then type the number.",
+  "line": "Stepping stones with a flag",
+  "hop": "Hop",
+  "back": "Back",
+  "lands": "{n} jumps land on {at}, not {total}."
 }

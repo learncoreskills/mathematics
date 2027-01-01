@@ -1,4 +1,7 @@
 {
-  "label": "Motifs jumeaux",
-  "description": "Remplis un tableau à partir de deux règles et lis en travers pour voir les paires."
+  "label": "Les trous du double tableau",
+  "intro": "Trilli a picoré des trous dans les deux colonnes. Remplis-les avec chaque règle.",
+  "goal": "Touche chaque trou et tape son nombre.",
+  "why": "Dans cette colonne, chaque saut fait {r}.",
+  "description": "Trilli a picoré des trous dans les deux colonnes. Remplis-les avec chaque règle."
 }

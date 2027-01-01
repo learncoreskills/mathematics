@@ -1,4 +1,10 @@
 {
-  "label": "Rule to Term",
-  "description": "Enter a position into a rule and match it to the term it gives."
+  "label": "Beat the Counter",
+  "intro": "The tin robot counts one by one. Use the shortcut machine to jump ahead.",
+  "goal": "What is term number {n}? Type it.",
+  "robot": "Robot: 1 step",
+  "put": "Put {n}",
+  "why_rule": "Run the machine on 1, 2, 3: it must give the sequence.",
+  "why_term": "The machine fits. Now run it on {n}.",
+  "description": "The tin robot counts one by one. Use the shortcut machine to jump ahead."
 }

@@ -1,3 +1,8 @@
 {
-  "label": "Division Detective"
+  "label": "Missing Number Clue",
+  "intro": "A division has a hidden number. Find the clue that tells the same story.",
+  "goal": "Tap the clue that tells the same story, then type the hidden number.",
+  "clue": "Look: {r} rows of {c}. Which clue says that?",
+  "rows": "{t} dots split into rows: count what the hole stands for.",
+  "description": "A division has a hidden number. Find the clue that tells the same story."
 }

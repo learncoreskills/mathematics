@@ -1,3 +1,23 @@
 {
-  "label": "Règle ou pas ?"
+  "label": "Dit ou secret",
+  "intro": "Trilli apporte des phrases. La règle le dit-elle, est-ce un secret vrai, ou est-ce faux ?",
+  "description": "Trie des phrases sur une suite : dit, vrai mais pas dit, ou faux.",
+  "goal": "Mets chaque carte dans son pot. Touche une carte, puis un pot.",
+  "rule": "Pars de {a}, ajoute {d}",
+  "unroll": "Dérouler",
+  "pot_said": "La règle le dit",
+  "pot_secret": "Vrai, pas dit",
+  "pot_false": "Faux",
+  "c_start": "La suite part de {a}.",
+  "c_step": "Elle monte de {d} à chaque fois.",
+  "c_third": "Le 3e nombre est {a}.",
+  "c_bigger": "Les nombres grandissent toujours.",
+  "c_even": "Tous les nombres sont pairs.",
+  "c_odd": "Tous les nombres sont impairs.",
+  "c_alt": "Les pairs et les impairs se relaient.",
+  "c_mult": "Tous sont dans la table de {k}.",
+  "c_under": "Tous les nombres sont plus petits que {a}.",
+  "why_said": "Relis le parchemin : « {c} » est écrit dans la règle.",
+  "why_secret": "« {c} » est vrai sur la bande, mais la règle ne le dit pas.",
+  "why_false": "Vérifie toute la bande : « {c} » n'est pas vrai."
 }

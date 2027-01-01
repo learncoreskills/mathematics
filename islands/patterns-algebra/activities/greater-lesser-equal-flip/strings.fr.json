@@ -1,3 +1,10 @@
 {
-  "label": "Plus grand, plus petit ou égal"
+  "label": "Les portes des écarts",
+  "intro": "Envoie chaque radeau par la bonne porte : plus, égal ou moins.",
+  "description": "Compare deux additions en regardant les écarts entre leurs nombres.",
+  "goal": "Pour chaque radeau, la somme de gauche est-elle plus grande, égale ou plus petite ? Touche deux nombres pour voir l'écart.",
+  "gt": "Radeau {n} : plus à gauche",
+  "eq": "Radeau {n} : égal",
+  "lt": "Radeau {n} : moins à gauche",
+  "look": "Regarde le radeau {n} : compare les nombres deux à deux."
 }

@@ -1,4 +1,13 @@
 {
-  "label": "Bracket Your Negative",
-  "description": "Hunt the missing bracket: sort substitutions with negative numbers into right and wrong."
+  "label": "Bracket Stickers",
+  "intro": "Drop the negative value into each hole, stick brackets where they are needed, then type the result.",
+  "description": "Substitute a negative number, with brackets where they matter.",
+  "goal": "Put the value in, bracket if needed, and give the result.",
+  "card": "value card",
+  "hole": "hole {n}",
+  "stick": "brackets for hole {n}",
+  "why_hole": "Tap each hole to drop the value in.",
+  "why_br": "Without brackets: {bad}. With brackets: {good}. They do not mean the same.",
+  "why_value": "Work it out step by step: {steps}.",
+  "solution": "{steps}"
 }

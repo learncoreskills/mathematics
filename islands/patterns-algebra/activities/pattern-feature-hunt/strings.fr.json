@@ -1,3 +1,15 @@
 {
-  "label": "La chasse aux caractéristiques"
+  "label": "La chasse au surligneur",
+  "intro": "La bande cache un secret. Colorie les nombres pour le trouver.",
+  "description": "Colorie une bande de nombres et trouve son secret.",
+  "goal": "Colorie des nombres si tu veux, puis choisis la phrase vraie.",
+  "pen": "Surligneur",
+  "f_even": "Tous les nombres sont pairs.",
+  "f_odd": "Tous les nombres sont impairs.",
+  "f_alt": "Les nombres pairs et impairs se relaient.",
+  "f_endtwo": "Le dernier chiffre revient tous les 2 nombres.",
+  "f_endfive": "Le dernier chiffre revient tous les 5 nombres.",
+  "f_mult": "Tous les nombres sont dans la table de {k}.",
+  "f_sum": "Additionne deux voisins : ces sommes montent de {k}.",
+  "why": "La phrase n'est plus vraie à {n}."
 }

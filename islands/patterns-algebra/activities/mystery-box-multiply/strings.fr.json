@@ -1,3 +1,9 @@
 {
-  "label": "La boîte mystère à multiplier"
+  "label": "La boîte mystère à multiplier",
+  "intro": "Le pressoir est bloqué. Trouve combien de caisses le remplissent.",
+  "goal": "Chaque caisse en contient {k}. Le pressoir en veut {t}. Combien de caisses ?",
+  "crates": "Caisses",
+  "less": "Pas encore assez de jus. Ajoute des caisses.",
+  "more": "C'est trop de jus. Enlève des caisses.",
+  "description": "Le pressoir est bloqué. Trouve combien de caisses le remplissent."
 }

@@ -1,4 +1,17 @@
 {
-  "label": "Chasse aux erreurs de développement",
-  "description": "Traque le terme oublié : trie des développements entre justes et erreurs."
+  "label": "Teste le développement",
+  "intro": "Un scarabée dit qu'il a développé une parenthèse. Teste avec un nombre, puis corrige s'il se trompe.",
+  "description": "Teste un développement avec un nombre et corrige l'erreur.",
+  "goal": "Choisis un x, calcule les deux côtés. Pareil ou non ? Sinon, écris le bon développement.",
+  "test": "x",
+  "same": "Pareil",
+  "not": "Pas pareil",
+  "bracket_side": "Côté parenthèse",
+  "claim_side": "Côté scarabée",
+  "sol_same": "Le scarabée a raison : les deux côtés sont pareils.",
+  "sol_not": "Le bon développement est {e}.",
+  "why_left": "Reprends le côté parenthèse avec x = {x}.",
+  "why_right": "Reprends le côté du scarabée avec x = {x}.",
+  "why_verdict": "Compare tes deux résultats : sont-ils égaux ? Regarde les aires.",
+  "why_fix": "Le nombre devant multiplie les deux termes de la parenthèse."
 }

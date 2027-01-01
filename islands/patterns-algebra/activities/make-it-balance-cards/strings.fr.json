@@ -1,3 +1,10 @@
 {
-  "label": "Équilibrer avec des cartes"
+  "label": "Équilibre avec des cartes",
+  "intro": "Pose des cartes nombres sur le radeau de droite pour que les deux radeaux soient égaux.",
+  "description": "Utilise des cartes pour faire un calcul égal à l'autre côté.",
+  "goal": "Touche des cartes pour remplir les cases et égaliser les radeaux. Touche une case pour reprendre une carte.",
+  "goal_minus": "Fais une soustraction égale au radeau de gauche. Touche les cartes dans l'ordre, touche une case pour en reprendre une.",
+  "place": "Case {n}",
+  "fill": "Remplis toutes les cases.",
+  "uneven": "Le radeau de gauche vaut {left} et celui de droite vaut {right}."
 }

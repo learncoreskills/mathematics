@@ -1,3 +1,9 @@
 {
-  "label": "Substitution avec une lettre"
+  "label": "La clôture du jardin",
+  "intro": "Lis le panneau, règle les deux côtés du jardin et trouve la longueur de la clôture.",
+  "goal": "Règle les côtés d'après le panneau, puis tape la longueur totale P.",
+  "plot": "Parcelle du jardin",
+  "why_side": "Relis le panneau : un côté n'a pas la bonne longueur.",
+  "why_sum": "Fais le tour des quatre côtés : {l} + {w} + {l} + {w}.",
+  "description": "Lis le panneau, règle les deux côtés du jardin et trouve la longueur de la clôture."
 }

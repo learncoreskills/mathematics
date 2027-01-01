@@ -1,3 +1,16 @@
 {
-  "label": "Hidden Array Rows"
+  "label": "Hidden Array Rows",
+  "intro": "Seeds grow in equal rows under the cloth. Make the rows that match the sign.",
+  "description": "Find the hidden number of rows of seeds.",
+  "goal_rows": "{total} seeds, {k} in each row. Add rows with + until you have them all.",
+  "goal_cols": "{total} seeds in {k} rows. Add columns with + to find how many are in each row.",
+  "total": "{total} seeds",
+  "less_row": "One row less",
+  "more_row": "One more row",
+  "less_col": "One column less",
+  "more_col": "One more column",
+  "few": "That makes {got} seeds, not enough for {total}.",
+  "many": "That makes {got} seeds, more than {total}.",
+  "sol_rows": "{x} rows of {k} make {total}.",
+  "sol_cols": "{k} rows of {x} make {total}."
 }

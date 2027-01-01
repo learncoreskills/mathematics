@@ -1,3 +1,21 @@
 {
-  "label": "Table Pattern Spotter"
+  "label": "Table Pattern Spotter",
+  "intro": "A net hides the times table. Find the stripes without peeking.",
+  "goal_even": "Tap every row where all the answers are even. Then tap why.",
+  "goal_fives": "Tap every row where all the answers end in 0 or 5. Then tap why.",
+  "goal_tens": "Tap every row where all the answers end in 0. Then tap why.",
+  "goal3_even": "Tap every row AND column where all the answers are even. Then tap why.",
+  "goal3_fives": "Tap every row and column where all the answers end in 0 or 5. Then tap why.",
+  "goal3_tens": "Tap every row and column where all the answers end in 0. Then tap why.",
+  "row": "row {n}",
+  "col": "column {n}",
+  "r_even": "Its header is even.",
+  "r_odd": "Its header is odd.",
+  "r_big": "Its header is more than 4.",
+  "r_five": "Its header is 5 or 10.",
+  "r_ten": "Its header is 10.",
+  "fails": "Look under the net: {v} breaks that stripe.",
+  "left": "There is one more stripe to find.",
+  "pick": "The stripes are right. Now pick why.",
+  "description": "A net hides the times table. Find the stripes without peeking."
 }

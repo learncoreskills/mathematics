@@ -1,4 +1,9 @@
 {
-  "label": "Chasse aux erreurs de réduction",
-  "description": "Traque les erreurs : trie des réductions d'élèves entre justes et fausses."
+  "label": "Repère la fausse note",
+  "intro": "Une ligne de la partition sonne faux. Touche-la, puis écris le bon résultat avec les tuiles.",
+  "description": "Trouve la réduction fausse et répare-la.",
+  "goal": "Touche la ligne fausse, puis construis le bon résultat.",
+  "why_line": "Vérifie chaque ligne : compte combien il y a de chaque lettre.",
+  "why_result": "Regroupe seulement les termes semblables de {left}, une lettre à la fois.",
+  "solution": "{left} = {right}"
 }

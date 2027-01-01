@@ -1,3 +1,9 @@
 {
-  "label": "Missing Number Fix It"
+  "label": "Missing Number Fix It",
+  "intro": "The tin robot wrote the wrong number. Test it and fix it.",
+  "description": "Test the robot's number, then type the right one.",
+  "goal": "The robot put a wrong number in the box. Test it, then type the right number.",
+  "robot": "The robot's answer",
+  "test": "Test it",
+  "gives": "{sum} makes {made}, not {want}."
 }

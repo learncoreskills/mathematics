@@ -1,4 +1,12 @@
 {
-  "label": "Mystery Machine",
-  "description": "Look at the inputs and outputs and find the rule hidden inside the machine."
+  "label": "Window Then Feed",
+  "intro": "The machine hides the number that went in. Open a window on the rail and try numbers.",
+  "description": "Find the hidden input of a machine.",
+  "goal": "Which number went in? Slide the window, try up to 3 numbers, choose one and check.",
+  "window": "Move window",
+  "feed": "Try it",
+  "locked": "My number: {n}",
+  "sol": "The number was {x}.",
+  "high": "{n} gives {v}: too high, we need {out}.",
+  "low": "{n} gives {v}: too low, we need {out}."
 }

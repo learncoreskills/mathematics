@@ -1,3 +1,9 @@
 {
-  "label": "Two Patterns, Paired"
+  "label": "Twin Lanes",
+  "intro": "Trilli and a shadow bird hop side by side, each with its own rule.",
+  "goal": "Type the next three pairs, up to the 6th.",
+  "trilli": "Trilli",
+  "bird": "Shadow",
+  "why": "That lane adds {s} at every hop. Look at hop {n}.",
+  "description": "Trilli and a shadow bird hop side by side, each with its own rule."
 }

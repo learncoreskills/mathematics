@@ -1,4 +1,10 @@
 {
-  "label": "Undo the Machine",
-  "description": "Put the undo steps in the right order to run a number machine backwards."
+  "label": "Which Way First?",
+  "intro": "Two beetles want to run the machine backwards. Test them, then find x.",
+  "goal": "Test the beetles, choose the right order and type x.",
+  "beetle": "Beetle {id}",
+  "test": "Test",
+  "why_order": "Send the test fruit: the right beetle brings it back unchanged. Undo the last step first.",
+  "why_x": "x = {x} goes through the machine and gives {v}, not {y}.",
+  "description": "Two beetles want to run the machine backwards. Test them, then find x."
 }

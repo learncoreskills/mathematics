@@ -1,4 +1,7 @@
 {
-  "label": "Twin Patterns",
-  "description": "Fill a table from two rules and read across to see the pairs."
+  "label": "Twin Table Gaps",
+  "intro": "Trilli pecked holes in both columns. Fill them using each rule.",
+  "goal": "Tap each gap and type its number.",
+  "why": "Down that column, every jump is {r}.",
+  "description": "Trilli pecked holes in both columns. Fill them using each rule."
 }

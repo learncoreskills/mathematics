@@ -1,3 +1,14 @@
 {
-  "label": "Shape Predictor"
+  "label": "Which Guess Grows?",
+  "intro": "Two beetles guess the rule of the dots. Trilli judges.",
+  "description": "Pick the right growing rule and predict a far shape.",
+  "goal": "Pick the beetle that fits, then count the dots of shape {n}.",
+  "shape": "Shape {n}",
+  "grow": "Grow",
+  "ask": "Dots in shape {n}",
+  "r_add": "Start with {a}, then {d} more each time",
+  "r_double": "Start with {a}, then double each time",
+  "r_times": "{a} times the shape number",
+  "why": "Run both rules under the shapes. Each new shape adds {d} dots.",
+  "solution": "{r}: shape {n} has {c} dots."
 }

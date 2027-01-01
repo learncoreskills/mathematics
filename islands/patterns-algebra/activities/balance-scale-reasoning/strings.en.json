@@ -1,3 +1,12 @@
 {
-  "label": "Balance Scale Reasoning"
+  "label": "Move One Over",
+  "intro": "Two pans of blocks. Move blocks to compare them without counting everything.",
+  "description": "Compare two sums on a scale by moving blocks.",
+  "goal": "Move blocks inside a pan if it helps. Is the left side more, the same or less?",
+  "left_stack": "Left stack of {v}",
+  "right_stack": "Right stack of {v}",
+  "more": "> Left is more",
+  "same": "= Same",
+  "less": "< Left is less",
+  "leftovers": "Pair the blocks one by one. Look at what is left over."
 }

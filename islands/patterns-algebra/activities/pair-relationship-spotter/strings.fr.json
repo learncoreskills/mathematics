@@ -1,4 +1,10 @@
 {
-  "label": "Trouve le lien",
-  "description": "Nomme le lien entre deux motifs, comme fois 2 ou plus 3."
+  "label": "Les tours partenaires",
+  "intro": "Compare chaque paire de tours et trouve la phrase vraie pour toutes.",
+  "goal": "Construis avec des copies si tu veux, puis choisis la phrase vraie pour les trois couples.",
+  "s_times": "2e = {k} fois le 1er",
+  "s_plus": "2e = {k} de plus que le 1er",
+  "s_half": "2e = la moitié du 1er",
+  "why": "Essaie avec {a} et {b} : ça ne marche pas.",
+  "description": "Compare chaque paire de tours et trouve la phrase vraie pour toutes."
 }

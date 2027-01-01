@@ -1,3 +1,13 @@
 {
-  "label": "La machine à fonctions"
+  "label": "La ligne en trop",
+  "intro": "La machine s'est coincée : un nombre du tableau est faux.",
+  "description": "Trouve la colonne fausse, donne la règle et corrige.",
+  "goal": "Touche la colonne fausse, choisis la règle, écris la bonne sortie.",
+  "in": "entrée",
+  "out": "sortie",
+  "rule": "Règle",
+  "fix": "Bonne sortie",
+  "why_rule": "Choisis aussi une règle.",
+  "why_run": "Avec {r} : {l}",
+  "solution": "La règle est {r} : {x} donne {y}."
 }

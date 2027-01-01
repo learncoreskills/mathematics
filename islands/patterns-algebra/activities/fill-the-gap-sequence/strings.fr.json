@@ -1,3 +1,8 @@
 {
-  "label": "Compléter la suite"
+  "label": "Complète la suite",
+  "intro": "Trilli ne peut pas sauter sur une pierre vide. Écris les nombres manquants.",
+  "description": "Écris les nombres manquants de la suite.",
+  "goal": "Touche une pierre vide et écris son nombre. Tous les bonds sont égaux.",
+  "stone": "Pierre {n}",
+  "equal_jumps": "Tous les bonds sont égaux. Regarde deux voisins."
 }

@@ -1,4 +1,15 @@
 {
-  "label": "Algebra Tiles Lab",
-  "description": "Name the parts of an expression: coefficients, the constant and the number of terms."
+  "label": "Label the Lab",
+  "intro": "Trilli's lab needs name tags. Put each tag on a part, then link two like terms.",
+  "description": "Tag the term, coefficient, letter and constant, and link like terms.",
+  "goal": "Tap a tag, then the part. Then link two like terms.",
+  "term": "term",
+  "coef": "coefficient",
+  "lett": "letter",
+  "cons": "constant",
+  "whole": "whole term",
+  "link": "link",
+  "why_tag": "A tag is on the wrong part. In 7y + 2: 7y is a term, 7 a coefficient, y a letter, 2 the constant.",
+  "why_link": "Like terms have exactly the same letters. Link two of them.",
+  "solution": "Like terms share their letters; a number alone is the constant."
 }

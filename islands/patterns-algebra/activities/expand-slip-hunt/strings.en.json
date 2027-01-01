@@ -1,4 +1,17 @@
 {
-  "label": "Expand Slip Hunt",
-  "description": "Hunt the term the bracket missed: sort expansions into correct ones and slips."
+  "label": "Test the Expansion",
+  "intro": "A beetle says a bracket can be opened. Test it with a number, then fix it if it is wrong.",
+  "description": "Test an expansion with a number and fix the slip.",
+  "goal": "Pick a test x, work out both sides. Same or not? If not, build the right expansion.",
+  "test": "x",
+  "same": "Same",
+  "not": "Not the same",
+  "bracket_side": "Bracket side",
+  "claim_side": "Beetle side",
+  "sol_same": "The beetle is right: both sides are the same.",
+  "sol_not": "The right expansion is {e}.",
+  "why_left": "Look at the bracket side again with x = {x}.",
+  "why_right": "Look at the beetle side again with x = {x}.",
+  "why_verdict": "Compare your two results: are they equal? Check the areas.",
+  "why_fix": "The outside number multiplies both parts of the bracket."
 }

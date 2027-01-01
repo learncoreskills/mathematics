@@ -1,4 +1,13 @@
 {
-  "label": "Mets le négatif entre parenthèses",
-  "description": "Traque la parenthèse oubliée : trie des remplacements par des nombres négatifs entre justes et faux."
+  "label": "Les autocollants parenthèses",
+  "intro": "Glisse la valeur négative dans chaque trou, colle des parenthèses là où il en faut, puis tape le résultat.",
+  "description": "Remplace une lettre par un nombre négatif, avec des parenthèses là où il faut.",
+  "goal": "Mets la valeur, des parenthèses si besoin, puis donne le résultat.",
+  "card": "carte valeur",
+  "hole": "trou {n}",
+  "stick": "parenthèses du trou {n}",
+  "why_hole": "Touche chaque trou pour y mettre la valeur.",
+  "why_br": "Sans parenthèses : {bad}. Avec : {good}. Ce n'est pas pareil.",
+  "why_value": "Calcule pas à pas : {steps}.",
+  "solution": "{steps}"
 }

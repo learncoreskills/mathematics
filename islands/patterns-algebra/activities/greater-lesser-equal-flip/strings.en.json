@@ -1,3 +1,10 @@
 {
-  "label": "Greater, Lesser or Equal"
+  "label": "Gap Gates",
+  "intro": "Send each raft through the right gate: more, same or less.",
+  "description": "Compare two sums by looking at the gaps between their numbers.",
+  "goal": "For each raft, is the left sum more, the same or less? Tap two numbers to see their gap.",
+  "gt": "Raft {n}: left is more",
+  "eq": "Raft {n}: same",
+  "lt": "Raft {n}: left is less",
+  "look": "Look at raft {n}: compare the numbers pair by pair."
 }

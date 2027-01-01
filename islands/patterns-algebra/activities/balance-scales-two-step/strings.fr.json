@@ -1,4 +1,11 @@
 {
-  "label": "Équilibre en deux étapes",
-  "description": "Garde la balance en équilibre : défais deux étapes sur les deux plateaux pour trouver x."
+  "label": "Les étapes mélangées",
+  "intro": "Le vent a dispersé la solution. Remets les bandes en ordre et dis ce qu'on a fait des deux côtés.",
+  "description": "Mets en ordre les étapes qui résolvent une équation.",
+  "goal": "Mets les lignes en ordre et nomme chaque action sur les deux côtés.",
+  "moves": "Actions sur les deux côtés",
+  "both": "des deux côtés {op}",
+  "why_first": "Enlève d'abord le nombre ajouté ou retiré.",
+  "why_second": "Défais ensuite ce qu'on fait à x.",
+  "why_line": "Après {op} des deux côtés, cette ligne ne correspond pas."
 }

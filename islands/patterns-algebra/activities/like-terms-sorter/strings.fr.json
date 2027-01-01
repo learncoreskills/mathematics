@@ -1,4 +1,9 @@
 {
-  "label": "Trie les termes semblables",
-  "description": "Trie des tuiles dans le sac de leur famille : mêmes lettres, mêmes puissances."
+  "label": "Le tapis aimanté",
+  "intro": "Aide l'aimant de Trilli : pose chaque tuile sur le tas qui a les mêmes lettres.",
+  "description": "Trie des tuiles en tas de termes semblables.",
+  "goal": "Pose chaque tuile sur son tas.",
+  "plain": "nombre seul",
+  "why": "{tile} ne va pas avec {pile} : les lettres ne sont pas les mêmes.",
+  "solution": "Un tas n'a qu'une seule partie littérale ; ab et ba, c'est pareil."
 }

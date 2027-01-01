@@ -1,4 +1,9 @@
 {
-  "label": "Simplify Slip Hunt",
-  "description": "Hunt the slips: sort pupils' simplifications into correct ones and mistakes."
+  "label": "Slip Spotter",
+  "intro": "One line of the score is sour. Tap it, then write the right result with tiles.",
+  "description": "Find the wrong simplification and repair it.",
+  "goal": "Tap the wrong line, then build the right result.",
+  "why_line": "Check each line: count how many of each letter there are.",
+  "why_result": "Careful: collect only the like terms of {left}, one letter at a time.",
+  "solution": "{left} = {right}"
 }

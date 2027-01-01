@@ -1,3 +1,14 @@
 {
-  "label": "Devine ma règle"
+  "label": "Sonde la machine",
+  "intro": "Une machine timide ne répond qu'à quatre nombres. Trouve sa règle.",
+  "description": "Donne des nombres à une machine et trouve sa règle.",
+  "goal": "Donne des nombres, puis règle les cadrans sur la règle de la machine.",
+  "feed": "Souffle un nombre",
+  "dial": "La règle",
+  "in": "entrée",
+  "out": "sortie",
+  "yours": "toi",
+  "full": "Et de quatre. Règle maintenant la machine.",
+  "why": "Ta règle ne donne pas les nombres de la machine.",
+  "why_more": "Ta règle convient ici, mais un autre nombre montrerait la différence. Essaie d'autres nombres."
 }

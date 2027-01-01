@@ -1,3 +1,9 @@
 {
-  "label": "L'enquêteur de suites"
+  "label": "L'enquêteur de suites",
+  "intro": "Secoue la branche et attrape les fruits qui continuent la suite.",
+  "goal": "Attrape les {n} nombres suivants de la suite, dans l'ordre.",
+  "drop": "remettre {v}",
+  "odd": "Un saut n'est pas comme les autres. Regarde le fruit entouré.",
+  "short": "Il manque des fruits dans la suite.",
+  "description": "Secoue la branche et attrape les fruits qui continuent la suite."
 }

@@ -1,4 +1,11 @@
 {
-  "label": "Le collecteur de tuiles",
-  "description": "Rassemble les tuiles semblables et laisse les tuiles opposées s'annuler pour réduire une expression."
+  "label": "Empile les tuiles",
+  "intro": "Balaie les paires opposées, puis règle combien il reste de chaque tuile.",
+  "description": "Annule les tuiles opposées et écris l'expression réduite.",
+  "goal": "Que reste-t-il ? Règle les molettes.",
+  "ones": "unités",
+  "yours": "Tes tuiles :",
+  "none": "aucune tuile",
+  "why": "Tes tuiles ne correspondent pas. Annule un + avec un − de la même sorte, puis compte.",
+  "solution": "On obtient {r}."
 }

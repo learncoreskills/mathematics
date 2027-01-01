@@ -1,4 +1,11 @@
 {
-  "label": "Balance in Two Steps",
-  "description": "Keep the scales level: undo two steps on both pans to find x."
+  "label": "Steps Shuffle",
+  "intro": "The wind blew the solution apart. Put the slips back in order and say what was done to both sides.",
+  "description": "Order the steps that solve an equation.",
+  "goal": "Put the lines in order and name each move on both sides.",
+  "moves": "Moves on both sides",
+  "both": "both sides {op}",
+  "why_first": "First get rid of the number that is added or taken away.",
+  "why_second": "Then undo what is done to x.",
+  "why_line": "After {op} on both sides, that line does not match."
 }

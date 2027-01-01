@@ -1,3 +1,10 @@
 {
-  "label": "Make It Balance Cards"
+  "label": "Make It Balance Cards",
+  "intro": "Put number cards on the right raft so both rafts weigh the same.",
+  "description": "Use number cards to make a sum equal to the other side.",
+  "goal": "Tap cards to fill the boxes so both rafts are equal. Tap a box to take a card back.",
+  "goal_minus": "Make a take-away that equals the left raft. Tap cards in order, tap a box to take one back.",
+  "place": "Box {n}",
+  "fill": "Fill every box.",
+  "uneven": "The left raft is {left} and the right raft is {right}."
 }

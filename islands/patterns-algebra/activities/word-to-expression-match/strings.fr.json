@@ -1,4 +1,16 @@
 {
-  "label": "Des mots aux expressions",
-  "description": "Associe une phrase comme « 5 de plus qu'un nombre » à l'expression avec la lettre x."
+  "label": "Les étagères des phrases",
+  "intro": "Trilli porte des cartes. Range chaque phrase sur le tuyau d'orgue qui veut dire la même chose.",
+  "description": "Range des phrases sur les étagères des expressions correspondantes.",
+  "goal": "Range chaque phrase sur son étagère.",
+  "w_more": "{k} de plus que n",
+  "w_less": "{k} de moins que n",
+  "w_times": "{k} fois n",
+  "w_from": "n de moins que {k}",
+  "w_tm": "{j} de plus que {k} fois n",
+  "w_tl": "{j} de moins que {k} fois n",
+  "w_br": "{k} fois la somme de n et {j}",
+  "w_rev": "{k} fois n de moins que {j}",
+  "why": "Essaie n = {n} : « {card} » donne {a}, mais {expr} donne {b}.",
+  "solution": "Regarde d'abord ce qu'on fait à n."
 }

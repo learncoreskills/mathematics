@@ -1,3 +1,11 @@
 {
-  "label": "Suites à partir d'une règle"
+  "label": "Le ruban de la règle",
+  "intro": "Trilli accroche des lanternes sur un ruban. Suis la règle pour les numéroter.",
+  "description": "Suis une règle pour numéroter les lanternes, même une lointaine.",
+  "goal": "Numérote les lanternes 2, 3 et 4, puis la lanterne {n}.",
+  "place": "n° {n}",
+  "op_add": "Pars de {a}, ajoute {d}",
+  "op_sub": "Pars de {a}, enlève {d}",
+  "op_times": "Pars de {a}, multiplie par {d}",
+  "why": "Compte les bonds : {d} à chaque fois, {n} bonds jusqu'à la dernière lanterne."
 }

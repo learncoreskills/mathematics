@@ -1,4 +1,18 @@
 {
-  "label": "Vérifie ton x",
-  "description": "Teste des valeurs dans une équation et trie-les entre solutions et non-solutions."
+  "label": "Le registre des preuves",
+  "intro": "Trilli vérifie les comptes. Mets une valeur de x dans le registre et prouve qu'elle marche, ou pas.",
+  "description": "Vérifie une valeur de x en calculant un côté de l'équation.",
+  "goal_solve": "Trouve x, remplis chaque ligne, puis dis si cela correspond.",
+  "goal_given": "Quelqu'un dit que x vaut ce nombre. Remplis chaque ligne, puis dis si cela correspond.",
+  "plus": "+ {a} =",
+  "take": "- {a} =",
+  "all": "somme + {a} =",
+  "matches": "Donne {r}",
+  "differs": "Ne donne pas",
+  "sol_yes": "x = {x} donne {v} : cela correspond.",
+  "sol_no": "x = {x} donne {v}, pas {r}.",
+  "why_empty": "Écris une valeur pour x.",
+  "why_row": "Recalcule cette ligne : {w}.",
+  "why_same": "Ta dernière ligne vaut {v}, comme {r}.",
+  "why_differs": "Ta dernière ligne vaut {v}, pas {r}."
 }

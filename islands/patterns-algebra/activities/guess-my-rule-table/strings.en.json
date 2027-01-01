@@ -1,3 +1,14 @@
 {
-  "label": "Guess My Rule Table"
+  "label": "Probe the Machine",
+  "intro": "A shy machine answers only four numbers. Find its rule.",
+  "description": "Feed numbers to a machine and work out its rule.",
+  "goal": "Feed numbers, then set the dials to the machine's rule.",
+  "feed": "Whisper a number",
+  "dial": "The rule",
+  "in": "in",
+  "out": "out",
+  "yours": "yours",
+  "full": "That is four. Now set the rule.",
+  "why": "Your rule does not give the machine's numbers.",
+  "why_more": "Your rule fits these, but another number would show a difference. Check with more numbers."
 }

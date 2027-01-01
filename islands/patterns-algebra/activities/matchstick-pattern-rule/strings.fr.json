@@ -1,4 +1,9 @@
 {
-  "label": "La règle des allumettes",
-  "description": "Trouve la règle qui donne le nombre d'allumettes de n'importe quelle figure d'un motif."
+  "label": "Allumettes bicolores",
+  "intro": "Colorie les groupes qui se répètent, puis écris la règle des allumettes.",
+  "goal": "Combien d'allumettes pour la figure n ? Complète la règle. Touche les allumettes de la figure 3 pour les colorier.",
+  "group": "allumettes par étape",
+  "fixed": "allumettes fixes",
+  "why": "Ta règle donne {v} allumettes pour la figure 3, mais elle en a {t}.",
+  "description": "Colorie les groupes qui se répètent, puis écris la règle des allumettes."
 }

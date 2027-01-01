@@ -1,4 +1,11 @@
 {
-  "label": "Le nombre mystère",
-  "description": "Défais les deux étapes d'un indice, une à la fois, pour trouver le nombre mystère."
+  "label": "Gobelets et jetons",
+  "intro": "Chaque gobelet cache le même nombre de jetons. Trouve combien.",
+  "goal": "Retire les jetons libres des deux côtés, puis mets le même nombre dans chaque gobelet.",
+  "goal_written": "Combien de jetons y a-t-il dans chaque gobelet ?",
+  "take": "Retirer 1 des deux",
+  "back": "Remettre 1",
+  "each": "Par gobelet",
+  "why": "Avec {v} par gobelet, le total est {t}, pas {p}.",
+  "description": "Chaque gobelet cache le même nombre de jetons. Trouve combien."
 }

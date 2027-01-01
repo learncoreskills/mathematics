@@ -1,21 +1,14 @@
 {
   "label": "Pattern Detective",
-  "ui.title.alg.prints": "Pattern Detective",
-  "q.prints": "Find the rule of the footprints. Pick its badge. Write the missing numbers.",
-  "pd.add": "add",
-  "pd.sub": "take away",
-  "pd.trail": "Footprint trail",
-  "pd.print": "Footprint",
-  "pd.empty": "empty",
-  "pd.badges": "Rule badges",
-  "pd.pad": "Number stamps",
+  "intro": "Some footprints are washed away. Find the rule and write the missing numbers.",
+  "description": "Find the jump in a number pattern and fill the gaps.",
+  "goal": "Find the rule of the footprints. Pick its badge. Write the missing numbers.",
+  "print": "Footprint",
+  "badge": "Rule badges",
+  "solution": "The rule was {rule}: {list}",
   "reason.way": "Look at the numbers. Add makes them bigger. Take away makes them smaller.",
   "reason.size": "Count the jump between two footprints side by side. Pick that number.",
   "reason.one": "Your badge is good. Each jump is as big as the badge says.",
   "reason.skip": "Your badge is good. Make just one jump from each footprint to the next.",
-  "reason.back": "Your badge is good. For the footprints at the start, jump backwards.",
-  "hint.1": "Find two footprints side by side. How big is the jump?",
-  "hint.2": "Read the trail from left to right. Do the numbers go up or down?",
-  "hint.3": "Use your badge at every jump. Check each footprint with it.",
-  "description": "Find the jump in a number pattern and fill the gaps."
+  "reason.back": "Your badge is good. For the footprints at the start, jump backwards."
 }

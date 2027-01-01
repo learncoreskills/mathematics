@@ -1,4 +1,15 @@
 {
   "label": "Allumettes et terme général",
-  "description": "Trouve la règle d'un motif d'allumettes, puis prédis la figure 50."
+  "intro": "Trilli livre des caisses d'allumettes. Trouve la règle de la clôture pour les utiliser.",
+  "description": "Trouve la règle d'un motif d'allumettes et utilise-la.",
+  "goal": "Règle la formule. Quelle figure utilise toute la caisse ? Combien pour la figure 50 ?",
+  "crate": "Caisse : {c} allumettes",
+  "which": "Figure numéro",
+  "never": "Impossible",
+  "far": "Allumettes de la figure 50",
+  "sol": "Règle {r} : la caisse fait la figure {s} ; la figure 50 en demande {v}.",
+  "sol_never": "Règle {r} : {c} allumettes ne tombent jamais juste ; la figure 50 en demande {v}.",
+  "why_rule": "Figure {n} : ta règle donne {v}, mais elle a {s} allumettes.",
+  "why_crate": "Résous {r} = {c}. Est-ce que n est un nombre entier ?",
+  "why_far": "Utilise {r} avec n = 50."
 }

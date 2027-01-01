@@ -1,3 +1,12 @@
 {
-  "label": "Couples pour deux inconnues"
+  "label": "Le partage des perles",
+  "intro": "Fais glisser la séparation et tamponne tous les partages qui suivent la règle.",
+  "goal": "Tamponne tous les couples a, b qui conviennent. Touche un tampon pour l'enlever.",
+  "string": "Fil de perles",
+  "left": "Séparation à gauche",
+  "right": "Séparation à droite",
+  "stamp": "Tamponner",
+  "why_wrong": "Un tampon entouré ne respecte pas {c}.",
+  "why_gap": "Il reste un silence sur la feuille : il manque des partages.",
+  "description": "Fais glisser la séparation et tamponne tous les partages qui suivent la règle."
 }

@@ -1,4 +1,11 @@
 {
-  "label": "The 50th Term",
-  "description": "Use a rule to jump straight to the 50th (or 100th) term of a pattern."
+  "label": "Estimate the 50th",
+  "intro": "Guess the height of a far pipe, then work it out exactly.",
+  "goal": "Move your guess, then type exactly term number {n}.",
+  "terms": "Look at the first pipes.",
+  "pipes": "The first five pipes",
+  "guess": "Guess",
+  "why": "Each step adds {a}. From term 1 there are fewer than {n} steps: count them.",
+  "gap": "Your guess was {g} away.",
+  "description": "Guess the height of a far pipe, then work it out exactly."
 }

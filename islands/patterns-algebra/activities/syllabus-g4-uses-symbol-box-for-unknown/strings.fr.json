@@ -1,3 +1,15 @@
 {
-  "label": "Résoudre pour une case inconnue"
+  "label": "L'énigme du portail",
+  "intro": "Le portail montre une phrase avec une case. Trouve l'énigme qui la dit.",
+  "description": "Relie une énigme à une phrase à trou et trouve le nombre.",
+  "goal": "Touche l'énigme qui va avec le portail, puis écris le nombre.",
+  "hear": "Écouter l'énigme",
+  "r_add": "Je pense à un nombre. J'ajoute {a}. J'obtiens {b}.",
+  "r_from": "Je pars de {a}. J'enlève mon nombre. Il reste {b}.",
+  "r_take": "Je pense à un nombre. J'enlève {a}. J'obtiens {b}.",
+  "r_times": "{a} fois mon nombre font {b}.",
+  "r_share": "Je partage mon nombre en {a} parts égales. Chaque part vaut {b}.",
+  "why_leaf": "Cette énigme ne dit pas la même chose que le portail. Vérifie l'ordre.",
+  "why_empty": "Écris aussi le nombre.",
+  "why_num": "Essaie : {s} n'est pas vrai."
 }

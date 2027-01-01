@@ -1,4 +1,23 @@
 {
-  "label": "Une histoire en équation",
-  "description": "Construis l'équation que décrit une histoire, puis résous-la pour trouver n."
+  "label": "Les équations du ticket",
+  "intro": "Trilli tient la caisse. Trouve l'équation qui correspond à chaque ticket, puis le prix.",
+  "description": "Écris l'équation d'un ticket de caisse et résous-la.",
+  "goal": "p est le prix d'un article ({item}). Touche l'équation, puis tape p.",
+  "price": "Prix p",
+  "total": "Total",
+  "coupon": "Bon de réduction",
+  "one_1": "stylo",
+  "other_1": "règle",
+  "one_2": "pomme",
+  "other_2": "panier",
+  "one_3": "billet",
+  "other_3": "maïs soufflé",
+  "one_4": "livre",
+  "other_4": "sac",
+  "one_5": "jus",
+  "other_5": "gâteau",
+  "sol": "{e}, donc un article coûte {p}.",
+  "why_card": "Lis le ticket ligne par ligne : combien, ce qui est ajouté ou retiré, et le total.",
+  "why_price": "Tape le prix d'un article.",
+  "why_total": "À {p} l'article, la caisse affiche {s}, pas {t}."
 }

@@ -1,4 +1,11 @@
 {
-  "label": "Mystery Number",
-  "description": "Undo two steps of a clue, one at a time, to find the mystery number."
+  "label": "Cups and Counters",
+  "intro": "Every cup hides the same number of counters. Find how many.",
+  "goal": "Take loose counters from both sides, then put the same number in each cup.",
+  "goal_written": "How many counters are in each cup?",
+  "take": "Take 1 from both",
+  "back": "Put 1 back",
+  "each": "In each cup",
+  "why": "With {v} in each cup the total is {t}, not {p}.",
+  "description": "Every cup hides the same number of counters. Find how many."
 }

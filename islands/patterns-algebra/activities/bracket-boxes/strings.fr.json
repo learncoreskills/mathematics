@@ -1,4 +1,8 @@
 {
-  "label": "Les boîtes à parenthèses",
-  "description": "Développe une parenthèse en multipliant chaque terme, boîte par boîte."
+  "label": "Les boîtes d'aires",
+  "intro": "Chaque plate-bande est coupée en deux cases. Plante la bonne aire dans chaque case.",
+  "description": "Développe une parenthèse en trouvant l'aire de chaque case.",
+  "goal": "Choisis l'aire de chaque case.",
+  "why": "La case des nombres contient {k} rangées de {c} carrés.",
+  "why_square": "Chaque case vaut hauteur fois largeur : la hauteur est x. La deuxième case mesure x sur {c}."
 }

@@ -1,21 +1,8 @@
 {
   "label": "Clap and Stomp",
-  "ui.title.alg.rewind": "Rewind and Play On",
-  "q.rewind": "The rhythm tape is torn at both ends! Fill the {n} empty beats.",
-  "rewind.tape": "The rhythm tape",
-  "rewind.pads": "The pads",
-  "rewind.beat": "Beat",
-  "rewind.empty": "empty",
-  "rewind.before": "before the piece",
-  "rewind.after": "after the piece",
-  "rewind.play": "Listen",
-  "reason.rw.other": "That sound is not on the tape. Use only the sounds you can see in the piece.",
-  "reason.rw.left": "Going back is tricky. Say the part that repeats, then go backwards: which sound comes right before?",
-  "reason.rw.right": "Look at the part that repeats. After its last sound it starts over in the same order.",
-  "reason.rw.repeat": "One sound does not go on and on. The part that repeats has other sounds too. Say it in order.",
-  "reason.rw.both": "First find the part that repeats: the sounds that come back again and again. Then mend both sides.",
-  "hint.1": "Press Listen. Find the sounds that come back again and again.",
-  "hint.2": "The same sounds go round and round. Say them in order.",
-  "hint.3": "Say the part that repeats. Slide it along the tape, forwards and backwards. Put each sound in its box.",
-  "description": "Place clap and stomp cards to carry on the clap, stomp, stomp beat."
+  "intro": "The rhythm tape is torn! Mend both ends.",
+  "description": "Mend a rhythm tape before and after the middle piece.",
+  "goal": "The tape is torn at both ends! Fill the empty squares.",
+  "why": "Three moves come again and again. Look before and after.",
+  "solution": "The same three moves come again and again."
 }

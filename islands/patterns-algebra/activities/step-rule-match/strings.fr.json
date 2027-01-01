@@ -1,3 +1,7 @@
 {
-  "label": "Associer la règle"
+  "label": "Associe la règle",
+  "intro": "Chaque feuille porte une suite de nombres. Fais-la flotter vers le poteau de sa règle.",
+  "description": "Associe chaque suite à sa règle.",
+  "goal": "Touche une suite, puis le poteau de sa règle.",
+  "look": "Regarde les bonds de {strip}."
 }

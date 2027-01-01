@@ -1,3 +1,11 @@
 {
-  "label": "Le code à rebours"
+  "label": "Le code à rebours",
+  "intro": "Le coffre de pierre s'ouvre avec le nombre suivant du compte à rebours.",
+  "description": "Continue le compte à rebours pour ouvrir le coffre.",
+  "goal": "Tourne les roues jusqu'au nombre suivant du compte à rebours.",
+  "goal_two": "Tourne les roues jusqu'aux deux nombres suivants du compte à rebours.",
+  "d0": "Centaines",
+  "d1": "Dizaines",
+  "d2": "Unités",
+  "drop": "De {from} à {to}, on fait {d}, mais chaque bond est de {want}."
 }

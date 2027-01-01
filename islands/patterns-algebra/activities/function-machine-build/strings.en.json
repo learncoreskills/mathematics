@@ -1,4 +1,16 @@
 {
-  "label": "Build the Machine",
-  "description": "Drag the steps into a machine so that it turns x into the given expression."
+  "label": "Chop the Phrase",
+  "intro": "Cut the phrase, then load the machine with the steps in order.",
+  "description": "Cut a phrase into steps and build the machine that does them.",
+  "goal": "Build the machine for this phrase.",
+  "p_ma": "{a} more than {m} times n",
+  "p_twice": "{a} more than twice n",
+  "p_less": "{a} less than {m} times n",
+  "p_twicesum": "twice the sum of n and {a}",
+  "p_sum": "{m} times the sum of n and {a}",
+  "p_div": "{a} more than n divided by {m}",
+  "cut": "Cut here",
+  "machine": "Machine",
+  "why": "With n = {n}, the phrase gives {want} but your machine gives {got}.",
+  "solution": "The machine does: {ops}."
 }

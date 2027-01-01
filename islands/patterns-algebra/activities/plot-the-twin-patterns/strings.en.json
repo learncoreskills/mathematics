@@ -1,4 +1,16 @@
 {
   "label": "Plot the Pairs",
-  "description": "Plot the pairs of two patterns as points and watch them line up."
+  "intro": "Put each pair on the trellis, then say how the two numbers go together.",
+  "goal": "Drop a dot for each pair (x, y), then choose the link.",
+  "goal_more": "Work out the missing number, plot every pair, then choose the link.",
+  "grid": "Trellis grid",
+  "drop": "Drop / lift dot",
+  "s_x2": "y = 2 × x",
+  "s_x3": "y = 3 × x",
+  "s_p2": "y = x + 2",
+  "s_half": "y = half of x",
+  "why_dot": "A dot is in the wrong place: read its own pair.",
+  "why_gap": "A pair has no dot yet.",
+  "why_rel": "Your dots are right. Try the link on every pair.",
+  "description": "Put each pair on the trellis, then say how the two numbers go together."
 }

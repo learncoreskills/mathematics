@@ -1,3 +1,11 @@
 {
-  "label": "Règles du tableau"
+  "label": "Les étagères des règles",
+  "intro": "Trilli range des tableaux sur les étagères des règles.",
+  "description": "Trie des tableaux selon leur règle et règle celle d'un tableau.",
+  "goal": "Range chaque carte, puis règle la règle de la carte ★.",
+  "shelf_add": "Ajouter",
+  "shelf_times": "Multiplier",
+  "shelf_two": "Multiplier puis ajouter",
+  "why_shelf": "Cette carte n'est pas sur la bonne étagère : {r}",
+  "why_rule": "Pour {x}, ta règle donne {y}, mais la carte dit {z}."
 }

@@ -1,3 +1,15 @@
 {
-  "label": "Comparer sans calculer"
+  "label": "Pourquoi est-ce plus grand ?",
+  "intro": "Un héron dit quel côté est le plus grand. A-t-il raison ? Dis pourquoi.",
+  "description": "Compare deux calculs sans les faire et dis pourquoi.",
+  "goal": "Touche le bon signe, puis touche la raison.",
+  "claim_gt": "Héron : « Le côté gauche est plus grand ! »",
+  "claim_eq": "Héron : « C'est pareil ! »",
+  "claim_lt": "Héron : « Le côté droit est plus grand ! »",
+  "part": "Une partie est pareille, l'autre est plus grande",
+  "shift": "Un de plus ici, un de moins là",
+  "both": "Les deux parties sont plus grandes",
+  "swap": "Les mêmes parties, échangées",
+  "take": "Enlever plus laisse moins",
+  "link": "Compare les parties une à une."
 }

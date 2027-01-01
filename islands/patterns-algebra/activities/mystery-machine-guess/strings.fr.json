@@ -1,4 +1,12 @@
 {
-  "label": "La machine mystère",
-  "description": "Observe les entrées et les sorties et trouve la règle cachée dans la machine."
+  "label": "La fenêtre puis l'essai",
+  "intro": "La machine cache le nombre entré. Ouvre une fenêtre sur le rail et essaie des nombres.",
+  "description": "Trouve l'entrée cachée d'une machine.",
+  "goal": "Quel nombre est entré ? Glisse la fenêtre, fais jusqu'à 3 essais, choisis et vérifie.",
+  "window": "Déplacer la fenêtre",
+  "feed": "Essayer",
+  "locked": "Mon nombre : {n}",
+  "sol": "Le nombre était {x}.",
+  "high": "{n} donne {v} : trop grand, il faut {out}.",
+  "low": "{n} donne {v} : trop petit, il faut {out}."
 }

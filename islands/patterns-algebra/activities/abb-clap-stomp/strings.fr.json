@@ -1,21 +1,8 @@
 {
   "label": "Frappe et tape",
-  "ui.title.alg.rewind": "Rembobine et continue",
-  "q.rewind": "La bande de rythme est déchirée aux deux bouts ! Remplis les {n} cases vides.",
-  "rewind.tape": "La bande de rythme",
-  "rewind.pads": "Les pads",
-  "rewind.beat": "Son",
-  "rewind.empty": "vide",
-  "rewind.before": "avant le morceau",
-  "rewind.after": "après le morceau",
-  "rewind.play": "Écouter",
-  "reason.rw.other": "Ce son n'est pas sur la bande. Utilise seulement les sons du morceau.",
-  "reason.rw.left": "Revenir en arrière, c'est difficile. Dis le motif qui se répète, puis recule : quel son vient juste avant ?",
-  "reason.rw.right": "Regarde le motif qui se répète. Après son dernier son, il recommence dans le même ordre.",
-  "reason.rw.repeat": "Un seul son ne dure pas tout le temps. Le motif a d'autres sons. Dis-les dans l'ordre.",
-  "reason.rw.both": "Cherche d'abord le motif qui se répète : les sons qui reviennent encore et encore. Répare ensuite les deux côtés.",
-  "hint.1": "Appuie sur Écouter. Cherche les sons qui reviennent encore et encore.",
-  "hint.2": "Les mêmes sons tournent en boucle. Dis-les dans l'ordre.",
-  "hint.3": "Dis le motif qui se répète. Fais-le glisser sur la bande, en avant et en arrière. Mets chaque son dans sa case.",
-  "description": "Place les cartes mains et pied pour continuer le rythme mains, pied, pied."
+  "intro": "La bande de rythme est déchirée ! Répare les deux bouts.",
+  "description": "Répare la bande de rythme avant et après le morceau du milieu.",
+  "goal": "La bande est déchirée aux deux bouts ! Remplis les cases vides.",
+  "why": "Trois gestes reviennent encore et encore. Regarde avant et après.",
+  "solution": "Les mêmes trois gestes reviennent encore et encore."
 }

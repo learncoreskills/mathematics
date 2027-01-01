@@ -1,4 +1,15 @@
 {
-  "label": "Le labo des tuiles",
-  "description": "Nomme les parties d'une expression : coefficients, constante et nombre de termes."
+  "label": "Étiquette le labo",
+  "intro": "Le labo de Trilli a besoin d'étiquettes. Pose chaque étiquette sur une partie, puis relie deux termes semblables.",
+  "description": "Étiquette le terme, le coefficient, la lettre et la constante, puis relie les termes semblables.",
+  "goal": "Touche une étiquette, puis la partie. Relie ensuite deux termes semblables.",
+  "term": "terme",
+  "coef": "coefficient",
+  "lett": "lettre",
+  "cons": "constante",
+  "whole": "terme entier",
+  "link": "relier",
+  "why_tag": "Une étiquette est mal placée. Dans 7y + 2 : 7y est un terme, 7 un coefficient, y une lettre, 2 la constante.",
+  "why_link": "Des termes semblables ont exactement les mêmes lettres. Relies-en deux.",
+  "solution": "Les termes semblables ont les mêmes lettres ; un nombre seul est la constante."
 }

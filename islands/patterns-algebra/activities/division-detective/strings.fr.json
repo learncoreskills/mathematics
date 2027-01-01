@@ -1,3 +1,8 @@
 {
-  "label": "L'enquêteur de divisions"
+  "label": "L'enquêteur de divisions",
+  "intro": "Une division cache un nombre. Trouve l'indice qui raconte la même histoire.",
+  "goal": "Touche l'indice qui raconte la même histoire, puis écris le nombre caché.",
+  "clue": "Regarde : {r} rangées de {c}. Quel indice le dit ?",
+  "rows": "{t} points rangés en lignes : compte ce que remplace le trou.",
+  "description": "Une division cache un nombre. Trouve l'indice qui raconte la même histoire."
 }

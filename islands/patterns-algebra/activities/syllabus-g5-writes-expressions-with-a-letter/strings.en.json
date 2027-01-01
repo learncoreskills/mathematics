@@ -1,3 +1,15 @@
 {
-  "label": "Expressions with a Letter"
+  "label": "Translator Slips",
+  "intro": "The tin translator made mistakes. Find each wrong slip and build it again.",
+  "goal": "Some slips are wrong. Tap each one and rebuild it.",
+  "tap": "Tap a wrong slip.",
+  "p_more": "{k} more than n",
+  "p_times": "{k} times n",
+  "p_less": "{k} less than n",
+  "p_shared": "n shared by {k}",
+  "p_after": "add {k} to n, then double",
+  "p_twice": "double n, then add {k}",
+  "why": "Try n = {n}: “{p}” gives {w}, but that slip gives {g}.",
+  "solution": "The wrong slips are rebuilt from their words.",
+  "description": "The tin translator made mistakes. Find each wrong slip and build it again."
 }

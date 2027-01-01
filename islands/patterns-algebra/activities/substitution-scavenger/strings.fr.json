@@ -1,4 +1,16 @@
 {
-  "label": "La chasse aux valeurs",
-  "description": "Mets de vraies mesures dans une formule comme P = 2l + 2w et remplis chaque étape."
+  "label": "La chasse aux pièces",
+  "intro": "Trilli a déterré des pièces au grenier. Mets les bonnes dans la formule, puis tape la valeur.",
+  "description": "Choisis les bonnes mesures, mets-les dans une formule et calcule.",
+  "goal": "Remplis la formule et calcule.",
+  "length": "longueur de la boîte",
+  "width": "largeur de la boîte",
+  "height": "hauteur de la boîte",
+  "lidl": "longueur du couvercle",
+  "doorw": "largeur de la porte",
+  "boxes": "nombre de boîtes",
+  "shelfh": "hauteur de l'étagère",
+  "why_slot": "Lis les étiquettes : {l} représente la {what}.",
+  "why_value": "Pas à pas : {steps} = {value}.",
+  "solution": "{steps} = {value}"
 }

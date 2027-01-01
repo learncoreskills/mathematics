@@ -1,4 +1,16 @@
 {
-  "label": "Words to Expressions",
-  "description": "Match a sentence like '5 more than a number' to the expression with the letter x."
+  "label": "Phrase Shelves",
+  "intro": "Trilli carries phrase cards. Put each one on the organ pipe with the same meaning.",
+  "description": "Sort phrases onto the shelves with the matching expressions.",
+  "goal": "Put each phrase on its shelf.",
+  "w_more": "{k} more than n",
+  "w_less": "{k} less than n",
+  "w_times": "{k} times n",
+  "w_from": "n less than {k}",
+  "w_tm": "{j} more than {k} times n",
+  "w_tl": "{j} less than {k} times n",
+  "w_br": "{k} times the sum of n and {j}",
+  "w_rev": "{k} times n less than {j}",
+  "why": "Try n = {n}: “{card}” gives {a}, but {expr} gives {b}.",
+  "solution": "Read what happens to n first."
 }

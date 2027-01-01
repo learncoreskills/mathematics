@@ -1,4 +1,16 @@
 {
   "label": "Difference Detective",
-  "description": "Find the step d of a sequence and its zero term, the two clues to the nth term."
+  "intro": "The pipes hide a rule. Tune the ghost row of multiples to match them.",
+  "description": "Find the rule of a sequence and a term far away.",
+  "goal": "Match the ghost row to the pipes, then type term {n}.",
+  "step": "Step",
+  "slide": "Shift",
+  "pipes": "Pipes",
+  "ghost": "Ghost",
+  "gap": "Gap",
+  "far": "Term {n}",
+  "sol": "The rule is {r}: term {n} is {v}.",
+  "why_step": "The step is how much the pipes change from one to the next.",
+  "why_slide": "The gaps are all the same: shift the row by that much.",
+  "why_far": "The rows match. Use {r} with n = {n}."
 }

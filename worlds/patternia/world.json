@@ -1,0 +1,61 @@
+{
+  "id": "patternia",
+  "name": {
+    "en": "Patternia",
+    "fr": "Patternia"
+  },
+  "subjectArea": "algebra",
+  "mood": "A garden of music, little machines and balances, growing with the child.",
+  "mascot": "🎵",
+  "props": [
+    "🥁",
+    "🔔",
+    "📿",
+    "⚖️",
+    "⚙️"
+  ],
+  "voice": "Trilli the songbird is making a tune or running a machine. Bright and playful. Celebrate trying.",
+  "rules": [
+    "Use only the theme tokens (var(--...)) for colour; never write a colour literal.",
+    "Every colour also carries a shape, so colour alone never matters.",
+    "Repeating, balancing and setting a dial are the maths.",
+    "Sound is never the only clue."
+  ],
+  "variants": {
+    "k": {
+      "--bg-top": "#a9e2a0",
+      "--bg-mid": "#e6f7df",
+      "--ground": "#6fbf63"
+    },
+    "g1": {
+      "--bg-top": "#9fd6e8",
+      "--bg-mid": "#e0f4fa",
+      "--ground": "#d9bf86"
+    },
+    "g2": {
+      "--bg-top": "#b4e3d2",
+      "--bg-mid": "#e6f6ef",
+      "--ground": "#8dab9a"
+    },
+    "g3": {
+      "--bg-top": "#ffd59a",
+      "--bg-mid": "#fff0d2",
+      "--ground": "#8fbf58"
+    },
+    "g4": {
+      "--bg-top": "#e9c2a0",
+      "--bg-mid": "#f9e8d9",
+      "--ground": "#a98a6a"
+    },
+    "g5": {
+      "--bg-top": "#c6dcb0",
+      "--bg-mid": "#eef6e2",
+      "--ground": "#7a9a6a"
+    },
+    "g6": {
+      "--bg-top": "#c3b4ea",
+      "--bg-mid": "#ebe5fb",
+      "--ground": "#8d80a8"
+    }
+  }
+}

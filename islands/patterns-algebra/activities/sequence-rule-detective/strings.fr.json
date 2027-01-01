@@ -1,3 +1,9 @@
 {
-  "label": "L'enquêteur de la règle"
+  "label": "L'enquêteur de la règle",
+  "intro": "Six pierres à carillon, et l'une est mal gravée. Trouve-la et répare-la.",
+  "description": "Trouve le nombre faux dans la suite, répare-le et donne la règle.",
+  "goal": "Touche la pierre fausse, écris son bon nombre et choisis la règle.",
+  "rule": "La règle",
+  "right_number": "Le bon nombre",
+  "uneven": "Regarde les bonds : deux ne sont pas comme les autres. Vérifie la pierre, le nombre et la règle."
 }
