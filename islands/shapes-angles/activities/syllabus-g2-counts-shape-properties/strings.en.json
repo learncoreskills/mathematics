@@ -1,3 +1,25 @@
 {
-  "label": "Counting Shape Properties"
+  "label": "Rule Hoops Sort",
+  "intro": "Kubo rolls in hoops, each with a rule. Put every shape where it belongs.",
+  "description": "Sort shapes and solids by their properties.",
+  "goal1": "Sort the shapes: inside the hoop or outside.",
+  "goal2": "Sort the shapes into the two hoops.",
+  "s3": "3 sides",
+  "s4": "4 sides",
+  "s5": "5 sides",
+  "s6": "6 sides",
+  "ra": "a square corner",
+  "eq": "all sides equal",
+  "flat": "has a flat face",
+  "curved": "has a curved face",
+  "rolls": "can roll",
+  "hoopA": "● {a}",
+  "hoopB": "■ {b}",
+  "in": "inside",
+  "left": "● only",
+  "both": "● and ■",
+  "right": "■ only",
+  "out": "outside",
+  "item": "Shape {n}",
+  "wrong": "The ringed ones are in the wrong place. Check each rule."
 }

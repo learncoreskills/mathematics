@@ -1,3 +1,15 @@
 {
-  "label": "L'intrus"
+  "label": "L'intrus",
+  "intro": "Quatre formes partagent un secret. Une seule non. Laquelle ?",
+  "description": "Trouve la forme intruse et dis quelle propriété la rend différente.",
+  "goal": "Touche l'intrus, puis le secret que partagent les quatre autres.",
+  "sides": "nombre de côtés",
+  "ra": "angles droits",
+  "eq": "tous les côtés égaux",
+  "curve": "bord courbe",
+  "shape": "Forme {n}",
+  "wrong": "Compare chaque forme : {secret}.",
+  "count": "Regarde ce qui est écrit sous les formes.",
+  "yes": "oui",
+  "no": "non"
 }

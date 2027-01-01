@@ -1,0 +1,60 @@
+{
+  "id": "geomeria",
+  "name": {
+    "en": "Geomeria",
+    "fr": "Geomeria"
+  },
+  "subjectArea": "geometry",
+  "mood": "A folded-paper land of shapes and mirrors.",
+  "mascot": "🦊",
+  "props": [
+    "📄",
+    "🪞",
+    "📐",
+    "🧊",
+    "🔷"
+  ],
+  "voice": "Kubo the paper fox wants to fold or build something. Curious and quick. Celebrate trying.",
+  "rules": [
+    "Use only the theme tokens (var(--...)) for colour; never write a colour literal.",
+    "Every colour also carries a shape, so colour alone never matters.",
+    "Folding, turning and building are the maths."
+  ],
+  "variants": {
+    "k": {
+      "--bg-top": "#a9dcff",
+      "--bg-mid": "#eaf7ff",
+      "--ground": "#a5d98a"
+    },
+    "g1": {
+      "--bg-top": "#9fd4e8",
+      "--bg-mid": "#e2f4fa",
+      "--ground": "#d9b98a"
+    },
+    "g2": {
+      "--bg-top": "#ffd59a",
+      "--bg-mid": "#fff0d8",
+      "--ground": "#9bcb72"
+    },
+    "g3": {
+      "--bg-top": "#ffc3a0",
+      "--bg-mid": "#ffe9dc",
+      "--ground": "#c99a78"
+    },
+    "g4": {
+      "--bg-top": "#a8c6f5",
+      "--bg-mid": "#e5eefd",
+      "--ground": "#b6a48c"
+    },
+    "g5": {
+      "--bg-top": "#b7b0ea",
+      "--bg-mid": "#ebe8fb",
+      "--ground": "#9aa6b8"
+    },
+    "g6": {
+      "--bg-top": "#8fa8d8",
+      "--bg-mid": "#d9e3f7",
+      "--ground": "#9a9aa6"
+    }
+  }
+}

@@ -1,4 +1,13 @@
 {
-  "label": "Count Sides and Corners",
-  "description": "Count the sides of each shape and drop it on the matching number."
+  "label": "Bead the Shape",
+  "description": "Predict the corners and sides, then put a bead on each one.",
+  "intro": "Kubo makes necklaces. Count, then bead every corner and side!",
+  "goal": "Set how many corners and sides, then bead every one.",
+  "corners": "Corners",
+  "sides": "Sides",
+  "frame": "Shape frame",
+  "corner": "Corner {n}",
+  "side": "Side {n}",
+  "solution": "{n} corners and {n} sides, each with a bead",
+  "wrong": "Not yet. Count the beads one by one."
 }

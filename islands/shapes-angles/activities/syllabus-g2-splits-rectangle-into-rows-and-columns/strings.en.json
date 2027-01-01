@@ -1,3 +1,14 @@
 {
-  "label": "Rows & Columns of Squares"
+  "label": "Cut the Chocolate",
+  "intro": "Kubo shares chocolate with friends. Cut the bar into squares!",
+  "description": "Split a rectangle into equal squares in rows and columns, then count them.",
+  "goal": "Cut the bar into squares like the little one. Then type how many squares.",
+  "sample": "One square",
+  "bar": "Chocolate bar",
+  "cut_v": "Up and down cut {n}",
+  "cut_h": "Across cut {n}",
+  "count": "How many squares?",
+  "why_cut": "Every piece must be a square like the little one. Space your cuts evenly.",
+  "why_count": "Your cuts are right. Count the numbered squares.",
+  "solution": "{r} rows of {c} squares make {n}."
 }

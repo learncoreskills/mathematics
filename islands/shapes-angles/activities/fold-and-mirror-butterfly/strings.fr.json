@@ -1,3 +1,17 @@
 {
-  "label": "Papillon miroir"
+  "label": "Le papillon miroir",
+  "intro": "Kubo veut que les ailes du papillon se rejoignent. Place bien la ligne de pliage !",
+  "description": "Déplace une ligne de pliage pour que les deux côtés se superposent.",
+  "goal": "Déplace la ligne de pliage pour que les deux ailes se superposent, puis Vérifier.",
+  "goal_turn": "Déplace ou tourne la ligne de pliage pour que les deux côtés se superposent, puis Vérifier.",
+  "goal_none": "Trouve un pli qui superpose les deux côtés. S’il n’y en a pas, tamponne : pas de miroir.",
+  "wings": "Cases du papillon avec une ligne de pliage",
+  "less": "Reculer la ligne",
+  "more": "Avancer la ligne",
+  "turn": "Tourner la ligne",
+  "stamp": "Pas de miroir",
+  "why": "Le côté plié tombe ici. Ces cases n’ont pas de jumelle.",
+  "why_none": "Il existe un pli qui marche. Essaie encore la ligne.",
+  "solution": "Les deux côtés se superposent sur ce pli.",
+  "solution_none": "Aucun pli ne marche pour celui-ci."
 }

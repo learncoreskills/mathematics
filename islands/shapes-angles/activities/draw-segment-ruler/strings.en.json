@@ -1,3 +1,15 @@
 {
-  "label": "Draw a Line"
+  "label": "Draw a Seven",
+  "intro": "Kubo needs paper stems of just the right length. Draw them!",
+  "description": "Draw a straight line of a given length with a ruler.",
+  "goal": "Draw a line {n} cm long, starting at the red dot.",
+  "goal_broken": "This ruler is broken and starts at 3. Draw a line {n} cm long from the red dot.",
+  "goal_more": "Draw a line {n} cm longer than the blue one.",
+  "desk": "Drawing paper with a ruler",
+  "ruler": "Ruler",
+  "pencil": "Pencil",
+  "swap": "Move ruler to the other line",
+  "why": "Count the jumps: your line is {n} cm.",
+  "why_more": "Your line is {n} cm. Measure the blue line first.",
+  "solution": "The line is {n} cm long."
 }

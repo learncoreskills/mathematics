@@ -1,3 +1,26 @@
 {
-  "label": "Building New Shapes"
+  "label": "Invent a Creature",
+  "intro": "Kubo wants a new friend made of shapes. Build it!",
+  "description": "Put shapes together into a creature, then count each shape.",
+  "goal": "Make Kubo a friend with {list}. Then count your shapes.",
+  "goal_norect": "Make Kubo a friend with {list}, and no rectangles. Then count your shapes.",
+  "one_circle": "1 circle",
+  "many_circle": "{n} circles",
+  "one_square": "1 square",
+  "many_square": "{n} squares",
+  "one_triangle": "1 triangle",
+  "many_triangle": "{n} triangles",
+  "one_rectangle": "1 rectangle",
+  "many_rectangle": "{n} rectangles",
+  "s_circle": "circle",
+  "s_square": "square",
+  "s_triangle": "triangle",
+  "s_rectangle": "rectangle",
+  "spot": "Spot {n}",
+  "turn": "Turn",
+  "count": "How many did you use?",
+  "nothing": "no shapes",
+  "wrongparts": "You used {list}. Look at the wish card again.",
+  "wrongdial": "Your creature is right. Count each shape again.",
+  "solution": "It needs {list}."
 }

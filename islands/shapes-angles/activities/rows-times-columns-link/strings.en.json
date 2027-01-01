@@ -1,3 +1,10 @@
 {
-  "label": "Rows Times Columns Link"
+  "label": "Peek Behind the Curtain",
+  "intro": "A curtain hides Kubo's tile wall. How many tiles are there?",
+  "description": "Find how many tiles fill a wall from its rows and columns.",
+  "goal": "How many tiles are on the whole wall? Type the number, then Check.",
+  "goal_ticks": "Each mark on the edge is the side of a tile. How many tiles are on the whole wall?",
+  "wall": "Tile wall behind a curtain",
+  "why": "Count the rows: {r}. Each row has {c} tiles.",
+  "solution": "{r} rows of {c} make {n}."
 }

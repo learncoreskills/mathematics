@@ -1,3 +1,11 @@
 {
-  "label": "Les faces du solide"
+  "label": "Le peintre de cubes",
+  "intro": "Peins toutes les faces du bloc, puis dis à Kubo quelles formes elles ont.",
+  "description": "Trouve la forme des faces d'un solide et combien il y en a de chaque.",
+  "goal": "{solid} : peins ses faces. Combien de faces de chaque forme ?",
+  "face": "Peindre la face {n}",
+  "turn": "Tourner",
+  "tip": "Basculer",
+  "many": "Nombre de",
+  "wrong": "Peins toutes les faces. Tourne et bascule le bloc, puis compte chaque forme."
 }

@@ -1,8 +1,8 @@
 {
   "id": "preschool-solid-match",
-  "version": "3.0.0",
+  "version": "4.0.0",
   "interfaceVersion": 1,
-  "format": "choice",
+  "format": "game",
   "grade": "K",
   "competencyIds": [
     "math.geometry.preschool-solids"
@@ -12,5 +12,18 @@
     2,
     3
   ],
-  "icon": "🧩"
+  "icon": "🧩",
+  "defaults": {
+    "questionCount": 10
+  },
+  "estimatedMinutes": 7,
+  "game": {
+    "protocol": 1,
+    "world": "geomeria",
+    "variant": "k",
+    "languages": [
+      "en",
+      "fr"
+    ]
+  }
 }

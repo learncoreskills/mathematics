@@ -1,3 +1,17 @@
 {
-  "label": "Carreler le rectangle"
+  "label": "Pose les bandes",
+  "intro": "Kubo pose un sol avec des bandes de papier. Aide-le à le couvrir !",
+  "description": "Couvre un sol avec des bandes, puis compte les bandes et les carreaux.",
+  "goal": "Couvre le sol : touche une bande, puis une rangée. Puis compte les bandes et les carreaux.",
+  "goal_two": "Chaque rangée prend une bande de {a} et une de {b}. Puis compte les bandes et les carreaux.",
+  "row": "Rangée {n}",
+  "strip": "Bande de {n} carreaux",
+  "strips": "Bandes",
+  "tiles": "Carreaux",
+  "nofit": "Cette bande n’entre pas là.",
+  "why_floor": "Remplis chaque rangée jusqu’au bout.",
+  "why_floor_two": "Chaque rangée doit avoir une bande de chaque sorte.",
+  "why_strips": "Compte les bandes rangée par rangée.",
+  "why_tiles": "Le nombre de bandes est juste. Compte les carreaux bande par bande.",
+  "solution": "{s} bandes et {t} carreaux."
 }

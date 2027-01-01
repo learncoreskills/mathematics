@@ -1,3 +1,11 @@
 {
-  "label": "Recopier une figure sur quadrillage"
+  "label": "Colorie les cases",
+  "intro": "Kubo carrelle le mur du port. Copie son dessin !",
+  "description": "Colorie les mêmes cases que sur le modèle.",
+  "goal": "Colorie les mêmes cases que sur le petit dessin.",
+  "goal_two": "Copie le dessin. Touche une fois pour le rouge, deux fois pour le bleu.",
+  "model": "Dessin à copier",
+  "cell": "Rangée {r}, case {c}",
+  "solution": "Regarde le mur maintenant.",
+  "differ": "Regarde la rangée {n}, en comptant à partir de la première. Elle n’est pas pareille."
 }

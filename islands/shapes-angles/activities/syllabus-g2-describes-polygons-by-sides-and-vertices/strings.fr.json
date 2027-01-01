@@ -1,3 +1,14 @@
 {
-  "label": "Côtés et sommets des formes"
+  "label": "Les polygones à clous",
+  "intro": "Tends l'élastique autour des clous pour faire la forme que Kubo commande.",
+  "description": "Construis des polygones avec le bon nombre de côtés et de sommets.",
+  "goal": "Fais une forme à {n} côtés. Un sommet sur le clou étoilé.",
+  "goal_eq": "Fais une forme à {n} sommets avec deux côtés de même longueur. Un sommet sur le clou étoilé.",
+  "help": "Touche les clous dans l'ordre. Retouche le premier pour fermer.",
+  "open": "L'élastique n'est pas fermé. Retouche ton premier clou.",
+  "cross": "L'élastique se croise ou revient sur lui-même. Réessaie.",
+  "corners": "Ta forme a {c} sommets.",
+  "star": "Le clou étoilé doit être un sommet.",
+  "equal": "Aucun côté n'a la même longueur qu'un autre.",
+  "undo": "Recommencer"
 }

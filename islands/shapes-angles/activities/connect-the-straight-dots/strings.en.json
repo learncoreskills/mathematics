@@ -1,3 +1,14 @@
 {
-  "label": "Straight Line Dots"
+  "label": "Nudge the Middle Star",
+  "intro": "Kubo draws star pictures. Put the middle star on the straight line!",
+  "description": "Move a star so that three stars are in a straight line.",
+  "goal": "Move star B so that A, B and C are on one straight line, with B in the middle.",
+  "goal_near": "Put B on the straight line from A to C, twice as near to A as to C.",
+  "up": "Move B up",
+  "down": "Move B down",
+  "left": "Move B left",
+  "right": "Move B right",
+  "why": "The line from A to C passes beside B.",
+  "why_near": "B is on the line. Now make it twice as near to A as to C.",
+  "solution": "Look: the three stars are on one line."
 }

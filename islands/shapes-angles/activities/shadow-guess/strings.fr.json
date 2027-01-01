@@ -1,4 +1,13 @@
 {
-  "label": "Devine par l’ombre",
-  "description": "Mets chaque objet sur l’étagère des objets plats ou des solides en pensant à son ombre."
+  "label": "Tourne sous la lampe",
+  "intro": "Tourne chaque objet sous la lampe. Est-il plat ou est-ce un solide ?",
+  "description": "Tourne des objets sous une lampe et sépare les plats des solides grâce à leur ombre.",
+  "goal": "Tourne chaque ombre. Plat ou solide ?",
+  "turn": "Tourner",
+  "turnback": "Tourner à l’envers",
+  "thing": "objet {n}",
+  "flat": "Plat",
+  "solid": "Solide",
+  "solution": "Un objet plat fait un trait mince.",
+  "wrong": "Regarde : un objet plat devient mince comme du papier. Un solide reste épais."
 }

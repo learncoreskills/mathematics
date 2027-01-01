@@ -1,3 +1,14 @@
 {
-  "label": "Sides & Corners of Shapes"
+  "label": "Peg Board Polygons",
+  "intro": "Stretch a band round the pegs to make the shape Kubo orders.",
+  "description": "Make polygons with the right number of sides and corners.",
+  "goal": "Make a shape with {n} sides. One corner on the star peg.",
+  "goal_eq": "Make a shape with {n} corners and two sides the same length. One corner on the star peg.",
+  "help": "Tap pegs in order. Tap the first peg again to close.",
+  "open": "The band is not closed. Tap your first peg again.",
+  "cross": "The band crosses or folds back. Try again.",
+  "corners": "Your shape has {c} corners.",
+  "star": "The star peg must be a corner.",
+  "equal": "No two sides are the same length.",
+  "undo": "Start again"
 }

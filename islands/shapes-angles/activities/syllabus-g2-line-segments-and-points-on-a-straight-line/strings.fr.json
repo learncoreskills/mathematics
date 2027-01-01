@@ -1,3 +1,15 @@
 {
-  "label": "Segments et points alignés"
+  "label": "Le duel des chemins",
+  "intro": "Kubo fait la course avec un escargot. Quel chemin est le plus long ?",
+  "description": "Mesure les morceaux de deux chemins brisés et compare les longueurs.",
+  "goal": "Quel chemin est le plus long ? Devine, mesure, règle les deux totaux, puis choisis.",
+  "paths": "Deux chemins brisés, A et B",
+  "guess": "Je devine",
+  "piece": "Mesurer le chemin {p}, morceau {n}",
+  "total": "Total {p}",
+  "longer": "Plus long",
+  "same": "Pareil",
+  "why_total": "Ajoute les morceaux de chaque chemin. Ils sont maintenant bout à bout.",
+  "why_winner": "Tes totaux sont justes. Compare-les encore.",
+  "solution": "A mesure {a} cm et B mesure {b} cm."
 }

@@ -1,3 +1,17 @@
 {
-  "label": "Tile the Rectangle"
+  "label": "Lay the Strips",
+  "intro": "Kubo is laying a floor with paper strips. Help him cover it!",
+  "description": "Cover a floor with equal strips, then count strips and tiles.",
+  "goal": "Cover the floor: tap a strip, then a row. Then count strips and tiles.",
+  "goal_two": "Each row needs one strip of {a} and one of {b}. Then count strips and tiles.",
+  "row": "Row {n}",
+  "strip": "Strip of {n} tiles",
+  "strips": "Strips",
+  "tiles": "Tiles",
+  "nofit": "That strip does not fit there.",
+  "why_floor": "Fill every row right to the end.",
+  "why_floor_two": "Every row needs one strip of each kind.",
+  "why_strips": "Count the strips row by row.",
+  "why_tiles": "Your strips are right. Count the tiles strip by strip.",
+  "solution": "{s} strips and {t} tiles."
 }

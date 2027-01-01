@@ -1,3 +1,15 @@
 {
-  "label": "Line Segments & Straight Lines"
+  "label": "Longer Path Duel",
+  "intro": "Kubo races a snail. Whose path is longer?",
+  "description": "Measure the pieces of two bent paths and compare their total lengths.",
+  "goal": "Which path is longer? Guess, measure, set both totals, then choose.",
+  "paths": "Two bent paths, A and B",
+  "guess": "Guess",
+  "piece": "Measure path {p}, piece {n}",
+  "total": "{p} total",
+  "longer": "Longer",
+  "same": "Same",
+  "why_total": "Add the pieces of each path. They are laid end to end now.",
+  "why_winner": "Your totals are right. Compare them again.",
+  "solution": "A is {a} cm and B is {b} cm."
 }

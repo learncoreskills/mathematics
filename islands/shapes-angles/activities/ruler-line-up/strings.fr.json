@@ -1,3 +1,11 @@
 {
-  "label": "Aligner à la règle"
+  "label": "Le poteau de travers",
+  "intro": "Kubo veut une clôture droite, mais un poteau est de travers. Trouve-le !",
+  "description": "Avec une règle, trouve le poteau qui n’est pas sur la ligne droite.",
+  "goal": "Quatre poteaux sont alignés. Pose la règle, puis choisis le poteau de travers.",
+  "post": "Poteau {n}",
+  "mode_ruler": "📏 Règle",
+  "mode_wonky": "Poteau de travers",
+  "why": "La règle le montre : ton poteau est bien sur la ligne droite.",
+  "solution": "Le poteau de travers n’est pas sur la règle."
 }

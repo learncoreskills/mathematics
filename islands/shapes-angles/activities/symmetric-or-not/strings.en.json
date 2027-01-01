@@ -1,3 +1,11 @@
 {
-  "label": "Symmetric or Not"
+  "label": "Fold Flap Test",
+  "intro": "Kubo checks folds. Is the dashed line a mirror line?",
+  "description": "Decide if the dashed line is a line of symmetry.",
+  "goal": "Is the dashed line a mirror line? Sort every card.",
+  "card": "Card {n}",
+  "yes_bin": "Mirror",
+  "no_bin": "Not a mirror",
+  "why": "Fold it: the shaded flap shows where one side lands. Does it cover the shape exactly?",
+  "solution": "The shaded flaps show each fold."
 }

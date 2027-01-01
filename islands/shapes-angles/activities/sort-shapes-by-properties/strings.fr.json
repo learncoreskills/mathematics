@@ -1,3 +1,14 @@
 {
-  "label": "Trier les formes par propriétés"
+  "label": "Devine la règle",
+  "intro": "Kubo a rempli deux paniers mais il a oublié ses règles. Peux-tu les retrouver ?",
+  "description": "Trouve la règle qui range chaque groupe de formes.",
+  "goal": "Touche une règle, puis son panier. Nomme les deux règles.",
+  "s3": "3 côtés",
+  "s4": "4 côtés",
+  "ra": "un angle droit",
+  "eq": "tous les côtés égaux",
+  "curve": "un bord courbe",
+  "left": "panier ●",
+  "right": "panier ■",
+  "wrong": "Le panier entouré contient une forme qui ne suit pas ta règle."
 }

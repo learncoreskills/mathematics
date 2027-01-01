@@ -1,3 +1,25 @@
 {
-  "label": "Right Angles"
+  "label": "Fold Your Own Corner",
+  "intro": "Kubo shows a trick: fold paper twice to make a corner tester!",
+  "description": "Fold a square corner and use it to find right angles.",
+  "goal_fold": "Fold the paper twice. Then tick every object with a square corner.",
+  "goal": "Tick every object with a square corner. Tap a picture to try your paper corner.",
+  "fold": "Fold",
+  "paper": "Paper to fold",
+  "try": "Try the paper corner on the {a}",
+  "tick": "Tick the {a}",
+  "t_book": "book",
+  "t_card": "card",
+  "t_window": "window",
+  "t_roof": "roof",
+  "t_table": "table",
+  "t_flag": "flag",
+  "t_kite": "kite",
+  "t_sign": "sign",
+  "t_box": "box",
+  "t_tile": "tile",
+  "t_door": "door",
+  "t_sail": "sail",
+  "why": "Look at the paper corner: a square corner fits it with no gap and no overlap.",
+  "solution": "The ticked objects have square corners."
 }

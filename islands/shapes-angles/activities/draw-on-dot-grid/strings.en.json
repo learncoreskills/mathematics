@@ -1,3 +1,15 @@
 {
-  "label": "Draw on Dot Grid"
+  "label": "Five-Side Fence",
+  "intro": "Build a pen with straight fences for Kubo's sheep.",
+  "description": "Draw a shape with a given number of sides around the sheep.",
+  "goal1": "Build a pen with {n} sides around the sheep.",
+  "goal2": "Build a pen with {n} sides around both sheep.",
+  "goal3": "Build a pen with {n} sides: sheep inside, wolf outside.",
+  "help": "Tap dot after dot. Tap the first one again to close.",
+  "open": "There is a gap. Tap your first dot again.",
+  "cross": "The fences cross or fold back. Try again.",
+  "corners": "Your pen has {c} sides.",
+  "sheep": "A sheep is not inside the pen.",
+  "wolf": "The wolf is in the pen!",
+  "undo": "Start again"
 }

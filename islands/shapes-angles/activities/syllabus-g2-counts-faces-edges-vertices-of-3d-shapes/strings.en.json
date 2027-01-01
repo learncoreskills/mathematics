@@ -1,3 +1,11 @@
 {
-  "label": "Faces, Edges & Vertices"
+  "label": "Cube Fact Machine",
+  "intro": "Feed the machine: count the faces, edges and corners of each solid.",
+  "description": "Count faces, edges and corners of solids.",
+  "goal": "{solid}: set its faces, edges and corners.",
+  "faces": "Faces",
+  "edges": "Edges",
+  "verts": "Corners",
+  "turn": "Turn",
+  "wrong": "Check these dials: {list}. The dashed lines show the back."
 }

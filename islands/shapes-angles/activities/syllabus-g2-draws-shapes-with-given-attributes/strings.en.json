@@ -1,3 +1,13 @@
 {
-  "label": "Shapes with Given Features"
+  "label": "Fix the Shape",
+  "intro": "Kubo folded the shape wrong. Move, add or remove corners to fix it.",
+  "description": "Change a shape until it has the right number of sides.",
+  "goal": "Fix the shape: it needs {n} sides.",
+  "goal_ra": "Fix the shape: {n} sides and at least one square corner.",
+  "help": "Tap a corner, then a dot. Drop it on its neighbour to remove it. + adds a corner.",
+  "add": "Add a corner on side {n}",
+  "cross": "The sides cross or fold back.",
+  "corners": "Your shape has {c} sides.",
+  "square": "There is no square corner.",
+  "undo": "Start again"
 }

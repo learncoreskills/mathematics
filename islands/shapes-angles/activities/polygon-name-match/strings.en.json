@@ -1,3 +1,8 @@
 {
-  "label": "Polygon Names"
+  "label": "Polygon Name Strings",
+  "intro": "Kubo ties a name tag on every paper apple. Count the sides!",
+  "description": "Match each polygon with its name.",
+  "goal": "Give each shape its name. Tap a shape, then a name.",
+  "apple": "Shape {n}",
+  "done": "Look: the sides are numbered. Count them."
 }

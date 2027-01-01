@@ -1,3 +1,11 @@
 {
-  "label": "Copying on Dot or Square Paper"
+  "label": "Colour the Squares",
+  "intro": "Kubo is tiling the harbour wall. Copy his picture!",
+  "description": "Colour the same squares as the model picture.",
+  "goal": "Colour the same squares as the little picture.",
+  "goal_two": "Copy the picture. Tap once for red, twice for blue.",
+  "model": "Picture to copy",
+  "cell": "Row {r}, square {c}",
+  "solution": "Look at the wall now.",
+  "differ": "Look at row {n}, counting from the first row. It is not the same."
 }

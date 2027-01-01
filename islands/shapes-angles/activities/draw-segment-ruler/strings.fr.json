@@ -1,3 +1,15 @@
 {
-  "label": "Draw segment ruler"
+  "label": "Dessine un sept",
+  "intro": "Kubo a besoin de tiges de papier de la bonne longueur. Dessine-les !",
+  "description": "Trace avec une règle un trait droit d’une longueur donnée.",
+  "goal": "Trace un trait de {n} cm à partir du point rouge.",
+  "goal_broken": "La règle est cassée et commence à 3. Trace un trait de {n} cm à partir du point rouge.",
+  "goal_more": "Trace un trait plus long que le bleu de {n} cm.",
+  "desk": "Feuille avec une règle",
+  "ruler": "Règle",
+  "pencil": "Crayon",
+  "swap": "Poser la règle sur l’autre trait",
+  "why": "Compte les sauts : ton trait mesure {n} cm.",
+  "why_more": "Ton trait mesure {n} cm. Mesure d’abord le trait bleu.",
+  "solution": "Le trait mesure {n} cm."
 }

@@ -1,3 +1,14 @@
 {
-  "label": "Shape Twins"
+  "label": "Twin Spotter",
+  "intro": "Kubo says these two shapes may be twins. What do they share?",
+  "description": "Find what two shapes have in common.",
+  "goal": "Tap every card that is true for BOTH shapes.",
+  "s": "{n} sides",
+  "c": "{n} corners",
+  "ra": "has square corners",
+  "eq": "all sides equal",
+  "closed": "closed shape",
+  "curved": "has a curved edge",
+  "wrong": "Check each ringed card on both shapes.",
+  "more": "Some true cards are still missing."
 }

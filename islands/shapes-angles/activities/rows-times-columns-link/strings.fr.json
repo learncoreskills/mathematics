@@ -1,3 +1,10 @@
 {
-  "label": "Lignes fois colonnes"
+  "label": "Derrière le rideau",
+  "intro": "Un rideau cache le mur de carreaux de Kubo. Combien y en a-t-il ?",
+  "description": "Trouve le nombre de carreaux d’un mur avec ses rangées et ses colonnes.",
+  "goal": "Combien de carreaux y a-t-il sur tout le mur ? Écris le nombre, puis Vérifier.",
+  "goal_ticks": "Chaque trait au bord marque le côté d’un carreau. Combien de carreaux y a-t-il sur tout le mur ?",
+  "wall": "Mur de carreaux derrière un rideau",
+  "why": "Compte les rangées : {r}. Chaque rangée a {c} carreaux.",
+  "solution": "{r} rangées de {c} font {n}."
 }

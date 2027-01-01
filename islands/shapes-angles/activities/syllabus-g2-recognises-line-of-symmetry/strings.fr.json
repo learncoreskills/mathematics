@@ -1,3 +1,10 @@
 {
-  "label": "Axes de symétrie"
+  "label": "Le peintre miroir",
+  "intro": "Kubo peint des fleurs d’un côté du pli. Peins l’autre côté !",
+  "description": "Complète un dessin pour qu’il soit symétrique.",
+  "goal": "Peins l’autre côté pour que le dessin se superpose une fois plié.",
+  "goal_two": "Peins le côté miroir. Touche une fois pour le rouge, deux fois pour le bleu.",
+  "cell": "Rangée {r}, case {c}",
+  "why": "Plie sur la ligne en pointillés. Les cases en pointillés ne vont pas.",
+  "solution": "Les deux côtés se superposent une fois pliés."
 }

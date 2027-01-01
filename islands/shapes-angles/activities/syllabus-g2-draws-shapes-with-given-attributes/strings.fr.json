@@ -1,3 +1,13 @@
 {
-  "label": "Dessiner des formes avec des critères"
+  "label": "Répare la forme",
+  "intro": "Kubo a mal plié la forme. Déplace, ajoute ou enlève des sommets pour la réparer.",
+  "description": "Transforme une forme pour obtenir le bon nombre de côtés.",
+  "goal": "Répare la forme : il lui faut {n} côtés.",
+  "goal_ra": "Répare la forme : {n} côtés et au moins un angle droit.",
+  "help": "Touche un sommet, puis un point. Sur son voisin, il disparaît. + ajoute un sommet.",
+  "add": "Ajouter un sommet sur le côté {n}",
+  "cross": "Les côtés se croisent ou reviennent en arrière.",
+  "corners": "Ta forme a {c} côtés.",
+  "square": "Il n'y a aucun angle droit.",
+  "undo": "Recommencer"
 }

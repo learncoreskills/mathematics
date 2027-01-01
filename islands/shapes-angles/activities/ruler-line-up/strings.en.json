@@ -1,3 +1,11 @@
 {
-  "label": "Ruler Line Up"
+  "label": "Wonky Fence Post",
+  "intro": "Kubo wants a straight fence, but one post is wonky. Find it!",
+  "description": "Use a ruler to find the post that is not on the straight line.",
+  "goal": "Four posts are in a straight line. Lay the ruler, then choose the wonky one.",
+  "post": "Post {n}",
+  "mode_ruler": "📏 Ruler",
+  "mode_wonky": "Wonky post",
+  "why": "The ruler shows it: your post is on the straight line.",
+  "solution": "The wonky post is off the ruler."
 }

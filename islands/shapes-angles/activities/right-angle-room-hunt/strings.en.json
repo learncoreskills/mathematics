@@ -1,3 +1,20 @@
 {
-  "label": "Right Angle Room Hunt"
+  "label": "Open the Hinge",
+  "intro": "Kubo wants everything open just so. Move the hinge!",
+  "description": "Open a door, a book or a lid to make a right angle.",
+  "the_door": "the door",
+  "the_book": "the book",
+  "the_laptop": "the laptop",
+  "the_lid": "the box lid",
+  "open": "Open",
+  "goal_square": "Open {thing} to make a square corner.",
+  "goal_less": "Open {thing} less than a square corner.",
+  "goal_more": "Open {thing} more than a square corner.",
+  "why_small": "Too small: the set square shows a square corner is wider.",
+  "why_wide": "Too wide: it goes past the set square.",
+  "why_less": "It must stay inside the set square, but not closed.",
+  "why_more": "It must go past the set square.",
+  "solution_square": "It matches the set square.",
+  "solution_less": "It is less than a square corner.",
+  "solution_more": "It is more than a square corner."
 }

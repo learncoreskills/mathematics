@@ -1,3 +1,17 @@
 {
-  "label": "Modèle de tour de blocs"
+  "label": "Copie la tour de blocs",
+  "intro": "La tour de Kubo est tombée. Reconstruis-la, bloc par bloc !",
+  "description": "Copie une tour avec des cubes, des blocs longs et des toits.",
+  "goal": "Construis la même tour que le modèle. Touche un bloc, puis une colonne.",
+  "solution": "Regarde la tour maintenant.",
+  "model": "Modèle",
+  "mat": "Ma tour",
+  "b_cube": "Cube",
+  "b_long": "Bloc long",
+  "b_tall": "Bloc haut",
+  "b_roof": "Toit",
+  "column": "Le poser dans la colonne {n}",
+  "undo": "Annuler",
+  "nofit": "Ce bloc n’entre pas là.",
+  "differ": "Regarde l’étage {n}. Il n’est pas comme sur le modèle."
 }

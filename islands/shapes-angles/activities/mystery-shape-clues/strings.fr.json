@@ -1,3 +1,18 @@
 {
-  "label": "Mystery shape clues"
+  "label": "La forme mystère",
+  "intro": "Kubo cache une forme. Retourne les indices pour la trouver !",
+  "description": "Utilise des indices sur les côtés et les sommets pour trouver la forme cachée.",
+  "goal": "Retourne les indices. Quelle forme Kubo cache-t-il ?",
+  "card": "Indice {n} : retourne",
+  "fold": "Replier des formes",
+  "leaf": "Forme {n}",
+  "s": "Elle a {n} côtés droits.",
+  "c": "Elle a {n} sommets.",
+  "ra": "Elle a un angle droit.",
+  "eq": "Tous ses côtés sont égaux.",
+  "curve": "Elle a un bord courbe.",
+  "notra": "Elle n'a AUCUN angle droit.",
+  "noteq": "Ses côtés ne sont PAS tous égaux.",
+  "nots": "Elle n'a PAS {n} côtés droits.",
+  "wrong": "Cet indice ne va pas avec ta forme : {clue}"
 }

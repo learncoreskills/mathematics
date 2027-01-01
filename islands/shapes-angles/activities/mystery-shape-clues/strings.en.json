@@ -1,3 +1,18 @@
 {
-  "label": "Mystery Shape Clues"
+  "label": "Mystery Shape Clues",
+  "intro": "Kubo hides one shape. Flip the clues to find it!",
+  "description": "Use clues about sides and corners to find the hidden shape.",
+  "goal": "Flip the clues. Which shape is Kubo hiding?",
+  "card": "Clue {n}: flip",
+  "fold": "Fold shapes away",
+  "leaf": "Shape {n}",
+  "s": "It has {n} straight sides.",
+  "c": "It has {n} corners.",
+  "ra": "It has a square corner.",
+  "eq": "All its sides are equal.",
+  "curve": "It has a curved edge.",
+  "notra": "It has NO square corner.",
+  "noteq": "Its sides are NOT all equal.",
+  "nots": "It does NOT have {n} straight sides.",
+  "wrong": "This clue does not fit your shape: {clue}"
 }

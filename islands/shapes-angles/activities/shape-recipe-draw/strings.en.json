@@ -1,3 +1,20 @@
 {
-  "label": "Shape Recipe"
+  "label": "Shape Recipe",
+  "intro": "Kubo cooks shapes. Follow the recipe on the dot grid!",
+  "description": "Draw a shape that has all the properties in the recipe.",
+  "goal": "Draw the shape that follows the recipe.",
+  "sides": "{n} sides",
+  "star": "one corner on the star",
+  "ra0": "no square corner",
+  "ra": "square corners: {k}",
+  "equal2": "two sides the same length",
+  "notrect": "not a rectangle",
+  "notsquare": "not a square",
+  "allequal": "all sides the same length",
+  "help": "Tap dot after dot. Tap the first one again to close.",
+  "open": "The shape is not closed.",
+  "cross": "The sides cross or fold back.",
+  "corners": "Your shape has {c} sides.",
+  "missing": "Missing ingredient: {what}.",
+  "undo": "Start again"
 }

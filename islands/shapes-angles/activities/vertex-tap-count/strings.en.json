@@ -1,3 +1,9 @@
 {
-  "label": "Vertex Tap Count"
+  "label": "Vertex Crowd Tap",
+  "intro": "Kubo calls the shapes with a number of corners. Find them all!",
+  "description": "Count the corners and tap every shape that matches.",
+  "goal": "Tap every shape with {n} corners.",
+  "shape": "Shape {n}",
+  "wrong": "Count the red corner dots. Some shapes do not match.",
+  "more": "Some shapes with that many corners are still waiting."
 }

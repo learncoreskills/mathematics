@@ -1,3 +1,14 @@
 {
-  "label": "Connect the straight dots"
+  "label": "Pousse l’étoile du milieu",
+  "intro": "Kubo dessine des étoiles. Mets celle du milieu sur la ligne droite !",
+  "description": "Déplace une étoile pour aligner trois étoiles.",
+  "goal": "Déplace l’étoile B pour que A, B et C soient alignées, avec B au milieu.",
+  "goal_near": "Mets B sur la ligne droite de A à C, deux fois plus près de A que de C.",
+  "up": "Monter B",
+  "down": "Descendre B",
+  "left": "Pousser B à gauche",
+  "right": "Pousser B à droite",
+  "why": "La ligne de A à C passe à côté de B.",
+  "why_near": "B est sur la ligne. Mets-la maintenant deux fois plus près de A que de C.",
+  "solution": "Regarde : les trois étoiles sont alignées."
 }

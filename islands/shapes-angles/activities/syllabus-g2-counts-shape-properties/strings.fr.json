@@ -1,3 +1,25 @@
 {
-  "label": "Compter les propriétés des formes"
+  "label": "Le tri dans les cerceaux",
+  "intro": "Kubo apporte des cerceaux, chacun avec une règle. Mets chaque forme à sa place.",
+  "description": "Trie des formes et des solides selon leurs propriétés.",
+  "goal1": "Trie les formes : dans le cerceau ou dehors.",
+  "goal2": "Trie les formes dans les deux cerceaux.",
+  "s3": "3 côtés",
+  "s4": "4 côtés",
+  "s5": "5 côtés",
+  "s6": "6 côtés",
+  "ra": "un angle droit",
+  "eq": "tous les côtés égaux",
+  "flat": "a une face plane",
+  "curved": "a une face courbe",
+  "rolls": "peut rouler",
+  "hoopA": "● {a}",
+  "hoopB": "■ {b}",
+  "in": "dedans",
+  "left": "● seul",
+  "both": "● et ■",
+  "right": "■ seul",
+  "out": "dehors",
+  "item": "Forme {n}",
+  "wrong": "Les formes entourées sont mal placées. Vérifie chaque règle."
 }

@@ -1,3 +1,11 @@
 {
-  "label": "Symétrique ou pas ?"
+  "label": "Le test du pli",
+  "intro": "Kubo vérifie les plis. La ligne en pointillés est-elle un axe de symétrie ?",
+  "description": "Dis si la ligne en pointillés est un axe de symétrie.",
+  "goal": "La ligne en pointillés est-elle un miroir ? Range chaque carte.",
+  "card": "Carte {n}",
+  "yes_bin": "Miroir",
+  "no_bin": "Pas un miroir",
+  "why": "Plie : le volet grisé montre où tombe un côté. Recouvre-t-il exactement la forme ?",
+  "solution": "Les volets grisés montrent chaque pli."
 }

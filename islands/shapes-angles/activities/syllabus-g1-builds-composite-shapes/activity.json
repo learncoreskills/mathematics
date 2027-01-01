@@ -1,15 +1,29 @@
 {
   "id": "syllabus-g1-builds-composite-shapes",
-  "version": "2.0.0",
+  "version": "3.0.0",
   "interfaceVersion": 1,
-  "format": "choice",
+  "format": "game",
   "grade": "G1",
   "competencyIds": [
     "math.geometry.builds-composite-shapes"
   ],
   "tiers": [
     1,
-    2
+    2,
+    3
   ],
-  "icon": "🧩"
+  "icon": "🧩",
+  "defaults": {
+    "questionCount": 10
+  },
+  "estimatedMinutes": 7,
+  "game": {
+    "protocol": 1,
+    "world": "geomeria",
+    "variant": "g1",
+    "languages": [
+      "en",
+      "fr"
+    ]
+  }
 }

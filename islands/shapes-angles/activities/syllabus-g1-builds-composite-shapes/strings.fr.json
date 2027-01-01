@@ -1,3 +1,26 @@
 {
-  "label": "Construire de nouvelles formes"
+  "label": "Invente une créature",
+  "intro": "Kubo veut un nouvel ami fait de formes. Construis-le !",
+  "description": "Assemble des formes en une créature, puis compte chaque forme.",
+  "goal": "Fais un ami à Kubo avec {list}. Puis compte tes formes.",
+  "goal_norect": "Fais un ami à Kubo avec {list}, et sans rectangle. Puis compte tes formes.",
+  "one_circle": "1 cercle",
+  "many_circle": "{n} cercles",
+  "one_square": "1 carré",
+  "many_square": "{n} carrés",
+  "one_triangle": "1 triangle",
+  "many_triangle": "{n} triangles",
+  "one_rectangle": "1 rectangle",
+  "many_rectangle": "{n} rectangles",
+  "s_circle": "cercle",
+  "s_square": "carré",
+  "s_triangle": "triangle",
+  "s_rectangle": "rectangle",
+  "spot": "Place {n}",
+  "turn": "Tourner",
+  "count": "Combien en as-tu utilisé ?",
+  "nothing": "aucune forme",
+  "wrongparts": "Tu as utilisé {list}. Regarde encore la carte.",
+  "wrongdial": "Ta créature est juste. Recompte chaque forme.",
+  "solution": "Il faut {list}."
 }

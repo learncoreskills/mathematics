@@ -1,3 +1,8 @@
 {
-  "label": "Polygon name match"
+  "label": "Les étiquettes des polygones",
+  "intro": "Kubo accroche une étiquette à chaque pomme en papier. Compte les côtés !",
+  "description": "Associe chaque polygone à son nom.",
+  "goal": "Donne son nom à chaque forme. Touche une forme, puis un nom.",
+  "apple": "Forme {n}",
+  "done": "Regarde : les côtés sont numérotés. Compte-les."
 }

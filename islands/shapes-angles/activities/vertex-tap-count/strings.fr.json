@@ -1,3 +1,9 @@
 {
-  "label": "Compter les sommets"
+  "label": "La foule des sommets",
+  "intro": "Kubo appelle les formes qui ont un certain nombre de sommets. Trouve-les toutes !",
+  "description": "Compte les sommets et touche toutes les formes qui conviennent.",
+  "goal": "Touche toutes les formes à {n} sommets.",
+  "shape": "Forme {n}",
+  "wrong": "Compte les points rouges aux sommets. Certaines formes ne conviennent pas.",
+  "more": "Il reste des formes avec ce nombre de sommets."
 }

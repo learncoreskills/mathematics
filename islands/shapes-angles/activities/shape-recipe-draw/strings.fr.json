@@ -1,3 +1,20 @@
 {
-  "label": "Dessiner la recette de la forme"
+  "label": "La recette des formes",
+  "intro": "Kubo cuisine des formes. Suis la recette sur les points !",
+  "description": "Dessine une forme qui a toutes les propriétés de la recette.",
+  "goal": "Dessine la forme qui suit la recette.",
+  "sides": "{n} côtés",
+  "star": "un sommet sur l'étoile",
+  "ra0": "aucun angle droit",
+  "ra": "angles droits : {k}",
+  "equal2": "deux côtés de même longueur",
+  "notrect": "pas un rectangle",
+  "notsquare": "pas un carré",
+  "allequal": "tous les côtés de même longueur",
+  "help": "Touche les points l'un après l'autre. Retouche le premier pour fermer.",
+  "open": "La forme n'est pas fermée.",
+  "cross": "Les côtés se croisent ou reviennent en arrière.",
+  "corners": "Ta forme a {c} côtés.",
+  "missing": "Il manque un ingrédient : {what}.",
+  "undo": "Recommencer"
 }

@@ -1,3 +1,15 @@
 {
-  "label": "Odd One Out Shape"
+  "label": "Odd One Out",
+  "intro": "Four shapes share a secret. One does not. Which one?",
+  "description": "Find the odd shape and say which property makes it different.",
+  "goal": "Tap the odd shape, then tap the secret the four others share.",
+  "sides": "number of sides",
+  "ra": "square corners",
+  "eq": "all sides equal",
+  "curve": "curved edge",
+  "shape": "Shape {n}",
+  "wrong": "Compare each shape: {secret}.",
+  "count": "Look at the numbers under the shapes.",
+  "yes": "yes",
+  "no": "no"
 }

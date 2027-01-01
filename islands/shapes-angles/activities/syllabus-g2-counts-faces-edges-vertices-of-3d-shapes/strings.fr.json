@@ -1,3 +1,11 @@
 {
-  "label": "Faces, arêtes et sommets"
+  "label": "La machine aux solides",
+  "intro": "Nourris la machine : compte les faces, les arêtes et les sommets de chaque solide.",
+  "description": "Compte les faces, les arêtes et les sommets des solides.",
+  "goal": "{solid} : règle le nombre de faces, d'arêtes et de sommets.",
+  "faces": "Faces",
+  "edges": "Arêtes",
+  "verts": "Sommets",
+  "turn": "Tourner",
+  "wrong": "Vérifie ces cadrans : {list}. Les pointillés montrent l'arrière."
 }

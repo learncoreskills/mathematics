@@ -1,8 +1,8 @@
 {
   "id": "syllabus-g1-matches-3d-shapes-to-objects",
-  "version": "3.0.0",
+  "version": "4.0.0",
   "interfaceVersion": 1,
-  "format": "choice",
+  "format": "game",
   "grade": "G1",
   "competencyIds": [
     "math.geometry.matches-3d-shapes-to-objects"
@@ -12,5 +12,18 @@
     2,
     3
   ],
-  "icon": "🏷️"
+  "icon": "🏷️",
+  "defaults": {
+    "questionCount": 10
+  },
+  "estimatedMinutes": 7,
+  "game": {
+    "protocol": 1,
+    "world": "geomeria",
+    "variant": "g1",
+    "languages": [
+      "en",
+      "fr"
+    ]
+  }
 }

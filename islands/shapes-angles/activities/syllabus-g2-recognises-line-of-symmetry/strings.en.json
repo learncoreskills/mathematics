@@ -1,3 +1,10 @@
 {
-  "label": "Lines of Symmetry"
+  "label": "Mirror Painter",
+  "intro": "Kubo paints blossoms on one side of the fold. Paint the other side!",
+  "description": "Complete a picture so that it is symmetrical.",
+  "goal": "Paint the other side so the picture matches when folded.",
+  "goal_two": "Paint the mirror side. Tap once for red, twice for blue.",
+  "cell": "Row {r}, square {c}",
+  "why": "Fold along the dashed line. The dashed squares do not match.",
+  "solution": "Both sides match when folded."
 }

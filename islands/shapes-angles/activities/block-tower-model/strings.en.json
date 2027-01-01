@@ -1,3 +1,17 @@
 {
-  "label": "Block Tower Model"
+  "label": "Copy the Block Tower",
+  "intro": "Kubo's tower fell. Build it again, block by block!",
+  "description": "Copy a block tower with cubes, long blocks and roofs.",
+  "goal": "Build the same tower as the model. Tap a block, then a column.",
+  "solution": "Look at the tower now.",
+  "model": "Model",
+  "mat": "My tower",
+  "b_cube": "Cube",
+  "b_long": "Long block",
+  "b_tall": "Tall block",
+  "b_roof": "Roof",
+  "column": "Put it in column {n}",
+  "undo": "Undo",
+  "nofit": "That block does not fit there.",
+  "differ": "Look at floor {n}. It is not the same as the model."
 }

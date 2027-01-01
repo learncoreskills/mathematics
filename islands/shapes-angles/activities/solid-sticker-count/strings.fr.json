@@ -1,3 +1,15 @@
 {
-  "label": "Compter les autocollants des solides"
+  "label": "Les autocollants du solide",
+  "intro": "Décore la lanterne de Kubo : un autocollant sur chaque arête et chaque sommet.",
+  "description": "Pose un autocollant sur chaque arête et chaque sommet, puis compare.",
+  "goal": "Un autocollant sur chaque arête (carré) et sommet (rond). Puis : qu'y a-t-il en plus, et combien ?",
+  "edge": "Arête {n}",
+  "corner": "Sommet {n}",
+  "turn": "Tourner",
+  "edges": "arêtes",
+  "corners": "sommets",
+  "same": "égal",
+  "by": "de plus",
+  "missing": "Il manque des autocollants. Tourne la lanterne.",
+  "wrong": "Tu as {e} arêtes et {c} sommets. Compare encore."
 }

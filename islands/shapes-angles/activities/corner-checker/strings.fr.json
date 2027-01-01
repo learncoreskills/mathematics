@@ -1,3 +1,12 @@
 {
-  "label": "Le vérificateur de coins"
+  "label": "Le testeur d’équerre",
+  "intro": "Kubo inspecte les coins. Lesquels sont des angles droits ?",
+  "description": "Teste les coins des formes pour trouver les angles droits.",
+  "goal": "Trouve tous les angles droits. Touche un coin pour le tester, puis marque-le s’il va.",
+  "bench": "Formes avec des coins à tester",
+  "corner": "Coin {n}",
+  "fits": "Il va : le marquer",
+  "unmark": "Enlever la marque",
+  "why": "Regarde l’équerre sur ces coins. Un angle droit la suit sans vide et sans dépasser.",
+  "solution": "Les coins marqués sont les angles droits."
 }

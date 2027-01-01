@@ -1,3 +1,17 @@
 {
-  "label": "Mirror Butterfly"
+  "label": "Mirror Butterfly",
+  "intro": "Kubo wants the butterfly wings to meet. Put the fold line in the right place!",
+  "description": "Move a fold line until both sides of a picture match.",
+  "goal": "Move the dashed fold line so both wings match, then Check.",
+  "goal_turn": "Move or turn the fold line so both sides match, then Check.",
+  "goal_none": "Find a fold line that makes both sides match. If there is none, stamp: no mirror.",
+  "wings": "Butterfly squares with a fold line",
+  "less": "Move line back",
+  "more": "Move line on",
+  "turn": "Turn line",
+  "stamp": "No mirror",
+  "why": "The folded side lands here. Those squares have no partner.",
+  "why_none": "There is a fold that works. Try the line again.",
+  "solution": "Both sides match on this fold.",
+  "solution_none": "No fold line works for this one."
 }

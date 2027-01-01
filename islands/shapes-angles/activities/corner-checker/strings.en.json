@@ -1,3 +1,12 @@
 {
-  "label": "Corner Checker"
+  "label": "Set Square Tester",
+  "intro": "Kubo inspects corners. Which ones are square corners?",
+  "description": "Test the corners of shapes to find the right angles.",
+  "goal": "Find every square corner. Tap a corner to test it, then mark it if it fits.",
+  "bench": "Shapes with corners to test",
+  "corner": "Corner {n}",
+  "fits": "It fits: mark it",
+  "unmark": "Remove the mark",
+  "why": "Look at the set square on those corners. A square corner fits it with no gap and no overlap.",
+  "solution": "The marked corners are the square ones."
 }

@@ -1,3 +1,14 @@
 {
-  "label": "Measure the Segment Trail"
+  "label": "Stepping Stone Lengths",
+  "intro": "Kubo hops across the stream when each length is right. Measure them!",
+  "description": "Measure three straight segments in centimetres.",
+  "goal": "Measure each of the 3 lines. Set each length in cm.",
+  "goal_slide": "Slide the ruler to each line and measure it. Set each length in cm.",
+  "goal_broken": "This ruler starts at 2. Measure each line and set its length in cm.",
+  "stream": "Three lines across a stream",
+  "stone": "Line {n}",
+  "left": "Slide ruler left",
+  "right": "Slide ruler right",
+  "why": "Look at line {n}. Put a ruler mark on one end and count the gaps to the other.",
+  "solution": "Each length is written on its line."
 }

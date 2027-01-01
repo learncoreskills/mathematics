@@ -1,3 +1,14 @@
 {
-  "label": "Mesurer le chemin de segments"
+  "label": "Les longueurs du gué",
+  "intro": "Kubo traverse le ruisseau quand chaque longueur est juste. Mesure-les !",
+  "description": "Mesure trois segments en centimètres.",
+  "goal": "Mesure chacun des 3 traits. Règle chaque longueur en cm.",
+  "goal_slide": "Glisse la règle sur chaque trait et mesure-le. Règle chaque longueur en cm.",
+  "goal_broken": "La règle commence à 2. Mesure chaque trait et règle sa longueur en cm.",
+  "stream": "Trois traits sur un ruisseau",
+  "stone": "Trait {n}",
+  "left": "Glisser la règle à gauche",
+  "right": "Glisser la règle à droite",
+  "why": "Regarde le trait {n}. Mets un repère de la règle sur un bout et compte les intervalles.",
+  "solution": "Chaque longueur est écrite sur son trait."
 }

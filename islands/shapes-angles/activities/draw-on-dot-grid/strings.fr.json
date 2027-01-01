@@ -1,3 +1,15 @@
 {
-  "label": "Dessiner sur le quadrillage à points"
+  "label": "L'enclos à moutons",
+  "intro": "Construis un enclos avec des barrières droites pour les moutons de Kubo.",
+  "description": "Trace une forme avec un nombre de côtés donné autour des moutons.",
+  "goal1": "Construis un enclos à {n} côtés autour du mouton.",
+  "goal2": "Construis un enclos à {n} côtés autour des deux moutons.",
+  "goal3": "Construis un enclos à {n} côtés : moutons dedans, loup dehors.",
+  "help": "Touche les points l'un après l'autre. Retouche le premier pour fermer.",
+  "open": "Il y a un trou. Retouche ton premier point.",
+  "cross": "Les barrières se croisent ou reviennent en arrière. Réessaie.",
+  "corners": "Ton enclos a {c} côtés.",
+  "sheep": "Un mouton n'est pas dans l'enclos.",
+  "wolf": "Le loup est dans l'enclos !",
+  "undo": "Recommencer"
 }

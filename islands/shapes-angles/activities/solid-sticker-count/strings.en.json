@@ -1,3 +1,15 @@
 {
-  "label": "Solid Sticker Count"
+  "label": "Corner and Edge Stickers",
+  "intro": "Decorate Kubo's lantern: a sticker on every edge and every corner.",
+  "description": "Put a sticker on every edge and corner, then compare.",
+  "goal": "Sticker every edge (square) and corner (round). Then: which is more, and by how many?",
+  "edge": "Edge {n}",
+  "corner": "Corner {n}",
+  "turn": "Turn",
+  "edges": "edges",
+  "corners": "corners",
+  "same": "same",
+  "by": "by",
+  "missing": "Some stickers are missing. Turn the lantern.",
+  "wrong": "You have {e} edges and {c} corners. Compare them again."
 }

@@ -1,3 +1,25 @@
 {
-  "label": "Angles droits"
+  "label": "Plie ton équerre",
+  "intro": "Kubo montre une astuce : plie un papier deux fois pour tester les coins !",
+  "description": "Plie un angle droit et sers-t’en pour trouver les angles droits.",
+  "goal_fold": "Plie le papier deux fois. Puis coche chaque objet qui a un angle droit.",
+  "goal": "Coche chaque objet qui a un angle droit. Touche une image pour essayer ton équerre.",
+  "fold": "Plier",
+  "paper": "Papier à plier",
+  "try": "Essayer l’équerre de papier : {a}",
+  "tick": "Cocher : {a}",
+  "t_book": "livre",
+  "t_card": "carte",
+  "t_window": "fenêtre",
+  "t_roof": "toit",
+  "t_table": "table",
+  "t_flag": "drapeau",
+  "t_kite": "cerf-volant",
+  "t_sign": "panneau",
+  "t_box": "boîte",
+  "t_tile": "carreau",
+  "t_door": "porte",
+  "t_sail": "voile",
+  "why": "Regarde l’équerre de papier : un angle droit la suit sans vide et sans dépasser.",
+  "solution": "Les objets cochés ont un angle droit."
 }

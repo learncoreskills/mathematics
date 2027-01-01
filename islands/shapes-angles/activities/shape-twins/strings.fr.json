@@ -1,3 +1,14 @@
 {
-  "label": "Formes jumelles"
+  "label": "Les formes jumelles",
+  "intro": "Kubo dit que ces deux formes sont peut-être jumelles. Qu'ont-elles en commun ?",
+  "description": "Trouve ce que deux formes ont en commun.",
+  "goal": "Touche toutes les cartes vraies pour LES DEUX formes.",
+  "s": "{n} côtés",
+  "c": "{n} sommets",
+  "ra": "a des angles droits",
+  "eq": "tous les côtés égaux",
+  "closed": "forme fermée",
+  "curved": "a un bord courbe",
+  "wrong": "Vérifie chaque carte entourée sur les deux formes.",
+  "more": "Il manque encore des cartes vraies."
 }

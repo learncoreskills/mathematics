@@ -1,4 +1,13 @@
 {
-  "label": "Compte côtés et coins",
-  "description": "Compte les côtés de chaque forme et dépose-la sur le bon nombre."
+  "label": "Des perles sur la forme",
+  "description": "Devine le nombre de coins et de côtés, puis pose une perle sur chacun.",
+  "intro": "Kubo fait des colliers. Compte, puis pose une perle sur chaque coin et chaque côté !",
+  "goal": "Règle le nombre de coins et de côtés, puis pose toutes les perles.",
+  "corners": "Coins",
+  "sides": "Côtés",
+  "frame": "Cadre de la forme",
+  "corner": "Coin {n}",
+  "side": "Côté {n}",
+  "solution": "{n} coins et {n} côtés, chacun avec une perle",
+  "wrong": "Pas encore. Compte les perles une à une."
 }

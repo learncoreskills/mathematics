@@ -1,3 +1,14 @@
 {
-  "label": "Sort by Properties"
+  "label": "Name the Rule",
+  "intro": "Kubo filled two baskets but forgot his rules. Can you name them?",
+  "description": "Find the rule that sorts each group of shapes.",
+  "goal": "Tap a rule, then its basket. Name both rules.",
+  "s3": "3 sides",
+  "s4": "4 sides",
+  "ra": "a square corner",
+  "eq": "all sides equal",
+  "curve": "a curved edge",
+  "left": "● basket",
+  "right": "■ basket",
+  "wrong": "The ringed basket has a shape that breaks your rule."
 }

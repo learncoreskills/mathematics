@@ -1,3 +1,11 @@
 {
-  "label": "Faces of the Solid"
+  "label": "Cube Painter",
+  "intro": "Paint every face of the block, then tell Kubo which shapes its faces are.",
+  "description": "Find the shapes of the faces of a solid and how many of each.",
+  "goal": "{solid}: paint its faces. How many faces of each shape?",
+  "face": "Paint face {n}",
+  "turn": "Turn",
+  "tip": "Tip over",
+  "many": "Number of",
+  "wrong": "Paint every face. Turn and tip the block, then count each shape."
 }

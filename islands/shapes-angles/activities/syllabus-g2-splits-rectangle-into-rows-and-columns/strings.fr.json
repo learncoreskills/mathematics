@@ -1,3 +1,14 @@
 {
-  "label": "Lignes et colonnes de carrés"
+  "label": "Coupe le chocolat",
+  "intro": "Kubo partage du chocolat avec ses amis. Coupe la tablette en carrés !",
+  "description": "Partage un rectangle en carrés égaux, en rangées et colonnes, puis compte-les.",
+  "goal": "Coupe la tablette en carrés comme le petit. Puis écris le nombre de carrés.",
+  "sample": "Un carré",
+  "bar": "Tablette de chocolat",
+  "cut_v": "Coupe de haut en bas {n}",
+  "cut_h": "Coupe en travers {n}",
+  "count": "Combien de carrés ?",
+  "why_cut": "Chaque morceau doit être un carré comme le petit. Espace bien tes coupes.",
+  "why_count": "Tes coupes sont justes. Compte les carrés numérotés.",
+  "solution": "{r} rangées de {c} carrés font {n}."
 }

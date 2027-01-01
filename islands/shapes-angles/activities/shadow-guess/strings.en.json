@@ -1,4 +1,13 @@
 {
-  "label": "Shadow Guess",
-  "description": "Put each thing on the flat shelf or the solid shelf by thinking about its shadow."
+  "label": "Lamp Turner",
+  "intro": "Turn each thing under the lamp. Is it flat or solid?",
+  "description": "Turn things under a lamp and use their shadows to sort flat from solid.",
+  "goal": "Turn each shadow. Flat or solid?",
+  "turn": "Turn",
+  "turnback": "Turn back",
+  "thing": "thing {n}",
+  "flat": "Flat",
+  "solid": "Solid",
+  "solution": "Flat things make a thin line.",
+  "wrong": "Look: a flat thing gets paper-thin. A solid stays thick."
 }

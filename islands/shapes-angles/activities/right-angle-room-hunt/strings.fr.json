@@ -1,3 +1,20 @@
 {
-  "label": "La chasse aux angles droits dans la pièce"
+  "label": "Ouvre la charnière",
+  "intro": "Kubo veut tout ouvrir juste comme il faut. Bouge la charnière !",
+  "description": "Ouvre une porte, un livre ou un couvercle en angle droit.",
+  "the_door": "la porte",
+  "the_book": "le livre",
+  "the_laptop": "l’ordinateur portable",
+  "the_lid": "le couvercle de la boîte",
+  "open": "Ouvrir",
+  "goal_square": "Ouvre {thing} pour faire un angle droit.",
+  "goal_less": "Ouvre {thing} moins qu’un angle droit.",
+  "goal_more": "Ouvre {thing} plus qu’un angle droit.",
+  "why_small": "Trop peu : l’équerre montre qu’un angle droit est plus ouvert.",
+  "why_wide": "Trop ouvert : cela dépasse l’équerre.",
+  "why_less": "Il faut rester dans l’équerre, sans fermer.",
+  "why_more": "Il faut dépasser l’équerre.",
+  "solution_square": "Cela suit l’équerre.",
+  "solution_less": "C’est moins qu’un angle droit.",
+  "solution_more": "C’est plus qu’un angle droit."
 }
