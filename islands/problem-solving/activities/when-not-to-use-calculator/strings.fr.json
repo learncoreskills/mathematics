@@ -1,3 +1,12 @@
 {
-  "label": "Quand éviter la calculatrice"
+  "label": "Choisis l’outil",
+  "intro": "Nouk déteste gaspiller les piles. Accroche chaque tâche au bon outil : tête, papier ou calculatrice !",
+  "description": "Nouk déteste gaspiller les piles. Accroche chaque tâche au bon outil : tête, papier ou calculatrice !",
+  "head": "🧠 Tête",
+  "paper": "✎ Papier",
+  "calc": "▦ Calculatrice",
+  "half": "la moitié de {n}",
+  "solve": "Accroche chaque tâche à un outil. Puis calcule {e} de tête.",
+  "solution": "{e} = {v}.",
+  "look": "Tête : nombres ronds et moitiés. Papier : deux chiffres fois un chiffre. Calculatrice : nombres longs et compliqués."
 }

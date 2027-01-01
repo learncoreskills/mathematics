@@ -1,4 +1,21 @@
 {
-  "label": "Simpler Case",
-  "description": "Solve small cases first, spot the pattern, then use it for the big case."
+  "label": "Shrink the Puzzle",
+  "intro": "Nouk shrinks cases to pocket size. Pick the small case with the same shape!",
+  "description": "Nouk shrinks cases to pocket size. Pick the small case with the same shape!",
+  "goal_shake": "{n} people each shake hands once with every other. How many handshakes?",
+  "goal_fence": "A fence of {n} equal sections in a straight line: how many posts?",
+  "goal_diag": "A shape has {n} sides. How many diagonals (lines joining corners that are not neighbours)?",
+  "goal_pool": "A square pool is {n} tiles wide. How many tiles make the border around it?",
+  "goal_pages": "A book has pages 1 to {n}. How many digits are printed?",
+  "s_shake": "{n} people shake hands, each pair once.",
+  "s_fence": "A straight fence of {n} sections: count the posts.",
+  "s_diag": "A shape with {n} sides: count the diagonals.",
+  "s_pool": "A pool {n} tiles wide: count the border tiles.",
+  "s_pages": "Pages 1 to {n}: count the digits.",
+  "pick": "1. Pick the small case. 2. Solve it. 3. Solve the big one.",
+  "small": "Small case",
+  "big": "Big case",
+  "solution": "The big case gives {n}.",
+  "diff": "That small case is built differently. Find the same things being counted.",
+  "look": "Check the small case by drawing it, then ask what grows."
 }

@@ -1,3 +1,17 @@
 {
-  "label": "Addition or Subtraction?"
+  "label": "Sign Lock",
+  "intro": "Nouk cannot open the story box. Pick plus or minus, then the number.",
+  "description": "Pick plus or minus and the answer to open the lock.",
+  "goal": "Flip the switch, turn the dial, open the lock.",
+  "dial": "Answer",
+  "plus": "plus",
+  "minus": "minus",
+  "look": "Watch the story: does the group grow or shrink?",
+  "p0": "{name} has {a} {things}.|{name} gets {b} more.|How many now?",
+  "p1": "{a} {things} are here.|{b} more come.|How many in all?",
+  "m0": "{name} has {a} {things}.|{name} gives {b} away.|How many are left?",
+  "m1": "{a} {things} are here.|{b} go away.|How many stay?",
+  "p2": "{name} gave away {b} {things}.|Now {name} has {a}.|How many at first?",
+  "m2": "{name} has {a} {things}.|{b} of them are new.|How many are old?",
+  "m3": "{name} wants {a} {things}.|{name} has {b}.|How many more are needed?"
 }

@@ -1,4 +1,12 @@
 {
-  "label": "Labo des sommes consécutives",
-  "description": "Essaie des sommes de nombres consécutifs, repère la régularité, puis prouve-la avec n."
+  "label": "Équilibre les piles",
+  "intro": "Chaque sac contient le même nombre secret n. Égalise les piles sans ouvrir les sacs !",
+  "description": "Déplace des cubes pour égaliser les piles et écris une somme de nombres qui se suivent comme un produit.",
+  "goal": "Déplace des cubes jusqu’à ce que les piles soient égales. Complète ensuite la somme et calcule-la pour n = {v}.",
+  "stack": "pile {n}",
+  "sum": "La somme est {k} ×",
+  "value": "Avec n = {v}, la somme vaut :",
+  "open": "On ouvre les sacs avec 5 : les piles valent {list}.",
+  "check": "Tes piles sont égales. Vérifie le produit et la valeur.",
+  "solution": "{k} × (n + {m}) = {total}"
 }

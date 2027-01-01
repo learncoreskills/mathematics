@@ -1,3 +1,11 @@
 {
-  "label": "Missing Solution Hunt"
+  "label": "Partner Tally",
+  "intro": "Everyone must meet everyone once. Who is still missing?",
+  "description": "Add the missing meetings so everyone meets everyone once.",
+  "goal": "Everyone meets everyone once. Tap two friends to add each missing meeting.",
+  "met": "Already met",
+  "added": "Added",
+  "item": "{x}, met {c}",
+  "few": "{x} does not have {m} partners yet, or a pair you added does not belong.",
+  "solution": "Missing: {s}."
 }

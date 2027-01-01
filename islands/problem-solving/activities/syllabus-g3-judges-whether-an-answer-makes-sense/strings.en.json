@@ -1,3 +1,12 @@
 {
-  "label": "Does the Answer Make Sense?"
+  "label": "Landing Zone",
+  "intro": "Nouk only catches answers that make sense. Mark a landing zone, then catch the right parachute.",
+  "description": "Estimate first, then catch the answer that makes sense.",
+  "goal": "Estimate. Put the two flags around a small zone, then tap the parachute that makes sense.",
+  "low": "left flag",
+  "high": "right flag",
+  "story": "{a} boxes of {b} pencils. How many pencils?",
+  "jump": "About {x} {op} {y} is about {z}. Is your zone there?",
+  "far": "The zone is too wide. Make it {w} or smaller.",
+  "solution": "The answer is {v}, between {lo} and {hi}."
 }

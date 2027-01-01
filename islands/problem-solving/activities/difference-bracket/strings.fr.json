@@ -1,3 +1,11 @@
 {
-  "label": "Le tableau des différences"
+  "label": "Le crochet de l’écart",
+  "intro": "Nouk entoure l’indice. Attrape l’écart entre deux barres, puis mesure-le !",
+  "description": "Place un crochet sur la différence entre deux barres et mesure-la.",
+  "goal": "De combien le ruban de {x} est-il plus long que le ruban de {y} ?",
+  "left": "Début",
+  "right": "Fin",
+  "slide": "Pose la barre courte sur la longue : seul le bout qui dépasse est l’écart.",
+  "measure": "Le crochet est bien placé. Calcule maintenant sa longueur.",
+  "solution": "De {a} à {b} : l’écart est {n}."
 }

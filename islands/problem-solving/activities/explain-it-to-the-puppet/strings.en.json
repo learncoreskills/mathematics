@@ -1,4 +1,17 @@
 {
   "label": "Explain It to the Puppet",
-  "description": "Look at the counters and pick the sentence that tells the puppet what they show."
+  "intro": "Nouk works the puppet. Tell it how to get the answer.",
+  "description": "Tell the puppet your method with picture words.",
+  "goal": "Tell the puppet: what you did, from which number, how many more.",
+  "on": "counted on",
+  "back": "counted back",
+  "take": "took away",
+  "put": "put together",
+  "ten": "made ten",
+  "v": "how?",
+  "f": "from",
+  "b": "how many",
+  "num": "number",
+  "lands": "The puppet did what you said: {from} and {by}, and got {r}.",
+  "lost": "The puppet is lost. Choose all three parts."
 }

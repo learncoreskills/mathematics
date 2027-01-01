@@ -1,3 +1,14 @@
 {
-  "label": "Counterexamples"
+  "label": "Guess the Rule",
+  "intro": "Nouk has a hunch about this number machine. Test it!",
+  "description": "Feed a number machine test numbers to find its rule.",
+  "goal": "All three rules fit the first row. Feed the machine, then pick the rule it uses.",
+  "in": "In",
+  "out": "Out",
+  "dial": "Number",
+  "feed": "Feed",
+  "rule": "Rule {i}: {r}",
+  "test": "Test at least one number before you decide.",
+  "differ": "Try in = {x}: your rule gives {y}, the machine gives {z}.",
+  "solution": "The machine does {r}."
 }

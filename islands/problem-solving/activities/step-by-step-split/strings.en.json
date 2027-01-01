@@ -1,3 +1,22 @@
 {
-  "label": "Step by Step Split"
+  "label": "Stepping Stones",
+  "intro": "Nouk will not jump without the middle number. Two steps to cross the brook!",
+  "description": "Solve a two-step story one stone at a time.",
+  "goal": "Put what happens 1st and 2nd on the stones. Type both numbers.",
+  "has": "At the start, {name} has {a} {things}.",
+  "plus": "{name} gets {v} more.",
+  "minus": "{name} gives {v} away.",
+  "plus_b": "Before that, {name} got {v} more.",
+  "minus_b": "Before that, {name} gave {v} away.",
+  "then_plus": "Then {name} gets {v} more.",
+  "then_minus": "Then {name} gives {v} away.",
+  "st1": "Stone 1",
+  "st2": "Stone 2",
+  "which": "Which part, {stone}",
+  "mid": "Middle number",
+  "end": "End number",
+  "order": "Which part really happens first?",
+  "middle": "Check the first stone’s number.",
+  "last": "The first stone is right. Check the second.",
+  "solution": "{a}, then {m}, then {e}."
 }

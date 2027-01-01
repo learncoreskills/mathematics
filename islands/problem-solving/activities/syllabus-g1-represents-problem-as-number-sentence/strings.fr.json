@@ -1,3 +1,12 @@
 {
-  "label": "De l'histoire à la phrase numérique"
+  "label": "L’imprimante à phrases",
+  "intro": "L’imprimante de Nouk est vide. Écris le calcul de la scène.",
+  "description": "Construis la phrase numérique qui montre ce qui se passe.",
+  "goal": "Touche une case, puis une étiquette. Imprime le calcul de la scène.",
+  "join": "Il y a {a} {things}. Il en arrive encore {b}.",
+  "leave": "Il y a {a} {things}. Il y en a {b} qui partent.",
+  "gap": "Il y a {a} {things}. D’autres arrivent. Maintenant il y en a {c}.",
+  "number": "nombre",
+  "sign": "signe",
+  "look": "Recompte chaque groupe. Ton calcul va-t-il avec la scène ?"
 }

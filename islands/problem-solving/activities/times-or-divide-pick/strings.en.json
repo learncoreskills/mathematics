@@ -1,3 +1,13 @@
 {
-  "label": "Times or Divide Pick"
+  "label": "Which Story Is It?",
+  "intro": "Nouk found a photo and two reports. Which report matches the photo?",
+  "description": "Match a photo of equal groups to a times or sharing story, then solve it.",
+  "goal": "Tap the report this photo can tell. Then type its answer.",
+  "times": "There are {k} plates with {n} {things} on each. How many {of} in all?",
+  "share": "{total} {things} are shared onto {k} plates. How many on each plate?",
+  "count": "{total} {things} are put {n} on each plate. How many plates?",
+  "mine": "Your report would look like the dotted plates. Compare!",
+  "sum": "Right report. Work out its answer again.",
+  "need": "Tap a report and type a number.",
+  "solution": "The report: {q} Answer: {a}."
 }

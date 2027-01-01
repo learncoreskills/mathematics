@@ -1,4 +1,15 @@
 {
   "label": "How Do You Know?",
-  "description": "Pick the reason that explains why an answer is right."
+  "intro": "Fox says a number. Watch how Fox knows, then find the same picture.",
+  "description": "Watch how Fox knows the number and find the same way.",
+  "goal": "Fox says {n}! Watch Fox, then tap the picture that shows the same way.",
+  "watch": "Watch Fox",
+  "window": "picture {n}:",
+  "counted": "counted one by one",
+  "looked": "looked at the dots",
+  "matched": "matched two by two",
+  "skipped": "counted but skipped one",
+  "twice": "counted one twice",
+  "look": "Watch Fox again. Look at your picture too.",
+  "solution": "The shining picture shows how Fox did it."
 }

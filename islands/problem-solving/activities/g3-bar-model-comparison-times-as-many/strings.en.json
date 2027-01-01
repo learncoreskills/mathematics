@@ -1,3 +1,19 @@
 {
-  "label": "Times-as-Many Bars"
+  "label": "Stretch-o-Matic",
+  "intro": "Nouk's copier lays the short bar end to end. Set the copies, then answer.",
+  "description": "Copy a short bar to compare amounts with times as many.",
+  "goal": "Set how many copies fit the story. Then type the answer.",
+  "long1": "{other} has {n} {things}.",
+  "long2": "{name} has {k} times as many.",
+  "long3": "How many does {name} have?",
+  "times1": "{other} has {n} {things}.",
+  "times2": "{name} has {l} {things}.",
+  "times3": "{name} has how many times as many?",
+  "short1": "{name} has {l} {things}.",
+  "short2": "That is {k} times as many as {other} has.",
+  "short3": "How many does {other} have?",
+  "copies": "copies",
+  "gap": "The copies do not match the long bar yet.",
+  "val": "The copies fit. Now work out the number.",
+  "solution": "{k} copies of {n} make {l}. The answer is {v}."
 }

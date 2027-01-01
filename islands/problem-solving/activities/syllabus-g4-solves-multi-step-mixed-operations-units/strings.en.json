@@ -1,3 +1,15 @@
 {
-  "label": "Multi-Step Problems with Units"
+  "label": "Units First",
+  "intro": "Nouk’s clues are in different units. Change them first!",
+  "description": "Change units first, then solve a two-step problem.",
+  "goal": "Put everything in {u}. Then solve.",
+  "ribbon": "A ribbon is {B} long. Nouk cuts {k} pieces of {p}. How much ribbon is left?",
+  "parcel": "A box weighs {B}. Nouk puts {k} books of {p} in it. How heavy is the parcel?",
+  "time": "Nouk has {B}. She rests for {p}, then splits the rest into {k} equal tasks. How long is each task?",
+  "jug": "A jug holds {B}. Nouk pours out {p}, then shares the rest into {k} equal glasses. How much is in each glass?",
+  "conv": "{B} =",
+  "res": "Answer:",
+  "tip": "Use one ruler: {B} = {c} {u}.",
+  "order": "{B} is changed correctly. Now do the two steps in order.",
+  "solution": "{c} {u}, answer {r} {u}."
 }

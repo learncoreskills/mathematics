@@ -1,3 +1,14 @@
 {
-  "label": "Modèles en barres pour les problèmes"
+  "label": "Répare les barres",
+  "intro": "Le dessinateur de Nouk s’est trompé. Répare la mauvaise barre, puis réponds.",
+  "description": "Répare un dessin en barres, puis résous le problème.",
+  "goal": "Répare la mauvaise barre. Puis écris combien {name} en a de plus.",
+  "goal3": "Répare la mauvaise barre. Puis écris combien {other} en a.",
+  "has": "{name} a {a} {things}.",
+  "has2": "{other} a {b} {things}.",
+  "fewer": "{other} en a {d} de moins que {name}.",
+  "scale": "Un carré vaut {u}.",
+  "look": "Compte les carrés de chaque barre avec la règle en dessous.",
+  "val": "Les barres sont bonnes. Recalcule le nombre.",
+  "solution": "Les barres valent {a} et {b}. La réponse est {v}."
 }

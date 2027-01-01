@@ -1,3 +1,15 @@
 {
-  "label": "Expliquer ma méthode"
+  "label": "Le robot me suit",
+  "intro": "Le robot de Nouk fait exactement ce qu’on lui dit. Donne-lui les étapes !",
+  "description": "Aligne des étapes pour que le robot arrive au bon nombre.",
+  "tens": "Le robot part de 0. Fais-le arriver à {a} × {b}, avec les dizaines et les unités.",
+  "trick": "Le robot part de {a}. Fais-le arriver à {a} × {b}.",
+  "minus": "Le robot part de 0. Il y a {b} boîtes de {a} autocollants et on en utilise {c}. Fais-le arriver à ce qui reste.",
+  "half": "la moitié",
+  "add": "ajoute {v}",
+  "sub": "enlève {v}",
+  "mul": "fois {v}",
+  "start": "Tes étapes : aucune",
+  "walk": "Le robot marche : {s}. Le drapeau est à {g}.",
+  "solution": "{s}"
 }

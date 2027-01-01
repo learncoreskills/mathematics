@@ -1,4 +1,19 @@
 {
-  "label": "Dessine la barre",
-  "description": "Dessine d'abord le modèle en barres en parts égales, puis trouve une part et le tout."
+  "label": "Dessine d’abord",
+  "intro": "Nouk ne te laisse pas calculer avant de dessiner. Coupe la barre, colorie, étiquette !",
+  "description": "Nouk ne te laisse pas calculer avant de dessiner. Coupe la barre, colorie, étiquette !",
+  "goal_part": "Combien sont rouges ?",
+  "goal_whole": "Combien d’autocollants y a-t-il en tout ?",
+  "goal_rest": "Combien d’autocollants reste-t-il à {name} ?",
+  "part": "{name} a {n} autocollants. {f} sont rouges.",
+  "whole": "{f} des autocollants de {name} sont rouges. Cela fait {n} autocollants.",
+  "rest": "{name} a {n} autocollants, en donne {f}, puis donne la moitié du reste.",
+  "parts": "Parts égales",
+  "bar": "barre",
+  "l_whole": "{n} est le tout",
+  "l_part": "{n} est la partie coloriée",
+  "l_rest": "{n} est la partie blanche",
+  "hint": "Coupe, colorie et place le nombre. Les touches apparaissent ensuite.",
+  "solution": "La réponse est {v}.",
+  "look": "Lis l’histoire avec ta barre : combien de parts, lesquelles coloriées, et que vaut {n} ?"
 }

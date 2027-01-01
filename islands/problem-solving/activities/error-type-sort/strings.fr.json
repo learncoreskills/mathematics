@@ -1,4 +1,23 @@
 {
-  "label": "Tri des types d'erreurs",
-  "description": "Trie des calculs faux dans des cases selon le genre d'erreur qu'ils cachent."
+  "label": "Le tapis des erreurs",
+  "intro": "Nouk inspecte le tapis. Trouve chaque erreur et range-la !",
+  "description": "Trouve la ligne fausse dans des calculs et nomme le type d’erreur.",
+  "goal": "Sur chaque carte, touche la première ligne fausse, puis choisis sa boîte.",
+  "card": "Carte {n}",
+  "sign": "± Signe",
+  "place": "▥ Position des chiffres",
+  "carry": "¹ Retenue",
+  "unit": "📏 Unité",
+  "ask": "Calcule {q}",
+  "temp": "Il fait {a} degrés. La température monte de {b}.",
+  "drop": "Il fait {a} degrés. La température baisse de {b}.",
+  "ones": "Unités : {a} + {b} = {s}, j’écris {w}",
+  "tens": "Dizaines : {a} + {b} = {s}",
+  "result": "Résultat : {r}",
+  "line": "J’aligne : {q}",
+  "calc": "Je calcule : {q}",
+  "change": "Je convertis : {q}",
+  "redo": "Carte {n}, la ligne {l} devrait être : {fix}",
+  "box": "La bonne ligne ! Quel est le type d’erreur ?",
+  "solution": "Vérifie les signes, les colonnes, les retenues et les unités."
 }

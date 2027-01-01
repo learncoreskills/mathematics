@@ -1,3 +1,15 @@
 {
-  "label": "Two-Step Story Equation"
+  "label": "Equation Tiles",
+  "intro": "Nouk writes each case as one line. Build the line with tiles, then type its value.",
+  "description": "Write a story as one line of maths, then work it out.",
+  "goal": "Write the story as one line. Then type its value.",
+  "s1": "{name} has {a} {things}, gets {b} more, then gives {c} away.",
+  "s2": "{name} has {a} {things} and gives away {b} bags of {c}.",
+  "s3": "{name} has {a} {things}, eats none, gives away {b}, then shares the rest among {c} friends.",
+  "q1": "How many are left?",
+  "q3": "How many does each friend get?",
+  "broken": "That line is not complete yet.",
+  "off": "Your line gives: {steps}. Does it tell the story?",
+  "val": "The line is right. Work it out again.",
+  "solution": "{line} = {v}"
 }

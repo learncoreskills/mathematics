@@ -1,4 +1,9 @@
 {
-  "label": "Story to Sentence",
-  "description": "Drag numbers and signs into a number sentence that fits the story."
+  "label": "Which Story Fits?",
+  "intro": "Nouk has three suspects for one sum. Which story fits?",
+  "description": "Pick the story that matches the number sentence.",
+  "goal": "Tap each story to hear it. Pick the one that fits the sum.",
+  "join": "{a} {things} are here. {b} more come.",
+  "leave": "{a} {things} are here. {b} go away.",
+  "look": "Your story makes this sum: {s}."
 }

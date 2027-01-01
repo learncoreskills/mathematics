@@ -1,4 +1,20 @@
 {
-  "label": "Shop Trip",
-  "description": "Plan a shop trip with a fraction of the money and a percent of what is left."
+  "label": "Shop Trip Receipt",
+  "intro": "Nouk kept the receipt, not the reasons. Give each step its reason and amount!",
+  "description": "Nouk kept the receipt, not the reasons. Give each step its reason and amount!",
+  "goal": "For each line, pick the reason card and type the amount.",
+  "s_buy": "{q} pens at {p} each.",
+  "s_add": "Then a notebook for {p}.",
+  "s_disc4": "A 1/4 discount on the pens.",
+  "s_disc10": "A {pct} discount on the pens.",
+  "s_pay": "Paid with a {p} note.",
+  "s_split": "{f} friends share that cost equally.",
+  "r_buy": "Several of one item",
+  "r_add": "Add another item",
+  "r_disc": "Take off a discount",
+  "r_chg": "Give back change",
+  "r_split": "Share equally",
+  "step": "Line {n}",
+  "solution": "The amounts are {v}.",
+  "look": "Look at the marked line again: which card fits its words?"
 }

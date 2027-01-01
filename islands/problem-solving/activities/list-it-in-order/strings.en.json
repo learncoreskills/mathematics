@@ -1,3 +1,12 @@
 {
-  "label": "List It in Order"
+  "label": "List It in Order",
+  "intro": "Nouk's rule: finish one first thing before you start the next. Fill the list!",
+  "description": "Write every pair in an organised list.",
+  "goal": "List every pair. Finish all the pairs of one first thing before the next, in the order shown.",
+  "order": "First things, in order:",
+  "pair": "{a} with {b}",
+  "slot": "line {n}",
+  "block": "Finish one first thing completely, then start the next, in the order shown.",
+  "twice": "Every pair goes in once.",
+  "solution": "The list has {n} pairs, grouped by the first thing."
 }

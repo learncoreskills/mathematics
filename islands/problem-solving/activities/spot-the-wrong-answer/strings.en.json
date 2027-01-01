@@ -1,4 +1,8 @@
 {
   "label": "Spot the Wrong Answer",
-  "description": "Check the puppet's answer another way and put the right number in."
+  "intro": "Nouk says one label lies. Which sum is wrong?",
+  "description": "Find the one wrong sum on the shelf.",
+  "goal": "Open the jars if you like. Tap the wrong sum.",
+  "jar": "Open jar",
+  "look": "Check {s}: {t}. It is right!"
 }

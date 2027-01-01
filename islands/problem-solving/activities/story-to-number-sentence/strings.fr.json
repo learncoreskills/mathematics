@@ -1,3 +1,18 @@
 {
-  "label": "De l'histoire à la phrase numérique"
+  "label": "Le ticket de l’histoire",
+  "intro": "Nouk n’imprime que l’utile. Fabrique le ticket de l’histoire !",
+  "description": "Choisis les deux nombres utiles d’une histoire, le plus ou le moins, puis trouve le résultat.",
+  "goal_join": "Combien {of} a maintenant {name} ? Fais le ticket.",
+  "goal_sep": "Combien {of} reste-t-il à {name} ? Fais le ticket.",
+  "has": "{name} a {a} {things}.",
+  "join": "{name} en reçoit {b} de plus.",
+  "sep": "{name} en donne {b}.",
+  "age": "{name} a {x} ans.",
+  "seen": "{other} a vu {x} {things} dans un magasin.",
+  "box": "Une autre boîte contient {x} {things}.",
+  "extra": "Un nombre de ton ticket ne sert pas à la question.",
+  "op": "Vérifie : des objets arrivent-ils ou partent-ils ?",
+  "sum": "Les bons nombres. Recalcule le résultat.",
+  "both": "Choisis deux nombres et un signe parmi les tuiles.",
+  "solution": "Le ticket est {t}."
 }

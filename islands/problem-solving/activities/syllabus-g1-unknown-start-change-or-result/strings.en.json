@@ -1,3 +1,13 @@
 {
-  "label": "Find the Missing Part of a Story"
+  "label": "Missing Part",
+  "intro": "Nouk's film lost a frame. Which number is missing?",
+  "description": "Find the missing start, change or result.",
+  "goal": "Type the number under the cover.",
+  "start": "At the start",
+  "change": "Then",
+  "result": "At the end",
+  "say_start": "some",
+  "plus": "At first: {a}. Then {b} more come. At the end: {c}.",
+  "minus": "At first: {a}. Then {b} leave. At the end: {c}.",
+  "look": "The film rolls with your number. The last picture does not match."
 }

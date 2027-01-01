@@ -1,3 +1,12 @@
 {
-  "label": "Ranger dans l'ordre"
+  "label": "La liste rangée",
+  "intro": "La règle de Nouk : on finit une première chose avant de commencer la suivante. Remplis la liste !",
+  "description": "Écris toutes les paires dans une liste organisée.",
+  "goal": "Liste toutes les paires. Finis toutes les paires d’une première chose avant la suivante, dans l’ordre montré.",
+  "order": "Premières choses, dans l’ordre :",
+  "pair": "{a} avec {b}",
+  "slot": "ligne {n}",
+  "block": "Termine une première chose, puis passe à la suivante, dans l’ordre montré.",
+  "twice": "Chaque paire s’écrit une seule fois.",
+  "solution": "La liste a {n} paires, rangées par première chose."
 }

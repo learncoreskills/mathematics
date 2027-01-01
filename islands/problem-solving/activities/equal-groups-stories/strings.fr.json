@@ -1,3 +1,15 @@
 {
-  "label": "Histoires de groupes égaux"
+  "label": "Remplis les sacs",
+  "intro": "Nouk prépare des sacs de fête. Fais des sacs égaux !",
+  "description": "Remplis des sacs à parts égales pour résoudre des histoires de fois et de partage.",
+  "goal_grp": "Remplis {k} sacs avec {n} {things} chacun. Combien {of} en tout ?",
+  "goal_shr": "Partage {total} {things} à parts égales dans {k} sacs. Combien dans chaque sac ?",
+  "goal_cnt": "Range {total} {things}, {n} par sac. Combien de sacs ?",
+  "addbag": "+ sac",
+  "delbag": "− sac",
+  "each": "+1 dans chaque sac",
+  "put": "Mets-en un dans le sac {i}",
+  "take": "Enlèves-en un du sac {i}",
+  "rows": "Voici des rangées égales, une rangée par sac.",
+  "solution": "{k} sacs de {n} : {total} en tout."
 }

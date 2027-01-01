@@ -1,3 +1,22 @@
 {
-  "label": "Défi du contre-exemple"
+  "label": "L’escalier du contre-exemple",
+  "intro": "Nouk monte depuis le bas, une marche à la fois.",
+  "description": "Monte les nombres et arrête-toi au premier qui casse l’affirmation.",
+  "goal": "Teste chaque nombre à son tour. Trouve le premier qui casse l’affirmation.",
+  "claim": "Affirmation : {c}",
+  "times": "n × {k} est plus petit que {m}",
+  "plus": "n + {k} est plus grand que n × 2",
+  "square": "n × n est plus petit que {k} × n",
+  "minus": "{k} − n est plus grand que n",
+  "two": "n × {k} + {j} est plus petit que {m}",
+  "area": "n × n est plus petit que {m}",
+  "triple": "n × 3 est plus petit que n + {k}",
+  "gap": "n × {k} − n est plus petit que {m}",
+  "holds": "C’est vrai",
+  "breaks": "Ça casse",
+  "back": "Redescendre",
+  "at": "Marche n = {n}",
+  "found": "Rendu : {n}",
+  "work": "Marche {n} : {w}. L’affirmation tient-elle là ?",
+  "solution": "Le premier nombre qui la casse est {n}."
 }

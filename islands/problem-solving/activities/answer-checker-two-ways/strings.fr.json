@@ -1,3 +1,14 @@
 {
-  "label": "Vérifier la réponse de deux façons"
+  "label": "Double vérification",
+  "intro": "Nouk vérifie tout deux fois. Arrondis, fais l’opération inverse, puis tamponne !",
+  "description": "Vérifie un calcul en arrondissant et avec l’opération inverse.",
+  "goal": "Arrondis à la dizaine, fais le calcul inverse, puis tamponne.",
+  "round": "{v} fait environ",
+  "pick": "Quel calcul fait l’inverse ?",
+  "right": "✔ Juste",
+  "wrong": "✘ Faux",
+  "badround": "Revois l’arrondi : de quelle dizaine chaque nombre est-il le plus près ?",
+  "badinverse": "Refais le calcul inverse. Les blocs le montrent.",
+  "badstamp": "Compare le résultat inverse avec {a}. L’arrondi ne voit pas une petite erreur.",
+  "solution": "Le résultat est {v} ; l’inverse donne {n}."
 }

@@ -1,3 +1,13 @@
 {
-  "label": "Trouver la partie manquante d'une histoire"
+  "label": "La partie qui manque",
+  "intro": "Le film de Nouk a perdu une image. Quel nombre manque ?",
+  "description": "Trouve le début, le changement ou le résultat qui manque.",
+  "goal": "Écris le nombre caché.",
+  "start": "Au début",
+  "change": "Ensuite",
+  "result": "À la fin",
+  "say_start": "quelques-uns",
+  "plus": "Au début : {a}. Puis il en arrive {b}. À la fin : {c}.",
+  "minus": "Au début : {a}. Puis il en part {b}. À la fin : {c}.",
+  "look": "Le film tourne avec ton nombre. La dernière image ne va pas."
 }

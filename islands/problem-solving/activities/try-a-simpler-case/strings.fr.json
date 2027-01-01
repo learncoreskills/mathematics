@@ -1,4 +1,21 @@
 {
-  "label": "Un cas plus simple",
-  "description": "Résous d'abord de petits cas, repère la régularité, puis utilise-la pour le grand cas."
+  "label": "Rapetisse le casse-tête",
+  "intro": "Nouk réduit les affaires en format de poche. Choisis le petit cas bâti pareil !",
+  "description": "Nouk réduit les affaires en format de poche. Choisis le petit cas bâti pareil !",
+  "goal_shake": "{n} personnes se serrent la main une fois avec chacune des autres. Combien de poignées de main ?",
+  "goal_fence": "Une clôture droite de {n} sections égales : combien de poteaux ?",
+  "goal_diag": "Une forme a {n} côtés. Combien de diagonales (traits entre sommets non voisins) ?",
+  "goal_pool": "Une piscine carrée mesure {n} carreaux de large. Combien de carreaux font la bordure autour ?",
+  "goal_pages": "Un livre a les pages 1 à {n}. Combien de chiffres sont imprimés ?",
+  "s_shake": "{n} personnes se serrent la main, une fois par paire.",
+  "s_fence": "Une clôture droite de {n} sections : compte les poteaux.",
+  "s_diag": "Une forme à {n} côtés : compte les diagonales.",
+  "s_pool": "Une piscine de {n} carreaux de large : compte la bordure.",
+  "s_pages": "Pages 1 à {n} : compte les chiffres.",
+  "pick": "1. Choisis le petit cas. 2. Résous-le. 3. Résous le grand.",
+  "small": "Petit cas",
+  "big": "Grand cas",
+  "solution": "Le grand cas donne {n}.",
+  "diff": "Ce petit cas est bâti autrement. Cherche ce qu’on compte de la même façon.",
+  "look": "Vérifie le petit cas en le dessinant, puis cherche ce qui grandit."
 }

@@ -1,3 +1,15 @@
 {
-  "label": "Bar Model Builder"
+  "label": "Bar Snapper",
+  "intro": "Nouk builds with equal blocks. Snap them on, then find the number!",
+  "description": "Build a bar from equal blocks, then find a block or the whole.",
+  "goal_whole": "A ribbon has {u} equal blocks. Each block is {v} long. Build it. How long is the ribbon?",
+  "goal_unit": "{k} equal blocks are {kv} long. Build a ribbon of {u} blocks. How long is one block?",
+  "goal_part": "A ribbon {w} long has {u} equal blocks. Build it. How long are {j} blocks?",
+  "known": "Known piece",
+  "ribbon": "Ribbon",
+  "share": "{kv} shared over {k} blocks gives {v} in each block.",
+  "split": "{w} shared over {u} blocks gives {v} in each block.",
+  "count": "Count {u} blocks of {v}.",
+  "build": "The ribbon needs {u} blocks.",
+  "solution": "{u} blocks; the answer is {n}."
 }

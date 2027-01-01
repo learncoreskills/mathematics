@@ -1,4 +1,12 @@
 {
-  "label": "Remonte en arrière",
-  "description": "Défais une chaîne d'étapes à partir de la fin pour trouver le début d'une histoire."
+  "label": "Rembobine la machine",
+  "intro": "Nouk rembobine la bande. Défais chaque étape, de la fin jusqu’au départ !",
+  "description": "Nouk rembobine la bande. Défais chaque étape, de la fin jusqu’au départ !",
+  "goal": "La machine est partie d’un nombre secret et a fini à {r}. Rembobine-la.",
+  "back": "Retour {n}",
+  "start": "Départ",
+  "undo": "Quelle carte défait « {op} » ? Touche-la, puis écris la valeur.",
+  "solution": "Le départ était {n}.",
+  "run": "Fais avancer ton départ : il finit à {v}, pas à {r}.",
+  "steps": "Départ juste, mais vérifie chaque étape du retour."
 }

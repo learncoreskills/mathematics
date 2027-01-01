@@ -1,3 +1,13 @@
 {
-  "label": "Bar Models"
+  "label": "Share the Pieces",
+  "intro": "Nouk divides the reward. One friend gets times as much!",
+  "description": "Cut a bar into equal blocks to share a reward.",
+  "goal": "Make equal blocks, tap the blocks {b} gets, then type both amounts.",
+  "times": "{a} and {b} share {t} coins. {b} gets {k} times as many as {a}.",
+  "more": "{b} has {d} more coins than {a}. That is {k} times as many as {a}.",
+  "blocks": "Blocks",
+  "small": "{a}:",
+  "big": "{b}:",
+  "lay": "{a}’s share is one block. {b}’s share is {k} blocks of the same size, laid end to end.",
+  "solution": "{a}: {s}. {b}: {g}."
 }

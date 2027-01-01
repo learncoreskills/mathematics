@@ -1,4 +1,12 @@
 {
   "label": "Détective des touches",
-  "description": "Trie des suites de touches de calculatrice : celles qui donnent le bon résultat et les autres."
+  "intro": "Nouk relève les empreintes. Une touche du journal est fausse. Trouve-la !",
+  "description": "Nouk relève les empreintes. Une touche du journal est fausse. Trouve-la !",
+  "goal": "Voulu : {e}. Le journal a donné {r}. Touche la mauvaise touche, puis la bonne.",
+  "note": "Cette calculatrice calcule de gauche à droite.",
+  "shows": "Écran : {v}",
+  "log": "Touche {n} : {k}",
+  "del": "Effacer cette touche",
+  "solution": "La touche {n} devrait être {k}.",
+  "look": "Lis le journal à côté du calcul voulu, touche par touche."
 }

@@ -1,3 +1,24 @@
 {
-  "label": "Combinaisons de boules de glace"
+  "label": "L’étagère à glaces",
+  "intro": "Nouk veut une glace de chaque sorte en vitrine. Remplis l’étagère !",
+  "description": "Compose toutes les glaces possibles, chacune une seule fois.",
+  "goal": "Montre toutes les sortes de glaces : un cornet et un parfum. Chaque sorte une seule fois.",
+  "goal_two": "Montre toutes les paires de deux parfums différents. L’ordre ne compte pas.",
+  "cones": "Cornets",
+  "flavours": "Parfums",
+  "shelf": "Étagère : touche une glace pour l’enlever",
+  "c0": "cornet gaufré",
+  "c1": "pot",
+  "c2": "cornet pointu",
+  "c3": "bol",
+  "c4": "bâtonnet",
+  "f0": "fraise",
+  "f1": "myrtille",
+  "f2": "menthe",
+  "f3": "citron",
+  "f4": "raisin",
+  "f5": "chocolat",
+  "twin": "Deux glaces sont pareilles sur l’étagère. Enlèves-en une.",
+  "gap": "Il reste un trou sur l’étagère.",
+  "solution": "Il y a {n} sortes différentes."
 }

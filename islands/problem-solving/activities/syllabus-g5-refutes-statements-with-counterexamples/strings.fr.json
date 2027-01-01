@@ -1,3 +1,23 @@
 {
-  "label": "Réfuter avec un contre-exemple"
+  "label": "Où chercher",
+  "intro": "Nouk demande dans quelle boîte se cache le coupable. Trouve un nombre qui casse l’affirmation !",
+  "description": "Nouk demande dans quelle boîte se cache le coupable. Trouve un nombre qui casse l’affirmation !",
+  "goal": "Trouve un nombre qui casse l’affirmation, et écris ce qu’il donne.",
+  "c_mulk": "Un nombre × {k} est toujours plus grand que le nombre.",
+  "c_self": "Un nombre × lui-même est toujours plus grand que le nombre.",
+  "c_div": "{k} ÷ un nombre est toujours plus petit que {k}.",
+  "c_add": "Un nombre + lui-même est toujours plus grand que le nombre.",
+  "c_ofk": "{k} × un nombre est toujours plus grand que {k}.",
+  "c_half": "La moitié d’un nombre est toujours plus petite que le nombre.",
+  "c_own": "Un nombre ÷ lui-même est toujours plus petit que le nombre.",
+  "c_whole": "Un nombre × {k} est toujours un nombre entier.",
+  "c_plus": "Un nombre + {k} est toujours plus grand que le nombre × {k}.",
+  "c_sqd": "Un nombre × lui-même est toujours au moins égal au nombre.",
+  "b_whole": "Nombres entiers",
+  "b_frac": "Nombres à virgule",
+  "b_zero": "Zéro et un",
+  "result": "Ce que donne {e} :",
+  "solution": "{c} la casse : {e} = {v}.",
+  "survive": "{c} respecte l’affirmation : {e} = {v}. Essaie une autre carte ou boîte.",
+  "look": "Cette carte la casse. Refais le calcul {e}."
 }

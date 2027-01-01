@@ -1,3 +1,13 @@
 {
-  "label": "Two-Step Shop"
+  "label": "Shop Purse",
+  "intro": "Nouk minds the shop. Put coins in and take coins out!",
+  "description": "Follow the shop story with coins in a purse.",
+  "goal": "Make the purse hold the right money after both lines.",
+  "start": "The purse starts with {a}.",
+  "earn": "Shopkeeper: “You earn {b}.”",
+  "spend": "Shopkeeper: “You spend {c}.”",
+  "put": "Put in {v}",
+  "take": "Take out {v}",
+  "replay": "Line by line: start with {a}, add {b}, then take away {c}.",
+  "solution": "The purse holds {n}."
 }

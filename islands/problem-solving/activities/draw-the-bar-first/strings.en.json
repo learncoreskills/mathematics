@@ -1,4 +1,19 @@
 {
-  "label": "Draw the Bar",
-  "description": "Draw the bar model in equal parts first, then find one part and the whole."
+  "label": "Draw First",
+  "intro": "Nouk won’t let you calculate before drawing. Cut the bar, shade it, label it!",
+  "description": "Nouk won’t let you calculate before drawing. Cut the bar, shade it, label it!",
+  "goal_part": "How many are red?",
+  "goal_whole": "How many stickers are there in all?",
+  "goal_rest": "How many stickers does {name} have left?",
+  "part": "{name} has {n} stickers. {f} of them are red.",
+  "whole": "{f} of {name}’s stickers are red. That is {n} stickers.",
+  "rest": "{name} has {n} stickers, gives away {f} of them, then gives away half of the rest.",
+  "parts": "Equal parts",
+  "bar": "bar",
+  "l_whole": "{n} is the whole",
+  "l_part": "{n} is the shaded part",
+  "l_rest": "{n} is the unshaded part",
+  "hint": "Cut, shade and place the number. Then the keys appear.",
+  "solution": "The answer is {v}.",
+  "look": "Read the story against your bar: how many parts, which are shaded, and what is {n}?"
 }

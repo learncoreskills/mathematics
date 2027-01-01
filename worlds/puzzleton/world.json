@@ -1,0 +1,60 @@
+{
+  "id": "puzzleton",
+  "name": {
+    "en": "Puzzleton",
+    "fr": "Puzzleton"
+  },
+  "subjectArea": "problem-solving",
+  "mood": "A grey-blue detective town where every case is read, acted out, built, tested and proved, growing with the child.",
+  "mascot": "🐱",
+  "props": [
+    "🧩",
+    "🔍",
+    "🗂️",
+    "🎭",
+    "⚙️"
+  ],
+  "voice": "Nouk has a case to solve and needs a partner. Curious and patient. Celebrate trying.",
+  "rules": [
+    "Use only the theme tokens (var(--...)) for colour; never write a colour literal.",
+    "Every colour also carries a shape, so colour alone never matters.",
+    "Acting, building, testing and proving are the maths."
+  ],
+  "variants": {
+    "k": {
+      "--bg-top": "#b9d3ee",
+      "--bg-mid": "#eaf3fc",
+      "--ground": "#c9b48a"
+    },
+    "g1": {
+      "--bg-top": "#f2c6a0",
+      "--bg-mid": "#fbe8d8",
+      "--ground": "#a9907a"
+    },
+    "g2": {
+      "--bg-top": "#a9d8c4",
+      "--bg-mid": "#e1f4ec",
+      "--ground": "#9aa488"
+    },
+    "g3": {
+      "--bg-top": "#c9c0e8",
+      "--bg-mid": "#ece8f8",
+      "--ground": "#968a7c"
+    },
+    "g4": {
+      "--bg-top": "#e8c98a",
+      "--bg-mid": "#f8ecd2",
+      "--ground": "#8f7458"
+    },
+    "g5": {
+      "--bg-top": "#9fc4d6",
+      "--bg-mid": "#dcedf4",
+      "--ground": "#7f8a93"
+    },
+    "g6": {
+      "--bg-top": "#8fa0c8",
+      "--bg-mid": "#d5ddef",
+      "--ground": "#7a7f94"
+    }
+  }
+}

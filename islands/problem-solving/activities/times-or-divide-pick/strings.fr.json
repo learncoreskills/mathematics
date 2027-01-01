@@ -1,3 +1,13 @@
 {
-  "label": "Multiplier ou diviser ?"
+  "label": "Quelle est l’histoire ?",
+  "intro": "Nouk a trouvé une photo et deux rapports. Lequel correspond à la photo ?",
+  "description": "Associe une photo de groupes égaux à une histoire de fois ou de partage, puis résous-la.",
+  "goal": "Touche le rapport que la photo raconte. Puis tape sa réponse.",
+  "times": "Il y a {k} assiettes avec {n} {things} dans chacune. Combien {of} en tout ?",
+  "share": "On partage {total} {things} dans {k} assiettes. Combien dans chaque assiette ?",
+  "count": "On met {total} {things}, {n} par assiette. Combien d’assiettes ?",
+  "mine": "Ton rapport ressemblerait aux assiettes en pointillés. Compare !",
+  "sum": "Le bon rapport. Recalcule sa réponse.",
+  "need": "Touche un rapport et tape un nombre.",
+  "solution": "Le rapport : {q} Réponse : {a}."
 }

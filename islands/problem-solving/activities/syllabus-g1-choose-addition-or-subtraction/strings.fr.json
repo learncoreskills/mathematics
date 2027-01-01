@@ -1,3 +1,17 @@
 {
-  "label": "Addition ou soustraction ?"
+  "label": "Le cadenas des signes",
+  "intro": "Nouk ne peut pas ouvrir la boîte à histoires. Choisis plus ou moins, puis le nombre.",
+  "description": "Choisis plus ou moins et la réponse pour ouvrir le cadenas.",
+  "goal": "Choisis le signe, tourne la molette, ouvre le cadenas.",
+  "dial": "Réponse",
+  "plus": "plus",
+  "minus": "moins",
+  "look": "Regarde l’histoire : le groupe grandit-il ou rapetisse-t-il ?",
+  "p0": "{name} a {a} {things}.|{name} en reçoit encore {b}.|Combien maintenant ?",
+  "p1": "Il y a {a} {things}.|Il en arrive encore {b}.|Combien en tout ?",
+  "m0": "{name} a {a} {things}.|{name} en donne {b}.|Combien en reste-t-il ?",
+  "m1": "Il y a {a} {things}.|Il y en a {b} qui partent.|Combien restent ?",
+  "p2": "{name} a donné {b} {things}.|Maintenant {name} en a {a}.|Combien au début ?",
+  "m2": "{name} a {a} {things}.|Il y en a {b} qui sont neufs.|Combien sont anciens ?",
+  "m3": "{name} veut {a} {things}.|{name} en a {b}.|Combien en faut-il encore ?"
 }

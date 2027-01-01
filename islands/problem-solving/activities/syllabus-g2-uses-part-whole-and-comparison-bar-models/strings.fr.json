@@ -1,3 +1,19 @@
 {
-  "label": "Modèles en barres"
+  "label": "Dessine les barres",
+  "intro": "Nouk veut un dessin, pas un calcul. Étire les barres, puis trouve le nombre caché !",
+  "description": "Dessine des modèles en barres (parties-tout et comparaison) pour une histoire.",
+  "goal_sum": "{name} a {a} {things} en rouge et {b} {things} en bleu. Dessine les deux groupes. Combien {of} en tout ?",
+  "goal_rest": "{name} a {a} {things}. Il y en a {b} en rouge et le reste en bleu. Dessine le tout, puis le rouge. Combien sont en bleu ?",
+  "goal_diff": "{name} a {a} {things}. {other} a {b} {things}. Dessine les deux. Quelle est la différence ?",
+  "goal_more": "{name} a {a} {things}. {other} en a {b} de plus. Dessine les deux. Combien en a {other} ?",
+  "bar1": "Barre 1",
+  "bar2": "Barre 2",
+  "which": "Que cherche-t-on ?",
+  "total": "Les deux ensemble",
+  "gap": "L’écart",
+  "second": "Barre 2",
+  "tape": "Le ruban mesure {x} et {y}. Compare avec l’histoire.",
+  "pick": "Les barres vont bien. Quelle partie la question demande-t-elle ?",
+  "calc": "Le dessin est juste. Recalcule le nombre inconnu.",
+  "solution": "Barres {x} et {y} ; la réponse est {n}."
 }

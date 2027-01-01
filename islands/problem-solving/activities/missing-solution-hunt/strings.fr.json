@@ -1,3 +1,11 @@
 {
-  "label": "La chasse à la solution manquante"
+  "label": "Le compte des partenaires",
+  "intro": "Chacun doit rencontrer tous les autres une fois. Qui manque encore ?",
+  "description": "Ajoute les rencontres manquantes pour que chacun rencontre tous les autres.",
+  "goal": "Chacun rencontre tous les autres une fois. Touche deux amis pour ajouter chaque rencontre manquante.",
+  "met": "Déjà vus",
+  "added": "Ajoutés",
+  "item": "{x}, rencontres : {c}",
+  "few": "{x} n’a pas encore {m} partenaires, ou une paire ajoutée est en trop.",
+  "solution": "Il manquait : {s}."
 }

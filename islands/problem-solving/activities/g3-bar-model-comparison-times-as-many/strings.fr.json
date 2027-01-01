@@ -1,3 +1,19 @@
 {
-  "label": "Barres : fois plus"
+  "label": "La photocopieuse",
+  "intro": "La photocopieuse de Nouk met la petite barre bout à bout. Règle les copies, puis réponds.",
+  "description": "Copie une petite barre pour comparer avec « fois plus ».",
+  "goal": "Règle le nombre de copies de l’histoire. Puis écris la réponse.",
+  "long1": "{other} a {n} {things}.",
+  "long2": "{name} en a {k} fois plus.",
+  "long3": "Combien en a {name} ?",
+  "times1": "{other} a {n} {things}.",
+  "times2": "{name} a {l} {things}.",
+  "times3": "{name} en a combien de fois plus ?",
+  "short1": "{name} a {l} {things}.",
+  "short2": "C’est {k} fois plus que {other}.",
+  "short3": "Combien en a {other} ?",
+  "copies": "copies",
+  "gap": "Les copies ne vont pas encore avec la longue barre.",
+  "val": "Les copies vont bien. Calcule le nombre.",
+  "solution": "{k} copies de {n} font {l}. La réponse est {v}."
 }

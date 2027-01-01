@@ -1,4 +1,21 @@
 {
   "label": "Détective des histoires",
-  "description": "Trouve de quelle sorte d'histoire il s'agit : ajouter, enlever, parties et tout, ou comparer."
+  "intro": "Nouk tamponne les dossiers. Que se passe-t-il dans chaque histoire ?",
+  "description": "Trouve la phrase indice et le genre d’histoire.",
+  "goal": "Touche la phrase qui dit ce qui se passe. Puis choisis un badge.",
+  "join": "on ajoute",
+  "leave": "on enlève",
+  "part": "deux parties",
+  "compare": "on compare",
+  "look": "Regarde l’histoire, puis ton badge.",
+  "join0": "{name} a {a} {things}.|{name} en reçoit encore {b}.|Combien maintenant ?",
+  "join1": "Il y a {a} {things} sur la table.|{name} en apporte encore {b}.|Combien y en a-t-il ?",
+  "join2": "{name} garde {a} {things}.|Puis un ami en donne {b}.|Quel est le nombre maintenant ?",
+  "leave0": "{name} a {a} {things}.|{name} en donne {b}.|Combien maintenant ?",
+  "leave1": "Il y a {a} {things} sur la table.|Il en tombe {b}.|Combien y en a-t-il ?",
+  "leave2": "{name} avait {a} {things} en tout.|Puis {name} en a donné {b} à un ami.|Quel est le nombre maintenant ?",
+  "part0": "{name} ouvre une boîte.|Dedans : {a} {things} en rouge et {b} en bleu.|Combien y en a-t-il dans la boîte ?",
+  "part1": "{name} regarde une étagère.|{a} {things} sont en haut et {b} en bas.|Combien y en a-t-il sur l’étagère ?",
+  "compare0": "{name} a {a} {things}.|{other} en a {b}.|Combien {name} en a de plus que {other} ?",
+  "compare1": "{name} a {a} {things}.|{other} en a {b}.|Combien {other} en a de moins que {name} ?"
 }

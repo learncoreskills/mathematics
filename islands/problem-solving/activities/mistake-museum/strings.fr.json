@@ -1,4 +1,19 @@
 {
-  "label": "Le musée des erreurs",
-  "description": "Visite des calculs faux et accroche la bonne étiquette : signe, valeur de position, retenue ou unité."
+  "label": "Le musée des machines à bogues",
+  "intro": "Nouk est le conservateur. Quelle machine a fait l’erreur de cette pièce ?",
+  "description": "Trouve la règle fautive derrière une mauvaise réponse, puis prévois ce qu’une autre règle donnerait.",
+  "goal": "Fais tourner les machines et choisis celle qui donne la mauvaise réponse. Calcule ensuite la question à la main.",
+  "exhibit": "Pièce : {q} en {u}. Juste : {r}. Faux : {w}.",
+  "sign": "Inverseur de signe",
+  "point": "Déplaceur de virgule",
+  "carry": "Oublieur de retenue",
+  "unit": "Oublieur d’unités",
+  "predict": "Que donnerait la machine « {bug} » pour {q} en {u} ?",
+  "machine": "Cette machine donne {out}. La pièce montre {w}.",
+  "hand": "Bonne étiquette. Suis maintenant la règle à la main : {rule}",
+  "r_sign": "soustraire au lieu d’additionner, après conversion.",
+  "r_point": "additionner juste, puis rendre le résultat 10 fois trop grand.",
+  "r_carry": "additionner colonne par colonne en oubliant les retenues.",
+  "r_unit": "additionner les deux nombres sans convertir.",
+  "solution": "C’est la machine « {bug} » ; l’autre donne {out}."
 }

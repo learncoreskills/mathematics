@@ -1,4 +1,14 @@
 {
   "label": "Dis comment tu sais",
-  "description": "Mets les étapes dans l'ordre où tu raconterais comment tu as trouvé une somme."
+  "intro": "Nouk a entendu une explication à travers le mur. Quel film est-ce ?",
+  "description": "Écoute, puis trouve le film qui montre la même méthode.",
+  "goal": "Écoute l’ami. Touche le film qui fait pareil.",
+  "listen": "Écoute",
+  "replay": "Film",
+  "all": "J’ai tout compté depuis un, jusqu’à {t}.",
+  "first": "Je suis parti de {a} et j’ai compté {b} de plus.",
+  "big": "Je suis parti du plus grand nombre, {a}, et j’ai compté {b} de plus.",
+  "ten": "Depuis {a}, j’ai sauté à dix avec {b}, puis j’ai ajouté {c}.",
+  "dbl": "Je sais que {a} et {a} font {b}. Puis encore un.",
+  "look": "Ton film dit : {s}"
 }

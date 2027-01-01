@@ -1,3 +1,11 @@
 {
-  "label": "How Many Combinations?"
+  "label": "Branch Lines",
+  "intro": "Nouk links every left thing to every right thing. Tie the strings, then count!",
+  "description": "Tie every possible pair with strings, then count the pairs.",
+  "goal": "Tie a string for every way to pick one thing on the left and one on the right. Then type how many.",
+  "left": "Left thing {n}",
+  "right": "Right thing {n}",
+  "one": "Look at one left thing at a time. Each one needs {r} strings.",
+  "count": "The strings are right. Count them again.",
+  "solution": "{l} times {r}: {n} pairs."
 }

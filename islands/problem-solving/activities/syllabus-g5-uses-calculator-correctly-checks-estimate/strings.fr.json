@@ -1,3 +1,12 @@
 {
-  "label": "Bien utiliser la calculatrice"
+  "label": "Devine puis tape",
+  "intro": "Nouk bloque les touches tant que tu n’as pas deviné. Choisis un intervalle, puis tape !",
+  "description": "Nouk bloque les touches tant que tu n’as pas deviné. Choisis un intervalle, puis tape !",
+  "goal": "Devine un intervalle pour {e}, puis tape le calcul. Crois-tu l’écran ?",
+  "pick": "1. Où tombera la réponse ?",
+  "band": "{lo} à {hi}",
+  "again": "Mal tapé : effacer",
+  "solution": "{e} = {v}.",
+  "bandLook": "Arrondis les deux nombres et multiplie : dans quel intervalle ?",
+  "shown": "L’écran colle-t-il à ton estimation ? Sinon, efface et retape."
 }

@@ -1,3 +1,17 @@
 {
-  "label": "Problèmes à plusieurs étapes"
+  "label": "Dans quel ordre ?",
+  "intro": "Nouk veut savoir si l’ordre de deux bons change le prix. Calcule pour les deux clients !",
+  "description": "Nouk veut savoir si l’ordre de deux bons change le prix. Calcule pour les deux clients !",
+  "goal": "L’article coûte {p}. Trouve les deux prix finaux, puis dis s’ils sont égaux.",
+  "one": "Client A",
+  "two": "Client B",
+  "pct": "{n} de rabais",
+  "frac": "{n} du prix en moins",
+  "dollars": "{n} de rabais",
+  "first": "d’abord {c}",
+  "then": "puis {c}",
+  "same": "Même prix",
+  "diff": "Prix différents",
+  "solution": "A paie {a}, B paie {b}.",
+  "look": "Applique un bon à la fois : le second agit sur le nouveau prix."
 }

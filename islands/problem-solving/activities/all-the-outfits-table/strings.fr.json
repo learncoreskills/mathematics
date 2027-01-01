@@ -1,3 +1,12 @@
 {
-  "label": "Le tableau des costumes"
+  "label": "La grille des tenues",
+  "intro": "Nouk classe les déguisements. Place chaque carte, puis compte les tenues.",
+  "description": "Remplis une grille de tenues et compte-les toutes.",
+  "goal": "Place chaque carte dans sa case. Puis écris combien de tenues différentes il y a.",
+  "top": "haut",
+  "skirt": "jupe",
+  "pants": "pantalon",
+  "place": "Regarde la ligne et la colonne de chaque carte marquée.",
+  "count": "Les cartes sont bien placées. Compte toutes les cases : lignes fois colonnes.",
+  "solution": "{r} rangées de {c} font {v} tenues."
 }

@@ -1,4 +1,15 @@
 {
-  "label": "Prouve-le avec des lettres",
-  "description": "Remets dans l'ordre les étapes d'une preuve avec des lettres et écarte l'étape fausse."
+  "label": "Sors le deux",
+  "intro": "Nouk cherche le nombre caché dans les lettres. Mets-le en facteur !",
+  "description": "Factorise une expression avec des lettres pour prouver qu’elle est paire, impaire ou multiple de 3.",
+  "goal": "Mets un nombre en facteur, choisis ce qui reste, puis dis ce que cela prouve.",
+  "factor": "Nombre à mettre en facteur",
+  "inside": "Ce qui reste",
+  "proves": "Cela prouve que le résultat est",
+  "even": "pair",
+  "odd": "impair",
+  "three": "un multiple de 3",
+  "expand": "Développée, ta forme donne {mine}. L’expression est {real}.",
+  "card": "La parenthèse est juste. Que prouve ce nombre ?",
+  "solution": "C’est {f} × ({inside}){rest}."
 }

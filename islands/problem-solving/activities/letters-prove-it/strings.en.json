@@ -1,4 +1,15 @@
 {
-  "label": "Letters Prove It",
-  "description": "Put the steps of a proof with letters in order and leave out the wrong step."
+  "label": "Pull Out the Two",
+  "intro": "Nouk looks for the number hiding in the letters. Factor it out!",
+  "description": "Factor an expression with letters to prove it is even, odd or a multiple of 3.",
+  "goal": "Pull out a common number, choose what stays, then say what it proves.",
+  "factor": "Number to pull out",
+  "inside": "What stays",
+  "proves": "It proves the result is",
+  "even": "even",
+  "odd": "odd",
+  "three": "a multiple of 3",
+  "expand": "Expanded, yours gives {mine}. The claim has {real}.",
+  "card": "The bracket is right. Now what does this number prove?",
+  "solution": "It is {f} × ({inside}){rest}."
 }

@@ -1,3 +1,12 @@
 {
-  "label": "Convert Then Solve"
+  "label": "Balance the Packs",
+  "intro": "Nouk must ship the evidence. Level the scale with packs!",
+  "description": "Level a scale with packs, changing units on the way.",
+  "goal": "The left pan holds {T}. The right pan already has {w}. Add packs of {p} to level it, then type what all the packs make, in {u}.",
+  "packs": "Packs",
+  "total": "Packs make ({u}):",
+  "over": "The right side is too heavy. {n} packs of {p} make {m}.",
+  "under": "The right side is too light. {n} packs of {p} make {m}.",
+  "grams": "The scale shows {n} packs of {p}. Work out what they make in {u}.",
+  "solution": "{n} packs, {g} {u}."
 }

@@ -1,3 +1,12 @@
 {
-  "label": "Juger si une réponse est raisonnable"
+  "label": "Déplace la virgule",
+  "intro": "L’écran de Nouk a perdu sa virgule. Estime d’abord, puis place-la !",
+  "description": "L’écran de Nouk a perdu sa virgule. Estime d’abord, puis place-la !",
+  "goal": "L’écran montre les chiffres de {e} sans la virgule. Où va-t-elle ?",
+  "first": "1. Écris une estimation (arrondis). 2. Déplace la virgule.",
+  "left": "Virgule à gauche",
+  "right": "Virgule à droite",
+  "solution": "{e} = {v}.",
+  "far": "Ton estimation est trop loin : arrondis {a} et {b} de nouveau.",
+  "point": "Compare l’écran à ton estimation {n}. Déplace la virgule."
 }

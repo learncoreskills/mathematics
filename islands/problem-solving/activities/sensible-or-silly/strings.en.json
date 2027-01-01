@@ -1,3 +1,12 @@
 {
-  "label": "Sensible or Silly"
+  "label": "Bracket the Sum",
+  "intro": "Nouk bets the answer is between two flags. Plant the flags without working it out exactly.",
+  "description": "Trap an answer between two round numbers.",
+  "goal": "Round each number down and up. Put a flag at the lowest and highest answer.",
+  "low": "low",
+  "high": "high",
+  "sum": "For a sum: the low flag adds the numbers rounded down, the high flag adds them rounded up.",
+  "sub": "For a take away: lowest = small first number minus big second. Highest = big first minus small second.",
+  "tens": "{a} is between {x} and {y}. {b} is between {p} and {q}.",
+  "solution": "The flags go at {lo} and {hi}."
 }

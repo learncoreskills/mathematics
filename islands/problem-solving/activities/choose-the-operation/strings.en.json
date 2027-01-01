@@ -1,3 +1,17 @@
 {
-  "label": "Choose the Operation"
+  "label": "Frog Hop",
+  "intro": "Nouk’s frog follows the story. Hop it along the number line!",
+  "description": "Read a story and hop the frog to the answer on a number line.",
+  "goal_join": "Where does the frog land? How many {of} now?",
+  "goal_sep": "Where does the frog land? How many {of} are left?",
+  "goal_change": "The frog starts on 0. Hop to the number of {of} that came.",
+  "has": "{name} has {a} {things}.",
+  "join": "{name} gets {b} more.",
+  "sep": "{name} gives {b} away.",
+  "had": "{name} had {a} {things}.",
+  "now": "Now {name} has {c}.",
+  "up": "Things come in, so the frog hops forward.",
+  "down": "Things go away, so the frog hops back.",
+  "gap": "Count the jumps from the first number to the second.",
+  "solution": "The frog lands on {n}."
 }

@@ -1,3 +1,12 @@
 {
-  "label": "All the Outfits Table"
+  "label": "Dress-Up Grid",
+  "intro": "Nouk files the disguises. Put each card in its place, then count the outfits.",
+  "description": "Fill a grid of outfits and count them all.",
+  "goal": "Put each card in its square. Then type how many different outfits there are.",
+  "top": "top",
+  "skirt": "skirt",
+  "pants": "trousers",
+  "place": "Look at the row and the column of each marked card.",
+  "count": "The cards are right. Count every square: rows times columns.",
+  "solution": "{r} rows of {c} make {v} outfits."
 }

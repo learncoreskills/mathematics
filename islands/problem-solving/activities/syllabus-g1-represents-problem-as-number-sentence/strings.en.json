@@ -1,3 +1,12 @@
 {
-  "label": "Match the Story to a Number Sentence"
+  "label": "Sentence Printer",
+  "intro": "Nouk's printer needs filling. Write the sum for the scene.",
+  "description": "Build the number sentence that shows what happens.",
+  "goal": "Tap a box, then a tile. Print the sum of the scene.",
+  "join": "{a} {things} are here. {b} more arrive.",
+  "leave": "{a} {things} are here. {b} leave.",
+  "gap": "{a} {things} are here. Some more arrive. Now there are {c}.",
+  "number": "number",
+  "sign": "sign",
+  "look": "Count each part again. Does your sum match the scene?"
 }

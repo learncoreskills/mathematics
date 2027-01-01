@@ -1,3 +1,12 @@
 {
-  "label": "Using a Calculator Wisely"
+  "label": "Guess Then Press",
+  "intro": "Nouk locks the keys until you guess. Pick a band, then key it in!",
+  "description": "Nouk locks the keys until you guess. Pick a band, then key it in!",
+  "goal": "Guess a band for {e}, then key it in. Do you believe the display?",
+  "pick": "1. Where will the answer land?",
+  "band": "{lo} to {hi}",
+  "again": "Keyed wrong: clear",
+  "solution": "{e} = {v}.",
+  "bandLook": "Round both numbers and multiply: which band is that in?",
+  "shown": "Does the display fit your estimate? If not, clear and key it again."
 }

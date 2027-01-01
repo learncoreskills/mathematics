@@ -1,3 +1,11 @@
 {
-  "label": "Vérifier ma réponse autrement"
+  "label": "La machine à vérifier",
+  "intro": "Nouk veut vérifier chaque réponse. Fais tourner la machine !",
+  "description": "Vérifie une réponse avec l’opération inverse.",
+  "goal": "Remplis la machine, écris ce qui sort, puis tamponne.",
+  "claim": "Est-ce juste ?",
+  "yes": "✓ juste",
+  "no": "✗ faux",
+  "number": "nombre",
+  "look": "Compte : la machine doit redonner le nombre de départ."
 }

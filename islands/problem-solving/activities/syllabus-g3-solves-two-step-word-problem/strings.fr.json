@@ -1,3 +1,19 @@
 {
-  "label": "Problèmes à deux étapes"
+  "label": "Cartes en ordre",
+  "intro": "Les notes de Nouk sont mélangées. Mets deux cartes en ordre, puis écris la réponse.",
+  "description": "Mets les deux cartes de calcul en ordre, puis donne la réponse.",
+  "goal": "Combien {of} {name} a-t-on maintenant ?",
+  "goal_bag": "Combien {of} y a-t-il dans chaque sac ?",
+  "has": "{name} a {a} {things}.",
+  "bags": "{name} a {k} sacs avec {n} {things} dans chacun.",
+  "gets": "{name} en reçoit {c} de plus.",
+  "gives": "{name} en donne {c}.",
+  "share": "Puis {name} les met tous dans {k} sacs égaux.",
+  "m_add": "ajoute ce qui arrive",
+  "m_sub": "enlève ce qui part",
+  "m_mul": "compte tous les sacs égaux",
+  "m_div": "partage en sacs égaux",
+  "why": "La carte {card} {means}. Relis l’histoire.",
+  "num": "L’ordre est bon. Refais chaque calcul.",
+  "solution": "{x}, puis {y} donne {v}."
 }

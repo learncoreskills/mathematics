@@ -1,3 +1,14 @@
 {
-  "label": "L'histoire des barres de fractions"
+  "label": "Le tout à partir d’une partie",
+  "intro": "Nouk n’a trouvé qu’une partie de la carte. Trouve le reste !",
+  "description": "Trouve une partie d’une barre, puis le tout.",
+  "goal_whole": "Parties allumées : {k} sur {d} parties égales, soit {t} en tout. Trouve une partie, puis le tout.",
+  "goal_rest": "Parties allumées : {k} sur {d} parties égales, soit {t} en tout. Trouve une partie, puis ce qui n’est pas allumé.",
+  "goal_one": "Une partie sur {d} parties égales est allumée : elle vaut {t}. Dis ce que vaut une partie, puis le tout.",
+  "splitone": "Une seule partie est allumée : elle vaut {t}. Compte ensuite les {d} parties.",
+  "unit": "Une partie :",
+  "whole": "Le tout :",
+  "rest": "Pas allumé :",
+  "split": "Le total allumé, {t}, se partage en {k} parties égales. Compte ensuite les {d} parties.",
+  "solution": "Une partie vaut {u} ; la réponse est {r}."
 }

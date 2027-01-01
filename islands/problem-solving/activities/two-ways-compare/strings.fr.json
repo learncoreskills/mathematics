@@ -1,3 +1,16 @@
 {
-  "label": "Two ways compare"
+  "label": "La course des méthodes",
+  "intro": "Deux coureurs font le même calcul. Trouve la réponse, puis dis qui a fait le moins de bonds et pourquoi.",
+  "description": "Compare deux méthodes de calcul en comptant les bonds.",
+  "goal": "Calcule {sum}. Qui a fait le moins de bonds ? Choisis pourquoi.",
+  "a": "Coureur A",
+  "b": "Coureur B",
+  "same": "pareil",
+  "r_bigger": "de plus grands bonds",
+  "r_small": "de plus petits bonds",
+  "r_start": "un départ plus grand",
+  "r_equal": "le même nombre de bonds",
+  "hops": "Les bonds sont numérotés. Compte ceux de chaque coureur.",
+  "val": "Vérifie le calcul, et pourquoi ce coureur a moins de bonds.",
+  "solution": "La réponse est {v}. A : {x} bonds, B : {y} bonds."
 }

@@ -1,3 +1,17 @@
 {
-  "label": "Multi-Step Problems"
+  "label": "Which Order?",
+  "intro": "Nouk wants to know if the order of two coupons matters. Work out both shoppers!",
+  "description": "Nouk wants to know if the order of two coupons matters. Work out both shoppers!",
+  "goal": "The item costs {p}. Find both final prices, then say if they are the same.",
+  "one": "Shopper A",
+  "two": "Shopper B",
+  "pct": "{n} off",
+  "frac": "{n} off the price",
+  "dollars": "{n} off",
+  "first": "first {c}",
+  "then": "then {c}",
+  "same": "Same price",
+  "diff": "Different prices",
+  "solution": "A pays {a}, B pays {b}.",
+  "look": "Do one coupon at a time: the second one works on the new price."
 }

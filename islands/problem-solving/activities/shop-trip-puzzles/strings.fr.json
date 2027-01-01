@@ -1,4 +1,20 @@
 {
-  "label": "Sortie au magasin",
-  "description": "Planifie une sortie au magasin avec une fraction de l'argent et un pourcentage du reste."
+  "label": "Le reçu des courses",
+  "intro": "Nouk a gardé le reçu, pas les raisons. Donne à chaque étape sa raison et son montant !",
+  "description": "Nouk a gardé le reçu, pas les raisons. Donne à chaque étape sa raison et son montant !",
+  "goal": "Pour chaque ligne, choisis la carte raison et écris le montant.",
+  "s_buy": "{q} stylos à {p} chacun.",
+  "s_add": "Puis un cahier à {p}.",
+  "s_disc4": "Rabais de 1/4 sur les stylos.",
+  "s_disc10": "Rabais de {pct} sur les stylos.",
+  "s_pay": "Payé avec un billet de {p}.",
+  "s_split": "{f} amis se partagent ce coût à parts égales.",
+  "r_buy": "Plusieurs objets pareils",
+  "r_add": "Ajouter un autre objet",
+  "r_disc": "Enlever un rabais",
+  "r_chg": "Rendre la monnaie",
+  "r_split": "Partager également",
+  "step": "Ligne {n}",
+  "solution": "Les montants sont {v}.",
+  "look": "Regarde la ligne marquée : quelle carte correspond à ses mots ?"
 }

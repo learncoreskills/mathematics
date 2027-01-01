@@ -1,3 +1,15 @@
 {
-  "label": "Explaining Your Method"
+  "label": "Robot Follows Me",
+  "intro": "Nouk’s robot does exactly what it is told. Give it the steps!",
+  "description": "Line up steps so a robot walks to the right number.",
+  "tens": "The robot starts at 0. Make it reach {a} × {b}, using tens and ones.",
+  "trick": "The robot starts at {a}. Make it reach {a} × {b}.",
+  "minus": "The robot starts at 0. There are {b} boxes of {a} stickers and {c} are used. Make it reach what is left.",
+  "half": "halve it",
+  "add": "add {v}",
+  "sub": "take away {v}",
+  "mul": "times {v}",
+  "start": "Your steps: none yet",
+  "walk": "The robot walks: {s}. The flag is at {g}.",
+  "solution": "{s}"
 }

@@ -1,3 +1,19 @@
 {
-  "label": "Two-Step Problems"
+  "label": "Above or Below?",
+  "intro": "Nouk wonders: will the jar end above or below the chalk line? You decide first!",
+  "description": "Predict if a two-step story ends higher or lower, then work out both steps.",
+  "goal": "Will the jar end above, on or below the start? Then type both steps.",
+  "start": "The jar has {a} {things}.",
+  "put": "{name} puts in {v}.",
+  "take": "{name} takes out {v}.",
+  "then_put": "Then {name} puts in {v}.",
+  "then_take": "Then {name} takes out {v}.",
+  "up": "above",
+  "same": "same",
+  "down": "below",
+  "s1": "After step 1: {v}",
+  "s2": "At the end: {v}",
+  "watch": "Watch the jar: one change, then the other.",
+  "need": "Choose above, same or below, and type both numbers.",
+  "solution": "Step 1: {m}. End: {e}."
 }

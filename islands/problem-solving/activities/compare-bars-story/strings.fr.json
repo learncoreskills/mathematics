@@ -1,3 +1,13 @@
 {
-  "label": "Compare bars story"
+  "label": "La plus longue barre",
+  "intro": "Nouk compare deux empreintes. Étire la barre, puis écris son nombre !",
+  "description": "Étire une deuxième barre pour montrer plus ou moins, puis donne sa valeur.",
+  "goal_more": "{name} a {a} {things}. {other} a {k} {things} de plus que {name}. Combien en a {other} ?",
+  "goal_fewer": "{name} a {a} {things}. {other} a {k} {things} de moins que {name}. Combien en a {other} ?",
+  "goal_rfewer": "{name} a {a} {things}. {name} a {k} {things} de moins que {other}. Combien en a {other} ?",
+  "goal_rmore": "{name} a {a} {things}. {name} a {k} {things} de plus que {other}. Combien en a {other} ?",
+  "gap": "L’écart entre tes barres est {gap}. L’histoire dit {k}.",
+  "longer": "L’écart est bien {k}. Quelle barre doit être la plus longue ?",
+  "number": "Ton dessin va bien. Relis la longueur de la barre.",
+  "solution": "{other} en a {n}."
 }

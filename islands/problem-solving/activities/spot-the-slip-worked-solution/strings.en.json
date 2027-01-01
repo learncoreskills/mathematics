@@ -1,4 +1,11 @@
 {
-  "label": "Spot the Slip",
-  "description": "Check a worked solution line by line and find the step where it slips."
+  "label": "First Wrong Line",
+  "intro": "Nouk marks a rookie’s report. Find the first wrong line and fix it!",
+  "description": "Nouk marks a rookie’s report. Find the first wrong line and fix it!",
+  "goal": "Tap the first wrong line, then type what it should be.",
+  "work": "Work out: {e}",
+  "line": "Line {n}",
+  "right": "Line {n} is right: {e}. Look at another line.",
+  "value": "Line {n} is the wrong one. Work it out again: {e}",
+  "solution": "Line {n} should be {v}."
 }

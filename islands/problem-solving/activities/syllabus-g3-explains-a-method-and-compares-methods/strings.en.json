@@ -1,3 +1,13 @@
 {
-  "label": "Explaining & Comparing Methods"
+  "label": "Method Mix-Up",
+  "intro": "Nouk's witness told the method out of order. Put the steps in order and say why it works.",
+  "description": "Order the steps of a multiplication and say why the method works.",
+  "goal": "Put the steps of {a} × {b} in order. Then say why the first step is allowed.",
+  "double": "{a} is double {h}",
+  "w_split": "We can split a number and multiply each part.",
+  "w_double": "Half of a factor, then double the product.",
+  "w_comp": "Multiply a near number, then take away the extra groups.",
+  "early": "Look at step {n}: it uses a number that has not been found yet.",
+  "why": "The order works. Why may we start like that?",
+  "solution": "{list}"
 }

@@ -1,3 +1,16 @@
 {
-  "label": "Le créateur de costumes"
+  "label": "Le dressing de Nouk",
+  "intro": "Nouk change de tenue à chaque mission. Garde toutes les tenues !",
+  "description": "Devine combien de tenues il y a, puis compose-les toutes.",
+  "goal": "Compose toutes les tenues différentes : un chapeau et un haut. Garde chacune une seule fois.",
+  "goal_three": "Compose toutes les tenues différentes : un chapeau, un haut et une écharpe. Garde chacune une seule fois.",
+  "guess": "Mon idée",
+  "save": "Garder la tenue",
+  "rail": "Portant : touche une tenue pour l’enlever",
+  "hat": "chapeau {c}",
+  "top": "haut {c}",
+  "scarf": "foulard {c}",
+  "twin": "Deux tenues du portant sont pareilles.",
+  "gap": "Le portant est rangé par haut. Il reste un crochet vide.",
+  "solution": "Il y a {n} tenues."
 }

@@ -1,4 +1,19 @@
 {
-  "label": "Contrôle du bon sens",
-  "description": "Tamponne chaque réponse raisonnable ou non en la comparant à la vie réelle."
+  "label": "Tamponner ou jeter",
+  "intro": "Nouk jette les réponses absurdes. Écarte les réponses impossibles et dis pourquoi !",
+  "description": "Nouk jette les réponses absurdes. Écarte les réponses impossibles et dis pourquoi !",
+  "g0": "{a} enfants, {b} par voiture. Combien de voitures faut-il ?",
+  "g1": "On range {a} œufs dans des boîtes de {b}. Combien de boîtes faut-il ?",
+  "g2": "{a} invités s’assoient à {b} par table. Combien de tables faut-il ?",
+  "g3": "Une salle a {a} rangées de {b} chaises. Combien de chaises ?",
+  "g4": "{a} paquets de {b} cartes. Combien de cartes ?",
+  "g5": "{a} pages, {b} pages par jour. Combien de jours pour finir ?",
+  "g6": "{f} des {a} enfants vont à l’école à pied. Combien marchent ?",
+  "g7": "Ruban : {a} m coupés en morceaux de {d} m. Combien de morceaux ?",
+  "rule": "Touche une raison sur chaque tampon faux. Garde seulement le tampon sensé.",
+  "big": "trop grand",
+  "small": "trop petit",
+  "no": "impossible ici",
+  "solution": "Seul {n} a du sens.",
+  "look": "Estime d’abord en arrondissant. Peut-on avoir une partie d’un objet ?"
 }

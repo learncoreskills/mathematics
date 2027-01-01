@@ -1,4 +1,11 @@
 {
-  "label": "Repère l'erreur",
-  "description": "Vérifie une solution rédigée ligne par ligne et trouve l'étape où elle se trompe."
+  "label": "La première ligne fausse",
+  "intro": "Nouk corrige le rapport d’une recrue. Trouve la première ligne fausse et répare-la !",
+  "description": "Nouk corrige le rapport d’une recrue. Trouve la première ligne fausse et répare-la !",
+  "goal": "Touche la première ligne fausse, puis écris le bon résultat.",
+  "work": "Calcul : {e}",
+  "line": "Ligne {n}",
+  "right": "La ligne {n} est juste : {e}. Regarde une autre ligne.",
+  "value": "La ligne {n} est bien la fausse. Refais-la : {e}",
+  "solution": "La ligne {n} devrait donner {v}."
 }

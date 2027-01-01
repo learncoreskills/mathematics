@@ -1,4 +1,18 @@
 {
-  "label": "Prouve-le avec des points",
-  "description": "Découpe deux nombres impairs en paires de points et vois pourquoi leur somme est toujours paire."
+  "label": "Preuve en points",
+  "intro": "Nouk veut la voir construite : réunis les points seuls, puis dis ce que tu obtiens.",
+  "description": "Réunis les points seuls pour prouver quand une somme est paire ou impaire.",
+  "goal": "Le résultat est-il pair ou impair, quelle que soit la taille ? Réunis les points seuls, puis choisis.",
+  "even": "nombre pair",
+  "odd": "nombre impair",
+  "dot": "point seul {n}",
+  "takedot": "point à enlever {n}",
+  "frompair": "Le prendre dans une paire",
+  "pairs": "Que des paires : pair",
+  "left": "Il en reste un : impair",
+  "loose": "Points encore seuls",
+  "reset": "Recommencer",
+  "still": "Des points peuvent encore se réunir. Les bandes s’allongent, mais les points restent seuls.",
+  "card": "Regarde : les bandes peuvent s’allonger, mais qu’est-ce qui reste seul ?",
+  "solution": "Les paires restent des paires à toutes les tailles. Seuls les points seuls comptent."
 }

@@ -1,3 +1,13 @@
 {
-  "label": "La boutique en deux étapes"
+  "label": "Le porte-monnaie",
+  "intro": "Nouk tient la boutique. Mets des pièces et retires-en !",
+  "description": "Suis l’histoire de la boutique avec des pièces dans un porte-monnaie.",
+  "goal": "Mets la bonne somme dans le porte-monnaie après les deux phrases.",
+  "start": "Au début, le porte-monnaie a {a}.",
+  "earn": "Le marchand : « Tu gagnes {b}. »",
+  "spend": "Le marchand : « Tu dépenses {c}. »",
+  "put": "Ajoute {v}",
+  "take": "Retire {v}",
+  "replay": "Ligne par ligne : {a} au début, ajoute {b}, puis enlève {c}.",
+  "solution": "Le porte-monnaie contient {n}."
 }

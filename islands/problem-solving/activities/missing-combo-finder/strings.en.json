@@ -1,3 +1,13 @@
 {
-  "label": "Missing Combo Finder"
+  "label": "Missing Combo Finder",
+  "intro": "Nouk's list has holes. Fill them!",
+  "description": "Find the pairs that are missing from a list.",
+  "goal": "Some pairs are missing from the list. Tap a hole, then tap its two parts.",
+  "first": "First part",
+  "second": "Second part",
+  "hole": "Hole {n}",
+  "empty": "empty",
+  "twin": "A pair is in the list twice.",
+  "gap": "A pair is still missing. Check each first part against every second part.",
+  "solution": "{n} pairs were missing."
 }

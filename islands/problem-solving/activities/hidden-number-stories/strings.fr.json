@@ -1,4 +1,15 @@
 {
   "label": "Histoires à nombre caché",
-  "description": "Mets des jetons sous un gobelet jusqu'à ce que l'histoire soit équilibrée."
+  "intro": "Nouk a regardé puis oublié. Qu’y a-t-il sous le gobelet ?",
+  "description": "Remplis le gobelet pour que l’histoire soit vraie.",
+  "goal": "Mets dans le gobelet ce qu’il cache. Puis vérifie.",
+  "cj0": "{name} a {a} {things}.",
+  "cj1": "Puis {name} en reçoit d’autres.",
+  "sj0": "{name} a quelques {things}.",
+  "sj1": "Puis {name} en reçoit {b}.",
+  "sl1": "Puis {name} en donne {b}.",
+  "cl1": "Puis {name} en donne quelques-uns.",
+  "now": "Maintenant {name} a {c} {things}.",
+  "cup": "gobelet",
+  "look": "Voici ce que donne ton gobelet. Ce n’est pas comme l’image d’après."
 }

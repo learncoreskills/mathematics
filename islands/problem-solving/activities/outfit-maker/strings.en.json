@@ -1,3 +1,16 @@
 {
-  "label": "Outfit Maker"
+  "label": "Outfit Maker",
+  "intro": "Nouk goes undercover in a new outfit each time. Save every outfit!",
+  "description": "Guess how many outfits there are, then make them all.",
+  "goal": "Make every different outfit: one hat and one top. Save each one once.",
+  "goal_three": "Make every different outfit: one hat, one top and one scarf. Save each one once.",
+  "guess": "My guess",
+  "save": "Save outfit",
+  "rail": "Rail: tap an outfit to take it down",
+  "hat": "{c} hat",
+  "top": "{c} top",
+  "scarf": "{c} scarf",
+  "twin": "Two outfits on the rail are the same.",
+  "gap": "The rail is sorted by top. A hook is still empty.",
+  "solution": "There are {n} outfits."
 }

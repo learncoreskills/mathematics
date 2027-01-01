@@ -1,3 +1,23 @@
 {
-  "label": "Counterexamples"
+  "label": "Where to Look",
+  "intro": "Nouk asks which box hides the culprit. Find a number that breaks the claim!",
+  "description": "Nouk asks which box hides the culprit. Find a number that breaks the claim!",
+  "goal": "Find a number that breaks the claim, and type what it gives.",
+  "c_mulk": "A number × {k} is always bigger than the number.",
+  "c_self": "A number × itself is always bigger than the number.",
+  "c_div": "{k} ÷ a number is always smaller than {k}.",
+  "c_add": "A number + itself is always bigger than the number.",
+  "c_ofk": "{k} × a number is always bigger than {k}.",
+  "c_half": "Half of a number is always smaller than the number.",
+  "c_own": "A number ÷ itself is always smaller than the number.",
+  "c_whole": "A number × {k} is always a whole number.",
+  "c_plus": "A number + {k} is always bigger than the number × {k}.",
+  "c_sqd": "A number × itself is always at least the number.",
+  "b_whole": "Whole numbers",
+  "b_frac": "Decimals",
+  "b_zero": "Zero and one",
+  "result": "What {e} gives:",
+  "solution": "{c} breaks it: {e} = {v}.",
+  "survive": "{c} obeys the claim: {e} = {v}. Try another card or box.",
+  "look": "This card breaks it. Now work out {e} again."
 }

@@ -1,4 +1,23 @@
 {
-  "label": "Picture Proof Match",
-  "description": "Match each dot picture to the number claim it proves."
+  "label": "Which Picture Proves It",
+  "intro": "Nouk wants a proof that works for every number, not just one!",
+  "description": "Pick the dot picture that proves a claim for every number.",
+  "goal": "Which picture proves it for every number? Then tap the part that means “any number”.",
+  "c0": "Even + even is even.",
+  "c1": "Odd + odd is even.",
+  "c2": "Even + odd is odd.",
+  "c3": "1 + 3 + 5 + … is always a square.",
+  "c4": "Three numbers in a row add to 3 × the middle one.",
+  "c5": "Double an odd number is even.",
+  "c6": "n × (n + 1) is even: two equal halves.",
+  "c7": "Two numbers in a row add to an odd number.",
+  "c8": "An even number times itself makes 4 equal blocks.",
+  "c9": "An odd number minus 1 is even.",
+  "which": "Any number",
+  "part": "part {n}",
+  "picture": "picture {n}",
+  "one": "That picture shows only one case. It does not grow.",
+  "bad": "Grow that picture: the claim fails.",
+  "band": "Right picture. Now find the part that can be any length.",
+  "solution": "The picture with the “…” that grows is the proof."
 }

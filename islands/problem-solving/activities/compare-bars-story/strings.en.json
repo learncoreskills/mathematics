@@ -1,3 +1,13 @@
 {
-  "label": "Compare Bars"
+  "label": "Longer Bar",
+  "intro": "Nouk compares two footprints. Stretch the bar, then type its number!",
+  "description": "Stretch a second bar to show more or fewer, then say its value.",
+  "goal_more": "{name} has {a} {things}. {other} has {k} more {things} than {name}. How many does {other} have?",
+  "goal_fewer": "{name} has {a} {things}. {other} has {k} fewer {things} than {name}. How many does {other} have?",
+  "goal_rfewer": "{name} has {a} {things}. {name} has {k} fewer {things} than {other}. How many does {other} have?",
+  "goal_rmore": "{name} has {a} {things}. {name} has {k} more {things} than {other}. How many does {other} have?",
+  "gap": "Your bars are {gap} apart. The story says {k}.",
+  "longer": "The gap is {k}. Which bar should be the longer one?",
+  "number": "Your drawing fits. Read the length of the bar again.",
+  "solution": "{other} has {n}."
 }

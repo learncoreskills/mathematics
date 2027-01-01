@@ -1,4 +1,12 @@
 {
   "label": "Keystroke Detective",
-  "description": "Sort calculator keystrokes into those that give the right output and those that do not."
+  "intro": "Nouk dusts the keys for prints. One key in the log was wrong. Find it!",
+  "description": "Nouk dusts the keys for prints. One key in the log was wrong. Find it!",
+  "goal": "Wanted: {e}. The log gave {r}. Tap the wrong key, then the key it should be.",
+  "note": "This calculator works left to right.",
+  "shows": "Display: {v}",
+  "log": "Key {n}: {k}",
+  "del": "Erase this key",
+  "solution": "Key {n} should be {k}.",
+  "look": "Read the log aloud beside the wanted calculation, key by key."
 }

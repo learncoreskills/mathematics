@@ -1,4 +1,17 @@
 {
   "label": "Explique à la marionnette",
-  "description": "Regarde les jetons et choisis la phrase qui dit à la marionnette ce qu'ils montrent."
+  "intro": "Nouk anime la marionnette. Explique-lui comment trouver la réponse.",
+  "description": "Explique ta méthode à la marionnette avec des étiquettes.",
+  "goal": "Dis à la marionnette : ce que tu as fait, à partir de quel nombre, et combien.",
+  "on": "compté en avant",
+  "back": "compté en arrière",
+  "take": "enlevé",
+  "put": "réuni",
+  "ten": "fait dix",
+  "v": "comment ?",
+  "f": "depuis",
+  "b": "combien",
+  "num": "nombre",
+  "lands": "La marionnette a fait comme tu as dit : {from} et {by}, elle trouve {r}.",
+  "lost": "La marionnette est perdue. Choisis les trois parties."
 }

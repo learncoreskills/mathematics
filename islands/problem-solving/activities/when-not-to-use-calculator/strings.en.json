@@ -1,3 +1,12 @@
 {
-  "label": "When Not to Use Calculator"
+  "label": "Pick a Tool",
+  "intro": "Nouk hates wasting batteries. Hang each job on the right tool: head, paper or calculator!",
+  "description": "Nouk hates wasting batteries. Hang each job on the right tool: head, paper or calculator!",
+  "head": "🧠 Head",
+  "paper": "✎ Paper",
+  "calc": "▦ Calculator",
+  "half": "half of {n}",
+  "solve": "Hang each job on a tool. Then work out {e} in your head.",
+  "solution": "{e} = {v}.",
+  "look": "Head: round numbers and halves. Paper: two digits times one digit. Calculator: long, messy numbers."
 }

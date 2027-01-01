@@ -1,3 +1,15 @@
 {
-  "label": "Two step story equation"
+  "label": "Tuiles d’égalité",
+  "intro": "Nouk écrit chaque affaire sur une ligne. Construis la ligne avec les tuiles, puis écris sa valeur.",
+  "description": "Écris une histoire en une ligne de calcul, puis calcule.",
+  "goal": "Écris l’histoire en une ligne. Puis écris sa valeur.",
+  "s1": "{name} a {a} {things}, en reçoit {b} de plus, puis en donne {c}.",
+  "s2": "{name} a {a} {things} et donne {b} sacs de {c}.",
+  "s3": "{name} a {a} {things}, n’en perd aucun, en donne {b}, puis partage le reste entre {c} amis.",
+  "q1": "Combien en reste-t-il ?",
+  "q3": "Combien chaque ami en reçoit-il ?",
+  "broken": "La ligne n’est pas encore complète.",
+  "off": "Ta ligne donne : {steps}. Raconte-t-elle l’histoire ?",
+  "val": "La ligne est bonne. Refais le calcul.",
+  "solution": "{line} = {v}"
 }

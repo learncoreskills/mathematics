@@ -1,3 +1,15 @@
 {
-  "label": "Problèmes à plusieurs étapes avec unités"
+  "label": "Les unités d’abord",
+  "intro": "Les indices de Nouk sont dans des unités différentes. Change-les d’abord !",
+  "description": "Change d’abord les unités, puis résous un problème en deux étapes.",
+  "goal": "Mets tout en {u}. Puis résous.",
+  "ribbon": "Un ruban mesure {B}. Nouk coupe {k} morceaux de {p}. Combien de ruban reste-t-il ?",
+  "parcel": "Une boîte pèse {B}. Nouk y met {k} livres de {p}. Combien pèse le colis ?",
+  "time": "Nouk a {B}. Elle se repose {p}, puis partage le reste en {k} tâches égales. Combien dure chaque tâche ?",
+  "jug": "Un pichet contient {B}. Nouk verse {p}, puis partage le reste en {k} verres égaux. Combien y a-t-il dans chaque verre ?",
+  "conv": "{B} =",
+  "res": "Réponse :",
+  "tip": "Une seule règle : {B} = {c} {u}.",
+  "order": "{B} est bien changé. Fais maintenant les deux étapes dans l’ordre.",
+  "solution": "{c} {u}, réponse {r} {u}."
 }

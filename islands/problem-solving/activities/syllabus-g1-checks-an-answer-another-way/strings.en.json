@@ -1,3 +1,11 @@
 {
-  "label": "Checking My Answer"
+  "label": "Add-Back Machine",
+  "intro": "Nouk wants every answer double-checked. Run the machine!",
+  "description": "Check an answer with the opposite operation.",
+  "goal": "Fill the machine, type what comes out, then stamp it.",
+  "claim": "Is this right?",
+  "yes": "✓ right",
+  "no": "✗ not right",
+  "number": "number",
+  "look": "Count it: the machine must give back the start number."
 }

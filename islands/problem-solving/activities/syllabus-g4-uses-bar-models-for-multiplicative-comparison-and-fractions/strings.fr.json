@@ -1,3 +1,13 @@
 {
-  "label": "Modèles en barres"
+  "label": "Partage les morceaux",
+  "intro": "Nouk partage la récompense. Un ami reçoit plusieurs fois plus !",
+  "description": "Coupe une barre en blocs égaux pour partager une récompense.",
+  "goal": "Fais des blocs égaux, touche ceux de {b}, puis tape les deux quantités.",
+  "times": "{a} et {b} se partagent {t} pièces. La part de {b} vaut {k} fois celle de {a}.",
+  "more": "{b} a {d} pièces de plus que {a}. C’est {k} fois plus que {a}.",
+  "blocks": "Blocs",
+  "small": "{a} :",
+  "big": "{b} :",
+  "lay": "La part de {a} fait un bloc. Celle de {b} fait {k} blocs de même taille, bout à bout.",
+  "solution": "{a} : {s}. {b} : {g}."
 }

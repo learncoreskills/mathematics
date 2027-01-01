@@ -1,4 +1,16 @@
 {
   "label": "Cube Bar Story",
-  "description": "Build a two-part bar of cubes that shows the story."
+  "intro": "Nouk draws what happened with cubes. Build the story!",
+  "description": "Build a bar of cubes that shows the story.",
+  "goal": "Show the story with cubes. Tap a cube to cross it out.",
+  "goal_cmp": "Red cubes for {name}, blue cubes for {other}.",
+  "join": "{name} has {a} {things}.|{name} gets {b} more.",
+  "leave": "{name} has {a} {things}.|{name} gives {b} away.",
+  "both": "{name} has {a} {things}.|{name} gets {b} more.|Then {name} gives {c} away.",
+  "cmp": "{name} has {a} {things}.|{other} has {b} {things}.",
+  "red": "red cube",
+  "blue": "blue cube",
+  "cube": "cube",
+  "crossed": "crossed out",
+  "look": "Match your cubes with the story, one by one."
 }

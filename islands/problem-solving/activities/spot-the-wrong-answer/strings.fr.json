@@ -1,4 +1,8 @@
 {
   "label": "Repère la mauvaise réponse",
-  "description": "Vérifie la réponse de la marionnette d'une autre façon et mets le bon nombre."
+  "intro": "Nouk dit qu’une étiquette ment. Quel calcul est faux ?",
+  "description": "Trouve le seul calcul faux sur l’étagère.",
+  "goal": "Ouvre les bocaux si tu veux. Touche le calcul faux.",
+  "jar": "Ouvrir le bocal",
+  "look": "Vérifions {s} : {t}. C’est juste !"
 }

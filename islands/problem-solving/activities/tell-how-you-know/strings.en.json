@@ -1,4 +1,14 @@
 {
   "label": "Tell How You Know",
-  "description": "Put the steps in the order you would tell how you found a sum."
+  "intro": "Nouk heard an explanation through the wall. Which replay is it?",
+  "description": "Listen, then find the replay that shows the same method.",
+  "goal": "Listen to the friend. Tap the replay that does the same.",
+  "listen": "Listen",
+  "replay": "Replay",
+  "all": "I counted them all from one, up to {t}.",
+  "first": "I started at {a} and counted {b} more.",
+  "big": "I started at the bigger number, {a}, and counted {b} more.",
+  "ten": "From {a}, I jumped to ten with {b}, then added {c}.",
+  "dbl": "I know {a} and {a} make {b}. Then one more.",
+  "look": "Your replay says: {s}"
 }

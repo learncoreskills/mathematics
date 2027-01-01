@@ -1,3 +1,18 @@
 {
-  "label": "Trouver sa propre erreur"
+  "label": "Nomme l’erreur",
+  "intro": "Nouk s’est trompé et veut comprendre pourquoi. Quelle sorte d’erreur est-ce ?",
+  "description": "Nouk s’est trompé et veut comprendre pourquoi. Quelle sorte d’erreur est-ce ?",
+  "s_+": "{name} a {a} timbres et en reçoit {b}. Combien maintenant ?",
+  "s_-": "{name} a {a} timbres et en donne {b}. Combien en reste-t-il ?",
+  "s_x": "{name} achète {a} paquets de {b} timbres. Combien de timbres ?",
+  "t_+": "{name} achète {a} paquets de {b} timbres et en avait déjà {c}. Combien maintenant ?",
+  "t_-": "{name} achète {a} paquets de {b} timbres et en utilise {c}. Combien en reste-t-il ?",
+  "goal": "Nouk a trouvé {w}. Nomme l’erreur, puis écris la bonne réponse.",
+  "wrote": "Nouk a écrit :",
+  "misread": "👁 Nombre mal lu",
+  "operation": "➕ Mauvaise opération",
+  "place": "▥ Valeur de position",
+  "slip": "✎ Petite étourderie",
+  "solution": "La bonne réponse est {n}.",
+  "look": "Compare la question et le calcul : mêmes nombres ? même signe ? bonne grandeur ? chaque chiffre juste ?"
 }

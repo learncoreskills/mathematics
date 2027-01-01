@@ -1,3 +1,14 @@
 {
-  "label": "Answer Checker Two Ways"
+  "label": "Two-Way Checker",
+  "intro": "Nouk checks everything twice. Round it, undo it, then stamp it!",
+  "description": "Check a sum by rounding and by the inverse operation.",
+  "goal": "Round to the nearest ten, undo the sum, then stamp it.",
+  "round": "{v} is about",
+  "pick": "Which sum undoes it?",
+  "right": "✔ Right",
+  "wrong": "✘ Wrong",
+  "badround": "Look again at the rounding: which ten is each number closest to?",
+  "badinverse": "Do the undo sum again. The blocks show it.",
+  "badstamp": "Compare the undo result with {a}. Rounding cannot see a small mistake.",
+  "solution": "The sum is {v}; undoing gives {n}."
 }

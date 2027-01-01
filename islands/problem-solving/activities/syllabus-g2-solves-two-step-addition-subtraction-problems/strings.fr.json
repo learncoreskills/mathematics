@@ -1,3 +1,19 @@
 {
-  "label": "Problèmes à deux étapes"
+  "label": "Au-dessus ou en dessous ?",
+  "intro": "Nouk se demande : le bocal finira-t-il au-dessus ou en dessous du trait ? Décide d’abord !",
+  "description": "Devine si une histoire à deux étapes finit plus haut ou plus bas, puis calcule les deux étapes.",
+  "goal": "Le bocal finira-t-il au-dessus, au même niveau ou en dessous ? Puis tape les deux étapes.",
+  "start": "Le bocal a {a} {things}.",
+  "put": "{name} en met {v}.",
+  "take": "{name} en retire {v}.",
+  "then_put": "Puis {name} en met {v}.",
+  "then_take": "Puis {name} en retire {v}.",
+  "up": "au-dessus",
+  "same": "pareil",
+  "down": "en dessous",
+  "s1": "Après l’étape 1 : {v}",
+  "s2": "À la fin : {v}",
+  "watch": "Regarde le bocal : un changement, puis l’autre.",
+  "need": "Choisis au-dessus, pareil ou en dessous, et tape les deux nombres.",
+  "solution": "Étape 1 : {m}. Fin : {e}."
 }

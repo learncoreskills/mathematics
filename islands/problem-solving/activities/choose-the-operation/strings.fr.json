@@ -1,3 +1,17 @@
 {
-  "label": "Choisir l'opération"
+  "label": "Le saut de la grenouille",
+  "intro": "La grenouille de Nouk suit l’histoire. Fais-la sauter sur la droite des nombres !",
+  "description": "Lis une histoire et fais sauter la grenouille jusqu’à la réponse.",
+  "goal_join": "Où arrive la grenouille ? Combien {of} maintenant ?",
+  "goal_sep": "Où arrive la grenouille ? Combien {of} reste-t-il ?",
+  "goal_change": "La grenouille part de 0. Saute jusqu’au nombre {of} arrivés en plus.",
+  "has": "{name} a {a} {things}.",
+  "join": "{name} en reçoit {b} de plus.",
+  "sep": "{name} en donne {b}.",
+  "had": "{name} avait {a} {things}.",
+  "now": "Maintenant {name} en a {c}.",
+  "up": "Des objets arrivent : la grenouille avance.",
+  "down": "Des objets partent : la grenouille recule.",
+  "gap": "Compte les sauts du premier nombre au deuxième.",
+  "solution": "La grenouille arrive sur {n}."
 }

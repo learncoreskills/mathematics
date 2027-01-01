@@ -1,3 +1,26 @@
 {
-  "label": "Story Chain"
+  "label": "Name the Middle",
+  "intro": "Nouk asks: what is that number? Work out each step and name it.",
+  "description": "Work out each step of a story and say what each number means.",
+  "goal": "Find each stone’s number. Tap a stone, type it, then tap what it counts.",
+  "s_app": "Nouk fills {n} bags with {a} apples. {c} apples are eaten.",
+  "s_app3": "The rest go into boxes of {d}.",
+  "s_card": "Nouk buys {n} packs of {a} cards. She gives {c} cards away.",
+  "s_card3": "She shares the rest between {d} friends.",
+  "s_time": "Nouk practises {n} times for {a} minutes, plus {c} minutes of warm-up.",
+  "s_time3": "How long is that in hours?",
+  "app_1": "apples in all",
+  "app_2": "apples left",
+  "app_3": "boxes",
+  "app_4": "bags",
+  "card_1": "cards in all",
+  "card_2": "cards left",
+  "card_3": "cards for each",
+  "card_4": "packs",
+  "time_1": "minutes of practice",
+  "time_2": "minutes in all",
+  "time_3": "hours in all",
+  "time_4": "number of times",
+  "wrong": "Check the sinking stone: its number or its name does not fit.",
+  "solution": "{s}"
 }

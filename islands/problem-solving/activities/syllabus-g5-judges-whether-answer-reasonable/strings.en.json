@@ -1,3 +1,12 @@
 {
-  "label": "Judging a Reasonable Answer"
+  "label": "Slide the Point",
+  "intro": "Nouk’s screen lost its dot. Estimate first, then slide the point into place!",
+  "description": "Nouk’s screen lost its dot. Estimate first, then slide the point into place!",
+  "goal": "The screen shows the digits of {e} without the point. Where does it go?",
+  "first": "1. Type an estimate (round the numbers). 2. Move the point.",
+  "left": "Point left",
+  "right": "Point right",
+  "solution": "{e} = {v}.",
+  "far": "Your estimate is far off: round {a} and {b} again.",
+  "point": "Compare the screen with your estimate {n}. Move the point."
 }

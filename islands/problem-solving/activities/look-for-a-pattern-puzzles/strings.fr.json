@@ -1,4 +1,11 @@
 {
-  "label": "Casse-têtes de régularités",
-  "description": "Trouve la régularité d'une suite, puis utilise-la pour atteindre un terme éloigné."
+  "label": "Fais grandir le motif",
+  "intro": "Nouk veut une grande étape sans la construire. Trouve comment le motif grandit !",
+  "description": "Nouk veut une grande étape sans la construire. Trouve comment le motif grandit !",
+  "goal": "Combien de tuiles y a-t-il à l’étape {s} ?",
+  "stage": "Étape {n}",
+  "tiles": "Tuiles à {n}",
+  "pick": "Quelle règle donne les tuiles de l’étape n ?",
+  "solution": "L’étape {s} a {v} tuiles.",
+  "look": "Compte ce que chaque étape ajoute, puis essaie ta règle sur les étapes 1, 2 et 3."
 }

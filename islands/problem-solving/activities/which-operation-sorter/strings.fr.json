@@ -1,3 +1,23 @@
 {
-  "label": "Which operation sorter"
+  "label": "Tuyau des opérations",
+  "intro": "Le tuyau de Nouk doit donner la réponse. Place deux machines et dis pourquoi la première convient.",
+  "description": "Choisis deux opérations dans l’ordre et dis pourquoi la première convient.",
+  "goal": "Place deux machines dans le tuyau. Puis dis pourquoi l’étape 1 convient.",
+  "s1": "{name} remplit {b} boîtes avec {a} {things} chacune. Puis {name} en trouve {c} de plus.",
+  "q1": "Combien en tout ?",
+  "s2": "{a} {things} sont partagés également dans {b} sacs. Puis on en prend {c} dans un sac.",
+  "q2": "Combien en reste-t-il dans ce sac ?",
+  "s3": "{name} reçoit encore {c} {things} après avoir rempli {b} boîtes avec {a} dans chacune.",
+  "q3": "Combien en tout ?",
+  "s4": "{name} donne {c} {things} d’un des {b} sacs égaux. Les sacs contiennent en tout {a} {things}.",
+  "q4": "Combien en reste-t-il dans ce sac ?",
+  "s5": "{name} range des {things} dans {b} sacs égaux. Mais d’abord {name} perd {c} des {a}.",
+  "q5": "Combien y en a-t-il par sac ?",
+  "r_groups": "groupes égaux",
+  "r_share": "partager",
+  "r_take": "enlever",
+  "r_join": "réunir",
+  "stop": "La bille s’arrête à la machine {n}. Cette étape arrive-t-elle dans l’histoire ?",
+  "reason": "Les machines sont bonnes. Que fait l’étape 1 dans l’histoire ?",
+  "solution": "{line} : {why}."
 }

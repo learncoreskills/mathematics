@@ -1,4 +1,12 @@
 {
-  "label": "Work Backwards",
-  "description": "Undo a chain of steps from the end to find where a story started."
+  "label": "Rewind the Machine",
+  "intro": "Nouk rewinds the tape. Undo each step, from the end back to the start!",
+  "description": "Nouk rewinds the tape. Undo each step, from the end back to the start!",
+  "goal": "The machine started with a secret number and ended with {r}. Rewind it.",
+  "back": "Back {n}",
+  "start": "Start",
+  "undo": "Which card undoes “{op}”? Tap it, then type the value.",
+  "solution": "The start was {n}.",
+  "run": "Run your start forward: it ends at {v}, not {r}.",
+  "steps": "Start right, now check every step on the way back."
 }

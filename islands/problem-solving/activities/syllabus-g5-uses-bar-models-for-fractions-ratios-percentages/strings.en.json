@@ -1,3 +1,15 @@
 {
-  "label": "Bar Models"
+  "label": "Three Ways to Read",
+  "intro": "Nouk wants three statements from one witness: fraction, ratio and percent!",
+  "description": "Nouk wants three statements from one witness: fraction, ratio and percent!",
+  "goal": "Fill every tag about this bar.",
+  "goal_shade": "{p} of the bar is shaded. Shade it, then fill the tags.",
+  "top": "Fraction: top",
+  "bottom": "bottom",
+  "shaded": "Shaded",
+  "plain": "unshaded",
+  "percent": "Percent",
+  "read": "Fraction = shaded ÷ all parts. Ratio = shaded : unshaded.",
+  "solution": "{f}, {r}, {p}.",
+  "look": "Count all the parts, then the shaded and the unshaded ones."
 }

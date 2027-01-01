@@ -1,3 +1,19 @@
 {
-  "label": "Two-Step Word Problems"
+  "label": "Card Order",
+  "intro": "Nouk's notes fell out of order. Put two cards in order, then type the answer.",
+  "description": "Put the two calculation cards in order, then give the answer.",
+  "goal": "How many {of} does {name} have now?",
+  "goal_bag": "How many {of} are in each bag?",
+  "has": "{name} has {a} {things}.",
+  "bags": "{name} has {k} bags with {n} {things} in each.",
+  "gets": "{name} gets {c} more.",
+  "gives": "{name} gives {c} away.",
+  "share": "Then {name} puts them all into {k} equal bags.",
+  "m_add": "adds what comes in",
+  "m_sub": "takes away what goes out",
+  "m_mul": "counts all the equal bags",
+  "m_div": "shares into equal bags",
+  "why": "Card {card} {means}. Read the story again.",
+  "num": "The order is right. Work out each card again.",
+  "solution": "{x}, then {y} gives {v}."
 }

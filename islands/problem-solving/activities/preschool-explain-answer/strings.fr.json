@@ -1,4 +1,15 @@
 {
   "label": "Comment le sais-tu ?",
-  "description": "Choisis la raison qui explique pourquoi une réponse est juste."
+  "intro": "Renard dit un nombre. Regarde comment il le sait, puis trouve la même image.",
+  "description": "Regarde comment Renard sait le nombre et trouve la même façon.",
+  "goal": "Renard dit {n} ! Regarde-le, puis touche l'image qui montre la même façon.",
+  "watch": "Regarder Renard",
+  "window": "image {n} :",
+  "counted": "compté un par un",
+  "looked": "regardé les points",
+  "matched": "mis deux par deux",
+  "skipped": "compté en en oubliant un",
+  "twice": "compté un deux fois",
+  "look": "Regarde encore Renard. Regarde aussi ton image.",
+  "solution": "L'image qui brille montre la façon de Renard."
 }

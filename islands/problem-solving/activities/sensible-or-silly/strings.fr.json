@@ -1,3 +1,12 @@
 {
-  "label": "Raisonnable ou absurde ?"
+  "label": "Encadre le calcul",
+  "intro": "Nouk parie que la réponse est entre deux drapeaux. Plante-les sans faire le calcul exact.",
+  "description": "Encadre une réponse entre deux nombres ronds.",
+  "goal": "Arrondis chaque nombre vers le bas et vers le haut. Plante les drapeaux de la plus petite et de la plus grande réponse.",
+  "low": "bas",
+  "high": "haut",
+  "sum": "Pour une somme : le drapeau bas additionne les nombres arrondis vers le bas, le drapeau haut vers le haut.",
+  "sub": "Pour une soustraction : le plus bas = petit premier nombre moins grand second. Le plus haut = grand premier moins petit second.",
+  "tens": "{a} est entre {x} et {y}. {b} est entre {p} et {q}.",
+  "solution": "Les drapeaux vont à {lo} et {hi}."
 }

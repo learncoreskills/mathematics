@@ -1,4 +1,15 @@
 {
   "label": "Hidden Number Stories",
-  "description": "Put counters under a cup until the story balances."
+  "intro": "Nouk peeked and forgot. What is under the cup?",
+  "description": "Fill the cup so the story comes true.",
+  "goal": "Put in the cup what it hides. Then check.",
+  "cj0": "{name} has {a} {things}.",
+  "cj1": "Then {name} gets some more.",
+  "sj0": "{name} has some {things}.",
+  "sj1": "Then {name} gets {b} more.",
+  "sl1": "Then {name} gives {b} away.",
+  "cl1": "Then {name} gives some away.",
+  "now": "Now {name} has {c} {things}.",
+  "cup": "cup",
+  "look": "This is what your cup gives. It does not match the after picture."
 }

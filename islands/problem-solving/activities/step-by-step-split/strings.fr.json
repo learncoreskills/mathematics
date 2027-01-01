@@ -1,3 +1,22 @@
 {
-  "label": "Décomposer pas à pas"
+  "label": "Les pierres du gué",
+  "intro": "Nouk ne saute pas sans le nombre du milieu. Deux pas pour traverser le ruisseau !",
+  "description": "Résous une histoire à deux étapes, une pierre après l’autre.",
+  "goal": "Mets sur les pierres ce qui arrive en 1er et en 2e. Tape les deux nombres.",
+  "has": "Au début, {name} a {a} {things}.",
+  "plus": "{name} en reçoit {v} de plus.",
+  "minus": "{name} en donne {v}.",
+  "plus_b": "Avant cela, {name} en a reçu {v} de plus.",
+  "minus_b": "Avant cela, {name} en a donné {v}.",
+  "then_plus": "Puis {name} en reçoit {v} de plus.",
+  "then_minus": "Puis {name} en donne {v}.",
+  "st1": "Pierre 1",
+  "st2": "Pierre 2",
+  "which": "Quelle partie, {stone}",
+  "mid": "Nombre du milieu",
+  "end": "Nombre de la fin",
+  "order": "Quelle partie arrive vraiment en premier ?",
+  "middle": "Vérifie le nombre de la première pierre.",
+  "last": "La première pierre est juste. Vérifie la deuxième.",
+  "solution": "{a}, puis {m}, puis {e}."
 }

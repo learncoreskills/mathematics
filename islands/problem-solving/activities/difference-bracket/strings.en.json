@@ -1,3 +1,11 @@
 {
-  "label": "Difference Bracket"
+  "label": "Gap Bracket",
+  "intro": "Nouk brackets the clue. Catch the gap between two bars, then measure it!",
+  "description": "Put a bracket around the difference between two bars and measure it.",
+  "goal": "How much longer is the ribbon of {x} than the ribbon of {y}?",
+  "left": "Left end",
+  "right": "Right end",
+  "slide": "Slide the shorter bar over the longer one: only the part that sticks out is the gap.",
+  "measure": "The bracket is in place. Now work out how long it is.",
+  "solution": "From {a} to {b}: the gap is {n}."
 }

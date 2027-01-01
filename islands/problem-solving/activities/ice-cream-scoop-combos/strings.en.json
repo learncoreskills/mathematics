@@ -1,3 +1,24 @@
 {
-  "label": "Ice Cream Scoop Combos"
+  "label": "Scoop Shelf",
+  "intro": "Nouk wants one of every kind on show. Fill the shelf!",
+  "description": "Make every possible cone and flavour pair, each one once.",
+  "goal": "Show every kind of ice cream: one cone with one flavour. Each kind once.",
+  "goal_two": "Show every pair of two different flavours. The order does not matter.",
+  "cones": "Cones",
+  "flavours": "Flavours",
+  "shelf": "Shelf: tap one to take it away",
+  "c0": "waffle cone",
+  "c1": "cup",
+  "c2": "pointed cone",
+  "c3": "bowl",
+  "c4": "stick",
+  "f0": "strawberry",
+  "f1": "blueberry",
+  "f2": "mint",
+  "f3": "lemon",
+  "f4": "grape",
+  "f5": "chocolate",
+  "twin": "Two on the shelf are the same. Take one away.",
+  "gap": "There is still a gap on the shelf.",
+  "solution": "There are {n} different kinds."
 }

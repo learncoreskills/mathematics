@@ -1,3 +1,26 @@
 {
-  "label": "Two step story chain"
+  "label": "Nomme l’étape",
+  "intro": "Nouk demande : c’est quoi, ce nombre ? Calcule chaque étape et nomme-la.",
+  "description": "Calcule chaque étape d’une histoire et dis ce que compte chaque nombre.",
+  "goal": "Trouve le nombre de chaque pierre. Touche une pierre, tape-le, puis touche ce qu’il compte.",
+  "s_app": "Nouk remplit {n} sacs de {a} pommes. On mange {c} pommes.",
+  "s_app3": "Le reste va dans des boîtes de {d}.",
+  "s_card": "Nouk achète {n} paquets de {a} cartes. Elle en donne {c}.",
+  "s_card3": "Elle partage le reste entre {d} amis.",
+  "s_time": "Nouk s’exerce {n} fois pendant {a} minutes, plus {c} minutes d’échauffement.",
+  "s_time3": "Combien d’heures cela fait-il ?",
+  "app_1": "pommes en tout",
+  "app_2": "pommes restantes",
+  "app_3": "boîtes",
+  "app_4": "sacs",
+  "card_1": "cartes en tout",
+  "card_2": "cartes restantes",
+  "card_3": "cartes par ami",
+  "card_4": "paquets",
+  "time_1": "minutes d’exercice",
+  "time_2": "minutes en tout",
+  "time_3": "heures en tout",
+  "time_4": "nombre de fois",
+  "wrong": "Regarde la pierre qui coule : son nombre ou son nom ne va pas.",
+  "solution": "{s}"
 }

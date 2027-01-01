@@ -1,3 +1,18 @@
 {
-  "label": "Quelle barre convient ?"
+  "label": "Le défilé des barres",
+  "intro": "Trois dessins en barres sont alignés. Lequel est le bon ?",
+  "description": "Choisis le modèle en barres qui va avec l’histoire et place le point d’interrogation.",
+  "goal_sum": "{name} a des {things} : {a} en rouge et {b} en bleu. Combien y en a-t-il en tout ?",
+  "goal_part": "{name} a {a} {things}. Il y en a {b} en rouge et le reste en bleu. Combien y en a-t-il en bleu ?",
+  "goal_diff": "{name} a {a} {things}. {other} a {b} {things}. {name} a combien {of} de plus ?",
+  "goal_more": "{name} a {a} {things}. {other} en a {b} de plus. Combien en a {other} ?",
+  "pick": "Touche le dessin en barres qui va avec.",
+  "place": "Puis touche la place du ?.",
+  "picture": "Dessin {n}",
+  "spot": "Place {n}",
+  "none": "Choisis d’abord un dessin.",
+  "asks_add": "Ce dessin demande de réunir {x} et {y}. Et l’histoire ?",
+  "asks_take": "Ce dessin demande ce qui reste de {x} après {y}. Et l’histoire ?",
+  "spotwrong": "Le dessin va bien. Le ? va sur le nombre inconnu.",
+  "solution": "Le dessin {n} va avec l’histoire."
 }

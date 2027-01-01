@@ -1,3 +1,18 @@
 {
-  "label": "Story to Number Sentence"
+  "label": "Story Ticket",
+  "intro": "Nouk prints only what matters. Make the ticket for the story!",
+  "description": "Pick the two numbers a story needs, choose plus or minus, and find the result.",
+  "goal_join": "How many {of} does {name} have now? Make the ticket.",
+  "goal_sep": "How many {of} does {name} have left? Make the ticket.",
+  "has": "{name} has {a} {things}.",
+  "join": "{name} gets {b} more.",
+  "sep": "{name} gives {b} away.",
+  "age": "{name} is {x} years old.",
+  "seen": "{other} saw {x} {things} in a shop.",
+  "box": "Another box holds {x} {things}.",
+  "extra": "One number on your ticket is not part of the question.",
+  "op": "Check: do things come in or go away?",
+  "sum": "The numbers fit. Work out the result again.",
+  "both": "Pick two numbers and one sign from the tiles.",
+  "solution": "The ticket is {t}."
 }

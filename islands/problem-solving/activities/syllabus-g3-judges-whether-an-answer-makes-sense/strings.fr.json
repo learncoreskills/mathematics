@@ -1,3 +1,12 @@
 {
-  "label": "La réponse est-elle logique ?"
+  "label": "Zone d’atterrissage",
+  "intro": "Nouk n’attrape que les réponses qui ont du sens. Marque une zone, puis attrape le bon parachute.",
+  "description": "Estime d’abord, puis attrape la réponse qui a du sens.",
+  "goal": "Estime. Place les deux drapeaux autour d’une petite zone, puis touche le parachute qui a du sens.",
+  "low": "drapeau de gauche",
+  "high": "drapeau de droite",
+  "story": "{a} boîtes de {b} crayons. Combien de crayons ?",
+  "jump": "Environ {x} {op} {y}, cela fait environ {z}. Ta zone est-elle là ?",
+  "far": "La zone est trop large. Fais-la de {w} ou moins.",
+  "solution": "La réponse est {v}, entre {lo} et {hi}."
 }

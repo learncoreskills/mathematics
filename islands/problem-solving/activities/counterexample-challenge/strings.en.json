@@ -1,3 +1,22 @@
 {
-  "label": "Counterexample Challenge"
+  "label": "Counterexample Stairs",
+  "intro": "Nouk climbs from the bottom, one step at a time.",
+  "description": "Climb the numbers and stop at the first one that breaks the claim.",
+  "goal": "Test each number in turn. Find the first one that breaks the claim.",
+  "claim": "Claim: {c}",
+  "times": "n × {k} is less than {m}",
+  "plus": "n + {k} is more than n × 2",
+  "square": "n × n is less than {k} × n",
+  "minus": "{k} − n is more than n",
+  "two": "n × {k} + {j} is less than {m}",
+  "area": "n × n is less than {m}",
+  "triple": "n × 3 is less than n + {k}",
+  "gap": "n × {k} − n is less than {m}",
+  "holds": "It holds",
+  "breaks": "It breaks",
+  "back": "Step back",
+  "at": "Step n = {n}",
+  "found": "Handed in: {n}",
+  "work": "Step {n}: {w}. Does the claim hold there?",
+  "solution": "The first number that breaks it is {n}."
 }

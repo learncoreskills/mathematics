@@ -1,3 +1,12 @@
 {
-  "label": "Convertir puis résoudre"
+  "label": "Équilibre les paquets",
+  "intro": "Nouk doit expédier les preuves. Équilibre la balance avec des paquets !",
+  "description": "Équilibre une balance avec des paquets en changeant d’unité.",
+  "goal": "Le plateau de gauche contient {T}. Celui de droite a déjà {w}. Ajoute des paquets de {p} pour équilibrer, puis tape ce que font tous les paquets, en {u}.",
+  "packs": "Paquets",
+  "total": "Les paquets font ({u}) :",
+  "over": "Le côté droit est trop lourd. {n} paquets de {p} font {m}.",
+  "under": "Le côté droit est trop léger. {n} paquets de {p} font {m}.",
+  "grams": "La balance a {n} paquets de {p}. Calcule ce qu’ils font en {u}.",
+  "solution": "{n} paquets, {g} {u}."
 }

@@ -1,4 +1,18 @@
 {
-  "label": "Prove It With Dots",
-  "description": "Split two odd numbers into pairs of dots and see why their sum is always even."
+  "label": "Dot Proof Builder",
+  "intro": "Nouk wants to see it built: join the leftover dots, then say what you get.",
+  "description": "Join leftover dots to prove when a sum or difference is even or odd.",
+  "goal": "Is the result even or odd for every size? Join the leftover dots, then choose.",
+  "even": "even number",
+  "odd": "odd number",
+  "dot": "leftover dot {n}",
+  "takedot": "dot to take away {n}",
+  "frompair": "Take it from a pair",
+  "pairs": "All pairs: even",
+  "left": "One left over: odd",
+  "loose": "Dots still apart",
+  "reset": "Start over",
+  "still": "Some dots can still be joined. The bands stretch, but the dots stay apart.",
+  "card": "Look at the picture: the bands can stretch, what stays alone?",
+  "solution": "Pairs stay pairs at every size. Only the leftover dots decide."
 }

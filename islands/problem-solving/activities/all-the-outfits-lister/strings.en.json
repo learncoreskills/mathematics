@@ -1,3 +1,11 @@
 {
-  "label": "All the Outfits"
+  "label": "Coin Locks",
+  "intro": "Nouk’s locks take coins that add up to the number.",
+  "description": "Open each lock with the right coins, or mark that none fit.",
+  "goal": "Give each lock exactly {m} coins (the same coin may repeat) that make its number. If none can, tap ✗.",
+  "none": "✗ No pair",
+  "coin": "coin {v}",
+  "lock": "lock {t}",
+  "near": "Lock {t}: try every coin with each coin. The closest totals are {s}.",
+  "solution": "{s}"
 }

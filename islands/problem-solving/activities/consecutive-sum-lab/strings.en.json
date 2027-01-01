@@ -1,4 +1,12 @@
 {
-  "label": "Consecutive Sum Lab",
-  "description": "Try sums of consecutive numbers, spot the pattern, then prove it with n."
+  "label": "Balance the Stacks",
+  "intro": "Every bag holds the same secret number n. Even up the stacks without opening a bag!",
+  "description": "Move cubes to even up stacks and write a sum of numbers in a row as a product.",
+  "goal": "Move cubes until the stacks match. Then finish the sum and work it out for n = {v}.",
+  "stack": "stack {n}",
+  "sum": "The sum is {k} ×",
+  "value": "With n = {v}, the sum is:",
+  "open": "Open the bags on 5: the stacks are {list}.",
+  "check": "Your stacks match. Check the product and the value.",
+  "solution": "{k} × (n + {m}) = {total}"
 }

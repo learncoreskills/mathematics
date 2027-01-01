@@ -1,3 +1,18 @@
 {
-  "label": "Finding Your Own Mistake"
+  "label": "Name the Mistake",
+  "intro": "Nouk made this one and wants to learn why. Which kind of mistake is it?",
+  "description": "Nouk made this one and wants to learn why. Which kind of mistake is it?",
+  "s_+": "{name} has {a} stamps and gets {b} more. How many now?",
+  "s_-": "{name} has {a} stamps and gives {b} away. How many are left?",
+  "s_x": "{name} buys {a} packs of {b} stamps. How many stamps?",
+  "t_+": "{name} buys {a} packs of {b} stamps and already had {c}. How many now?",
+  "t_-": "{name} buys {a} packs of {b} stamps and uses {c}. How many are left?",
+  "goal": "Nouk got {w}. Name the mistake, then type the right answer.",
+  "wrote": "Nouk wrote:",
+  "misread": "👁 Misread a number",
+  "operation": "➕ Wrong operation",
+  "place": "▥ Place value",
+  "slip": "✎ Small slip",
+  "solution": "The right answer is {n}.",
+  "look": "Put the question beside the working: same numbers? same sign? right size? each digit right?"
 }

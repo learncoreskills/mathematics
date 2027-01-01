@@ -1,3 +1,15 @@
 {
-  "label": "Finding All Solutions Systematically"
+  "label": "Every Arrangement",
+  "intro": "Nouk wants every different pair of coins, with no twins.",
+  "description": "Build every different pair of coins and count them.",
+  "same": "Make every different pair from the coins {c}. The same coin may be used twice. Then type how many.",
+  "diff": "Make every different pair from the coins {c}. Use two different coins. Then type how many.",
+  "merge": "Merge twins",
+  "count": "How many pairs:",
+  "pick": "coin {v}",
+  "twin": "Twins: {p} is there twice. 2 + 5 and 5 + 2 are the same pair.",
+  "hole": "A hole in the pattern: a pair that starts with {v} is missing.",
+  "extra": "A pair breaks the rule: remove it.",
+  "num": "You have the pairs. Now count them.",
+  "solution": "{s}: {n} pairs."
 }

@@ -1,3 +1,15 @@
 {
-  "label": "Construire le modèle en barres"
+  "label": "Clic-barres",
+  "intro": "Nouk construit avec des blocs égaux. Emboîte-les, puis trouve le nombre !",
+  "description": "Construis une barre avec des blocs égaux, puis trouve un bloc ou le tout.",
+  "goal_whole": "Un ruban a {u} blocs égaux. Chaque bloc mesure {v}. Construis-le. Combien mesure le ruban ?",
+  "goal_unit": "{k} blocs égaux mesurent {kv}. Construis un ruban de {u} blocs. Combien mesure un bloc ?",
+  "goal_part": "Un ruban de longueur {w} a {u} blocs égaux. Construis-le. Combien mesurent {j} blocs ?",
+  "known": "Morceau connu",
+  "ribbon": "Ruban",
+  "share": "{kv} partagé entre {k} blocs, cela fait {v} par bloc.",
+  "split": "{w} partagé entre {u} blocs, cela fait {v} par bloc.",
+  "count": "Compte {u} blocs de {v}.",
+  "build": "Le ruban a besoin de {u} blocs.",
+  "solution": "{u} blocs ; la réponse est {n}."
 }

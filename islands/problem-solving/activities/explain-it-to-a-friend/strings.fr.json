@@ -1,3 +1,10 @@
 {
-  "label": "Explique à un ami"
+  "label": "Légende la méthode",
+  "intro": "L’ami de Nouk doit suivre la méthode rien qu’avec le dessin.",
+  "description": "Légende un dessin pour qu’un ami puisse suivre la méthode.",
+  "tens": "Montre {a} × {b} en coupant {a} en dizaines et unités. Remplis chaque case.",
+  "half": "Montre {a} × {b} en prenant la moitié de {a} et le double de {b}. Remplis chaque case.",
+  "away": "Montre {a} × {b} en enlevant : pars d’un nombre rond. Remplis chaque case.",
+  "bad": "Ton ami suit les cases et obtient un autre quadrillage. Vérifie chaque ligne.",
+  "solution": "{s}"
 }

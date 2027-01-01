@@ -1,3 +1,15 @@
 {
-  "label": "Listes organisées"
+  "label": "Les paires rangées",
+  "intro": "Nouk note toutes les façons de partager le butin. Trouve-les toutes.",
+  "description": "Dresse la liste organisée de toutes les paires qui font un total.",
+  "goal": "Écris toutes les façons : premier + second = {n}. Le premier n’est jamais plus grand.",
+  "goal1": "Toutes les façons sans zéro : premier + second = {n}. Le premier n’est jamais plus grand.",
+  "coins": "Écris toutes les façons de faire {n} $ avec des pièces de {v} $ et de 1 $.",
+  "head": "premier + second = {n}",
+  "chead": "pièces de {v} $ + pièces de 1 $",
+  "add": "+ ligne",
+  "del": "× ligne",
+  "first": "premier",
+  "gap": "Les lignes sont rangées. Cherche un trou, un doublon ou un mauvais total.",
+  "solution": "{list}"
 }

@@ -1,3 +1,10 @@
 {
-  "label": "Explain It"
+  "label": "Label the Method",
+  "intro": "Nouk’s friend must follow the method from the picture alone.",
+  "description": "Label a picture so a friend can follow the method.",
+  "tens": "Show {a} × {b} by cutting {a} into tens and ones. Fill every label.",
+  "half": "Show {a} × {b} by halving {a} and doubling {b}. Fill every label.",
+  "away": "Show {a} × {b} by taking away: start from a round number. Fill every label.",
+  "bad": "Your friend follows the labels and gets a different array. Check each line.",
+  "solution": "{s}"
 }

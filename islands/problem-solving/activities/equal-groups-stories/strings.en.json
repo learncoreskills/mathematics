@@ -1,3 +1,15 @@
 {
-  "label": "Equal Groups Stories"
+  "label": "Fill the Bags",
+  "intro": "Nouk is packing party bags. Make equal bags!",
+  "description": "Fill bags with equal amounts to solve multiplying and sharing stories.",
+  "goal_grp": "Fill {k} bags with {n} {things} each. How many {of} in all?",
+  "goal_shr": "Share {total} {things} equally into {k} bags. How many in each bag?",
+  "goal_cnt": "Put {total} {things} away, {n} in each bag. How many bags?",
+  "addbag": "+ bag",
+  "delbag": "− bag",
+  "each": "+1 in every bag",
+  "put": "Put one in bag {i}",
+  "take": "Take one from bag {i}",
+  "rows": "Here are equal rows, one row for each bag.",
+  "solution": "{k} bags of {n}: {total} in all."
 }

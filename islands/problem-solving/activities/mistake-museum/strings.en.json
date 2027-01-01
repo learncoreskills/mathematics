@@ -1,4 +1,19 @@
 {
-  "label": "Mistake Museum",
-  "description": "Visit wrong worked lines and hang the right tag on each: sign, place value, carry or unit."
+  "label": "Bug Machine Museum",
+  "intro": "Nouk is the curator. Which machine made the mistake in this exhibit?",
+  "description": "Find the faulty rule behind a wrong answer, then predict what another rule would give.",
+  "goal": "Run the machines and choose the one that gives the wrong answer. Then work out the question by hand.",
+  "exhibit": "Exhibit: {q} in {u}. Right: {r}. Wrong: {w}.",
+  "sign": "Sign flipper",
+  "point": "Point shifter",
+  "carry": "Carry dropper",
+  "unit": "Unit skipper",
+  "predict": "What would the {bug} give for {q} in {u}?",
+  "machine": "That machine gives {out}. The exhibit shows {w}.",
+  "hand": "Right label. Now follow that rule by hand: {rule}",
+  "r_sign": "subtract instead of adding, after converting.",
+  "r_point": "add correctly, then make the result 10 times too big.",
+  "r_carry": "add column by column and forget every carry.",
+  "r_unit": "add the two numbers without converting.",
+  "solution": "It is the {bug}; the other one gives {out}."
 }

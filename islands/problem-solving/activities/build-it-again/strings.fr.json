@@ -1,4 +1,13 @@
 {
-  "label": "Reconstruis la tour",
-  "description": "Construis la tour. Si elle tombe, recommence avec un bloc plus large en bas."
+  "label": "Pas comme ça encore",
+  "intro": "La tour est tombée. Nouk dit : essayons autrement !",
+  "description": "Trouve le nouveau plan qui corrige ce qui a fait tomber la tour.",
+  "goal": "La tour est tombée. Touche le plan qui change ce qui l'a fait tomber.",
+  "plan": "plan {n}",
+  "fall_narrow": "La base est trop petite. Elle tombe pareil.",
+  "fall_big": "Un gros bloc est sur un plus petit. Ça bascule.",
+  "fall_off": "Un bloc dépasse trop. Ça bascule.",
+  "fall_gap": "Il y a un vide sous un bloc. Ça branle et ça tombe.",
+  "fall_round": "Une pièce ronde en bas roule.",
+  "solution": "Cette tour tient."
 }

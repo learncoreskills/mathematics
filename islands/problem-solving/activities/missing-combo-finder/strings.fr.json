@@ -1,3 +1,13 @@
 {
-  "label": "Trouver la combinaison manquante"
+  "label": "Le chercheur de paires",
+  "intro": "La liste de Nouk a des trous. Remplis-les !",
+  "description": "Trouve les paires qui manquent dans une liste.",
+  "goal": "Il manque des paires dans la liste. Touche un trou, puis ses deux parties.",
+  "first": "Première partie",
+  "second": "Deuxième partie",
+  "hole": "Trou {n}",
+  "empty": "vide",
+  "twin": "Une paire est deux fois dans la liste.",
+  "gap": "Il manque encore une paire. Vérifie chaque première partie avec chaque deuxième partie.",
+  "solution": "Il manquait {n} paires."
 }

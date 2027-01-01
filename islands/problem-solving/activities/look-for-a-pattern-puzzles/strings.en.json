@@ -1,4 +1,11 @@
 {
-  "label": "Pattern Puzzles",
-  "description": "Find the pattern in a sequence, then use it to reach a far term."
+  "label": "Grow the Pattern",
+  "intro": "Nouk needs a big stage without building it. Find how the pattern grows!",
+  "description": "Nouk needs a big stage without building it. Find how the pattern grows!",
+  "goal": "How many tiles are in stage {s}?",
+  "stage": "Stage {n}",
+  "tiles": "Tiles at {n}",
+  "pick": "Which rule gives the tiles of stage n?",
+  "solution": "Stage {s} has {v} tiles.",
+  "look": "Count what each new stage adds, then test your rule on stage 1, 2 and 3."
 }

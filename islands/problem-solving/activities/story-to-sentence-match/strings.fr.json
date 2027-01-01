@@ -1,4 +1,9 @@
 {
-  "label": "De l'histoire à l'opération",
-  "description": "Glisse des nombres et des signes pour faire une phrase de nombres qui correspond à l'histoire."
+  "label": "Quelle histoire convient ?",
+  "intro": "Nouk a trois suspects pour un calcul. Quelle histoire convient ?",
+  "description": "Choisis l’histoire qui va avec la phrase numérique.",
+  "goal": "Touche chaque histoire pour l’écouter. Choisis celle qui va avec le calcul.",
+  "join": "Il y a {a} {things}. Il en arrive encore {b}.",
+  "leave": "Il y a {a} {things}. Il y en a {b} qui partent.",
+  "look": "Ton histoire donne ce calcul : {s}."
 }

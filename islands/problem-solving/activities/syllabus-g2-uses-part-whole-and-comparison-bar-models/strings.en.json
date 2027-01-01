@@ -1,3 +1,19 @@
 {
-  "label": "Bar Models"
+  "label": "Draw the Bars",
+  "intro": "Nouk wants a drawing, not a sum. Stretch the bars, then find the hidden number!",
+  "description": "Draw part-whole and comparison bar models for a story.",
+  "goal_sum": "{name} has {a} red {things} and {b} blue {things}. Draw both. How many {of} in all?",
+  "goal_rest": "{name} has {a} {things}. {b} are red, the others are blue. Draw all, then red. How many are blue?",
+  "goal_diff": "{name} has {a} {things}. {other} has {b} {things}. Draw both. What is the difference?",
+  "goal_more": "{name} has {a} {things}. {other} has {b} more. Draw both. How many does {other} have?",
+  "bar1": "Bar 1",
+  "bar2": "Bar 2",
+  "which": "What is unknown?",
+  "total": "Both together",
+  "gap": "The gap",
+  "second": "Bar 2",
+  "tape": "The tape shows {x} and {y}. Check them with the story.",
+  "pick": "The bars match. Which part does the question ask for?",
+  "calc": "The drawing is right. Work out the unknown number again.",
+  "solution": "Bars {x} and {y}; the answer is {n}."
 }

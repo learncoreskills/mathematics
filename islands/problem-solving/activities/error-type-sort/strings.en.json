@@ -1,4 +1,23 @@
 {
-  "label": "Error Type Sort",
-  "description": "Sort wrong worked lines into boxes by the kind of slip they hide."
+  "label": "Error Belt",
+  "intro": "Nouk inspects the belt. Find each slip and box it!",
+  "description": "Find the wrong line in worked answers and name the kind of slip.",
+  "goal": "On each card, tap the first line that goes wrong, then choose its box.",
+  "card": "Card {n}",
+  "sign": "± Sign",
+  "place": "▥ Place value",
+  "carry": "¹ Carry",
+  "unit": "📏 Unit",
+  "ask": "Work out {q}",
+  "temp": "It is {a} degrees. It rises by {b}.",
+  "drop": "It is {a} degrees. It falls by {b}.",
+  "ones": "Ones: {a} + {b} = {s}, write {w}",
+  "tens": "Tens: {a} + {b} = {s}",
+  "result": "Result: {r}",
+  "line": "Line up: {q}",
+  "calc": "Calculate: {q}",
+  "change": "Change: {q}",
+  "redo": "Card {n}, line {l} should be: {fix}",
+  "box": "The line is right. Which kind of slip is it?",
+  "solution": "Check the signs, the columns, the carries and the units."
 }

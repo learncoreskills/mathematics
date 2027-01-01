@@ -1,4 +1,19 @@
 {
-  "label": "Sense Check",
-  "description": "Stamp each answer as sensible or not by comparing with real life."
+  "label": "Stamp or Scrap",
+  "intro": "Nouk bins nonsense. Throw out the answers that cannot be right, and say why!",
+  "description": "Nouk bins nonsense. Throw out the answers that cannot be right, and say why!",
+  "g0": "{a} children, {b} in each car. How many cars are needed?",
+  "g1": "{a} eggs go into boxes of {b}. How many boxes are needed?",
+  "g2": "{a} guests sit {b} to a table. How many tables are needed?",
+  "g3": "A hall has {a} rows of {b} chairs. How many chairs?",
+  "g4": "{a} packs of {b} cards. How many cards?",
+  "g5": "{a} pages, {b} pages a day. How many days to finish?",
+  "g6": "{f} of {a} children walk to school. How many walk?",
+  "g7": "Ribbon: {a} m cut into pieces of {d} m. How many pieces?",
+  "rule": "Tap a reason on every wrong stamp. Keep only the sensible one.",
+  "big": "too big",
+  "small": "too small",
+  "no": "impossible here",
+  "solution": "Only {n} makes sense.",
+  "look": "Estimate first: round the numbers. Can you have part of one?"
 }

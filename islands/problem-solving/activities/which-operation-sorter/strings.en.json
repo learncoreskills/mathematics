@@ -1,3 +1,23 @@
 {
-  "label": "Which Operation Sorter"
+  "label": "Operation Pipeline",
+  "intro": "Nouk's pipe must deliver the answer. Put two machines in the pipe and say why the first one works.",
+  "description": "Choose two operations in order and say why the first one fits.",
+  "goal": "Put two machines in the pipe. Then pick why step 1 works.",
+  "s1": "{name} fills {b} boxes with {a} {things} each. Then {name} finds {c} more.",
+  "q1": "How many in all?",
+  "s2": "{a} {things} are shared equally into {b} bags. Then {c} are taken from one bag.",
+  "q2": "How many stay in that bag?",
+  "s3": "{name} gets {c} more {things} after filling {b} boxes with {a} in each.",
+  "q3": "How many in all?",
+  "s4": "{name} gives away {c} {things} from one of {b} equal bags. The bags were made from {a} {things}.",
+  "q4": "How many stay in that bag?",
+  "s5": "{name} puts {things} into {b} equal bags. But first {name} loses {c} of the {a}.",
+  "q5": "How many go in each bag?",
+  "r_groups": "equal groups",
+  "r_share": "share out",
+  "r_take": "take away",
+  "r_join": "put together",
+  "stop": "The marble stops at machine {n}. Does that step happen in the story?",
+  "reason": "The machines are right. What does step 1 do in the story?",
+  "solution": "{line}: {why}."
 }

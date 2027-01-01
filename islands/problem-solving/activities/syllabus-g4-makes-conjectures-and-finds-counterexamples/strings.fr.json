@@ -1,3 +1,14 @@
 {
-  "label": "Conjectures et contre-exemples"
+  "label": "Devine la règle",
+  "intro": "Nouk a une idée sur cette machine à nombres. Teste-la !",
+  "description": "Donne des nombres à la machine pour trouver sa règle.",
+  "goal": "Les trois règles vont avec la première ligne. Nourris la machine, puis choisis sa règle.",
+  "in": "Entrée",
+  "out": "Sortie",
+  "dial": "Nombre",
+  "feed": "Essayer",
+  "rule": "Règle {i} : {r}",
+  "test": "Teste au moins un nombre avant de décider.",
+  "differ": "Essaie entrée = {x} : ta règle donne {y}, la machine donne {z}.",
+  "solution": "La machine fait {r}."
 }

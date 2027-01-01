@@ -1,3 +1,15 @@
 {
-  "label": "Organised Lists"
+  "label": "Organised Pairs",
+  "intro": "Nouk lists every way the loot was split. Find them all.",
+  "description": "List every pair that makes a total, in an organised way.",
+  "goal": "List every way: first + second = {n}. The first is never bigger than the second.",
+  "goal1": "List every way with no zero: first + second = {n}. The first is never bigger.",
+  "coins": "List every way to make ${n} with ${v} coins and $1 coins.",
+  "head": "first + second = {n}",
+  "chead": "${v} coins + $1 coins",
+  "add": "+ row",
+  "del": "× row",
+  "first": "first",
+  "gap": "The rows are sorted. Look for a missing step, a double or a wrong total.",
+  "solution": "{list}"
 }

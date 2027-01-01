@@ -1,3 +1,18 @@
 {
-  "label": "Which Bar Fits"
+  "label": "Bar Line-up",
+  "intro": "Three bar pictures stand in the line-up. Which one did it?",
+  "description": "Pick the bar model that fits a story and place the question mark.",
+  "goal_sum": "{name} has {a} red and {b} blue {things}. How many in all?",
+  "goal_part": "{name} has {a} {things}. {b} are red, the others are blue. How many are blue?",
+  "goal_diff": "{name} has {a} {things}. {other} has {b} {things}. How many more {of} does {name} have?",
+  "goal_more": "{name} has {a} {things}. {other} has {b} more. How many does {other} have?",
+  "pick": "Tap the bar picture that fits.",
+  "place": "Then tap where the ? goes.",
+  "picture": "Picture {n}",
+  "spot": "Place {n}",
+  "none": "Pick a picture first.",
+  "asks_add": "That picture asks for {x} and {y} put together. Does the story?",
+  "asks_take": "That picture asks what is left from {x} after {y}. Does the story?",
+  "spotwrong": "The picture fits. The ? goes on the number we do not know.",
+  "solution": "Picture {n} fits the story."
 }

@@ -1,3 +1,11 @@
 {
-  "label": "Combien de combinaisons ?"
+  "label": "Les fils des paires",
+  "intro": "Nouk relie chaque chose de gauche à chaque chose de droite. Attache les fils, puis compte !",
+  "description": "Relie toutes les paires possibles avec des fils, puis compte-les.",
+  "goal": "Attache un fil pour chaque façon de choisir une chose à gauche et une à droite. Puis écris combien.",
+  "left": "Chose de gauche {n}",
+  "right": "Chose de droite {n}",
+  "one": "Regarde une chose de gauche à la fois. Il faut {r} fils à chacune.",
+  "count": "Les fils sont bons. Compte-les encore.",
+  "solution": "{l} fois {r} : {n} paires."
 }

@@ -1,3 +1,13 @@
 {
-  "label": "Expliquer et comparer des méthodes"
+  "label": "Méthode en désordre",
+  "intro": "Le témoin de Nouk a raconté la méthode dans le désordre. Mets les étapes en ordre et dis pourquoi ça marche.",
+  "description": "Mets les étapes d’une multiplication en ordre et dis pourquoi la méthode marche.",
+  "goal": "Mets en ordre les étapes de {a} × {b}. Puis dis pourquoi la première étape est permise.",
+  "double": "{a} est le double de {h}",
+  "w_split": "On peut décomposer un nombre et multiplier chaque partie.",
+  "w_double": "La moitié d’un facteur, puis le double du produit.",
+  "w_comp": "On multiplie un nombre voisin, puis on enlève les groupes en trop.",
+  "early": "Regarde l’étape {n} : elle utilise un nombre pas encore trouvé.",
+  "why": "L’ordre marche. Pourquoi peut-on commencer ainsi ?",
+  "solution": "{list}"
 }

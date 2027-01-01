@@ -1,3 +1,16 @@
 {
-  "label": "Two Ways Compare"
+  "label": "Method Race",
+  "intro": "Two runners solve the same sum. Find the answer, then say who took fewer hops and why.",
+  "description": "Compare two calculation methods by counting their hops.",
+  "goal": "Work out {sum}. Who used fewer hops? Pick why.",
+  "a": "Runner A",
+  "b": "Runner B",
+  "same": "same",
+  "r_bigger": "bigger jumps",
+  "r_small": "smaller jumps",
+  "r_start": "bigger start",
+  "r_equal": "same number of hops",
+  "hops": "The hops are numbered. Count them for each runner.",
+  "val": "Check the sum, and why that runner has fewer hops.",
+  "solution": "The answer is {v}. A: {x} hops, B: {y} hops."
 }

@@ -1,4 +1,21 @@
 {
   "label": "Story Detective",
-  "description": "Work out what kind of story it is: join, take away, part and whole, or compare."
+  "intro": "Nouk stamps case files. What happens in each story?",
+  "description": "Find the clue sentence and the kind of story.",
+  "goal": "Tap the part that tells what happens. Then stamp a badge.",
+  "join": "joining",
+  "leave": "leaving",
+  "part": "two parts",
+  "compare": "comparing",
+  "look": "Watch the story, then look at your badge.",
+  "join0": "{name} has {a} {things}.|{name} gets {b} more.|How many now?",
+  "join1": "{a} {things} are on the table.|{name} brings {b} more.|How many are there?",
+  "join2": "{name} keeps {a} {things}.|Then a friend hands over {b}.|What is the number now?",
+  "leave0": "{name} has {a} {things}.|{name} gives {b} away.|How many now?",
+  "leave1": "{a} {things} are on the table.|{b} fall off.|How many are there?",
+  "leave2": "{name} had {a} {things} altogether.|Then {name} gave {b} to a friend.|What is the number now?",
+  "part0": "{name} opens a box.|It holds {a} red and {b} blue {things}.|How many are in the box?",
+  "part1": "{name} looks at a shelf.|{a} {things} are big and {b} are small.|How many are on the shelf?",
+  "compare0": "{name} has {a} {things}.|{other} has {b}.|How many more does {name} have than {other}?",
+  "compare1": "{name} has {a} {things}.|{other} has {b}.|How many fewer does {other} have than {name}?"
 }

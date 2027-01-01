@@ -1,3 +1,14 @@
 {
-  "label": "Fraction Bar Story"
+  "label": "Whole from Part",
+  "intro": "Nouk found only part of the map. Find the rest!",
+  "description": "Find one part of a bar, then the whole.",
+  "goal_whole": "{k} of the {d} equal parts are lit: together {t}. Find one part, then the whole.",
+  "goal_rest": "{k} of the {d} equal parts are lit: together {t}. Find one part, then the unlit amount.",
+  "goal_one": "1 of the {d} equal parts is lit: it holds {t}. Say what one part is worth, then the whole.",
+  "splitone": "One part is lit, so it is worth {t}. Then count all {d} parts.",
+  "unit": "One part:",
+  "whole": "Whole:",
+  "rest": "Unlit:",
+  "split": "The lit total {t} splits into {k} equal parts. Then count all {d} parts.",
+  "solution": "One part is {u}; the answer is {r}."
 }

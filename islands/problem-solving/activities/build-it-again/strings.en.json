@@ -1,4 +1,13 @@
 {
-  "label": "Build It Again",
-  "description": "Build the tower. If it falls, build it again with a wider block at the bottom."
+  "label": "Not That Way Again",
+  "intro": "The tower fell. Nouk says: let's try another way!",
+  "description": "Find the new plan that fixes what made the tower fall.",
+  "goal": "The tower fell. Tap the plan that changes what made it fall.",
+  "plan": "plan {n}",
+  "fall_narrow": "The bottom is too small. It falls the same way.",
+  "fall_big": "A big block is on a smaller one. It tips over.",
+  "fall_off": "A block sticks out too far. It tips over.",
+  "fall_gap": "There is a gap under a block. It wobbles and falls.",
+  "fall_round": "A round piece at the bottom rolls away.",
+  "solution": "This tower stands."
 }

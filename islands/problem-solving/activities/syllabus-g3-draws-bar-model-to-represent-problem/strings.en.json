@@ -1,3 +1,14 @@
 {
-  "label": "Bar Models for Word Problems"
+  "label": "Bar Fixer",
+  "intro": "Nouk's sketch artist was careless. Fix the wrong bar, then answer.",
+  "description": "Repair a wrong bar drawing, then solve the problem.",
+  "goal": "Fix the wrong bar. Then type how many more {name} has.",
+  "goal3": "Fix the wrong bar. Then type how many {other} has.",
+  "has": "{name} has {a} {things}.",
+  "has2": "{other} has {b} {things}.",
+  "fewer": "{other} has {d} fewer than {name}.",
+  "scale": "One square is {u}.",
+  "look": "Count the squares on each bar with the scale under it.",
+  "val": "The bars are right now. Work out the number again.",
+  "solution": "The bars are {a} and {b}. The answer is {v}."
 }

@@ -1,4 +1,16 @@
 {
   "label": "Histoire en barres de cubes",
-  "description": "Construis une barre de cubes en deux parties qui montre l'histoire."
+  "intro": "Nouk dessine l’histoire avec des cubes. Construis-la !",
+  "description": "Construis une barre de cubes qui montre l’histoire.",
+  "goal": "Montre l’histoire avec des cubes. Touche un cube pour le barrer.",
+  "goal_cmp": "Des cubes rouges pour {name}, des bleus pour {other}.",
+  "join": "{name} a {a} {things}.|{name} en reçoit encore {b}.",
+  "leave": "{name} a {a} {things}.|{name} en donne {b}.",
+  "both": "{name} a {a} {things}.|{name} en reçoit encore {b}.|Puis {name} en donne {c}.",
+  "cmp": "{name} a {a} {things}.|{other} a {b} {things}.",
+  "red": "cube rouge",
+  "blue": "cube bleu",
+  "cube": "cube",
+  "crossed": "barré",
+  "look": "Compare tes cubes avec l’histoire, un par un."
 }

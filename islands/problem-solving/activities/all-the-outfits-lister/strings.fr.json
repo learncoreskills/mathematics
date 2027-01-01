@@ -1,3 +1,11 @@
 {
-  "label": "Tous les costumes"
+  "label": "Les serrures à pièces",
+  "intro": "Les serrures de Nouk s’ouvrent avec des pièces dont la somme fait le nombre.",
+  "description": "Ouvre chaque serrure avec les bonnes pièces, ou dis qu’aucune ne convient.",
+  "goal": "Donne à chaque serrure exactement {m} pièces (on peut répéter) qui font son nombre. Si c’est impossible, touche ✗.",
+  "none": "✗ Impossible",
+  "coin": "pièce de {v}",
+  "lock": "serrure {t}",
+  "near": "Serrure {t} : essaie chaque pièce avec chaque pièce. Les totaux les plus proches sont {s}.",
+  "solution": "{s}"
 }

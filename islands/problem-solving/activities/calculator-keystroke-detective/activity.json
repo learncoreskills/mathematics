@@ -1,15 +1,29 @@
 {
   "id": "calculator-keystroke-detective",
-  "version": "2.0.0",
+  "version": "3.0.0",
   "interfaceVersion": 1,
-  "format": "choice",
+  "format": "game",
   "grade": "G5",
   "competencyIds": [
     "math.mathematical-reasoning.uses-calculator-correctly-checks-estimate"
   ],
   "tiers": [
     1,
-    2
+    2,
+    3
   ],
-  "icon": "🧮"
+  "icon": "🧮",
+  "defaults": {
+    "questionCount": 10
+  },
+  "estimatedMinutes": 7,
+  "game": {
+    "protocol": 1,
+    "world": "puzzleton",
+    "variant": "g5",
+    "languages": [
+      "en",
+      "fr"
+    ]
+  }
 }

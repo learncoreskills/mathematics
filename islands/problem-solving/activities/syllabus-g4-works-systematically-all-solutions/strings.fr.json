@@ -1,3 +1,15 @@
 {
-  "label": "Trouver toutes les solutions"
+  "label": "Tous les arrangements",
+  "intro": "Nouk veut toutes les paires de pièces différentes, sans jumelles.",
+  "description": "Construis toutes les paires de pièces différentes et compte-les.",
+  "same": "Fais toutes les paires différentes avec les pièces {c}. La même pièce peut servir deux fois. Puis tape leur nombre.",
+  "diff": "Fais toutes les paires différentes avec les pièces {c}. Prends deux pièces différentes. Puis tape leur nombre.",
+  "merge": "Fusionner les jumelles",
+  "count": "Nombre de paires :",
+  "pick": "pièce de {v}",
+  "twin": "Jumelles : {p} est là deux fois. 2 + 5 et 5 + 2, c’est la même paire.",
+  "hole": "Un trou dans le motif : il manque une paire avec {v}.",
+  "extra": "Une paire ne respecte pas la règle : enlève-la.",
+  "num": "Tu as les paires. Compte-les maintenant.",
+  "solution": "{s} : {n} paires."
 }

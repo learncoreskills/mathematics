@@ -1,3 +1,15 @@
 {
-  "label": "Modèles en barres"
+  "label": "Trois façons de lire",
+  "intro": "Nouk veut trois phrases d’un seul témoin : fraction, rapport et pourcentage !",
+  "description": "Nouk veut trois phrases d’un seul témoin : fraction, rapport et pourcentage !",
+  "goal": "Remplis toutes les étiquettes sur cette barre.",
+  "goal_shade": "{p} de la barre est colorié. Colorie, puis remplis les étiquettes.",
+  "top": "Fraction : haut",
+  "bottom": "bas",
+  "shaded": "Colorié",
+  "plain": "blanc",
+  "percent": "Pourcent",
+  "read": "Fraction = colorié ÷ toutes les parts. Rapport = colorié : blanc.",
+  "solution": "{f}, {r}, {p}.",
+  "look": "Compte toutes les parts, puis les coloriées et les blanches."
 }
