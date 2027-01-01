@@ -1,3 +1,7 @@
 {
-  "label": "Adding Several 2-Digit Numbers"
+  "label": "Find the Fourth",
+  "intro": "Mossu lost a tag. The chest opens when the tags add up to its number.",
+  "description": "Find the missing number in a sum of several two-digit numbers.",
+  "goal": "The tags add up to {t}. What number is on the missing tag?",
+  "why": "Add all the tags in a column: they make {s}, not {t}."
 }

@@ -1,3 +1,17 @@
 {
-  "label": "Column and Blocks Link"
+  "label": "Column Meets Blocks",
+  "intro": "For each column, choose what the blocks must do.",
+  "description": "Link the column sum to the block moves.",
+  "goal": "Which block move does each column of {s} need?",
+  "ones": "Ones column",
+  "tens": "Tens column",
+  "ok": "No trade",
+  "trade10": "10 ones → 1 ten",
+  "open10": "Break 1 ten",
+  "trade100": "10 tens → 1 hundred",
+  "open100": "Break 1 hundred",
+  "hint": "Look at the {c}: compare the digits, then choose again.",
+  "cons": "ones column",
+  "ctens": "tens column",
+  "moved": "Your move on the mat:"
 }

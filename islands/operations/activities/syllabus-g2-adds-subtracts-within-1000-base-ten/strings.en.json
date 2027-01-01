@@ -1,3 +1,7 @@
 {
-  "label": "Base-Ten Models to 1,000"
+  "label": "Missed Trade",
+  "intro": "Mossu forgot to trade! Tidy the blocks and write the true number.",
+  "description": "Trade ten blocks for one bigger block and read the number.",
+  "goal": "Trade the tens, then write the number the blocks show.",
+  "hint": "Ten in one place make one in the next place. Look at the tidy stacks."
 }

@@ -1,3 +1,9 @@
 {
-  "label": "Tuiles de la méthode en grille"
+  "label": "Les tuiles du pont",
+  "intro": "Carrelle les deux parties du pont, puis additionne.",
+  "description": "Découpe une multiplication en dizaines et unités, pose les tuiles et additionne.",
+  "goal": "Carrelle {e} : pose une tuile dans chaque case, puis tape le total.",
+  "tray": "Tuiles",
+  "rods": "Le pont fait {t} barres et {o} cubes de large, sur {b} rangées.",
+  "look": "Multiplie les côtés de chaque case, puis additionne les deux."
 }

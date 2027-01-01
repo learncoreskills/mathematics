@@ -1,3 +1,9 @@
 {
-  "label": "Add & Subtract with Regrouping"
+  "label": "Column Carry Cove",
+  "intro": "Work out the sum on Mossu's tide board, column by column.",
+  "description": "Add and subtract two-digit numbers in columns.",
+  "goal": "Work out {e} in columns. Dashed boxes are for carries and opened tens.",
+  "carry": "Ones: {x} + {y} = {s}. Ten ones make a new ten.",
+  "trade": "Ones: you cannot take {y} from {x}. Open a ten first.",
+  "plain": "No trade is needed in the ones. Check each column."
 }

@@ -1,4 +1,14 @@
 {
   "label": "Échange et vérifie les tours",
-  "description": "Construis deux tours de cubes, échange-les et vois que le total reste le même."
+  "intro": "Construis deux tours avec les blocs échangés et compare leur hauteur.",
+  "goal_add": "Construis les deux tours. Sont-elles de même hauteur ou différentes ?",
+  "goal_guess": "Construis la première tour. Quelle sera la hauteur de la tour échangée ? Pareil ou différent ?",
+  "goal_minus": "Enlève, puis échange. Donne la hauteur de la première tour. Pareil ou différent ?",
+  "block": "bloc de {n}",
+  "height": "Hauteur de {s}",
+  "same": "Même hauteur",
+  "diff": "Différentes",
+  "clue": "Compte les blocs de chaque tour : {a} et {b}, puis {b} et {a}.",
+  "clue_minus": "On peut enlever {b} de {a}, mais on ne peut pas enlever {a} de {b}.",
+  "description": "Construis deux tours avec les blocs échangés et compare leur hauteur."
 }

@@ -1,3 +1,15 @@
 {
-  "label": "Partager les restes"
+  "label": "Distribue les barres",
+  "intro": "Partage les barres et les cubes entre les plateaux.",
+  "description": "Distribue dizaines et unités, casse une barre au besoin et compte le reste.",
+  "goal": "Partage {n} entre {d} plateaux. Combien chacun, et combien reste-t-il ?",
+  "heap": "À distribuer : {t} barres, {o} cubes",
+  "tray": "Plateau {n}",
+  "rod": "Donner une barre de dix au plateau {n}",
+  "cube": "Donner un cube au plateau {n}",
+  "break": "Casser une barre",
+  "reset": "Recommencer",
+  "each": "Chacun :",
+  "left": "Reste :",
+  "look": "Tous les plateaux ont la même chose. Compte un plateau et le reste."
 }

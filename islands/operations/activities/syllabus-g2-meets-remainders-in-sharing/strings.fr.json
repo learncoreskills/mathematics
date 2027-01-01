@@ -1,3 +1,13 @@
 {
-  "label": "Qu'est-ce qui reste ?"
+  "label": "Rien ne reste ?",
+  "intro": "Quelles tailles de groupes utilisent tous les coquillages ?",
+  "description": "Essaie des tailles de groupes et coche celles qui ne laissent aucun reste.",
+  "goal": "{n} coquillages. Coche chaque taille de groupe qui ne laisse rien.",
+  "goal_guess": "{n} coquillages. Réfléchis d'abord : coche chaque taille qui ne laisse rien.",
+  "shells": "{n} coquillages",
+  "groups": "Groupes de {k}",
+  "mark": "Cocher",
+  "mark_k": "Cocher les groupes de {k}",
+  "has_left": "Les groupes de {k} laissent des coquillages.",
+  "missed": "Regarde les groupes de {k} : rien ne reste."
 }

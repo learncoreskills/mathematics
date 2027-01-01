@@ -1,3 +1,10 @@
 {
-  "label": "Ten Frame Facts Puzzle"
+  "label": "Frame Jigsaw",
+  "intro": "Match each ten-frame with its number sentence.",
+  "description": "Match ten-frame pictures with addition and subtraction sentences.",
+  "goal": "Tap a picture, then its sentence. Place all four.",
+  "goal_gap": "Tap a picture, then its sentence with the missing number. One sentence stays empty.",
+  "piece_add": "{a} dots and {b} diamonds",
+  "piece_take": "{a} dots, {b} crossed out",
+  "why": "Count the dots. Diamonds are added; crosses are taken away."
 }

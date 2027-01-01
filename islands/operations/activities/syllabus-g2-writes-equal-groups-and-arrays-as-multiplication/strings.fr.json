@@ -1,3 +1,11 @@
 {
-  "label": "Groupes égaux et tableaux"
+  "label": "Verse en rangées",
+  "intro": "Verse les paniers en rangées et choisis la multiplication.",
+  "goal": "Verse chaque panier sur le plateau, puis choisis la phrase des rangées.",
+  "goal_fix": "Un panier est différent. Corrige-le d'abord, puis verse tout et choisis la phrase.",
+  "basket": "Panier {n}",
+  "again_tip": "Vider le plateau",
+  "why": "Compte : combien de rangées, puis combien dans chaque rangée.",
+  "tipall": "Chaque rangée doit avoir le même nombre. Verse tous les paniers.",
+  "description": "Verse les paniers en rangées et choisis la multiplication."
 }

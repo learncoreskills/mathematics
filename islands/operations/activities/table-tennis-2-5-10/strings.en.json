@@ -1,3 +1,9 @@
 {
-  "label": "Table Tennis"
+  "label": "Return the Serve",
+  "intro": "Mossu serves a fact with a gap. Pick the division that finds it.",
+  "description": "Use division to find a missing factor.",
+  "goal": "Which paddle undoes the times? Then type the number.",
+  "paddle": "Paddle",
+  "quotient": "The missing number",
+  "hint": "{s}: split {p} into rows of {a} and count the rows."
 }

@@ -1,3 +1,9 @@
 {
-  "label": "Arrays: 3 x 5 = 5 x 3"
+  "label": "Matching Turned Arrays",
+  "intro": "Find the arrays that are the same one turned around.",
+  "goal": "Tap two cards to pair each array with its turned twin.",
+  "goal_stray": "Pair the turned twins. One card has no twin: leave it alone.",
+  "card": "{r} rows of {c}",
+  "why": "Turn one card: it must cover the other exactly. The same total is not enough.",
+  "description": "Find the arrays that are the same one turned around."
 }

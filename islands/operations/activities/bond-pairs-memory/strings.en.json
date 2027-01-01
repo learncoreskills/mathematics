@@ -1,4 +1,7 @@
 {
-  "label": "Bond Pairs Memory",
-  "description": "Flip dot cards and find the two that make 10."
+  "label": "Bond Ladder Climb",
+  "intro": "Give every rung of the lighthouse ladder its partner to make 10.",
+  "goal": "Each rung needs a partner. Make 10 on every rung, then check.",
+  "clue": "Look at the frame: count the empty places to make 10.",
+  "description": "Give every rung of the lighthouse ladder its partner to make 10."
 }

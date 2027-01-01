@@ -1,3 +1,13 @@
 {
-  "label": "Check Subtraction with Addition"
+  "label": "Add It Back Scales",
+  "intro": "Mossu is not sure about the subtraction. Add back to check it.",
+  "description": "Check a subtraction with an addition.",
+  "goal": "Is {claim} right? Put two cards on the scale, add them, then keep or fix.",
+  "cards": "Number cards",
+  "pan": "Scale pan",
+  "sum": "Sum",
+  "keep": "Keep",
+  "fix": "Fix",
+  "real": "Right answer",
+  "why": "{c} + {b} = {s}. The sum must give back {a}."
 }

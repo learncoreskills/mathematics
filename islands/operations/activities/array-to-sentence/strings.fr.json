@@ -1,3 +1,12 @@
 {
-  "label": "De la matrice à la phrase"
+  "label": "Étire le filet",
+  "intro": "Étire le filet de Mossu pour que les poissons suivent la phrase.",
+  "description": "Construire un quadrillage qui correspond à une multiplication.",
+  "goal": "Fais correspondre le filet à la phrase.",
+  "times": "Fais un filet pour {r} × {c} : {r} rangées de {c}.",
+  "words": "Fais un filet de {r} rangées de {c} poissons.",
+  "plus": "Fais un filet pour {s} : une rangée par nombre.",
+  "rows": "Rangées",
+  "cols": "Dans chaque rangée",
+  "hint": "Ton filet montre {s}. Chaque rangée est un nombre."
 }

@@ -1,3 +1,10 @@
 {
-  "label": "Diviser avec la multiplication"
+  "label": "Le cadran mystère",
+  "intro": "Tourne la machine pour trouver le nombre qui manque.",
+  "description": "Divise en cherchant le nombre manquant d'une multiplication.",
+  "goal": "{e}. Règle le nombre manquant, puis tape {d}.",
+  "goal_div": "{e}. Pense à une multiplication, puis tape la réponse.",
+  "groups": "Groupes",
+  "look": "Compte ce que font les groupes de {a}. Il faut {p}.",
+  "crank": "Tourne le cadran : combien de groupes de {a} font {p} ?"
 }

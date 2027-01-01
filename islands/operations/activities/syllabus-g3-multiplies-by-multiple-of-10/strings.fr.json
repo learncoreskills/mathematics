@@ -1,3 +1,16 @@
 {
-  "label": "Multiplier par des multiples de 10"
+  "label": "Glisse vers les dizaines",
+  "intro": "Sers-toi du petit calcul, puis fais glisser les chiffres d'un rang.",
+  "description": "Multiplie par des dizaines avec un calcul connu en décalant les chiffres d'un rang.",
+  "goal": "{e} : tape le petit calcul, pousse les chiffres, puis tape la grande réponse.",
+  "goal_gap": "{e} : trouve d'abord le petit nombre manquant, puis le grand.",
+  "th": "M",
+  "h": "C",
+  "t": "D",
+  "o": "U",
+  "push": "Pousser",
+  "back": "Revenir",
+  "fact": "Petit calcul : {e}",
+  "rods": "{a} groupes de {k} barres font {p} barres. Chaque barre vaut dix.",
+  "look": "Les dizaines valent dix fois les unités : chaque chiffre avance d'un rang."
 }

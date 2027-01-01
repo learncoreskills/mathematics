@@ -1,3 +1,10 @@
 {
-  "label": "Addition et soustraction : l'ordre compte ?"
+  "label": "La machine à échanger",
+  "intro": "La machine de Mossu échange les deux caisses. Le résultat reste-t-il le même ?",
+  "description": "Trouve quand échanger les nombres garde le même résultat.",
+  "goal": "La machine échange les deux nombres. Range chaque carte : même résultat ou résultat changé ?",
+  "same": "Pareil",
+  "changed": "Changé",
+  "short": "pas assez à enlever",
+  "why": "Regarde les deux ordres de chaque carte."
 }

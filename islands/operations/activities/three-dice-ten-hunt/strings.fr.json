@@ -1,4 +1,8 @@
 {
-  "label": "Chasse au dix, trois dés",
-  "description": "Regarde trois dés, trouve la paire qui fait 10 ou 5, puis donne le total."
+  "label": "Le dé caché",
+  "intro": "Deux dés font dix : trouve celui qui est caché.",
+  "goal": "Les trois dés font {n}. Mets les points manquants sur le dé en pointillé.",
+  "pips": "Points",
+  "clue": "Deux des dés font 10. Compte à partir de 10 jusqu'à {n}.",
+  "description": "Deux dés font dix : trouve celui qui est caché."
 }

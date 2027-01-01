@@ -1,4 +1,9 @@
 {
   "label": "Fact Family Houses",
-  "description": "Put the two adding facts and the two taking-away facts of a trio in their rooms."
+  "intro": "Write the two adding and two taking away facts of one family.",
+  "goal": "Fill every window with a different fact of this house.",
+  "goal_hidden": "One roof number is hidden. Find it and fill every window with a different fact.",
+  "erase": "Erase",
+  "clue": "Look at window {i}. This family is {a} and {b}.",
+  "description": "Write the two adding and two taking away facts of one family."
 }

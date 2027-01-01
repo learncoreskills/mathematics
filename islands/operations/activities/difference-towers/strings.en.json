@@ -1,4 +1,11 @@
 {
   "label": "Difference Towers",
-  "description": "Line two towers up and move the cubes sticking out to find the difference."
+  "intro": "Level the two towers to find the difference.",
+  "goal": "Add blocks to the short tower until it is level. How many did you add?",
+  "towers": "Towers of {a} and {b} blocks",
+  "add": "Add block",
+  "remove": "Remove block",
+  "how": "Blocks added",
+  "clue": "The blocks pair up. Count the red ones with no partner.",
+  "description": "Level the two towers to find the difference."
 }

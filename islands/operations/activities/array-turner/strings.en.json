@@ -1,4 +1,13 @@
 {
   "label": "Array Turner",
+  "intro": "Turn the shells around and see what changes and what stays.",
+  "goal": "Turn the shells. Set the new rows and columns, then type the total.",
+  "goal_mind": "Imagine the crate turned. Set the new rows and columns, then type the total.",
+  "turn": "Turn",
+  "rows": "Rows",
+  "cols": "Columns",
+  "shells": "{r} rows of {c} shells",
+  "why": "Turned, each old column becomes a row.",
+  "why_total": "Count the rows one at a time: the turn keeps every shell.",
   "description": "Build a dot array, turn it around, and see the total stays the same."
 }

@@ -1,3 +1,10 @@
 {
-  "label": "Multiplication & Division: Order Matters?"
+  "label": "Mirror Grid",
+  "intro": "Find the mirror fact in the water to fill each unknown.",
+  "description": "Use turned multiplication facts, and spot the divisions that have no mirror.",
+  "goal": "For each one, tap the square that helps, then type the answer. If nothing helps, tap No mirror.",
+  "none": "No mirror",
+  "erase": "Erase",
+  "turned": "{e}: look for the same two numbers the other way round.",
+  "broken": "{e}: the smaller number cannot be shared this way, so there is no mirror."
 }

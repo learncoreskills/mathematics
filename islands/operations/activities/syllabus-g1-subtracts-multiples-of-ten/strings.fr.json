@@ -1,3 +1,12 @@
 {
-  "label": "Soustraire des dizaines"
+  "label": "Enlève les barres",
+  "intro": "Enlève des barres de dix du quai pour soustraire des dizaines.",
+  "goal": "Le quai porte {a}. Mets {b} sur le chariot, puis écris ce qui reste.",
+  "rod": "barre de dix",
+  "cube": "un cube",
+  "dock": "Sur le quai",
+  "cart": "Sur le chariot",
+  "left": "Ce qui reste",
+  "clue": "Il y avait {t} barres et {r} s'en vont. Compte les barres restantes par dix, puis les cubes.",
+  "description": "Enlève des barres de dix du quai pour soustraire des dizaines."
 }

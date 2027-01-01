@@ -1,4 +1,8 @@
 {
   "label": "Dix contre des unités",
+  "intro": "Casse une barre en dix cubes quand il le faut, puis enlève.",
+  "goal": "La caisse contient {a}. Enlève {b}, puis écris ce qui reste.",
+  "ask": "Reste :",
+  "why": "Les unités d'abord : casse une barre s'il manque des cubes. Enlève {o} cubes et {t} barres.",
   "description": "Échange 10 unités contre une dizaine, ou casse une dizaine, pour additionner et enlever avec des blocs."
 }

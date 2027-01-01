@@ -1,3 +1,10 @@
 {
-  "label": "Multiplication posée"
+  "label": "Empile les parties",
+  "intro": "Multiplie les unités et les dizaines, puis empile.",
+  "description": "Écris chaque partie d'une multiplication à deux chiffres, puis additionne.",
+  "goal": "{e} : tape les deux produits partiels, puis le total.",
+  "part": "Partie :",
+  "total": "Total :",
+  "and": "et",
+  "look": "Multiplie les unités, puis les dizaines entières. Additionne les deux caisses."
 }

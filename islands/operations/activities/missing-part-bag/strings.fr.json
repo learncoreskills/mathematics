@@ -1,3 +1,12 @@
 {
-  "label": "Le sac de la partie manquante"
+  "label": "Le sac de la partie manquante",
+  "intro": "Trouve combien d'objets sont encore dans le sac.",
+  "goal": "Le sac en avait {n}. Certains sont tombés. Mets des jetons sur le sac pour ceux restés dedans.",
+  "goal_look": "Le sac en avait {n}. Regarde ce qui est tombé, cache-le, puis trouve ce qui reste dedans.",
+  "bag": "Sac de {n}",
+  "less": "Enlever un jeton",
+  "more": "Ajouter un jeton",
+  "hide": "Cacher ou revoir",
+  "clue": "Dehors {o} et dedans {i} font {s}, mais l'étiquette dit {n}.",
+  "description": "Trouve combien d'objets sont encore dans le sac."
 }

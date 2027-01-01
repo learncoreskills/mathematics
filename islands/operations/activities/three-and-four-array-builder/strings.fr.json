@@ -1,3 +1,13 @@
 {
-  "label": "Construire des tableaux de trois et de quatre"
+  "label": "Remplis le pont",
+  "intro": "Couvre le pont avec des bandes, puis dis combien tu en as utilisé.",
+  "description": "Couvre un pont avec des bandes de trois ou quatre carrés et compte les bandes.",
+  "goal": "Le pont a {n} carrés. Chaque bande en a {s}. Combien de bandes le couvrent ?",
+  "goal_pick": "Le pont a {n} carrés. Choisis des bandes qui tombent juste. Combien de bandes ?",
+  "deck": "Pont de {n} carrés",
+  "strip": "Bandes de {s}",
+  "lay": "Poser une bande",
+  "lift": "Retirer une bande",
+  "over": "Une bande dépasse. Essaie l'autre taille.",
+  "count": "Tous les carrés sont couverts. Compte les bandes."
 }

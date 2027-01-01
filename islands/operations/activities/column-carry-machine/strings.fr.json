@@ -1,3 +1,11 @@
 {
-  "label": "La machine à retenues"
+  "label": "Au plus près de la cible",
+  "intro": "Charge les quatre caisses de chiffres pour faire deux nombres. Vise le drapeau.",
+  "description": "Forme deux nombres à deux chiffres dont la somme est la plus proche de la cible.",
+  "goal": "Forme deux nombres dont la somme est la plus proche possible de {t}.",
+  "goal_over": "Forme deux nombres dont la somme dépasse {t} de très peu.",
+  "goal_under": "Forme deux nombres dont la somme reste juste en dessous de {t}.",
+  "slot": "Place {n}",
+  "why": "Ton total est {s} : un écart de {g}. Un meilleur chargement n'a qu'un écart de {best}.",
+  "side": "Ton total {s} est du mauvais côté de {t}."
 }

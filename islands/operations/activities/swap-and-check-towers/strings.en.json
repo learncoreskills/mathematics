@@ -1,4 +1,14 @@
 {
   "label": "Swap and Check Towers",
-  "description": "Build two cube towers, swap them, and see the total stays the same."
+  "intro": "Build two towers with the blocks swapped and compare their height.",
+  "goal_add": "Build both towers. Are they the same height or different?",
+  "goal_guess": "Build the first tower. How high will the swapped one be? Same or different?",
+  "goal_minus": "Take away, then swap. Type the first tower's height. Same or different?",
+  "block": "block of {n}",
+  "height": "Height of {s}",
+  "same": "Same height",
+  "diff": "Different",
+  "clue": "Count the blocks in each tower: {a} and {b}, then {b} and {a}.",
+  "clue_minus": "You can take {b} from {a}, but you cannot take {a} from {b}.",
+  "description": "Build two towers with the blocks swapped and compare their height."
 }

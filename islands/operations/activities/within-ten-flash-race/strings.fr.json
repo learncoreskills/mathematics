@@ -1,4 +1,8 @@
 {
-  "label": "Course éclair jusqu'à dix",
-  "description": "Réponds vite à des sommes et des différences jusqu'à 10 sur un cadre de dix, sans chronomètre."
+  "label": "Les bateaux du plus grand",
+  "intro": "Compare les réponses sur les voiles. Sans chronomètre.",
+  "description": "Compare des sommes et des différences jusqu'à 10 et choisis la plus grande.",
+  "goal": "Pour chaque paire, touche le bateau au plus grand résultat, ou pareil.",
+  "same": "pareil",
+  "why": "Compte les coquillages de chaque bateau."
 }

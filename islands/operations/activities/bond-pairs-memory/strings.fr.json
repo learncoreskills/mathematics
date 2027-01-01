@@ -1,4 +1,7 @@
 {
-  "label": "Mémoire des paires à 10",
-  "description": "Retourne des cartes à points et trouve les deux qui font 10."
+  "label": "L'échelle des paires",
+  "intro": "Donne à chaque barreau de l'échelle du phare son partenaire pour faire 10.",
+  "goal": "Chaque barreau a besoin d'un partenaire. Fais 10 sur chaque barreau, puis vérifie.",
+  "clue": "Regarde le cadre : compte les places vides pour faire 10.",
+  "description": "Donne à chaque barreau de l'échelle du phare son partenaire pour faire 10."
 }

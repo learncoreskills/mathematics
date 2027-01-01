@@ -1,3 +1,8 @@
 {
-  "label": "Rangées et comptage par bonds"
+  "label": "Touche les rangées",
+  "intro": "Touche rangée après rangée et compte les noix de coco par bonds.",
+  "description": "Compte des rangées de noix de coco par bonds de 2, 5 ou 10.",
+  "goal": "Chaque rangée a {n} noix de coco. Touche les rangées dans l'ordre, puis écris combien en tout.",
+  "row": "Rangée {n}",
+  "why": "Avance de {n} à chaque rangée."
 }

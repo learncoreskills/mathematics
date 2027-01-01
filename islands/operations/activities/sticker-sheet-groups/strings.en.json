@@ -1,4 +1,12 @@
 {
   "label": "Sticker Sheet Groups",
-  "description": "Put the same number of stickers on every sheet and write it as repeated addition."
+  "intro": "Count equal groups of stickers and write them two ways.",
+  "description": "Write equal groups of stickers as repeated addition and as times.",
+  "goal": "Write the stickers as an addition, then as a times sentence.",
+  "goal_hide": "Look well, the stickers hide when you start. Write the addition and the times sentence.",
+  "sheet": "A sheet of {n} stickers",
+  "plus": "Addition (tap the line, then numbers)",
+  "times": "Groups × in each",
+  "undo": "Erase",
+  "why": "One number for each sheet. Then: how many sheets, times how many on each."
 }

@@ -1,3 +1,9 @@
 {
-  "label": "Faits liés"
+  "label": "L'intrus des faits",
+  "intro": "Un panneau n'est pas de la famille : trouve-le.",
+  "goal": "Touche le panneau qui n'est pas de la famille.",
+  "goal_fix": "Touche le panneau faux, puis le total ou le signe qui le corrige.",
+  "fix": "La correction",
+  "clue": "La famille, c'est {a} et {b}, {c} en tout. Teste chaque panneau.",
+  "description": "Un panneau n'est pas de la famille : trouve-le."
 }

@@ -1,3 +1,13 @@
 {
-  "label": "Array Builder"
+  "label": "Fill the Deck",
+  "intro": "Cover the deck with strips, then say how many strips you used.",
+  "description": "Cover a deck with strips of three or four squares and count the strips.",
+  "goal": "The deck has {n} squares. Each strip has {s}. How many strips cover it?",
+  "goal_pick": "The deck has {n} squares. Pick strips that fit exactly. How many strips?",
+  "deck": "Deck of {n} squares",
+  "strip": "Strips of {s}",
+  "lay": "Lay a strip",
+  "lift": "Lift a strip",
+  "over": "A strip sticks out. Try the other strip size.",
+  "count": "Every square is covered. Count the strips."
 }

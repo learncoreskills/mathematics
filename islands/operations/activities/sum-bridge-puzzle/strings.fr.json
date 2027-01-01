@@ -1,3 +1,8 @@
 {
-  "label": "Puzzle du pont de sommes"
+  "label": "Le pont des sommes",
+  "intro": "Chaque planche est la somme des deux planches en dessous. Construis le pont de Mossu.",
+  "description": "Complète une pyramide de nombres.",
+  "goal": "Chaque planche est la somme des deux en dessous. Touche une planche vide et écris son nombre.",
+  "plank": "Planche vide {n}",
+  "why": "Vérifie la planche qui plie avec les deux planches éclairées."
 }

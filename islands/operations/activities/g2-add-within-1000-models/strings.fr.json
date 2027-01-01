@@ -1,3 +1,13 @@
 {
-  "label": "Sommes avec des blocs"
+  "label": "Complète le tas",
+  "intro": "Ajoute des blocs sur la barge jusqu'au nombre du drapeau.",
+  "description": "Ajouter des centaines, des dizaines et des unités pour atteindre un nombre.",
+  "goal": "Le tas a {a}. Ajoute des blocs pour atteindre {b}.",
+  "type": "Ajoute des blocs pour aller de {a} à {b}. Écris ensuite combien tu as ajouté.",
+  "start": "Le tas",
+  "add": "Les blocs ajoutés",
+  "hint": "Après les échanges, la barge contient {s}. Le drapeau dit {b}.",
+  "h": "Centaines",
+  "t": "Dizaines",
+  "o": "Unités"
 }

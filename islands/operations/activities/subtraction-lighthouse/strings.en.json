@@ -1,3 +1,11 @@
 {
-  "label": "Subtraction Lighthouse"
+  "label": "Lighthouse Voyage",
+  "intro": "Light the way: set the length of the beam on the harbour chart.",
+  "description": "Subtract on a number line from 0 to 20.",
+  "goal": "The ship is at {a}, the flag at {b}. How far must the ship sail back?",
+  "goal_flag": "The ship is at {a} and sails back {d}. At which number is the hidden flag?",
+  "goal_ship": "A hidden ship sailed back {d} and reached the flag at {b}. Where did it start?",
+  "beam": "Beam",
+  "why": "The ship sails {d} steps back from {a} and stops at {b}. Look where it should stop.",
+  "off": "Starting there leaves the chart. Try another number."
 }

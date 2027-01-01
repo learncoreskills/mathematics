@@ -1,4 +1,8 @@
 {
   "label": "Blocs dizaines et unités",
-  "description": "Montre un nombre avec des blocs et ajoutes-y des unités ou des barres de dizaines."
+  "intro": "Charge des barres et des cubes sur la péniche pour additionner.",
+  "goal": "La péniche a {a}. Ajoute {b} avec des barres et des cubes, puis écris le nouveau nombre.",
+  "new": "Le nouveau nombre",
+  "clue": "Pars de {a}. Barres à ajouter : {t}. Cubes à ajouter : {o}.",
+  "description": "Charge des barres et des cubes sur la péniche pour additionner."
 }

@@ -1,3 +1,8 @@
 {
-  "label": "Array Rows Skip Count"
+  "label": "Tap the Rows",
+  "intro": "Tap row by row and skip count the coconuts.",
+  "description": "Skip count rows of coconuts by 2, 5 or 10.",
+  "goal": "Each row has {n} coconuts. Tap the rows in order, then type how many in all.",
+  "row": "Row {n}",
+  "why": "Count on by {n} for each row."
 }

@@ -1,4 +1,9 @@
 {
   "label": "Le trio d'amis",
-  "description": "Trouve les deux nombres qui font 10 dans une addition de trois, puis ajoute le dernier."
+  "intro": "Attache les bateaux qui font 10, puis additionne tout.",
+  "goal": "Attache les deux bateaux qui font 10, puis écris le total des trois.",
+  "goal_four": "Attache deux paires qui font 10, puis écris le total des quatre.",
+  "total": "Total de tous les bateaux",
+  "clue": "{a} et {b} font 10. Ajoute ensuite les autres bateaux.",
+  "description": "Attache les bateaux qui font 10, puis additionne tout."
 }

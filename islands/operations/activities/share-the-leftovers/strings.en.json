@@ -1,3 +1,15 @@
 {
-  "label": "Share the Leftovers"
+  "label": "Deal the Rods",
+  "intro": "Share the rods and cubes fairly between the trays.",
+  "description": "Deal tens and ones into trays, break a rod when needed, and count the leftovers.",
+  "goal": "Share {n} between {d} trays. What does each get, and what is left?",
+  "heap": "Still to deal: {t} rods, {o} cubes",
+  "tray": "Tray {n}",
+  "rod": "Give tray {n} a rod of ten",
+  "cube": "Give tray {n} a cube",
+  "break": "Break a rod",
+  "reset": "Start over",
+  "each": "Each:",
+  "left": "Left:",
+  "look": "Every tray has the same. Count one tray and the leftovers."
 }

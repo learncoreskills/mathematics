@@ -1,3 +1,11 @@
 {
-  "label": "Fair Share Picnic"
+  "label": "Picnic Sentence",
+  "intro": "Deal the picnic fairly, then write it as division and times.",
+  "description": "Share food fairly and write the division and times sentences.",
+  "goal": "Share {t} treats between {p} friends. Then fill both sentences.",
+  "goal_hide": "Share {t} treats between {p} friends. They hide when you write. Fill both sentences.",
+  "mat": "Mat {n}",
+  "box": "Box {n}",
+  "redeal": "Deal again",
+  "why": "All shared divided by {p} mats gives each one's part. Mats times each part gives all."
 }

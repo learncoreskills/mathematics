@@ -1,3 +1,8 @@
 {
-  "label": "Sum Bridge Puzzle"
+  "label": "Sum Bridge",
+  "intro": "Each plank is the sum of the two planks under it. Build Mossu's bridge.",
+  "description": "Complete a number pyramid.",
+  "goal": "Each plank is the sum of the two under it. Tap an empty plank and type its number.",
+  "plank": "Empty plank {n}",
+  "why": "Check the sagging plank with the two planks that light up."
 }

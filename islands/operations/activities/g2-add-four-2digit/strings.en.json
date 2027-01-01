@@ -1,3 +1,11 @@
 {
-  "label": "Add Four Two-Digit Numbers"
+  "label": "Tens Tray, Ones Tray",
+  "intro": "Split the cargo into tens and ones, then add each tray.",
+  "description": "Add three or four two-digit numbers with tens and ones.",
+  "goal": "Add {list}. Put the parts on the trays, then type the three totals.",
+  "crates": "Crates",
+  "tens": "Tens",
+  "ones": "Ones",
+  "total": "Total",
+  "why": "Tens: {t}. Ones: {o}. Bundle them and count again."
 }

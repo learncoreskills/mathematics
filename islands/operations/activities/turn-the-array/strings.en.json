@@ -1,3 +1,10 @@
 {
-  "label": "Turn the Array"
+  "label": "Twin Sentence Dock",
+  "intro": "Row each twin across: swap the numbers and see what happens.",
+  "description": "Swap the numbers in multiplications and divisions and see which twins stay equal.",
+  "goal": "Swap the numbers. Does each twin stay equal or break?",
+  "row": "Row the twin of {e}",
+  "eq": "Stays equal",
+  "break": "Breaks",
+  "look": "Compare the two pictures. Is it the same amount each time?"
 }

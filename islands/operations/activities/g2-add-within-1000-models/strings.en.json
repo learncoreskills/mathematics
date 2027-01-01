@@ -1,3 +1,13 @@
 {
-  "label": "Block Sums"
+  "label": "Top Up the Pile",
+  "intro": "Add blocks to the barge until the pile reaches the flag.",
+  "description": "Add hundreds, tens and ones blocks to reach a target number.",
+  "goal": "The pile has {a}. Add blocks to reach {b}.",
+  "type": "Add blocks to go from {a} to {b}. Then type how much you added.",
+  "start": "The pile",
+  "add": "Blocks you add",
+  "hint": "Traded up, the barge holds {s}. The flag says {b}.",
+  "h": "Hundreds",
+  "t": "Tens",
+  "o": "Ones"
 }

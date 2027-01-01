@@ -1,3 +1,11 @@
 {
-  "label": "Tables de 2, 5 et 10"
+  "label": "Quel engrenage ?",
+  "intro": "Trouve l'engrenage de la machine à caisses de Mossu, puis fais-la tourner.",
+  "description": "Trouver la règle ×2, ×5 ou ×10 et l'utiliser.",
+  "goal": "Quel engrenage donne ces paires ? Puis trouve le nombre qui manque.",
+  "back": "Quel est l'engrenage ? Puis trouve ce qui est entré.",
+  "gear": "Engrenage",
+  "into": "Entrée",
+  "out": "Sortie",
+  "hint": "Essaie l'engrenage sur {i} : {i} {g} = {o}."
 }

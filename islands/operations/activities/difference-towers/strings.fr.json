@@ -1,4 +1,11 @@
 {
   "label": "Les tours de différence",
-  "description": "Aligne deux tours et déplace les cubes qui dépassent pour trouver la différence."
+  "intro": "Mets les deux tours à la même hauteur pour trouver la différence.",
+  "goal": "Ajoute des blocs à la petite tour jusqu'à la même hauteur. Combien en as-tu ajouté ?",
+  "towers": "Tours de {a} et {b} blocs",
+  "add": "Ajouter un bloc",
+  "remove": "Enlever un bloc",
+  "how": "Blocs ajoutés",
+  "clue": "Les blocs vont par paires. Compte les rouges sans partenaire.",
+  "description": "Mets les deux tours à la même hauteur pour trouver la différence."
 }

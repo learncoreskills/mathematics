@@ -1,3 +1,8 @@
 {
-  "label": "Regroup the Blocks"
+  "label": "Bundle the Blocks",
+  "intro": "Put two loads together, tie ten cubes into a rod and find the total.",
+  "goal": "Loads of {a} and {b} share a raft. Bundle ten cubes when you can, then type the total.",
+  "why": "Count the rods by tens, then the cubes one by one.",
+  "tie": "Tie every ten cubes into one rod, and only tens.",
+  "description": "Put two loads together, tie ten cubes into a rod and find the total."
 }

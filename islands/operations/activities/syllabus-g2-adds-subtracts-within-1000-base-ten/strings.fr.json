@@ -1,3 +1,7 @@
 {
-  "label": "Modèles de base dix jusqu'à 1 000"
+  "label": "L'échange oublié",
+  "intro": "Mossu a oublié d'échanger ! Range les blocs et écris le vrai nombre.",
+  "description": "Échanger dix blocs contre un plus grand et lire le nombre.",
+  "goal": "Fais les échanges, puis écris le nombre que montrent les blocs.",
+  "hint": "Dix dans une colonne font un dans la colonne d'à côté. Regarde les piles rangées."
 }

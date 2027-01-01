@@ -1,3 +1,11 @@
 {
-  "label": "Additionner quatre nombres à deux chiffres"
+  "label": "Plateau des dizaines, plateau des unités",
+  "intro": "Sépare la cargaison en dizaines et en unités, puis additionne chaque plateau.",
+  "description": "Additionne trois ou quatre nombres à deux chiffres avec les dizaines et les unités.",
+  "goal": "Additionne {list}. Pose les morceaux sur les plateaux, puis écris les trois totaux.",
+  "crates": "Caisses",
+  "tens": "Dizaines",
+  "ones": "Unités",
+  "total": "Total",
+  "why": "Dizaines : {t}. Unités : {o}. Regroupe et recompte."
 }

@@ -1,3 +1,10 @@
 {
-  "label": "Total de la liste de courses"
+  "label": "Remplis le porte-monnaie",
+  "intro": "Mossu fait ses courses. Dépense exactement ce qu'il y a dans le porte-monnaie.",
+  "description": "Trouve des articles dont les prix font un total exact.",
+  "goal": "Le porte-monnaie contient {t}. Mets dans le panier {k} objets qui coûtent exactement cette somme.",
+  "shelf": "Étal du marché",
+  "basket": "Panier",
+  "why": "Ton panier coûte {s}. Le porte-monnaie contient {t}.",
+  "count": "Mets exactement {k} objets dans le panier."
 }

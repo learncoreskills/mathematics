@@ -1,3 +1,10 @@
 {
-  "label": "Division from Multiplication Facts"
+  "label": "Dial the Missing",
+  "intro": "Crank the machine to find the missing number.",
+  "description": "Divide by finding the missing number in a multiplication.",
+  "goal": "{e}. Dial the missing number, then type {d}.",
+  "goal_div": "{e}. Think of a multiplication, then type the answer.",
+  "groups": "Groups",
+  "look": "Count what the groups of {a} make. You need {p}.",
+  "crank": "Turn the dial: how many groups of {a} make {p}?"
 }

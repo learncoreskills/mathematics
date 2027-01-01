@@ -1,4 +1,12 @@
 {
-  "label": "Sauts dizaines puis unités",
+  "label": "Construis les sauts",
+  "intro": "Saute d'une bouée à l'autre par dizaines et par unités.",
+  "goal": "Fais sauter Mossu de {a} à {b}. Quelle distance a-t-il parcourue en tout ?",
+  "goal_back": "Fais reculer Mossu de {a} à {b}. Quelle distance a-t-il parcourue en tout ?",
+  "ask": "Total des sauts :",
+  "rope": "Une corde avec deux bouées",
+  "undo": "Annuler le dernier saut",
+  "why": "Additionne les sauts un à un : les dizaines, puis les unités.",
+  "reach": "Saute jusqu'à l'autre bouée, puis compte les sauts.",
   "description": "Fais sauter une grenouille le long de la droite, d'abord de dix en dix, puis d'un en un, pour additionner ou enlever."
 }

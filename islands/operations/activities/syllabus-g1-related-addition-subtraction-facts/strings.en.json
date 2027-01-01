@@ -1,3 +1,9 @@
 {
-  "label": "Related Facts"
+  "label": "Odd One Out Fact",
+  "intro": "One signboard does not belong to the family: find it.",
+  "goal": "Tap the board that does not belong to the family.",
+  "goal_fix": "Tap the wrong board, then tap the total or the sign that fixes it.",
+  "fix": "The fix",
+  "clue": "The family is {a} and {b}, {c} altogether. Test each board.",
+  "description": "One signboard does not belong to the family: find it."
 }

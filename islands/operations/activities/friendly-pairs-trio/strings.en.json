@@ -1,4 +1,9 @@
 {
   "label": "Friendly Pairs Trio",
-  "description": "Find the two numbers that make 10 in a sum of three, then add the last one."
+  "intro": "Tie the boats that make 10, then add up all of them.",
+  "goal": "Tie the two boats that make 10, then type the total of all three.",
+  "goal_four": "Tie two pairs that make 10, then type the total of all four.",
+  "total": "Total of all boats",
+  "clue": "{a} and {b} make 10. Then add the other boats.",
+  "description": "Tie the boats that make 10, then add up all of them."
 }

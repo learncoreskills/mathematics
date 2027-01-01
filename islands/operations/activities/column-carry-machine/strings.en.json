@@ -1,3 +1,11 @@
 {
-  "label": "Carry Machine"
+  "label": "Closest to the Target",
+  "intro": "Load the four digit crates to make two numbers. Aim for the flag.",
+  "description": "Build two 2-digit numbers whose sum is closest to a target.",
+  "goal": "Make two numbers whose sum is as close to {t} as possible.",
+  "goal_over": "Make two numbers whose sum is just over {t}.",
+  "goal_under": "Make two numbers whose sum is just under {t}.",
+  "slot": "Place {n}",
+  "why": "Your total is {s}: {g} away. A better load is only {best} away.",
+  "side": "Your total {s} is on the wrong side of {t}."
 }

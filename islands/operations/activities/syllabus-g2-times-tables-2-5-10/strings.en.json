@@ -1,3 +1,11 @@
 {
-  "label": "2, 5 & 10 Times Tables"
+  "label": "Which Gear?",
+  "intro": "Find the gear inside Mossu's crate machine, then make it work.",
+  "description": "Find the ×2, ×5 or ×10 rule and use it.",
+  "goal": "Which gear makes these pairs? Then find the missing number.",
+  "back": "Which gear is it? Then find what went in.",
+  "gear": "Gear",
+  "into": "In",
+  "out": "Out",
+  "hint": "Try the gear on {i}: {i} {g} = {o}."
 }

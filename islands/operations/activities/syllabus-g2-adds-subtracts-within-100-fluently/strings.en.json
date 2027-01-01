@@ -1,3 +1,8 @@
 {
-  "label": "Add & Subtract within 100"
+  "label": "Steer to the Island",
+  "intro": "Work out the sum and steer Mossu's boat to the right island.",
+  "goal": "Mossu sails to {sum}. Tap the island with the answer.",
+  "line": "Jumps on a number line",
+  "why": "Jump the tens first, then the ones.",
+  "description": "Work out the sum and steer Mossu's boat to the right island."
 }

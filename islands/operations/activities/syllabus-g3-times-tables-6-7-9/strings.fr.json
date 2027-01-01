@@ -1,3 +1,11 @@
 {
-  "label": "Tables de 6, 7 et 9"
+  "label": "Plie un doigt",
+  "intro": "Sers-toi de tes mains pour trouver les tables de 6, 7 et 9.",
+  "description": "Plie un doigt pour la table de neuf et découpe les six et les sept en cinq et un peu plus.",
+  "goal_nine": "{e} : plie le doigt {k}, puis tape la réponse.",
+  "goal": "{e} : choisis 5 fois {k} et {x} fois {k}, puis tape le total.",
+  "finger": "Doigt {n}",
+  "nine": "À gauche du pli : {t} dizaines. À droite : {o} unités.",
+  "fold": "Plie le doigt {k}. Compte les dizaines à gauche et les unités à droite.",
+  "stack": "Trouve cinq groupes de {k}, puis les groupes en plus, et additionne."
 }

@@ -1,3 +1,10 @@
 {
-  "label": "Turn the array"
+  "label": "Le quai des jumeaux",
+  "intro": "Fais traverser chaque jumeau : échange les nombres et regarde.",
+  "description": "Échange les nombres des multiplications et des divisions et vois quels jumeaux restent égaux.",
+  "goal": "Échange les nombres. Chaque jumeau reste-t-il égal ou se casse-t-il ?",
+  "row": "Faire traverser le jumeau de {e}",
+  "eq": "Reste égal",
+  "break": "Se casse",
+  "look": "Compare les deux dessins. Est-ce la même quantité ?"
 }

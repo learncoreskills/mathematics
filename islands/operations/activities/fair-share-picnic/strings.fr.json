@@ -1,3 +1,11 @@
 {
-  "label": "Le pique-nique équitable"
+  "label": "La phrase du pique-nique",
+  "intro": "Partage le pique-nique, puis écris-le en division et en multiplication.",
+  "description": "Partage la nourriture équitablement et écris la division et la multiplication.",
+  "goal": "Partage {t} gourmandises entre {p} amis. Puis complète les deux phrases.",
+  "goal_hide": "Partage {t} gourmandises entre {p} amis. Elles se cachent quand tu écris. Complète les deux phrases.",
+  "mat": "Tapis {n}",
+  "box": "Case {n}",
+  "redeal": "Redistribuer",
+  "why": "Le tout divisé par {p} tapis donne la part de chacun. Les tapis fois la part redonnent le tout."
 }

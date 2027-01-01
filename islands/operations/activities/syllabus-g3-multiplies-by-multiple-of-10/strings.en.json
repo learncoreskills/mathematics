@@ -1,3 +1,16 @@
 {
-  "label": "Multiplying by Multiples of 10"
+  "label": "Slide to Tens",
+  "intro": "Use the small fact, then slide the digits one place.",
+  "description": "Multiply by tens by using a known fact and moving the digits one place left.",
+  "goal": "{e}: type the small fact, push the digits, then type the big answer.",
+  "goal_gap": "{e}: find the small missing number first, then the big one.",
+  "th": "Th",
+  "h": "H",
+  "t": "T",
+  "o": "O",
+  "push": "Push",
+  "back": "Back",
+  "fact": "Small fact: {e}",
+  "rods": "{a} groups of {k} rods make {p} rods. Each rod is ten.",
+  "look": "Tens are ten times ones: every digit moves one place left."
 }

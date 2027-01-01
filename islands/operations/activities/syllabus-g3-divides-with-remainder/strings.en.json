@@ -1,3 +1,13 @@
 {
-  "label": "Division with Remainders"
+  "label": "Big Bites",
+  "intro": "Help the whale take big bites out of the heap.",
+  "description": "Take big groups out of a heap to find a quotient and a remainder.",
+  "goal": "{e}: take bites, then type how many groups and what is left.",
+  "heap": "Heap: {t} tens and {o} ones",
+  "bite": "Take {k} groups of {d}",
+  "groups": "Groups of {d}:",
+  "left": "Left:",
+  "undo": "Undo a bite",
+  "sofar": "groups",
+  "look": "Bite until fewer than {d} are left, then add up the groups."
 }

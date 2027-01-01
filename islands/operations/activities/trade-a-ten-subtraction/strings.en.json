@@ -1,3 +1,11 @@
 {
-  "label": "Trade a Ten Subtraction"
+  "label": "Open or Not?",
+  "intro": "Mossu sorts subtractions: must a ten be opened or not?",
+  "description": "Decide when a subtraction needs a ten to be opened.",
+  "goal": "Open lid if a ten must be opened, shut lid if not. Then solve the open ones.",
+  "open": "Open a ten",
+  "shut": "No need to open",
+  "result": "Result of {e}",
+  "why": "Compare the ones: {x} and {y}. Can you take {y} from {x}?",
+  "sum": "Check the results of the open cards."
 }

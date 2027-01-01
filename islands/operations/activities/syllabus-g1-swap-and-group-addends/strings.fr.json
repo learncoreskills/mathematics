@@ -1,3 +1,8 @@
 {
-  "label": "Échanger et grouper pour additionner"
+  "label": "Le chemin le plus court",
+  "intro": "Pars du panneau qui demande le moins de bonds.",
+  "goal": "Touche l'addition qui demande le moins de bonds, puis la pierre d'arrivée.",
+  "goal_three": "Trois additions : pour chacune, touche le panneau le plus rapide puis la pierre d'arrivée.",
+  "clue": "Pars de {b} et fais seulement {s} bonds : c'est plus rapide que partir de {s} et faire {b} bonds.",
+  "description": "Pars du panneau qui demande le moins de bonds."
 }

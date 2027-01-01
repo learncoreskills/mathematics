@@ -1,4 +1,11 @@
 {
-  "label": "Le coureur des tables",
-  "description": "Cours sur une piste par pas de 2, 5 ou 10 et lis le fait de table."
+  "label": "La bonne taille de bond",
+  "intro": "Trouve le plus grand bond qui tombe sur chaque drapeau.",
+  "description": "Choisis le plus grand bond de 2, 5 ou 10 qui tombe sur chaque drapeau.",
+  "goal": "En partant de 0, quel est le plus grand bond qui tombe sur chaque drapeau ?",
+  "ask": "Taille du bond :",
+  "track": "Drapeaux à {list}",
+  "solution": "Des bonds de {n}.",
+  "bigger": "Tous les drapeaux sont touchés, mais un plus grand bond marche aussi.",
+  "missed": "Un drapeau est manqué. Essaie un autre bond."
 }

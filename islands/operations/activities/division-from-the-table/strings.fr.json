@@ -1,3 +1,9 @@
 {
-  "label": "La division à partir du tableau"
+  "label": "De multiplier à diviser",
+  "intro": "Déplace les tuiles de Mossu pour écrire deux divisions.",
+  "description": "Écrire les deux divisions d'une multiplication.",
+  "goal": "Avec les tuiles, écris deux divisions différentes.",
+  "array": "Les coquillages forment un rectangle. Écris ses deux divisions.",
+  "slot": "Division {n}, case {k}",
+  "hint": "Commence par le total. Partage-le par un facteur : tu obtiens l'autre."
 }

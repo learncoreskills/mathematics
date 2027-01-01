@@ -1,3 +1,11 @@
 {
-  "label": "6, 7 & 9 Times Tables"
+  "label": "Fold a Finger",
+  "intro": "Use your hands to find the facts of 6, 7 and 9.",
+  "description": "Fold a finger for the nine table and split sixes and sevens into five and some more.",
+  "goal_nine": "{e}: fold finger {k}, then type the answer.",
+  "goal": "{e}: pick 5 times {k} and {x} times {k}, then type the total.",
+  "finger": "Finger {n}",
+  "nine": "Left of the fold: {t} tens. Right: {o} ones.",
+  "fold": "Fold finger {k}. Count tens on the left and ones on the right.",
+  "stack": "Find five groups of {k}, then the extra groups, and add."
 }

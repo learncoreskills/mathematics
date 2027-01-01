@@ -1,3 +1,10 @@
 {
-  "label": "Bond Bubble Pop"
+  "label": "Pop in Order",
+  "intro": "Bubbles of sums float over the harbour. Catch them in order of their totals.",
+  "description": "Put sums in order of their totals.",
+  "goal": "Tap the bubbles from the smallest total to the biggest.",
+  "goal_big": "Tap the bubbles from the biggest total to the smallest.",
+  "sea": "Bubbles",
+  "net": "Mossu's net, in order",
+  "why": "Here are the totals. Look at the wobbling bubble."
 }

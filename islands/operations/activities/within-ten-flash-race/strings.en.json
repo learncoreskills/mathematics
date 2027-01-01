@@ -1,4 +1,8 @@
 {
-  "label": "Within Ten Flash Race",
-  "description": "Answer quick sums and differences within 10 on a ten-frame, with no clock."
+  "label": "Bigger Answer Boats",
+  "intro": "Compare the answers on the sails. No clock.",
+  "description": "Compare sums and differences within 10 and pick the bigger one.",
+  "goal": "For each pair, tap the boat with the bigger answer, or same.",
+  "same": "same",
+  "why": "Count the shells of each boat."
 }

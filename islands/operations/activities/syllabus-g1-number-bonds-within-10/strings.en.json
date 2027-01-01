@@ -1,3 +1,9 @@
 {
-  "label": "Number Bonds to 10"
+  "label": "Split to Make Ten",
+  "intro": "Fill the crate to ten, then count the rest on.",
+  "goal": "The crate has {a} shells, {b} are loose. Move shells to fill ten, then type the total.",
+  "move": "Shells moved",
+  "total": "How many shells in all?",
+  "clue": "First {a} and {f} make 10. Then add the {r} left over.",
+  "description": "Fill the crate to ten, then count the rest on."
 }

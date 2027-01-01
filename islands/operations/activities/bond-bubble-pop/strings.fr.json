@@ -1,3 +1,10 @@
 {
-  "label": "Éclater les bulles de paires"
+  "label": "Éclate dans l'ordre",
+  "intro": "Des bulles d'additions flottent sur le port. Attrape-les dans l'ordre de leurs totaux.",
+  "description": "Range des additions dans l'ordre de leurs totaux.",
+  "goal": "Touche les bulles du plus petit total au plus grand.",
+  "goal_big": "Touche les bulles du plus grand total au plus petit.",
+  "sea": "Bulles",
+  "net": "L'épuisette de Mossu, dans l'ordre",
+  "why": "Voici les totaux. Regarde la bulle qui tremble."
 }

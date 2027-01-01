@@ -1,3 +1,8 @@
 {
-  "label": "Les portes magiques du zéro et du un"
+  "label": "Les portes magiques",
+  "intro": "Par quelle porte chaque tas est-il passé ?",
+  "description": "Trouve les portes fois zéro et fois un, puis fais passer un grand nombre.",
+  "goal": "Choisis la porte de chaque tas. Puis que sort-il quand {n} passe par {d} ?",
+  "groups": "0 groupe de {n}, c'est rien. 1 groupe de {n}, c'est juste {n}.",
+  "look": "Le tas a-t-il disparu, ou est-il resté pareil ?"
 }

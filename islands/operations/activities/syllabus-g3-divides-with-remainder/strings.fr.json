@@ -1,3 +1,13 @@
 {
-  "label": "Division avec reste"
+  "label": "Les grosses bouchées",
+  "intro": "Aide la baleine à prendre de grosses bouchées dans le tas.",
+  "description": "Retire de gros paquets d'un tas pour trouver un quotient et un reste.",
+  "goal": "{e} : prends des bouchées, puis tape le nombre de groupes et le reste.",
+  "heap": "Tas : {t} dizaines et {o} unités",
+  "bite": "Prendre {k} groupes de {d}",
+  "groups": "Groupes de {d} :",
+  "left": "Reste :",
+  "undo": "Rendre une bouchée",
+  "sofar": "groupes",
+  "look": "Mords jusqu'à ce qu'il reste moins de {d}, puis additionne les groupes."
 }

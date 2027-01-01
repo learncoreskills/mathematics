@@ -1,4 +1,12 @@
 {
-  "label": "Tens Then Ones Jumps",
+  "label": "Build the Jumps",
+  "intro": "Hop from one buoy to the other by tens and ones.",
+  "goal": "Hop Mossu from {a} to {b}. How far did he jump in all?",
+  "goal_back": "Hop Mossu back from {a} to {b}. How far did he jump in all?",
+  "ask": "Jumped in all:",
+  "rope": "A rope line with two buoys",
+  "undo": "Undo the last jump",
+  "why": "Add the jumps one by one: tens first, then ones.",
+  "reach": "Hop until you reach the other buoy, then count the jumps.",
   "description": "Hop a frog along the line by tens first, then by ones, to add or take away."
 }

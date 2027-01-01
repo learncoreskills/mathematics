@@ -1,4 +1,25 @@
 {
   "label": "Trois façons de soustraire",
-  "description": "Mime des histoires de retrait, de comparaison et de partie cachée, et dis ce qui reste."
+  "intro": "Trie les histoires de retrait, de comparaison et de partie cachée.",
+  "goal": "Range chaque histoire dans son panier : ça part, on compare ou une partie est cachée.",
+  "goal_type": "Range les trois histoires, puis donne chaque réponse.",
+  "take": "Ça part",
+  "comp": "On compare",
+  "part": "Partie cachée",
+  "clue_take": "Histoire {i} : quelque chose s'en va. C'est un retrait.",
+  "clue_comp": "Histoire {i} : deux quantités côte à côte. On compare.",
+  "clue_part": "Histoire {i} : on connaît le tout et une partie. L'autre est cachée.",
+  "take1": "{a} mouettes sont sur le quai. {b} s'envolent. Combien restent ?",
+  "take2": "Mossu a {a} coquillages et en donne {b}. Combien en reste-t-il ?",
+  "take3": "{a} poissons sont dans le filet. {b} s'échappent. Combien en reste-t-il ?",
+  "take4": "{a} bateaux sont attachés. {b} partent. Combien restent ?",
+  "comp1": "Lila a {a} cailloux, Sam en a {b}. Combien Lila en a-t-elle de plus ?",
+  "comp2": "Une tour rouge a {a} blocs, une bleue {b}. De combien de blocs la rouge est-elle plus haute ?",
+  "comp3": "{a} crabes et {b} escargots. Combien de crabes de plus que d'escargots ?",
+  "comp4": "Une corde mesure {a}, une autre {b}. De combien la première est-elle plus longue ?",
+  "part1": "Un sac contient {a} billes. {b} sont rouges. Combien ne le sont pas ?",
+  "part2": "{a} enfants sont sur le bac. {b} sont sur le pont. Combien sont en bas ?",
+  "part3": "Il y a {a} pommes en tout. {b} sont sur la table, les autres dans la caisse. Combien dans la caisse ?",
+  "part4": "Mossu a besoin de {a} feuilles et en a {b}. Combien en manque-t-il ?",
+  "description": "Trie les histoires de retrait, de comparaison et de partie cachée."
 }

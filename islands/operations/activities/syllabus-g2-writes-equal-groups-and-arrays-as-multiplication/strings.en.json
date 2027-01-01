@@ -1,3 +1,11 @@
 {
-  "label": "Groups & Arrays as Multiplication"
+  "label": "Tip into Rows",
+  "intro": "Tip the baskets into rows and pick the times sentence.",
+  "goal": "Tip every basket into the tray, then pick the sentence for the rows.",
+  "goal_fix": "One basket is different. Fix it first, then tip them all and pick the sentence.",
+  "basket": "Basket {n}",
+  "again_tip": "Empty the tray",
+  "why": "Count: how many rows, then how many in each row.",
+  "tipall": "Every row needs the same number. Tip all the baskets.",
+  "description": "Tip the baskets into rows and pick the times sentence."
 }

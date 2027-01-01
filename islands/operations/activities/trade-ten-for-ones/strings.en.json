@@ -1,4 +1,8 @@
 {
   "label": "Trade Ten for Ones",
+  "intro": "Break a rod into ten cubes when you need to, then take away.",
+  "goal": "The crate holds {a}. Take {b} away, then type what is left.",
+  "ask": "Left:",
+  "why": "Ones first: break a rod if there are too few cubes. Take away {o} cubes and {t} rods.",
   "description": "Trade 10 ones for a ten, or break a ten, to add and take away with blocks."
 }

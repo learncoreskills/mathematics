@@ -1,3 +1,9 @@
 {
-  "label": "Décompositions jusqu'à 10"
+  "label": "Couper pour faire dix",
+  "intro": "Remplis la caisse jusqu'à dix, puis compte le reste.",
+  "goal": "La caisse a {a} coquillages, {b} sont à côté. Remplis la dizaine, puis écris le total.",
+  "move": "Coquillages déplacés",
+  "total": "Combien de coquillages en tout ?",
+  "clue": "D'abord {a} et {f} font 10. Puis ajoute les {r} qui restent.",
+  "description": "Remplis la caisse jusqu'à dix, puis compte le reste."
 }

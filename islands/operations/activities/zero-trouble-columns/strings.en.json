@@ -1,3 +1,13 @@
 {
-  "label": "Zero Trouble"
+  "label": "Zero Dominoes",
+  "intro": "Tip the dominoes in an order that works, then write the answer.",
+  "description": "Subtract across zeros by doing the exchanges in order.",
+  "goal": "Take {b} from {a}. Tap the steps in order, then type the answer.",
+  "h": "1 hundred → 10 tens",
+  "t": "1 ten → 10 ones",
+  "o1": "Take the ones: {n}",
+  "t1": "Take the tens: {n}",
+  "h1": "Take the hundreds: {n}",
+  "stop": "The dominoes stop at step {n}: that step cannot be done yet.",
+  "miss": "Use every domino, then check the answer."
 }

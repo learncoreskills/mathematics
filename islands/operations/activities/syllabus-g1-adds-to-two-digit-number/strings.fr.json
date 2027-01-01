@@ -1,3 +1,8 @@
 {
-  "label": "Ajouter à un nombre à deux chiffres"
+  "label": "Bonds sur le tableau",
+  "intro": "Saute sur les cases pour additionner.",
+  "goal": "Pars de {a} et ajoute {b}. Saute jusqu'à l'arrivée, puis vérifie.",
+  "here": "Mossu est sur {n}",
+  "clue": "Pars de {a}. Dizaines à sauter : {t}. Unités à sauter : {o}.",
+  "description": "Saute sur les cases pour additionner."
 }

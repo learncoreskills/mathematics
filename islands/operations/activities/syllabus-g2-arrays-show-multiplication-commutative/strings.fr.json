@@ -1,3 +1,9 @@
 {
-  "label": "Tableaux : 3 x 5 = 5 x 3"
+  "label": "Tableaux jumeaux",
+  "intro": "Trouve les tableaux qui sont le même, tourné.",
+  "goal": "Touche deux cartes pour associer chaque tableau à son jumeau tourné.",
+  "goal_stray": "Associe les jumeaux tournés. Une carte n'a pas de jumeau : laisse-la.",
+  "card": "{r} rangées de {c}",
+  "why": "Tourne une carte : elle doit recouvrir l'autre exactement. Le même total ne suffit pas.",
+  "description": "Trouve les tableaux qui sont le même, tourné."
 }

@@ -1,4 +1,13 @@
 {
   "label": "Tourne le tableau",
+  "intro": "Fais pivoter les coquillages et regarde ce qui change.",
+  "goal": "Tourne les coquillages. Règle les nouvelles rangées et colonnes, puis écris le total.",
+  "goal_mind": "Imagine la caisse tournée. Règle les nouvelles rangées et colonnes, puis écris le total.",
+  "turn": "Tourner",
+  "rows": "Rang.",
+  "cols": "Col.",
+  "shells": "{r} rangées de {c} coquillages",
+  "why": "Une fois tourné, chaque colonne devient une rangée.",
+  "why_total": "Compte rangée par rangée : tourner garde tous les coquillages.",
   "description": "Construis un tableau de points, retourne-le et vois que le total reste le même."
 }

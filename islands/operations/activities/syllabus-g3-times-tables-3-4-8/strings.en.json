@@ -1,3 +1,11 @@
 {
-  "label": "3, 4 & 8 Times Tables"
+  "label": "Split the Array",
+  "intro": "Move Mossu's rope to cut a big array into two easier ones.",
+  "description": "Split a times fact into two easier facts.",
+  "goal": "Move the rope. Type the two parts of {r} × {n}, then the total.",
+  "a": "Part 1",
+  "b": "Part 2",
+  "total": "Total",
+  "erase": "Erase",
+  "hint": "Count by rows: {x} rows of {n}, then {y} rows of {n}."
 }

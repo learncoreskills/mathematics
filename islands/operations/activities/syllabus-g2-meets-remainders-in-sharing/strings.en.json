@@ -1,3 +1,13 @@
 {
-  "label": "What Is Left Over?"
+  "label": "Nothing Left Over?",
+  "intro": "Which group sizes use up every shell?",
+  "description": "Try group sizes and mark the ones that leave no shells over.",
+  "goal": "{n} shells. Mark every group size that leaves none over.",
+  "goal_guess": "{n} shells. Think first: mark every group size that leaves none over.",
+  "shells": "{n} shells",
+  "groups": "Groups of {k}",
+  "mark": "Mark",
+  "mark_k": "Mark groups of {k}",
+  "has_left": "Groups of {k} leave some shells over.",
+  "missed": "Look at groups of {k}: nothing is left."
 }

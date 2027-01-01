@@ -1,3 +1,16 @@
 {
-  "label": "Division : partage et restes"
+  "label": "Remplis les caisses",
+  "intro": "Range les poires et regarde ce qui reste.",
+  "description": "Range des poires en caisses ou partage-les sur des assiettes, et compte le reste.",
+  "goal": "{n} poires, {s} par caisse. Combien de caisses pleines, et combien restent ?",
+  "goal_share": "Partage {n} poires sur {s} assiettes. Combien sur chacune, et combien restent ?",
+  "heap": "Tas de poires",
+  "fill": "Remplir une caisse",
+  "deal": "Une par assiette",
+  "undo": "Déballer",
+  "full": "Caisses :",
+  "each": "Chacune :",
+  "left": "Reste :",
+  "look": "Compte les caisses pleines, puis les poires restées dans le tas.",
+  "look_share": "Compte une assiette, puis les poires restées dans le tas."
 }

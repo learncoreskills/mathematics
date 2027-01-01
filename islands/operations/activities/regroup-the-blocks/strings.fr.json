@@ -1,3 +1,8 @@
 {
-  "label": "Regrouper les blocs"
+  "label": "Attache les blocs",
+  "intro": "Réunis deux chargements, attache dix cubes en une barre et trouve le total.",
+  "goal": "Des chargements de {a} et {b} partagent un radeau. Groupe dix cubes quand tu peux, puis écris le total.",
+  "why": "Compte les barres de dix en dix, puis les cubes un à un.",
+  "tie": "Attache chaque groupe de dix cubes en une barre.",
+  "description": "Réunis deux chargements, attache dix cubes en une barre et trouve le total."
 }

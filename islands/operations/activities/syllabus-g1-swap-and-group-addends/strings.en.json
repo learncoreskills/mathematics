@@ -1,3 +1,8 @@
 {
-  "label": "Swap and Group to Add"
+  "label": "Easier Way Round",
+  "intro": "Start from the sign that needs fewer hops.",
+  "goal": "Tap the sum that needs fewer hops, then tap the stone you land on.",
+  "goal_three": "Three sums: for each, tap the quicker sign and then the stone you land on.",
+  "clue": "Start at {b} and hop only {s}: that is quicker than starting at {s} and hopping {b}.",
+  "description": "Start from the sign that needs fewer hops."
 }

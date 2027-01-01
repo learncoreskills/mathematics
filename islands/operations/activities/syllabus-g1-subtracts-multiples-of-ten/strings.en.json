@@ -1,3 +1,12 @@
 {
-  "label": "Subtracting Tens"
+  "label": "Remove the Rods",
+  "intro": "Take ten-rods off the dock to subtract tens.",
+  "goal": "The dock holds {a}. Move {b} onto the cart, then type what is left.",
+  "rod": "ten-rod",
+  "cube": "one cube",
+  "dock": "On the dock",
+  "cart": "On the cart",
+  "left": "What is left",
+  "clue": "There were {t} rods and {r} go away. Count the rods left in tens, then the cubes.",
+  "description": "Take ten-rods off the dock to subtract tens."
 }

@@ -1,3 +1,11 @@
 {
-  "label": "Le phare de la soustraction"
+  "label": "Le voyage du phare",
+  "intro": "Éclaire la route : règle la longueur du faisceau sur la carte du port.",
+  "description": "Soustrais sur une droite graduée de 0 à 20.",
+  "goal": "Le bateau est à {a}, le drapeau à {b}. De combien le bateau doit-il reculer ?",
+  "goal_flag": "Le bateau est à {a} et recule de {d}. À quel nombre se trouve le drapeau caché ?",
+  "goal_ship": "Un bateau caché a reculé de {d} jusqu'au drapeau à {b}. D'où est-il parti ?",
+  "beam": "Faisceau",
+  "why": "Le bateau recule de {d} pas depuis {a} et s'arrête à {b}. Regarde où il doit s'arrêter.",
+  "off": "Ce départ sort de la carte. Essaie un autre nombre."
 }

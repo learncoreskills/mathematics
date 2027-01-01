@@ -1,4 +1,25 @@
 {
   "label": "Three Kinds of Minus",
-  "description": "Act out take away, compare and missing part stories, and say what is left."
+  "intro": "Sort take away, compare and missing part stories.",
+  "goal": "Put each story card in its basket: going away, comparing or hidden part.",
+  "goal_type": "Sort the three stories, then give each answer.",
+  "take": "Goes away",
+  "comp": "Compare",
+  "part": "Hidden part",
+  "clue_take": "Story {i}: something leaves. That is going away.",
+  "clue_comp": "Story {i}: two amounts side by side. That is comparing.",
+  "clue_part": "Story {i}: we know the whole and one part. That is a hidden part.",
+  "take1": "{a} gulls sit on the dock. {b} fly away. How many stay?",
+  "take2": "Mossu has {a} shells and gives {b} away. How many are left?",
+  "take3": "{a} fish are in the net. {b} slip out. How many are left?",
+  "take4": "{a} boats are tied up. {b} sail off. How many stay?",
+  "comp1": "Lila has {a} stones, Sam has {b}. How many more does Lila have?",
+  "comp2": "A red tower has {a} blocks, a blue one {b}. How many blocks taller is red?",
+  "comp3": "{a} crabs and {b} snails. How many more crabs than snails?",
+  "comp4": "One rope is {a} long, another {b}. How much longer is the first?",
+  "part1": "A bag holds {a} marbles. {b} are red. How many are not?",
+  "part2": "{a} children are on the ferry. {b} are on deck. How many are below?",
+  "part3": "There are {a} apples in all. {b} are on the table, the rest in the crate. How many are in the crate?",
+  "part4": "Mossu needs {a} leaves and has {b}. How many are missing?",
+  "description": "Sort take away, compare and missing part stories."
 }

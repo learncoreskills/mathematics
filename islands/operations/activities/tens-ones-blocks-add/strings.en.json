@@ -1,4 +1,8 @@
 {
   "label": "Tens and Ones Blocks",
-  "description": "Show a number with blocks and add ones or tens rods to it."
+  "intro": "Load rods and cubes on the barge to add.",
+  "goal": "The barge has {a}. Add {b} with rods and cubes, then type the new number.",
+  "new": "The new number",
+  "clue": "Start with {a}. Rods to add: {t}. Cubes to add: {o}.",
+  "description": "Load rods and cubes on the barge to add."
 }

@@ -1,3 +1,10 @@
 {
-  "label": "Equal Groups"
+  "label": "Groups or Size?",
+  "intro": "Find Mossu's order, then describe the starred crates.",
+  "description": "Match equal-group pictures and times sentences.",
+  "goal": "Tap the picture for {g} × {s} ({g} groups of {s}). Then describe the ★ picture.",
+  "groups": "Groups",
+  "each": "In each",
+  "pic": "Picture {n}: {d}",
+  "hint": "Count the groups first, then how many are in one group. The star picture needs groups × in each."
 }

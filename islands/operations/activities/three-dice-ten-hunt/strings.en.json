@@ -1,4 +1,8 @@
 {
-  "label": "Three Dice Ten Hunt",
-  "description": "Look at three dice, find the pair that makes 10 or 5, then give the total."
+  "label": "Hidden Third Die",
+  "intro": "Two dice make ten: find the one that is hidden.",
+  "goal": "The three dice make {n}. Put the missing pips on the dotted die.",
+  "pips": "Pips",
+  "clue": "Two of the dice make 10. Count on from 10 to {n}.",
+  "description": "Two dice make ten: find the one that is hidden."
 }

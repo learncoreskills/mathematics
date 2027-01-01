@@ -1,3 +1,16 @@
 {
-  "label": "Dessiner les blocs pour soustraire"
+  "label": "Barre les blocs",
+  "intro": "Tamponne le grand nombre, barre la part que Mossu envoie, puis écris ce qui reste.",
+  "description": "Soustraire en barrant des blocs, en cassant une dizaine ou une centaine au besoin.",
+  "goal": "Tamponne {a}. Barre {b}. Combien reste-t-il ?",
+  "left": "Que reste-t-il ?",
+  "plus": "Tamponner un",
+  "cross": "Barrer un",
+  "back": "Remettre un",
+  "brk": "Casser une des",
+  "hint": "Barré : {h} centaines, {t} dizaines, {o} unités. Il faut envoyer {b}.",
+  "erase": "Effacer",
+  "h": "centaines",
+  "t": "dizaines",
+  "o": "unités"
 }

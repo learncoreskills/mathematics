@@ -1,3 +1,10 @@
 {
-  "label": "Equal groups to times"
+  "label": "Groupes ou taille ?",
+  "intro": "Trouve la commande de Mossu, puis décris les caisses étoilées.",
+  "description": "Associer des groupes égaux et des multiplications.",
+  "goal": "Touche l'image de {g} × {s} ({g} groupes de {s}). Puis décris l'image ★.",
+  "groups": "Groupes",
+  "each": "Dans chacun",
+  "pic": "Image {n} : {d}",
+  "hint": "Compte d'abord les groupes, puis les objets d'un groupe. L'image étoilée demande groupes × dans chacun."
 }

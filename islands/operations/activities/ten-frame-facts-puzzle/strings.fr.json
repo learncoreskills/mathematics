@@ -1,3 +1,10 @@
 {
-  "label": "Le puzzle des faits du cadre de dix"
+  "label": "Le puzzle des cadres",
+  "intro": "Associe chaque cadre de dix à son calcul.",
+  "description": "Associe des cadres de dix à des additions et des soustractions.",
+  "goal": "Touche une image, puis son calcul. Place les quatre.",
+  "goal_gap": "Touche une image, puis son calcul à trou. Un calcul reste vide.",
+  "piece_add": "{a} ronds et {b} losanges",
+  "piece_take": "{a} ronds, {b} barrés",
+  "why": "Compte les ronds. Les losanges s'ajoutent ; les croix s'enlèvent."
 }

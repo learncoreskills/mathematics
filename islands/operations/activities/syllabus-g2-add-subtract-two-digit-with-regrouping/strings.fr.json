@@ -1,3 +1,9 @@
 {
-  "label": "Additionner et soustraire avec retenues"
+  "label": "La crique des retenues",
+  "intro": "Calcule sur le tableau de Mossu, colonne par colonne.",
+  "description": "Additionne et soustrais des nombres à deux chiffres en colonnes.",
+  "goal": "Calcule {e} en colonnes. Les cases en pointillés servent aux retenues et aux dizaines cassées.",
+  "carry": "Unités : {x} + {y} = {s}. Dix unités font une nouvelle dizaine.",
+  "trade": "Unités : on ne peut pas enlever {y} à {x}. Casse d'abord une dizaine.",
+  "plain": "Pas besoin d'échange aux unités. Vérifie chaque colonne."
 }

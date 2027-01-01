@@ -1,3 +1,12 @@
 {
-  "label": "Missing Part Bag"
+  "label": "Missing Part Bag",
+  "intro": "Work out how many things are still in the bag.",
+  "goal": "The bag had {n}. Some fell out. Put counters on the bag for those still inside.",
+  "goal_look": "The bag had {n}. Look at what fell out, cover it, then count what is inside.",
+  "bag": "Bag of {n}",
+  "less": "Remove counter",
+  "more": "Add counter",
+  "hide": "Cover or look again",
+  "clue": "Out {o} and inside {i} make {s}, but the label says {n}.",
+  "description": "Work out how many things are still in the bag."
 }

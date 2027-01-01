@@ -1,3 +1,16 @@
 {
-  "label": "Division: Sharing & Remainders"
+  "label": "Pack the Crates",
+  "intro": "Pack the pears and see what is left over.",
+  "description": "Pack pears into crates or share them on plates, and count the leftovers.",
+  "goal": "{n} pears, {s} in each crate. How many full crates, and how many left?",
+  "goal_share": "Share {n} pears on {s} plates. How many on each, and how many left?",
+  "heap": "Heap of pears",
+  "fill": "Fill a crate",
+  "deal": "One on each plate",
+  "undo": "Unpack",
+  "full": "Crates:",
+  "each": "Each:",
+  "left": "Left:",
+  "look": "Count the full crates, then the pears still in the heap.",
+  "look_share": "Count one plate, then the pears still in the heap."
 }

@@ -1,3 +1,17 @@
 {
-  "label": "Colonne et blocs"
+  "label": "Colonnes et blocs",
+  "intro": "Pour chaque colonne, choisis ce que les blocs doivent faire.",
+  "description": "Relier le calcul en colonnes aux échanges de blocs.",
+  "goal": "Quel geste avec les blocs pour chaque colonne de {s} ?",
+  "ones": "Colonne des unités",
+  "tens": "Colonne des dizaines",
+  "ok": "Aucun échange",
+  "trade10": "10 unités → 1 dizaine",
+  "open10": "Casser 1 dizaine",
+  "trade100": "10 dizaines → 1 centaine",
+  "open100": "Casser 1 centaine",
+  "hint": "Regarde la {c} : compare les chiffres, puis choisis de nouveau.",
+  "cons": "colonne des unités",
+  "ctens": "colonne des dizaines",
+  "moved": "Ton geste sur le tapis :"
 }

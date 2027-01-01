@@ -1,3 +1,8 @@
 {
-  "label": "Additionner et soustraire jusqu'à 100"
+  "label": "Cap sur l'île",
+  "intro": "Fais le calcul et mène le bateau de Mossu à la bonne île.",
+  "goal": "Mossu vogue vers {sum}. Touche l'île qui porte la réponse.",
+  "line": "Des sauts sur une droite numérique",
+  "why": "Saute d'abord les dizaines, puis les unités.",
+  "description": "Fais le calcul et mène le bateau de Mossu à la bonne île."
 }

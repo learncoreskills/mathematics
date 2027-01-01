@@ -1,3 +1,16 @@
 {
-  "label": "Addition et soustraction posées"
+  "label": "Range le registre",
+  "intro": "Écris chaque nombre dans les bonnes colonnes du registre, puis calcule.",
+  "description": "Aligner les nombres selon la valeur de position, puis additionner ou soustraire.",
+  "add": "Mossu a {a} caisses et {b} autres arrivent. Remplis le registre.",
+  "sub": "Mossu a {a} caisses et {b} partent. Remplis le registre.",
+  "goal": "Remplis le registre.",
+  "h": "C",
+  "t": "D",
+  "o": "U",
+  "first": "premier nombre",
+  "second": "deuxième nombre",
+  "result": "réponse",
+  "erase": "Effacer",
+  "hint": "Les unités sous les unités, les dizaines sous les dizaines, les centaines sous les centaines. Puis calcule depuis la droite."
 }

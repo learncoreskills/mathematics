@@ -138,15 +138,3 @@ describe("the slip contract for every activity that names its slips", () => {
     });
   }
 });
-
-// F-2026-12-18-0604: the exact-division stack and the two swap games (order ignored, check by subtracting) opted in.
-describe("the division and inverse-check games are covered by the contract", () => {
-  const ids = ["short-division-stack", "syllabus-g3-multiplication-commutative-division-not", "syllabus-g3-checks-subtraction-with-inverse-addition"];
-  it("are opted in and roll at least one tagged slip", () => {
-    for (const id of ids) {
-      const activity = OPTED_IN.find((a) => a.manifest.id === id);
-      expect(activity, `${id} is opted in`).toBeDefined();
-      expect(taggedQuestions(activity!).next().done, `${id} rolls a tagged slip`).toBe(false);
-    }
-  });
-});

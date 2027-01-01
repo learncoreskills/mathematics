@@ -1,4 +1,9 @@
 {
   "label": "Maisons de faits",
-  "description": "Mets les deux additions et les deux soustractions d'un trio dans leurs pièces."
+  "intro": "Écris les deux additions et les deux soustractions d'une famille.",
+  "goal": "Remplis chaque fenêtre avec un fait différent de cette maison.",
+  "goal_hidden": "Un nombre du toit est caché. Trouve-le et remplis chaque fenêtre avec un fait différent.",
+  "erase": "Effacer",
+  "clue": "Regarde la fenêtre {i}. Cette famille, c'est {a} et {b}.",
+  "description": "Écris les deux additions et les deux soustractions d'une famille."
 }

@@ -1,3 +1,8 @@
 {
-  "label": "Adding to 2-Digit Numbers"
+  "label": "Hundred Chart Hops",
+  "intro": "Hop across the number tiles to add.",
+  "goal": "Start on {a} and add {b}. Hop there, then check.",
+  "here": "Mossu is on {n}",
+  "clue": "Start on {a}. Tens to hop: {t}. Ones to hop: {o}.",
+  "description": "Hop across the number tiles to add."
 }

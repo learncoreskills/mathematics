@@ -1,3 +1,11 @@
 {
-  "label": "Tables de 3, 4 et 8"
+  "label": "Coupe le quadrillage",
+  "intro": "Déplace la corde de Mossu pour couper un grand quadrillage en deux plus faciles.",
+  "description": "Décomposer une multiplication en deux calculs plus faciles.",
+  "goal": "Déplace la corde. Écris les deux parties de {r} × {n}, puis le total.",
+  "a": "Partie 1",
+  "b": "Partie 2",
+  "total": "Total",
+  "erase": "Effacer",
+  "hint": "Compte par rangées : {x} rangées de {n}, puis {y} rangées de {n}."
 }

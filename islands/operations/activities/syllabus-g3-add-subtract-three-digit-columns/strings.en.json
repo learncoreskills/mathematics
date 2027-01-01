@@ -1,3 +1,16 @@
 {
-  "label": "Column Addition & Subtraction"
+  "label": "Line Up the Ledger",
+  "intro": "Write each number in the right columns of the ledger, then work out the answer.",
+  "description": "Line up numbers by place value, then add or subtract.",
+  "add": "Mossu has {a} crates and {b} more arrive. Fill the ledger.",
+  "sub": "Mossu has {a} crates and {b} leave. Fill the ledger.",
+  "goal": "Line up the ledger.",
+  "h": "H",
+  "t": "T",
+  "o": "O",
+  "first": "first number",
+  "second": "second number",
+  "result": "answer",
+  "erase": "Erase",
+  "hint": "Ones under ones, tens under tens, hundreds under hundreds. Then work from the right."
 }

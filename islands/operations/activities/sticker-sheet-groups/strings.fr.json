@@ -1,4 +1,12 @@
 {
   "label": "Les feuilles d'autocollants",
-  "description": "Mets le même nombre d'autocollants sur chaque feuille et écris-le en addition répétée."
+  "intro": "Compte des groupes égaux d'autocollants et écris-les de deux façons.",
+  "description": "Écris des groupes égaux d'autocollants en addition répétée et en multiplication.",
+  "goal": "Écris les autocollants en addition, puis en multiplication.",
+  "goal_hide": "Regarde bien, les autocollants se cachent quand tu commences. Écris l'addition et la multiplication.",
+  "sheet": "Une feuille de {n} autocollants",
+  "plus": "Addition (touche la ligne, puis des nombres)",
+  "times": "Groupes × dans chacun",
+  "undo": "Effacer",
+  "why": "Un nombre par feuille. Ensuite : le nombre de feuilles, fois le nombre sur chacune."
 }

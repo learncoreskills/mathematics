@@ -1,3 +1,9 @@
 {
-  "label": "Grid Method Tiles"
+  "label": "Area Tiles",
+  "intro": "Tile the two parts of the deck, then add them.",
+  "description": "Split a multiplication into tens and ones, place the product tiles and add.",
+  "goal": "Tile {e}: put a tile in each box, then type the total.",
+  "tray": "Tiles",
+  "rods": "The deck is {t} rods and {o} cubes wide, {b} rows deep.",
+  "look": "Multiply the sides of each box, then add the two boxes."
 }

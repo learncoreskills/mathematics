@@ -1,3 +1,16 @@
 {
-  "label": "Draw the Blocks Subtract"
+  "label": "Cross Out the Blocks",
+  "intro": "Stamp the big number, cross out the part Mossu sends away, then write what is left.",
+  "description": "Take away by crossing out blocks, breaking a ten or a hundred when needed.",
+  "goal": "Stamp {a}. Cross out {b}. What is left?",
+  "left": "What is left?",
+  "plus": "Stamp one",
+  "cross": "Cross out one",
+  "back": "Bring one back",
+  "brk": "Break one of",
+  "hint": "Crossed out: {h} hundreds, {t} tens, {o} ones. You need to send {b} away.",
+  "erase": "Erase",
+  "h": "hundreds",
+  "t": "tens",
+  "o": "ones"
 }

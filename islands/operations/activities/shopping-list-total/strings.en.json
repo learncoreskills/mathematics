@@ -1,3 +1,10 @@
 {
-  "label": "Shopping List Total"
+  "label": "Fill the Purse",
+  "intro": "Mossu goes shopping. Spend exactly what is in the purse.",
+  "description": "Find items whose prices make an exact total.",
+  "goal": "The purse holds {t}. Put {k} things in the basket that cost exactly that.",
+  "shelf": "Market shelf",
+  "basket": "Basket",
+  "why": "Your basket costs {s}. The purse holds {t}.",
+  "count": "Put exactly {k} things in the basket."
 }

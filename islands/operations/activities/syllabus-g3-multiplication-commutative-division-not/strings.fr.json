@@ -1,3 +1,10 @@
 {
-  "label": "Multiplication et division : l'ordre compte ?"
+  "label": "La grille miroir",
+  "intro": "Trouve dans l'eau le calcul miroir pour remplir chaque case.",
+  "description": "Utilise les multiplications retournées et repère les divisions sans miroir.",
+  "goal": "Pour chaque calcul, touche la case qui aide, puis tape la réponse. Si rien n'aide, touche Pas de miroir.",
+  "none": "Pas de miroir",
+  "erase": "Effacer",
+  "turned": "{e} : cherche les deux mêmes nombres dans l'autre sens.",
+  "broken": "{e} : on ne peut pas partager le petit nombre ainsi, donc pas de miroir."
 }

@@ -1,3 +1,13 @@
 {
-  "label": "Vérifier la soustraction par l'addition"
+  "label": "La balance qui vérifie",
+  "intro": "Mossu doute de la soustraction. Vérifie-la avec une addition.",
+  "description": "Vérifie une soustraction avec une addition.",
+  "goal": "Est-ce que {claim} est juste ? Pose deux cartes sur la balance, additionne-les, puis garde ou corrige.",
+  "cards": "Cartes nombres",
+  "pan": "Plateau de la balance",
+  "sum": "Somme",
+  "keep": "Garder",
+  "fix": "Corriger",
+  "real": "Bonne réponse",
+  "why": "{c} + {b} = {s}. La somme doit redonner {a}."
 }

@@ -1,3 +1,13 @@
 {
-  "label": "Zero trouble columns"
+  "label": "Les dominos du zéro",
+  "intro": "Fais tomber les dominos dans un ordre possible, puis écris la réponse.",
+  "description": "Soustraire avec des zéros en faisant les échanges dans l'ordre.",
+  "goal": "Enlève {b} à {a}. Touche les étapes dans l'ordre, puis écris la réponse.",
+  "h": "1 centaine → 10 dizaines",
+  "t": "1 dizaine → 10 unités",
+  "o1": "Enlever les unités : {n}",
+  "t1": "Enlever les dizaines : {n}",
+  "h1": "Enlever les centaines : {n}",
+  "stop": "Les dominos s'arrêtent à l'étape {n} : elle n'est pas encore possible.",
+  "miss": "Utilise tous les dominos, puis vérifie la réponse."
 }

@@ -1,3 +1,8 @@
 {
-  "label": "Zero and One Magic Doors"
+  "label": "Magic Doors",
+  "intro": "Which door did each pile walk through?",
+  "description": "Find the times zero and times one doors, then send a big number through.",
+  "goal": "Pick the door for each pile. Then what comes out when {n} goes through {d}?",
+  "groups": "0 groups of {n} is nothing. 1 group of {n} is just {n}.",
+  "look": "Did the pile vanish, or come out the same?"
 }

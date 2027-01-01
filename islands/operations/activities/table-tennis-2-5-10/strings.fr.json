@@ -1,3 +1,9 @@
 {
-  "label": "Tennis de table"
+  "label": "Renvoie le service",
+  "intro": "Mossu sert un calcul à trou. Choisis la division qui le trouve.",
+  "description": "Utiliser la division pour trouver un facteur manquant.",
+  "goal": "Quelle raquette défait la multiplication ? Puis écris le nombre.",
+  "paddle": "Raquette",
+  "quotient": "Le nombre qui manque",
+  "hint": "{s} : range {p} en rangées de {a} et compte les rangées."
 }

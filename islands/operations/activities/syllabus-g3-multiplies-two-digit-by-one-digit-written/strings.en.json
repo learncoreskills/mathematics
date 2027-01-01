@@ -1,3 +1,10 @@
 {
-  "label": "Written Multiplication"
+  "label": "Stack the Partials",
+  "intro": "Multiply the ones and the tens, then stack them.",
+  "description": "Write each part of a two-digit multiplication, then add the parts.",
+  "goal": "{e}: type both part products, then the total.",
+  "part": "Part:",
+  "total": "Total:",
+  "and": "and",
+  "look": "Multiply the ones, then the whole tens. Add the two crates."
 }

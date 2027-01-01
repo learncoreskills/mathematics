@@ -1,3 +1,8 @@
 {
-  "label": "Course des faits éclair"
+  "label": "La vague des erreurs",
+  "intro": "Des cartes de calcul voguent sur les vagues, mais certaines sont fausses. Trouve-les et répare-les.",
+  "description": "Repère l'addition fausse et donne la bonne réponse.",
+  "goal": "Une carte est fausse. Touche-la, puis écris sa bonne réponse.",
+  "goal_two": "Deux cartes sont fausses. Touche chacune et écris sa bonne réponse.",
+  "why": "Compte les jetons sur les deux boîtes de dix."
 }

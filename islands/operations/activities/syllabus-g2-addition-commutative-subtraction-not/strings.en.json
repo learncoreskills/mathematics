@@ -1,3 +1,10 @@
 {
-  "label": "Addition & Subtraction: Order Matters?"
+  "label": "Swap Machine",
+  "intro": "Mossu's machine swaps the two crates. Does the answer stay the same?",
+  "description": "Find when swapping the numbers keeps the same result.",
+  "goal": "The machine swaps the two numbers. Sort each card: same result or changed?",
+  "same": "Same",
+  "changed": "Changed",
+  "short": "not enough to take",
+  "why": "Look at both orders of each card."
 }

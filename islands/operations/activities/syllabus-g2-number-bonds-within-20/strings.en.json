@@ -1,3 +1,10 @@
 {
-  "label": "Number Bonds to 20"
+  "label": "Seesaw Pairs",
+  "intro": "Put weights on the empty side until the plank scale is level.",
+  "description": "Choose the numbers that make the total.",
+  "goal": "Put {k} weights on the right side to make {t}.",
+  "shelf": "Weights",
+  "pan": "Right side of the scale",
+  "why": "{sum} is not {t}. Watch which side goes down.",
+  "count": "Put exactly {k} weights on the right side."
 }

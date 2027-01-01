@@ -1,3 +1,11 @@
 {
-  "label": "Double for Four"
+  "label": "Double the Twos",
+  "intro": "Copy Mossu's shells to turn the 2 times table into the 4 times table.",
+  "description": "Double the 2 times table to get 4 times, then 8 times.",
+  "goal": "Find 2 × {n}, then double it for 4 × {n}.",
+  "eight": "Find 4 × {n}, then double it for 8 × {n}.",
+  "covered": "4 × {n} is hidden. Find 2 × {n}, then double it.",
+  "double": "Double",
+  "erase": "Erase",
+  "hint": "Count one half, then add the same again: {h} + {h}."
 }

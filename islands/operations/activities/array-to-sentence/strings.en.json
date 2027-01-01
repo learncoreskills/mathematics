@@ -1,3 +1,12 @@
 {
-  "label": "Array to Sentence"
+  "label": "Stretch the Grid",
+  "intro": "Stretch Mossu's net so the fish match the sentence.",
+  "description": "Build an array that matches a times sentence.",
+  "goal": "Make the net show the sentence.",
+  "times": "Make a net for {r} × {c}: {r} rows of {c}.",
+  "words": "Make a net with {r} rows of {c} fish.",
+  "plus": "Make a net for {s}: one row for each number.",
+  "rows": "Rows",
+  "cols": "In each row",
+  "hint": "Your net is {s}. Each row is one number."
 }

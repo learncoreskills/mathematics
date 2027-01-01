@@ -1,3 +1,7 @@
 {
-  "label": "Additionner plusieurs nombres à deux chiffres"
+  "label": "Trouve l'étiquette perdue",
+  "intro": "Mossu a perdu une étiquette. Le coffre s'ouvre quand les étiquettes font son nombre.",
+  "description": "Trouve le nombre manquant dans une somme de plusieurs nombres à deux chiffres.",
+  "goal": "Les étiquettes font {t} en tout. Quel nombre est sur l'étiquette perdue ?",
+  "why": "Additionne toutes les étiquettes : elles font {s}, pas {t}."
 }

@@ -1,3 +1,9 @@
 {
-  "label": "Division from the Table"
+  "label": "Turn Times into Divide",
+  "intro": "Move Mossu's tiles to make two division sentences.",
+  "description": "Write the two divisions that go with a times fact.",
+  "goal": "Use the tiles to write two different division sentences.",
+  "array": "The shells make a rectangle. Write its two division sentences.",
+  "slot": "Sentence {n}, box {k}",
+  "hint": "Start with the total. Share it by one factor and you get the other."
 }

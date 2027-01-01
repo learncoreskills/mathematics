@@ -1,3 +1,11 @@
 {
-  "label": "Échanger une dizaine"
+  "label": "Casser ou pas ?",
+  "intro": "Mossu trie les soustractions : faut-il casser une dizaine ?",
+  "description": "Décide quand une soustraction demande de casser une dizaine.",
+  "goal": "Couvercle ouvert s'il faut casser une dizaine, fermé sinon. Puis calcule celles qui sont ouvertes.",
+  "open": "Casser une dizaine",
+  "shut": "Pas besoin",
+  "result": "Résultat de {e}",
+  "why": "Compare les unités : {x} et {y}. Peut-on enlever {y} à {x} ?",
+  "sum": "Vérifie les résultats des cartes ouvertes."
 }

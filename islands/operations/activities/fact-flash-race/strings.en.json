@@ -1,3 +1,8 @@
 {
-  "label": "Fact Flash Race"
+  "label": "Wrong Wave",
+  "intro": "Fact cards ride the waves, but some are wrong. Find them and repair them.",
+  "description": "Spot the wrong addition and give the right answer.",
+  "goal": "One card is wrong. Tap it, then type its right answer.",
+  "goal_two": "Two cards are wrong. Tap each one and type its right answer.",
+  "why": "Count the counters on the two ten-frames."
 }

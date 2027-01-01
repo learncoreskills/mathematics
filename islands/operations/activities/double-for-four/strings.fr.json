@@ -1,3 +1,11 @@
 {
-  "label": "Le double pour quatre"
+  "label": "Double les deux",
+  "intro": "Copie les coquillages de Mossu pour passer de la table de 2 à la table de 4.",
+  "description": "Doubler la table de 2 pour obtenir 4 fois, puis 8 fois.",
+  "goal": "Trouve 2 × {n}, puis double pour 4 × {n}.",
+  "eight": "Trouve 4 × {n}, puis double pour 8 × {n}.",
+  "covered": "4 × {n} est caché. Trouve 2 × {n}, puis double.",
+  "double": "Doubler",
+  "erase": "Effacer",
+  "hint": "Compte une moitié, puis ajoute encore la même chose : {h} + {h}."
 }

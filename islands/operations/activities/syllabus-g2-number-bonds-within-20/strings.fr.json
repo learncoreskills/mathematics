@@ -1,3 +1,10 @@
 {
-  "label": "Décompositions jusqu'à 20"
+  "label": "La balançoire des paires",
+  "intro": "Pose des poids du côté vide pour équilibrer la balance.",
+  "description": "Choisis les nombres qui font le total.",
+  "goal": "Pose {k} poids à droite pour faire {t}.",
+  "shelf": "Poids",
+  "pan": "Plateau de droite",
+  "why": "{sum} n'est pas {t}. Regarde quel côté descend.",
+  "count": "Pose exactement {k} poids à droite."
 }
