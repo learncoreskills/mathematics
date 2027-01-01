@@ -1,20 +1,9 @@
 {
   "label": "Pop-Up One More",
-  "ui.title.ns.bubbletrail": "Pop-Up Bubbles",
-  "q.bubblemore": "Pop the number that is 1 more than {n}. Press Go.",
-  "q.bubbleless": "Pop the number that is 1 less than {n}. Press Go.",
-  "q.bubblerows": "Pop a number for each ?. Follow the card in that row. Press Go.",
-  "bubble.rows": "Numbers to change",
-  "bubble.pond": "Bubbles on the creek",
-  "bubble.bubble": "Bubble",
-  "bubble.next": "Fill this spot next",
-  "bubble.empty": "Empty spot",
-  "bubble.more": "1 more",
-  "bubble.less": "1 less",
-  "hint.1": "Look at the card next to the glowing spot. Is it 1 more or 1 less?",
-  "hint.2": "1 more is the next number you say. 1 less is the number you say just before.",
-  "hint.3": "Draw dots for the number you know. Add one dot, or cross one out.",
-  "reason.wrong-way": "Check the card. 1 more goes up one. 1 less goes down one.",
-  "reason.too-far": "Move just one number. 1 more and 1 less are right next door.",
-  "reason.same-number": "The card changes the number. Find its next-door number."
+  "intro": "Pop the bubble with one more or one less.",
+  "more": "Pop the number that is one more.",
+  "less": "Pop the number that is one less.",
+  "mixed": "In each row, pop one more or one less.",
+  "look": "Count the stones: one more or one less.",
+  "description": "Pop the bubble with one more or one less."
 }

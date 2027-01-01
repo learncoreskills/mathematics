@@ -1,17 +1,9 @@
 {
-  "label": "Count Backward",
-  "ui.title.ns.frogback": "Frog Hops Back",
-  "q.frogback.zero": "The frog is on {n}. Count back to 0. Tap the lily pads.",
-  "q.frogback.flag": "The frog is on {n}. Tap the lily pads, counting back. Stop at {m}.",
-  "frog.pond": "Pond with lily pads",
-  "frog.pad": "Lily pad",
-  "frog.hop": "The frog is on",
-  "hint.1": "Counting back, each number is 1 less. Which number comes just before the frog's number?",
-  "hint.2": "Count up in a whisper to the frog's number. Which number did you say just before it?",
-  "hint.3": "Start at the frog's number. Take 1 away for each hop. End on the flag number.",
-  "reason.forward": "That pad has a bigger number. When we count back, the numbers get smaller.",
-  "reason.skip": "Hop to the number just before, only 1 less. A number was jumped over.",
-  "reason.short": "Keep hopping. There are more numbers to say before the flag number.",
-  "reason.past": "The flag number is the last hop. The frog rests there.",
-  "description": "Count backwards like a rocket countdown and pick the next number."
+  "label": "Frog Hops Back",
+  "intro": "Help the frog hop back, one number less each time.",
+  "zero": "Hop back from {n} to {m}, one less each time.",
+  "flag": "Hop back from {n} to the flag at {m}.",
+  "pad": "Lily pad {n}",
+  "look": "Carry on from the frog: one less each time.",
+  "description": "Help the frog hop back, one number less each time."
 }

@@ -5,15 +5,23 @@
   "mood": "A bright, bouncy toy-box village of counting things: primary colours, chunky shapes, playful and quick.",
   "mascot": "🐙",
   "props": ["🔢", "🎈", "🧸", "🍎", "🧩"],
-  "voice": "Cheerful and playful, with a little wonder. Short and lively. Celebrate trying, never scold.",
+  "voice": "Tizon the fire sheep is exploring and needs a way through. Cheerful and playful. Celebrate trying, never scold.",
   "rules": [
     "Use only the theme tokens (var(--...)) for colour; never write a colour literal.",
     "Chunky rounded shapes, bold outlines, big friendly numbers.",
-    "Counting things are objects the child can touch, never bare digits only."
+    "Counting things are objects the child can touch, never bare digits only.",
+    "Every colour also carries a shape."
   ],
   "variants": {
     "meadow": { "--bg-top": "#d7f2d0", "--bg-mid": "#f4fcef", "--ground": "#f6e7a8", "--accent": "#ff7aa2" },
     "market": { "--bg-top": "#ffe3b3", "--bg-mid": "#fff6e6", "--ground": "#f2c48d", "--accent": "#4dabf7" },
-    "playground": { "--bg-top": "#d3e4ff", "--bg-mid": "#f1f6ff", "--ground": "#f8d6e4", "--accent": "#51cf66" }
+    "playground": { "--bg-top": "#d3e4ff", "--bg-mid": "#f1f6ff", "--ground": "#f8d6e4", "--accent": "#51cf66" },
+    "k": { "--bg-top": "#c6ecff", "--bg-mid": "#eef9ff", "--ground": "#9fd98a", "--accent": "#ffb347" },
+    "g1": { "--bg-top": "#d7f2c8", "--bg-mid": "#f3fbec", "--ground": "#e9d98a", "--accent": "#ff8fab" },
+    "g2": { "--bg-top": "#ffdfa8", "--bg-mid": "#fff4e0", "--ground": "#e6b17e", "--accent": "#5ab4f8" },
+    "g3": { "--bg-top": "#bfe3d4", "--bg-mid": "#eaf7f1", "--ground": "#b7a98c", "--accent": "#ffd43b" },
+    "g4": { "--bg-top": "#cfdcff", "--bg-mid": "#eef2ff", "--ground": "#c9b9a6", "--accent": "#ffa94d" },
+    "g5": { "--bg-top": "#c9c2f5", "--bg-mid": "#efecff", "--ground": "#9db38a", "--accent": "#ffd166" },
+    "g6": { "--bg-top": "#a9cbe8", "--bg-mid": "#e2eff9", "--ground": "#c4dcea", "--accent": "#ff9f80" }
   }
 }

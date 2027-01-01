@@ -85,7 +85,7 @@ describe("resolveExercises", () => {
 
   it("keeps the preschool and grade 6 tab rules and the optional metadata", () => {
     const out = resolveExercises(found, allCompetencies, new Map(), order);
-    const pre = out.find((e) => e.pluginId === "preschool-flash-dots")!;
+    const pre = out.find((e) => e.pluginId === "preschool-count-in-order-5")!;
     expect(pre.createSession("P", 1).questions.length).toBeGreaterThan(0);
     const g6 = out.find((e) => e.pluginId === "which-digits-count")!;
     expect(g6.createSession(6, 1).grade).toBe(5);
@@ -107,9 +107,9 @@ describe("resolveExercises", () => {
 
   it("carries the activity's own description, in both languages", () => {
     const out = resolveExercises(found, allCompetencies, new Map(), order);
-    expect(out.find((e) => e.pluginId === "preschool-flash-dots")!.description).toEqual({
-      en: "Count the dots that flash for a moment and pick the matching number.",
-      fr: "Compte les points qui s'allument un instant et choisis le bon nombre.",
+    expect(out.find((e) => e.pluginId === "preschool-count-in-order-5")!.description).toEqual({
+      en: "Say the numbers in order from 1 to 5 and pick the one that comes next.",
+      fr: "Dis les nombres dans l'ordre de 1 à 5 et choisis celui qui suit.",
     });
     expect(out.filter((e) => e.description !== undefined).length).toBeGreaterThanOrEqual(709);
   });

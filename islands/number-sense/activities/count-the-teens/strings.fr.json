@@ -1,4 +1,11 @@
 {
-  "label": "Compte les nombres en -ze",
-  "description": "Le comptage s'arrête sur un nombre manquant entre 11 et 19. Choisis celui qui convient."
+  "label": "La parade des ballons",
+  "intro": "Éclate les ballons dans l’ordre, du plus petit au plus grand.",
+  "goal": "Éclate les ballons dans l’ordre.",
+  "parade": "La parade",
+  "hear": "Écouter ma file",
+  "back": "Remettre {n}",
+  "praise": "Quelle parade !",
+  "reason": "Recompte, un nombre après l’autre. Touche un nombre pour le remettre.",
+  "description": "Éclate les ballons dans l’ordre, du plus petit au plus grand."
 }

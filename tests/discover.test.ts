@@ -15,7 +15,7 @@ const manifest = {
 
 describe("discovery (glob)", () => {
   it("finds the pilot activities as valid", () => {
-    expect(validActivities().map((a) => a.id)).toEqual(expect.arrayContaining(["mental-addition", "count-on-hop-chart"]));
+    expect(validActivities().map((a) => a.id)).toEqual(expect.arrayContaining(["mental-addition", "preschool-count-in-order-5"]));
     expect(discoveredActivities.every((a) => a.status === "valid")).toBe(true);
   });
 

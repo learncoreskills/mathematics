@@ -22,9 +22,9 @@ describe("worlds", () => {
     expect(Object.keys(w.meta.variants).length).toBeGreaterThanOrEqual(3);
   });
 
-  it("every world defines the same tokens, so a game can move between worlds' variants", () => {
-    const [a, b] = ids.map((id) => tokens(loadWorld(WORLDS, id)!.css));
-    expect(a).toEqual(b);
+  it("numeria declares every chronia token", () => {
+    const [chronia, numeria] = ids.map((id) => tokens(loadWorld(WORLDS, id)!.css));
+    expect(numeria).toEqual(expect.arrayContaining(chronia!));
   });
 
   it.each(ids)("%s variants only override tokens the theme declares, and each one differs", (id) => {

@@ -1,11 +1,16 @@
 {
-  "label": "Estimating up to 50",
-  "heading.jar": "Button Jar",
-  "heading.guess": "Best Guess",
-  "p.hopBlocks": "The buttons are grouped in tens. About how many are in the jar? Hop to the closest ten.",
-  "p.hopDots": "About how many buttons are in the jar? Hop to the closest ten.",
-  "p.better": "About how many buttons are in the jar? Which guess is better?",
-  "p.typed": "Type your best guess for the buttons in the jar. Anything close counts!",
-  "est.right": "Great guess! Close to {band}.",
-  "est.wrong": "Look again. Group the buttons in tens: about {band}."
+  "label": "Scoop About Thirty",
+  "intro": "Pour beans until the jar looks right. No counting one by one.",
+  "description": "Pour beans until the jar looks right. No counting one by one.",
+  "goal": "Scoop about {n} beans into your jar.",
+  "ten": "This is 10",
+  "mine": "Your jar",
+  "small": "Small scoop",
+  "middle": "Middle scoop",
+  "big": "Big scoop",
+  "back": "Tip back",
+  "less": "That is too few. Use the jar of 10 to judge.",
+  "more": "That is too many. Use the jar of 10 to judge.",
+  "frames": "Your jar in frames of ten",
+  "praise": "Great estimate!"
 }

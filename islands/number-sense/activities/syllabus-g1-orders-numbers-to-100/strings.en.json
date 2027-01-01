@@ -1,11 +1,13 @@
 {
-  "label": "Ordering Numbers to 100",
-  "heading.train": "Number Train",
-  "p.asc": "Put the number cards on the train in order. Smallest first!",
-  "p.desc": "Put the number cards on the train in order. Biggest first!",
-  "p.gap": "Which number goes in the empty carriage?",
-  "or.right": "All aboard! The numbers are in order.",
-  "or.small.wrong": "Look again. Which is smaller, {x} or {y}?",
-  "or.gap.right": "Yes! {n} fits in the empty carriage.",
-  "or.gap.wrong": "Look again. The missing number is bigger than {lo} and smaller than {hi}."
+  "label": "No Moving Back",
+  "intro": "Seat each number so the train goes from small to big.",
+  "description": "Seat each number so the train goes from small to big.",
+  "goal": "Tap a carriage for each number, smallest at the front.",
+  "now": "Now",
+  "waiting": "Waiting",
+  "car": "Carriage {n}",
+  "undo": "Undo",
+  "rest": "Seat every number first.",
+  "swap": "{a} is bigger than {b}, so it must sit after it.",
+  "praise": "Toot toot! The train leaves."
 }

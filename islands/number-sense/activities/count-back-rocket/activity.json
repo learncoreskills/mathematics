@@ -1,15 +1,29 @@
 {
   "id": "count-back-rocket",
-  "version": "1.0.0",
+  "version": "2.0.0",
   "interfaceVersion": 1,
-  "format": "choice",
+  "format": "game",
   "grade": "G1",
   "competencyIds": [
     "math.number-sense.orders-numbers-to-100"
   ],
   "tiers": [
     1,
-    2
+    2,
+    3
   ],
-  "icon": "🚀"
+  "icon": "🚀",
+  "defaults": {
+    "questionCount": 10
+  },
+  "estimatedMinutes": 7,
+  "game": {
+    "protocol": 1,
+    "world": "numeria",
+    "variant": "g1",
+    "languages": [
+      "en",
+      "fr"
+    ]
+  }
 }

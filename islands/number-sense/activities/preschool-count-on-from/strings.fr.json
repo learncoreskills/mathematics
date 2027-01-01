@@ -1,16 +1,9 @@
 {
-  "label": "Cache et continue à compter",
-  "ui.title.ns.leafducks": "Les canards sous la feuille",
-  "q.leafducks": "{n} canards se cachent sous la feuille. Combien en tout ? Continue à compter : donne un numéro à chaque canard du ruisseau.",
-  "duck.leaf": "Canards sous la feuille :",
-  "duck.duck": "Canard",
-  "duck.stone": "Nombre",
-  "duck.stones": "Pierres à numéros",
-  "duck.creek": "Canards sur le ruisseau",
-  "hint.1": "Dis le nombre de la feuille. Puis dis le nombre suivant.",
-  "hint.2": "La feuille montre {n}. Chuchote {n}. Quel nombre vient après ?",
-  "hint.3": "Compte tout bas de 1 à {n}. Le nombre suivant va sur le premier canard du ruisseau.",
-  "reason.one": "Les canards sous la feuille sont déjà comptés. Commence après {n}.",
-  "reason.again": "{n}, c'est pour les canards sous la feuille. Le canard suivant reçoit un nouveau numéro.",
-  "reason.skip": "Un nombre a été sauté. Compte seulement 1 de plus pour chaque canard."
+  "label": "Compte à partir de la feuille",
+  "intro": "Continue à compter à partir du nombre sur la feuille.",
+  "goal": "{n} canards sont cachés sous la feuille. Continue : donne son nombre à chaque canard.",
+  "leaf": "Feuille qui cache {n} canards",
+  "duck": "Canard {n}",
+  "look": "Pars de {n} et continue.",
+  "description": "Continue à compter à partir du nombre sur la feuille."
 }

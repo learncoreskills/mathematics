@@ -1,4 +1,11 @@
 {
-  "label": "Count the Teens",
-  "description": "The counting stops on a missing number between 11 and 19. Pick the one that fits."
+  "label": "Balloon Pop Parade",
+  "intro": "Pop the balloons in counting order, smallest first.",
+  "goal": "Pop the balloons in counting order.",
+  "parade": "Parade",
+  "hear": "Hear my row",
+  "back": "Put back {n}",
+  "praise": "What a parade!",
+  "reason": "Count again, one number after the other. Tap a number to send it back.",
+  "description": "Pop the balloons in counting order, smallest first."
 }

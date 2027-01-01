@@ -1,21 +1,9 @@
 {
   "label": "Bulles : un de plus",
-  "ui.go": "Vas-y !",
-  "ui.title.ns.bubbletrail": "Les bulles surprises",
-  "q.bubblemore": "Éclate le nombre qui est 1 de plus que {n}. Appuie sur Vas-y.",
-  "q.bubbleless": "Éclate le nombre qui est 1 de moins que {n}. Appuie sur Vas-y.",
-  "q.bubblerows": "Éclate un nombre pour chaque ?. Suis la carte de la ligne. Appuie sur Vas-y.",
-  "bubble.rows": "Nombres à changer",
-  "bubble.pond": "Bulles sur le ruisseau",
-  "bubble.bubble": "Bulle",
-  "bubble.next": "Case à remplir maintenant",
-  "bubble.empty": "Case vide",
-  "bubble.more": "1 de plus",
-  "bubble.less": "1 de moins",
-  "hint.1": "Regarde la carte à côté de la case qui brille. Est-ce 1 de plus ou 1 de moins ?",
-  "hint.2": "1 de plus, c'est le nombre qu'on dit juste après. 1 de moins, c'est celui qu'on dit juste avant.",
-  "hint.3": "Dessine des points pour le nombre connu. Ajoute un point, ou barres-en un.",
-  "reason.wrong-way": "Regarde bien la carte. 1 de plus monte de un. 1 de moins descend de un.",
-  "reason.too-far": "Avance d'un seul nombre. 1 de plus et 1 de moins sont juste à côté.",
-  "reason.same-number": "La carte change le nombre. Trouve son voisin."
+  "intro": "Éclate la bulle qui a un de plus ou un de moins.",
+  "more": "Éclate le nombre qui a un de plus.",
+  "less": "Éclate le nombre qui a un de moins.",
+  "mixed": "Sur chaque ligne, éclate un de plus ou un de moins.",
+  "look": "Compte les cailloux : un de plus ou un de moins.",
+  "description": "Éclate la bulle qui a un de plus ou un de moins."
 }

@@ -1,16 +1,9 @@
 {
   "label": "Cover and Count On",
-  "ui.title.ns.leafducks": "Ducks Under the Leaf",
-  "q.leafducks": "{n} ducks hide under the leaf. How many in all? Count on: give each duck on the creek a number.",
-  "duck.leaf": "Ducks under the leaf:",
-  "duck.duck": "Duck",
-  "duck.stone": "Number",
-  "duck.stones": "Number stones",
-  "duck.creek": "Ducks on the creek",
-  "hint.1": "Say the number on the leaf. Then say the next number.",
-  "hint.2": "The leaf says {n}. Whisper {n}. Which number comes after it?",
-  "hint.3": "Count softly from 1 up to {n}. The next number goes on the first duck on the creek.",
-  "reason.one": "The ducks under the leaf are counted already. Start after {n}.",
-  "reason.again": "{n} is for the ducks under the leaf. The next duck gets a new number.",
-  "reason.skip": "A number was jumped over. Count just 1 more for each duck."
+  "intro": "Count on from the number on the leaf.",
+  "goal": "{n} ducks hide under the leaf. Count on: give each duck its number.",
+  "leaf": "Leaf hiding {n} ducks",
+  "duck": "Duck {n}",
+  "look": "Start at {n} and carry on.",
+  "description": "Count on from the number on the leaf."
 }
